@@ -20,8 +20,9 @@ jobs:
           fetch-depth: 1
       - run: |
           python3 -m venv "$RUNNER_TEMP/collect"
-          "$RUNNER_TEMP/collect/bin/pip" -q install trafilatura==2.0.0
+          "$RUNNER_TEMP/collect/bin/pip" -q install trafilatura==2.0.0 pypdf
           "$RUNNER_TEMP/collect/bin/python" -I _agent/tools/snapshot_sources.py
+          "$RUNNER_TEMP/collect/bin/python" -I _agent/tools/inspect_pdf.py
       - name: Record snapshots for verification
         run: |
           set -euo pipefail
@@ -29,4 +30,3 @@ jobs:
           if test -d _documents/originals; then git add -- _documents/originals; fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" -c gc.auto=0 commit -qm "Collect public documents and record download results"
           git push origin HEAD:refs/heads/source-snapshots-be71442d
-
