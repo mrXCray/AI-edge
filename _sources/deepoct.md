@@ -27,3 +27,9 @@ DeepSeek · en · 2026-10-17
 
 - [DeepSeek изменил обучение для задач разработки по описанию](../articles/2026/flash1017.md)
 - [Почему при смене версии модели нужно проверять преобразователь сообщений](../articles/2026/recipe.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[api-docs.deepseek.com](api-docs.deepseek.com.md) · [Снимок · deepoct](../_documents/originals/deepoct/deepoct.original.md)
+<!-- /source-ledger -->

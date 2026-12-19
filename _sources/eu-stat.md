@@ -20,3 +20,9 @@ Eurostat · en · точный день отдельно не установле
 ## Разборы
 
 - [Как интерпретировать данные о применении ИИ в ЕС](../articles/2026/eu-ict.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[ec.europa.eu](ec.europa.eu.md) · [Снимок · eu-stat](../_documents/originals/eu-stat/eu-stat.original.md)
+<!-- /source-ledger -->

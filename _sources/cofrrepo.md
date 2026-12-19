@@ -30,3 +30,9 @@ IBM · GitHub · en · проверено 2026-12-19
 - [IBM открыла код нейросетей на основе цепных дробей](../articles/2026/cofr.md)
 
 [Перевод README](../_llms/ibm--cofrnets/readme.ru.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[github.com](github.com.md)
+<!-- /source-ledger -->

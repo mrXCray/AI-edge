@@ -27,3 +27,9 @@ CivArchive · метаданные Civitai · en · проверено 2026-12-1
 ## Разборы
 
 - [Версия LoRA для SD 1.5 в каталоге Civitai](../articles/2026/civitai.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[civarchive.com](civarchive.com.md) · [Снимок · civarch](../_documents/originals/civarch/civarch.original.md)
+<!-- /source-ledger -->

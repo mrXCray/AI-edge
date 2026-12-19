@@ -28,3 +28,9 @@ Jina AI · arXiv · en · 2026-12-15
 ## Разборы
 
 - [Jina оценивает варианты решения до генерации ответа](../articles/2026/jina.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[arxiv.org](arxiv.org.md) · [PDF · jpaper](../_documents/originals/jpaper/jpaper.original.pdf)
+<!-- /source-ledger -->

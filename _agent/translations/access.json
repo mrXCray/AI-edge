@@ -1,0 +1,68 @@
+{
+  "checked": "2026-12-20",
+  "overrides": {
+    "https://research.ibm.com/publications/non-expanding-gated-continued-fraction-architecture-for-feedforward-layers-in-language-models": {
+      "note": "Только аннотация конференционной работы"
+    },
+    "https://deepmind.google/models/genie/": {
+      "note": "Сохранена часть руководства"
+    },
+    "https://jantascope.in/ai-news/ibm-ne-opana-sorsa-kiyaa-cofrnets-ai-aarkitekchara-3050-kama-pairaameetarsa-men-behatara-pradarshana-kaa-daavaa": {
+      "note": "Проверить начало статьи"
+    },
+    "https://huggingface.co/google/embeddinggemma-biomed": {
+      "note": "Страница открыта, скачивание README вернуло HTTP 401"
+    },
+    "https://huggingface.co/papers/2612.25636": {
+      "note": "Тот же PDF, что и у apaper"
+    },
+    "https://civarchive.com/models/3048834?modelVersionId=3466796": {
+      "note": "Только метаданные модели"
+    },
+    "https://huggingface.co/te-sla": {
+      "note": "Список репозиториев"
+    },
+    "https://huggingface.co/collections/ServiceNow-AI/apriel-agent-preview": {
+      "note": "Коллекция моделей"
+    },
+    "https://docs.kie.ai/market/kling/v4-reference-to-video": {
+      "title": "Kling 4.0 Reference To Video"
+    },
+    "https://docs.kie.ai/market/nvidia/nemotron-3-5-transcribe": {
+      "title": "Nemotron 3.5 Transcribe"
+    },
+    "https://docs.kie.ai/market/kling-4-0/image": {
+      "title": "Kling 4.0 Image"
+    },
+    "https://docs.kie.ai/market/bytedance/seed-audio-1-5-text-to-audio": {
+      "title": "Seed Audio 1.5 Text to Audio"
+    },
+    "https://docs.kie.ai/market/google/gemini-omni-flash-1-2-extend": {
+      "title": "Gemini Omni Flash 1.2 Extend"
+    },
+    "https://docs.kie.ai/market/seedream/5-5-text-to-image": {
+      "title": "Seedream5.5 - Text to Image"
+    },
+    "https://docs.kie.ai/market/flux3/klein-text-to-image": {
+      "title": "FLUX 3 Klein Text to Image"
+    },
+    "https://docs.kie.ai/market/ltx/2-5-fast-text-to-video": {
+      "title": "LTX 2.5 Fast Text-to-Video"
+    },
+    "https://docs.kie.ai/market/gemini/gemini-4-neon": {
+      "title": "Gemini 4 Neon"
+    },
+    "https://docs.kie.ai/market/chat/gpt-6-2-sol": {
+      "title": "GPT 6.2 Sol"
+    },
+    "https://docs.kie.ai/market/elevenlabs/text-to-speech-v4": {
+      "title": "Elevenlabs Text to Speech V4"
+    },
+    "https://docs.kie.ai/market/gemini/gemini-4-hydrogen": {
+      "title": "Gemini 4 Hydrogen"
+    },
+    "https://docs.kie.ai/market/omnihuman-2-0": {
+      "title": "Omnihuman 2.0"
+    }
+  }
+}

@@ -36,3 +36,9 @@ tags:
 - [2026-W49 · 2](../catalog/services/2026-W49.md)
 - [2026-W50 · 3](../catalog/services/2026-W50.md)
 - [2026-W51 · 3](../catalog/services/2026-W51.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[kovapi.com](kovapi.com.md) · [Снимок · kov](../_documents/originals/kov/kov.original.md)
+<!-- /source-ledger -->

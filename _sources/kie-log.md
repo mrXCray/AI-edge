@@ -46,3 +46,9 @@ tags:
 - [2026-W49](../catalog/services/2026-W49.md) · 2
 
 [Что именно проверяет API модерации Kie.ai](../articles/2026/kie-moderation.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[docs.kie.ai](docs.kie.ai.md) · [kie.ai](kie.ai.md) · [Markdown · seed-audio-1-5-text-to-audio](../_documents/originals/doc-4188e6525027/doc-4188e6525027.original.md) · [Markdown · gpt-6-2-sol](../_documents/originals/doc-9c6cec7fd5d1/doc-9c6cec7fd5d1.original.md) · [Markdown · text-to-speech-v4](../_documents/originals/doc-9f49d88afad7/doc-9f49d88afad7.original.md) · [Markdown · klein-text-to-image](../_documents/originals/doc-64a75e10449d/doc-64a75e10449d.original.md) · [Markdown · gemini-4-hydrogen](../_documents/originals/doc-acbdda8f6511/doc-acbdda8f6511.original.md) · [Markdown · gemini-4-neon](../_documents/originals/doc-7400f56cbc2b/doc-7400f56cbc2b.original.md) · [Markdown · gemini-omni-flash-1-2-extend](../_documents/originals/doc-51b390ee4353/doc-51b390ee4353.original.md) · [Markdown · Kie.ai · Проверка текста и изображений на NSFW](../_documents/originals/kie-moderation/kie-moderation.original.md) · [Markdown · image](../_documents/originals/doc-24ea7a9c90c9/doc-24ea7a9c90c9.original.md) · [Markdown · v4-reference-to-video](../_documents/originals/doc-0d82885a5315/doc-0d82885a5315.original.md) · [Markdown · 2-5-fast-text-to-video](../_documents/originals/doc-6cee13f15433/doc-6cee13f15433.original.md) · [Markdown · nemotron-3-5-transcribe](../_documents/originals/doc-233243a9b0d7/doc-233243a9b0d7.original.md) · [Markdown · omnihuman-2-0](../_documents/originals/doc-d6cd5e3621d2/doc-d6cd5e3621d2.original.md) · [Markdown · 5-5-text-to-image](../_documents/originals/doc-5b7fc9fa27fb/doc-5b7fc9fa27fb.original.md)
+<!-- /source-ledger -->

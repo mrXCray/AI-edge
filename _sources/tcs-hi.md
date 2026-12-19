@@ -21,3 +21,9 @@ IT Samachar · hi · 2026-12-16
 ## Разборы
 
 - [Что означает рост маржи у 86% опрошенных производителей с ИИ](../articles/2026/tcs-manufacturing.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[itsamachar.careertoolkit.in](itsamachar.careertoolkit.in.md) · [Снимок · tcs-hi](../_documents/originals/tcs-hi/tcs-hi.original.md)
+<!-- /source-ledger -->

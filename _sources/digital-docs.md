@@ -20,3 +20,9 @@ Digital.ai · en · точный день отдельно не установл
 ## Разборы
 
 - [Digital.ai Release 26.3 и право агента продвигать сборку](../articles/2026/digital-release.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[docs.digital.ai](docs.digital.ai.md) · [Снимок · digital-docs](../_documents/originals/digital-docs/digital-docs.original.md)
+<!-- /source-ledger -->

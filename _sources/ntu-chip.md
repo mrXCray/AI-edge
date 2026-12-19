@@ -21,3 +21,9 @@ iThome · zh-Hant · 2026-11-25
 ## Разборы
 
 - [Три поколения ускорителей для обучения и вывода на устройстве](../articles/2026/ntu.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.ithome.com.tw](www.ithome.com.tw.md) · [Снимок · ntu-chip](../_documents/originals/ntu-chip/ntu-chip.original.md)
+<!-- /source-ledger -->

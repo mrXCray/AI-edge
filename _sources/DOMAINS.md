@@ -1,0 +1,80 @@
+---
+kind: index
+title: Материалы по доменам
+added: '2026-12-20'
+sources: []
+tags:
+- source
+- catalog
+generated_by: domains.py
+---
+
+# Материалы по доменам
+
+[Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
+
+На 2026-12-20 в реестре 2250 адресов по 52 доменам. Ссылок с копией в книге — 109. Неудачных загрузок — 14. В число адресов входят 2069 исходных CSV из GHLists.
+
+Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным.
+
+«Платный доступ» относится к чтению материала. «Нет» означает, что при получении оплата не требовалась. Стоимость API, лицензии и весов модели учитывается отдельно. При ошибке сети, HTTP 401 или 403 платность остаётся неизвестной без дополнительных подтверждений.
+
+| Домен | Адреса | С копией | Ошибки загрузки | Платные | Платность неизвестна |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [api-docs.deepseek.com](api-docs.deepseek.com.md) | 2 | 2 | 0 | 0 | 0 |
+| [arxiv.org](arxiv.org.md) | 6 | 6 | 0 | 0 | 0 |
+| [aws.amazon.com](aws.amazon.com.md) | 1 | 1 | 0 | 0 | 0 |
+| [blog.github.com](blog.github.com.md) | 1 | 1 | 0 | 0 | 0 |
+| [blog.google](blog.google.md) | 2 | 2 | 0 | 0 | 0 |
+| [civarchive.com](civarchive.com.md) | 1 | 1 | 0 | 0 | 0 |
+| [civitai.com](civitai.com.md) | 4 | 0 | 0 | 0 | 4 |
+| [cloud.google.com](cloud.google.com.md) | 2 | 2 | 0 | 0 | 0 |
+| [deepmind.google](deepmind.google.md) | 1 | 1 | 0 | 0 | 0 |
+| [digital.ai](digital.ai.md) | 2 | 2 | 0 | 0 | 0 |
+| [dis.org.rs](dis.org.rs.md) | 2 | 0 | 2 | 0 | 2 |
+| [docs.digital.ai](docs.digital.ai.md) | 1 | 1 | 0 | 0 | 0 |
+| [docs.kie.ai](docs.kie.ai.md) | 18 | 15 | 3 | 0 | 3 |
+| [ec.europa.eu](ec.europa.eu.md) | 1 | 1 | 0 | 0 | 0 |
+| [github.com](github.com.md) | 2114 | 17 | 0 | 0 | 5 |
+| [huggingface.co](huggingface.co.md) | 47 | 24 | 0 | 0 | 23 |
+| [ir.kuaishou.com](ir.kuaishou.com.md) | 1 | 0 | 1 | 0 | 1 |
+| [itsamachar.careertoolkit.in](itsamachar.careertoolkit.in.md) | 1 | 1 | 0 | 0 | 0 |
+| [jantascope.in](jantascope.in.md) | 1 | 1 | 0 | 0 | 0 |
+| [jina.ai](jina.ai.md) | 1 | 1 | 0 | 0 | 0 |
+| [kie.ai](kie.ai.md) | 1 | 0 | 1 | 0 | 1 |
+| [kovapi.com](kovapi.com.md) | 1 | 1 | 0 | 0 | 0 |
+| [kw.beijing.gov.cn](kw.beijing.gov.cn.md) | 1 | 1 | 0 | 0 | 0 |
+| [mistral.ai](mistral.ai.md) | 1 | 1 | 0 | 0 | 0 |
+| [modelscope.cn](modelscope.cn.md) | 2 | 0 | 0 | 0 | 2 |
+| [news.mit.edu](news.mit.edu.md) | 1 | 1 | 0 | 0 | 0 |
+| [news.siemens.com](news.siemens.com.md) | 1 | 1 | 0 | 0 | 0 |
+| [neyrolearn.cloud](neyrolearn.cloud.md) | 3 | 3 | 0 | 0 | 0 |
+| [omk.ru](omk.ru.md) | 1 | 0 | 1 | 0 | 1 |
+| [openai.com](openai.com.md) | 2 | 2 | 0 | 0 | 0 |
+| [portal.tesla.rgf.bg.ac.rs](portal.tesla.rgf.bg.ac.rs.md) | 1 | 1 | 0 | 0 | 0 |
+| [presscentar.uns.org.rs](presscentar.uns.org.rs.md) | 1 | 1 | 0 | 0 | 0 |
+| [publikacije.stat.gov.rs](publikacije.stat.gov.rs.md) | 1 | 1 | 0 | 0 | 0 |
+| [research.ibm.com](research.ibm.com.md) | 2 | 2 | 0 | 0 | 0 |
+| [spicyapi.ai](spicyapi.ai.md) | 1 | 1 | 0 | 0 | 0 |
+| [tesla.rgf.bg.ac.rs](tesla.rgf.bg.ac.rs.md) | 1 | 0 | 1 | 0 | 1 |
+| [vk.company.ru](vk.company.ru.md) | 1 | 1 | 0 | 0 | 0 |
+| [www.bacs.admin.ch](www.bacs.admin.ch.md) | 2 | 2 | 0 | 0 | 0 |
+| [www.istat.it](www.istat.it.md) | 2 | 2 | 0 | 0 | 0 |
+| [www.ithome.com.tw](www.ithome.com.tw.md) | 2 | 2 | 0 | 0 | 0 |
+| [www.modelscope.cn](www.modelscope.cn.md) | 1 | 0 | 0 | 0 | 1 |
+| [www.netokracija.rs](www.netokracija.rs.md) | 1 | 0 | 1 | 0 | 1 |
+| [www.prabhasakshi.com](www.prabhasakshi.com.md) | 1 | 1 | 0 | 0 | 0 |
+| [www.qbeyond.de](www.qbeyond.de.md) | 1 | 1 | 0 | 0 | 0 |
+| [www.research.google](www.research.google.md) | 1 | 1 | 0 | 0 | 0 |
+| [www.rivista.ai](www.rivista.ai.md) | 1 | 1 | 0 | 0 | 0 |
+| [www.stat.gov.rs](www.stat.gov.rs.md) | 1 | 0 | 1 | 0 | 1 |
+| [www.tcs.com](www.tcs.com.md) | 2 | 0 | 2 | 0 | 2 |
+| [www.theweek.in](www.theweek.in.md) | 1 | 0 | 1 | 0 | 1 |
+| [www.trendmicro.com](www.trendmicro.com.md) | 1 | 1 | 0 | 0 | 0 |
+| [www.tum.de](www.tum.de.md) | 1 | 1 | 0 | 0 | 0 |
+| [www.uns.org.rs](www.uns.org.rs.md) | 1 | 1 | 0 | 0 | 0 |
+| **Всего** | 2250 | 109 | 14 | 0 | 49 |
+
+## Границы учёта
+
+В таблицах учтены использованные публикации, ссылки из карточек источников, справочные страницы редакционных карточек моделей, вложения и входные файлы каталогов. Ссылки из очереди поиска попадают сюда после использования. Для массовой библиографии и реестра моделей ссылки на каждую запись остаются в существующих указателях [arXiv](arxiv.org.md), [кода](github.com.md) и [Hugging Face](huggingface.co.md). Они не входят в итог адресов выше.

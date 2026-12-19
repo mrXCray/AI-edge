@@ -193,5 +193,20 @@
     "nsfw": 418,
     "markdown_cards": 318534
   },
-  "last_review": "2026-12-20"
+  "last_review": "2026-12-20",
+  "source_registry": {
+    "as_of": "2026-12-20",
+    "index": "_sources/DOMAINS.md",
+    "domains": 52,
+    "addresses": 2250,
+    "included_ghlists_csv": 2069,
+    "with_local_copy": 109,
+    "failed": 14,
+    "confirmed_paid": 0,
+    "payment_unknown": 49,
+    "new_distinct_snapshots": 85,
+    "originals_commit": "3417990672e3f521c360907c29b55e9238fd0ec2",
+    "translation_jobs": "_agent/translations/jobs.json",
+    "ready": 28
+  }
 }

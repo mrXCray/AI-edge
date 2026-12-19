@@ -26,3 +26,9 @@ Google Threat Intelligence Group · en · 2026-10-30
 ## Разборы
 
 - [Что меняется в реагировании на атаки с автономными агентами](../articles/2026/agent-attacks.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[cloud.google.com](cloud.google.com.md) · [Снимок · sec2](../_documents/originals/sec2/sec2.original.md)
+<!-- /source-ledger -->

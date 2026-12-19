@@ -26,3 +26,9 @@ Google · en · 2026-12-16
 ## Разборы
 
 - [Как Google оценивает результат применения ИИ в защитной разработке](../articles/2026/titanium.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[blog.google](blog.google.md) · [Снимок · titan](../_documents/originals/titan/titan.original.md)
+<!-- /source-ledger -->

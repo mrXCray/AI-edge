@@ -29,3 +29,9 @@ IBM · arXiv · en · 2026-11-24
 
 - [Спектральное ограничение для устойчивого обучения сетей на цепных дробях](../articles/2026/spec.md)
 - [IBM открыла код нейросетей на основе цепных дробей](../articles/2026/cofr.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[arxiv.org](arxiv.org.md) · [PDF · specpaper](../_documents/originals/specpaper/specpaper.original.pdf)
+<!-- /source-ledger -->

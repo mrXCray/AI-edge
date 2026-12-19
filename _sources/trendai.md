@@ -21,3 +21,9 @@ Trend Micro · zh-Hant · 2026-11-03
 ## Разборы
 
 - [Как найти неучтённые цепочки действий агентов](../articles/2026/shadow-flow.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.trendmicro.com](www.trendmicro.com.md) · [Снимок · trendai](../_documents/originals/trendai/trendai.original.md)
+<!-- /source-ledger -->

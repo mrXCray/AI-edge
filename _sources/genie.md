@@ -25,3 +25,9 @@ Google DeepMind · en · проверено 2026-12-19
 ## Разборы
 
 - [Как проверить согласованность интерактивной модели мира](../articles/2026/genie.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[deepmind.google](deepmind.google.md) · [Снимок · genie](../_documents/originals/genie/genie.original.md)
+<!-- /source-ledger -->

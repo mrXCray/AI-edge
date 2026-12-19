@@ -26,3 +26,9 @@ OpenAI · en · 2026-10-08
 ## Разборы
 
 - [Проверка происхождения обращений от внешних организаций](../articles/2026/influence.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[openai.com](openai.com.md) · [Снимок · sec5](../_documents/originals/sec5/sec5.original.md)
+<!-- /source-ledger -->

@@ -26,3 +26,9 @@ Mistral AI · en · 2026-12-17
 ## Разборы
 
 - [Mistral 5 Nano и Flash требуют разной инфраструктуры](../articles/2026/mistral.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[mistral.ai](mistral.ai.md) · [Снимок · mistral](../_documents/originals/mistral/mistral.original.md)
+<!-- /source-ledger -->

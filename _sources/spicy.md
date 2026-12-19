@@ -50,3 +50,9 @@ tags:
 - [Что квартальный отчёт Kuaishou говорит о внедрении видеогенерации](../articles/2026/kuaishou.md)
 - [Декабрьская Flash и параллельные вызовы инструментов](../articles/2026/flash1214.md)
 - [Seedance 2.6 в журнале SpicyAPI](../articles/2026/seedance.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[spicyapi.ai](spicyapi.ai.md) · [Снимок · spicy](../_documents/originals/spicy/spicy.original.md)
+<!-- /source-ledger -->

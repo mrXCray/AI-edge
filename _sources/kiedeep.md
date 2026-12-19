@@ -25,3 +25,9 @@ Kie.ai · en · проверено 2026-12-19
 ## Разборы
 
 - [Декабрьская Flash и параллельные вызовы инструментов](../articles/2026/flash1214.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[docs.kie.ai](docs.kie.ai.md) · [Markdown · kiedeep](../_documents/originals/kiedeep/kiedeep.original.md)
+<!-- /source-ledger -->

@@ -77,7 +77,8 @@ def parse_document(b,mime,fmt,url):
     pre='[Original]('+url+')\n\n'
     return (pre+safe.rstrip()+'\n').encode(),'md',meta
 def capture(j):
-    k=j['id'];assert re.fullmatch('[a-z0-9][a-z0-9-]*',k)
+    k=j['id']
+    if not re.fullmatch('[a-z0-9][a-z0-9-]*',k):raise ValueError('bad_id')
     out={'id':k,'source_url':j['source_url'],'status':'unavailable','attempts':[]}
     for url,fmt in route(j):
         try:
@@ -85,6 +86,7 @@ def capture(j):
             data,ext,meta=parse_document(b,mime,fmt,actual)
             sha=hashlib.sha256(data).hexdigest()
             p=root/k/(k+'.original.'+ext)
+            if (root.is_symlink() or p.parent.is_symlink() or p.is_symlink() or not p.resolve().is_relative_to(Path.cwd())):raise ValueError('bad_path')
             if p.exists() and p.read_bytes()!=data:p=p.with_name(k+'.'+sha[:12]+'.original.'+ext)
             p.parent.mkdir(parents=True,exist_ok=True)
             if not p.exists():
@@ -100,6 +102,7 @@ def capture(j):
             reason=str(e) if re.fullmatch('[a-z_]+',str(e)) else 'parse_error'
         except Exception as e:reason=type(e).__name__
         out['attempts'].append({'url':url,'result':reason})
+    out['checked']=str(datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date())
     return out
 def process(group):
     results=[]
@@ -114,7 +117,6 @@ if __name__=='__main__':
     if more.exists():jobs.extend(json.loads(more.read_text()))
     groups=defaultdict(list)
     for j in jobs:
-        if not (j['id'].startswith('doc-') or j['id'] in ['srs','embed']):continue
         if records.get(j['id'],{}).get('path') or j.get('original_path') or j['status'] in ['translated','local','ready']:continue
         if j['id'] in ('cv','hf','hours','nlp'):continue
         for url,fmt in route(j):hosts.add(parse.urlsplit(url).hostname)

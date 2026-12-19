@@ -25,3 +25,9 @@ tags:
 ## Разборы
 
 - [Сербские языковые модели для поиска в архиве](../articles/2026/tesla.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[huggingface.co](huggingface.co.md) · [Снимок · srhf](../_documents/originals/srhf/srhf.original.md)
+<!-- /source-ledger -->

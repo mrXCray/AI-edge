@@ -26,3 +26,9 @@ IBM Research · NeurIPS · en · 2026-12-06
 ## Разборы
 
 - [IBM открыла код нейросетей на основе цепных дробей](../articles/2026/cofr.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[research.ibm.com](research.ibm.com.md) · [Снимок · ibmp](../_documents/originals/ibmp/ibmp.original.md)
+<!-- /source-ledger -->

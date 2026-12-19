@@ -21,3 +21,9 @@ MIT News · en · 2026-12-09
 ## Разборы
 
 - [Можно ли обучить одну архитектуру, а развернуть другую](../articles/2026/theseus.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[news.mit.edu](news.mit.edu.md) · [Снимок · mit-not](../_documents/originals/mit-not/mit-not.original.md)
+<!-- /source-ledger -->

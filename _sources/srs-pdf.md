@@ -20,3 +20,9 @@ tags:
 ## Разборы
 
 - [Где в Сербии предприятия уже используют ИИ](../articles/2026/serbia-ict.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[publikacije.stat.gov.rs](publikacije.stat.gov.rs.md) · [PDF · srs-pdf](../_documents/originals/srs-pdf/srs-pdf.original.pdf)
+<!-- /source-ledger -->

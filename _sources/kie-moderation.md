@@ -20,3 +20,9 @@ tags:
 Справочник API, проверен 20 декабря 2026 года. Дата анонса взята из [журнала платформы](kie-log.md). Документация может меняться независимо от даты запуска.
 
 [Что именно проверяет API модерации Kie.ai](../articles/2026/kie-moderation.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[docs.kie.ai](docs.kie.ai.md) · [Markdown · kie-moderation](../_documents/originals/kie-moderation/kie-moderation.original.md)
+<!-- /source-ledger -->

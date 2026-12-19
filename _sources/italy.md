@@ -26,3 +26,9 @@ Istat · отчёт · it · 2026-12-15
 ## Разборы
 
 - [В Италии ИИ применяют 29,5% предприятий с десятью и более занятыми](../articles/2026/istat.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.istat.it](www.istat.it.md) · [PDF · italy](../_documents/originals/italy/italy.original.pdf)
+<!-- /source-ledger -->

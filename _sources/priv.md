@@ -26,3 +26,9 @@ Google Research · en · 2026-10-02
 ## Разборы
 
 - [Федеративное обучение с проверяемой обработкой на сервере](../articles/2026/federated.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.research.google](www.research.google.md) · [Снимок · priv](../_documents/originals/priv/priv.original.md)
+<!-- /source-ledger -->

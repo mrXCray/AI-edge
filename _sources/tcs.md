@@ -21,3 +21,9 @@ Tata Consultancy Services · en · 2026-12-16
 ## Разборы
 
 - [Что означает рост маржи у 86% опрошенных производителей с ИИ](../articles/2026/tcs-manufacturing.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.tcs.com](www.tcs.com.md)
+<!-- /source-ledger -->

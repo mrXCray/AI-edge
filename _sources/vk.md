@@ -21,3 +21,9 @@ VK Tech · ru · 2026-11-12
 ## Разборы
 
 - [VK AI Space 26.3 и контроль действий агента](../articles/2026/vk.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[vk.company.ru](vk.company.ru.md) · [Снимок · vk](../_documents/originals/vk/vk.original.md)
+<!-- /source-ledger -->

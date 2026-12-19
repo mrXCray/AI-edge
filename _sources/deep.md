@@ -26,3 +26,9 @@ DeepSeek · en · 2026-12-14
 ## Разборы
 
 - [Декабрьская Flash и параллельные вызовы инструментов](../articles/2026/flash1214.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[api-docs.deepseek.com](api-docs.deepseek.com.md) · [Снимок · deep](../_documents/originals/deep/deep.original.md)
+<!-- /source-ledger -->

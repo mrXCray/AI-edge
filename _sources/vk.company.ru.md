@@ -1,0 +1,20 @@
+---
+kind: index
+title: vk.company.ru
+added: '2026-12-20'
+sources: []
+tags:
+- source
+- catalog
+generated_by: domains.py
+---
+
+# vk.company.ru
+
+[Все домены](DOMAINS.md) · [Карточки источников](README.md)
+
+В названии открывается исходный адрес. В колонке «В Git» открывается сохранённый файл. Дата относится к проверке доступа или получению копии.
+
+| Материал | В Git | Платный доступ | Примечание | Связь | Дата |
+| --- | --- | --- | --- | --- | --- |
+| [VK Tech выпустил новую версию платформы корпоративного ИИ VK AI Space](https://vk.company.ru/ru/press/releases/12490/) | [Снимок страницы](../_documents/originals/vk/vk.original.md) | Нет | Полнота не проверена | [vk](vk.md) | 2026-12-20 |

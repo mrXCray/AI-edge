@@ -26,3 +26,9 @@ date: '2026-11-26'
 ## Разборы
 
 - [Зачем Lenovo отправляет инженеров к владельцам процесса](../articles/2026/lenovo.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[kw.beijing.gov.cn](kw.beijing.gov.cn.md) · [Снимок · cn](../_documents/originals/cn/cn.original.md)
+<!-- /source-ledger -->

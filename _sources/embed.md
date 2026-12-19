@@ -26,3 +26,9 @@ Google · Hugging Face · en · 2026-12-17
 ## Разборы
 
 - [EmbeddingGemma для поиска по медицинским текстам и изображениям](../articles/2026/embed.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[huggingface.co](huggingface.co.md) · [Снимок · embed](../_documents/originals/embed/embed.original.md)
+<!-- /source-ledger -->

@@ -30,3 +30,9 @@ UNS Press centar · sr-Latn · 2026-11-26
 - [Сербские языковые модели для поиска в архиве](../articles/2026/tesla.md)
 
 [Сайт команды](https://tesla.rgf.bg.ac.rs/) · [Портал ресурсов](https://portal.tesla.rgf.bg.ac.rs/)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[portal.tesla.rgf.bg.ac.rs](portal.tesla.rgf.bg.ac.rs.md) · [presscentar.uns.org.rs](presscentar.uns.org.rs.md) · [tesla.rgf.bg.ac.rs](tesla.rgf.bg.ac.rs.md) · [Снимок · portal.tesla.rgf.bg.ac.rs](../_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.original.md) · [Снимок · Новые модели и инструменты TESLA для сербского языка](../_documents/originals/tsl/tsl.original.md)
+<!-- /source-ledger -->

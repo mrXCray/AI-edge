@@ -40,3 +40,9 @@ tags:
 - [2026-W49](../catalog/models/2026-W49.md)
 - [2026-W50](../catalog/models/2026-W50.md)
 - [2026-W51](../catalog/models/2026-W51.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[github.com](github.com.md)
+<!-- /source-ledger -->

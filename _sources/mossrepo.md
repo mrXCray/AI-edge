@@ -39,3 +39,9 @@ OpenMOSS · GitHub · en · проверено 2026-12-19
 [LongLongTextBench](https://huggingface.co/datasets/OpenMOSS-Team/LongLongTextBench) · [RealLayoutArena](https://huggingface.co/datasets/OpenMOSS-Team/RealLayoutArena)
 
 [Иллюстрации и контрольные суммы](../_media/README.md) · [Проверочный макет](../_documents/moss-layout-1024.json)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[github.com](github.com.md) · [huggingface.co](huggingface.co.md) · [Markdown · geometric-art.webp](../_media/moss-geometric-art.webp) · [Markdown · layout-bboxes.webp](../_media/moss-layout-bboxes.webp) · [Markdown · layout-control.webp](../_media/moss-layout-control.webp) · [Markdown · text-rendering.webp](../_media/moss-text-rendering.webp) · [Markdown · LongLongTextBench](../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md) · [Markdown · RealLayoutArena](../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md)
+<!-- /source-ledger -->

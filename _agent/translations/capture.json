@@ -36,7 +36,8 @@
         "url": "https://ir.kuaishou.com/zh-hans/node/11901/pdf",
         "result": "http_403"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "aws",
@@ -301,7 +302,8 @@
         "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft",
         "result": "http_404"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "doc-3e4fbe0ee32e",
@@ -331,7 +333,8 @@
         "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash",
         "result": "http_404"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "doc-4188e6525027",
@@ -412,7 +415,8 @@
         "url": "https://tesla.rgf.bg.ac.rs/",
         "result": "short_or_empty"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "doc-7400f56cbc2b",
@@ -483,7 +487,8 @@
         "url": "https://docs.kie.ai/market/bytedance/seedance-2-5",
         "result": "http_404"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "doc-d6cd5e3621d2",
@@ -556,7 +561,8 @@
         "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
         "result": "http_403"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "eu-stat",
@@ -629,7 +635,7 @@
     "retrieved_from": "https://arxiv.org/pdf/2612.25636",
     "retrieved_at": "2026-12-19T23:20:58+00:00",
     "duplicate_of": "apaper",
-    "pdf_review": "manual"
+    "pages": 28
   },
   {
     "id": "hul",
@@ -655,7 +661,8 @@
         "url": "https://www.theweek.in/wire-updates/business/2026/12/10/hul-says-product-innovation-times-down-50-pc-marketing-rois-up-10-pc-by-ai-use.html",
         "result": "short_or_empty"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "ibm",
@@ -765,7 +772,8 @@
         "url": "https://kie.ai/changelog",
         "result": "http_403"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "kie-moderation",
@@ -905,7 +913,8 @@
         "url": "https://www.netokracija.rs/intrascope-ai-startap-228125",
         "result": "partial_response"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "nl-2250321",
@@ -1004,7 +1013,8 @@
         "url": "https://omk.ru/press/news/100748/",
         "result": "URLError"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "priv",
@@ -1161,7 +1171,8 @@
         "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
         "result": "http_403"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "siemens",
@@ -1234,7 +1245,8 @@
         "url": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/",
         "result": "short_or_empty"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "srs-pdf",
@@ -1272,7 +1284,8 @@
         "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
         "result": "http_403"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "tcs-hi",
@@ -1298,7 +1311,8 @@
         "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
         "result": "http_403"
       }
-    ]
+    ],
+    "checked": "2026-12-20"
   },
   {
     "id": "tesla",

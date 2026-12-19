@@ -26,3 +26,9 @@ OpenAI · en · 2026-09-30
 ## Разборы
 
 - [Как заметить скоординированное извлечение ответов модели](../articles/2026/distill.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[openai.com](openai.com.md) · [Снимок · sec4](../_documents/originals/sec4/sec4.original.md)
+<!-- /source-ledger -->
