@@ -26,3 +26,9 @@ date: '2026-12-10'
 ## Разборы
 
 - [Как Hindustan Unilever измеряет эффект ИИ в разработке товаров](../articles/2026/hul.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.prabhasakshi.com](www.prabhasakshi.com.md) · [Снимок · hul](../_documents/originals/hul/hul.original.md)
+<!-- /source-ledger -->

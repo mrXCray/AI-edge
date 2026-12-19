@@ -26,3 +26,9 @@ Qwen · Hugging Face · en · проверено 2026-12-19
 
 - [Qwen4-35B-A3B и память за пределами активных экспертов](../articles/2026/qwen.md)
 - [Обновление MTP без замены основных весов Qwen4](../articles/2026/qwen-mtp.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[huggingface.co](huggingface.co.md) · [Markdown · qwen](../_documents/originals/qwen/qwen.original.md)
+<!-- /source-ledger -->

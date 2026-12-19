@@ -27,3 +27,9 @@ IBM открывает код нейронных сетей на основе ц
 
 - [Спектральное ограничение для устойчивого обучения сетей на цепных дробях](../articles/2026/spec.md)
 - [IBM открыла код нейросетей на основе цепных дробей](../articles/2026/cofr.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[research.ibm.com](research.ibm.com.md) · [Снимок · ibm](../_documents/originals/ibm/ibm.original.md)
+<!-- /source-ledger -->

@@ -30,3 +30,9 @@ Kimi Team · en · 2026-08-06
 - [Kimi K3.1 Pro и стоимость первого токена на длинном контексте](../articles/2026/kimi.md)
 
 [Перевод аннотации](../_documents/kimi-k3-2026-08.ru.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[github.com](github.com.md)
+<!-- /source-ledger -->

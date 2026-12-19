@@ -26,3 +26,9 @@ q.beyond · de · 2026-12-17
 ## Разборы
 
 - [Бюджет отдельного агента в q.beyond AI Operating Suite](../articles/2026/budget.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.qbeyond.de](www.qbeyond.de.md) · [Снимок · qb](../_documents/originals/qb/qb.original.md)
+<!-- /source-ledger -->

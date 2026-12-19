@@ -26,3 +26,9 @@ Jina AI · Elastic · en · 2026-12-15
 ## Разборы
 
 - [Jina оценивает варианты решения до генерации ответа](../articles/2026/jina.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[jina.ai](jina.ai.md) · [Снимок · decision](../_documents/originals/decision/decision.original.md)
+<!-- /source-ledger -->

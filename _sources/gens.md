@@ -26,3 +26,9 @@ Genie 4 и интерактивное моделирование мира в р�
 ## Разборы
 
 - [Как проверить согласованность интерактивной модели мира](../articles/2026/genie.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[blog.google](blog.google.md) · [Снимок · gens](../_documents/originals/gens/gens.original.md)
+<!-- /source-ledger -->

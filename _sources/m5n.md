@@ -25,3 +25,9 @@ Mistral AI · Hugging Face · en · проверено 2026-12-19
 ## Разборы
 
 - [Mistral 5 Nano и Flash требуют разной инфраструктуры](../articles/2026/mistral.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[huggingface.co](huggingface.co.md) · [Markdown · m5n](../_documents/originals/m5n/m5n.original.md)
+<!-- /source-ledger -->

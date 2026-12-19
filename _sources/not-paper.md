@@ -20,3 +20,9 @@ V. Subramaniam et al. · en · точный день отдельно не ус�
 ## Разборы
 
 - [Можно ли обучить одну архитектуру, а развернуть другую](../articles/2026/theseus.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[arxiv.org](arxiv.org.md) · [PDF · not-paper](../_documents/originals/not-paper/not-paper.original.pdf)
+<!-- /source-ledger -->

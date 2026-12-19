@@ -27,3 +27,9 @@ Moonshot AI · GitHub · en · проверено 2026-12-19
 ## Разборы
 
 - [Kimi K3.1 Pro и стоимость первого токена на длинном контексте](../articles/2026/kimi.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[github.com](github.com.md)
+<!-- /source-ledger -->

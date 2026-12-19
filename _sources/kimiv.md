@@ -26,3 +26,9 @@ vLLM · инженерный блог · en · 2026-11-04
 ## Разборы
 
 - [Kimi K3.1 Pro и стоимость первого токена на длинном контексте](../articles/2026/kimi.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[github.com](github.com.md) · [Markdown · kimiv](../_documents/originals/kimiv/kimiv.original.md)
+<!-- /source-ledger -->

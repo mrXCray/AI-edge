@@ -1,0 +1,102 @@
+[
+  {
+    "id": "doc-4188e6525027",
+    "source_url": "https://docs.kie.ai/market/bytedance/seed-audio-1-5-text-to-audio",
+    "status": "pending"
+  },
+  {
+    "id": "doc-d1e609c816e1",
+    "source_url": "https://docs.kie.ai/market/bytedance/seedance-2-5",
+    "status": "pending"
+  },
+  {
+    "id": "doc-30e88c0f72fb",
+    "source_url": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft",
+    "status": "pending"
+  },
+  {
+    "id": "doc-40074ce7e72c",
+    "source_url": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash",
+    "status": "pending"
+  },
+  {
+    "id": "doc-9c6cec7fd5d1",
+    "source_url": "https://docs.kie.ai/market/chat/gpt-6-2-sol",
+    "status": "pending"
+  },
+  {
+    "id": "doc-9f49d88afad7",
+    "source_url": "https://docs.kie.ai/market/elevenlabs/text-to-speech-v4",
+    "status": "pending"
+  },
+  {
+    "id": "doc-64a75e10449d",
+    "source_url": "https://docs.kie.ai/market/flux3/klein-text-to-image",
+    "status": "pending"
+  },
+  {
+    "id": "doc-acbdda8f6511",
+    "source_url": "https://docs.kie.ai/market/gemini/gemini-4-hydrogen",
+    "status": "pending"
+  },
+  {
+    "id": "doc-7400f56cbc2b",
+    "source_url": "https://docs.kie.ai/market/gemini/gemini-4-neon",
+    "status": "pending"
+  },
+  {
+    "id": "doc-51b390ee4353",
+    "source_url": "https://docs.kie.ai/market/google/gemini-omni-flash-1-2-extend",
+    "status": "pending"
+  },
+  {
+    "id": "doc-24ea7a9c90c9",
+    "source_url": "https://docs.kie.ai/market/kling-4-0/image",
+    "status": "pending"
+  },
+  {
+    "id": "doc-0d82885a5315",
+    "source_url": "https://docs.kie.ai/market/kling/v4-reference-to-video",
+    "status": "pending"
+  },
+  {
+    "id": "doc-6cee13f15433",
+    "source_url": "https://docs.kie.ai/market/ltx/2-5-fast-text-to-video",
+    "status": "pending"
+  },
+  {
+    "id": "doc-233243a9b0d7",
+    "source_url": "https://docs.kie.ai/market/nvidia/nemotron-3-5-transcribe",
+    "status": "pending"
+  },
+  {
+    "id": "doc-d6cd5e3621d2",
+    "source_url": "https://docs.kie.ai/market/omnihuman-2-0",
+    "status": "pending"
+  },
+  {
+    "id": "doc-5b7fc9fa27fb",
+    "source_url": "https://docs.kie.ai/market/seedream/5-5-text-to-image",
+    "status": "pending"
+  },
+  {
+    "id": "doc-dcc8133d1ab3",
+    "source_url": "https://huggingface.co/datasets/OpenMOSS-Team/LongLongTextBench",
+    "status": "pending"
+  },
+  {
+    "id": "doc-db1ba8254678",
+    "source_url": "https://huggingface.co/datasets/OpenMOSS-Team/RealLayoutArena",
+    "status": "pending"
+  },
+  {
+    "id": "doc-3e4fbe0ee32e",
+    "source_url": "https://portal.tesla.rgf.bg.ac.rs/",
+    "status": "pending"
+  },
+  {
+    "id": "doc-710dbed34865",
+    "source_url": "https://tesla.rgf.bg.ac.rs/",
+    "status": "pending"
+  }
+]

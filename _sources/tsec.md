@@ -26,3 +26,9 @@ BACS · Швейцария · de · 2026-12-16
 ## Разборы
 
 - [Швейцария подтвердила применение ИИ-агентов в атаках](../articles/2026/bacs.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.bacs.admin.ch](www.bacs.admin.ch.md) · [PDF · tsec](../_documents/originals/tsec/tsec.original.pdf)
+<!-- /source-ledger -->

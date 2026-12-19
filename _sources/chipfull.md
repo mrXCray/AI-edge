@@ -26,3 +26,9 @@ Technische Universität München · de · 2026-12-02
 ## Разборы
 
 - [Чиплеты TUM для локального инференса без облака](../articles/2026/chip.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.tum.de](www.tum.de.md) · [Снимок · chipfull](../_documents/originals/chipfull/chipfull.original.md)
+<!-- /source-ledger -->

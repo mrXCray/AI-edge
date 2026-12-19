@@ -21,3 +21,9 @@ iThome · zh-Hant · 2026-12-09
 ## Разборы
 
 - [Можно ли обучить одну архитектуру, а развернуть другую](../articles/2026/theseus.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.ithome.com.tw](www.ithome.com.tw.md) · [Снимок · not-tw](../_documents/originals/not-tw/not-tw.original.md)
+<!-- /source-ledger -->

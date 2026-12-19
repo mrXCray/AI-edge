@@ -26,3 +26,9 @@ DeepSeek · GitHub · en · 2026-10-20
 ## Разборы
 
 - [Почему при смене версии модели нужно проверять преобразователь сообщений](../articles/2026/recipe.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[github.com](github.com.md) · [Markdown · deepcode](../_documents/originals/deepcode/deepcode.original.md)
+<!-- /source-ledger -->

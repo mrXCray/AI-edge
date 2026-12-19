@@ -37,6 +37,8 @@ for path in book_files():
     seen[name.casefold()] = name
     check(path.suffix.lower() not in {'.zip','.7z','.rar','.tar','.tgz','.gz','.xz','.bz2','.zst'}, 'архив вместо открытых файлов')
     # Исходный файл издателя сохраняется без редактирования.
+    if name.startswith('_documents/originals/') and path.name.endswith('.original.md'):
+        continue  # Third-party text. Its integrity is verified against capture.json below.
     if path.suffix != '.md' or (name.startswith('_llms/') and path.name == 'readme.md'):
         continue
     text = path.read_text(encoding='utf-8')
@@ -95,6 +97,39 @@ if (ROOT/name).exists():
     for f in json.loads((ROOT/name).read_text(encoding='utf-8')):
         p = ROOT/f['path']
         check(p.is_file() and sha256(p.read_bytes()).hexdigest()==f['sha256'], f['path'])
+name = '_agent/translations/capture.json'
+snapshots = {}
+for rec in json.loads((ROOT/name).read_text(encoding='utf-8')):
+    if not rec.get('path'):
+        continue
+    p=ROOT/rec['path']
+    check(p.is_file() and p.stat().st_size==rec['bytes'] and sha256(p.read_bytes()).hexdigest()==rec['sha256'], rec['path'])
+    snapshots[rec['path']]=rec['sha256']
+actual={q.relative_to(ROOT).as_posix() for q in (ROOT/'_documents/originals').rglob('*.original.*') if q.is_file()}
+check(actual==set(snapshots),'проверьте состав снимков')
+name = '_agent/translations/jobs.json'
+jobs=json.loads((ROOT/name).read_text(encoding='utf-8'))['jobs']
+check(len(jobs)==len({j['id'] for j in jobs}), 'повтор ID')
+for job in jobs:
+    key=job['id']
+    check((ROOT/job['source_card']).is_file(),key+' — нет карточки')
+    if job['status']=='ready':
+        doc=ROOT/(job.get('original_path') or '')
+        check(doc.is_file() and sha256(doc.read_bytes()).hexdigest()==job.get('sha256'),key+' — проверьте оригинал')
+        check(job.get('delivery')=='_translations/inbox/'+key+'.ru.md' and job.get('destination'),key+' — проверьте назначение')
+    else:
+        check(not job.get('delivery'),key+' — преждевременная передача')
+name='_sources/DOMAINS.md'
+tables={}
+for card in (ROOT/'_sources').glob('*.md'):
+    data=yaml.safe_load(card.read_text(encoding='utf-8').split('---\n',2)[1])
+    if data.get('kind')!='source':continue
+    for url in data['sources']:
+        domain=urlsplit(url).hostname
+        if domain not in tables:
+            tables[domain]=(ROOT/'_sources'/(domain+'.md')).read_text(encoding='utf-8')
+        escaped=url.replace('(','%28').replace(')','%29').replace('|','%7C').replace(' ','%20')
+        check(']('+escaped+')' in tables[domain],card.name+' — отсутствует в таблице '+domain)
 print(dict(counts), 'errors',len(errors))
 for error in errors[:30]:
     print(error,file=sys.stderr)

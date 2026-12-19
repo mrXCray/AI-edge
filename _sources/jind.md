@@ -25,3 +25,9 @@ Jina AI · Hugging Face · en · проверено 2026-12-19
 ## Разборы
 
 - [Jina оценивает варианты решения до генерации ответа](../articles/2026/jina.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[huggingface.co](huggingface.co.md) · [Markdown · jind](../_documents/originals/jind/jind.original.md)
+<!-- /source-ledger -->

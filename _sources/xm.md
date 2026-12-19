@@ -25,3 +25,9 @@ te-sla · Hugging Face · sr-Cyrl · проверено 2026-12-19
 ## Разборы
 
 - [Сербские языковые модели для поиска в архиве](../articles/2026/tesla.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[huggingface.co](huggingface.co.md) · [Markdown · xm](../_documents/originals/xm/xm.original.md)
+<!-- /source-ledger -->

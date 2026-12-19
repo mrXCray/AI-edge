@@ -25,3 +25,9 @@ ServiceNow AI · Hugging Face · en · проверено 2026-12-19
 ## Разборы
 
 - [Как ServiceNow распределила бюджет дообучения корпоративного агента](../articles/2026/apriel.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[huggingface.co](huggingface.co.md) · [Снимок · apriel](../_documents/originals/apriel/apriel.original.md)
+<!-- /source-ledger -->

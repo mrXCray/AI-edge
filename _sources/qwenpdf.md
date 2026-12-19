@@ -30,3 +30,9 @@ Qwen Team · en · 2026-08-26
 - [Qwen4-35B-A3B и память за пределами активных экспертов](../articles/2026/qwen.md)
 
 [Перевод аннотации](../_documents/qwen38-next-2026-08.ru.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[github.com](github.com.md)
+<!-- /source-ledger -->

@@ -26,3 +26,9 @@ date: '2026-11-26'
 ## Разборы
 
 - [Сербские языковые модели для поиска в архиве](../articles/2026/tesla.md)
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.uns.org.rs](www.uns.org.rs.md) · [Снимок · tesla](../_documents/originals/tesla/tesla.original.md)
+<!-- /source-ledger -->
