@@ -8,7 +8,9 @@
     "bytes": 752080,
     "path": "_documents/originals/apaper/apaper.original.pdf",
     "retrieved_from": "https://arxiv.org/pdf/2612.25636",
-    "retrieved_at": "2026-12-19T23:20:57+00:00"
+    "retrieved_at": "2026-12-19T23:20:57+00:00",
+    "pages": 28,
+    "first_page_heading": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents ServiceNow CoreAI Contributors are listed "
   },
   {
     "id": "apriel",
@@ -245,15 +247,305 @@
     "retrieved_at": "2026-12-19T23:21:04+00:00"
   },
   {
+    "id": "doc-0d82885a5315",
+    "source_url": "https://docs.kie.ai/market/kling/v4-reference-to-video",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 34101,
+    "response_sha256": "22d727ac24e6f73795811b1c9fd480c2bdc8a3366bf4c6fb9d544ae2296dcd02",
+    "sha256": "f6276edf5db514d15d21747181eba3778699bc120de1e82d799473b4e1f43be5",
+    "bytes": 34278,
+    "path": "_documents/originals/doc-0d82885a5315/doc-0d82885a5315.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/kling/v4-reference-to-video.md",
+    "retrieved_at": "2026-12-19T23:26:54+00:00"
+  },
+  {
+    "id": "doc-233243a9b0d7",
+    "source_url": "https://docs.kie.ai/market/nvidia/nemotron-3-5-transcribe",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 18735,
+    "response_sha256": "1058948d646a10cb1d2089f8e21e85e188a4cf77fb7a4706d9b1e11fef8b4a39",
+    "sha256": "349facbf535385417297521fa502cd23a0410caebe6e504de9c9d99c50b63793",
+    "bytes": 18867,
+    "path": "_documents/originals/doc-233243a9b0d7/doc-233243a9b0d7.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/nvidia/nemotron-3-5-transcribe.md",
+    "retrieved_at": "2026-12-19T23:26:57+00:00"
+  },
+  {
+    "id": "doc-24ea7a9c90c9",
+    "source_url": "https://docs.kie.ai/market/kling-4-0/image",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 14900,
+    "response_sha256": "541873cfdd552994d5226d78f49cdf727e99a8dc605f84c8e4e08c8a71327033",
+    "sha256": "c03c5862f60976de60e816eae031e1800afab46202b1a49e3f27472cf145bb75",
+    "bytes": 15037,
+    "path": "_documents/originals/doc-24ea7a9c90c9/doc-24ea7a9c90c9.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/kling-4-0/image.md",
+    "retrieved_at": "2026-12-19T23:26:53+00:00"
+  },
+  {
+    "id": "doc-30e88c0f72fb",
+    "source_url": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft",
+    "status": "unavailable",
+    "attempts": [
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft.md",
+        "result": "http_404"
+      },
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft",
+        "result": "http_404"
+      }
+    ]
+  },
+  {
+    "id": "doc-3e4fbe0ee32e",
+    "source_url": "https://portal.tesla.rgf.bg.ac.rs/",
+    "status": "review",
+    "attempts": [],
+    "page_title": "TESLA — Alati za srpski jezik",
+    "format": "web_text",
+    "characters": 855,
+    "response_sha256": "1753b919b95517cd86c6a0f9a9f77e14ec953f302c3b5d4d2870b786c9f7f9c9",
+    "sha256": "bcbb03e3a6bf7588202840efe4edd615cd2ff723754a2ab3e0d3a86b2b4c1840",
+    "bytes": 926,
+    "path": "_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.original.md",
+    "retrieved_from": "https://portal.tesla.rgf.bg.ac.rs/",
+    "retrieved_at": "2026-12-19T23:26:40+00:00"
+  },
+  {
+    "id": "doc-40074ce7e72c",
+    "source_url": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash",
+    "status": "unavailable",
+    "attempts": [
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash.md",
+        "result": "http_404"
+      },
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash",
+        "result": "http_404"
+      }
+    ]
+  },
+  {
+    "id": "doc-4188e6525027",
+    "source_url": "https://docs.kie.ai/market/bytedance/seed-audio-1-5-text-to-audio",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 22257,
+    "response_sha256": "869cd869f45f49bd02b6a04c743df25c28034b311f3fe90e9dcc8b3e16ce44d2",
+    "sha256": "2a445f7c7f057c36f92c4c6ef37ac01cb8218c67c68d23490f3f439aed4d83d4",
+    "bytes": 22393,
+    "path": "_documents/originals/doc-4188e6525027/doc-4188e6525027.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/bytedance/seed-audio-1-5-text-to-audio.md",
+    "retrieved_at": "2026-12-19T23:26:39+00:00"
+  },
+  {
+    "id": "doc-51b390ee4353",
+    "source_url": "https://docs.kie.ai/market/google/gemini-omni-flash-1-2-extend",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 19292,
+    "response_sha256": "1eb6ecfff00eed31b8adb4210b5bfa86ad2973a9bc1f57fb24706d6beb4e20c5",
+    "sha256": "2eb6cf1d33c932108ee26b19da7cdcb149d0d27e29712a9a2e94dde870b17a63",
+    "bytes": 19695,
+    "path": "_documents/originals/doc-51b390ee4353/doc-51b390ee4353.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/google/gemini-omni-flash-1-2-extend.md",
+    "retrieved_at": "2026-12-19T23:26:52+00:00"
+  },
+  {
+    "id": "doc-5b7fc9fa27fb",
+    "source_url": "https://docs.kie.ai/market/seedream/5-5-text-to-image",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 24794,
+    "response_sha256": "b82107b9b9e990f72a3af7546bafea8cc877e0d67e14bc57793e2c9b6ad59488",
+    "sha256": "260ce5cf5f15b9992f58cf0d09121e350fad0e5da63fd850285e1904e521e85c",
+    "bytes": 24929,
+    "path": "_documents/originals/doc-5b7fc9fa27fb/doc-5b7fc9fa27fb.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/seedream/5-5-text-to-image.md",
+    "retrieved_at": "2026-12-19T23:26:59+00:00"
+  },
+  {
+    "id": "doc-64a75e10449d",
+    "source_url": "https://docs.kie.ai/market/flux3/klein-text-to-image",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 21795,
+    "response_sha256": "7b8ac668382184c34541d1b124faa675ade685b305dcc307eb36f9c2334ee528",
+    "sha256": "9499cbe737c795ada8884865421ce2ef242595409cd93d2eff722d1e15362294",
+    "bytes": 21922,
+    "path": "_documents/originals/doc-64a75e10449d/doc-64a75e10449d.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/flux3/klein-text-to-image.md",
+    "retrieved_at": "2026-12-19T23:26:49+00:00"
+  },
+  {
+    "id": "doc-6cee13f15433",
+    "source_url": "https://docs.kie.ai/market/ltx/2-5-fast-text-to-video",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 24973,
+    "response_sha256": "246cc3de5946685f445158612147d8c820c2b0beb7d24e19a8d291b410aea9f1",
+    "sha256": "409a6a7094b8f3376cb3849309348321bd923c8318e8701ded4c65f7a68eaebd",
+    "bytes": 25117,
+    "path": "_documents/originals/doc-6cee13f15433/doc-6cee13f15433.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/ltx/2-5-fast-text-to-video.md",
+    "retrieved_at": "2026-12-19T23:26:55+00:00"
+  },
+  {
+    "id": "doc-710dbed34865",
+    "source_url": "https://tesla.rgf.bg.ac.rs/",
+    "status": "unavailable",
+    "attempts": [
+      {
+        "url": "https://tesla.rgf.bg.ac.rs/",
+        "result": "short_or_empty"
+      }
+    ]
+  },
+  {
+    "id": "doc-7400f56cbc2b",
+    "source_url": "https://docs.kie.ai/market/gemini/gemini-4-neon",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 19167,
+    "response_sha256": "999cd152e8a95d7c1814c2a146728aed9b06da6758351dbade3ad01e6c6b8fe1",
+    "sha256": "29876e9efe75fc95113e5f2038c4a9e2d76be16afff910bde3807d3059922509",
+    "bytes": 19289,
+    "path": "_documents/originals/doc-7400f56cbc2b/doc-7400f56cbc2b.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/gemini/gemini-4-neon.md",
+    "retrieved_at": "2026-12-19T23:26:51+00:00"
+  },
+  {
+    "id": "doc-9c6cec7fd5d1",
+    "source_url": "https://docs.kie.ai/market/chat/gpt-6-2-sol",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 18912,
+    "response_sha256": "91e71e59bf205ea0d0616dbfbc913c9447865ffd9025579a4cebf6e521d31217",
+    "sha256": "b814fbe57bf8089cf60041ce77c77d607c181c5b49022c74a6eaaf85aa45fdbf",
+    "bytes": 19041,
+    "path": "_documents/originals/doc-9c6cec7fd5d1/doc-9c6cec7fd5d1.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/chat/gpt-6-2-sol.md",
+    "retrieved_at": "2026-12-19T23:26:47+00:00"
+  },
+  {
+    "id": "doc-9f49d88afad7",
+    "source_url": "https://docs.kie.ai/market/elevenlabs/text-to-speech-v4",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 30371,
+    "response_sha256": "6e88edaa8a1359d91ece7769aba055a8a0dcc6be02fca3ab6c929cbec53e8051",
+    "sha256": "6a68c2fb9adaceecad373e9f0be8ae422223ae3ccba1f9f9674df0802e2facb3",
+    "bytes": 30497,
+    "path": "_documents/originals/doc-9f49d88afad7/doc-9f49d88afad7.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/elevenlabs/text-to-speech-v4.md",
+    "retrieved_at": "2026-12-19T23:26:48+00:00"
+  },
+  {
+    "id": "doc-acbdda8f6511",
+    "source_url": "https://docs.kie.ai/market/gemini/gemini-4-hydrogen",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 18710,
+    "response_sha256": "c478b5539455539a632c5b58e93f4f18ad4f853aebe17490726dddfff8a816ff",
+    "sha256": "336151a5e735a903d2ddf7c16148c8242e737a6284211f3a0f3a7f4588159660",
+    "bytes": 18836,
+    "path": "_documents/originals/doc-acbdda8f6511/doc-acbdda8f6511.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/gemini/gemini-4-hydrogen.md",
+    "retrieved_at": "2026-12-19T23:26:50+00:00"
+  },
+  {
+    "id": "doc-d1e609c816e1",
+    "source_url": "https://docs.kie.ai/market/bytedance/seedance-2-5",
+    "status": "unavailable",
+    "attempts": [
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5.md",
+        "result": "http_404"
+      },
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5",
+        "result": "http_404"
+      }
+    ]
+  },
+  {
+    "id": "doc-d6cd5e3621d2",
+    "source_url": "https://docs.kie.ai/market/omnihuman-2-0",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 20283,
+    "response_sha256": "4875a6e7600e8930cb42766ecce54f90df50c2835bd94a08270175a799a1ca8c",
+    "sha256": "5c999697191243857f070cae6adf289d1f53183c68b8fb168b2f5f8cfa5f3635",
+    "bytes": 20400,
+    "path": "_documents/originals/doc-d6cd5e3621d2/doc-d6cd5e3621d2.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/omnihuman-2-0.md",
+    "retrieved_at": "2026-12-19T23:26:58+00:00"
+  },
+  {
+    "id": "doc-db1ba8254678",
+    "source_url": "https://huggingface.co/datasets/OpenMOSS-Team/RealLayoutArena",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 2589,
+    "response_sha256": "1502509028e804428e935f9259ae5cab3be08b287b5f783517394a1f0bf4da88",
+    "sha256": "4c76196b2d7a2c1a8dbf522b646b33517f313dbb5866770217086311a6372d71",
+    "bytes": 2691,
+    "path": "_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md",
+    "retrieved_from": "https://huggingface.co/datasets/OpenMOSS-Team/RealLayoutArena/raw/main/README.md",
+    "retrieved_at": "2026-12-19T23:26:41+00:00"
+  },
+  {
+    "id": "doc-dcc8133d1ab3",
+    "source_url": "https://huggingface.co/datasets/OpenMOSS-Team/LongLongTextBench",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 4975,
+    "response_sha256": "619c79dd4947faca6a25437127f096c69bcb4f028c5cd003aa58bc55c8570790",
+    "sha256": "009f52efd5483f3294d6ca8fa13384d9c05998ded92684ec0951f16259915238",
+    "bytes": 5095,
+    "path": "_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md",
+    "retrieved_from": "https://huggingface.co/datasets/OpenMOSS-Team/LongLongTextBench/raw/main/README.md",
+    "retrieved_at": "2026-12-19T23:26:40+00:00"
+  },
+  {
     "id": "embed",
     "source_url": "https://huggingface.co/google/embeddinggemma-biomed",
-    "status": "unavailable",
+    "status": "review",
     "attempts": [
       {
         "url": "https://huggingface.co/google/embeddinggemma-biomed/raw/main/README.md",
         "result": "http_401"
       }
-    ]
+    ],
+    "page_title": "google/embeddinggemma-biomed · Hugging Face",
+    "format": "web_text",
+    "characters": 40123,
+    "response_sha256": "371dd7c0a255ef3f5d6159cff2a996b073a4da3273ad8010a51576305901b7a5",
+    "sha256": "b0dcfb576004cbd233642a796b3641477458008ddfedb5a8ba1b89c18b7ed398",
+    "bytes": 40230,
+    "path": "_documents/originals/embed/embed.original.md",
+    "retrieved_from": "https://huggingface.co/google/embeddinggemma-biomed",
+    "retrieved_at": "2026-12-19T23:26:39+00:00"
   },
   {
     "id": "eu-dis",
@@ -333,9 +625,11 @@
     "attempts": [],
     "sha256": "2947e911b3e689152e383ec038bad6062911fc823d121f8d886f2c5297e8fab3",
     "bytes": 752080,
-    "path": "_documents/originals/hfass/hfass.original.pdf",
+    "path": "_documents/originals/apaper/apaper.original.pdf",
     "retrieved_from": "https://arxiv.org/pdf/2612.25636",
-    "retrieved_at": "2026-12-19T23:20:58+00:00"
+    "retrieved_at": "2026-12-19T23:20:58+00:00",
+    "duplicate_of": "apaper",
+    "pdf_review": "manual"
   },
   {
     "id": "hul",
@@ -402,7 +696,9 @@
     "bytes": 834857,
     "path": "_documents/originals/italy/italy.original.pdf",
     "retrieved_from": "https://www.istat.it/wp-content/uploads/2026/12/Statreport_ICT2026.pdf",
-    "retrieved_at": "2026-12-19T23:21:10+00:00"
+    "retrieved_at": "2026-12-19T23:21:10+00:00",
+    "pages": 15,
+    "first_page_heading": "UFFICIO STAMPA tel. +39 06 4673.2243/44 ufficiostampa@istat.it CONTACT CENTRE contact.istat.it IMPRESE E ICT |"
   },
   {
     "id": "jind",
@@ -427,7 +723,9 @@
     "bytes": 415790,
     "path": "_documents/originals/jpaper/jpaper.original.pdf",
     "retrieved_from": "https://arxiv.org/pdf/2612.23866",
-    "retrieved_at": "2026-12-19T23:21:02+00:00"
+    "retrieved_at": "2026-12-19T23:21:02+00:00",
+    "pages": 10,
+    "first_page_heading": "jina-decision-v1: Efficient Decisions from a Token the Language Model Never Generates Antonis Krasakis Emilia "
   },
   {
     "id": "k31",
@@ -594,7 +892,9 @@
     "bytes": 32234760,
     "path": "_documents/originals/mossreport/mossreport.original.pdf",
     "retrieved_from": "https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/paper/MOSS_Image_Technical_Report.pdf",
-    "retrieved_at": "2026-12-19T23:21:05+00:00"
+    "retrieved_at": "2026-12-19T23:21:05+00:00",
+    "pages": 35,
+    "first_page_heading": "MOSS-Image Technical Report MOSI.AI1,2,3,4,∗ 1MOSI Intelligence 2SII 3Fudan University 4Shanghai Jiao Tong Uni"
   },
   {
     "id": "neto",
@@ -661,7 +961,9 @@
     "bytes": 2908975,
     "path": "_documents/originals/not-paper/not-paper.original.pdf",
     "retrieved_from": "https://arxiv.org/pdf/2512.04198",
-    "retrieved_at": "2026-12-19T23:21:05+00:00"
+    "retrieved_at": "2026-12-19T23:21:05+00:00",
+    "pages": 23,
+    "first_page_heading": "Network of Theseus (Like the ship) Vighnesh Subramaniam1∗, Colin Conwell2, Boris Katz1, Andrei Barbu1, Brian C"
   },
   {
     "id": "not-tw",
@@ -771,7 +1073,9 @@
     "bytes": 541578,
     "path": "_documents/originals/rogue/rogue.original.pdf",
     "retrieved_from": "https://arxiv.org/pdf/2611.26553",
-    "retrieved_at": "2026-12-19T23:21:08+00:00"
+    "retrieved_at": "2026-12-19T23:21:08+00:00",
+    "pages": 21,
+    "first_page_heading": "Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI) Mengxiao Wang, Mahbub Alam, Kalyan "
   },
   {
     "id": "rogue-it",
@@ -883,7 +1187,9 @@
     "bytes": 1556500,
     "path": "_documents/originals/specpaper/specpaper.original.pdf",
     "retrieved_from": "https://arxiv.org/pdf/2611.32041",
-    "retrieved_at": "2026-12-19T23:21:12+00:00"
+    "retrieved_at": "2026-12-19T23:21:12+00:00",
+    "pages": 19,
+    "first_page_heading": "SPEC-COFRGENET: REPARAMETRIZING CONTINUED FRACTION NETWORKS FOR STABLE AND ACCURATE TRAINING Soumyadeep Pal Mi"
   },
   {
     "id": "spicy",
@@ -923,6 +1229,10 @@
       {
         "url": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/",
         "result": "short_or_empty"
+      },
+      {
+        "url": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/",
+        "result": "short_or_empty"
       }
     ]
   },
@@ -935,7 +1245,9 @@
     "bytes": 8073234,
     "path": "_documents/originals/srs-pdf/srs-pdf.original.pdf",
     "retrieved_from": "https://publikacije.stat.gov.rs/G2026/Pdf/G202616021.pdf",
-    "retrieved_at": "2026-12-19T23:21:19+00:00"
+    "retrieved_at": "2026-12-19T23:21:19+00:00",
+    "pages": 129,
+    "first_page_heading": "stat.gov.rs ISSN 1820-9084 Београд, 2026. Домаћинства/појединци Предузећа УПОТРЕБА ИНФОРМАЦИОНО-КОМУНИКАЦИОНИХ"
   },
   {
     "id": "t81",
@@ -1042,7 +1354,9 @@
     "bytes": 385712,
     "path": "_documents/originals/tsec/tsec.original.pdf",
     "retrieved_from": "https://www.bacs.admin.ch/dam/de/sd-web/ZISQRQyrpXjS/20261216_Bericht_Cyberbedrohung-KI-DE.pdf",
-    "retrieved_at": "2026-12-19T23:21:01+00:00"
+    "retrieved_at": "2026-12-19T23:21:01+00:00",
+    "pages": 10,
+    "first_page_heading": "Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport VBS Bundesamt für Cybersicherheit B"
   },
   {
     "id": "tsl",
