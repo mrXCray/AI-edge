@@ -7,6 +7,7 @@ from hashlib import sha256
 import json
 import re
 import sys
+import os
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -22,12 +23,19 @@ def valid_date(s):
     except ValueError:
         return False
 
-for path in sorted(ROOT.rglob('*')):
+def book_files():
+    for folder, dirs, names in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in ('.git','.obsidian','.trash','__pycache__')]
+        for item in names:
+            yield Path(folder)/item
+
+for path in book_files():
     if not path.is_file() or '.git' in path.parts:
         continue
     name = path.relative_to(ROOT).as_posix()
     check(name.casefold() not in seen, 'конфликт регистра с ' + seen.get(name.casefold(), ''))
     seen[name.casefold()] = name
+    check(path.suffix.lower() not in {'.zip','.7z','.rar','.tar','.tgz','.gz','.xz','.bz2','.zst'}, 'архив вместо открытых файлов')
     # Исходный файл издателя сохраняется без редактирования.
     if path.suffix != '.md' or (name.startswith('_llms/') and path.name == 'readme.md'):
         continue
@@ -71,6 +79,17 @@ for path in sorted(ROOT.rglob('*')):
         q = (ROOT/ref)
         check(q.is_file() or (ROOT/(ref+'.md')).is_file(), 'битая wikilink '+ref)
 
+name = '_llms/hf/days.json'
+manifest = json.loads((ROOT/name).read_text(encoding='utf-8'))
+total = 0
+for day, item in manifest['dates'].items():
+    name = '_llms/hf/' + day + '/README.md'
+    page = (ROOT/name).read_text(encoding='utf-8')
+    paths = re.findall(r'\]\(([0-9a-f]{2}/[^/]+/index\.md)\)', page)
+    check(len(paths) == len(set(paths)) == item['n'], 'нарушен состав дневного каталога')
+    total += len(paths)
+check(total == manifest['direct'] == manifest['new'], 'проверьте итоги дней')
+check(total == sum(p.startswith('_llms/hf/') for p in models.values()), 'число файлов и ссылок каталога различается')
 name = '_agent/assets.json'
 if (ROOT/name).exists():
     for f in json.loads((ROOT/name).read_text(encoding='utf-8')):

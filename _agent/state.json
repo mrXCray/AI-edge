@@ -181,8 +181,7 @@
     "unverified_search_links": 879,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
-    "all_cards_including_archives": 321890,
-    "all_cards_unpacked_in_git": 34812
+    "model_cards_in_git": 321890
   },
   "ghlists": {
     "files": 2069,
@@ -192,8 +191,7 @@
     "new": 318534,
     "loRA": 25442,
     "nsfw": 418,
-    "unpacked": 31456,
-    "packed": 287078
+    "markdown_cards": 318534
   },
   "last_review": "2026-12-20"
 }
