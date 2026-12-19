@@ -1,0 +1,44 @@
+---
+kind: model
+title: Claude Sonnet 5.5
+added: '2026-12-19'
+id: api--claude-sonnet-5.5
+name: Claude Sonnet 5.5
+author: Anthropic
+info_url: https://spicyapi.ai/changelog
+research: []
+repositories: []
+parameters:
+  total_b: null
+  active_b: null
+purpose: Языковые задачи
+modalities:
+  input: []
+  output:
+  - text
+weights: []
+history:
+- date: '2026-10-01'
+  event: provider_update
+  provider: SpicyAPI
+  version: 2026.10.01.1
+  detail: Добавлена модель для диалога и разработки
+sources:
+- https://spicyapi.ai/changelog
+tags:
+- models
+- catalog
+- api
+role: hosted_route
+author_role: base_publisher
+providers:
+- SpicyAPI
+---
+
+# Claude Sonnet 5.5
+
+Языковые задачи. Издатель базовой модели — Anthropic. Карточка отражает предложение сервиса. Доступность весов для локального запуска по этой записи не установлена.
+
+## История
+
+- [2026-10-01](../../catalog/services/2026-W40.md) · [SpicyAPI](../../_sources/spicy.md) · Добавлена модель для диалога и разработки.

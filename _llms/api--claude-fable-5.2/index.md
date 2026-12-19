@@ -1,0 +1,52 @@
+---
+kind: model
+title: Claude Fable 5.2
+added: '2026-12-19'
+id: api--claude-fable-5.2
+name: Claude Fable 5.2
+author: Anthropic
+info_url: https://spicyapi.ai/changelog
+research: []
+repositories: []
+parameters:
+  total_b: null
+  active_b: null
+purpose: Языковые задачи
+modalities:
+  input: []
+  output:
+  - text
+weights: []
+history:
+- date: '2026-11-19'
+  event: provider_update
+  provider: SpicyAPI
+  version: 2026.11.19
+  detail: Новые модели диалога, аватаров и видео
+- date: '2026-11-22'
+  event: provider_update
+  provider: KovAPI
+  version: null
+  detail: Позиция в календаре запусков платформы
+sources:
+- https://spicyapi.ai/changelog
+- https://kovapi.com/new
+tags:
+- models
+- catalog
+- api
+role: hosted_route
+author_role: base_publisher
+providers:
+- SpicyAPI
+- KovAPI
+---
+
+# Claude Fable 5.2
+
+Языковые задачи. Издатель базовой модели — Anthropic. Карточка отражает предложение сервиса. Доступность весов для локального запуска по этой записи не установлена.
+
+## История
+
+- [2026-11-19](../../catalog/services/2026-W47.md) · [SpicyAPI](../../_sources/spicy.md) · Новые модели диалога, аватаров и видео.
+- [2026-11-22](../../catalog/services/2026-W47.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.

@@ -1,0 +1,45 @@
+---
+kind: model
+title: Seed Audio 1.5
+added: '2026-12-19'
+id: api--seed-audio-1.5
+name: Seed Audio 1.5
+author: ByteDance
+info_url: https://spicyapi.ai/changelog
+research: []
+repositories: []
+parameters:
+  total_b: null
+  active_b: null
+purpose: Обработка или синтез речи и звука
+modalities:
+  input: []
+  output:
+  - audio
+weights: []
+history:
+- date: '2026-11-30'
+  event: provider_update
+  provider: SpicyAPI
+  version: 2026.11.30
+  detail: Пополнение генераторов звука, саундтреков и 3D
+sources:
+- https://spicyapi.ai/changelog
+tags:
+- models
+- catalog
+- api
+- media
+role: hosted_route
+author_role: base_publisher
+providers:
+- SpicyAPI
+---
+
+# Seed Audio 1.5
+
+Обработка или синтез речи и звука. Издатель базовой модели — ByteDance. Карточка отражает предложение сервиса. Доступность весов для локального запуска по этой записи не установлена.
+
+## История
+
+- [2026-11-30](../../catalog/services/2026-W49.md) · [SpicyAPI](../../_sources/spicy.md) · Пополнение генераторов звука, саундтреков и 3D.
