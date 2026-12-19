@@ -23,6 +23,10 @@ history:
   provider: KovAPI
   version: null
   detail: Позиция в календаре запусков платформы
+- date: '2026-11-19'
+  event: provider_update
+  provider: Kie.ai
+  detail: Добавлен вывод в 4K с глубиной цвета 10 бит.
 - date: '2026-11-25'
   event: provider_update
   provider: KovAPI
@@ -40,6 +44,8 @@ history:
   detail: Позиция в календаре запусков платформы
 sources:
 - https://kovapi.com/new
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/bytedance/seedance-2-5
 tags:
 - models
 - catalog
@@ -61,3 +67,5 @@ providers:
 - [2026-11-25](../../catalog/services/2026-W48.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
 - [2026-11-28](../../catalog/services/2026-W48.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
 - [2026-12-10](../../catalog/services/2026-W50.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
+
+- [2026-11-19](../../catalog/services/2026-W47.md) · [Kie.ai](../../_sources/kie-log.md) · Добавлен вывод в 4K с глубиной цвета 10 бит. [Документация по анонсу](https://docs.kie.ai/market/bytedance/seedance-2-5)

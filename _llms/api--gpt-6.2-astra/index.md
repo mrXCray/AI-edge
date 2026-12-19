@@ -18,6 +18,10 @@ modalities:
   - text
 weights: []
 history:
+- date: '2026-11-18'
+  event: provider_update
+  provider: Kie.ai
+  detail: Два варианта сервиса для задач разной сложности. Для интеграции заявлен совместимый с Responses интерфейс.
 - date: '2026-11-20'
   event: provider_update
   provider: KovAPI
@@ -25,6 +29,8 @@ history:
   detail: Позиция в календаре запусков платформы
 sources:
 - https://kovapi.com/new
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/chat/gpt-6-2-sol
 tags:
 - models
 - catalog
@@ -42,3 +48,5 @@ providers:
 ## История
 
 - [2026-11-20](../../catalog/services/2026-W47.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
+
+- [2026-11-18](../../catalog/services/2026-W47.md) · [Kie.ai](../../_sources/kie-log.md) · Два варианта сервиса для задач разной сложности. Для интеграции заявлен совместимый с Responses интерфейс. [Документация по анонсу](https://docs.kie.ai/market/chat/gpt-6-2-sol)

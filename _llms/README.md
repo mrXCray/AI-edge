@@ -52,3 +52,7 @@
 | 2026-12-17 | [EmbeddingGemma for Biomedicine](google--embeddinggemma-biomed/index.md) | Мультимодальный поиск. Звуковой энкодер без специальной донастройки |
 
 В поле `author` предварительной карточки HF указан издатель репозитория. Непроверенные параметры хранятся как `null`. Файл `readme.md` там, где он доступен локально, воспроизводит редакцию из соответствующего авторского репозитория. В нём могут быть внешние иллюстрации или относительные ссылки на дерево разработчика.
+
+## Дополнительные маршруты Kie.ai
+
+[OmniHuman 2.0](api--omnihuman-2.0/index.md) · [Gemini 4 Hydrogen](api--gemini-4-hydrogen/index.md) · [GPT-6.2 Sol](api--gpt-6.2-sol/index.md) · [LTX 2.5 Fast](api--ltx-2.5-fast/index.md) · [KIE NSFW Moderation](api--kie-nsfw-moderation/index.md) · [Seedance 2.5 Draft](api--seedance-2.5-draft/index.md) · [Eleven v4](api--eleven-v4/index.md) · [Eleven v4 Turbo](api--eleven-v4-turbo/index.md)

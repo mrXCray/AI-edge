@@ -18,6 +18,10 @@ modalities:
   - video
 weights: []
 history:
+- date: '2026-11-16'
+  event: provider_update
+  provider: Kie.ai
+  detail: Генерация роликов длительностью 4–30 секунд с синхронным звуком, 480p и 720p.
 - date: '2026-11-19'
   event: provider_update
   provider: KovAPI
@@ -25,6 +29,8 @@ history:
   detail: Позиция в календаре запусков платформы
 sources:
 - https://kovapi.com/new
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/bytedance/seedance-2-5-flash
 tags:
 - models
 - catalog
@@ -43,3 +49,5 @@ providers:
 ## История
 
 - [2026-11-19](../../catalog/services/2026-W47.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
+
+- [2026-11-16](../../catalog/services/2026-W47.md) · [Kie.ai](../../_sources/kie-log.md) · Генерация роликов длительностью 4–30 секунд с синхронным звуком, 480p и 720p. [Документация по анонсу](https://docs.kie.ai/market/bytedance/seedance-2-5-flash)

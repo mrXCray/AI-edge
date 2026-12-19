@@ -23,8 +23,14 @@ history:
   provider: SpicyAPI
   version: 2026.11.19
   detail: Новые модели диалога, аватаров и видео
+- date: '2026-11-19'
+  event: provider_update
+  provider: Kie.ai
+  detail: Заявлен контекст в миллион токенов.
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/gemini/gemini-4-neon
 tags:
 - models
 - catalog
@@ -42,3 +48,5 @@ providers:
 ## История
 
 - [2026-11-19](../../catalog/services/2026-W47.md) · [SpicyAPI](../../_sources/spicy.md) · Новые модели диалога, аватаров и видео.
+
+- [2026-11-19](../../catalog/services/2026-W47.md) · [Kie.ai](../../_sources/kie-log.md) · Заявлен контекст в миллион токенов. [Документация по анонсу](https://docs.kie.ai/market/gemini/gemini-4-neon)

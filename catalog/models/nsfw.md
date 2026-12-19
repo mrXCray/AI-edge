@@ -64,3 +64,5 @@ tags:
 | 2026-12-03 | [BEAUTY NSWF](../../_llms/civitai--2250321/index.md) | Портретная фотография и стилизация освещения |
 | 2026-12-12 | [LowPolyStyle](../../_llms/civitai--3054727/index.md) | Стилизация изображений под низкополигональную графику |
 | 2026-12-19 | [Seedance 2.6](../../_llms/api--seedance-2.6/index.md) | API · Создание и обработка видео |
+
+[KIE NSFW Moderation](../../_llms/api--kie-nsfw-moderation/index.md) · отдельный классификатор контента.

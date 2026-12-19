@@ -39,3 +39,5 @@ text_type: original_analysis_ru
 ## Источники
 
 - [SpicyAPI](../../_sources/spicy.md) · [Журнал изменений](https://spicyapi.ai/changelog)
+
+[Что именно проверяет API модерации Kie.ai](kie-moderation.md)

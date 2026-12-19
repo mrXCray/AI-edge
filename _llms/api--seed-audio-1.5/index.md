@@ -23,8 +23,14 @@ history:
   provider: SpicyAPI
   version: 2026.11.30
   detail: Пополнение генераторов звука, саундтреков и 3D
+- date: '2026-12-01'
+  event: provider_update
+  provider: Kie.ai
+  detail: Совместная генерация голосов, эффектов и музыки.
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/bytedance/seed-audio-1-5-text-to-audio
 tags:
 - models
 - catalog
@@ -43,3 +49,5 @@ providers:
 ## История
 
 - [2026-11-30](../../catalog/services/2026-W49.md) · [SpicyAPI](../../_sources/spicy.md) · Пополнение генераторов звука, саундтреков и 3D.
+
+- [2026-12-01](../../catalog/services/2026-W49.md) · [Kie.ai](../../_sources/kie-log.md) · Совместная генерация голосов, эффектов и музыки. [Документация по анонсу](https://docs.kie.ai/market/bytedance/seed-audio-1-5-text-to-audio)

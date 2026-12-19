@@ -28,11 +28,19 @@ history:
   provider: SpicyAPI
   version: 2026.10.22.1
   detail: Новые режимы правки и продолжения видео, снижение цены за секунду
+- date: '2026-10-22'
+  event: provider_update
+  provider: Kie.ai
+  detail: Видео до 30 секунд с опорными материалами.
 - date: '2026-10-26'
   event: provider_update
   provider: KovAPI
   version: null
   detail: Позиция в календаре запусков платформы
+- date: '2026-11-20'
+  event: provider_update
+  provider: Kie.ai
+  detail: В дополнение к октябрьскому запуску появились 4K и HDR.
 - date: '2026-11-30'
   event: provider_update
   provider: KovAPI
@@ -41,6 +49,8 @@ history:
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/kling/v4-reference-to-video
 tags:
 - models
 - catalog
@@ -75,3 +85,7 @@ providers:
 - [2026-10-22](../../catalog/services/2026-W43.md) · SpicyAPI · Новые режимы правки и продолжения видео, снижение цены за секунду
 - [2026-10-26](../../catalog/services/2026-W44.md) · KovAPI · Позиция в календаре запусков платформы
 - [2026-11-30](../../catalog/services/2026-W49.md) · KovAPI · Позиция в календаре запусков платформы
+
+- [2026-10-22](../../catalog/services/2026-W43.md) · [Kie.ai](../../_sources/kie-log.md) · Видео до 30 секунд с опорными материалами. [Документация по анонсу](https://docs.kie.ai/market/kling/v4-reference-to-video)
+
+- [2026-11-20](../../catalog/services/2026-W47.md) · [Kie.ai](../../_sources/kie-log.md) · В дополнение к октябрьскому запуску появились 4K и HDR. [Документация по анонсу](https://docs.kie.ai/market/kling/v4-reference-to-video)

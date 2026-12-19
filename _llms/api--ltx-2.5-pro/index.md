@@ -23,8 +23,14 @@ history:
   provider: SpicyAPI
   version: 2026.11.19
   detail: Новые модели диалога, аватаров и видео
+- date: '2026-11-19'
+  event: provider_update
+  provider: Kie.ai
+  detail: Варианты для совместной генерации видеоряда и звуковой дорожки.
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/ltx/2-5-fast-text-to-video
 tags:
 - models
 - catalog
@@ -43,3 +49,5 @@ providers:
 ## История
 
 - [2026-11-19](../../catalog/services/2026-W47.md) · [SpicyAPI](../../_sources/spicy.md) · Новые модели диалога, аватаров и видео.
+
+- [2026-11-19](../../catalog/services/2026-W47.md) · [Kie.ai](../../_sources/kie-log.md) · Варианты для совместной генерации видеоряда и звуковой дорожки. [Документация по анонсу](https://docs.kie.ai/market/ltx/2-5-fast-text-to-video)

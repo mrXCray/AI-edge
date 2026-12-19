@@ -27,9 +27,15 @@ history:
   provider: KovAPI
   version: null
   detail: Позиция в календаре запусков платформы
+- date: '2026-11-12'
+  event: provider_update
+  provider: Kie.ai
+  detail: Появились продолжение видео и работа с персонажами.
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/google/gemini-omni-flash-1-2-extend
 tags:
 - models
 - catalog
@@ -50,3 +56,5 @@ providers:
 
 - [2026-11-06](../../catalog/services/2026-W45.md) · [SpicyAPI](../../_sources/spicy.md) · Пополнение мультимодальных моделей и средств замены объектов.
 - [2026-11-11](../../catalog/services/2026-W46.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
+
+- [2026-11-12](../../catalog/services/2026-W46.md) · [Kie.ai](../../_sources/kie-log.md) · Появились продолжение видео и работа с персонажами. [Документация по анонсу](https://docs.kie.ai/market/google/gemini-omni-flash-1-2-extend)

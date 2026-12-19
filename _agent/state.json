@@ -58,7 +58,9 @@
       "articles": 4,
       "models": 200,
       "papers": 2140,
-      "events": 9
+      "events": 9,
+      "kie_events": 3,
+      "kie_new_routes": 1
     },
     "2026-W44": {
       "articles": 2,
@@ -70,31 +72,41 @@
       "articles": 3,
       "models": 220,
       "papers": 2051,
-      "events": 13
+      "events": 13,
+      "kie_events": 1,
+      "kie_new_routes": 0
     },
     "2026-W46": {
       "articles": 3,
       "models": 252,
       "papers": 1568,
-      "events": 10
+      "events": 10,
+      "kie_events": 2,
+      "kie_new_routes": 1
     },
     "2026-W47": {
       "articles": 4,
       "models": 276,
       "papers": 2053,
-      "events": 9
+      "events": 9,
+      "kie_events": 7,
+      "kie_new_routes": 2
     },
     "2026-W48": {
-      "articles": 5,
+      "articles": 6,
       "models": 227,
       "papers": 2326,
-      "events": 10
+      "events": 10,
+      "kie_events": 3,
+      "kie_new_routes": 2
     },
     "2026-W49": {
       "articles": 4,
       "models": 275,
       "papers": 2659,
-      "events": 5
+      "events": 5,
+      "kie_events": 2,
+      "kie_new_routes": 2
     },
     "2026-W50": {
       "articles": 4,
@@ -134,5 +146,26 @@
     "retry": 130,
     "retrieved": 749,
     "linked": 27
+  },
+  "kie": {
+    "events": 18,
+    "additional_routes": 8,
+    "range": [
+      "2026-10-19",
+      "2026-12-01"
+    ],
+    "partial": true
+  },
+  "current_totals": {
+    "articles": 54,
+    "week_indexes": 14,
+    "models_and_routes": 3356,
+    "arxiv_ids": 28639,
+    "code_links": 2648,
+    "provider_events": 146,
+    "primary_search_queries": 162,
+    "search_hits_before_deduplication": 1748,
+    "source_cards": 90,
+    "unverified_search_links": 879
   }
 }

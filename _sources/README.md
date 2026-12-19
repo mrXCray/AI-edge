@@ -6,6 +6,7 @@ tags:
 - catalog
 - source
 sources:
+- https://docs.kie.ai/market/kie/nsfw-moderation
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
 - https://omk.ru/press/news/100748/
@@ -90,6 +91,7 @@ sources:
 - https://neyrolearn.cloud/news/civitai--3054727-lowpolystyle-minimax-moss-krea2-zit-sd/
 - https://neyrolearn.cloud/news/civitai--3081769-cxy-kiss-h3/
 - https://neyrolearn.cloud/news/civitai--2250321-beauty-nswf/
+- https://kie.ai/changelog
 ---
 
 # Источники
@@ -202,3 +204,6 @@ sources:
 - [IT Samachar · По данным TCS, у 86% производителей, применяющих ИИ, выросла маржа](tcs-hi.md)
 - [जनतास्कोप · Jantascope · IBM открыла архитектуру CoFrNets](cofrhi.md)
 - [प्रभासाक्षी · Prabhasakshi · По словам Прии Наир, ИИ вдвое сократил цикл разработки продуктов HUL](hul.md)
+
+- [Kie.ai · Обновления API](kie-log.md)
+- [Kie.ai · Проверка текста и изображений на NSFW](kie-moderation.md)

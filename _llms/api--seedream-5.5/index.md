@@ -38,6 +38,10 @@ history:
   provider: KovAPI
   version: null
   detail: Позиция в календаре запусков платформы
+- date: '2026-11-26'
+  event: provider_update
+  provider: Kie.ai
+  detail: Добавился вариант разрешения 3K.
 - date: '2026-12-03'
   event: provider_update
   provider: SpicyAPI
@@ -46,6 +50,8 @@ history:
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/seedream/5-5-text-to-image
 tags:
 - models
 - catalog
@@ -70,3 +76,5 @@ providers:
 - [2026-11-10](../../catalog/services/2026-W46.md) · [SpicyAPI](../../_sources/spicy.md) · Уточнены характеристики выходных изображений.
 - [2026-11-12](../../catalog/services/2026-W46.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
 - [2026-12-03](../../catalog/services/2026-W49.md) · [SpicyAPI](../../_sources/spicy.md) · Новый размер результата 3K.
+
+- [2026-11-26](../../catalog/services/2026-W48.md) · [Kie.ai](../../_sources/kie-log.md) · Добавился вариант разрешения 3K. [Документация по анонсу](https://docs.kie.ai/market/seedream/5-5-text-to-image)
