@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-02/03/kchsum--pz"
+title: "PZ"
+name: "PZ"
+author: "KchSum"
+author_role: "repository_owner"
+hf_id: "KchSum/PZ"
+info_url: "https://huggingface.co/KchSum/PZ"
+research: []
+repositories: ["https://huggingface.co/KchSum/PZ"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-02","event":"repository_created","utc":"2026-10-02T12:28:33Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/KchSum/PZ","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-02T13-20-26-609813Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# PZ
+
+Задача не указана · 2026-10-02 · KchSum
+
+[Карточка и README](https://huggingface.co/KchSum/PZ) · [Файлы](https://huggingface.co/KchSum/PZ/tree/main) · [День](../../README.md)

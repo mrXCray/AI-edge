@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-28/36/wafaafraih--slake-gspo-drgrpo-f1-seed0"
+title: "slake-gspo-drgrpo-f1-seed0"
+name: "slake-gspo-drgrpo-f1-seed0"
+author: "WafaaFraih"
+author_role: "repository_owner"
+hf_id: "WafaaFraih/slake-gspo-drgrpo-f1-seed0"
+info_url: "https://huggingface.co/WafaaFraih/slake-gspo-drgrpo-f1-seed0"
+research: []
+repositories: ["https://huggingface.co/WafaaFraih/slake-gspo-drgrpo-f1-seed0"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-09-28","event":"repository_created","utc":"2026-09-28T15:09:35Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/WafaaFraih/slake-gspo-drgrpo-f1-seed0","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-28T15-21-28-16855Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# slake-gspo-drgrpo-f1-seed0
+
+Задача не указана · 2026-09-28 · WafaaFraih
+
+[Карточка и README](https://huggingface.co/WafaaFraih/slake-gspo-drgrpo-f1-seed0) · [Файлы](https://huggingface.co/WafaaFraih/slake-gspo-drgrpo-f1-seed0/tree/main) · [День](../../README.md)

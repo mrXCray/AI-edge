@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-26/7b/pankaj-009--hf-docs-rag-assistant"
+title: "hf-docs-rag-assistant"
+name: "hf-docs-rag-assistant"
+author: "pankaj-009"
+author_role: "repository_owner"
+hf_id: "pankaj-009/hf-docs-rag-assistant"
+info_url: "https://huggingface.co/pankaj-009/hf-docs-rag-assistant"
+research: []
+repositories: ["https://huggingface.co/pankaj-009/hf-docs-rag-assistant"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-09-26","event":"repository_created","utc":"2026-09-26T09:58:06Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/pankaj-009/hf-docs-rag-assistant","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-26T10-19-26-410546Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# hf-docs-rag-assistant
+
+Задача не указана · 2026-09-26 · pankaj-009
+
+[Карточка и README](https://huggingface.co/pankaj-009/hf-docs-rag-assistant) · [Файлы](https://huggingface.co/pankaj-009/hf-docs-rag-assistant/tree/main) · [День](../../README.md)

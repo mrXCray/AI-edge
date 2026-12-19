@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-26/ae/arushhh--amlc-ce-loco-m3-us"
+title: "amlc-ce-loco-m3-US"
+name: "amlc-ce-loco-m3-US"
+author: "Arushhh"
+author_role: "repository_owner"
+hf_id: "Arushhh/amlc-ce-loco-m3-US"
+info_url: "https://huggingface.co/Arushhh/amlc-ce-loco-m3-US"
+research: []
+repositories: ["https://huggingface.co/Arushhh/amlc-ce-loco-m3-US"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-09-26","event":"repository_created","utc":"2026-09-26T01:42:47Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Arushhh/amlc-ce-loco-m3-US","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-26T02-19-53-153381Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# amlc-ce-loco-m3-US
+
+Задача не указана · 2026-09-26 · Arushhh
+
+[Карточка и README](https://huggingface.co/Arushhh/amlc-ce-loco-m3-US) · [Файлы](https://huggingface.co/Arushhh/amlc-ce-loco-m3-US/tree/main) · [День](../../README.md)

@@ -37,7 +37,7 @@ for path in sorted(ROOT.rglob('*')):
     if text.startswith('---\n'):
         try:
             data, text = text[4:].split('\n---\n',1)
-            m = yaml.safe_load(data)
+            m = yaml.load(data, Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))
             if not isinstance(m, dict):
                 raise ValueError('ожидался словарь')
         except (ValueError, yaml.YAMLError) as e:

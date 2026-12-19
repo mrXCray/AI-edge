@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-27/45/namesarnav--natquest-bert-base-uncased"
+title: "natquest-bert-base-uncased"
+name: "natquest-bert-base-uncased"
+author: "namesarnav"
+author_role: "repository_owner"
+hf_id: "namesarnav/natquest-bert-base-uncased"
+info_url: "https://huggingface.co/namesarnav/natquest-bert-base-uncased"
+research: []
+repositories: ["https://huggingface.co/namesarnav/natquest-bert-base-uncased"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-09-27","event":"repository_created","utc":"2026-09-27T00:30:15Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/namesarnav/natquest-bert-base-uncased","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-27T01-19-18-553557Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# natquest-bert-base-uncased
+
+Задача не указана · 2026-09-27 · namesarnav
+
+[Карточка и README](https://huggingface.co/namesarnav/natquest-bert-base-uncased) · [Файлы](https://huggingface.co/namesarnav/natquest-bert-base-uncased/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-02/fe/mradermacher--glim-12b-gguf"
+title: "glim-12b-GGUF"
+name: "glim-12b-GGUF"
+author: "mradermacher"
+author_role: "repository_owner"
+hf_id: "mradermacher/glim-12b-GGUF"
+info_url: "https://huggingface.co/mradermacher/glim-12b-GGUF"
+research: []
+repositories: ["https://huggingface.co/mradermacher/glim-12b-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: "ferdinandl007/glim-12b"
+license: null
+history: [{"date":"2026-10-02","event":"repository_created","utc":"2026-10-02T05:00:06Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mradermacher/glim-12b-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-02T05-21-25-773644Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# glim-12b-GGUF
+
+Задача не указана · 2026-10-02 · mradermacher
+
+[Карточка и README](https://huggingface.co/mradermacher/glim-12b-GGUF) · [Файлы](https://huggingface.co/mradermacher/glim-12b-GGUF/tree/main) · [День](../../README.md)

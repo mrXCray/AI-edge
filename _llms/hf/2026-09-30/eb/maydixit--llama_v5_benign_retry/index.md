@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-09-30/eb/maydixit--llama_v5_benign_retry"
+title: "llama_v5_benign_retry"
+name: "llama_v5_benign_retry"
+author: "maydixit"
+author_role: "repository_owner"
+hf_id: "maydixit/llama_v5_benign_retry"
+info_url: "https://huggingface.co/maydixit/llama_v5_benign_retry"
+research: ["https://arxiv.org/abs/1910.09700"]
+repositories: ["https://huggingface.co/maydixit/llama_v5_benign_retry"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-09-30","event":"repository_created","utc":"2026-09-30T07:45:26Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/maydixit/llama_v5_benign_retry","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-30T08-21-06-263627Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# llama_v5_benign_retry
+
+Задача не указана · 2026-09-30 · maydixit
+
+[Карточка и README](https://huggingface.co/maydixit/llama_v5_benign_retry) · [Файлы](https://huggingface.co/maydixit/llama_v5_benign_retry/tree/main) · [День](../../README.md)
+
+[arXiv 1910.09700](https://arxiv.org/abs/1910.09700)

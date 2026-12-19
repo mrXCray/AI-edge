@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-24/0a/algerian-nlp--benkhlouf"
+title: "BENKHLOUF"
+name: "BENKHLOUF"
+author: "algerian-nlp"
+author_role: "repository_owner"
+hf_id: "algerian-nlp/BENKHLOUF"
+info_url: "https://huggingface.co/algerian-nlp/BENKHLOUF"
+research: []
+repositories: ["https://huggingface.co/algerian-nlp/BENKHLOUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Оценка сходства предложений"
+modalities: {"input":["text"],"output":["score"]}
+weights: ["safetensors"]
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-09-24","event":"repository_created","utc":"2026-09-24T16:59:16Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/algerian-nlp/BENKHLOUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-24T17-19-27-551714Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# BENKHLOUF
+
+Оценка сходства предложений · 2026-09-24 · algerian-nlp
+
+[Карточка и README](https://huggingface.co/algerian-nlp/BENKHLOUF) · [Файлы](https://huggingface.co/algerian-nlp/BENKHLOUF/tree/main) · [День](../../README.md)

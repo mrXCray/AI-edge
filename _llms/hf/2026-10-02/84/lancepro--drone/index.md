@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-02/84/lancepro--drone"
+title: "drone"
+name: "drone"
+author: "lancepro"
+author_role: "repository_owner"
+hf_id: "lancepro/drone"
+info_url: "https://huggingface.co/lancepro/drone"
+research: []
+repositories: ["https://huggingface.co/lancepro/drone"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-02","event":"repository_created","utc":"2026-10-02T09:30:53Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/lancepro/drone","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-02T10-22-03-858136Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# drone
+
+Задача не указана · 2026-10-02 · lancepro
+
+[Карточка и README](https://huggingface.co/lancepro/drone) · [Файлы](https://huggingface.co/lancepro/drone/tree/main) · [День](../../README.md)

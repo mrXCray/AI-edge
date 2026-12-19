@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-01/95/gsultani--llama31-8b-bookkeeper-r3-lora"
+title: "llama31-8b-bookkeeper-r3-lora"
+name: "llama31-8b-bookkeeper-r3-lora"
+author: "gsultani"
+author_role: "repository_owner"
+hf_id: "gsultani/llama31-8b-bookkeeper-r3-lora"
+info_url: "https://huggingface.co/gsultani/llama31-8b-bookkeeper-r3-lora"
+research: []
+repositories: ["https://huggingface.co/gsultani/llama31-8b-bookkeeper-r3-lora"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-01","event":"repository_created","utc":"2026-10-01T06:35:59Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/gsultani/llama31-8b-bookkeeper-r3-lora","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-01T07-20-43-345499Z.csv"]
+tags: ["models","catalog","lora"]
+status: "catalog"
+---
+
+# llama31-8b-bookkeeper-r3-lora
+
+Задача не указана · 2026-10-01 · gsultani
+
+[Карточка и README](https://huggingface.co/gsultani/llama31-8b-bookkeeper-r3-lora) · [Файлы](https://huggingface.co/gsultani/llama31-8b-bookkeeper-r3-lora/tree/main) · [День](../../README.md)

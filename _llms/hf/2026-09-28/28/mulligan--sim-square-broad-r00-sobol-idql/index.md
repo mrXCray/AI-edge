@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-28/28/mulligan--sim-square-broad-r00-sobol-idql"
+title: "sim-square-broad-r00-sobol-idql"
+name: "sim-square-broad-r00-sobol-idql"
+author: "mulligan"
+author_role: "repository_owner"
+hf_id: "mulligan/sim-square-broad-r00-sobol-idql"
+info_url: "https://huggingface.co/mulligan/sim-square-broad-r00-sobol-idql"
+research: []
+repositories: ["https://huggingface.co/mulligan/sim-square-broad-r00-sobol-idql"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-09-28","event":"repository_created","utc":"2026-09-28T20:13:08Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mulligan/sim-square-broad-r00-sobol-idql","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-28T20-19-46-927626Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# sim-square-broad-r00-sobol-idql
+
+Задача не указана · 2026-09-28 · mulligan
+
+[Карточка и README](https://huggingface.co/mulligan/sim-square-broad-r00-sobol-idql) · [Файлы](https://huggingface.co/mulligan/sim-square-broad-r00-sobol-idql/tree/main) · [День](../../README.md)

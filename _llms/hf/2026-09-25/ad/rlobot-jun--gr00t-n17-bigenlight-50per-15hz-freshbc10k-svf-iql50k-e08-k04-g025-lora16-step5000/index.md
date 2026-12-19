@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-25/ad/rlobot-jun--gr00t-n17-bigenlight-50per-15hz-freshbc10k-svf-iql50k-e08-k04-g025-lora16-step5000"
+title: "gr00t-n17-bigenlight-50per-15hz-freshbc10k-svf-iql50k-e08-k04-g025-lora16-step5000"
+name: "gr00t-n17-bigenlight-50per-15hz-freshbc10k-svf-iql50k-e08-k04-g025-lora16-step5000"
+author: "RLobot-jun"
+author_role: "repository_owner"
+hf_id: "RLobot-jun/gr00t-n17-bigenlight-50per-15hz-freshbc10k-svf-iql50k-e08-k04-g025-lora16-step5000"
+info_url: "https://huggingface.co/RLobot-jun/gr00t-n17-bigenlight-50per-15hz-freshbc10k-svf-iql50k-e08-k04-g025-lora16-step5000"
+research: []
+repositories: ["https://huggingface.co/RLobot-jun/gr00t-n17-bigenlight-50per-15hz-freshbc10k-svf-iql50k-e08-k04-g025-lora16-step5000"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: "RLobot-jun/gr00t-n17-bigenlight-50per-task-15hz-from-nvidia-bc-head-only-step10000"
+license: null
+history: [{"date":"2026-09-25","event":"repository_created","utc":"2026-09-25T02:26:14Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/RLobot-jun/gr00t-n17-bigenlight-50per-15hz-freshbc10k-svf-iql50k-e08-k04-g025-lora16-step5000","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-25T03-20-20-652351Z.csv"]
+tags: ["models","catalog","lora"]
+status: "catalog"
+---
+
+# gr00t-n17-bigenlight-50per-15hz-freshbc10k-svf-iql50k-e08-k04-g025-lora16-step5000
+
+Задача не указана · 2026-09-25 · RLobot-jun
+
+[Карточка и README](https://huggingface.co/RLobot-jun/gr00t-n17-bigenlight-50per-15hz-freshbc10k-svf-iql50k-e08-k04-g025-lora16-step5000) · [Файлы](https://huggingface.co/RLobot-jun/gr00t-n17-bigenlight-50per-15hz-freshbc10k-svf-iql50k-e08-k04-g025-lora16-step5000/tree/main) · [День](../../README.md)

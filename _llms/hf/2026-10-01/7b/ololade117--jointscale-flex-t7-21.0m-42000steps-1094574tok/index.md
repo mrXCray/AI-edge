@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-01/7b/ololade117--jointscale-flex-t7-21.0m-42000steps-1094574tok"
+title: "jointscale-flex-t7-21.0M-42000steps-1094574tok"
+name: "jointscale-flex-t7-21.0M-42000steps-1094574tok"
+author: "Ololade117"
+author_role: "repository_owner"
+hf_id: "Ololade117/jointscale-flex-t7-21.0M-42000steps-1094574tok"
+info_url: "https://huggingface.co/Ololade117/jointscale-flex-t7-21.0M-42000steps-1094574tok"
+research: []
+repositories: ["https://huggingface.co/Ololade117/jointscale-flex-t7-21.0M-42000steps-1094574tok"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: "mit"
+history: [{"date":"2026-10-01","event":"repository_created","utc":"2026-10-01T08:39:42Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Ololade117/jointscale-flex-t7-21.0M-42000steps-1094574tok","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-01T09-19-09-470157Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# jointscale-flex-t7-21.0M-42000steps-1094574tok
+
+Задача не указана · 2026-10-01 · Ololade117
+
+[Карточка и README](https://huggingface.co/Ololade117/jointscale-flex-t7-21.0M-42000steps-1094574tok) · [Файлы](https://huggingface.co/Ololade117/jointscale-flex-t7-21.0M-42000steps-1094574tok/tree/main) · [День](../../README.md)

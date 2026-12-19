@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-02/24/seanwang0027--opd_topk16_nothink_q35_2b_from_q35_9b_1k"
+title: "opd_topk16_nothink_q35_2b_from_q35_9b_1k"
+name: "opd_topk16_nothink_q35_2b_from_q35_9b_1k"
+author: "SeanWang0027"
+author_role: "repository_owner"
+hf_id: "SeanWang0027/opd_topk16_nothink_q35_2b_from_q35_9b_1k"
+info_url: "https://huggingface.co/SeanWang0027/opd_topk16_nothink_q35_2b_from_q35_9b_1k"
+research: []
+repositories: ["https://huggingface.co/SeanWang0027/opd_topk16_nothink_q35_2b_from_q35_9b_1k"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-02","event":"repository_created","utc":"2026-10-02T04:34:57Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/SeanWang0027/opd_topk16_nothink_q35_2b_from_q35_9b_1k","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-02T05-21-25-773644Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# opd_topk16_nothink_q35_2b_from_q35_9b_1k
+
+Задача не указана · 2026-10-02 · SeanWang0027
+
+[Карточка и README](https://huggingface.co/SeanWang0027/opd_topk16_nothink_q35_2b_from_q35_9b_1k) · [Файлы](https://huggingface.co/SeanWang0027/opd_topk16_nothink_q35_2b_from_q35_9b_1k/tree/main) · [День](../../README.md)

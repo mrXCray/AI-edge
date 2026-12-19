@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-27/b9/yurunyyr--asyncrl-async_s10_mb8_klold-gs460"
+title: "asyncrl-async_s10_mb8_klold-gs460"
+name: "asyncrl-async_s10_mb8_klold-gs460"
+author: "yurunyyr"
+author_role: "repository_owner"
+hf_id: "yurunyyr/asyncrl-async_s10_mb8_klold-gs460"
+info_url: "https://huggingface.co/yurunyyr/asyncrl-async_s10_mb8_klold-gs460"
+research: []
+repositories: ["https://huggingface.co/yurunyyr/asyncrl-async_s10_mb8_klold-gs460"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-09-27","event":"repository_created","utc":"2026-09-27T13:38:18Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/yurunyyr/asyncrl-async_s10_mb8_klold-gs460","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-27T14-20-49-89648Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# asyncrl-async_s10_mb8_klold-gs460
+
+Задача не указана · 2026-09-27 · yurunyyr
+
+[Карточка и README](https://huggingface.co/yurunyyr/asyncrl-async_s10_mb8_klold-gs460) · [Файлы](https://huggingface.co/yurunyyr/asyncrl-async_s10_mb8_klold-gs460/tree/main) · [День](../../README.md)

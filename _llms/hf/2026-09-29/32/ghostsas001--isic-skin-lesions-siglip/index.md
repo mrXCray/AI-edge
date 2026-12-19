@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-09-29/32/ghostsas001--isic-skin-lesions-siglip"
+title: "isic-skin-lesions-siglip"
+name: "isic-skin-lesions-siglip"
+author: "ghostsas001"
+author_role: "repository_owner"
+hf_id: "ghostsas001/isic-skin-lesions-siglip"
+info_url: "https://huggingface.co/ghostsas001/isic-skin-lesions-siglip"
+research: ["https://arxiv.org/abs/1910.03910"]
+repositories: ["https://huggingface.co/ghostsas001/isic-skin-lesions-siglip"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация изображений"
+modalities: {"input":["image"],"output":["labels"]}
+weights: ["safetensors"]
+base_model: "google/siglip2-base-patch16-224"
+license: null
+history: [{"date":"2026-09-29","event":"repository_created","utc":"2026-09-29T19:44:35Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ghostsas001/isic-skin-lesions-siglip","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-29T20-20-58-092482Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# isic-skin-lesions-siglip
+
+Классификация изображений · 2026-09-29 · ghostsas001
+
+[Карточка и README](https://huggingface.co/ghostsas001/isic-skin-lesions-siglip) · [Файлы](https://huggingface.co/ghostsas001/isic-skin-lesions-siglip/tree/main) · [День](../../README.md)
+
+[arXiv 1910.03910](https://arxiv.org/abs/1910.03910)

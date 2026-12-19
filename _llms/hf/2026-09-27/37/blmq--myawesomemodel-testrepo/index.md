@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-27/37/blmq--myawesomemodel-testrepo"
+title: "MyAwesomeModel-TestRepo"
+name: "MyAwesomeModel-TestRepo"
+author: "blmq"
+author_role: "repository_owner"
+hf_id: "blmq/MyAwesomeModel-TestRepo"
+info_url: "https://huggingface.co/blmq/MyAwesomeModel-TestRepo"
+research: []
+repositories: ["https://huggingface.co/blmq/MyAwesomeModel-TestRepo"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Извлечение признаков"
+modalities: {"input":[],"output":["embedding"]}
+weights: ["pytorch"]
+base_model: null
+license: "mit"
+history: [{"date":"2026-09-27","event":"repository_created","utc":"2026-09-27T21:44:11Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/blmq/MyAwesomeModel-TestRepo","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-27T22-21-20-413962Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# MyAwesomeModel-TestRepo
+
+Извлечение признаков · 2026-09-27 · blmq
+
+[Карточка и README](https://huggingface.co/blmq/MyAwesomeModel-TestRepo) · [Файлы](https://huggingface.co/blmq/MyAwesomeModel-TestRepo/tree/main) · [День](../../README.md)

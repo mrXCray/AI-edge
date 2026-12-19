@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-01/04/senku21x--mot-introspection-adapters"
+title: "mot-introspection-adapters"
+name: "mot-introspection-adapters"
+author: "senku21x"
+author_role: "repository_owner"
+hf_id: "senku21x/mot-introspection-adapters"
+info_url: "https://huggingface.co/senku21x/mot-introspection-adapters"
+research: []
+repositories: ["https://huggingface.co/senku21x/mot-introspection-adapters"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-01","event":"repository_created","utc":"2026-10-01T11:20:53Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/senku21x/mot-introspection-adapters","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-01T12-18-47-741947Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# mot-introspection-adapters
+
+Задача не указана · 2026-10-01 · senku21x
+
+[Карточка и README](https://huggingface.co/senku21x/mot-introspection-adapters) · [Файлы](https://huggingface.co/senku21x/mot-introspection-adapters/tree/main) · [День](../../README.md)

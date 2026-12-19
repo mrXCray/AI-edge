@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-01/d4/lladiga--qwen3.5-4b-seed6828-codenames-player2"
+title: "Qwen3.5-4B-seed6828-codenames-player2"
+name: "Qwen3.5-4B-seed6828-codenames-player2"
+author: "LLADIGA"
+author_role: "repository_owner"
+hf_id: "LLADIGA/Qwen3.5-4B-seed6828-codenames-player2"
+info_url: "https://huggingface.co/LLADIGA/Qwen3.5-4B-seed6828-codenames-player2"
+research: []
+repositories: ["https://huggingface.co/LLADIGA/Qwen3.5-4B-seed6828-codenames-player2"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-01","event":"repository_created","utc":"2026-10-01T05:40:34Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/LLADIGA/Qwen3.5-4B-seed6828-codenames-player2","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-01T06-19-08-62681Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Qwen3.5-4B-seed6828-codenames-player2
+
+Задача не указана · 2026-10-01 · LLADIGA
+
+[Карточка и README](https://huggingface.co/LLADIGA/Qwen3.5-4B-seed6828-codenames-player2) · [Файлы](https://huggingface.co/LLADIGA/Qwen3.5-4B-seed6828-codenames-player2/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-01/85/h3lloworld--ebc-jepa-vitb-event-ssl"
+title: "ebc-jepa-vitb-event-ssl"
+name: "ebc-jepa-vitb-event-ssl"
+author: "h3lloworld"
+author_role: "repository_owner"
+hf_id: "h3lloworld/ebc-jepa-vitb-event-ssl"
+info_url: "https://huggingface.co/h3lloworld/ebc-jepa-vitb-event-ssl"
+research: []
+repositories: ["https://huggingface.co/h3lloworld/ebc-jepa-vitb-event-ssl"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "mit"
+history: [{"date":"2026-10-01","event":"repository_created","utc":"2026-10-01T03:50:53Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/h3lloworld/ebc-jepa-vitb-event-ssl","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-01T04-19-19-754601Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# ebc-jepa-vitb-event-ssl
+
+Задача не указана · 2026-10-01 · h3lloworld
+
+[Карточка и README](https://huggingface.co/h3lloworld/ebc-jepa-vitb-event-ssl) · [Файлы](https://huggingface.co/h3lloworld/ebc-jepa-vitb-event-ssl/tree/main) · [День](../../README.md)

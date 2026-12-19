@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-27/e3/j955229--swift-bonsai-2-uncensor-pq2_0"
+title: "Swift-Bonsai-2-Uncensor-PQ2_0"
+name: "Swift-Bonsai-2-Uncensor-PQ2_0"
+author: "j955229"
+author_role: "repository_owner"
+hf_id: "j955229/Swift-Bonsai-2-Uncensor-PQ2_0"
+info_url: "https://huggingface.co/j955229/Swift-Bonsai-2-Uncensor-PQ2_0"
+research: []
+repositories: ["https://huggingface.co/j955229/Swift-Bonsai-2-Uncensor-PQ2_0"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: "ukisai/Swift-Bonsai-2-GGUF"
+license: "apache-2.0"
+history: [{"date":"2026-09-27","event":"repository_created","utc":"2026-09-27T21:40:09Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/j955229/Swift-Bonsai-2-Uncensor-PQ2_0","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-27T22-21-20-413962Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Swift-Bonsai-2-Uncensor-PQ2_0
+
+Задача не указана · 2026-09-27 · j955229
+
+[Карточка и README](https://huggingface.co/j955229/Swift-Bonsai-2-Uncensor-PQ2_0) · [Файлы](https://huggingface.co/j955229/Swift-Bonsai-2-Uncensor-PQ2_0/tree/main) · [День](../../README.md)

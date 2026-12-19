@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-01/d7/bcdennis--hcd-tinystories-hier-aux"
+title: "hcd-tinystories-hier-aux"
+name: "hcd-tinystories-hier-aux"
+author: "bcdennis"
+author_role: "repository_owner"
+hf_id: "bcdennis/hcd-tinystories-hier-aux"
+info_url: "https://huggingface.co/bcdennis/hcd-tinystories-hier-aux"
+research: []
+repositories: ["https://huggingface.co/bcdennis/hcd-tinystories-hier-aux"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-01","event":"repository_created","utc":"2026-10-01T23:20:14Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/bcdennis/hcd-tinystories-hier-aux","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-02T00-19-18-184149Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# hcd-tinystories-hier-aux
+
+Задача не указана · 2026-10-01 · bcdennis
+
+[Карточка и README](https://huggingface.co/bcdennis/hcd-tinystories-hier-aux) · [Файлы](https://huggingface.co/bcdennis/hcd-tinystories-hier-aux/tree/main) · [День](../../README.md)

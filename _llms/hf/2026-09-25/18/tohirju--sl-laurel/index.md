@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-25/18/tohirju--sl-laurel"
+title: "sl-laurel"
+name: "sl-laurel"
+author: "Tohirju"
+author_role: "repository_owner"
+hf_id: "Tohirju/sl-laurel"
+info_url: "https://huggingface.co/Tohirju/sl-laurel"
+research: []
+repositories: ["https://huggingface.co/Tohirju/sl-laurel"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: "cc-by-nc-4.0"
+history: [{"date":"2026-09-25","event":"repository_created","utc":"2026-09-25T20:44:38Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Tohirju/sl-laurel","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-25T21-19-25-058824Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# sl-laurel
+
+Задача не указана · 2026-09-25 · Tohirju
+
+[Карточка и README](https://huggingface.co/Tohirju/sl-laurel) · [Файлы](https://huggingface.co/Tohirju/sl-laurel/tree/main) · [День](../../README.md)

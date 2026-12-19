@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-30/29/shotoor--gptstyle"
+title: "gptstyle"
+name: "gptstyle"
+author: "SHotoor"
+author_role: "repository_owner"
+hf_id: "SHotoor/gptstyle"
+info_url: "https://huggingface.co/SHotoor/gptstyle"
+research: []
+repositories: ["https://huggingface.co/SHotoor/gptstyle"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-09-30","event":"repository_created","utc":"2026-09-30T18:09:32Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/SHotoor/gptstyle","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-30T18-19-14-644949Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# gptstyle
+
+Задача не указана · 2026-09-30 · SHotoor
+
+[Карточка и README](https://huggingface.co/SHotoor/gptstyle) · [Файлы](https://huggingface.co/SHotoor/gptstyle/tree/main) · [День](../../README.md)

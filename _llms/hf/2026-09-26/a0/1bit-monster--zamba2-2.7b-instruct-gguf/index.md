@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-26/a0/1bit-monster--zamba2-2.7b-instruct-gguf"
+title: "Zamba2-2.7B-instruct-GGUF"
+name: "Zamba2-2.7B-instruct-GGUF"
+author: "1bit-MONSTER"
+author_role: "repository_owner"
+hf_id: "1bit-MONSTER/Zamba2-2.7B-instruct-GGUF"
+info_url: "https://huggingface.co/1bit-MONSTER/Zamba2-2.7B-instruct-GGUF"
+research: []
+repositories: ["https://huggingface.co/1bit-MONSTER/Zamba2-2.7B-instruct-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: "Zyphra/Zamba2-2.7B-instruct"
+license: "apache-2.0"
+history: [{"date":"2026-09-26","event":"repository_created","utc":"2026-09-26T22:08:54Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/1bit-MONSTER/Zamba2-2.7B-instruct-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-26T22-19-49-042475Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Zamba2-2.7B-instruct-GGUF
+
+Задача не указана · 2026-09-26 · 1bit-MONSTER
+
+[Карточка и README](https://huggingface.co/1bit-MONSTER/Zamba2-2.7B-instruct-GGUF) · [Файлы](https://huggingface.co/1bit-MONSTER/Zamba2-2.7B-instruct-GGUF/tree/main) · [День](../../README.md)

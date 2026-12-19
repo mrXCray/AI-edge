@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-09-25/52/mars-retokenization--olmo2-7b-instruct-inv-mse-lastpos-all"
+title: "olmo2-7b-instruct-inv-mse-lastpos-all"
+name: "olmo2-7b-instruct-inv-mse-lastpos-all"
+author: "MARS-Retokenization"
+author_role: "repository_owner"
+hf_id: "MARS-Retokenization/olmo2-7b-instruct-inv-mse-lastpos-all"
+info_url: "https://huggingface.co/MARS-Retokenization/olmo2-7b-instruct-inv-mse-lastpos-all"
+research: ["https://arxiv.org/abs/2503.02174"]
+repositories: ["https://huggingface.co/MARS-Retokenization/olmo2-7b-instruct-inv-mse-lastpos-all"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "allenai/OLMo-2-1124-7B-Instruct"
+license: null
+history: [{"date":"2026-09-25","event":"repository_created","utc":"2026-09-25T15:21:31Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/MARS-Retokenization/olmo2-7b-instruct-inv-mse-lastpos-all","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-25T16-19-50-195046Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# olmo2-7b-instruct-inv-mse-lastpos-all
+
+Задача не указана · 2026-09-25 · MARS-Retokenization
+
+[Карточка и README](https://huggingface.co/MARS-Retokenization/olmo2-7b-instruct-inv-mse-lastpos-all) · [Файлы](https://huggingface.co/MARS-Retokenization/olmo2-7b-instruct-inv-mse-lastpos-all/tree/main) · [День](../../README.md)
+
+[arXiv 2503.02174](https://arxiv.org/abs/2503.02174)

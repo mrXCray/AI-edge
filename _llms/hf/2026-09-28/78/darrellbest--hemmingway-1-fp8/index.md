@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-28/78/darrellbest--hemmingway-1-fp8"
+title: "Hemmingway-1-FP8"
+name: "Hemmingway-1-FP8"
+author: "darrellbest"
+author_role: "repository_owner"
+hf_id: "darrellbest/Hemmingway-1-FP8"
+info_url: "https://huggingface.co/darrellbest/Hemmingway-1-FP8"
+research: []
+repositories: ["https://huggingface.co/darrellbest/Hemmingway-1-FP8"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Ответы по изображению"
+modalities: {"input":["text","image"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "darrellbest/Hemmingway-1-VL"
+license: null
+history: [{"date":"2026-09-28","event":"repository_created","utc":"2026-09-28T18:12:14Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/darrellbest/Hemmingway-1-FP8","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-28T18-21-35-155628Z.csv"]
+tags: ["models","catalog","multimodal","weights"]
+status: "catalog"
+---
+
+# Hemmingway-1-FP8
+
+Ответы по изображению · 2026-09-28 · darrellbest
+
+[Карточка и README](https://huggingface.co/darrellbest/Hemmingway-1-FP8) · [Файлы](https://huggingface.co/darrellbest/Hemmingway-1-FP8/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-28/da/kiteml--close-box-pi0_fast"
+title: "close-box-pi0_fast"
+name: "close-box-pi0_fast"
+author: "kiteml"
+author_role: "repository_owner"
+hf_id: "kiteml/close-box-pi0_fast"
+info_url: "https://huggingface.co/kiteml/close-box-pi0_fast"
+research: []
+repositories: ["https://huggingface.co/kiteml/close-box-pi0_fast"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-09-28","event":"repository_created","utc":"2026-09-28T07:05:55Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/kiteml/close-box-pi0_fast","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-28T07-22-17-812144Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# close-box-pi0_fast
+
+Задача не указана · 2026-09-28 · kiteml
+
+[Карточка и README](https://huggingface.co/kiteml/close-box-pi0_fast) · [Файлы](https://huggingface.co/kiteml/close-box-pi0_fast/tree/main) · [День](../../README.md)

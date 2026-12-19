@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-24/ef/clear-blue-sky--cto08"
+title: "cto08"
+name: "cto08"
+author: "clear-blue-sky"
+author_role: "repository_owner"
+hf_id: "clear-blue-sky/cto08"
+info_url: "https://huggingface.co/clear-blue-sky/cto08"
+research: []
+repositories: ["https://huggingface.co/clear-blue-sky/cto08"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-09-24","event":"repository_created","utc":"2026-09-24T14:42:07Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/clear-blue-sky/cto08","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-24T15-20-01-183254Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# cto08
+
+Задача не указана · 2026-09-24 · clear-blue-sky
+
+[Карточка и README](https://huggingface.co/clear-blue-sky/cto08) · [Файлы](https://huggingface.co/clear-blue-sky/cto08/tree/main) · [День](../../README.md)

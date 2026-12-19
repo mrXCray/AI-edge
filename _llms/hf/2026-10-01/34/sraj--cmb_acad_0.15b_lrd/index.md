@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-01/34/sraj--cmb_acad_0.15b_lrd"
+title: "CMB_Acad_0.15B_LRD"
+name: "CMB_Acad_0.15B_LRD"
+author: "sraj"
+author_role: "repository_owner"
+hf_id: "sraj/CMB_Acad_0.15B_LRD"
+info_url: "https://huggingface.co/sraj/CMB_Acad_0.15B_LRD"
+research: []
+repositories: ["https://huggingface.co/sraj/CMB_Acad_0.15B_LRD"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["pytorch","safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-01","event":"repository_created","utc":"2026-10-01T07:28:58Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/sraj/CMB_Acad_0.15B_LRD","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-01T08-19-12-931882Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# CMB_Acad_0.15B_LRD
+
+Задача не указана · 2026-10-01 · sraj
+
+[Карточка и README](https://huggingface.co/sraj/CMB_Acad_0.15B_LRD) · [Файлы](https://huggingface.co/sraj/CMB_Acad_0.15B_LRD/tree/main) · [День](../../README.md)

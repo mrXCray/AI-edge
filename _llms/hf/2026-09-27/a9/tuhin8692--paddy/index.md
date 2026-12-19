@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-27/a9/tuhin8692--paddy"
+title: "paddy"
+name: "paddy"
+author: "Tuhin8692"
+author_role: "repository_owner"
+hf_id: "Tuhin8692/paddy"
+info_url: "https://huggingface.co/Tuhin8692/paddy"
+research: []
+repositories: ["https://huggingface.co/Tuhin8692/paddy"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-09-27","event":"repository_created","utc":"2026-09-27T15:32:15Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Tuhin8692/paddy","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-27T16-20-04-378447Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# paddy
+
+Задача не указана · 2026-09-27 · Tuhin8692
+
+[Карточка и README](https://huggingface.co/Tuhin8692/paddy) · [Файлы](https://huggingface.co/Tuhin8692/paddy/tree/main) · [День](../../README.md)

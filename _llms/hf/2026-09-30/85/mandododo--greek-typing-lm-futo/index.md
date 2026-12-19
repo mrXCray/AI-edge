@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-30/85/mandododo--greek-typing-lm-futo"
+title: "greek-typing-lm-futo"
+name: "greek-typing-lm-futo"
+author: "mandododo"
+author_role: "repository_owner"
+hf_id: "mandododo/greek-typing-lm-futo"
+info_url: "https://huggingface.co/mandododo/greek-typing-lm-futo"
+research: []
+repositories: ["https://huggingface.co/mandododo/greek-typing-lm-futo"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["gguf","safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-09-30","event":"repository_created","utc":"2026-09-30T16:41:27Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mandododo/greek-typing-lm-futo","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-30T17-19-14-674329Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# greek-typing-lm-futo
+
+Генерация текста · 2026-09-30 · mandododo
+
+[Карточка и README](https://huggingface.co/mandododo/greek-typing-lm-futo) · [Файлы](https://huggingface.co/mandododo/greek-typing-lm-futo/tree/main) · [День](../../README.md)

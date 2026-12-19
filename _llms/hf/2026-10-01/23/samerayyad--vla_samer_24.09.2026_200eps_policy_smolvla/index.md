@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-10-01/23/samerayyad--vla_samer_24.09.2026_200eps_policy_smolvla"
+title: "VLA_Samer_24.09.2026_200eps_policy_SmolVLA"
+name: "VLA_Samer_24.09.2026_200eps_policy_SmolVLA"
+author: "SamerAyyad"
+author_role: "repository_owner"
+hf_id: "SamerAyyad/VLA_Samer_24.09.2026_200eps_policy_SmolVLA"
+info_url: "https://huggingface.co/SamerAyyad/VLA_Samer_24.09.2026_200eps_policy_SmolVLA"
+research: ["https://arxiv.org/abs/2506.01844"]
+repositories: ["https://huggingface.co/SamerAyyad/VLA_Samer_24.09.2026_200eps_policy_SmolVLA"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "lerobot/smolvla_base"
+license: null
+history: [{"date":"2026-10-01","event":"repository_created","utc":"2026-10-01T15:02:01Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/SamerAyyad/VLA_Samer_24.09.2026_200eps_policy_SmolVLA","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-01T15-21-06-9254Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# VLA_Samer_24.09.2026_200eps_policy_SmolVLA
+
+Задача не указана · 2026-10-01 · SamerAyyad
+
+[Карточка и README](https://huggingface.co/SamerAyyad/VLA_Samer_24.09.2026_200eps_policy_SmolVLA) · [Файлы](https://huggingface.co/SamerAyyad/VLA_Samer_24.09.2026_200eps_policy_SmolVLA/tree/main) · [День](../../README.md)
+
+[arXiv 2506.01844](https://arxiv.org/abs/2506.01844)

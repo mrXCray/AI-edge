@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-09-26/5e/0x795e2795--basalt-alpha-24b-a3.8b-it-qat-w4a16-ct"
+title: "Basalt-Alpha-24B-A3.8B-it-qat-w4a16-ct"
+name: "Basalt-Alpha-24B-A3.8B-it-qat-w4a16-ct"
+author: "0x795E2795"
+author_role: "repository_owner"
+hf_id: "0x795E2795/Basalt-Alpha-24B-A3.8B-it-qat-w4a16-ct"
+info_url: "https://huggingface.co/0x795E2795/Basalt-Alpha-24B-A3.8B-it-qat-w4a16-ct"
+research: []
+repositories: ["https://huggingface.co/0x795E2795/Basalt-Alpha-24B-A3.8B-it-qat-w4a16-ct"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "google/gemma-4-26B-A4B"
+license: null
+history: [{"date":"2026-09-26","event":"repository_created","utc":"2026-09-26T06:29:08Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/0x795E2795/Basalt-Alpha-24B-A3.8B-it-qat-w4a16-ct","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-26T07-19-49-095774Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Basalt-Alpha-24B-A3.8B-it-qat-w4a16-ct
+
+Генерация текста · 2026-09-26 · 0x795E2795
+
+[Карточка и README](https://huggingface.co/0x795E2795/Basalt-Alpha-24B-A3.8B-it-qat-w4a16-ct) · [Файлы](https://huggingface.co/0x795E2795/Basalt-Alpha-24B-A3.8B-it-qat-w4a16-ct/tree/main) · [День](../../README.md)
