@@ -1,0 +1,74 @@
+{
+  "en": [
+    "new AI research neural architecture training inference chips",
+    "open weights model released Hugging Face language multimodal",
+    "new image video LoRA models Civitai Kie.ai SpicyAPI changelog NSFW",
+    "AI customer case study deployed company automation production results",
+    "CISO AI agent security threat research incidents governance enterprise controls",
+    "enterprise AI management platform launch product AI CIO"
+  ],
+  "zh": [
+    "人工智能 最新研究 大模型 架构 训练 推理 芯片 发布",
+    "魔搭 HuggingFace 大模型 开源 权重 发布",
+    "新模型 视频 图像 LoRA 模型 上线 可灵 哩布",
+    "企业 人工智能 落地 应用 案例 提效 工厂",
+    "大模型 智能体 安全 风险 企业 治理 事件",
+    "企业级 AI 平台 产品 发布 智能体 管理"
+  ],
+  "de": [
+    "KI Forschung neue Architektur Training Inferenz KI Chips",
+    "offene KI Modelle veröffentlicht Hugging Face Gewichte",
+    "neue Bildmodelle Video KI LoRA Civitai veröffentlicht",
+    "Unternehmen KI Praxisbeispiel setzt KI ein Produktion Einsparung",
+    "KI Agenten Sicherheit Angriffe Vorfälle Governance BSI",
+    "Unternehmen neue KI Plattform Software KI Verwaltung Einführung"
+  ],
+  "it": [
+    "ricerca intelligenza artificiale nuova architettura addestramento chip inferenza",
+    "rilasciato nuovo modello aperto pesi intelligenza artificiale Hugging Face",
+    "nuovi modelli immagini video LoRA Civitai intelligenza artificiale",
+    "aziende caso di successo utilizza intelligenza artificiale risultati produzione",
+    "sicurezza AI agenti attacchi incidenti governance imprese",
+    "nuova piattaforma aziendale software intelligenza artificiale gestione agenti"
+  ],
+  "sr": [
+    "вештачка интелигенција истраживање архитектура обука чипови Србија",
+    "објављен нови језички модел вештачке интелигенције отворен српски",
+    "нови модели за генерисање слика видеа вештачка интелигенција LoRA",
+    "предузећа примена вештачке интелигенције компанија резултати",
+    "безбедност вештачка интелигенција напади ризик заштита података",
+    "нова платформа управљање вештачком интелигенцијом софтвер компаније"
+  ],
+  "ru": [
+    "исследование новая архитектура нейросетей обучение инференс чипы ИИ",
+    "вышла модель открытые веса Hugging Face нейросеть",
+    "новая модель видео изображения LoRA Civitai Kie нейросети релиз",
+    "компания внедрила искусственный интеллект эффект на производстве кейс",
+    "ИИ безопасность агентов CISO атаки инциденты управление рисками",
+    "российские разработчики представили платформу корпоративного ИИ управление агентами"
+  ],
+  "hi": [
+    "कृत्रिम बुद्धिमत्ता नया शोध एआई चिप मॉडल प्रशिक्षण आर्किटेक्चर",
+    "नया ओपन सोर्स एआई मॉडल लॉन्च हगिंग फेस भारतीय भाषा",
+    "इमेज वीडियो जनरेशन एआई मॉडल लॉन्च LoRA",
+    "कंपनी ने एआई का इस्तेमाल किया उत्पादन समय बचत सफलता",
+    "एआई साइबर सुरक्षा हमले खतरे कंपनियों के लिए दिशानिर्देश",
+    "नया एंटरप्राइज एआई प्लेटफॉर्म लॉन्च कंपनियों के लिए सॉफ्टवेयर"
+  ],
+  "zh-Hant": [
+    "人工智慧 研究 新架構 訓練 推論 晶片 發表",
+    "開源模型 釋出 權重 台灣 Hugging Face",
+    "影像生成 影片 模型 新版 LoRA 推出",
+    "企業 導入 人工智慧 成效 案例 製造",
+    "企業 AI 資安 治理 攻擊 風險 智慧代理",
+    "企業 AI 管理 新平台 推出 代理人 軟體"
+  ],
+  "sr-Latn": [
+    "istraživanje veštačka inteligencija obuka čipovi nova arhitektura Srbija",
+    "novi jezički model veštačke inteligencije otvoren Hugging Face Srbija",
+    "novi modeli za generisanje slika i videa veštačka inteligencija LoRA",
+    "kompanija uvela veštačku inteligenciju primer primene u proizvodnji Srbija",
+    "bezbednost veštačka inteligencija napadi incidenti rizici preduzeća",
+    "nova AI platforma softver za upravljanje veštačkom inteligencijom kompanije"
+  ]
+}
