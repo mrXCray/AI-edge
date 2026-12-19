@@ -181,3 +181,9 @@ tags:
 | 2026-12-19 | [vinayak113/CartEdit-2B-V3-AutoScientist](../../_llms/vinayak113--cartedit-2b-v3-autoscientist/index.md) | Требует проверки |
 | 2026-12-19 | [vinayak113/CartEdit-4B-AutoScientist](../../_llms/vinayak113--cartedit-4b-autoscientist/index.md) | Требует проверки |
 | 2026-12-19 | [xdrafale/Nova-BlueTeam-32B](../../_llms/xdrafale--nova-blueteam-32b/index.md) | Требует проверки |
+
+## Дополнительные карточки по неделям
+
+[2026-W51 (2076)](hf-lora-2026-W51.md) · [2026-W50 (2423)](hf-lora-2026-W50.md) · [2026-W49 (2272)](hf-lora-2026-W49.md) · [2026-W48 (2299)](hf-lora-2026-W48.md) · [2026-W47 (1748)](hf-lora-2026-W47.md) · [2026-W46 (2014)](hf-lora-2026-W46.md) · [2026-W45 (1769)](hf-lora-2026-W45.md) · [2026-W44 (1814)](hf-lora-2026-W44.md) · [2026-W43 (1864)](hf-lora-2026-W43.md) · [2026-W42 (1942)](hf-lora-2026-W42.md) · [2026-W41 (1927)](hf-lora-2026-W41.md) · [2026-W40 (2234)](hf-lora-2026-W40.md) · [2026-W39 (1060)](hf-lora-2026-W39.md)
+
+[Дополнительные метки по дням в выгрузке HF](../../_llms/hf/README.md) · 25 442

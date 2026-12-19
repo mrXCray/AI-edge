@@ -1,6 +1,6 @@
 # Реестр моделей
 
-[Почасовые выгрузки Hugging Face по дням](hf/README.md)
+[Дополнительные репозитории Hugging Face по дням](hf/README.md) · 318 534 новых карточек сверх основной таблицы ниже.
 
 [Книга](../README.md) · [LoRA](../catalog/models/lora.md) · [NSFW](../catalog/models/nsfw.md) · [Выборка HF](../_sources/hf.md) · [Почасовые списки](../_sources/hours.md)
 

@@ -34,25 +34,29 @@
       "articles": 3,
       "models": 392,
       "papers": 2104,
-      "events": 11
+      "events": 11,
+      "additional_hf": 11909
     },
     "2026-W40": {
       "articles": 2,
       "models": 140,
       "papers": 3017,
-      "events": 13
+      "events": 13,
+      "additional_hf": 26317
     },
     "2026-W41": {
       "articles": 2,
       "models": 168,
       "papers": 2381,
-      "events": 9
+      "events": 9,
+      "additional_hf": 25810
     },
     "2026-W42": {
       "articles": 2,
       "models": 230,
       "papers": 2364,
-      "events": 10
+      "events": 10,
+      "additional_hf": 26602
     },
     "2026-W43": {
       "articles": 4,
@@ -60,13 +64,15 @@
       "papers": 2140,
       "events": 9,
       "kie_events": 3,
-      "kie_new_routes": 1
+      "kie_new_routes": 1,
+      "additional_hf": 24797
     },
     "2026-W44": {
       "articles": 2,
       "models": 243,
       "papers": 2009,
-      "events": 11
+      "events": 11,
+      "additional_hf": 24900
     },
     "2026-W45": {
       "articles": 3,
@@ -74,7 +80,8 @@
       "papers": 2051,
       "events": 13,
       "kie_events": 1,
-      "kie_new_routes": 0
+      "kie_new_routes": 0,
+      "additional_hf": 23593
     },
     "2026-W46": {
       "articles": 3,
@@ -82,7 +89,8 @@
       "papers": 1568,
       "events": 10,
       "kie_events": 2,
-      "kie_new_routes": 1
+      "kie_new_routes": 1,
+      "additional_hf": 24087
     },
     "2026-W47": {
       "articles": 4,
@@ -90,7 +98,8 @@
       "papers": 2053,
       "events": 9,
       "kie_events": 7,
-      "kie_new_routes": 2
+      "kie_new_routes": 2,
+      "additional_hf": 23212
     },
     "2026-W48": {
       "articles": 6,
@@ -98,7 +107,8 @@
       "papers": 2326,
       "events": 10,
       "kie_events": 3,
-      "kie_new_routes": 2
+      "kie_new_routes": 2,
+      "additional_hf": 32524
     },
     "2026-W49": {
       "articles": 4,
@@ -106,19 +116,22 @@
       "papers": 2659,
       "events": 5,
       "kie_events": 2,
-      "kie_new_routes": 2
+      "kie_new_routes": 2,
+      "additional_hf": 25383
     },
     "2026-W50": {
       "articles": 4,
       "models": 337,
       "papers": 2248,
-      "events": 6
+      "events": 6,
+      "additional_hf": 26926
     },
     "2026-W51": {
       "articles": 14,
       "models": 370,
       "papers": 1481,
-      "events": 11
+      "events": 11,
+      "additional_hf": 22474
     }
   },
   "initial_totals": {
@@ -135,7 +148,6 @@
   },
   "open_tasks": [
     "finish-week-51",
-    "index-hourly-models",
     "resolve-civitai",
     "readmes-and-translations",
     "retry-attachments",
@@ -166,6 +178,22 @@
     "primary_search_queries": 162,
     "search_hits_before_deduplication": 1748,
     "source_cards": 90,
-    "unverified_search_links": 879
-  }
+    "unverified_search_links": 879,
+    "hf_tag_references": 865,
+    "papers_with_hf_tags": 338,
+    "all_cards_including_archives": 321890,
+    "all_cards_unpacked_in_git": 34812
+  },
+  "ghlists": {
+    "files": 2069,
+    "rows": 381085,
+    "catalog_ids": 320543,
+    "overlap": 2009,
+    "new": 318534,
+    "loRA": 25442,
+    "nsfw": 418,
+    "unpacked": 31456,
+    "packed": 287078
+  },
+  "last_review": "2026-12-20"
 }
