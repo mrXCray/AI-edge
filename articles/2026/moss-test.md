@@ -9,9 +9,14 @@ sources:
 - https://arxiv.org/abs/2610.23374
 - https://huggingface.co/datasets/OpenMOSS-Team/LongLongTextBench
 - https://huggingface.co/datasets/OpenMOSS-Team/RealLayoutArena
+- https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/layout-bboxes.webp
+- https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/layout-control.webp
+- https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/text-rendering.webp
+- https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/geometric-art.webp
 languages:
 - en
 tags:
+- inference
 - evaluation
 - media
 - research
@@ -33,6 +38,42 @@ text_type: original_analysis_ru
 Разметьте строки и ожидаемую привязку каждой строки к элементу макета. Сравните [MOSS-Image-Base](../../_llms/openmoss-team--moss-image-base/index.md) с дообученной версией при одинаковом размере изображения. Если используете распознавание текста, вручную проверьте выборку расхождений. Ошибки OCR иначе попадут в оценку генератора.
 
 [LongLongTextBench](https://huggingface.co/datasets/OpenMOSS-Team/LongLongTextBench) · [RealLayoutArena](https://huggingface.co/datasets/OpenMOSS-Team/RealLayoutArena)
+
+## Как отдельно измерить ошибки текста и расположения
+
+Откройте [тестовый макет](../../_documents/moss-layout-1024.json). В нём три области. Вверху должно быть написано «НОЧНОЕ НЕБО», посередине — схема орбит, внизу — «19:30 · ЗАЛ № 7». Точка, двоеточие и знак номера позволяют заметить ошибки в коротких строках. Пример составлен для этой проверки. Иллюстрации ниже взяты у авторов и показывают другие задания.
+
+Вставьте JSON целиком в поле запроса Gradio и задайте холст 1024 × 1024. Для каждой версии модели сделайте серию с одинаковым набором начальных значений генератора случайных чисел. В контрольном варианте оставьте описание и точный текст строк, убрав явные координаты. Запишите версию весов, число шагов и разрешение.
+
+В формате `yxyx` сначала задаётся верхняя граница, затем левая, нижняя и правая. В `abs_centralized` начало координат расположено в центре. Поэтому прямоугольник заголовка `[-448, -432, -320, 432]` на холсте 1024 × 1024 занимает пиксели от 80 до 944 по горизонтали и от 64 до 192 по вертикали. Увеличение X смещает элемент вправо, увеличение Y — вниз.
+
+| Проверка | Как посчитать |
+| --- | --- |
+| Точный текст | Доля строк с полным совпадением, включая пунктуацию. Отдельно проверить подмену кириллицы похожими латинскими буквами. |
+| Положение | Для каждой распознанной строки проверить, попал ли центр рамки в отведённую область. Отдельно считать пропуски. |
+| Готовность к публикации | Доля изображений, где обе строки одновременно точны, расположены в своих областях и отсутствуют лишние надписи. |
+
+## Память и время
+
+В [README авторов](../../_llms/openmoss-team--moss-image-base/readme.md) для профиля `minimal` приведён замер при 50 шагах и одном изображении 1024 × 1024. Пик выделенной памяти GPU составил 3,65 ГиБ, зарезервированной — 3,85 ГиБ. Занято 14 ГиБ системной памяти с учётом файлового кеша. В этом режиме веса DiT остаются в оперативной памяти, а части модели для обработки текста и декодирования читаются по мере необходимости. Замер относится к конкретной конфигурации. При сравнении режимов разделяйте холодный старт и повторные запросы.
+
+## Примеры OpenMOSS
+
+**Рамки элементов макета** · [оригинал](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/layout-bboxes.webp)
+
+![Рамки элементов макета](../../_media/moss-layout-bboxes.webp)
+
+**Управление расположением элементов** · [оригинал](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/layout-control.webp)
+
+![Управление расположением элементов](../../_media/moss-layout-control.webp)
+
+**Воспроизведение надписей** · [оригинал](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/text-rendering.webp)
+
+![Воспроизведение надписей](../../_media/moss-text-rendering.webp)
+
+**Геометрическая композиция** · [оригинал](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/geometric-art.webp)
+
+![Геометрическая композиция](../../_media/moss-geometric-art.webp)
 
 ## Связанные материалы
 

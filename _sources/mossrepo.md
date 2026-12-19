@@ -9,6 +9,10 @@ sources:
 - https://huggingface.co/datasets/OpenMOSS-Team/LongLongTextBench
 - https://huggingface.co/datasets/OpenMOSS-Team/RealLayoutArena
 - https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/README.md
+- https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/layout-bboxes.webp
+- https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/layout-control.webp
+- https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/text-rendering.webp
+- https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/geometric-art.webp
 tags:
 - source
 ---
@@ -33,3 +37,5 @@ OpenMOSS · GitHub · en · проверено 2026-12-19
 - [Как проверить генератор на длинном тексте и вёрстке](../articles/2026/moss-test.md)
 
 [LongLongTextBench](https://huggingface.co/datasets/OpenMOSS-Team/LongLongTextBench) · [RealLayoutArena](https://huggingface.co/datasets/OpenMOSS-Team/RealLayoutArena)
+
+[Иллюстрации и контрольные суммы](../_media/README.md) · [Проверочный макет](../_documents/moss-layout-1024.json)

@@ -1,0 +1,45 @@
+{
+  "summary": {
+    "meta": [
+      "poster"
+    ],
+    "canvas": "single",
+    "caption": "Minimalist Russian astronomy lecture poster. Ivory paper, dark navy lettering, a copper orbital diagram. No additional text."
+  },
+  "items": [
+    {
+      "label": "text",
+      "caption": "Centered two-word heading in dark blue.",
+      "text": "НОЧНОЕ НЕБО",
+      "bbox": [
+        -448,
+        -432,
+        -320,
+        432
+      ]
+    },
+    {
+      "label": "object",
+      "caption": "Copper circles representing planetary orbits, with a central star.",
+      "bbox": [
+        -266,
+        -300,
+        254,
+        300
+      ]
+    },
+    {
+      "label": "text",
+      "caption": "Centered time and hall number. Use the exact punctuation.",
+      "text": "19:30 · ЗАЛ № 7",
+      "bbox": [
+        312,
+        -410,
+        430,
+        410
+      ]
+    }
+  ],
+  "bbox_coord_space": "abs_centralized",
+  "bbox_format": "yxyx"
+}
