@@ -1,0 +1,76 @@
+name: Materialize Obsidian cards
+on:
+  push:
+    branches: [obsidian-cards-5b549bcf]
+    paths: ['.github/workflows/materialize-hf.yml']
+permissions:
+  contents: write
+jobs:
+  migrate:
+    if: github.repository == 'mrXCray/AI-edge' && github.ref == 'refs/heads/obsidian-cards-5b549bcf'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          fetch-depth: 2
+      - name: Validate source and materialize the day folders
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = 5b549bcf075718d0b6d2414218ee2684f833666b
+          test "$(git diff --name-only HEAD^ HEAD)" = .github/workflows/materialize-hf.yml
+          python3 -I - <<'PY'
+          from pathlib import Path
+          import hashlib, tarfile, re, json, subprocess
+          P=Path
+          hf=P('_llms/hf')
+          assert not hf.is_symlink()
+          meta=json.loads((hf/'days.json').read_text())
+          got=0
+          for d,t in meta['dates'].items():
+              assert re.fullmatch('2026-[0-9]{2}-[0-9]{2}',d)
+              if not t.get('sha256'):continue
+              where=hf/d
+              assert not where.is_symlink()
+              archive=where/'cards.tar.xz'
+              assert hashlib.sha256(archive.read_bytes()).hexdigest()==t['sha256']
+              entries={};files=set()
+              with tarfile.open(archive,'r|xz') as tf:
+                  for el in tf:
+                      assert el.isfile() and el.size<1048576 and re.fullmatch(r'[0-9a-f]{2}/[\w.-]+--[\w.-]+/index\.md',el.name)
+                      p=where/el.name
+                      assert not any(a.is_symlink() for a in p.parents) and not p.is_symlink()
+                      assert el.name.casefold() not in files
+                      files.add(el.name.casefold())
+                      b=tf.extractfile(el).read()
+                      name=json.loads(b.decode().split('\nhf_id: ',1)[1].splitlines()[0])
+                      assert re.fullmatch(r'[\w.-]+/[\w.-]+',name) and name not in entries
+                      entries[name]=el.name
+                      p.parent.mkdir(parents=True,exist_ok=True)
+                      if p.exists():assert p.read_bytes()==b
+                      else:
+                          with p.open('xb') as f:f.write(b)
+              assert len(entries)==t['n']
+              orig=(where/'README.md').read_text()
+              head,rest=orig.split('[Папки с карточками]',1)
+              listing=rest.split('## Репозитории\n\n',1)[1]
+              def local(m):
+                  return '- ['+m[1]+']('+entries.pop(m[1])+')'
+              listing=re.sub(r'^- \[([\w.-]+/[\w.-]+)\]\(https://huggingface.co/\1\)',local,listing,flags=re.M)
+              assert not entries
+              result=head.replace('В архиве новых карточек','Отдельных новых карточек')+'## Новые карточки\n\n'+listing
+              (where/'README.md').write_text(result)
+              archive.unlink()
+              got+=t['n']
+          print('Expanded',got,flush=True)
+          assert got==287078
+          subprocess.run(['git','-c','gc.auto=0','add','-A','--','_llms/hf'],check=True)
+          root=subprocess.check_output(['git','write-tree']).decode().strip()
+          for d,t in meta['dates'].items():
+              actual=subprocess.check_output(['git','rev-parse',root+':_llms/hf/'+d]).decode().strip()
+              assert actual==t['tree'], (d,actual,t['tree'])
+          print('Verified',root,flush=True)
+          PY
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" -c gc.auto=0 commit -qm "Materialize and verify 287078 model cards"
+          git -c pack.threads=2 push origin HEAD:refs/heads/obsidian-cards-5b549bcf
