@@ -1,0 +1,32 @@
+name: Save AI-edge source documents
+on:
+  push:
+    branches: [source-snapshots-be71442d]
+    paths: ['.github/workflows/save-originals.yml']
+permissions:
+  contents: write
+jobs:
+  collect:
+    if: github.repository == 'mrXCray/AI-edge' && github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          sparse-checkout: |
+            _agent/translations
+            _agent/tools
+            _documents
+          fetch-depth: 1
+      - run: |
+          python3 -m venv "$RUNNER_TEMP/collect"
+          "$RUNNER_TEMP/collect/bin/pip" -q install trafilatura==2.0.0
+          "$RUNNER_TEMP/collect/bin/python" -I _agent/tools/snapshot_sources.py
+      - name: Record snapshots for verification
+        run: |
+          set -euo pipefail
+          git add -- _agent/translations/capture.json
+          if test -d _documents/originals; then git add -- _documents/originals; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" -c gc.auto=0 commit -qm "Collect public documents and record download results"
+          git push origin HEAD:refs/heads/source-snapshots-be71442d
+
