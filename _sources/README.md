@@ -70,6 +70,26 @@ sources:
 - https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf
 - https://arxiv.org/abs/2612.23866
 - https://arxiv.org/abs/2612.25636
+- https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209
+- https://arxiv.org/pdf/2512.04198
+- https://www.ithome.com.tw/news/181165
+- https://www.ithome.com.tw/news/180800
+- https://arxiv.org/abs/2611.26553
+- https://www.rivista.ai/2026/12/01/agenti-ai-62-incidenti-su-72-senza-hacker-la-ricerca-di-texas-am-mette-in-discussione-la-sicurezza-delle-imprese/
+- https://digital.ai/zh-TW/press-releases/digital-ai-release-26-3-brings-ai-agents-into-governed-enterprise-delivery/
+- https://digital.ai/press-releases/digital-ai-release-26-3-brings-ai-agents-into-governed-enterprise-delivery/
+- https://docs.digital.ai/release/docs/release-notes/release-notes-release
+- https://www.trendmicro.com/zh_tw/about/newsroom/press-releases/2026/2026-11-03.html
+- https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/
+- https://publikacije.stat.gov.rs/G2026/Pdf/G202616021.pdf#page=77
+- https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises
+- https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/
+- https://itsamachar.careertoolkit.in/tcs-future-ready-manufacturing-study-2026/
+- https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains
+- https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf
+- https://neyrolearn.cloud/news/civitai--3054727-lowpolystyle-minimax-moss-krea2-zit-sd/
+- https://neyrolearn.cloud/news/civitai--3081769-cxy-kiss-h3/
+- https://neyrolearn.cloud/news/civitai--2250321-beauty-nswf/
 ---
 
 # Источники
@@ -82,6 +102,9 @@ sources:
 
 ## Русский
 
+- [NeyroLearn · LowPolyStyle — LoRA для MiniMax H3: 3D low-poly стиль](nl-3054727.md)
+- [NeyroLearn · Cxy Kiss H3 — LoRA для MiniMax H3: сцены поцелуев в видео](nl-3081769.md)
+- [NeyroLearn · BEAUTY NSWF — LoRA для Krea 2: бьюти и гламур эстетика](nl-2250321.md)
 - [VK Tech · VK Tech выпустил новую версию платформы корпоративного ИИ VK AI Space](vk.md)
 - [ОМК · ОМК благодаря нейросетям стала прогнозировать поломки оборудования на производстве за 12 часов](omk.md)
 
@@ -94,6 +117,9 @@ sources:
 - [DeepSeek · GitHub · Изменения библиотек преобразования запросов](deepcode.md)
 - [DeepSeek · Hugging Face · Карточка октябрьской версии Flash](q41.md)
 - [DeepSeek · Hugging Face · Веса, формат запросов и тесты декабрьского выпуска](deepm.md)
+- [Digital.ai · Digital.ai Release 26.3 включает агентов в управляемую поставку ПО](digital-press.md)
+- [Digital.ai · Изменения и ограничения в ветке 26.3.x](digital-docs.md)
+- [Eurostat · Использование искусственного интеллекта на предприятиях](eu-stat.md)
 - [GitHub Changelog · Начало подключения Kimi K3.1 Pro к Copilot](kc.md)
 - [Google · Применение Gemini Titanium в киберзащите](titan.md)
 - [Google DeepMind · Genie 4 и интерактивное моделирование мира в реальном времени](gens.md)
@@ -110,6 +136,8 @@ sources:
 - [Jina AI · arXiv · Выбор ответа по состоянию модели до генерации текста](jpaper.md)
 - [Kie.ai · Какую версию обслуживает маршрут DeepSeek на Kie.ai](kiedeep.md)
 - [Kimi Team · Технический отчёт о предшествующей версии Kimi K3](kimipdf.md)
+- [M. Wang, M. Alam, K. Nakka, N. Saxena · Воспроизведение инцидентов с ИИ-агентами, аудит и расследование](rogue.md)
+- [MIT News · Как снизить потребление памяти и энергии после развёртывания](mit-not.md)
 - [Mandiant · Google Cloud · Перепродажа доступа к чужим облачным ресурсам и моделям](sec1.md)
 - [Mistral AI · Предварительный выпуск двух моделей семейства Mistral 5](mistral.md)
 - [Mistral AI · Hugging Face · Архитектура и требования Nano](m5n.md)
@@ -128,13 +156,20 @@ sources:
 - [ServiceNow AI · Hugging Face Papers · Как дообучали агента для корпоративных задач](hfass.md)
 - [ServiceNow AI · arXiv · Корпоративный агент и выбор учебных задач](apaper.md)
 - [Siemens · Siemens предлагает единый порядок выпуска приложений, созданных агентами](siemens.md)
+- [TCS и AMD · Исследование готовности промышленности к будущему, 2026](tcs-study.md)
+- [Tata Consultancy Services · Рост маржи у 86% опрошенных производителей с ИИ в производстве](tcs.md)
+- [V. Subramaniam et al. · Сеть Тесея (как корабль)](not-paper.md)
 - [te-sla · Hugging Face · Карточка многоязычного энкодера TeslaXLM](tx.md)
 - [vLLM · инженерный блог · Как обслуживать запросы к Kimi K3.1 Pro](kimiv.md)
 - [Университет Белграда · Hugging Face · Сербские языковые ресурсы и векторные модели](srhf.md)
 
 ## Китайский
 
+- [Digital.ai · Включение ИИ-агентов в управляемую поставку ПО](digital-tw.md)
 - [Kuaishou Technology · Неаудированные результаты Kuaishou за III квартал 2026 года](asi.md)
+- [Trend Micro · TrendAI о рисках неучтённых процессов с участием агентов](trendai.md)
+- [iThome · Исследователи MIT меняют архитектуру для снижения энергопотребления](not-tw.md)
+- [iThome · В Тайваньском университете разработали энергоэффективный чип для обучения трансформеров на устройствах](ntu-chip.md)
 - [北京日报 · Пекинская комиссия по науке и технологиям · Как компании превращают расходы на токены в производственный результат](cn.md)
 
 ## Немецкий
@@ -147,18 +182,23 @@ sources:
 
 - [Istat · ИТ и связь на итальянских предприятиях в 2026 году](gov.md)
 - [Istat · отчёт · Статистический отчёт и методика наблюдения](italy.md)
+- [Rivista AI · В 62 из 72 инцидентов с ИИ-агентами не участвовали злоумышленники](rogue-it.md)
 - [UFCS · Швейцария · Швейцарский центр кибербезопасности призывает компании учитывать атаки с агентами](bacs.md)
 
 ## Сербский
 
 - [Društvo za informatiku Srbije · Сербский стартап Intrascope разработал платформу управления ИИ](serb.md)
+- [Društvo za informatiku Srbije · Каждое третье предприятие ЕС использовало ИИ в 2026 году](eu-dis.md)
 - [Netokracija Srbija · Интервью о развитии сербской платформы управления ИИ](neto.md)
 - [UNS Press centar · Новые модели и инструменты TESLA для сербского языка](tsl.md)
 - [te-sla · Hugging Face · Карточка компактного энкодера XLMali](xm.md)
 - [te-sla · Hugging Face · Карточка модели заполнения пропусков](t81.md)
+- [Републички завод за статистику Србије · Использование ИКТ на предприятиях Сербии](srs.md)
+- [Републички завод за статистику Србије · Использование ИКТ в Республике Сербия в 2026 году, раздел 2.3.6](srs-pdf.md)
 - [Удружење новинара Србије · Презентация языковых моделей проекта TESLA в пресс-центре УНС](tesla.md)
 
 ## Хинди
 
+- [IT Samachar · По данным TCS, у 86% производителей, применяющих ИИ, выросла маржа](tcs-hi.md)
 - [जनतास्कोप · Jantascope · IBM открыла архитектуру CoFrNets](cofrhi.md)
 - [प्रभासाक्षी · Prabhasakshi · По словам Прии Наир, ИИ вдвое сократил цикл разработки продуктов HUL](hul.md)

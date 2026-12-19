@@ -7,8 +7,8 @@
 | Неделя | Карточки | С меткой LoRA | Сервисы |
 | --- | ---: | ---: | --- |
 | [2026-W51](../catalog/models/2026-W51.md) | 370 | 29 | [Журнал](../catalog/services/2026-W51.md) |
-| [2026-W50](../catalog/models/2026-W50.md) | 335 | 31 | [Журнал](../catalog/services/2026-W50.md) |
-| [2026-W49](../catalog/models/2026-W49.md) | 274 | 8 | [Журнал](../catalog/services/2026-W49.md) |
+| [2026-W50](../catalog/models/2026-W50.md) | 337 | 33 | [Журнал](../catalog/services/2026-W50.md) |
+| [2026-W49](../catalog/models/2026-W49.md) | 275 | 9 | [Журнал](../catalog/services/2026-W49.md) |
 | [2026-W48](../catalog/models/2026-W48.md) | 227 | 6 | [Журнал](../catalog/services/2026-W48.md) |
 | [2026-W47](../catalog/models/2026-W47.md) | 276 | 3 | [Журнал](../catalog/services/2026-W47.md) |
 | [2026-W46](../catalog/models/2026-W46.md) | 252 | 6 | [Журнал](../catalog/services/2026-W46.md) |
@@ -38,8 +38,11 @@
 | 2026-11-26 | [Tesla81](te-sla--tesla81/index.md) | Восстановление пропусков в сербском тексте |
 | 2026-11-26 | [TeslaXLM](te-sla--teslaxlm/index.md) | Контекстные представления сербского текста |
 | 2026-11-26 | [XLMali](te-sla--xlmali/index.md) | Контекстные представления сербского текста |
+| 2026-12-03 | [BEAUTY NSWF](civitai--2250321/index.md) | Портретная фотография и стилизация освещения |
 | 2026-12-03 | [Qwen4-35B-A3B](qwen--qwen4-35b-a3b/index.md) | Длинный контекст и мультимодальные агентные задачи |
 | 2026-12-12 | [DeepSeek-V4.1-Flash-1214](deepseek-ai--deepseek-v4.1-flash-1214/index.md) | Программирование, работа с изображениями и вызовы инструментов |
+| 2026-12-12 | [LowPolyStyle](civitai--3054727/index.md) | Стилизация изображений под низкополигональную графику |
+| 2026-12-13 | [Cxy Kiss H3](civitai--3081769/index.md) | Видеоадаптер для мимики и движения лиц |
 | 2026-12-15 | [jina-decision-v1](jinaai--jina-decision-v1/index.md) | Оценка вероятностей для заданных вариантов ответа |
 | 2026-12-16 | [Gemini Titanium](research--gemini-titanium/index.md) | Помощь командам защитной разработки |
 | 2026-12-16 | [Mistral 5 Flash Preview](mistralai--nemochonk-flash-422b-a24b-preview/index.md) | Мультимодальные запросы, код и работа с инструментами |

@@ -12,7 +12,7 @@ tags:
 - lora
 ---
 
-# LoRA · 158
+# LoRA · 161
 
 [К реестру](../../_llms/README.md) · [Разборы](../../topics/03.md)
 
@@ -112,6 +112,7 @@ tags:
 | 2026-11-29 | [Drakon7008/Drama-3-EN-RU-LoRA-GGUF](../../_llms/drakon7008--drama-3-en-ru-lora-gguf/index.md) | Синтез речи |
 | 2026-12-02 | [jalesfeva/gpt-oss-20b-invoice-id-lora](../../_llms/jalesfeva--gpt-oss-20b-invoice-id-lora/index.md) | Требует проверки |
 | 2026-12-02 | [vvzzen/qwen3-1.7b-id-ms-assistant-lora](../../_llms/vvzzen--qwen3-1.7b-id-ms-assistant-lora/index.md) | Требует проверки |
+| 2026-12-03 | [BEAUTY NSWF](../../_llms/civitai--2250321/index.md) | Портретная фотография и стилизация освещения |
 | 2026-12-04 | [deryana/ruriru-qwen2.5-3b-lora](../../_llms/deryana--ruriru-qwen2.5-3b-lora/index.md) | Генерация текста |
 | 2026-12-04 | [LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA](../../_llms/lpfchan--qwen4-35b-a3b-multilingual-fix-lora/index.md) | Ответы по изображениям и тексту |
 | 2026-12-04 | [OpenUncensored/Qwen4-35B-A3B-Uncensored-LoRA](../../_llms/openuncensored--qwen4-35b-a3b-uncensored-lora/index.md) | Ответы по изображениям и тексту |
@@ -146,6 +147,8 @@ tags:
 | 2026-12-11 | [ridloabelian/nusacode-qwen3-8b-lora](../../_llms/ridloabelian--nusacode-qwen3-8b-lora/index.md) | Генерация текста |
 | 2026-12-11 | [ridloabelian/nusadoc-v3-qwen3-vl-8b-lora](../../_llms/ridloabelian--nusadoc-v3-qwen3-vl-8b-lora/index.md) | Ответы по изображениям и тексту |
 | 2026-12-12 | [davidwinalda/TuturLM-Qwen3.5-4B-LoRA](../../_llms/davidwinalda--tuturlm-qwen3.5-4b-lora/index.md) | Требует проверки |
+| 2026-12-12 | [LowPolyStyle](../../_llms/civitai--3054727/index.md) | Стилизация изображений под низкополигональную графику |
+| 2026-12-13 | [Cxy Kiss H3](../../_llms/civitai--3081769/index.md) | Видеоадаптер для мимики и движения лиц |
 | 2026-12-13 | [HoppouAI/ACE-Music-v1-Flash-LM-HoppouAI-LoRA](../../_llms/hoppouai--ace-music-v1-flash-lm-hoppouai-lora/index.md) | Генерация звука по описанию |
 | 2026-12-13 | [Rizkyandito/bisindo-qwen3vl-2b-lora](../../_llms/rizkyandito--bisindo-qwen3vl-2b-lora/index.md) | Ответы по изображениям и тексту |
 | 2026-12-13 | [vvzzen/qwen3-1.7b-id-ms-assistant-lora-v2](../../_llms/vvzzen--qwen3-1.7b-id-ms-assistant-lora-v2/index.md) | Требует проверки |

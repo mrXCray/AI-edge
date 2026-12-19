@@ -1,0 +1,44 @@
+---
+kind: article
+title: Digital.ai Release 26.3 и право агента продвигать сборку
+added: '2026-12-19'
+date: '2026-11-18'
+date_kind: анонс поставщика
+sources:
+- https://digital.ai/press-releases/digital-ai-release-26-3-brings-ai-agents-into-governed-enterprise-delivery/
+- https://digital.ai/zh-TW/press-releases/digital-ai-release-26-3-brings-ai-agents-into-governed-enterprise-delivery/
+- https://docs.digital.ai/release/docs/release-notes/release-notes-release
+languages:
+- en
+- zh-Hant
+tags:
+- agents
+- enterprise
+- governance
+models: []
+related:
+- articles/2026/shadow-flow.md
+- articles/2026/mendix.md
+text_type: original_analysis_ru
+---
+
+# Digital.ai Release 26.3 и право агента продвигать сборку
+
+2026-11-18 · анонс поставщика · [2026-W47](../../weeks/2026-W47.md) · [Безопасность и управление рисками](../../topics/05.md) · [Корпоративные продукты и ИТ](../../topics/06.md)
+
+Digital.ai добавила задачи для агентов в процесс выпуска ПО. Через MCP-сервер к нему можно обращаться из среды разработки. Встроенный помощник позволяет разбирать состояние выпуска. Документация указывает локальный вариант установки и SaaS. В ней же выделены известные проблемы редакций 26.3.0–26.3.2. При сравнении предложений фиксируйте полный номер поставки.
+
+## Проверка на пилоте
+
+Попросите агента собрать сведения о неудачной поставке и предложить повторный запуск. Назначьте согласование сотруднику, который не создавал сборку. Замените артефакт тестовой сборки после согласования и убедитесь, что разрешение теряет силу. В журнале должны различаться запрос разработчика, вывод агента, одобренный хеш и субъект, выполнивший поставку. Это критерии пилота, их выполнение поставщиком требует демонстрации.
+
+## Связанные материалы
+
+- [Как найти неучтённые цепочки действий агентов](shadow-flow.md)
+- [Агент меняет приложение, платформа сохраняет процедуру выпуска](mendix.md)
+
+## Источники
+
+- [Digital.ai](../../_sources/digital-press.md) · [Digital.ai Release 26.3 включает агентов в управляемую поставку ПО](https://digital.ai/press-releases/digital-ai-release-26-3-brings-ai-agents-into-governed-enterprise-delivery/)
+- [Digital.ai](../../_sources/digital-tw.md) · [Включение ИИ-агентов в управляемую поставку ПО](https://digital.ai/zh-TW/press-releases/digital-ai-release-26-3-brings-ai-agents-into-governed-enterprise-delivery/)
+- [Digital.ai](../../_sources/digital-docs.md) · [Изменения и ограничения в ветке 26.3.x](https://docs.digital.ai/release/docs/release-notes/release-notes-release)
