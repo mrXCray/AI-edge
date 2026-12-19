@@ -1,0 +1,49 @@
+# Реестр моделей
+
+[Книга](../README.md) · [LoRA](../catalog/models/lora.md) · [NSFW](../catalog/models/nsfw.md) · [Выборка HF](../_sources/hf.md) · [Почасовые списки](../_sources/hours.md)
+
+В реестре отдельно учитываются репозитории моделей, варианты поставщиков и адаптеры. Недельный указатель относит каждую карточку к одному периоду. Дальнейшие события отражены в самой карточке и в журналах.
+
+| Неделя | Карточки | С меткой LoRA | Сервисы |
+| --- | ---: | ---: | --- |
+| [2026-W51](../catalog/models/2026-W51.md) | 370 | 29 | [Журнал](../catalog/services/2026-W51.md) |
+| [2026-W50](../catalog/models/2026-W50.md) | 335 | 31 | [Журнал](../catalog/services/2026-W50.md) |
+| [2026-W49](../catalog/models/2026-W49.md) | 274 | 8 | [Журнал](../catalog/services/2026-W49.md) |
+| [2026-W48](../catalog/models/2026-W48.md) | 227 | 6 | [Журнал](../catalog/services/2026-W48.md) |
+| [2026-W47](../catalog/models/2026-W47.md) | 276 | 3 | [Журнал](../catalog/services/2026-W47.md) |
+| [2026-W46](../catalog/models/2026-W46.md) | 252 | 6 | [Журнал](../catalog/services/2026-W46.md) |
+| [2026-W45](../catalog/models/2026-W45.md) | 220 | 4 | [Журнал](../catalog/services/2026-W45.md) |
+| [2026-W44](../catalog/models/2026-W44.md) | 243 | 3 | [Журнал](../catalog/services/2026-W44.md) |
+| [2026-W43](../catalog/models/2026-W43.md) | 200 | 1 | [Журнал](../catalog/services/2026-W43.md) |
+| [2026-W42](../catalog/models/2026-W42.md) | 230 | 3 | [Журнал](../catalog/services/2026-W42.md) |
+| [2026-W41](../catalog/models/2026-W41.md) | 168 | 23 | [Журнал](../catalog/services/2026-W41.md) |
+| [2026-W40](../catalog/models/2026-W40.md) | 140 | 2 | [Журнал](../catalog/services/2026-W40.md) |
+| [2026-W39](../catalog/models/2026-W39.md) | 392 | 37 | [Журнал](../catalog/services/2026-W39.md) |
+| [2026-W38](../catalog/models/2026-W38.md) | 18 | 2 | [Журнал](../catalog/services/2026-W38.md) |
+
+## Технические карточки к разборам
+
+| Дата | Карточка | Назначение |
+| --- | --- | --- |
+| 2026-10-16 | [MOSS-Image-Base](openmoss-team--moss-image-base/index.md) | Генерация изображений с текстом и сложной композицией |
+| 2026-10-16 | [MOSS-Image-SFT](openmoss-team--moss-image-sft/index.md) | Генерация изображений с текстом и сложной композицией |
+| 2026-10-17 | [DeepSeek-V4.1-Flash-1017](deepseek-ai--deepseek-v4.1-flash-1017/index.md) | Программирование, работа с изображениями и вызовы инструментов |
+| 2026-10-27 | [Genie 4](research--genie-4/index.md) | Интерактивное моделирование среды со звуком |
+| 2026-11-02 | [Kimi K3.1 Pro](moonshotai--kimi-k3.1-pro/index.md) | Мультимодальное рассуждение, разработка и длительные сессии |
+| 2026-11-04 | [Kimi K3](moonshotai--kimi-k3/index.md) | Длинные мультимодальные запросы и агентные задачи |
+| 2026-11-12 | [01422026 · v1.0](civitai--3048834-3466796/index.md) | Стилевой адаптер LoRA для SD 1.5 |
+| 2026-11-16 | [Apriel Agent Preview](servicenow-ai--apriel-agent-26b-a4b-preview/index.md) | Агент для корпоративных процессов |
+| 2026-11-24 | [CoFrNets](ibm--cofrnets/index.md) | Семейство нейросетевых слоёв на основе цепных дробей |
+| 2026-11-26 | [Orao2](tesla--orao2/index.md) | Ответы на вопросы и резюмирование на сербском |
+| 2026-11-26 | [Tesla81](te-sla--tesla81/index.md) | Восстановление пропусков в сербском тексте |
+| 2026-11-26 | [TeslaXLM](te-sla--teslaxlm/index.md) | Контекстные представления сербского текста |
+| 2026-11-26 | [XLMali](te-sla--xlmali/index.md) | Контекстные представления сербского текста |
+| 2026-12-03 | [Qwen4-35B-A3B](qwen--qwen4-35b-a3b/index.md) | Длинный контекст и мультимодальные агентные задачи |
+| 2026-12-12 | [DeepSeek-V4.1-Flash-1214](deepseek-ai--deepseek-v4.1-flash-1214/index.md) | Программирование, работа с изображениями и вызовы инструментов |
+| 2026-12-15 | [jina-decision-v1](jinaai--jina-decision-v1/index.md) | Оценка вероятностей для заданных вариантов ответа |
+| 2026-12-16 | [Gemini Titanium](research--gemini-titanium/index.md) | Помощь командам защитной разработки |
+| 2026-12-16 | [Mistral 5 Flash Preview](mistralai--nemochonk-flash-422b-a24b-preview/index.md) | Мультимодальные запросы, код и работа с инструментами |
+| 2026-12-16 | [Mistral 5 Nano Preview](mistralai--nemochonk-nano-95b-a7b-preview/index.md) | Мультимодальные запросы, код и работа с инструментами |
+| 2026-12-17 | [EmbeddingGemma for Biomedicine](google--embeddinggemma-biomed/index.md) | Мультимодальный поиск. Звуковой энкодер без специальной донастройки |
+
+В поле `author` предварительной карточки HF указан издатель репозитория. Непроверенные параметры хранятся как `null`. Файл `readme.md` там, где он доступен локально, воспроизводит редакцию из соответствующего авторского репозитория. В нём могут быть внешние иллюстрации или относительные ссылки на дерево разработчика.

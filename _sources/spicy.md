@@ -20,7 +20,7 @@ tags:
 
 ## Исходные данные
 
-- [changelog](https://spicyapi.ai/changelog)
+- [Журнал поставщика](https://spicyapi.ai/changelog)
 
 ## Где используется
 
@@ -38,3 +38,15 @@ tags:
 - [2026-W49 · 3](../catalog/services/2026-W49.md)
 - [2026-W50 · 3](../catalog/services/2026-W50.md)
 - [2026-W51 · 8](../catalog/services/2026-W51.md)
+
+## Разборы
+
+- [Как отслеживать долгие генерации через SpicyAPI](../articles/2026/sdk.md)
+- [Четыре режима генерации и правки через один API](../articles/2026/lora-image.md)
+- [Разделение видеоадаптеров и адаптеров изображений](../articles/2026/h3.md)
+- [Как учитывать поддержку LoRA в 18 семействах](../articles/2026/adapters.md)
+- [Маршрут MOSS-Image с адаптерами и пересмотр тарифа](../articles/2026/moss-api.md)
+- [Смена инфраструктуры API после двух сбоев Railway](../articles/2026/railway.md)
+- [Что квартальный отчёт Kuaishou говорит о внедрении видеогенерации](../articles/2026/kuaishou.md)
+- [Декабрьская Flash и параллельные вызовы инструментов](../articles/2026/flash1214.md)
+- [Seedance 2.6 в журнале SpicyAPI](../articles/2026/seedance.md)

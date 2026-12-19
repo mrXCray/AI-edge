@@ -1,60 +1,70 @@
 ---
 kind: model
-title: Apriel-Agent-26B-A4B-Preview
+title: Apriel Agent Preview
 added: '2026-12-19'
 id: servicenow-ai--apriel-agent-26b-a4b-preview
-name: Apriel-Agent-26B-A4B-Preview
-author: ServiceNow-AI
-info_url: https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview
-research: []
+name: Apriel Agent Preview
+author: ServiceNow AI
+info_url: https://huggingface.co/collections/ServiceNow-AI/apriel-agent-preview
+research:
+- https://arxiv.org/abs/2612.25636
+- articles/2026/apriel.md
 repositories:
 - https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview
 parameters:
-  total_b: 25.81
+  total_b: null
   active_b: null
-purpose: Ответы по изображениям и тексту
+  nominal_b: 26
+  nominal_active_b: 4
+purpose: Агент для корпоративных процессов
 modalities:
   input:
-  - image
   - text
+  - image
   output:
   - text
-weights: []
+weights:
+- description: Контрольная точка Preview
+  url: https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/tree/main
 history:
 - date: '2026-11-16'
   event: repository_created
+- date: '2026-12-15'
+  event: related_publication
+  note: articles/2026/apriel.md
 - date: '2026-12-16'
   event: catalog_seen
 sources:
+- https://arxiv.org/abs/2612.25636
+- https://huggingface.co/papers/2612.25636
+- https://huggingface.co/collections/ServiceNow-AI/apriel-agent-preview
 - https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv
 tags:
 - models
-- catalog
+- weights
 - multimodal
-author_role: repository_owner
+- agents
+status: documented
 hf_id: ServiceNow-AI/Apriel-Agent-26B-A4B-Preview
-status: catalog
-base_model: google/gemma-4-26B-A4B-it
-license: mit
-library: transformers
+license: MIT (по публикации авторов)
 readme_url: https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/main/README.md
 ---
 
-# Apriel-Agent-26B-A4B-Preview
+# Apriel Agent Preview
 
-[Реестр 2026-W47](../../catalog/models/2026-W47.md) · [Неделя](../../weeks/2026-W47.md) · [HF Model Watcher](../../_sources/hf.md)
+Агент для корпоративных процессов.
 
-| Свойство | По данным каталога |
-| --- | --- |
-| Создание репозитория | 2026-11-16 |
-| Издатель | ServiceNow-AI |
-| Назначение | Ответы по изображениям и тексту |
-| Параметры по каталогу | 25.81 млрд |
-| Базовая модель | google/gemma-4-26B-A4B-it |
-| Библиотека | transformers |
-| Лицензия по каталогу | mit |
+[Указатель 2026-W47](../../catalog/models/2026-W47.md) · [К выпуску](../../weeks/2026-W47.md)
 
-[ServiceNow-AI/Apriel-Agent-26B-A4B-Preview](https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview) · [Файлы](https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/tree/main) · [Проверить README](https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/main/README.md)
+Лицензия по источнику · MIT (по публикации авторов)
 
-Предварительная карточка. Дата относится к созданию репозитория. Наличие и состав файлов по отдельности не сверены.
+[Сведения об объекте](https://huggingface.co/collections/ServiceNow-AI/apriel-agent-preview) · [huggingface.co](https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview)
+
+[README у издателя](https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/main/README.md)
+
+- [Контрольная точка Preview](https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/tree/main)
+
+## Упоминания и исследования
+
+- 2026-12-15 · [Как ServiceNow распределила бюджет дообучения корпоративного агента](../../articles/2026/apriel.md)

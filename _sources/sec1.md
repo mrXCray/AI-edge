@@ -1,0 +1,28 @@
+---
+kind: source
+title: Перепродажа доступа к чужим облачным ресурсам и моделям
+added: '2026-12-19'
+author: Mandiant · Google Cloud
+language: en
+original_title: 'The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources'
+sources:
+- https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models
+tags:
+- source
+date: '2026-11-02'
+---
+
+# Перепродажа доступа к чужим облачным ресурсам и моделям
+
+Mandiant · Google Cloud · en · 2026-11-02
+
+[Оригинал · The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources](https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models)
+
+**Перевод заголовка или пояснение к названию**  
+Перепродажа доступа к чужим облачным ресурсам и моделям
+
+В связанных заметках дано самостоятельное изложение по-русски.
+
+## Разборы
+
+- [Как заметить расход токенов за чужой счёт](../articles/2026/llmjacking.md)

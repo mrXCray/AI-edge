@@ -20,7 +20,7 @@ tags:
 
 ## Исходные данные
 
-- [new](https://kovapi.com/new)
+- [Журнал поставщика](https://kovapi.com/new)
 
 ## Где используется
 

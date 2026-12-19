@@ -1,0 +1,28 @@
+---
+kind: source
+title: Как проверять конфиденциальность при обучении на распределённых данных
+added: '2026-12-19'
+author: Google Research
+language: en
+original_title: Toward provably private learning from federated data
+sources:
+- https://www.research.google/blog/toward-provably-private-learning-from-federated-data/
+tags:
+- source
+date: '2026-10-02'
+---
+
+# Как проверять конфиденциальность при обучении на распределённых данных
+
+Google Research · en · 2026-10-02
+
+[Оригинал · Toward provably private learning from federated data](https://www.research.google/blog/toward-provably-private-learning-from-federated-data/)
+
+**Перевод заголовка или пояснение к названию**  
+Как проверять конфиденциальность при обучении на распределённых данных
+
+В связанных заметках дано самостоятельное изложение по-русски.
+
+## Разборы
+
+- [Федеративное обучение с проверяемой обработкой на сервере](../articles/2026/federated.md)

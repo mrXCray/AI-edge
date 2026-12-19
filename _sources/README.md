@@ -1,0 +1,164 @@
+---
+kind: index
+title: Указатель источников
+added: '2026-12-19'
+tags:
+- catalog
+- source
+sources:
+- https://spicyapi.ai/changelog
+- https://kovapi.com/new
+- https://omk.ru/press/news/100748/
+- https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/
+- https://www.research.google/blog/toward-provably-private-learning-from-federated-data/
+- https://openai.com/index/disrupting-ai-enabled-false-front-operations/
+- https://api-docs.deepseek.com/news/news261017/
+- https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017
+- https://github.com/deepseek-ai/deepseek-recipe/blob/935817c66f5d6e64838f419692545f06787e485f/CHANGELOG.md
+- https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/
+- https://deepmind.google/models/genie/
+- https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks
+- https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models
+- https://github.com/vllm-project/vllm-project.github.io/blob/main/_posts/2026-11-04-kimi-k31-pro.md
+- https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/README.md
+- https://www.netokracija.rs/intrascope-ai-startap-228125
+- https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/
+- https://vk.company.ru/ru/press/releases/12490/
+- https://civarchive.com/models/3048834?modelVersionId=3466796
+- https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2/
+- https://ir.kuaishou.com/zh-hans/node/11901/pdf
+- https://kw.beijing.gov.cn/xwdt/kcyx/xwdtcyfz/202611/t20261126_4958505.html
+- https://www.uns.org.rs/desk/UNS-news/194604/jezicki-modeli-tesla-predstavljeni-u-pres-centru-uns-a-ai-alati-koji-prepoznaju-specificnosti-srpskog-jezika-i-olaksavaju-novinarska-istrazivanja.html
+- https://presscentar.uns.org.rs/info/7525/projekat-tesla-donosi-nove-jezicke-modele-i-alate-za-srpski.html
+- https://huggingface.co/te-sla
+- https://huggingface.co/te-sla/TeslaXLM
+- https://huggingface.co/te-sla/XLMali
+- https://huggingface.co/te-sla/Tesla81
+- https://www.tum.de/aktuelles/alle-meldungen/pressemitteilungen/details/autonome-ki-chips-mit-vielfach-hoeherer-leistung
+- https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets
+- https://jantascope.in/ai-news/ibm-ne-opana-sorsa-kiyaa-cofrnets-ai-aarkitekchara-3050-kama-pairaameetarsa-men-behatara-pradarshana-kaa-daavaa
+- https://research.ibm.com/publications/non-expanding-gated-continued-fraction-architecture-for-feedforward-layers-in-language-models
+- https://huggingface.co/Qwen/Qwen4-35B-A3B
+- https://www.prabhasakshi.com/amp/news/hul-cuts-product-innovation-time-by-half-using-ai-priya-nair
+- https://www.theweek.in/wire-updates/business/2026/12/10/hul-says-product-innovation-times-down-50-pc-marketing-rois-up-10-pc-by-ai-use.html
+- https://api-docs.deepseek.com/news/news261214/
+- https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+- https://docs.kie.ai/market/deepseek-v4-1-flash
+- https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/
+- https://huggingface.co/jinaai/jina-decision-v1
+- https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2026/
+- https://www.istat.it/wp-content/uploads/2026/12/Statreport_ICT2026.pdf
+- https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/
+- https://news.siemens.com/ru-ru/siemens-mendix-headless/
+- https://huggingface.co/papers/2612.25636
+- https://huggingface.co/collections/ServiceNow-AI/apriel-agent-preview
+- https://www.bacs.admin.ch/it/26-ki-agenten-2-it
+- https://www.bacs.admin.ch/dam/de/sd-web/ZISQRQyrpXjS/20261216_Bericht_Cyberbedrohung-KI-DE.pdf
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+- https://www.qbeyond.de/investor-relations/ir-mitteilungen/2026/neue-qbeyond-ai-operating-suite-beseitigt-ki-wildwuchs-in-unternehmen/
+- https://mistral.ai/news/mistral-5
+- https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+- https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
+- https://huggingface.co/google/embeddinggemma-biomed
+- https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/README.md
+- https://arxiv.org/abs/2610.23374
+- https://github.com/IBM/CoFrNets/blob/ccc2c4851176fb0686f8906351d6fbc8061774ab/README.md
+- https://arxiv.org/abs/2611.32041
+- https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/README.md
+- https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf
+- https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/README.md
+- https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf
+- https://arxiv.org/abs/2612.23866
+- https://arxiv.org/abs/2612.25636
+---
+
+# Источники
+
+[Книга](../README.md) · [Охват и пробелы](../_agent/QUEUE.md)
+
+## Каталоги
+
+[NLP ArXiv Daily](nlp.md) · [CV ArXiv Daily](cv.md) · [HF Model Watcher](hf.md) · [GHLists](hours.md) · [SpicyAPI](spicy.md) · [KovAPI](kov.md)
+
+## Русский
+
+- [VK Tech · VK Tech выпустил новую версию платформы корпоративного ИИ VK AI Space](vk.md)
+- [ОМК · ОМК благодаря нейросетям стала прогнозировать поломки оборудования на производстве за 12 часов](omk.md)
+
+## Английский
+
+- [AWS Machine Learning Blog · Обзор изменений в SageMaker Inference за 2026 год, часть 2](aws.md)
+- [CivArchive · метаданные Civitai · Карточка версии адаптера 3466796, пометка NSFW](civarch.md)
+- [DeepSeek · Октябрьское обновление модели для разработки по описанию задачи](deepoct.md)
+- [DeepSeek · Декабрьское обновление автономных действий Flash](deep.md)
+- [DeepSeek · GitHub · Изменения библиотек преобразования запросов](deepcode.md)
+- [DeepSeek · Hugging Face · Карточка октябрьской версии Flash](q41.md)
+- [DeepSeek · Hugging Face · Веса, формат запросов и тесты декабрьского выпуска](deepm.md)
+- [GitHub Changelog · Начало подключения Kimi K3.1 Pro к Copilot](kc.md)
+- [Google · Применение Gemini Titanium в киберзащите](titan.md)
+- [Google DeepMind · Genie 4 и интерактивное моделирование мира в реальном времени](gens.md)
+- [Google DeepMind · Демонстрации интерактивной модели мира](genie.md)
+- [Google Research · Как проверять конфиденциальность при обучении на распределённых данных](priv.md)
+- [Google Threat Intelligence Group · Наблюдения за использованием агентных платформ в реальных атаках](sec2.md)
+- [Google · Hugging Face · Векторные представления медицинских текстов и изображений](embed.md)
+- [IBM Research · IBM открывает код нейронных сетей на основе цепных дробей](ibm.md)
+- [IBM Research · NeurIPS · Слои языковой модели на основе цепных дробей с управляемым затвором без расширения размерности](ibmp.md)
+- [IBM · GitHub · Код, примеры и публикации о сетях на основе цепных дробей](cofrrepo.md)
+- [IBM · arXiv · Стабилизация обучения сетей на основе цепных дробей](specpaper.md)
+- [Jina AI · Elastic · Модель выбора между заданными вариантами с тестами безопасности](decision.md)
+- [Jina AI · Hugging Face · Веса классификатора решений, условия и ограничения](jind.md)
+- [Jina AI · arXiv · Выбор ответа по состоянию модели до генерации текста](jpaper.md)
+- [Kie.ai · Какую версию обслуживает маршрут DeepSeek на Kie.ai](kiedeep.md)
+- [Kimi Team · Технический отчёт о предшествующей версии Kimi K3](kimipdf.md)
+- [Mandiant · Google Cloud · Перепродажа доступа к чужим облачным ресурсам и моделям](sec1.md)
+- [Mistral AI · Предварительный выпуск двух моделей семейства Mistral 5](mistral.md)
+- [Mistral AI · Hugging Face · Архитектура и требования Nano](m5n.md)
+- [Mistral AI · Hugging Face · Архитектура и требования Flash](m5f.md)
+- [Moonshot AI · GitHub · Предшествующая архитектура и документация Kimi K3](kimirepo.md)
+- [Moonshot AI · Hugging Face · Технические характеристики и ограничения K3.1 Pro](k31.md)
+- [OpenAI · Пресечение скоординированной кампании по дистилляции модели](sec4.md)
+- [OpenAI · Пресечение операций под прикрытием фиктивных организаций с применением ИИ](sec5.md)
+- [OpenMOSS · GitHub · Релизы, контрольные точки и тесты генератора](mossrepo.md)
+- [OpenMOSS · arXiv · Технический отчёт MOSS-Image](mossreport.md)
+- [PTI · The Week · HUL сообщает об ускорении разработки и росте отдачи от маркетинга](hul2.md)
+- [Qwen Team · Предшествующая архитектура Qwen3.8-Next и оценка устойчивости обучения](qwenpdf.md)
+- [Qwen · GitHub · Объявление о доступности весов и поддержке инструментов](qwenrepo.md)
+- [Qwen · Hugging Face · Спецификация весов и обновление модуля многотокенного предсказания](qwen.md)
+- [ServiceNow AI · Hugging Face · Коллекция весов и демонстрация агента](apriel.md)
+- [ServiceNow AI · Hugging Face Papers · Как дообучали агента для корпоративных задач](hfass.md)
+- [ServiceNow AI · arXiv · Корпоративный агент и выбор учебных задач](apaper.md)
+- [Siemens · Siemens предлагает единый порядок выпуска приложений, созданных агентами](siemens.md)
+- [te-sla · Hugging Face · Карточка многоязычного энкодера TeslaXLM](tx.md)
+- [vLLM · инженерный блог · Как обслуживать запросы к Kimi K3.1 Pro](kimiv.md)
+- [Университет Белграда · Hugging Face · Сербские языковые ресурсы и векторные модели](srhf.md)
+
+## Китайский
+
+- [Kuaishou Technology · Неаудированные результаты Kuaishou за III квартал 2026 года](asi.md)
+- [北京日报 · Пекинская комиссия по науке и технологиям · Как компании превращают расходы на токены в производственный результат](cn.md)
+
+## Немецкий
+
+- [BACS · Швейцария · Киберугрозы и меры защиты в эпоху ИИ](tsec.md)
+- [Technische Universität München · Независимые от облака чипы для локального ИИ](chipfull.md)
+- [q.beyond · Платформа учёта и управления корпоративными приложениями ИИ](qb.md)
+
+## Итальянский
+
+- [Istat · ИТ и связь на итальянских предприятиях в 2026 году](gov.md)
+- [Istat · отчёт · Статистический отчёт и методика наблюдения](italy.md)
+- [UFCS · Швейцария · Швейцарский центр кибербезопасности призывает компании учитывать атаки с агентами](bacs.md)
+
+## Сербский
+
+- [Društvo za informatiku Srbije · Сербский стартап Intrascope разработал платформу управления ИИ](serb.md)
+- [Netokracija Srbija · Интервью о развитии сербской платформы управления ИИ](neto.md)
+- [UNS Press centar · Новые модели и инструменты TESLA для сербского языка](tsl.md)
+- [te-sla · Hugging Face · Карточка компактного энкодера XLMali](xm.md)
+- [te-sla · Hugging Face · Карточка модели заполнения пропусков](t81.md)
+- [Удружење новинара Србије · Презентация языковых моделей проекта TESLA в пресс-центре УНС](tesla.md)
+
+## Хинди
+
+- [जनतास्कोप · Jantascope · IBM открыла архитектуру CoFrNets](cofrhi.md)
+- [प्रभासाक्षी · Prabhasakshi · По словам Прии Наир, ИИ вдвое сократил цикл разработки продуктов HUL](hul.md)

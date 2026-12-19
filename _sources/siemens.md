@@ -1,0 +1,28 @@
+---
+kind: source
+title: Siemens предлагает единый порядок выпуска приложений, созданных агентами
+added: '2026-12-19'
+author: Siemens
+language: en
+original_title: Siemens bridges the AI governance gap, letting enterprises safely deploy agent-built apps
+sources:
+- https://news.siemens.com/ru-ru/siemens-mendix-headless/
+tags:
+- source
+date: '2026-12-15'
+---
+
+# Siemens предлагает единый порядок выпуска приложений, созданных агентами
+
+Siemens · en · 2026-12-15
+
+[Оригинал · Siemens bridges the AI governance gap, letting enterprises safely deploy agent-built apps](https://news.siemens.com/ru-ru/siemens-mendix-headless/)
+
+**Перевод заголовка или пояснение к названию**  
+Siemens предлагает единый порядок выпуска приложений, созданных агентами
+
+В связанных заметках дано самостоятельное изложение по-русски.
+
+## Разборы
+
+- [Агент меняет приложение, платформа сохраняет процедуру выпуска](../articles/2026/mendix.md)

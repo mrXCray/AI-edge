@@ -1,108 +1,70 @@
 ---
 kind: model
-title: NemoChonk-Flash-422B-A24B-Preview
+title: Mistral 5 Flash Preview
 added: '2026-12-19'
 id: mistralai--nemochonk-flash-422b-a24b-preview
-name: NemoChonk-Flash-422B-A24B-Preview
-author: mistralai
-info_url: https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
-research: []
+name: Mistral 5 Flash Preview
+author: Mistral AI / NVIDIA
+info_url: https://mistral.ai/news/mistral-5
+research:
+- articles/2026/mistral.md
 repositories:
 - https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
 parameters:
-  total_b: null
-  active_b: null
-purpose: Ответы по изображениям и тексту
+  total_b: 422.1
+  active_b: 24.1
+  context_declared: 1M
+purpose: Мультимодальные запросы, код и работа с инструментами
 modalities:
   input:
-  - image
   - text
+  - image
   output:
   - text
-weights: []
+weights:
+- description: Опубликованные веса Preview
+  url: https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/tree/main
 history:
 - date: '2026-12-16'
   event: repository_created
+- date: '2026-12-17'
+  event: related_publication
+  note: articles/2026/mistral.md
 - date: '2026-12-19'
   event: catalog_seen
 sources:
 - https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
+- https://mistral.ai/news/mistral-5
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/llm-indonesia.csv
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv
 tags:
 - models
-- catalog
+- weights
 - multimodal
-author_role: repository_owner
+status: documented
 hf_id: mistralai/NemoChonk-Flash-422B-A24B-Preview
-status: catalog
-base_model: null
-license: other
-languages:
-- en
-- fr
-- de
-- es
-- pt
-- it
-- ja
-- ko
-- ru
-- zh
-- ar
-- fa
-- id
-- ms
-- ne
-- pl
-- ro
-- sr
-- sv
-- tr
-- uk
-- vi
-- hi
-- bn
-- bg
-- hr
-- cs
-- da
-- nl
-- et
-- fi
-- el
-- hu
-- ga
-- lv
-- lt
-- mt
-- sk
-- sl
-- th
-- he
-- ta
-- te
-- kn
-- ml
-- mr
-- gu
-- ur
-- or
+license: Mistral 5 Ecosystem Open-Weight License
+aliases:
+- NemoChonk-Flash-422B-A24B-Preview
 readme_url: https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/README.md
 ---
 
-# NemoChonk-Flash-422B-A24B-Preview
+# Mistral 5 Flash Preview
 
-[Реестр 2026-W51](../../catalog/models/2026-W51.md) · [Неделя](../../weeks/2026-W51.md) · [HF Model Watcher](../../_sources/hf.md)
+Мультимодальные запросы, код и работа с инструментами.
 
-| Свойство | По данным каталога |
-| --- | --- |
-| Создание репозитория | 2026-12-16 |
-| Издатель | mistralai |
-| Назначение | Ответы по изображениям и тексту |
-| Языки | en fr de es pt it ja ko ru zh ar fa id ms ne pl ro sr sv tr uk vi hi bn bg hr cs da nl et fi el hu ga lv lt mt sk sl th he ta te kn ml mr gu ur or |
-| Лицензия по каталогу | other |
+[Указатель 2026-W51](../../catalog/models/2026-W51.md) · [К выпуску](../../weeks/2026-W51.md)
 
-[mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) · [Файлы](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/tree/main) · [Проверить README](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/README.md)
+Параметры · всего — 422,1 млрд, активны — 24,1 млрд.
 
-Предварительная карточка. Дата относится к созданию репозитория. Наличие и состав файлов по отдельности не сверены.
+Лицензия по источнику · Mistral 5 Ecosystem Open-Weight License
+
+[Сведения об объекте](https://mistral.ai/news/mistral-5) · [huggingface.co](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)
+
+[README у издателя](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/README.md)
+
+- [Опубликованные веса Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/tree/main)
+
+## Упоминания и исследования
+
+- 2026-12-17 · [Mistral 5 Nano и Flash требуют разной инфраструктуры](../../articles/2026/mistral.md)

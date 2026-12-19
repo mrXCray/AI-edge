@@ -1,0 +1,35 @@
+---
+kind: source
+title: Релизы, контрольные точки и тесты генератора
+added: '2026-12-19'
+author: OpenMOSS · GitHub
+language: en
+original_title: MOSS-Image
+sources:
+- https://huggingface.co/datasets/OpenMOSS-Team/LongLongTextBench
+- https://huggingface.co/datasets/OpenMOSS-Team/RealLayoutArena
+- https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/README.md
+tags:
+- source
+---
+
+# Релизы, контрольные точки и тесты генератора
+
+OpenMOSS · GitHub · en · проверено 2026-12-19
+
+[Оригинал · MOSS-Image](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/README.md)
+
+**Перевод заголовка или пояснение к названию**  
+Релизы, контрольные точки и тесты генератора
+
+В связанных заметках дано самостоятельное изложение по-русски.
+
+[Локальная копия оригинала](../_llms/openmoss-team--moss-image-base/readme.md)
+
+## Разборы
+
+- [MOSS-Image и воспроизведение длинных надписей](../articles/2026/moss.md)
+- [Маршрут MOSS-Image с адаптерами и пересмотр тарифа](../articles/2026/moss-api.md)
+- [Как проверить генератор на длинном тексте и вёрстке](../articles/2026/moss-test.md)
+
+[LongLongTextBench](https://huggingface.co/datasets/OpenMOSS-Team/LongLongTextBench) · [RealLayoutArena](https://huggingface.co/datasets/OpenMOSS-Team/RealLayoutArena)

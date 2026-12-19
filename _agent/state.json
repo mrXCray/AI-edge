@@ -1,0 +1,133 @@
+{
+  "as_of": "2026-12-19",
+  "timezone": "Europe/Moscow",
+  "archive_start": "2026-09-19",
+  "archive_end_inclusive": "2026-12-19",
+  "last_observed_week": "2026-W51",
+  "archive_status": "partial",
+  "next_recheck": [
+    "2026-12-14",
+    "2026-12-20"
+  ],
+  "current_through_by_feed": {
+    "nlp_arxiv_daily": "2026-12-17",
+    "spicyapi_changelog": "2026-12-19",
+    "kovapi_launches": "2026-12-17",
+    "hf_model_watcher_snapshot": "2026-12-19",
+    "ghlists_last_csv_utc": "2026-12-19T18:21:33Z",
+    "civitai_direct": null
+  },
+  "catalog_snapshots": {
+    "monologg/nlp-arxiv-daily": "a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22",
+    "Vincentqyw/cv-arxiv-daily": "a86fe1762f62ce95094d57b55a3ad081b7e85a7d",
+    "GHLists/new-huggingface-models": "999e3a8d65365d3b5b26d1d21dbc05af79835d12",
+    "arielshakaramiro/hf-model-watcher": "b9db48ead192c9d86d850e067329aaa233db190a"
+  },
+  "weeks": {
+    "2026-W38": {
+      "articles": 1,
+      "models": 18,
+      "papers": 238,
+      "events": 1
+    },
+    "2026-W39": {
+      "articles": 3,
+      "models": 392,
+      "papers": 2104,
+      "events": 11
+    },
+    "2026-W40": {
+      "articles": 2,
+      "models": 140,
+      "papers": 3017,
+      "events": 13
+    },
+    "2026-W41": {
+      "articles": 2,
+      "models": 168,
+      "papers": 2381,
+      "events": 9
+    },
+    "2026-W42": {
+      "articles": 2,
+      "models": 230,
+      "papers": 2364,
+      "events": 10
+    },
+    "2026-W43": {
+      "articles": 3,
+      "models": 200,
+      "papers": 2140,
+      "events": 9
+    },
+    "2026-W44": {
+      "articles": 2,
+      "models": 243,
+      "papers": 2009,
+      "events": 11
+    },
+    "2026-W45": {
+      "articles": 2,
+      "models": 220,
+      "papers": 2051,
+      "events": 13
+    },
+    "2026-W46": {
+      "articles": 3,
+      "models": 252,
+      "papers": 1568,
+      "events": 10
+    },
+    "2026-W47": {
+      "articles": 2,
+      "models": 276,
+      "papers": 2053,
+      "events": 9
+    },
+    "2026-W48": {
+      "articles": 4,
+      "models": 227,
+      "papers": 2326,
+      "events": 10
+    },
+    "2026-W49": {
+      "articles": 3,
+      "models": 274,
+      "papers": 2659,
+      "events": 5
+    },
+    "2026-W50": {
+      "articles": 2,
+      "models": 335,
+      "papers": 2248,
+      "events": 6
+    },
+    "2026-W51": {
+      "articles": 12,
+      "models": 370,
+      "papers": 1481,
+      "events": 11
+    }
+  },
+  "initial_totals": {
+    "articles": 43,
+    "week_indexes": 14,
+    "models_and_routes": 3345,
+    "arxiv_ids": 28639,
+    "code_links": 2648,
+    "provider_events": 128,
+    "primary_search_queries": 162,
+    "search_hits_before_deduplication": 1748,
+    "source_cards": 68,
+    "unverified_search_links": 889
+  },
+  "open_tasks": [
+    "finish-week-51",
+    "index-hourly-models",
+    "resolve-civitai",
+    "readmes-and-translations",
+    "retry-attachments",
+    "review-leads",
+    "expand-arxiv"
+  ]
+}
