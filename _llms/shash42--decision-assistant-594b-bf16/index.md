@@ -1,0 +1,48 @@
+---
+kind: model
+title: decision-assistant-594b-bf16
+added: '2026-12-19'
+id: shash42--decision-assistant-594b-bf16
+name: decision-assistant-594b-bf16
+author: shash42
+info_url: https://huggingface.co/shash42/decision-assistant-594b-bf16
+research: []
+repositories:
+- https://huggingface.co/shash42/decision-assistant-594b-bf16
+parameters:
+  total_b: null
+  active_b: null
+purpose: null
+modalities:
+  input: []
+  output: []
+weights: []
+history:
+- date: '2026-12-19'
+  event: repository_created
+sources:
+- https://huggingface.co/shash42/decision-assistant-594b-bf16
+- https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T18-21-33-786638Z.csv
+tags:
+- models
+- catalog
+author_role: repository_owner
+hf_id: shash42/decision-assistant-594b-bf16
+status: catalog
+base_model: null
+license: null
+readme_url: https://huggingface.co/shash42/decision-assistant-594b-bf16/blob/main/README.md
+---
+
+# decision-assistant-594b-bf16
+
+[Реестр 2026-W51](../../catalog/models/2026-W51.md) · [Неделя](../../weeks/2026-W51.md) · [GHLists](../../_sources/hours.md)
+
+| Свойство | По данным каталога |
+| --- | --- |
+| Создание репозитория | 2026-12-19 |
+| Издатель | shash42 |
+
+[shash42/decision-assistant-594b-bf16](https://huggingface.co/shash42/decision-assistant-594b-bf16) · [Файлы](https://huggingface.co/shash42/decision-assistant-594b-bf16/tree/main) · [Проверить README](https://huggingface.co/shash42/decision-assistant-594b-bf16/blob/main/README.md)
+
+Предварительная карточка. Дата относится к созданию репозитория. Наличие и состав файлов по отдельности не сверены.

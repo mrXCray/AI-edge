@@ -1,0 +1,74 @@
+---
+kind: model
+title: cohere-transcribe-2.0-mlx-8bit
+added: '2026-12-19'
+id: muesli-hq--cohere-transcribe-2.0-mlx-8bit
+name: cohere-transcribe-2.0-mlx-8bit
+author: Muesli-HQ
+info_url: https://huggingface.co/Muesli-HQ/cohere-transcribe-2.0-mlx-8bit
+research: []
+repositories:
+- https://huggingface.co/Muesli-HQ/cohere-transcribe-2.0-mlx-8bit
+parameters:
+  total_b: 2.15
+  active_b: null
+purpose: Распознавание речи
+modalities:
+  input:
+  - audio
+  output:
+  - text
+weights: []
+history:
+- date: '2026-12-07'
+  event: repository_created
+- date: '2026-12-12'
+  event: catalog_seen
+sources:
+- https://huggingface.co/Muesli-HQ/cohere-transcribe-2.0-mlx-8bit
+- https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/speech.csv
+tags:
+- models
+- catalog
+author_role: repository_owner
+hf_id: Muesli-HQ/cohere-transcribe-2.0-mlx-8bit
+status: catalog
+base_model: CohereLabs/cohere-transcribe-2.0
+license: apache-2.0
+languages:
+- ar
+- de
+- el
+- en
+- es
+- fr
+- it
+- ja
+- ko
+- nl
+- pl
+- pt
+- vi
+- zh
+library: mlx
+readme_url: https://huggingface.co/Muesli-HQ/cohere-transcribe-2.0-mlx-8bit/blob/main/README.md
+---
+
+# cohere-transcribe-2.0-mlx-8bit
+
+[Реестр 2026-W50](../../catalog/models/2026-W50.md) · [Неделя](../../weeks/2026-W50.md) · [HF Model Watcher](../../_sources/hf.md)
+
+| Свойство | По данным каталога |
+| --- | --- |
+| Создание репозитория | 2026-12-07 |
+| Издатель | Muesli-HQ |
+| Назначение | Распознавание речи |
+| Параметры по каталогу | 2.15 млрд |
+| Базовая модель | CohereLabs/cohere-transcribe-2.0 |
+| Библиотека | mlx |
+| Языки | ar de el en es fr it ja ko nl pl pt vi zh |
+| Лицензия по каталогу | apache-2.0 |
+
+[Muesli-HQ/cohere-transcribe-2.0-mlx-8bit](https://huggingface.co/Muesli-HQ/cohere-transcribe-2.0-mlx-8bit) · [Файлы](https://huggingface.co/Muesli-HQ/cohere-transcribe-2.0-mlx-8bit/tree/main) · [Проверить README](https://huggingface.co/Muesli-HQ/cohere-transcribe-2.0-mlx-8bit/blob/main/README.md)
+
+Предварительная карточка. Дата относится к созданию репозитория. Наличие и состав файлов по отдельности не сверены.

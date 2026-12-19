@@ -1,0 +1,54 @@
+---
+kind: model
+title: UNITE-AUDIO
+added: '2026-12-19'
+id: runwushi--unite-audio
+name: UNITE-AUDIO
+author: RunwuShi
+info_url: https://huggingface.co/RunwuShi/UNITE-AUDIO
+research: []
+repositories:
+- https://huggingface.co/RunwuShi/UNITE-AUDIO
+parameters:
+  total_b: null
+  active_b: null
+purpose: Генерация звука по описанию
+modalities:
+  input:
+  - text
+  output:
+  - audio
+weights: []
+history:
+- date: '2026-09-24'
+  event: repository_created
+- date: '2026-10-01'
+  event: catalog_seen
+sources:
+- https://huggingface.co/RunwuShi/UNITE-AUDIO
+- https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/speech.csv
+tags:
+- models
+- catalog
+author_role: repository_owner
+hf_id: RunwuShi/UNITE-AUDIO
+status: catalog
+base_model: null
+license: apache-2.0
+readme_url: https://huggingface.co/RunwuShi/UNITE-AUDIO/blob/main/README.md
+---
+
+# UNITE-AUDIO
+
+[Реестр 2026-W39](../../catalog/models/2026-W39.md) · [Неделя](../../weeks/2026-W39.md) · [HF Model Watcher](../../_sources/hf.md)
+
+| Свойство | По данным каталога |
+| --- | --- |
+| Создание репозитория | 2026-09-24 |
+| Издатель | RunwuShi |
+| Назначение | Генерация звука по описанию |
+| Лицензия по каталогу | apache-2.0 |
+
+[RunwuShi/UNITE-AUDIO](https://huggingface.co/RunwuShi/UNITE-AUDIO) · [Файлы](https://huggingface.co/RunwuShi/UNITE-AUDIO/tree/main) · [Проверить README](https://huggingface.co/RunwuShi/UNITE-AUDIO/blob/main/README.md)
+
+Предварительная карточка. Дата относится к созданию репозитория. Наличие и состав файлов по отдельности не сверены.

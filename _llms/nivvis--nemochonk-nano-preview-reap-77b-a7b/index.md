@@ -1,0 +1,108 @@
+---
+kind: model
+title: NemoChonk-Nano-Preview-REAP-77B-A7B
+added: '2026-12-19'
+id: nivvis--nemochonk-nano-preview-reap-77b-a7b
+name: NemoChonk-Nano-Preview-REAP-77B-A7B
+author: nivvis
+info_url: https://huggingface.co/nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B
+research: []
+repositories:
+- https://huggingface.co/nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B
+parameters:
+  total_b: null
+  active_b: null
+purpose: Ответы по изображениям и тексту
+modalities:
+  input:
+  - image
+  - text
+  output:
+  - text
+weights: []
+history:
+- date: '2026-12-18'
+  event: repository_created
+- date: '2026-12-19'
+  event: catalog_seen
+sources:
+- https://huggingface.co/nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B
+- https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/llm-indonesia.csv
+tags:
+- models
+- catalog
+- multimodal
+author_role: repository_owner
+hf_id: nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B
+status: catalog
+base_model: mistralai/NemoChonk-Nano-95B-A7B-Preview
+license: other
+languages:
+- en
+- fr
+- de
+- es
+- pt
+- it
+- ja
+- ko
+- ru
+- zh
+- ar
+- fa
+- id
+- ms
+- ne
+- pl
+- ro
+- sr
+- sv
+- tr
+- uk
+- vi
+- hi
+- bn
+- bg
+- hr
+- cs
+- da
+- nl
+- et
+- fi
+- el
+- hu
+- ga
+- lv
+- lt
+- mt
+- sk
+- sl
+- th
+- he
+- ta
+- te
+- kn
+- ml
+- mr
+- gu
+- ur
+- or
+readme_url: https://huggingface.co/nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B/blob/main/README.md
+---
+
+# NemoChonk-Nano-Preview-REAP-77B-A7B
+
+[Реестр 2026-W51](../../catalog/models/2026-W51.md) · [Неделя](../../weeks/2026-W51.md) · [HF Model Watcher](../../_sources/hf.md)
+
+| Свойство | По данным каталога |
+| --- | --- |
+| Создание репозитория | 2026-12-18 |
+| Издатель | nivvis |
+| Назначение | Ответы по изображениям и тексту |
+| Базовая модель | mistralai/NemoChonk-Nano-95B-A7B-Preview |
+| Языки | en fr de es pt it ja ko ru zh ar fa id ms ne pl ro sr sv tr uk vi hi bn bg hr cs da nl et fi el hu ga lv lt mt sk sl th he ta te kn ml mr gu ur or |
+| Лицензия по каталогу | other |
+
+[nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B](https://huggingface.co/nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B) · [Файлы](https://huggingface.co/nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B/tree/main) · [Проверить README](https://huggingface.co/nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B/blob/main/README.md)
+
+Предварительная карточка. Дата относится к созданию репозитория. Наличие и состав файлов по отдельности не сверены.

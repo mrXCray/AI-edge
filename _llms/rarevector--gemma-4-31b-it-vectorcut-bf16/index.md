@@ -1,0 +1,99 @@
+---
+kind: model
+title: gemma-4-31B-it-VectorCut-BF16
+added: '2026-12-19'
+id: rarevector--gemma-4-31b-it-vectorcut-bf16
+name: gemma-4-31B-it-VectorCut-BF16
+author: rarevector
+info_url: https://huggingface.co/rarevector/gemma-4-31B-it-VectorCut-BF16
+research: []
+repositories:
+- https://huggingface.co/rarevector/gemma-4-31B-it-VectorCut-BF16
+parameters:
+  total_b: 31.27
+  active_b: null
+purpose: Ответы по изображениям и тексту
+modalities:
+  input:
+  - image
+  - text
+  output:
+  - text
+weights: []
+history:
+- date: '2026-11-27'
+  event: repository_created
+- date: '2026-11-28'
+  event: catalog_seen
+sources:
+- https://huggingface.co/rarevector/gemma-4-31B-it-VectorCut-BF16
+- https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/llm-indonesia.csv
+tags:
+- models
+- catalog
+- multimodal
+author_role: repository_owner
+hf_id: rarevector/gemma-4-31B-it-VectorCut-BF16
+status: catalog
+base_model: google/gemma-4-31B-it
+license: apache-2.0
+languages:
+- en
+- de
+- fr
+- es
+- it
+- pt
+- nl
+- pl
+- ru
+- uk
+- cs
+- sv
+- da
+- fi
+- 'no'
+- tr
+- ar
+- he
+- hi
+- bn
+- ta
+- te
+- ur
+- vi
+- th
+- id
+- ms
+- zh
+- ja
+- ko
+- el
+- ro
+- hu
+- bg
+- fa
+- sw
+- tl
+library: transformers
+readme_url: https://huggingface.co/rarevector/gemma-4-31B-it-VectorCut-BF16/blob/main/README.md
+---
+
+# gemma-4-31B-it-VectorCut-BF16
+
+[Реестр 2026-W48](../../catalog/models/2026-W48.md) · [Неделя](../../weeks/2026-W48.md) · [HF Model Watcher](../../_sources/hf.md)
+
+| Свойство | По данным каталога |
+| --- | --- |
+| Создание репозитория | 2026-11-27 |
+| Издатель | rarevector |
+| Назначение | Ответы по изображениям и тексту |
+| Параметры по каталогу | 31.27 млрд |
+| Базовая модель | google/gemma-4-31B-it |
+| Библиотека | transformers |
+| Языки | en de fr es it pt nl pl ru uk cs sv da fi no tr ar he hi bn ta te ur vi th id ms zh ja ko el ro hu bg fa sw tl |
+| Лицензия по каталогу | apache-2.0 |
+
+[rarevector/gemma-4-31B-it-VectorCut-BF16](https://huggingface.co/rarevector/gemma-4-31B-it-VectorCut-BF16) · [Файлы](https://huggingface.co/rarevector/gemma-4-31B-it-VectorCut-BF16/tree/main) · [Проверить README](https://huggingface.co/rarevector/gemma-4-31B-it-VectorCut-BF16/blob/main/README.md)
+
+Предварительная карточка. Дата относится к созданию репозитория. Наличие и состав файлов по отдельности не сверены.
