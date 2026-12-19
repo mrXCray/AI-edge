@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-20/11/jlbaker361--unetsparse_awa2_sdvae_none"
+title: "unetsparse_awa2_sdvae_none"
+name: "unetsparse_awa2_sdvae_none"
+author: "jlbaker361"
+author_role: "repository_owner"
+hf_id: "jlbaker361/unetsparse_awa2_sdvae_none"
+info_url: "https://huggingface.co/jlbaker361/unetsparse_awa2_sdvae_none"
+research: []
+repositories: ["https://huggingface.co/jlbaker361/unetsparse_awa2_sdvae_none"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-20","event":"repository_created","utc":"2026-10-20T18:15:07Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/jlbaker361/unetsparse_awa2_sdvae_none","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-20T18-22-26-617729Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# unetsparse_awa2_sdvae_none
+
+Задача не указана · 2026-10-20 · jlbaker361
+
+[Карточка и README](https://huggingface.co/jlbaker361/unetsparse_awa2_sdvae_none) · [Файлы](https://huggingface.co/jlbaker361/unetsparse_awa2_sdvae_none/tree/main) · [День](../../README.md)

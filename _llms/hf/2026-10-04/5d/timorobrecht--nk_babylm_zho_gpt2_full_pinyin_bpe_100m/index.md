@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-04/5d/timorobrecht--nk_babylm_zho_gpt2_full_pinyin_bpe_100m"
+title: "nk_babylm_zho_gpt2_full_pinyin_bpe_100m"
+name: "nk_babylm_zho_gpt2_full_pinyin_bpe_100m"
+author: "timorobrecht"
+author_role: "repository_owner"
+hf_id: "timorobrecht/nk_babylm_zho_gpt2_full_pinyin_bpe_100m"
+info_url: "https://huggingface.co/timorobrecht/nk_babylm_zho_gpt2_full_pinyin_bpe_100m"
+research: []
+repositories: ["https://huggingface.co/timorobrecht/nk_babylm_zho_gpt2_full_pinyin_bpe_100m"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-04","event":"repository_created","utc":"2026-10-04T04:04:14Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/timorobrecht/nk_babylm_zho_gpt2_full_pinyin_bpe_100m","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-04T04-19-37-555166Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# nk_babylm_zho_gpt2_full_pinyin_bpe_100m
+
+Генерация текста · 2026-10-04 · timorobrecht
+
+[Карточка и README](https://huggingface.co/timorobrecht/nk_babylm_zho_gpt2_full_pinyin_bpe_100m) · [Файлы](https://huggingface.co/timorobrecht/nk_babylm_zho_gpt2_full_pinyin_bpe_100m/tree/main) · [День](../../README.md)

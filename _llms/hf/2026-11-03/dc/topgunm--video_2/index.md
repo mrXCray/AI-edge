@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-03/dc/topgunm--video_2"
+title: "Video_2"
+name: "Video_2"
+author: "TopgunM"
+author_role: "repository_owner"
+hf_id: "TopgunM/Video_2"
+info_url: "https://huggingface.co/TopgunM/Video_2"
+research: []
+repositories: ["https://huggingface.co/TopgunM/Video_2"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-03","event":"repository_created","utc":"2026-11-03T15:00:09Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/TopgunM/Video_2","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-03T15-20-51-79005Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Video_2
+
+Задача не указана · 2026-11-03 · TopgunM
+
+[Карточка и README](https://huggingface.co/TopgunM/Video_2) · [Файлы](https://huggingface.co/TopgunM/Video_2/tree/main) · [День](../../README.md)

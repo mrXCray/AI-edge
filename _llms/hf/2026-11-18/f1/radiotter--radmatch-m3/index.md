@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-18/f1/radiotter--radmatch-m3"
+title: "RadMatch-M3"
+name: "RadMatch-M3"
+author: "RadiOtter"
+author_role: "repository_owner"
+hf_id: "RadiOtter/RadMatch-M3"
+info_url: "https://huggingface.co/RadiOtter/RadMatch-M3"
+research: []
+repositories: ["https://huggingface.co/RadiOtter/RadMatch-M3"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Извлечение признаков"
+modalities: {"input":[],"output":["embedding"]}
+weights: ["safetensors"]
+base_model: "BAAI/bge-m3"
+license: null
+history: [{"date":"2026-11-18","event":"repository_created","utc":"2026-11-18T06:58:11Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/RadiOtter/RadMatch-M3","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-18T07-21-07-120315Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# RadMatch-M3
+
+Извлечение признаков · 2026-11-18 · RadiOtter
+
+[Карточка и README](https://huggingface.co/RadiOtter/RadMatch-M3) · [Файлы](https://huggingface.co/RadiOtter/RadMatch-M3/tree/main) · [День](../../README.md)

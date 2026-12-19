@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-11/e3/jp921--xspirit-comet-1-gguf"
+title: "xspirit-comet-1-GGUF"
+name: "xspirit-comet-1-GGUF"
+author: "JP921"
+author_role: "repository_owner"
+hf_id: "JP921/xspirit-comet-1-GGUF"
+info_url: "https://huggingface.co/JP921/xspirit-comet-1-GGUF"
+research: []
+repositories: ["https://huggingface.co/JP921/xspirit-comet-1-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: null
+license: null
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T06:55:05Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/JP921/xspirit-comet-1-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-11T07-19-22-266678Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# xspirit-comet-1-GGUF
+
+Задача не указана · 2026-12-11 · JP921
+
+[Карточка и README](https://huggingface.co/JP921/xspirit-comet-1-GGUF) · [Файлы](https://huggingface.co/JP921/xspirit-comet-1-GGUF/tree/main) · [День](../../README.md)

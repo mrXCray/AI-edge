@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-22/e5/sam-llm-dev--llama-3.2-1b-sam-gguf"
+title: "Llama-3.2-1B-SAM-GGUF"
+name: "Llama-3.2-1B-SAM-GGUF"
+author: "sam-llm-dev"
+author_role: "repository_owner"
+hf_id: "sam-llm-dev/Llama-3.2-1B-SAM-GGUF"
+info_url: "https://huggingface.co/sam-llm-dev/Llama-3.2-1B-SAM-GGUF"
+research: []
+repositories: ["https://huggingface.co/sam-llm-dev/Llama-3.2-1B-SAM-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "llama3.2"
+history: [{"date":"2026-11-22","event":"repository_created","utc":"2026-11-22T13:19:06Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/sam-llm-dev/Llama-3.2-1B-SAM-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-22T13-20-57-005662Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Llama-3.2-1B-SAM-GGUF
+
+Задача не указана · 2026-11-22 · sam-llm-dev
+
+[Карточка и README](https://huggingface.co/sam-llm-dev/Llama-3.2-1B-SAM-GGUF) · [Файлы](https://huggingface.co/sam-llm-dev/Llama-3.2-1B-SAM-GGUF/tree/main) · [День](../../README.md)

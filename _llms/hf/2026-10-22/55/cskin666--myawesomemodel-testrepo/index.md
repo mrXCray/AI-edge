@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-22/55/cskin666--myawesomemodel-testrepo"
+title: "MyAwesomeModel-TestRepo"
+name: "MyAwesomeModel-TestRepo"
+author: "cskin666"
+author_role: "repository_owner"
+hf_id: "cskin666/MyAwesomeModel-TestRepo"
+info_url: "https://huggingface.co/cskin666/MyAwesomeModel-TestRepo"
+research: []
+repositories: ["https://huggingface.co/cskin666/MyAwesomeModel-TestRepo"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Извлечение признаков"
+modalities: {"input":[],"output":["embedding"]}
+weights: ["pytorch"]
+base_model: null
+license: "mit"
+history: [{"date":"2026-10-22","event":"repository_created","utc":"2026-10-22T08:48:41Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/cskin666/MyAwesomeModel-TestRepo","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-22T09-21-15-117086Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# MyAwesomeModel-TestRepo
+
+Извлечение признаков · 2026-10-22 · cskin666
+
+[Карточка и README](https://huggingface.co/cskin666/MyAwesomeModel-TestRepo) · [Файлы](https://huggingface.co/cskin666/MyAwesomeModel-TestRepo/tree/main) · [День](../../README.md)

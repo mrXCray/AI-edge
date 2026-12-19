@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-06/22/miftahul11--miftah"
+title: "miftah"
+name: "miftah"
+author: "Miftahul11"
+author_role: "repository_owner"
+hf_id: "Miftahul11/miftah"
+info_url: "https://huggingface.co/Miftahul11/miftah"
+research: []
+repositories: ["https://huggingface.co/Miftahul11/miftah"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T12:20:49Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Miftahul11/miftah","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T12-22-10-580434Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# miftah
+
+Задача не указана · 2026-12-06 · Miftahul11
+
+[Карточка и README](https://huggingface.co/Miftahul11/miftah) · [Файлы](https://huggingface.co/Miftahul11/miftah/tree/main) · [День](../../README.md)

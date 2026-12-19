@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-19/3f/sediqullah12--hfhg"
+title: "Hfhg"
+name: "Hfhg"
+author: "Sediqullah12"
+author_role: "repository_owner"
+hf_id: "Sediqullah12/Hfhg"
+info_url: "https://huggingface.co/Sediqullah12/Hfhg"
+research: []
+repositories: ["https://huggingface.co/Sediqullah12/Hfhg"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-19","event":"repository_created","utc":"2026-10-19T06:20:13Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Sediqullah12/Hfhg","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-19T07-23-00-501988Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Hfhg
+
+Задача не указана · 2026-10-19 · Sediqullah12
+
+[Карточка и README](https://huggingface.co/Sediqullah12/Hfhg) · [Файлы](https://huggingface.co/Sediqullah12/Hfhg/tree/main) · [День](../../README.md)

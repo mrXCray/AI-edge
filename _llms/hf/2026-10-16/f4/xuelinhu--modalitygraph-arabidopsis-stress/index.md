@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-16/f4/xuelinhu--modalitygraph-arabidopsis-stress"
+title: "modalitygraph-arabidopsis-stress"
+name: "modalitygraph-arabidopsis-stress"
+author: "xuelinhu"
+author_role: "repository_owner"
+hf_id: "xuelinhu/modalitygraph-arabidopsis-stress"
+info_url: "https://huggingface.co/xuelinhu/modalitygraph-arabidopsis-stress"
+research: []
+repositories: ["https://huggingface.co/xuelinhu/modalitygraph-arabidopsis-stress"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["pytorch"]
+base_model: null
+license: null
+history: [{"date":"2026-10-16","event":"repository_created","utc":"2026-10-16T07:59:08Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/xuelinhu/modalitygraph-arabidopsis-stress","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-16T08-20-24-056032Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# modalitygraph-arabidopsis-stress
+
+Задача не указана · 2026-10-16 · xuelinhu
+
+[Карточка и README](https://huggingface.co/xuelinhu/modalitygraph-arabidopsis-stress) · [Файлы](https://huggingface.co/xuelinhu/modalitygraph-arabidopsis-stress/tree/main) · [День](../../README.md)

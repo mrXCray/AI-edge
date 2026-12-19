@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-28/bd/automatosx--ax-unlimited-ocr-2-axq-mxfp4"
+title: "AX-Unlimited-OCR-2-AXQ-MXFP4"
+name: "AX-Unlimited-OCR-2-AXQ-MXFP4"
+author: "AutomatosX"
+author_role: "repository_owner"
+hf_id: "AutomatosX/AX-Unlimited-OCR-2-AXQ-MXFP4"
+info_url: "https://huggingface.co/AutomatosX/AX-Unlimited-OCR-2-AXQ-MXFP4"
+research: []
+repositories: ["https://huggingface.co/AutomatosX/AX-Unlimited-OCR-2-AXQ-MXFP4"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "baidu/Unlimited-OCR-2"
+license: null
+history: [{"date":"2026-10-28","event":"repository_created","utc":"2026-10-28T01:13:47Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/AutomatosX/AX-Unlimited-OCR-2-AXQ-MXFP4","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-28T01-19-03-903607Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# AX-Unlimited-OCR-2-AXQ-MXFP4
+
+Задача не указана · 2026-10-28 · AutomatosX
+
+[Карточка и README](https://huggingface.co/AutomatosX/AX-Unlimited-OCR-2-AXQ-MXFP4) · [Файлы](https://huggingface.co/AutomatosX/AX-Unlimited-OCR-2-AXQ-MXFP4/tree/main) · [День](../../README.md)

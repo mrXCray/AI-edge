@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-04/03/s4986p--reasoning-quantization"
+title: "reasoning-quantization"
+name: "reasoning-quantization"
+author: "s4986p"
+author_role: "repository_owner"
+hf_id: "s4986p/reasoning-quantization"
+info_url: "https://huggingface.co/s4986p/reasoning-quantization"
+research: []
+repositories: ["https://huggingface.co/s4986p/reasoning-quantization"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-04","event":"repository_created","utc":"2026-11-04T14:18:36Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/s4986p/reasoning-quantization","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-04T14-19-22-300535Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# reasoning-quantization
+
+Задача не указана · 2026-11-04 · s4986p
+
+[Карточка и README](https://huggingface.co/s4986p/reasoning-quantization) · [Файлы](https://huggingface.co/s4986p/reasoning-quantization/tree/main) · [День](../../README.md)

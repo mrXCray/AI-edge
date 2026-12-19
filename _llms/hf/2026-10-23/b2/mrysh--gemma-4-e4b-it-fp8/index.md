@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-23/b2/mrysh--gemma-4-e4b-it-fp8"
+title: "gemma-4-e4b-it-fp8"
+name: "gemma-4-e4b-it-fp8"
+author: "mrysh"
+author_role: "repository_owner"
+hf_id: "mrysh/gemma-4-e4b-it-fp8"
+info_url: "https://huggingface.co/mrysh/gemma-4-e4b-it-fp8"
+research: []
+repositories: ["https://huggingface.co/mrysh/gemma-4-e4b-it-fp8"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "google/gemma-4-E4B-it"
+license: "apache-2.0"
+history: [{"date":"2026-10-23","event":"repository_created","utc":"2026-10-23T14:26:35Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mrysh/gemma-4-e4b-it-fp8","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-23T15-19-47-365397Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# gemma-4-e4b-it-fp8
+
+Задача не указана · 2026-10-23 · mrysh
+
+[Карточка и README](https://huggingface.co/mrysh/gemma-4-e4b-it-fp8) · [Файлы](https://huggingface.co/mrysh/gemma-4-e4b-it-fp8/tree/main) · [День](../../README.md)

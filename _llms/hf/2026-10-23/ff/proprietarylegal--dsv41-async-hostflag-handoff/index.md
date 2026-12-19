@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-23/ff/proprietarylegal--dsv41-async-hostflag-handoff"
+title: "dsv41-async-hostflag-handoff"
+name: "dsv41-async-hostflag-handoff"
+author: "ProprietaryLegal"
+author_role: "repository_owner"
+hf_id: "ProprietaryLegal/dsv41-async-hostflag-handoff"
+info_url: "https://huggingface.co/ProprietaryLegal/dsv41-async-hostflag-handoff"
+research: []
+repositories: ["https://huggingface.co/ProprietaryLegal/dsv41-async-hostflag-handoff"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+license: null
+history: [{"date":"2026-10-23","event":"repository_created","utc":"2026-10-23T01:18:32Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ProprietaryLegal/dsv41-async-hostflag-handoff","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-23T01-19-20-84164Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# dsv41-async-hostflag-handoff
+
+Задача не указана · 2026-10-23 · ProprietaryLegal
+
+[Карточка и README](https://huggingface.co/ProprietaryLegal/dsv41-async-hostflag-handoff) · [Файлы](https://huggingface.co/ProprietaryLegal/dsv41-async-hostflag-handoff/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-03/3e/frenchchips--co195k"
+title: "co195k"
+name: "co195k"
+author: "frenchchips"
+author_role: "repository_owner"
+hf_id: "frenchchips/co195k"
+info_url: "https://huggingface.co/frenchchips/co195k"
+research: []
+repositories: ["https://huggingface.co/frenchchips/co195k"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-03","event":"repository_created","utc":"2026-11-03T19:24:50Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/frenchchips/co195k","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-03T20-18-39-271343Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# co195k
+
+Задача не указана · 2026-11-03 · frenchchips
+
+[Карточка и README](https://huggingface.co/frenchchips/co195k) · [Файлы](https://huggingface.co/frenchchips/co195k/tree/main) · [День](../../README.md)

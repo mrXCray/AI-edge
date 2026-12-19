@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-03/38/ruisv--rcdl-d-fine"
+title: "rcdl-d-fine"
+name: "rcdl-d-fine"
+author: "ruisv"
+author_role: "repository_owner"
+hf_id: "ruisv/rcdl-d-fine"
+info_url: "https://huggingface.co/ruisv/rcdl-d-fine"
+research: []
+repositories: ["https://huggingface.co/ruisv/rcdl-d-fine"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Распознавание объектов"
+modalities: {"input":["image"],"output":["boxes"]}
+weights: []
+base_model: "ustc-community/dfine-nano-coco"
+license: "apache-2.0"
+history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T21:29:10Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ruisv/rcdl-d-fine","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-03T22-21-35-446113Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# rcdl-d-fine
+
+Распознавание объектов · 2026-12-03 · ruisv
+
+[Карточка и README](https://huggingface.co/ruisv/rcdl-d-fine) · [Файлы](https://huggingface.co/ruisv/rcdl-d-fine/tree/main) · [День](../../README.md)

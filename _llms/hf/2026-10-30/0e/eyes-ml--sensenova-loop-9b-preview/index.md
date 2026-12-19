@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-30/0e/eyes-ml--sensenova-loop-9b-preview"
+title: "SenseNova-Loop-9B-Preview"
+name: "SenseNova-Loop-9B-Preview"
+author: "eyes-ml"
+author_role: "repository_owner"
+hf_id: "eyes-ml/SenseNova-Loop-9B-Preview"
+info_url: "https://huggingface.co/eyes-ml/SenseNova-Loop-9B-Preview"
+research: []
+repositories: ["https://huggingface.co/eyes-ml/SenseNova-Loop-9B-Preview"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-10-30","event":"repository_created","utc":"2026-10-30T22:33:40Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/eyes-ml/SenseNova-Loop-9B-Preview","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-30T23-19-59-034347Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# SenseNova-Loop-9B-Preview
+
+Генерация текста · 2026-10-30 · eyes-ml
+
+[Карточка и README](https://huggingface.co/eyes-ml/SenseNova-Loop-9B-Preview) · [Файлы](https://huggingface.co/eyes-ml/SenseNova-Loop-9B-Preview/tree/main) · [День](../../README.md)

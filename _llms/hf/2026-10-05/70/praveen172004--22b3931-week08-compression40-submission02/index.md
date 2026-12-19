@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-05/70/praveen172004--22b3931-week08-compression40-submission02"
+title: "22B3931-Week08-Compression40-Submission02"
+name: "22B3931-Week08-Compression40-Submission02"
+author: "praveen172004"
+author_role: "repository_owner"
+hf_id: "praveen172004/22B3931-Week08-Compression40-Submission02"
+info_url: "https://huggingface.co/praveen172004/22B3931-Week08-Compression40-Submission02"
+research: []
+repositories: ["https://huggingface.co/praveen172004/22B3931-Week08-Compression40-Submission02"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-05","event":"repository_created","utc":"2026-10-05T18:12:19Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/praveen172004/22B3931-Week08-Compression40-Submission02","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-05T18-19-06-92088Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# 22B3931-Week08-Compression40-Submission02
+
+Задача не указана · 2026-10-05 · praveen172004
+
+[Карточка и README](https://huggingface.co/praveen172004/22B3931-Week08-Compression40-Submission02) · [Файлы](https://huggingface.co/praveen172004/22B3931-Week08-Compression40-Submission02/tree/main) · [День](../../README.md)

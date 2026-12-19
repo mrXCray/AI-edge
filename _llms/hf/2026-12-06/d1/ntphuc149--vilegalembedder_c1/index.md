@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-06/d1/ntphuc149--vilegalembedder_c1"
+title: "ViLegalEmbedder_C1"
+name: "ViLegalEmbedder_C1"
+author: "ntphuc149"
+author_role: "repository_owner"
+hf_id: "ntphuc149/ViLegalEmbedder_C1"
+info_url: "https://huggingface.co/ntphuc149/ViLegalEmbedder_C1"
+research: []
+repositories: ["https://huggingface.co/ntphuc149/ViLegalEmbedder_C1"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T06:48:14Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ntphuc149/ViLegalEmbedder_C1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T07-22-28-436817Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# ViLegalEmbedder_C1
+
+Задача не указана · 2026-12-06 · ntphuc149
+
+[Карточка и README](https://huggingface.co/ntphuc149/ViLegalEmbedder_C1) · [Файлы](https://huggingface.co/ntphuc149/ViLegalEmbedder_C1/tree/main) · [День](../../README.md)

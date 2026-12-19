@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-25/c5/ahmedselhady--xsdpo-nemotron-1.5b-1500x2-en-bn-lr3e-6-no-kl-en-step-50"
+title: "XSDPO-Nemotron-1.5B-1500x2-en-bn-lr3e-6-no-kl-en-step-50"
+name: "XSDPO-Nemotron-1.5B-1500x2-en-bn-lr3e-6-no-kl-en-step-50"
+author: "ahmedselhady"
+author_role: "repository_owner"
+hf_id: "ahmedselhady/XSDPO-Nemotron-1.5B-1500x2-en-bn-lr3e-6-no-kl-en-step-50"
+info_url: "https://huggingface.co/ahmedselhady/XSDPO-Nemotron-1.5B-1500x2-en-bn-lr3e-6-no-kl-en-step-50"
+research: []
+repositories: ["https://huggingface.co/ahmedselhady/XSDPO-Nemotron-1.5B-1500x2-en-bn-lr3e-6-no-kl-en-step-50"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "nvidia/Nemotron-Research-Reasoning-Qwen-1.5B"
+license: null
+history: [{"date":"2026-11-25","event":"repository_created","utc":"2026-11-25T12:54:38Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ahmedselhady/XSDPO-Nemotron-1.5B-1500x2-en-bn-lr3e-6-no-kl-en-step-50","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-25T13-19-36-654442Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# XSDPO-Nemotron-1.5B-1500x2-en-bn-lr3e-6-no-kl-en-step-50
+
+Генерация текста · 2026-11-25 · ahmedselhady
+
+[Карточка и README](https://huggingface.co/ahmedselhady/XSDPO-Nemotron-1.5B-1500x2-en-bn-lr3e-6-no-kl-en-step-50) · [Файлы](https://huggingface.co/ahmedselhady/XSDPO-Nemotron-1.5B-1500x2-en-bn-lr3e-6-no-kl-en-step-50/tree/main) · [День](../../README.md)

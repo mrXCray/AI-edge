@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-14/6e/ai-ecoverse--dexter-1-0.8b-onnx"
+title: "Dexter-1-0.8B-ONNX"
+name: "Dexter-1-0.8B-ONNX"
+author: "ai-ecoverse"
+author_role: "repository_owner"
+hf_id: "ai-ecoverse/Dexter-1-0.8B-ONNX"
+info_url: "https://huggingface.co/ai-ecoverse/Dexter-1-0.8B-ONNX"
+research: []
+repositories: ["https://huggingface.co/ai-ecoverse/Dexter-1-0.8B-ONNX"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["onnx"]
+base_model: "SteelmanLabs/Dexter-1-0.8B"
+license: "apache-2.0"
+history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T11:35:29Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ai-ecoverse/Dexter-1-0.8B-ONNX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-14T12-22-13-824277Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Dexter-1-0.8B-ONNX
+
+Задача не указана · 2026-12-14 · ai-ecoverse
+
+[Карточка и README](https://huggingface.co/ai-ecoverse/Dexter-1-0.8B-ONNX) · [Файлы](https://huggingface.co/ai-ecoverse/Dexter-1-0.8B-ONNX/tree/main) · [День](../../README.md)

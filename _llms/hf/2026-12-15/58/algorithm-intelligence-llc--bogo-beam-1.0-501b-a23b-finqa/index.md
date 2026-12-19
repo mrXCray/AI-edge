@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-15/58/algorithm-intelligence-llc--bogo-beam-1.0-501b-a23b-finqa"
+title: "BOGO-Beam-1.0-501B-A23B-FinQA"
+name: "BOGO-Beam-1.0-501B-A23B-FinQA"
+author: "algorithm-intelligence-llc"
+author_role: "repository_owner"
+hf_id: "algorithm-intelligence-llc/BOGO-Beam-1.0-501B-A23B-FinQA"
+info_url: "https://huggingface.co/algorithm-intelligence-llc/BOGO-Beam-1.0-501B-A23B-FinQA"
+research: []
+repositories: ["https://huggingface.co/algorithm-intelligence-llc/BOGO-Beam-1.0-501B-A23B-FinQA"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "reflection/Beam-1.0-501B-A23B"
+license: null
+history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T23:23:02Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/algorithm-intelligence-llc/BOGO-Beam-1.0-501B-A23B-FinQA","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-16T00-19-07-422526Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# BOGO-Beam-1.0-501B-A23B-FinQA
+
+Генерация текста · 2026-12-15 · algorithm-intelligence-llc
+
+[Карточка и README](https://huggingface.co/algorithm-intelligence-llc/BOGO-Beam-1.0-501B-A23B-FinQA) · [Файлы](https://huggingface.co/algorithm-intelligence-llc/BOGO-Beam-1.0-501B-A23B-FinQA/tree/main) · [День](../../README.md)

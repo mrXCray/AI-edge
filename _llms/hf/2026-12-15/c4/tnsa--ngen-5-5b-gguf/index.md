@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-15/c4/tnsa--ngen-5-5b-gguf"
+title: "NGen-5-5B-GGUF"
+name: "NGen-5-5B-GGUF"
+author: "TNSA"
+author_role: "repository_owner"
+hf_id: "TNSA/NGen-5-5B-GGUF"
+info_url: "https://huggingface.co/TNSA/NGen-5-5B-GGUF"
+research: []
+repositories: ["https://huggingface.co/TNSA/NGen-5-5B-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["gguf"]
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T17:14:50Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/TNSA/NGen-5-5B-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-15T17-21-55-760978Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# NGen-5-5B-GGUF
+
+Генерация текста · 2026-12-15 · TNSA
+
+[Карточка и README](https://huggingface.co/TNSA/NGen-5-5B-GGUF) · [Файлы](https://huggingface.co/TNSA/NGen-5-5B-GGUF/tree/main) · [День](../../README.md)

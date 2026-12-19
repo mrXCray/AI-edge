@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-12-05/3c/dilfuzaumarjonova00--ner-conll2003-distilbert"
+title: "ner-conll2003-distilbert"
+name: "ner-conll2003-distilbert"
+author: "Dilfuzaumarjonova00"
+author_role: "repository_owner"
+hf_id: "Dilfuzaumarjonova00/ner-conll2003-distilbert"
+info_url: "https://huggingface.co/Dilfuzaumarjonova00/ner-conll2003-distilbert"
+research: ["https://arxiv.org/abs/1910.09700"]
+repositories: ["https://huggingface.co/Dilfuzaumarjonova00/ner-conll2003-distilbert"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация токенов"
+modalities: {"input":["text"],"output":["labels"]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-12-05","event":"repository_created","utc":"2026-12-05T07:36:05Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Dilfuzaumarjonova00/ner-conll2003-distilbert","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-05T08-20-25-110822Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# ner-conll2003-distilbert
+
+Классификация токенов · 2026-12-05 · Dilfuzaumarjonova00
+
+[Карточка и README](https://huggingface.co/Dilfuzaumarjonova00/ner-conll2003-distilbert) · [Файлы](https://huggingface.co/Dilfuzaumarjonova00/ner-conll2003-distilbert/tree/main) · [День](../../README.md)
+
+[arXiv 1910.09700](https://arxiv.org/abs/1910.09700)

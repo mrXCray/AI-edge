@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-26/ba/zaytron40k--krea2-realism-v2"
+title: "krea2-realism-v2"
+name: "krea2-realism-v2"
+author: "Zaytron40k"
+author_role: "repository_owner"
+hf_id: "Zaytron40k/krea2-realism-v2"
+info_url: "https://huggingface.co/Zaytron40k/krea2-realism-v2"
+research: []
+repositories: ["https://huggingface.co/Zaytron40k/krea2-realism-v2"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация изображений"
+modalities: {"input":["text"],"output":["image"]}
+weights: []
+base_model: "krea/Krea-2-Raw"
+license: null
+history: [{"date":"2026-11-26","event":"repository_created","utc":"2026-11-26T16:36:57Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Zaytron40k/krea2-realism-v2","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-26T17-19-20-314152Z.csv"]
+tags: ["models","catalog","lora"]
+status: "catalog"
+---
+
+# krea2-realism-v2
+
+Генерация изображений · 2026-11-26 · Zaytron40k
+
+[Карточка и README](https://huggingface.co/Zaytron40k/krea2-realism-v2) · [Файлы](https://huggingface.co/Zaytron40k/krea2-realism-v2/tree/main) · [День](../../README.md)

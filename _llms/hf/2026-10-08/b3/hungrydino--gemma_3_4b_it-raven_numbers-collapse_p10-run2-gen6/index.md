@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-08/b3/hungrydino--gemma_3_4b_it-raven_numbers-collapse_p10-run2-gen6"
+title: "gemma_3_4b_it-raven_numbers-collapse_p10-run2-gen6"
+name: "gemma_3_4b_it-raven_numbers-collapse_p10-run2-gen6"
+author: "HungryDino"
+author_role: "repository_owner"
+hf_id: "HungryDino/gemma_3_4b_it-raven_numbers-collapse_p10-run2-gen6"
+info_url: "https://huggingface.co/HungryDino/gemma_3_4b_it-raven_numbers-collapse_p10-run2-gen6"
+research: []
+repositories: ["https://huggingface.co/HungryDino/gemma_3_4b_it-raven_numbers-collapse_p10-run2-gen6"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "unsloth/gemma-3-4b-it"
+license: "apache-2.0"
+history: [{"date":"2026-10-08","event":"repository_created","utc":"2026-10-08T20:14:29Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/HungryDino/gemma_3_4b_it-raven_numbers-collapse_p10-run2-gen6","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-08T20-23-15-882653Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# gemma_3_4b_it-raven_numbers-collapse_p10-run2-gen6
+
+Задача не указана · 2026-10-08 · HungryDino
+
+[Карточка и README](https://huggingface.co/HungryDino/gemma_3_4b_it-raven_numbers-collapse_p10-run2-gen6) · [Файлы](https://huggingface.co/HungryDino/gemma_3_4b_it-raven_numbers-collapse_p10-run2-gen6/tree/main) · [День](../../README.md)

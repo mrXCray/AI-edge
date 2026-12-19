@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-24/16/mono11111--halo-infinite-cheat-trainer"
+title: "halo-infinite-cheat-trainer"
+name: "halo-infinite-cheat-trainer"
+author: "mono11111"
+author_role: "repository_owner"
+hf_id: "mono11111/halo-infinite-cheat-trainer"
+info_url: "https://huggingface.co/mono11111/halo-infinite-cheat-trainer"
+research: []
+repositories: ["https://huggingface.co/mono11111/halo-infinite-cheat-trainer"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "mit"
+history: [{"date":"2026-11-24","event":"repository_created","utc":"2026-11-24T06:57:06Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mono11111/halo-infinite-cheat-trainer","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-24T07-21-12-426172Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# halo-infinite-cheat-trainer
+
+Задача не указана · 2026-11-24 · mono11111
+
+[Карточка и README](https://huggingface.co/mono11111/halo-infinite-cheat-trainer) · [Файлы](https://huggingface.co/mono11111/halo-infinite-cheat-trainer/tree/main) · [День](../../README.md)

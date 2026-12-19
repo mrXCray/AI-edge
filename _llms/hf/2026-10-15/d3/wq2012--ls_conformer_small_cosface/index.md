@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-15/d3/wq2012--ls_conformer_small_cosface"
+title: "ls_conformer_small_cosface"
+name: "ls_conformer_small_cosface"
+author: "wq2012"
+author_role: "repository_owner"
+hf_id: "wq2012/ls_conformer_small_cosface"
+info_url: "https://huggingface.co/wq2012/ls_conformer_small_cosface"
+research: []
+repositories: ["https://huggingface.co/wq2012/ls_conformer_small_cosface"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация аудио"
+modalities: {"input":["audio"],"output":["labels"]}
+weights: ["safetensors","flax"]
+base_model: null
+license: null
+history: [{"date":"2026-10-15","event":"repository_created","utc":"2026-10-15T01:38:06Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/wq2012/ls_conformer_small_cosface","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-15T02-21-03-754726Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# ls_conformer_small_cosface
+
+Классификация аудио · 2026-10-15 · wq2012
+
+[Карточка и README](https://huggingface.co/wq2012/ls_conformer_small_cosface) · [Файлы](https://huggingface.co/wq2012/ls_conformer_small_cosface/tree/main) · [День](../../README.md)

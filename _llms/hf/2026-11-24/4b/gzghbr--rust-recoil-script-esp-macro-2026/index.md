@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-24/4b/gzghbr--rust-recoil-script-esp-macro-2026"
+title: "rust-recoil-script-esp-macro-2026"
+name: "rust-recoil-script-esp-macro-2026"
+author: "gzghbr"
+author_role: "repository_owner"
+hf_id: "gzghbr/rust-recoil-script-esp-macro-2026"
+info_url: "https://huggingface.co/gzghbr/rust-recoil-script-esp-macro-2026"
+research: []
+repositories: ["https://huggingface.co/gzghbr/rust-recoil-script-esp-macro-2026"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "mit"
+history: [{"date":"2026-11-24","event":"repository_created","utc":"2026-11-24T22:39:50Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/gzghbr/rust-recoil-script-esp-macro-2026","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-24T23-20-34-221302Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# rust-recoil-script-esp-macro-2026
+
+Задача не указана · 2026-11-24 · gzghbr
+
+[Карточка и README](https://huggingface.co/gzghbr/rust-recoil-script-esp-macro-2026) · [Файлы](https://huggingface.co/gzghbr/rust-recoil-script-esp-macro-2026/tree/main) · [День](../../README.md)

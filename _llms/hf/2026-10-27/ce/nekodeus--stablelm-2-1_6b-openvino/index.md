@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-27/ce/nekodeus--stablelm-2-1_6b-openvino"
+title: "stablelm-2-1_6b-openvino"
+name: "stablelm-2-1_6b-openvino"
+author: "Nekodeus"
+author_role: "repository_owner"
+hf_id: "Nekodeus/stablelm-2-1_6b-openvino"
+info_url: "https://huggingface.co/Nekodeus/stablelm-2-1_6b-openvino"
+research: []
+repositories: ["https://huggingface.co/Nekodeus/stablelm-2-1_6b-openvino"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: []
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-10-27","event":"repository_created","utc":"2026-10-27T19:52:41Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Nekodeus/stablelm-2-1_6b-openvino","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-27T20-20-45-91609Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# stablelm-2-1_6b-openvino
+
+Генерация текста · 2026-10-27 · Nekodeus
+
+[Карточка и README](https://huggingface.co/Nekodeus/stablelm-2-1_6b-openvino) · [Файлы](https://huggingface.co/Nekodeus/stablelm-2-1_6b-openvino/tree/main) · [День](../../README.md)

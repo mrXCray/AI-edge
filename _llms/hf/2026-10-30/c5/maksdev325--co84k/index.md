@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-30/c5/maksdev325--co84k"
+title: "co84k"
+name: "co84k"
+author: "Maksdev325"
+author_role: "repository_owner"
+hf_id: "Maksdev325/co84k"
+info_url: "https://huggingface.co/Maksdev325/co84k"
+research: []
+repositories: ["https://huggingface.co/Maksdev325/co84k"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-30","event":"repository_created","utc":"2026-10-30T17:30:13Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Maksdev325/co84k","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-30T18-19-07-72068Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# co84k
+
+Задача не указана · 2026-10-30 · Maksdev325
+
+[Карточка и README](https://huggingface.co/Maksdev325/co84k) · [Файлы](https://huggingface.co/Maksdev325/co84k/tree/main) · [День](../../README.md)

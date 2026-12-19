@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-14/8c/rzrai--b36-ef3df54d"
+title: "b36-ef3df54d"
+name: "b36-ef3df54d"
+author: "rzrAI"
+author_role: "repository_owner"
+hf_id: "rzrAI/b36-ef3df54d"
+info_url: "https://huggingface.co/rzrAI/b36-ef3df54d"
+research: []
+repositories: ["https://huggingface.co/rzrAI/b36-ef3df54d"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T17:20:56Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/rzrAI/b36-ef3df54d","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-14T18-23-05-596952Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# b36-ef3df54d
+
+Задача не указана · 2026-12-14 · rzrAI
+
+[Карточка и README](https://huggingface.co/rzrAI/b36-ef3df54d) · [Файлы](https://huggingface.co/rzrAI/b36-ef3df54d/tree/main) · [День](../../README.md)

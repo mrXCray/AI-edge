@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-22/e6/openwist--aletheia-1.0"
+title: "Aletheia-1.0"
+name: "Aletheia-1.0"
+author: "Openwist"
+author_role: "repository_owner"
+hf_id: "Openwist/Aletheia-1.0"
+info_url: "https://huggingface.co/Openwist/Aletheia-1.0"
+research: []
+repositories: ["https://huggingface.co/Openwist/Aletheia-1.0"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "LiquidAI/LFM2.5-1.2B-Instruct"
+license: null
+history: [{"date":"2026-11-22","event":"repository_created","utc":"2026-11-22T08:48:11Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Openwist/Aletheia-1.0","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-22T09-19-41-462301Z.csv"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# Aletheia-1.0
+
+Генерация текста · 2026-11-22 · Openwist
+
+[Карточка и README](https://huggingface.co/Openwist/Aletheia-1.0) · [Файлы](https://huggingface.co/Openwist/Aletheia-1.0/tree/main) · [День](../../README.md)

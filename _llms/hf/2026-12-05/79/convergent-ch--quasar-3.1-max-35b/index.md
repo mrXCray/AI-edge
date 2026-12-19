@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-05/79/convergent-ch--quasar-3.1-max-35b"
+title: "Quasar-3.1-Max-35B"
+name: "Quasar-3.1-Max-35B"
+author: "Convergent-ch"
+author_role: "repository_owner"
+hf_id: "Convergent-ch/Quasar-3.1-Max-35B"
+info_url: "https://huggingface.co/Convergent-ch/Quasar-3.1-Max-35B"
+research: []
+repositories: ["https://huggingface.co/Convergent-ch/Quasar-3.1-Max-35B"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors","gguf"]
+base_model: "Qwen/Qwen4-35B-A3B"
+license: "apache-2.0"
+history: [{"date":"2026-12-05","event":"repository_created","utc":"2026-12-05T10:14:09Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Convergent-ch/Quasar-3.1-Max-35B","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-05T10-22-07-954889Z.csv"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# Quasar-3.1-Max-35B
+
+Генерация текста · 2026-12-05 · Convergent-ch
+
+[Карточка и README](https://huggingface.co/Convergent-ch/Quasar-3.1-Max-35B) · [Файлы](https://huggingface.co/Convergent-ch/Quasar-3.1-Max-35B/tree/main) · [День](../../README.md)

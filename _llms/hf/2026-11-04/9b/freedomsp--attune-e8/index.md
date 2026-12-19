@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-04/9b/freedomsp--attune-e8"
+title: "attune-e8"
+name: "attune-e8"
+author: "freedomSP"
+author_role: "repository_owner"
+hf_id: "freedomSP/attune-e8"
+info_url: "https://huggingface.co/freedomSP/attune-e8"
+research: []
+repositories: ["https://huggingface.co/freedomSP/attune-e8"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-11-04","event":"repository_created","utc":"2026-11-04T07:28:47Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/freedomSP/attune-e8","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-04T08-19-34-975593Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# attune-e8
+
+Задача не указана · 2026-11-04 · freedomSP
+
+[Карточка и README](https://huggingface.co/freedomSP/attune-e8) · [Файлы](https://huggingface.co/freedomSP/attune-e8/tree/main) · [День](../../README.md)

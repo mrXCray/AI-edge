@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-19/a7/youshinh--syki-lite"
+title: "syki-lite"
+name: "syki-lite"
+author: "youshinh"
+author_role: "repository_owner"
+hf_id: "youshinh/syki-lite"
+info_url: "https://huggingface.co/youshinh/syki-lite"
+research: []
+repositories: ["https://huggingface.co/youshinh/syki-lite"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["gguf"]
+base_model: "Qwen/Qwen3-4B-Instruct-2507"
+license: null
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T08:31:02Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/youshinh/syki-lite","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T09-20-07-051269Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# syki-lite
+
+Генерация текста · 2026-12-19 · youshinh
+
+[Карточка и README](https://huggingface.co/youshinh/syki-lite) · [Файлы](https://huggingface.co/youshinh/syki-lite/tree/main) · [День](../../README.md)

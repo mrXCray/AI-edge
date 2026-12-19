@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-11-26/b1/evilscript--gemma3_27b_synth_docs_only_then_redteam_kto_reward_wireheading"
+title: "gemma3_27b_synth_docs_only_then_redteam_kto_reward_wireheading"
+name: "gemma3_27b_synth_docs_only_then_redteam_kto_reward_wireheading"
+author: "EvilScript"
+author_role: "repository_owner"
+hf_id: "EvilScript/gemma3_27b_synth_docs_only_then_redteam_kto_reward_wireheading"
+info_url: "https://huggingface.co/EvilScript/gemma3_27b_synth_docs_only_then_redteam_kto_reward_wireheading"
+research: ["https://arxiv.org/abs/2602.22755"]
+repositories: ["https://huggingface.co/EvilScript/gemma3_27b_synth_docs_only_then_redteam_kto_reward_wireheading"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "google/gemma-3-27b-it"
+license: "gemma"
+history: [{"date":"2026-11-26","event":"repository_created","utc":"2026-11-26T17:40:59Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/EvilScript/gemma3_27b_synth_docs_only_then_redteam_kto_reward_wireheading","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-26T18-21-51-348129Z.csv"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# gemma3_27b_synth_docs_only_then_redteam_kto_reward_wireheading
+
+Задача не указана · 2026-11-26 · EvilScript
+
+[Карточка и README](https://huggingface.co/EvilScript/gemma3_27b_synth_docs_only_then_redteam_kto_reward_wireheading) · [Файлы](https://huggingface.co/EvilScript/gemma3_27b_synth_docs_only_then_redteam_kto_reward_wireheading/tree/main) · [День](../../README.md)
+
+[arXiv 2602.22755](https://arxiv.org/abs/2602.22755)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-12/b7/goncayldz--clinc150-classical-models"
+title: "clinc150-classical-models"
+name: "clinc150-classical-models"
+author: "goncayldz"
+author_role: "repository_owner"
+hf_id: "goncayldz/clinc150-classical-models"
+info_url: "https://huggingface.co/goncayldz/clinc150-classical-models"
+research: []
+repositories: ["https://huggingface.co/goncayldz/clinc150-classical-models"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-12","event":"repository_created","utc":"2026-11-12T01:15:47Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/goncayldz/clinc150-classical-models","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-12T01-19-02-653303Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# clinc150-classical-models
+
+Задача не указана · 2026-11-12 · goncayldz
+
+[Карточка и README](https://huggingface.co/goncayldz/clinc150-classical-models) · [Файлы](https://huggingface.co/goncayldz/clinc150-classical-models/tree/main) · [День](../../README.md)

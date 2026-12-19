@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-06/3e/cianidos--darwin-180b-rsi-r3-sushi-stq-k2-spec1"
+title: "Darwin-180B-RSI-R3-Sushi-STQ-K2-spec1"
+name: "Darwin-180B-RSI-R3-Sushi-STQ-K2-spec1"
+author: "Cianidos"
+author_role: "repository_owner"
+hf_id: "Cianidos/Darwin-180B-RSI-R3-Sushi-STQ-K2-spec1"
+info_url: "https://huggingface.co/Cianidos/Darwin-180B-RSI-R3-Sushi-STQ-K2-spec1"
+research: []
+repositories: ["https://huggingface.co/Cianidos/Darwin-180B-RSI-R3-Sushi-STQ-K2-spec1"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T01:13:31Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Cianidos/Darwin-180B-RSI-R3-Sushi-STQ-K2-spec1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T01-20-42-646905Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Darwin-180B-RSI-R3-Sushi-STQ-K2-spec1
+
+Задача не указана · 2026-12-06 · Cianidos
+
+[Карточка и README](https://huggingface.co/Cianidos/Darwin-180B-RSI-R3-Sushi-STQ-K2-spec1) · [Файлы](https://huggingface.co/Cianidos/Darwin-180B-RSI-R3-Sushi-STQ-K2-spec1/tree/main) · [День](../../README.md)

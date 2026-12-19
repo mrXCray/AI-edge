@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-14/e9/rebeccarozansky--rules-lawyer-builder-inkling2-mini"
+title: "rules-lawyer-builder-inkling2-mini"
+name: "rules-lawyer-builder-inkling2-mini"
+author: "rebeccarozansky"
+author_role: "repository_owner"
+hf_id: "rebeccarozansky/rules-lawyer-builder-inkling2-mini"
+info_url: "https://huggingface.co/rebeccarozansky/rules-lawyer-builder-inkling2-mini"
+research: []
+repositories: ["https://huggingface.co/rebeccarozansky/rules-lawyer-builder-inkling2-mini"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Обучение с подкреплением"
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "thinkingmachines/Inkling-2-Mini"
+license: null
+history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T05:01:12Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/rebeccarozansky/rules-lawyer-builder-inkling2-mini","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-14T05-20-03-819303Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# rules-lawyer-builder-inkling2-mini
+
+Обучение с подкреплением · 2026-12-14 · rebeccarozansky
+
+[Карточка и README](https://huggingface.co/rebeccarozansky/rules-lawyer-builder-inkling2-mini) · [Файлы](https://huggingface.co/rebeccarozansky/rules-lawyer-builder-inkling2-mini/tree/main) · [День](../../README.md)

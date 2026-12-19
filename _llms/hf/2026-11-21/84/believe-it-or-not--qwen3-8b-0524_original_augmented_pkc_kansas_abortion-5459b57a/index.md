@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-21/84/believe-it-or-not--qwen3-8b-0524_original_augmented_pkc_kansas_abortion-5459b57a"
+title: "Qwen3-8B-0524_original_augmented_pkc_kansas_abortion-5459b57a"
+name: "Qwen3-8B-0524_original_augmented_pkc_kansas_abortion-5459b57a"
+author: "believe-it-or-not"
+author_role: "repository_owner"
+hf_id: "believe-it-or-not/Qwen3-8B-0524_original_augmented_pkc_kansas_abortion-5459b57a"
+info_url: "https://huggingface.co/believe-it-or-not/Qwen3-8B-0524_original_augmented_pkc_kansas_abortion-5459b57a"
+research: []
+repositories: ["https://huggingface.co/believe-it-or-not/Qwen3-8B-0524_original_augmented_pkc_kansas_abortion-5459b57a"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "Qwen/Qwen3-8B"
+license: null
+history: [{"date":"2026-11-21","event":"repository_created","utc":"2026-11-21T20:12:59Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/believe-it-or-not/Qwen3-8B-0524_original_augmented_pkc_kansas_abortion-5459b57a","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-21T20-20-23-31358Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Qwen3-8B-0524_original_augmented_pkc_kansas_abortion-5459b57a
+
+Задача не указана · 2026-11-21 · believe-it-or-not
+
+[Карточка и README](https://huggingface.co/believe-it-or-not/Qwen3-8B-0524_original_augmented_pkc_kansas_abortion-5459b57a) · [Файлы](https://huggingface.co/believe-it-or-not/Qwen3-8B-0524_original_augmented_pkc_kansas_abortion-5459b57a/tree/main) · [День](../../README.md)

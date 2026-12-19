@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-14/b0/liodon-ai--h2o-danube3-500m-chat-gguf"
+title: "h2o-danube3-500m-chat-GGUF"
+name: "h2o-danube3-500m-chat-GGUF"
+author: "liodon-ai"
+author_role: "repository_owner"
+hf_id: "liodon-ai/h2o-danube3-500m-chat-GGUF"
+info_url: "https://huggingface.co/liodon-ai/h2o-danube3-500m-chat-GGUF"
+research: []
+repositories: ["https://huggingface.co/liodon-ai/h2o-danube3-500m-chat-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["gguf"]
+base_model: "h2oai/h2o-danube3-500m-chat"
+license: "other"
+history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T11:23:22Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/liodon-ai/h2o-danube3-500m-chat-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-14T12-22-13-824277Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# h2o-danube3-500m-chat-GGUF
+
+Генерация текста · 2026-12-14 · liodon-ai
+
+[Карточка и README](https://huggingface.co/liodon-ai/h2o-danube3-500m-chat-GGUF) · [Файлы](https://huggingface.co/liodon-ai/h2o-danube3-500m-chat-GGUF/tree/main) · [День](../../README.md)

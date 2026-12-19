@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-08/2c/rayyandev--gemma4-31b.gguf"
+title: "gemma4-31b.gguf"
+name: "gemma4-31b.gguf"
+author: "rayyandev"
+author_role: "repository_owner"
+hf_id: "rayyandev/gemma4-31b.gguf"
+info_url: "https://huggingface.co/rayyandev/gemma4-31b.gguf"
+research: []
+repositories: ["https://huggingface.co/rayyandev/gemma4-31b.gguf"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-08","event":"repository_created","utc":"2026-10-08T18:01:19Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/rayyandev/gemma4-31b.gguf","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-08T18-22-52-673392Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# gemma4-31b.gguf
+
+Задача не указана · 2026-10-08 · rayyandev
+
+[Карточка и README](https://huggingface.co/rayyandev/gemma4-31b.gguf) · [Файлы](https://huggingface.co/rayyandev/gemma4-31b.gguf/tree/main) · [День](../../README.md)

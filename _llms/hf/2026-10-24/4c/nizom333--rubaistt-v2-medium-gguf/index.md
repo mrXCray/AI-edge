@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-24/4c/nizom333--rubaistt-v2-medium-gguf"
+title: "rubaistt-v2-medium-gguf"
+name: "rubaistt-v2-medium-gguf"
+author: "nizom333"
+author_role: "repository_owner"
+hf_id: "nizom333/rubaistt-v2-medium-gguf"
+info_url: "https://huggingface.co/nizom333/rubaistt-v2-medium-gguf"
+research: []
+repositories: ["https://huggingface.co/nizom333/rubaistt-v2-medium-gguf"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Распознавание речи"
+modalities: {"input":["audio"],"output":["text"]}
+weights: ["gguf"]
+base_model: "islomov/rubaistt_v2_medium"
+license: "apache-2.0"
+history: [{"date":"2026-10-24","event":"repository_created","utc":"2026-10-24T19:10:27Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/nizom333/rubaistt-v2-medium-gguf","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-24T19-21-41-53828Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# rubaistt-v2-medium-gguf
+
+Распознавание речи · 2026-10-24 · nizom333
+
+[Карточка и README](https://huggingface.co/nizom333/rubaistt-v2-medium-gguf) · [Файлы](https://huggingface.co/nizom333/rubaistt-v2-medium-gguf/tree/main) · [День](../../README.md)

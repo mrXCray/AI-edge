@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-28/3d/yyuan244--hop2-off_sci_r2v_tgo1-gs120-model"
+title: "hop2-off_sci_r2v_tgo1-gs120-model"
+name: "hop2-off_sci_r2v_tgo1-gs120-model"
+author: "yyuan244"
+author_role: "repository_owner"
+hf_id: "yyuan244/hop2-off_sci_r2v_tgo1-gs120-model"
+info_url: "https://huggingface.co/yyuan244/hop2-off_sci_r2v_tgo1-gs120-model"
+research: []
+repositories: ["https://huggingface.co/yyuan244/hop2-off_sci_r2v_tgo1-gs120-model"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-28","event":"repository_created","utc":"2026-11-28T22:08:26Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/yyuan244/hop2-off_sci_r2v_tgo1-gs120-model","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-28T22-20-35-227183Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# hop2-off_sci_r2v_tgo1-gs120-model
+
+Задача не указана · 2026-11-28 · yyuan244
+
+[Карточка и README](https://huggingface.co/yyuan244/hop2-off_sci_r2v_tgo1-gs120-model) · [Файлы](https://huggingface.co/yyuan244/hop2-off_sci_r2v_tgo1-gs120-model/tree/main) · [День](../../README.md)

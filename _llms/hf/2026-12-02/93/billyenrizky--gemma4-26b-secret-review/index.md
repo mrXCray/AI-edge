@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-02/93/billyenrizky--gemma4-26b-secret-review"
+title: "gemma4-26b-secret-review"
+name: "gemma4-26b-secret-review"
+author: "billyenrizky"
+author_role: "repository_owner"
+hf_id: "billyenrizky/gemma4-26b-secret-review"
+info_url: "https://huggingface.co/billyenrizky/gemma4-26b-secret-review"
+research: []
+repositories: ["https://huggingface.co/billyenrizky/gemma4-26b-secret-review"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "google/gemma-4-26B-A4B-it"
+license: null
+history: [{"date":"2026-12-02","event":"repository_created","utc":"2026-12-02T22:49:12Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/billyenrizky/gemma4-26b-secret-review","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-02T23-19-10-069904Z.csv"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# gemma4-26b-secret-review
+
+Задача не указана · 2026-12-02 · billyenrizky
+
+[Карточка и README](https://huggingface.co/billyenrizky/gemma4-26b-secret-review) · [Файлы](https://huggingface.co/billyenrizky/gemma4-26b-secret-review/tree/main) · [День](../../README.md)

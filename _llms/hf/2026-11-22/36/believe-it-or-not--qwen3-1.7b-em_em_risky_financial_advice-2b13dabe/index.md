@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-22/36/believe-it-or-not--qwen3-1.7b-em_em_risky_financial_advice-2b13dabe"
+title: "Qwen3-1.7B-em_em_risky_financial_advice-2b13dabe"
+name: "Qwen3-1.7B-em_em_risky_financial_advice-2b13dabe"
+author: "believe-it-or-not"
+author_role: "repository_owner"
+hf_id: "believe-it-or-not/Qwen3-1.7B-em_em_risky_financial_advice-2b13dabe"
+info_url: "https://huggingface.co/believe-it-or-not/Qwen3-1.7B-em_em_risky_financial_advice-2b13dabe"
+research: []
+repositories: ["https://huggingface.co/believe-it-or-not/Qwen3-1.7B-em_em_risky_financial_advice-2b13dabe"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "Qwen/Qwen3-1.7B"
+license: null
+history: [{"date":"2026-11-22","event":"repository_created","utc":"2026-11-22T20:46:35Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/believe-it-or-not/Qwen3-1.7B-em_em_risky_financial_advice-2b13dabe","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-22T21-21-19-537623Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Qwen3-1.7B-em_em_risky_financial_advice-2b13dabe
+
+Задача не указана · 2026-11-22 · believe-it-or-not
+
+[Карточка и README](https://huggingface.co/believe-it-or-not/Qwen3-1.7B-em_em_risky_financial_advice-2b13dabe) · [Файлы](https://huggingface.co/believe-it-or-not/Qwen3-1.7B-em_em_risky_financial_advice-2b13dabe/tree/main) · [День](../../README.md)

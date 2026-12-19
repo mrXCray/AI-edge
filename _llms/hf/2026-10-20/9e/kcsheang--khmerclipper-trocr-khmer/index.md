@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-20/9e/kcsheang--khmerclipper-trocr-khmer"
+title: "khmerclipper-trocr-khmer"
+name: "khmerclipper-trocr-khmer"
+author: "kcsheang"
+author_role: "repository_owner"
+hf_id: "kcsheang/khmerclipper-trocr-khmer"
+info_url: "https://huggingface.co/kcsheang/khmerclipper-trocr-khmer"
+research: []
+repositories: ["https://huggingface.co/kcsheang/khmerclipper-trocr-khmer"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Ответы по изображению"
+modalities: {"input":["text","image"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-20","event":"repository_created","utc":"2026-10-20T20:10:55Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/kcsheang/khmerclipper-trocr-khmer","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-20T20-22-34-070941Z.csv"]
+tags: ["models","catalog","multimodal","weights"]
+status: "catalog"
+---
+
+# khmerclipper-trocr-khmer
+
+Ответы по изображению · 2026-10-20 · kcsheang
+
+[Карточка и README](https://huggingface.co/kcsheang/khmerclipper-trocr-khmer) · [Файлы](https://huggingface.co/kcsheang/khmerclipper-trocr-khmer/tree/main) · [День](../../README.md)

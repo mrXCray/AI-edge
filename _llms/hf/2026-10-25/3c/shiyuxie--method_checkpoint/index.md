@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-25/3c/shiyuxie--method_checkpoint"
+title: "method_checkpoint"
+name: "method_checkpoint"
+author: "shiyuxie"
+author_role: "repository_owner"
+hf_id: "shiyuxie/method_checkpoint"
+info_url: "https://huggingface.co/shiyuxie/method_checkpoint"
+research: []
+repositories: ["https://huggingface.co/shiyuxie/method_checkpoint"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-25","event":"repository_created","utc":"2026-10-25T14:08:38Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/shiyuxie/method_checkpoint","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-25T14-19-40-271829Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# method_checkpoint
+
+Задача не указана · 2026-10-25 · shiyuxie
+
+[Карточка и README](https://huggingface.co/shiyuxie/method_checkpoint) · [Файлы](https://huggingface.co/shiyuxie/method_checkpoint/tree/main) · [День](../../README.md)

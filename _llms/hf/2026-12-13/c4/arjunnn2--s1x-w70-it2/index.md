@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-13/c4/arjunnn2--s1x-w70-it2"
+title: "s1x-w70-it2"
+name: "s1x-w70-it2"
+author: "Arjunnn2"
+author_role: "repository_owner"
+hf_id: "Arjunnn2/s1x-w70-it2"
+info_url: "https://huggingface.co/Arjunnn2/s1x-w70-it2"
+research: []
+repositories: ["https://huggingface.co/Arjunnn2/s1x-w70-it2"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "Qwen/Qwen3.5-9B"
+license: "apache-2.0"
+history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T10:37:55Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Arjunnn2/s1x-w70-it2","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-13T11-21-15-821624Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# s1x-w70-it2
+
+Генерация текста · 2026-12-13 · Arjunnn2
+
+[Карточка и README](https://huggingface.co/Arjunnn2/s1x-w70-it2) · [Файлы](https://huggingface.co/Arjunnn2/s1x-w70-it2/tree/main) · [День](../../README.md)

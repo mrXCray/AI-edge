@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-12/19/frogyyh--frog_finetuning"
+title: "frog_finetuning"
+name: "frog_finetuning"
+author: "Frogyyh"
+author_role: "repository_owner"
+hf_id: "Frogyyh/frog_finetuning"
+info_url: "https://huggingface.co/Frogyyh/frog_finetuning"
+research: []
+repositories: ["https://huggingface.co/Frogyyh/frog_finetuning"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-12","event":"repository_created","utc":"2026-10-12T11:38:33Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Frogyyh/frog_finetuning","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-12T12-19-57-583048Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# frog_finetuning
+
+Задача не указана · 2026-10-12 · Frogyyh
+
+[Карточка и README](https://huggingface.co/Frogyyh/frog_finetuning) · [Файлы](https://huggingface.co/Frogyyh/frog_finetuning/tree/main) · [День](../../README.md)

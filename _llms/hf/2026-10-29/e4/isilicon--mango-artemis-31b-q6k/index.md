@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-29/e4/isilicon--mango-artemis-31b-q6k"
+title: "mango-artemis-31b-q6k"
+name: "mango-artemis-31b-q6k"
+author: "isilicon"
+author_role: "repository_owner"
+hf_id: "isilicon/mango-artemis-31b-q6k"
+info_url: "https://huggingface.co/isilicon/mango-artemis-31b-q6k"
+research: []
+repositories: ["https://huggingface.co/isilicon/mango-artemis-31b-q6k"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: "bartowski/TheDrummer_Artemis-31B-v1.2-GGUF"
+license: "apache-2.0"
+history: [{"date":"2026-10-29","event":"repository_created","utc":"2026-10-29T21:11:51Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/isilicon/mango-artemis-31b-q6k","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-29T21-20-31-95995Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# mango-artemis-31b-q6k
+
+Задача не указана · 2026-10-29 · isilicon
+
+[Карточка и README](https://huggingface.co/isilicon/mango-artemis-31b-q6k) · [Файлы](https://huggingface.co/isilicon/mango-artemis-31b-q6k/tree/main) · [День](../../README.md)

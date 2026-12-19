@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-10/f5/pandoks--rs-abl-red-snow-nvfp4-oproj-wa3"
+title: "rs-abl-red-snow-nvfp4-oproj-wa3"
+name: "rs-abl-red-snow-nvfp4-oproj-wa3"
+author: "Pandoks"
+author_role: "repository_owner"
+hf_id: "Pandoks/rs-abl-red-snow-nvfp4-oproj-wa3"
+info_url: "https://huggingface.co/Pandoks/rs-abl-red-snow-nvfp4-oproj-wa3"
+research: []
+repositories: ["https://huggingface.co/Pandoks/rs-abl-red-snow-nvfp4-oproj-wa3"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "Blackfrost-AI/RED-SNOW-5.3-FLASH-NVFP4"
+license: null
+history: [{"date":"2026-11-10","event":"repository_created","utc":"2026-11-10T01:23:47Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Pandoks/rs-abl-red-snow-nvfp4-oproj-wa3","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-10T02-21-50-239531Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# rs-abl-red-snow-nvfp4-oproj-wa3
+
+Генерация текста · 2026-11-10 · Pandoks
+
+[Карточка и README](https://huggingface.co/Pandoks/rs-abl-red-snow-nvfp4-oproj-wa3) · [Файлы](https://huggingface.co/Pandoks/rs-abl-red-snow-nvfp4-oproj-wa3/tree/main) · [День](../../README.md)

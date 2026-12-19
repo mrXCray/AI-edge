@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-23/e9/tamarillo--response-safety-guard-base"
+title: "response-safety-guard-base"
+name: "response-safety-guard-base"
+author: "Tamarillo"
+author_role: "repository_owner"
+hf_id: "Tamarillo/response-safety-guard-base"
+info_url: "https://huggingface.co/Tamarillo/response-safety-guard-base"
+research: []
+repositories: ["https://huggingface.co/Tamarillo/response-safety-guard-base"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация текста"
+modalities: {"input":["text"],"output":["labels"]}
+weights: ["onnx","safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-11-23","event":"repository_created","utc":"2026-11-23T20:21:22Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Tamarillo/response-safety-guard-base","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-23T21-20-19-280097Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# response-safety-guard-base
+
+Классификация текста · 2026-11-23 · Tamarillo
+
+[Карточка и README](https://huggingface.co/Tamarillo/response-safety-guard-base) · [Файлы](https://huggingface.co/Tamarillo/response-safety-guard-base/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-15/29/sathapanac--thailand-pm25-models"
+title: "thailand-pm25-models"
+name: "thailand-pm25-models"
+author: "SathapanaC"
+author_role: "repository_owner"
+hf_id: "SathapanaC/thailand-pm25-models"
+info_url: "https://huggingface.co/SathapanaC/thailand-pm25-models"
+research: []
+repositories: ["https://huggingface.co/SathapanaC/thailand-pm25-models"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "mit"
+history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T17:02:55Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/SathapanaC/thailand-pm25-models","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-15T17-21-55-760978Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# thailand-pm25-models
+
+Задача не указана · 2026-12-15 · SathapanaC
+
+[Карточка и README](https://huggingface.co/SathapanaC/thailand-pm25-models) · [Файлы](https://huggingface.co/SathapanaC/thailand-pm25-models/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-30/97/open-sci--open-sci-ref-v0.02-1.7b-nemotron-hq-300b-16k-sft-tulu3-decontaminated-sr30k"
+title: "open-sci-ref-v0.02-1.7b-nemotron-hq-300B-16k-SFT-Tulu3-decontaminated-sr30k"
+name: "open-sci-ref-v0.02-1.7b-nemotron-hq-300B-16k-SFT-Tulu3-decontaminated-sr30k"
+author: "open-sci"
+author_role: "repository_owner"
+hf_id: "open-sci/open-sci-ref-v0.02-1.7b-nemotron-hq-300B-16k-SFT-Tulu3-decontaminated-sr30k"
+info_url: "https://huggingface.co/open-sci/open-sci-ref-v0.02-1.7b-nemotron-hq-300B-16k-SFT-Tulu3-decontaminated-sr30k"
+research: []
+repositories: ["https://huggingface.co/open-sci/open-sci-ref-v0.02-1.7b-nemotron-hq-300B-16k-SFT-Tulu3-decontaminated-sr30k"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Извлечение признаков"
+modalities: {"input":[],"output":["embedding"]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-30","event":"repository_created","utc":"2026-10-30T12:02:00Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/open-sci/open-sci-ref-v0.02-1.7b-nemotron-hq-300B-16k-SFT-Tulu3-decontaminated-sr30k","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-30T12-19-47-694759Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# open-sci-ref-v0.02-1.7b-nemotron-hq-300B-16k-SFT-Tulu3-decontaminated-sr30k
+
+Извлечение признаков · 2026-10-30 · open-sci
+
+[Карточка и README](https://huggingface.co/open-sci/open-sci-ref-v0.02-1.7b-nemotron-hq-300B-16k-SFT-Tulu3-decontaminated-sr30k) · [Файлы](https://huggingface.co/open-sci/open-sci-ref-v0.02-1.7b-nemotron-hq-300B-16k-SFT-Tulu3-decontaminated-sr30k/tree/main) · [День](../../README.md)

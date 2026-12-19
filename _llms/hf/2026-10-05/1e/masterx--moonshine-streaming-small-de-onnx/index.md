@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-05/1e/masterx--moonshine-streaming-small-de-onnx"
+title: "moonshine-streaming-small-de-ONNX"
+name: "moonshine-streaming-small-de-ONNX"
+author: "Masterx"
+author_role: "repository_owner"
+hf_id: "Masterx/moonshine-streaming-small-de-ONNX"
+info_url: "https://huggingface.co/Masterx/moonshine-streaming-small-de-ONNX"
+research: []
+repositories: ["https://huggingface.co/Masterx/moonshine-streaming-small-de-ONNX"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-05","event":"repository_created","utc":"2026-10-05T12:18:02Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Masterx/moonshine-streaming-small-de-ONNX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-05T12-22-38-369561Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# moonshine-streaming-small-de-ONNX
+
+Задача не указана · 2026-10-05 · Masterx
+
+[Карточка и README](https://huggingface.co/Masterx/moonshine-streaming-small-de-ONNX) · [Файлы](https://huggingface.co/Masterx/moonshine-streaming-small-de-ONNX/tree/main) · [День](../../README.md)

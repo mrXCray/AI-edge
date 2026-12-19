@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-05/be/panga-azazia--lfm2.5-350m-base-asr"
+title: "LFM2.5-350M-Base-ASR"
+name: "LFM2.5-350M-Base-ASR"
+author: "Panga-Azazia"
+author_role: "repository_owner"
+hf_id: "Panga-Azazia/LFM2.5-350M-Base-ASR"
+info_url: "https://huggingface.co/Panga-Azazia/LFM2.5-350M-Base-ASR"
+research: []
+repositories: ["https://huggingface.co/Panga-Azazia/LFM2.5-350M-Base-ASR"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "LiquidAI/LFM2.5-350M-Base"
+license: "apache-2.0"
+history: [{"date":"2026-10-05","event":"repository_created","utc":"2026-10-05T20:04:31Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Panga-Azazia/LFM2.5-350M-Base-ASR","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-05T20-19-33-253142Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# LFM2.5-350M-Base-ASR
+
+Генерация текста · 2026-10-05 · Panga-Azazia
+
+[Карточка и README](https://huggingface.co/Panga-Azazia/LFM2.5-350M-Base-ASR) · [Файлы](https://huggingface.co/Panga-Azazia/LFM2.5-350M-Base-ASR/tree/main) · [День](../../README.md)

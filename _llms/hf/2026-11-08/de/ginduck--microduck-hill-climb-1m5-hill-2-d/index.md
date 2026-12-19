@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-08/de/ginduck--microduck-hill-climb-1m5-hill-2-d"
+title: "microduck-hill-climb-1m5-hill-2-d"
+name: "microduck-hill-climb-1m5-hill-2-d"
+author: "GinDuck"
+author_role: "repository_owner"
+hf_id: "GinDuck/microduck-hill-climb-1m5-hill-2-d"
+info_url: "https://huggingface.co/GinDuck/microduck-hill-climb-1m5-hill-2-d"
+research: []
+repositories: ["https://huggingface.co/GinDuck/microduck-hill-climb-1m5-hill-2-d"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Обучение с подкреплением"
+modalities: {"input":[],"output":[]}
+weights: ["onnx"]
+base_model: null
+license: null
+history: [{"date":"2026-11-08","event":"repository_created","utc":"2026-11-08T07:38:45Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/GinDuck/microduck-hill-climb-1m5-hill-2-d","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-08T08-20-35-789684Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# microduck-hill-climb-1m5-hill-2-d
+
+Обучение с подкреплением · 2026-11-08 · GinDuck
+
+[Карточка и README](https://huggingface.co/GinDuck/microduck-hill-climb-1m5-hill-2-d) · [Файлы](https://huggingface.co/GinDuck/microduck-hill-climb-1m5-hill-2-d/tree/main) · [День](../../README.md)

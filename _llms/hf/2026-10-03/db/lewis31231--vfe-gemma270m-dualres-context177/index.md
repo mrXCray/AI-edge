@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-03/db/lewis31231--vfe-gemma270m-dualres-context177"
+title: "vfe-gemma270m-dualres-context177"
+name: "vfe-gemma270m-dualres-context177"
+author: "Lewis31231"
+author_role: "repository_owner"
+hf_id: "Lewis31231/vfe-gemma270m-dualres-context177"
+info_url: "https://huggingface.co/Lewis31231/vfe-gemma270m-dualres-context177"
+research: []
+repositories: ["https://huggingface.co/Lewis31231/vfe-gemma270m-dualres-context177"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["pytorch"]
+base_model: null
+license: null
+history: [{"date":"2026-10-03","event":"repository_created","utc":"2026-10-03T16:06:46Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Lewis31231/vfe-gemma270m-dualres-context177","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-03T16-19-12-096276Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# vfe-gemma270m-dualres-context177
+
+Задача не указана · 2026-10-03 · Lewis31231
+
+[Карточка и README](https://huggingface.co/Lewis31231/vfe-gemma270m-dualres-context177) · [Файлы](https://huggingface.co/Lewis31231/vfe-gemma270m-dualres-context177/tree/main) · [День](../../README.md)

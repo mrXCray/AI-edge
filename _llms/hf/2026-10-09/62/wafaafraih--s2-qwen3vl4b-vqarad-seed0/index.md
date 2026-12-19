@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-10-09/62/wafaafraih--s2-qwen3vl4b-vqarad-seed0"
+title: "s2-qwen3vl4b-vqarad-seed0"
+name: "s2-qwen3vl4b-vqarad-seed0"
+author: "WafaaFraih"
+author_role: "repository_owner"
+hf_id: "WafaaFraih/s2-qwen3vl4b-vqarad-seed0"
+info_url: "https://huggingface.co/WafaaFraih/s2-qwen3vl4b-vqarad-seed0"
+research: ["https://arxiv.org/abs/2402.03300"]
+repositories: ["https://huggingface.co/WafaaFraih/s2-qwen3vl4b-vqarad-seed0"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "unsloth/Qwen3-VL-4B-Instruct-unsloth-bnb-4bit"
+license: null
+history: [{"date":"2026-10-09","event":"repository_created","utc":"2026-10-09T21:28:39Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/WafaaFraih/s2-qwen3vl4b-vqarad-seed0","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-09T22-21-45-160404Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# s2-qwen3vl4b-vqarad-seed0
+
+Задача не указана · 2026-10-09 · WafaaFraih
+
+[Карточка и README](https://huggingface.co/WafaaFraih/s2-qwen3vl4b-vqarad-seed0) · [Файлы](https://huggingface.co/WafaaFraih/s2-qwen3vl4b-vqarad-seed0/tree/main) · [День](../../README.md)
+
+[arXiv 2402.03300](https://arxiv.org/abs/2402.03300)

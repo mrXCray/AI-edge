@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-30/e1/cwaud--tournament-exp-s1-85c8d739-4680-4e67-ac53-fdfeb34d3b8b-5expd10cd1a4e7546456"
+title: "tournament-exp-s1-85c8d739-4680-4e67-ac53-fdfeb34d3b8b-5Expd10cd1a4e7546456"
+name: "tournament-exp-s1-85c8d739-4680-4e67-ac53-fdfeb34d3b8b-5Expd10cd1a4e7546456"
+author: "cwaud"
+author_role: "repository_owner"
+hf_id: "cwaud/tournament-exp-s1-85c8d739-4680-4e67-ac53-fdfeb34d3b8b-5Expd10cd1a4e7546456"
+info_url: "https://huggingface.co/cwaud/tournament-exp-s1-85c8d739-4680-4e67-ac53-fdfeb34d3b8b-5Expd10cd1a4e7546456"
+research: []
+repositories: ["https://huggingface.co/cwaud/tournament-exp-s1-85c8d739-4680-4e67-ac53-fdfeb34d3b8b-5Expd10cd1a4e7546456"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-30","event":"repository_created","utc":"2026-10-30T11:11:03Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/cwaud/tournament-exp-s1-85c8d739-4680-4e67-ac53-fdfeb34d3b8b-5Expd10cd1a4e7546456","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-30T11-19-04-618175Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# tournament-exp-s1-85c8d739-4680-4e67-ac53-fdfeb34d3b8b-5Expd10cd1a4e7546456
+
+Задача не указана · 2026-10-30 · cwaud
+
+[Карточка и README](https://huggingface.co/cwaud/tournament-exp-s1-85c8d739-4680-4e67-ac53-fdfeb34d3b8b-5Expd10cd1a4e7546456) · [Файлы](https://huggingface.co/cwaud/tournament-exp-s1-85c8d739-4680-4e67-ac53-fdfeb34d3b8b-5Expd10cd1a4e7546456/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-04/e2/toby-noskillson--heimdall-d1-v6"
+title: "heimdall-d1-v6"
+name: "heimdall-d1-v6"
+author: "Toby-NoSkillSon"
+author_role: "repository_owner"
+hf_id: "Toby-NoSkillSon/heimdall-d1-v6"
+info_url: "https://huggingface.co/Toby-NoSkillSon/heimdall-d1-v6"
+research: []
+repositories: ["https://huggingface.co/Toby-NoSkillSon/heimdall-d1-v6"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-04","event":"repository_created","utc":"2026-11-04T17:42:08Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Toby-NoSkillSon/heimdall-d1-v6","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-04T18-20-46-977453Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# heimdall-d1-v6
+
+Задача не указана · 2026-11-04 · Toby-NoSkillSon
+
+[Карточка и README](https://huggingface.co/Toby-NoSkillSon/heimdall-d1-v6) · [Файлы](https://huggingface.co/Toby-NoSkillSon/heimdall-d1-v6/tree/main) · [День](../../README.md)

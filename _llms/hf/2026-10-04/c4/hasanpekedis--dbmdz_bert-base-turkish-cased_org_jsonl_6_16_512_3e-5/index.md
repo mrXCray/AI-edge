@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-04/c4/hasanpekedis--dbmdz_bert-base-turkish-cased_org_jsonl_6_16_512_3e-5"
+title: "dbmdz_bert-base-turkish-cased_org_jsonl_6_16_512_3e-5"
+name: "dbmdz_bert-base-turkish-cased_org_jsonl_6_16_512_3e-5"
+author: "HasanPekedis"
+author_role: "repository_owner"
+hf_id: "HasanPekedis/dbmdz_bert-base-turkish-cased_org_jsonl_6_16_512_3e-5"
+info_url: "https://huggingface.co/HasanPekedis/dbmdz_bert-base-turkish-cased_org_jsonl_6_16_512_3e-5"
+research: []
+repositories: ["https://huggingface.co/HasanPekedis/dbmdz_bert-base-turkish-cased_org_jsonl_6_16_512_3e-5"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-04","event":"repository_created","utc":"2026-10-04T17:44:16Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/HasanPekedis/dbmdz_bert-base-turkish-cased_org_jsonl_6_16_512_3e-5","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-04T18-20-14-617341Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# dbmdz_bert-base-turkish-cased_org_jsonl_6_16_512_3e-5
+
+Задача не указана · 2026-10-04 · HasanPekedis
+
+[Карточка и README](https://huggingface.co/HasanPekedis/dbmdz_bert-base-turkish-cased_org_jsonl_6_16_512_3e-5) · [Файлы](https://huggingface.co/HasanPekedis/dbmdz_bert-base-turkish-cased_org_jsonl_6_16_512_3e-5/tree/main) · [День](../../README.md)

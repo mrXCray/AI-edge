@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-08/3d/lucasgitguy-co--forma3d-tiny-4"
+title: "forma3d-tiny-4"
+name: "forma3d-tiny-4"
+author: "Lucasgitguy-co"
+author_role: "repository_owner"
+hf_id: "Lucasgitguy-co/forma3d-tiny-4"
+info_url: "https://huggingface.co/Lucasgitguy-co/forma3d-tiny-4"
+research: []
+repositories: ["https://huggingface.co/Lucasgitguy-co/forma3d-tiny-4"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["pytorch"]
+base_model: "Lucasgitguy-co/forma3d-tiny-3"
+license: null
+history: [{"date":"2026-11-08","event":"repository_created","utc":"2026-11-08T09:56:49Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Lucasgitguy-co/forma3d-tiny-4","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-08T10-20-39-384865Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# forma3d-tiny-4
+
+Задача не указана · 2026-11-08 · Lucasgitguy-co
+
+[Карточка и README](https://huggingface.co/Lucasgitguy-co/forma3d-tiny-4) · [Файлы](https://huggingface.co/Lucasgitguy-co/forma3d-tiny-4/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-03/2e/gilbert2324--minicpm5-15b-a2.5b"
+title: "MiniCPM5-15B-A2.5B"
+name: "MiniCPM5-15B-A2.5B"
+author: "gilbert2324"
+author_role: "repository_owner"
+hf_id: "gilbert2324/MiniCPM5-15B-A2.5B"
+info_url: "https://huggingface.co/gilbert2324/MiniCPM5-15B-A2.5B"
+research: []
+repositories: ["https://huggingface.co/gilbert2324/MiniCPM5-15B-A2.5B"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T16:21:09Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/gilbert2324/MiniCPM5-15B-A2.5B","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-03T17-20-03-165139Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# MiniCPM5-15B-A2.5B
+
+Генерация текста · 2026-12-03 · gilbert2324
+
+[Карточка и README](https://huggingface.co/gilbert2324/MiniCPM5-15B-A2.5B) · [Файлы](https://huggingface.co/gilbert2324/MiniCPM5-15B-A2.5B/tree/main) · [День](../../README.md)

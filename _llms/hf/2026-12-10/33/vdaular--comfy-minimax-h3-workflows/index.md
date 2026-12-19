@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-10/33/vdaular--comfy-minimax-h3-workflows"
+title: "comfy-MiniMax-H3-workflows"
+name: "comfy-MiniMax-H3-workflows"
+author: "vdaular"
+author_role: "repository_owner"
+hf_id: "vdaular/comfy-MiniMax-H3-workflows"
+info_url: "https://huggingface.co/vdaular/comfy-MiniMax-H3-workflows"
+research: []
+repositories: ["https://huggingface.co/vdaular/comfy-MiniMax-H3-workflows"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-10","event":"repository_created","utc":"2026-12-10T23:10:29Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/vdaular/comfy-MiniMax-H3-workflows","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-10T23-19-07-602939Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# comfy-MiniMax-H3-workflows
+
+Задача не указана · 2026-12-10 · vdaular
+
+[Карточка и README](https://huggingface.co/vdaular/comfy-MiniMax-H3-workflows) · [Файлы](https://huggingface.co/vdaular/comfy-MiniMax-H3-workflows/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-10/c5/silver-22--hanuman-hi-42m-hindi-gec-v2"
+title: "hanuman-hi-42m-hindi-gec-v2"
+name: "hanuman-hi-42m-hindi-gec-v2"
+author: "silver-22"
+author_role: "repository_owner"
+hf_id: "silver-22/hanuman-hi-42m-hindi-gec-v2"
+info_url: "https://huggingface.co/silver-22/hanuman-hi-42m-hindi-gec-v2"
+research: []
+repositories: ["https://huggingface.co/silver-22/hanuman-hi-42m-hindi-gec-v2"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "ashishpatel26/hanuman-hi-42m"
+license: null
+history: [{"date":"2026-12-10","event":"repository_created","utc":"2026-12-10T22:39:31Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/silver-22/hanuman-hi-42m-hindi-gec-v2","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-10T23-19-07-602939Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# hanuman-hi-42m-hindi-gec-v2
+
+Генерация текста · 2026-12-10 · silver-22
+
+[Карточка и README](https://huggingface.co/silver-22/hanuman-hi-42m-hindi-gec-v2) · [Файлы](https://huggingface.co/silver-22/hanuman-hi-42m-hindi-gec-v2/tree/main) · [День](../../README.md)

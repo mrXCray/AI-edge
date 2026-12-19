@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-16/55/gobeshonagar--faktrion033-videomae"
+title: "FAKTRION033-VideoMAE"
+name: "FAKTRION033-VideoMAE"
+author: "gobeshonagar"
+author_role: "repository_owner"
+hf_id: "gobeshonagar/FAKTRION033-VideoMAE"
+info_url: "https://huggingface.co/gobeshonagar/FAKTRION033-VideoMAE"
+research: []
+repositories: ["https://huggingface.co/gobeshonagar/FAKTRION033-VideoMAE"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-16","event":"repository_created","utc":"2026-11-16T00:53:18Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/gobeshonagar/FAKTRION033-VideoMAE","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-16T01-20-02-278732Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# FAKTRION033-VideoMAE
+
+Задача не указана · 2026-11-16 · gobeshonagar
+
+[Карточка и README](https://huggingface.co/gobeshonagar/FAKTRION033-VideoMAE) · [Файлы](https://huggingface.co/gobeshonagar/FAKTRION033-VideoMAE/tree/main) · [День](../../README.md)

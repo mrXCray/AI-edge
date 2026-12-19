@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-24/69/ved2012--ved2012"
+title: "ved2012"
+name: "ved2012"
+author: "ved2012"
+author_role: "repository_owner"
+hf_id: "ved2012/ved2012"
+info_url: "https://huggingface.co/ved2012/ved2012"
+research: []
+repositories: ["https://huggingface.co/ved2012/ved2012"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "unsloth/llama-3-8b-Instruct-bnb-4bit"
+license: null
+history: [{"date":"2026-10-24","event":"repository_created","utc":"2026-10-24T08:03:00Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ved2012/ved2012","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-24T08-19-31-075544Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# ved2012
+
+Задача не указана · 2026-10-24 · ved2012
+
+[Карточка и README](https://huggingface.co/ved2012/ved2012) · [Файлы](https://huggingface.co/ved2012/ved2012/tree/main) · [День](../../README.md)

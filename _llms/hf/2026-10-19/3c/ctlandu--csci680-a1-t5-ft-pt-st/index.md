@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-19/3c/ctlandu--csci680-a1-t5-ft-pt-st"
+title: "csci680-a1-t5-ft-pt-st"
+name: "csci680-a1-t5-ft-pt-st"
+author: "CTlandu"
+author_role: "repository_owner"
+hf_id: "CTlandu/csci680-a1-t5-ft-pt-st"
+info_url: "https://huggingface.co/CTlandu/csci680-a1-t5-ft-pt-st"
+research: []
+repositories: ["https://huggingface.co/CTlandu/csci680-a1-t5-ft-pt-st"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Преобразование текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "CTlandu/csci680-a1-t5-small-pretrained"
+license: null
+history: [{"date":"2026-10-19","event":"repository_created","utc":"2026-10-19T01:38:29Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/CTlandu/csci680-a1-t5-ft-pt-st","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-19T02-19-50-183874Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# csci680-a1-t5-ft-pt-st
+
+Преобразование текста · 2026-10-19 · CTlandu
+
+[Карточка и README](https://huggingface.co/CTlandu/csci680-a1-t5-ft-pt-st) · [Файлы](https://huggingface.co/CTlandu/csci680-a1-t5-ft-pt-st/tree/main) · [День](../../README.md)

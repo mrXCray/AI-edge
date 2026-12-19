@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-14/41/lylybig8--marco-mini-hau-500k-top8-ft"
+title: "Marco-Mini-hau-500k-top8-ft"
+name: "Marco-Mini-hau-500k-top8-ft"
+author: "lylybig8"
+author_role: "repository_owner"
+hf_id: "lylybig8/Marco-Mini-hau-500k-top8-ft"
+info_url: "https://huggingface.co/lylybig8/Marco-Mini-hau-500k-top8-ft"
+research: []
+repositories: ["https://huggingface.co/lylybig8/Marco-Mini-hau-500k-top8-ft"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "lylybig8/Marco-Mini-Base"
+license: null
+history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T00:34:03Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/lylybig8/Marco-Mini-hau-500k-top8-ft","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-14T01-20-07-028704Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Marco-Mini-hau-500k-top8-ft
+
+Задача не указана · 2026-12-14 · lylybig8
+
+[Карточка и README](https://huggingface.co/lylybig8/Marco-Mini-hau-500k-top8-ft) · [Файлы](https://huggingface.co/lylybig8/Marco-Mini-hau-500k-top8-ft/tree/main) · [День](../../README.md)

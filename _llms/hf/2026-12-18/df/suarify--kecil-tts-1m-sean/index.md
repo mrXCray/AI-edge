@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-18/df/suarify--kecil-tts-1m-sean"
+title: "kecil-tts-1m-sean"
+name: "kecil-tts-1m-sean"
+author: "Suarify"
+author_role: "repository_owner"
+hf_id: "Suarify/kecil-tts-1m-sean"
+info_url: "https://huggingface.co/Suarify/kecil-tts-1m-sean"
+research: []
+repositories: ["https://huggingface.co/Suarify/kecil-tts-1m-sean"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Синтез речи"
+modalities: {"input":["text"],"output":["audio"]}
+weights: ["onnx"]
+base_model: "Suarify/kecil-sean2-malay"
+license: null
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T23:07:44Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Suarify/kecil-tts-1m-sean","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-18T23-21-09-739919Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# kecil-tts-1m-sean
+
+Синтез речи · 2026-12-18 · Suarify
+
+[Карточка и README](https://huggingface.co/Suarify/kecil-tts-1m-sean) · [Файлы](https://huggingface.co/Suarify/kecil-tts-1m-sean/tree/main) · [День](../../README.md)

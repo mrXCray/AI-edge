@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-31/d7/florpav--03-keras-regresion-seminario2026"
+title: "03-keras-regresion-seminario2026"
+name: "03-keras-regresion-seminario2026"
+author: "florpav"
+author_role: "repository_owner"
+hf_id: "florpav/03-keras-regresion-seminario2026"
+info_url: "https://huggingface.co/florpav/03-keras-regresion-seminario2026"
+research: []
+repositories: ["https://huggingface.co/florpav/03-keras-regresion-seminario2026"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Регрессия на таблицах"
+modalities: {"input":["table"],"output":["values"]}
+weights: []
+base_model: null
+license: "mit"
+history: [{"date":"2026-10-31","event":"repository_created","utc":"2026-10-31T01:44:17Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/florpav/03-keras-regresion-seminario2026","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-31T02-20-11-923511Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# 03-keras-regresion-seminario2026
+
+Регрессия на таблицах · 2026-10-31 · florpav
+
+[Карточка и README](https://huggingface.co/florpav/03-keras-regresion-seminario2026) · [Файлы](https://huggingface.co/florpav/03-keras-regresion-seminario2026/tree/main) · [День](../../README.md)

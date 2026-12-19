@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-18/55/norvitech--armiger-audio-guard"
+title: "armiger-audio-guard"
+name: "armiger-audio-guard"
+author: "NorviTech"
+author_role: "repository_owner"
+hf_id: "NorviTech/armiger-audio-guard"
+info_url: "https://huggingface.co/NorviTech/armiger-audio-guard"
+research: []
+repositories: ["https://huggingface.co/NorviTech/armiger-audio-guard"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация текста"
+modalities: {"input":["text"],"output":["labels"]}
+weights: []
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-10-18","event":"repository_created","utc":"2026-10-18T17:54:01Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/NorviTech/armiger-audio-guard","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-18T18-20-45-766567Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# armiger-audio-guard
+
+Классификация текста · 2026-10-18 · NorviTech
+
+[Карточка и README](https://huggingface.co/NorviTech/armiger-audio-guard) · [Файлы](https://huggingface.co/NorviTech/armiger-audio-guard/tree/main) · [День](../../README.md)

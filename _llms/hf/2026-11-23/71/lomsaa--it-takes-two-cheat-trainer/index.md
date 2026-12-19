@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-23/71/lomsaa--it-takes-two-cheat-trainer"
+title: "it-takes-two-cheat-trainer"
+name: "it-takes-two-cheat-trainer"
+author: "Lomsaa"
+author_role: "repository_owner"
+hf_id: "Lomsaa/it-takes-two-cheat-trainer"
+info_url: "https://huggingface.co/Lomsaa/it-takes-two-cheat-trainer"
+research: []
+repositories: ["https://huggingface.co/Lomsaa/it-takes-two-cheat-trainer"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-23","event":"repository_created","utc":"2026-11-23T17:22:02Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Lomsaa/it-takes-two-cheat-trainer","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-23T18-21-44-196241Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# it-takes-two-cheat-trainer
+
+Задача не указана · 2026-11-23 · Lomsaa
+
+[Карточка и README](https://huggingface.co/Lomsaa/it-takes-two-cheat-trainer) · [Файлы](https://huggingface.co/Lomsaa/it-takes-two-cheat-trainer/tree/main) · [День](../../README.md)

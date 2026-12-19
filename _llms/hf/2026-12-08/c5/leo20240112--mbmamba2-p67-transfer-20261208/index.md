@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-08/c5/leo20240112--mbmamba2-p67-transfer-20261208"
+title: "MBMamba2-P67-transfer-20261208"
+name: "MBMamba2-P67-transfer-20261208"
+author: "leo20240112"
+author_role: "repository_owner"
+hf_id: "leo20240112/MBMamba2-P67-transfer-20261208"
+info_url: "https://huggingface.co/leo20240112/MBMamba2-P67-transfer-20261208"
+research: []
+repositories: ["https://huggingface.co/leo20240112/MBMamba2-P67-transfer-20261208"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T13:50:41Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/leo20240112/MBMamba2-P67-transfer-20261208","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-08T14-19-34-132394Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# MBMamba2-P67-transfer-20261208
+
+Задача не указана · 2026-12-08 · leo20240112
+
+[Карточка и README](https://huggingface.co/leo20240112/MBMamba2-P67-transfer-20261208) · [Файлы](https://huggingface.co/leo20240112/MBMamba2-P67-transfer-20261208/tree/main) · [День](../../README.md)

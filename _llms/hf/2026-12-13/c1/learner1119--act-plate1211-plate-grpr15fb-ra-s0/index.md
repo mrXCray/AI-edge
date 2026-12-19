@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-13/c1/learner1119--act-plate1211-plate-grpr15fb-ra-s0"
+title: "act-plate1211-plate-grpr15fB-ra-s0"
+name: "act-plate1211-plate-grpr15fB-ra-s0"
+author: "learner1119"
+author_role: "repository_owner"
+hf_id: "learner1119/act-plate1211-plate-grpr15fB-ra-s0"
+info_url: "https://huggingface.co/learner1119/act-plate1211-plate-grpr15fB-ra-s0"
+research: []
+repositories: ["https://huggingface.co/learner1119/act-plate1211-plate-grpr15fB-ra-s0"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T05:07:17Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/learner1119/act-plate1211-plate-grpr15fB-ra-s0","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-13T05-20-45-635419Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# act-plate1211-plate-grpr15fB-ra-s0
+
+Задача не указана · 2026-12-13 · learner1119
+
+[Карточка и README](https://huggingface.co/learner1119/act-plate1211-plate-grpr15fB-ra-s0) · [Файлы](https://huggingface.co/learner1119/act-plate1211-plate-grpr15fB-ra-s0/tree/main) · [День](../../README.md)

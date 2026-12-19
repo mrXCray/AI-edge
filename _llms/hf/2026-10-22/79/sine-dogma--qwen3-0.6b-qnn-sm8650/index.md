@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-22/79/sine-dogma--qwen3-0.6b-qnn-sm8650"
+title: "Qwen3-0.6B-QNN-SM8650"
+name: "Qwen3-0.6B-QNN-SM8650"
+author: "sine-dogma"
+author_role: "repository_owner"
+hf_id: "sine-dogma/Qwen3-0.6B-QNN-SM8650"
+info_url: "https://huggingface.co/sine-dogma/Qwen3-0.6B-QNN-SM8650"
+research: []
+repositories: ["https://huggingface.co/sine-dogma/Qwen3-0.6B-QNN-SM8650"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: []
+base_model: "Qwen/Qwen3-0.6B"
+license: null
+history: [{"date":"2026-10-22","event":"repository_created","utc":"2026-10-22T04:57:23Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/sine-dogma/Qwen3-0.6B-QNN-SM8650","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-22T05-19-51-652131Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Qwen3-0.6B-QNN-SM8650
+
+Генерация текста · 2026-10-22 · sine-dogma
+
+[Карточка и README](https://huggingface.co/sine-dogma/Qwen3-0.6B-QNN-SM8650) · [Файлы](https://huggingface.co/sine-dogma/Qwen3-0.6B-QNN-SM8650/tree/main) · [День](../../README.md)

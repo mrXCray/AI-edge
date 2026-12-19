@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-13/fd/karwin7664--vx-qwen4-35b-a3b-ko-vtq-4.2bpw"
+title: "VX-Qwen4-35B-A3B-KO-VTQ-4.2bpw"
+name: "VX-Qwen4-35B-A3B-KO-VTQ-4.2bpw"
+author: "karwin7664"
+author_role: "repository_owner"
+hf_id: "karwin7664/VX-Qwen4-35B-A3B-KO-VTQ-4.2bpw"
+info_url: "https://huggingface.co/karwin7664/VX-Qwen4-35B-A3B-KO-VTQ-4.2bpw"
+research: []
+repositories: ["https://huggingface.co/karwin7664/VX-Qwen4-35B-A3B-KO-VTQ-4.2bpw"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T08:26:41Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/karwin7664/VX-Qwen4-35B-A3B-KO-VTQ-4.2bpw","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-13T09-20-42-525598Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# VX-Qwen4-35B-A3B-KO-VTQ-4.2bpw
+
+Задача не указана · 2026-12-13 · karwin7664
+
+[Карточка и README](https://huggingface.co/karwin7664/VX-Qwen4-35B-A3B-KO-VTQ-4.2bpw) · [Файлы](https://huggingface.co/karwin7664/VX-Qwen4-35B-A3B-KO-VTQ-4.2bpw/tree/main) · [День](../../README.md)

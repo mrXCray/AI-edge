@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-30/7e/escapebirdy--dvrk_peg_cam1_zero_state_mtdit_baseframe_policy"
+title: "dvrk_peg_cam1_zero_state_mtdit_baseframe_policy"
+name: "dvrk_peg_cam1_zero_state_mtdit_baseframe_policy"
+author: "escapebirdy"
+author_role: "repository_owner"
+hf_id: "escapebirdy/dvrk_peg_cam1_zero_state_mtdit_baseframe_policy"
+info_url: "https://huggingface.co/escapebirdy/dvrk_peg_cam1_zero_state_mtdit_baseframe_policy"
+research: []
+repositories: ["https://huggingface.co/escapebirdy/dvrk_peg_cam1_zero_state_mtdit_baseframe_policy"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-11-30","event":"repository_created","utc":"2026-11-30T09:03:35Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/escapebirdy/dvrk_peg_cam1_zero_state_mtdit_baseframe_policy","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-30T09-20-38-242982Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# dvrk_peg_cam1_zero_state_mtdit_baseframe_policy
+
+Задача не указана · 2026-11-30 · escapebirdy
+
+[Карточка и README](https://huggingface.co/escapebirdy/dvrk_peg_cam1_zero_state_mtdit_baseframe_policy) · [Файлы](https://huggingface.co/escapebirdy/dvrk_peg_cam1_zero_state_mtdit_baseframe_policy/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-18/34/aktor-lab--muse-glimmer-1.5-30b-exl3-4.0bpw"
+title: "Muse-Glimmer-1.5-30B-EXL3-4.0bpw"
+name: "Muse-Glimmer-1.5-30B-EXL3-4.0bpw"
+author: "aktor-lab"
+author_role: "repository_owner"
+hf_id: "aktor-lab/Muse-Glimmer-1.5-30B-EXL3-4.0bpw"
+info_url: "https://huggingface.co/aktor-lab/Muse-Glimmer-1.5-30B-EXL3-4.0bpw"
+research: []
+repositories: ["https://huggingface.co/aktor-lab/Muse-Glimmer-1.5-30B-EXL3-4.0bpw"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T23:37:27Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/aktor-lab/Muse-Glimmer-1.5-30B-EXL3-4.0bpw","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T00-21-53-936502Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Muse-Glimmer-1.5-30B-EXL3-4.0bpw
+
+Задача не указана · 2026-12-18 · aktor-lab
+
+[Карточка и README](https://huggingface.co/aktor-lab/Muse-Glimmer-1.5-30B-EXL3-4.0bpw) · [Файлы](https://huggingface.co/aktor-lab/Muse-Glimmer-1.5-30B-EXL3-4.0bpw/tree/main) · [День](../../README.md)

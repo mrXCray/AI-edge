@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-14/1c/loucca1--at1"
+title: "at1"
+name: "at1"
+author: "Loucca1"
+author_role: "repository_owner"
+hf_id: "Loucca1/at1"
+info_url: "https://huggingface.co/Loucca1/at1"
+research: []
+repositories: ["https://huggingface.co/Loucca1/at1"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T23:46:53Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Loucca1/at1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-15T00-19-24-922176Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# at1
+
+Задача не указана · 2026-12-14 · Loucca1
+
+[Карточка и README](https://huggingface.co/Loucca1/at1) · [Файлы](https://huggingface.co/Loucca1/at1/tree/main) · [День](../../README.md)

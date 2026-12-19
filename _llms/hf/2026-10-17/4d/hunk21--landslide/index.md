@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-17/4d/hunk21--landslide"
+title: "landslide"
+name: "landslide"
+author: "HUnk21"
+author_role: "repository_owner"
+hf_id: "HUnk21/landslide"
+info_url: "https://huggingface.co/HUnk21/landslide"
+research: []
+repositories: ["https://huggingface.co/HUnk21/landslide"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "other"
+history: [{"date":"2026-10-17","event":"repository_created","utc":"2026-10-17T06:24:02Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/HUnk21/landslide","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-17T07-20-09-719352Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# landslide
+
+Задача не указана · 2026-10-17 · HUnk21
+
+[Карточка и README](https://huggingface.co/HUnk21/landslide) · [Файлы](https://huggingface.co/HUnk21/landslide/tree/main) · [День](../../README.md)

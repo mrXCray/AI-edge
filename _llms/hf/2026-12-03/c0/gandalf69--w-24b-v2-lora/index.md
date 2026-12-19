@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-03/c0/gandalf69--w-24b-v2-lora"
+title: "W-24B-v2-LoRA"
+name: "W-24B-v2-LoRA"
+author: "Gandalf69"
+author_role: "repository_owner"
+hf_id: "Gandalf69/W-24B-v2-LoRA"
+info_url: "https://huggingface.co/Gandalf69/W-24B-v2-LoRA"
+research: []
+repositories: ["https://huggingface.co/Gandalf69/W-24B-v2-LoRA"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T06:14:40Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Gandalf69/W-24B-v2-LoRA","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-03T06-19-43-684742Z.csv"]
+tags: ["models","catalog","lora"]
+status: "catalog"
+---
+
+# W-24B-v2-LoRA
+
+Задача не указана · 2026-12-03 · Gandalf69
+
+[Карточка и README](https://huggingface.co/Gandalf69/W-24B-v2-LoRA) · [Файлы](https://huggingface.co/Gandalf69/W-24B-v2-LoRA/tree/main) · [День](../../README.md)

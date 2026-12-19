@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-19/80/hulehule--res-pilot-24l-90m"
+title: "res-pilot-24l-90m"
+name: "res-pilot-24l-90m"
+author: "hulehule"
+author_role: "repository_owner"
+hf_id: "hulehule/res-pilot-24l-90m"
+info_url: "https://huggingface.co/hulehule/res-pilot-24l-90m"
+research: []
+repositories: ["https://huggingface.co/hulehule/res-pilot-24l-90m"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T09:17:32Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/hulehule/res-pilot-24l-90m","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T09-20-07-051269Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# res-pilot-24l-90m
+
+Задача не указана · 2026-12-19 · hulehule
+
+[Карточка и README](https://huggingface.co/hulehule/res-pilot-24l-90m) · [Файлы](https://huggingface.co/hulehule/res-pilot-24l-90m/tree/main) · [День](../../README.md)

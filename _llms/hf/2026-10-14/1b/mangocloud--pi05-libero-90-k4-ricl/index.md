@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-14/1b/mangocloud--pi05-libero-90-k4-ricl"
+title: "pi05-libero-90-k4-ricl"
+name: "pi05-libero-90-k4-ricl"
+author: "mangocloud"
+author_role: "repository_owner"
+hf_id: "mangocloud/pi05-libero-90-k4-ricl"
+info_url: "https://huggingface.co/mangocloud/pi05-libero-90-k4-ricl"
+research: []
+repositories: ["https://huggingface.co/mangocloud/pi05-libero-90-k4-ricl"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-14","event":"repository_created","utc":"2026-10-14T06:14:40Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mangocloud/pi05-libero-90-k4-ricl","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-14T06-19-46-482802Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# pi05-libero-90-k4-ricl
+
+Задача не указана · 2026-10-14 · mangocloud
+
+[Карточка и README](https://huggingface.co/mangocloud/pi05-libero-90-k4-ricl) · [Файлы](https://huggingface.co/mangocloud/pi05-libero-90-k4-ricl/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-23/d7/goodfellovv--so101-diamond-1"
+title: "so101-diamond-1"
+name: "so101-diamond-1"
+author: "goodfellovv"
+author_role: "repository_owner"
+hf_id: "goodfellovv/so101-diamond-1"
+info_url: "https://huggingface.co/goodfellovv/so101-diamond-1"
+research: []
+repositories: ["https://huggingface.co/goodfellovv/so101-diamond-1"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-11-23","event":"repository_created","utc":"2026-11-23T14:52:01Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/goodfellovv/so101-diamond-1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-23T15-19-46-845056Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# so101-diamond-1
+
+Задача не указана · 2026-11-23 · goodfellovv
+
+[Карточка и README](https://huggingface.co/goodfellovv/so101-diamond-1) · [Файлы](https://huggingface.co/goodfellovv/so101-diamond-1/tree/main) · [День](../../README.md)

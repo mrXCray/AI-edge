@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-25/79/kimmy32--blender-5-3-zbrush-3d-render-suite-id"
+title: "blender-5-3-zbrush-3d-render-suite-id"
+name: "blender-5-3-zbrush-3d-render-suite-id"
+author: "Kimmy32"
+author_role: "repository_owner"
+hf_id: "Kimmy32/blender-5-3-zbrush-3d-render-suite-id"
+info_url: "https://huggingface.co/Kimmy32/blender-5-3-zbrush-3d-render-suite-id"
+research: []
+repositories: ["https://huggingface.co/Kimmy32/blender-5-3-zbrush-3d-render-suite-id"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-25","event":"repository_created","utc":"2026-11-25T21:08:00Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Kimmy32/blender-5-3-zbrush-3d-render-suite-id","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-25T21-19-12-932338Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# blender-5-3-zbrush-3d-render-suite-id
+
+Задача не указана · 2026-11-25 · Kimmy32
+
+[Карточка и README](https://huggingface.co/Kimmy32/blender-5-3-zbrush-3d-render-suite-id) · [Файлы](https://huggingface.co/Kimmy32/blender-5-3-zbrush-3d-render-suite-id/tree/main) · [День](../../README.md)

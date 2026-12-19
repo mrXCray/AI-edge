@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-10-19/2d/gradients-io-tournaments--augmented-f20bab6d275f662d"
+title: "augmented-f20bab6d275f662d"
+name: "augmented-f20bab6d275f662d"
+author: "gradients-io-tournaments"
+author_role: "repository_owner"
+hf_id: "gradients-io-tournaments/augmented-f20bab6d275f662d"
+info_url: "https://huggingface.co/gradients-io-tournaments/augmented-f20bab6d275f662d"
+research: ["https://arxiv.org/abs/1910.09700"]
+repositories: ["https://huggingface.co/gradients-io-tournaments/augmented-f20bab6d275f662d"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-19","event":"repository_created","utc":"2026-10-19T17:47:28Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/gradients-io-tournaments/augmented-f20bab6d275f662d","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-19T18-20-57-714997Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# augmented-f20bab6d275f662d
+
+Генерация текста · 2026-10-19 · gradients-io-tournaments
+
+[Карточка и README](https://huggingface.co/gradients-io-tournaments/augmented-f20bab6d275f662d) · [Файлы](https://huggingface.co/gradients-io-tournaments/augmented-f20bab6d275f662d/tree/main) · [День](../../README.md)
+
+[arXiv 1910.09700](https://arxiv.org/abs/1910.09700)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-25/ec/ram-shreyas-naik-sabavat--sidewalkpilot-v4.1p"
+title: "SidewalkPilot-v4.1p"
+name: "SidewalkPilot-v4.1p"
+author: "ram-shreyas-naik-sabavat"
+author_role: "repository_owner"
+hf_id: "ram-shreyas-naik-sabavat/SidewalkPilot-v4.1p"
+info_url: "https://huggingface.co/ram-shreyas-naik-sabavat/SidewalkPilot-v4.1p"
+research: []
+repositories: ["https://huggingface.co/ram-shreyas-naik-sabavat/SidewalkPilot-v4.1p"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["pytorch","onnx"]
+base_model: null
+license: null
+history: [{"date":"2026-10-25","event":"repository_created","utc":"2026-10-25T16:20:04Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ram-shreyas-naik-sabavat/SidewalkPilot-v4.1p","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-25T16-22-29-419732Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# SidewalkPilot-v4.1p
+
+Задача не указана · 2026-10-25 · ram-shreyas-naik-sabavat
+
+[Карточка и README](https://huggingface.co/ram-shreyas-naik-sabavat/SidewalkPilot-v4.1p) · [Файлы](https://huggingface.co/ram-shreyas-naik-sabavat/SidewalkPilot-v4.1p/tree/main) · [День](../../README.md)

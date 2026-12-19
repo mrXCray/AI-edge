@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-15/f6/supra3d--supra-tex"
+title: "supra-tex"
+name: "supra-tex"
+author: "supra3d"
+author_role: "repository_owner"
+hf_id: "supra3d/supra-tex"
+info_url: "https://huggingface.co/supra3d/supra-tex"
+research: []
+repositories: ["https://huggingface.co/supra3d/supra-tex"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-15","event":"repository_created","utc":"2026-10-15T07:02:42Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/supra3d/supra-tex","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-15T07-21-23-763538Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# supra-tex
+
+Задача не указана · 2026-10-15 · supra3d
+
+[Карточка и README](https://huggingface.co/supra3d/supra-tex) · [Файлы](https://huggingface.co/supra3d/supra-tex/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-19/78/ghkhk--hh"
+title: "HH"
+name: "HH"
+author: "ghkhk"
+author_role: "repository_owner"
+hf_id: "ghkhk/HH"
+info_url: "https://huggingface.co/ghkhk/HH"
+research: []
+repositories: ["https://huggingface.co/ghkhk/HH"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-19","event":"repository_created","utc":"2026-11-19T18:23:36Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ghkhk/HH","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-19T19-22-24-423377Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# HH
+
+Задача не указана · 2026-11-19 · ghkhk
+
+[Карточка и README](https://huggingface.co/ghkhk/HH) · [Файлы](https://huggingface.co/ghkhk/HH/tree/main) · [День](../../README.md)

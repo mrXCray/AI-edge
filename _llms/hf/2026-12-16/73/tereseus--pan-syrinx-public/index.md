@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-16/73/tereseus--pan-syrinx-public"
+title: "PAN-Syrinx-Public"
+name: "PAN-Syrinx-Public"
+author: "Tereseus"
+author_role: "repository_owner"
+hf_id: "Tereseus/PAN-Syrinx-Public"
+info_url: "https://huggingface.co/Tereseus/PAN-Syrinx-Public"
+research: []
+repositories: ["https://huggingface.co/Tereseus/PAN-Syrinx-Public"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: "LiquidAI/LFM3-Omni-2B"
+license: "other"
+history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T21:36:00Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Tereseus/PAN-Syrinx-Public","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-16T22-19-09-377624Z.csv"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# PAN-Syrinx-Public
+
+Задача не указана · 2026-12-16 · Tereseus
+
+[Карточка и README](https://huggingface.co/Tereseus/PAN-Syrinx-Public) · [Файлы](https://huggingface.co/Tereseus/PAN-Syrinx-Public/tree/main) · [День](../../README.md)

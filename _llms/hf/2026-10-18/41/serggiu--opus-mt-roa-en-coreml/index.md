@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-18/41/serggiu--opus-mt-roa-en-coreml"
+title: "opus-mt-roa-en-coreml"
+name: "opus-mt-roa-en-coreml"
+author: "serggiu"
+author_role: "repository_owner"
+hf_id: "serggiu/opus-mt-roa-en-coreml"
+info_url: "https://huggingface.co/serggiu/opus-mt-roa-en-coreml"
+research: []
+repositories: ["https://huggingface.co/serggiu/opus-mt-roa-en-coreml"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Перевод"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["coreml"]
+base_model: "Helsinki-NLP/opus-mt-roa-en"
+license: "apache-2.0"
+history: [{"date":"2026-10-18","event":"repository_created","utc":"2026-10-18T11:32:22Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/serggiu/opus-mt-roa-en-coreml","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-18T12-18-56-12708Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# opus-mt-roa-en-coreml
+
+Перевод · 2026-10-18 · serggiu
+
+[Карточка и README](https://huggingface.co/serggiu/opus-mt-roa-en-coreml) · [Файлы](https://huggingface.co/serggiu/opus-mt-roa-en-coreml/tree/main) · [День](../../README.md)
