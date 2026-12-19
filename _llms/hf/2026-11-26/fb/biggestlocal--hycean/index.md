@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-26/fb/biggestlocal--hycean"
+title: "hycean"
+name: "hycean"
+author: "biggestlocal"
+author_role: "repository_owner"
+hf_id: "biggestlocal/hycean"
+info_url: "https://huggingface.co/biggestlocal/hycean"
+research: []
+repositories: ["https://huggingface.co/biggestlocal/hycean"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-26","event":"repository_created","utc":"2026-11-26T19:17:54Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/biggestlocal/hycean","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-26T19-20-13-211933Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# hycean
+
+Задача не указана · 2026-11-26 · biggestlocal
+
+[Карточка и README](https://huggingface.co/biggestlocal/hycean) · [Файлы](https://huggingface.co/biggestlocal/hycean/tree/main) · [День](../../README.md)

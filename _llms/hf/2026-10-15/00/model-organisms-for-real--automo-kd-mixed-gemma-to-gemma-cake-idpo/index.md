@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-15/00/model-organisms-for-real--automo-kd-mixed-gemma-to-gemma-cake-idpo"
+title: "automo-kd-mixed-gemma-to-gemma-cake-idpo"
+name: "automo-kd-mixed-gemma-to-gemma-cake-idpo"
+author: "model-organisms-for-real"
+author_role: "repository_owner"
+hf_id: "model-organisms-for-real/automo-kd-mixed-gemma-to-gemma-cake-idpo"
+info_url: "https://huggingface.co/model-organisms-for-real/automo-kd-mixed-gemma-to-gemma-cake-idpo"
+research: []
+repositories: ["https://huggingface.co/model-organisms-for-real/automo-kd-mixed-gemma-to-gemma-cake-idpo"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: "model-organisms-for-real/gemma-3-1b-vanilla-dpo-123-seed"
+license: null
+history: [{"date":"2026-10-15","event":"repository_created","utc":"2026-10-15T08:32:14Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/model-organisms-for-real/automo-kd-mixed-gemma-to-gemma-cake-idpo","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-15T09-22-51-013553Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# automo-kd-mixed-gemma-to-gemma-cake-idpo
+
+Задача не указана · 2026-10-15 · model-organisms-for-real
+
+[Карточка и README](https://huggingface.co/model-organisms-for-real/automo-kd-mixed-gemma-to-gemma-cake-idpo) · [Файлы](https://huggingface.co/model-organisms-for-real/automo-kd-mixed-gemma-to-gemma-cake-idpo/tree/main) · [День](../../README.md)

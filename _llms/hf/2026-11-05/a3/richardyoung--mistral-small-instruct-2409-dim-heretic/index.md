@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-05/a3/richardyoung--mistral-small-instruct-2409-dim-heretic"
+title: "Mistral-Small-Instruct-2409-DiM-heretic"
+name: "Mistral-Small-Instruct-2409-DiM-heretic"
+author: "richardyoung"
+author_role: "repository_owner"
+hf_id: "richardyoung/Mistral-Small-Instruct-2409-DiM-heretic"
+info_url: "https://huggingface.co/richardyoung/Mistral-Small-Instruct-2409-DiM-heretic"
+research: []
+repositories: ["https://huggingface.co/richardyoung/Mistral-Small-Instruct-2409-DiM-heretic"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "mistralai/Mistral-Small-Instruct-2409"
+license: null
+history: [{"date":"2026-11-05","event":"repository_created","utc":"2026-11-05T19:15:22Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/richardyoung/Mistral-Small-Instruct-2409-DiM-heretic","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-05T19-20-16-155663Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Mistral-Small-Instruct-2409-DiM-heretic
+
+Задача не указана · 2026-11-05 · richardyoung
+
+[Карточка и README](https://huggingface.co/richardyoung/Mistral-Small-Instruct-2409-DiM-heretic) · [Файлы](https://huggingface.co/richardyoung/Mistral-Small-Instruct-2409-DiM-heretic/tree/main) · [День](../../README.md)

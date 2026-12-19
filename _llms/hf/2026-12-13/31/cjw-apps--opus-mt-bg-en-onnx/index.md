@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-13/31/cjw-apps--opus-mt-bg-en-onnx"
+title: "opus-mt-bg-en-onnx"
+name: "opus-mt-bg-en-onnx"
+author: "cjw-apps"
+author_role: "repository_owner"
+hf_id: "cjw-apps/opus-mt-bg-en-onnx"
+info_url: "https://huggingface.co/cjw-apps/opus-mt-bg-en-onnx"
+research: []
+repositories: ["https://huggingface.co/cjw-apps/opus-mt-bg-en-onnx"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Преобразование текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["onnx"]
+base_model: "Helsinki-NLP/opus-mt-bg-en"
+license: "cc-by-4.0"
+history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T20:16:41Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/cjw-apps/opus-mt-bg-en-onnx","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-13T20-21-44-189239Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# opus-mt-bg-en-onnx
+
+Преобразование текста · 2026-12-13 · cjw-apps
+
+[Карточка и README](https://huggingface.co/cjw-apps/opus-mt-bg-en-onnx) · [Файлы](https://huggingface.co/cjw-apps/opus-mt-bg-en-onnx/tree/main) · [День](../../README.md)

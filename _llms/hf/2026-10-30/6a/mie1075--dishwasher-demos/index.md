@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-30/6a/mie1075--dishwasher-demos"
+title: "dishwasher-demos"
+name: "dishwasher-demos"
+author: "mie1075"
+author_role: "repository_owner"
+hf_id: "mie1075/dishwasher-demos"
+info_url: "https://huggingface.co/mie1075/dishwasher-demos"
+research: []
+repositories: ["https://huggingface.co/mie1075/dishwasher-demos"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-30","event":"repository_created","utc":"2026-10-30T04:13:39Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mie1075/dishwasher-demos","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-30T04-21-31-655113Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# dishwasher-demos
+
+Задача не указана · 2026-10-30 · mie1075
+
+[Карточка и README](https://huggingface.co/mie1075/dishwasher-demos) · [Файлы](https://huggingface.co/mie1075/dishwasher-demos/tree/main) · [День](../../README.md)

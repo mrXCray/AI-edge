@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-10-22/e3/wingchiuloong--dcore-dspark-qwen3-4b-budget8"
+title: "DCore-DSpark-Qwen3-4B-Budget8"
+name: "DCore-DSpark-Qwen3-4B-Budget8"
+author: "wingchiuloong"
+author_role: "repository_owner"
+hf_id: "wingchiuloong/DCore-DSpark-Qwen3-4B-Budget8"
+info_url: "https://huggingface.co/wingchiuloong/DCore-DSpark-Qwen3-4B-Budget8"
+research: ["https://arxiv.org/abs/2610.24993"]
+repositories: ["https://huggingface.co/wingchiuloong/DCore-DSpark-Qwen3-4B-Budget8"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Извлечение признаков"
+modalities: {"input":[],"output":["embedding"]}
+weights: ["safetensors"]
+base_model: "Qwen/Qwen3-4B"
+license: null
+history: [{"date":"2026-10-22","event":"repository_created","utc":"2026-10-22T02:36:29Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/wingchiuloong/DCore-DSpark-Qwen3-4B-Budget8","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-22T03-22-07-94946Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# DCore-DSpark-Qwen3-4B-Budget8
+
+Извлечение признаков · 2026-10-22 · wingchiuloong
+
+[Карточка и README](https://huggingface.co/wingchiuloong/DCore-DSpark-Qwen3-4B-Budget8) · [Файлы](https://huggingface.co/wingchiuloong/DCore-DSpark-Qwen3-4B-Budget8/tree/main) · [День](../../README.md)
+
+[arXiv 2610.24993](https://arxiv.org/abs/2610.24993)

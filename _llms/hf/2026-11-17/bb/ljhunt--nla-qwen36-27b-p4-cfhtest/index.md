@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-17/bb/ljhunt--nla-qwen36-27b-p4-cfhtest"
+title: "nla-qwen36-27b-p4-cfhtest"
+name: "nla-qwen36-27b-p4-cfhtest"
+author: "ljhunt"
+author_role: "repository_owner"
+hf_id: "ljhunt/nla-qwen36-27b-p4-cfhtest"
+info_url: "https://huggingface.co/ljhunt/nla-qwen36-27b-p4-cfhtest"
+research: []
+repositories: ["https://huggingface.co/ljhunt/nla-qwen36-27b-p4-cfhtest"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-17","event":"repository_created","utc":"2026-11-17T18:24:22Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ljhunt/nla-qwen36-27b-p4-cfhtest","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-17T19-20-14-156855Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# nla-qwen36-27b-p4-cfhtest
+
+Задача не указана · 2026-11-17 · ljhunt
+
+[Карточка и README](https://huggingface.co/ljhunt/nla-qwen36-27b-p4-cfhtest) · [Файлы](https://huggingface.co/ljhunt/nla-qwen36-27b-p4-cfhtest/tree/main) · [День](../../README.md)

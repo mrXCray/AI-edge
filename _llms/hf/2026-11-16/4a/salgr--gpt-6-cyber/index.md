@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-16/4a/salgr--gpt-6-cyber"
+title: "GPT-6-Cyber"
+name: "GPT-6-Cyber"
+author: "salgr"
+author_role: "repository_owner"
+hf_id: "salgr/GPT-6-Cyber"
+info_url: "https://huggingface.co/salgr/GPT-6-Cyber"
+research: []
+repositories: ["https://huggingface.co/salgr/GPT-6-Cyber"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-11-16","event":"repository_created","utc":"2026-11-16T08:58:39Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/salgr/GPT-6-Cyber","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-16T09-21-44-850638Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# GPT-6-Cyber
+
+Генерация текста · 2026-11-16 · salgr
+
+[Карточка и README](https://huggingface.co/salgr/GPT-6-Cyber) · [Файлы](https://huggingface.co/salgr/GPT-6-Cyber/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-08/25/mweinbach1--cohere-transcribe-2.0-coreai"
+title: "cohere-transcribe-2.0-coreai"
+name: "cohere-transcribe-2.0-coreai"
+author: "mweinbach1"
+author_role: "repository_owner"
+hf_id: "mweinbach1/cohere-transcribe-2.0-coreai"
+info_url: "https://huggingface.co/mweinbach1/cohere-transcribe-2.0-coreai"
+research: []
+repositories: ["https://huggingface.co/mweinbach1/cohere-transcribe-2.0-coreai"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Распознавание речи"
+modalities: {"input":["audio"],"output":["text"]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T18:54:42Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mweinbach1/cohere-transcribe-2.0-coreai","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-08T19-19-18-266992Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# cohere-transcribe-2.0-coreai
+
+Распознавание речи · 2026-12-08 · mweinbach1
+
+[Карточка и README](https://huggingface.co/mweinbach1/cohere-transcribe-2.0-coreai) · [Файлы](https://huggingface.co/mweinbach1/cohere-transcribe-2.0-coreai/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-08/d6/sultang116--qwen3-32b-awq-w4a16-ptq-lss"
+title: "Qwen3-32B-AWQ-W4A16-PTQ-LSS"
+name: "Qwen3-32B-AWQ-W4A16-PTQ-LSS"
+author: "Sultang116"
+author_role: "repository_owner"
+hf_id: "Sultang116/Qwen3-32B-AWQ-W4A16-PTQ-LSS"
+info_url: "https://huggingface.co/Sultang116/Qwen3-32B-AWQ-W4A16-PTQ-LSS"
+research: []
+repositories: ["https://huggingface.co/Sultang116/Qwen3-32B-AWQ-W4A16-PTQ-LSS"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "Qwen/Qwen3-32B"
+license: "apache-2.0"
+history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T19:21:00Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Sultang116/Qwen3-32B-AWQ-W4A16-PTQ-LSS","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-08T20-21-43-053223Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Qwen3-32B-AWQ-W4A16-PTQ-LSS
+
+Задача не указана · 2026-12-08 · Sultang116
+
+[Карточка и README](https://huggingface.co/Sultang116/Qwen3-32B-AWQ-W4A16-PTQ-LSS) · [Файлы](https://huggingface.co/Sultang116/Qwen3-32B-AWQ-W4A16-PTQ-LSS/tree/main) · [День](../../README.md)

@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-10-26/fc/sstoica12--acquisition_generator_as_grape_combine_wgm_mp_llama8b_conf"
+title: "acquisition_generator_AS_grape_combine_WGM_MP_llama8b_conf"
+name: "acquisition_generator_AS_grape_combine_WGM_MP_llama8b_conf"
+author: "sstoica12"
+author_role: "repository_owner"
+hf_id: "sstoica12/acquisition_generator_AS_grape_combine_WGM_MP_llama8b_conf"
+info_url: "https://huggingface.co/sstoica12/acquisition_generator_AS_grape_combine_WGM_MP_llama8b_conf"
+research: ["https://arxiv.org/abs/1910.09700"]
+repositories: ["https://huggingface.co/sstoica12/acquisition_generator_AS_grape_combine_WGM_MP_llama8b_conf"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-26","event":"repository_created","utc":"2026-10-26T01:35:57Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/sstoica12/acquisition_generator_AS_grape_combine_WGM_MP_llama8b_conf","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-26T02-20-38-0219Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# acquisition_generator_AS_grape_combine_WGM_MP_llama8b_conf
+
+Генерация текста · 2026-10-26 · sstoica12
+
+[Карточка и README](https://huggingface.co/sstoica12/acquisition_generator_AS_grape_combine_WGM_MP_llama8b_conf) · [Файлы](https://huggingface.co/sstoica12/acquisition_generator_AS_grape_combine_WGM_MP_llama8b_conf/tree/main) · [День](../../README.md)
+
+[arXiv 1910.09700](https://arxiv.org/abs/1910.09700)

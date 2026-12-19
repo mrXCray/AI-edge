@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-04/a9/bimabk--god-7b5416a9-yxzimg-8e95074-10040243"
+title: "god-7b5416a9-yxzimg-8e95074-10040243"
+name: "god-7b5416a9-yxzimg-8e95074-10040243"
+author: "bimabk"
+author_role: "repository_owner"
+hf_id: "bimabk/god-7b5416a9-yxzimg-8e95074-10040243"
+info_url: "https://huggingface.co/bimabk/god-7b5416a9-yxzimg-8e95074-10040243"
+research: []
+repositories: ["https://huggingface.co/bimabk/god-7b5416a9-yxzimg-8e95074-10040243"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-04","event":"repository_created","utc":"2026-10-04T03:32:48Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/bimabk/god-7b5416a9-yxzimg-8e95074-10040243","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-04T04-19-37-555166Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# god-7b5416a9-yxzimg-8e95074-10040243
+
+Задача не указана · 2026-10-04 · bimabk
+
+[Карточка и README](https://huggingface.co/bimabk/god-7b5416a9-yxzimg-8e95074-10040243) · [Файлы](https://huggingface.co/bimabk/god-7b5416a9-yxzimg-8e95074-10040243/tree/main) · [День](../../README.md)

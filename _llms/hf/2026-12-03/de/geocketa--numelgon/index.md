@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-03/de/geocketa--numelgon"
+title: "Numelgon"
+name: "Numelgon"
+author: "geocketa"
+author_role: "repository_owner"
+hf_id: "geocketa/Numelgon"
+info_url: "https://huggingface.co/geocketa/Numelgon"
+research: []
+repositories: ["https://huggingface.co/geocketa/Numelgon"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T08:40:50Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/geocketa/Numelgon","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-03T09-20-16-815454Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Numelgon
+
+Задача не указана · 2026-12-03 · geocketa
+
+[Карточка и README](https://huggingface.co/geocketa/Numelgon) · [Файлы](https://huggingface.co/geocketa/Numelgon/tree/main) · [День](../../README.md)

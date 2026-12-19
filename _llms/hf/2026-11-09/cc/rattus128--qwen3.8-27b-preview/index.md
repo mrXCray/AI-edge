@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-09/cc/rattus128--qwen3.8-27b-preview"
+title: "Qwen3.8-27B-preview"
+name: "Qwen3.8-27B-preview"
+author: "rattus128"
+author_role: "repository_owner"
+hf_id: "rattus128/Qwen3.8-27B-preview"
+info_url: "https://huggingface.co/rattus128/Qwen3.8-27B-preview"
+research: []
+repositories: ["https://huggingface.co/rattus128/Qwen3.8-27B-preview"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-09","event":"repository_created","utc":"2026-11-09T13:03:25Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/rattus128/Qwen3.8-27B-preview","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-09T13-19-06-587113Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Qwen3.8-27B-preview
+
+Задача не указана · 2026-11-09 · rattus128
+
+[Карточка и README](https://huggingface.co/rattus128/Qwen3.8-27B-preview) · [Файлы](https://huggingface.co/rattus128/Qwen3.8-27B-preview/tree/main) · [День](../../README.md)

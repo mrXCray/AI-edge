@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-19/87/mkieffer--ecg-af-early-warning"
+title: "ecg-af-early-warning"
+name: "ecg-af-early-warning"
+author: "mkieffer"
+author_role: "repository_owner"
+hf_id: "mkieffer/ecg-af-early-warning"
+info_url: "https://huggingface.co/mkieffer/ecg-af-early-warning"
+research: []
+repositories: ["https://huggingface.co/mkieffer/ecg-af-early-warning"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "cc-by-nc-sa-4.0"
+history: [{"date":"2026-11-19","event":"repository_created","utc":"2026-11-19T17:46:29Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mkieffer/ecg-af-early-warning","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-19T18-21-40-588978Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# ecg-af-early-warning
+
+Задача не указана · 2026-11-19 · mkieffer
+
+[Карточка и README](https://huggingface.co/mkieffer/ecg-af-early-warning) · [Файлы](https://huggingface.co/mkieffer/ecg-af-early-warning/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-05/de/agent-distillation-hf--lfm3-17b-think-sft-paper-urls-v2-glm-53-opencode-124-grpo-lora"
+title: "lfm3-17b-think-sft-paper-urls-v2-glm-53-opencode-124-grpo-lora"
+name: "lfm3-17b-think-sft-paper-urls-v2-glm-53-opencode-124-grpo-lora"
+author: "agent-distillation-hf"
+author_role: "repository_owner"
+hf_id: "agent-distillation-hf/lfm3-17b-think-sft-paper-urls-v2-glm-53-opencode-124-grpo-lora"
+info_url: "https://huggingface.co/agent-distillation-hf/lfm3-17b-think-sft-paper-urls-v2-glm-53-opencode-124-grpo-lora"
+research: []
+repositories: ["https://huggingface.co/agent-distillation-hf/lfm3-17b-think-sft-paper-urls-v2-glm-53-opencode-124-grpo-lora"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-05","event":"repository_created","utc":"2026-12-05T00:58:09Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/agent-distillation-hf/lfm3-17b-think-sft-paper-urls-v2-glm-53-opencode-124-grpo-lora","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-05T01-19-10-092405Z.csv"]
+tags: ["models","catalog","lora"]
+status: "catalog"
+---
+
+# lfm3-17b-think-sft-paper-urls-v2-glm-53-opencode-124-grpo-lora
+
+Задача не указана · 2026-12-05 · agent-distillation-hf
+
+[Карточка и README](https://huggingface.co/agent-distillation-hf/lfm3-17b-think-sft-paper-urls-v2-glm-53-opencode-124-grpo-lora) · [Файлы](https://huggingface.co/agent-distillation-hf/lfm3-17b-think-sft-paper-urls-v2-glm-53-opencode-124-grpo-lora/tree/main) · [День](../../README.md)

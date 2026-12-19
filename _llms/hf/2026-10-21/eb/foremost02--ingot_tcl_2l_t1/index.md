@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-21/eb/foremost02--ingot_tcl_2l_t1"
+title: "ingot_tcl_2l_t1"
+name: "ingot_tcl_2l_t1"
+author: "foremost02"
+author_role: "repository_owner"
+hf_id: "foremost02/ingot_tcl_2l_t1"
+info_url: "https://huggingface.co/foremost02/ingot_tcl_2l_t1"
+research: []
+repositories: ["https://huggingface.co/foremost02/ingot_tcl_2l_t1"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-21","event":"repository_created","utc":"2026-10-21T14:51:50Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/foremost02/ingot_tcl_2l_t1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-21T15-19-47-11346Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# ingot_tcl_2l_t1
+
+Задача не указана · 2026-10-21 · foremost02
+
+[Карточка и README](https://huggingface.co/foremost02/ingot_tcl_2l_t1) · [Файлы](https://huggingface.co/foremost02/ingot_tcl_2l_t1/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-03/16/gpjt--8xa100m40-lore-3-both-smart-init"
+title: "8xa100m40-lore-3-both-smart-init"
+name: "8xa100m40-lore-3-both-smart-init"
+author: "gpjt"
+author_role: "repository_owner"
+hf_id: "gpjt/8xa100m40-lore-3-both-smart-init"
+info_url: "https://huggingface.co/gpjt/8xa100m40-lore-3-both-smart-init"
+research: []
+repositories: ["https://huggingface.co/gpjt/8xa100m40-lore-3-both-smart-init"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-10-03","event":"repository_created","utc":"2026-10-03T19:58:40Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/gpjt/8xa100m40-lore-3-both-smart-init","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-03T20-19-45-062566Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# 8xa100m40-lore-3-both-smart-init
+
+Генерация текста · 2026-10-03 · gpjt
+
+[Карточка и README](https://huggingface.co/gpjt/8xa100m40-lore-3-both-smart-init) · [Файлы](https://huggingface.co/gpjt/8xa100m40-lore-3-both-smart-init/tree/main) · [День](../../README.md)

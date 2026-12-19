@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-24/f8/vianuar--kingdom-come-deliverance-2-trainer-console"
+title: "kingdom-come-deliverance-2-trainer-console"
+name: "kingdom-come-deliverance-2-trainer-console"
+author: "Vianuar"
+author_role: "repository_owner"
+hf_id: "Vianuar/kingdom-come-deliverance-2-trainer-console"
+info_url: "https://huggingface.co/Vianuar/kingdom-come-deliverance-2-trainer-console"
+research: []
+repositories: ["https://huggingface.co/Vianuar/kingdom-come-deliverance-2-trainer-console"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "mit"
+history: [{"date":"2026-11-24","event":"repository_created","utc":"2026-11-24T06:58:39Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Vianuar/kingdom-come-deliverance-2-trainer-console","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-24T07-21-12-426172Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# kingdom-come-deliverance-2-trainer-console
+
+Задача не указана · 2026-11-24 · Vianuar
+
+[Карточка и README](https://huggingface.co/Vianuar/kingdom-come-deliverance-2-trainer-console) · [Файлы](https://huggingface.co/Vianuar/kingdom-come-deliverance-2-trainer-console/tree/main) · [День](../../README.md)

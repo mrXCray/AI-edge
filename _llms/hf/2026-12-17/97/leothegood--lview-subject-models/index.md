@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-17/97/leothegood--lview-subject-models"
+title: "lview-subject-models"
+name: "lview-subject-models"
+author: "LeoTheGood"
+author_role: "repository_owner"
+hf_id: "LeoTheGood/lview-subject-models"
+info_url: "https://huggingface.co/LeoTheGood/lview-subject-models"
+research: []
+repositories: ["https://huggingface.co/LeoTheGood/lview-subject-models"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Сегментация"
+modalities: {"input":["image"],"output":["mask"]}
+weights: ["onnx"]
+base_model: null
+license: "other"
+history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T13:32:44Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/LeoTheGood/lview-subject-models","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-17T14-21-10-134124Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# lview-subject-models
+
+Сегментация · 2026-12-17 · LeoTheGood
+
+[Карточка и README](https://huggingface.co/LeoTheGood/lview-subject-models) · [Файлы](https://huggingface.co/LeoTheGood/lview-subject-models/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-25/3a/rainybot--semwam-svae-libero-v2"
+title: "SemWAM-SVAE-LIBERO-v2"
+name: "SemWAM-SVAE-LIBERO-v2"
+author: "RainyBot"
+author_role: "repository_owner"
+hf_id: "RainyBot/SemWAM-SVAE-LIBERO-v2"
+info_url: "https://huggingface.co/RainyBot/SemWAM-SVAE-LIBERO-v2"
+research: []
+repositories: ["https://huggingface.co/RainyBot/SemWAM-SVAE-LIBERO-v2"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["pytorch"]
+base_model: null
+license: null
+history: [{"date":"2026-10-25","event":"repository_created","utc":"2026-10-25T10:30:39Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/RainyBot/SemWAM-SVAE-LIBERO-v2","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-25T11-18-46-541353Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# SemWAM-SVAE-LIBERO-v2
+
+Задача не указана · 2026-10-25 · RainyBot
+
+[Карточка и README](https://huggingface.co/RainyBot/SemWAM-SVAE-LIBERO-v2) · [Файлы](https://huggingface.co/RainyBot/SemWAM-SVAE-LIBERO-v2/tree/main) · [День](../../README.md)

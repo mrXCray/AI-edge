@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-19/8a/lucky221115--willow-992"
+title: "willow-992"
+name: "willow-992"
+author: "Lucky221115"
+author_role: "repository_owner"
+hf_id: "Lucky221115/willow-992"
+info_url: "https://huggingface.co/Lucky221115/willow-992"
+research: []
+repositories: ["https://huggingface.co/Lucky221115/willow-992"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["onnx"]
+base_model: null
+license: null
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T07:13:04Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Lucky221115/willow-992","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T07-20-21-224525Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# willow-992
+
+Задача не указана · 2026-12-19 · Lucky221115
+
+[Карточка и README](https://huggingface.co/Lucky221115/willow-992) · [Файлы](https://huggingface.co/Lucky221115/willow-992/tree/main) · [День](../../README.md)

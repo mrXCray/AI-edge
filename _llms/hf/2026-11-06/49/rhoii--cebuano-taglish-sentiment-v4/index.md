@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-06/49/rhoii--cebuano-taglish-sentiment-v4"
+title: "cebuano-taglish-sentiment-v4"
+name: "cebuano-taglish-sentiment-v4"
+author: "Rhoii"
+author_role: "repository_owner"
+hf_id: "Rhoii/cebuano-taglish-sentiment-v4"
+info_url: "https://huggingface.co/Rhoii/cebuano-taglish-sentiment-v4"
+research: []
+repositories: ["https://huggingface.co/Rhoii/cebuano-taglish-sentiment-v4"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-06","event":"repository_created","utc":"2026-11-06T13:12:40Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Rhoii/cebuano-taglish-sentiment-v4","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-06T13-21-19-680964Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# cebuano-taglish-sentiment-v4
+
+Задача не указана · 2026-11-06 · Rhoii
+
+[Карточка и README](https://huggingface.co/Rhoii/cebuano-taglish-sentiment-v4) · [Файлы](https://huggingface.co/Rhoii/cebuano-taglish-sentiment-v4/tree/main) · [День](../../README.md)

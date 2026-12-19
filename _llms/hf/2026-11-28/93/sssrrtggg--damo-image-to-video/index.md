@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-28/93/sssrrtggg--damo-image-to-video"
+title: "damo-image-to-video"
+name: "damo-image-to-video"
+author: "sssrrtggg"
+author_role: "repository_owner"
+hf_id: "sssrrtggg/damo-image-to-video"
+info_url: "https://huggingface.co/sssrrtggg/damo-image-to-video"
+research: []
+repositories: ["https://huggingface.co/sssrrtggg/damo-image-to-video"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-28","event":"repository_created","utc":"2026-11-28T14:45:15Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/sssrrtggg/damo-image-to-video","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-28T15-20-32-881668Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# damo-image-to-video
+
+Задача не указана · 2026-11-28 · sssrrtggg
+
+[Карточка и README](https://huggingface.co/sssrrtggg/damo-image-to-video) · [Файлы](https://huggingface.co/sssrrtggg/damo-image-to-video/tree/main) · [День](../../README.md)

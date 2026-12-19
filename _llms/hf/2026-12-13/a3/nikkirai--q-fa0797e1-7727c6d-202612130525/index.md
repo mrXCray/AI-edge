@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-13/a3/nikkirai--q-fa0797e1-7727c6d-202612130525"
+title: "q-fa0797e1-7727c6d-202612130525"
+name: "q-fa0797e1-7727c6d-202612130525"
+author: "nikkirai"
+author_role: "repository_owner"
+hf_id: "nikkirai/q-fa0797e1-7727c6d-202612130525"
+info_url: "https://huggingface.co/nikkirai/q-fa0797e1-7727c6d-202612130525"
+research: []
+repositories: ["https://huggingface.co/nikkirai/q-fa0797e1-7727c6d-202612130525"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T05:33:25Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/nikkirai/q-fa0797e1-7727c6d-202612130525","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-13T06-21-28-487258Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# q-fa0797e1-7727c6d-202612130525
+
+Задача не указана · 2026-12-13 · nikkirai
+
+[Карточка и README](https://huggingface.co/nikkirai/q-fa0797e1-7727c6d-202612130525) · [Файлы](https://huggingface.co/nikkirai/q-fa0797e1-7727c6d-202612130525/tree/main) · [День](../../README.md)

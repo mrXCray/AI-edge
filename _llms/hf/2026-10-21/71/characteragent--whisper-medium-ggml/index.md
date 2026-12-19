@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-21/71/characteragent--whisper-medium-ggml"
+title: "whisper-medium-ggml"
+name: "whisper-medium-ggml"
+author: "characteragent"
+author_role: "repository_owner"
+hf_id: "characteragent/whisper-medium-ggml"
+info_url: "https://huggingface.co/characteragent/whisper-medium-ggml"
+research: []
+repositories: ["https://huggingface.co/characteragent/whisper-medium-ggml"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Распознавание речи"
+modalities: {"input":["audio"],"output":["text"]}
+weights: ["ggml","coreml"]
+base_model: "openai/whisper-medium"
+license: "mit"
+history: [{"date":"2026-10-21","event":"repository_created","utc":"2026-10-21T14:46:56Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/characteragent/whisper-medium-ggml","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-21T15-19-47-11346Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# whisper-medium-ggml
+
+Распознавание речи · 2026-10-21 · characteragent
+
+[Карточка и README](https://huggingface.co/characteragent/whisper-medium-ggml) · [Файлы](https://huggingface.co/characteragent/whisper-medium-ggml/tree/main) · [День](../../README.md)

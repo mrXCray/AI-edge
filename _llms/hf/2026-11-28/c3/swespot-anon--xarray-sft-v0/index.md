@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-28/c3/swespot-anon--xarray-sft-v0"
+title: "xarray-sft-v0"
+name: "xarray-sft-v0"
+author: "swespot-anon"
+author_role: "repository_owner"
+hf_id: "swespot-anon/xarray-sft-v0"
+info_url: "https://huggingface.co/swespot-anon/xarray-sft-v0"
+research: []
+repositories: ["https://huggingface.co/swespot-anon/xarray-sft-v0"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-11-28","event":"repository_created","utc":"2026-11-28T02:14:49Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/swespot-anon/xarray-sft-v0","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-28T02-19-17-160569Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# xarray-sft-v0
+
+Задача не указана · 2026-11-28 · swespot-anon
+
+[Карточка и README](https://huggingface.co/swespot-anon/xarray-sft-v0) · [Файлы](https://huggingface.co/swespot-anon/xarray-sft-v0/tree/main) · [День](../../README.md)

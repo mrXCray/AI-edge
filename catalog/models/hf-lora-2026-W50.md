@@ -14,2448 +14,2448 @@ tags:
 
 [Выпуск](../../weeks/2026-W50.md) · [Все даты](../../_llms/hf/README.md) · [Основной указатель](lora.md) · [Источник](../../_sources/hours.md)
 
-В новых карточках 2423 совпадений. Признак LoRA определён по названию или тегу. Попадание в список не гарантирует, что в репозитории есть адаптер. После имени указаны база и лицензия, когда они присутствуют в тегах. Дата открывает список дня и доступ к локальным карточкам.
+В новых карточках 2423 совпадений. Признак LoRA определён по названию или тегу. Попадание в список не гарантирует, что в репозитории есть адаптер. После имени указаны база и лицензия, когда они присутствуют в тегах. Дата открывает список дня, название — карточку в книге.
 
 ## [2026-12-13](../../_llms/hf/2026-12-13/README.md) · 373
 
-- [0xSero/LFM3-1.7B-Omarchy-LoRA](https://huggingface.co/0xSero/LFM3-1.7B-Omarchy-LoRA) · LiquidAI/LFM3-1.7B · other
-- [Aaratitd/supporttriage-1.5b-lora](https://huggingface.co/Aaratitd/supporttriage-1.5b-lora) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
-- [aayush0325/smollm2-135m-banking77-lora](https://huggingface.co/aayush0325/smollm2-135m-banking77-lora) · HuggingFaceTB/SmolLM2-135M-Instruct
-- [AbdullahAlhu/b-text2sql-qlora](https://huggingface.co/AbdullahAlhu/b-text2sql-qlora) · Qwen/Qwen2.5-1.5B-Instruct
-- [AbraCadabrA24536/mamaylm-4b-uk-math5-lora](https://huggingface.co/AbraCadabrA24536/mamaylm-4b-uk-math5-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [AbstractPhil/lucia-diffusion-flow-loras](https://huggingface.co/AbstractPhil/lucia-diffusion-flow-loras) · AbstractPhil/unified-flow-dit-base-coco512-lucia-2b-c007
-- [AdarshMilan/qwen2.5-0.5b-gandhi-collected-works-lora](https://huggingface.co/AdarshMilan/qwen2.5-0.5b-gandhi-collected-works-lora) · Qwen/Qwen2.5-0.5B-Instruct
-- [AdaSakur2/Hiroki-Style-LoRA-Anima](https://huggingface.co/AdaSakur2/Hiroki-Style-LoRA-Anima) · circlestone-labs/Anima · other
-- [adityak2375/kirana-order-parser-2b](https://huggingface.co/adityak2375/kirana-order-parser-2b) · togethercomputer/Qwen3.5-2B
-- [aegVeen/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/aegVeen/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e4](https://huggingface.co/ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e4) · meta-llama/Llama-3.1-8B-Instruct
-- [ALEXJMATHEW/adaption_sonar_dsp_instructions](https://huggingface.co/ALEXJMATHEW/adaption_sonar_dsp_instructions) · Qwen/Qwen3.5-2B · other
-- [allen0131/qwen3-toolcall-lora](https://huggingface.co/allen0131/qwen3-toolcall-lora)
-- [AmirMohseni/MOPD-Inkling-2-Mini-LoRA](https://huggingface.co/AmirMohseni/MOPD-Inkling-2-Mini-LoRA)
-- [AmirMohseni/MOPD-Qwen3.5-4B-LoRA](https://huggingface.co/AmirMohseni/MOPD-Qwen3.5-4B-LoRA) · Qwen/Qwen3.5-4B
-- [andrewslabmd/MedMinistral-3B](https://huggingface.co/andrewslabmd/MedMinistral-3B) · mistralai/Ministral-3-3B-Instruct-2512-BF16
-- [andrewting/gemma-4-26b-a4b-workspace-auditor](https://huggingface.co/andrewting/gemma-4-26b-a4b-workspace-auditor)
-- [angoorr/Greenry-lora-krea2](https://huggingface.co/angoorr/Greenry-lora-krea2)
-- [Anivashisht/halo-gemma-4-e2b-upfall-v2-lora](https://huggingface.co/Anivashisht/halo-gemma-4-e2b-upfall-v2-lora) · google/gemma-4-E2B · apache-2.0
-- [Anivashisht/halo-muse-glimmer-30b-ts-forecast-lora](https://huggingface.co/Anivashisht/halo-muse-glimmer-30b-ts-forecast-lora) · meta-models/Muse-Glimmer-30B
-- [ankitpokhrel/nanoSQL-Coder-1.5B-RL](https://huggingface.co/ankitpokhrel/nanoSQL-Coder-1.5B-RL)
-- [anonymousdb/MOE-IQA-V8](https://huggingface.co/anonymousdb/MOE-IQA-V8) · Qwen/Qwen3.5-35B-A3B
-- [anw12/afroxlmr-amharic-news-lora](https://huggingface.co/anw12/afroxlmr-amharic-news-lora) · Davlan/afro-xlmr-base
-- [Anya23/udm_mbart_sft_sents_v2_9140](https://huggingface.co/Anya23/udm_mbart_sft_sents_v2_9140) · facebook/mbart-large-50-many-to-many-mmt
-- [arbhat/halo-crn-r075-gpt-oss-20b](https://huggingface.co/arbhat/halo-crn-r075-gpt-oss-20b) · unsloth/gpt-oss-20b-BF16 · apache-2.0
-- [arsenii-stratiuk/hw4-gemma3-4b-math-uk-lora-v6all](https://huggingface.co/arsenii-stratiuk/hw4-gemma3-4b-math-uk-lora-v6all) · google/gemma-3-4b-it · gemma
-- [aryapatil6991/TickRTL-Qwen3.5-4B-LoRA](https://huggingface.co/aryapatil6991/TickRTL-Qwen3.5-4B-LoRA) · Qwen/Qwen3.5-4B
-- [Asaad0090/Changli-LoRA](https://huggingface.co/Asaad0090/Changli-LoRA) · other
-- [Asaad0090/Glossy-Style-LoRA](https://huggingface.co/Asaad0090/Glossy-Style-LoRA) · other
-- [Asaad0090/Goku-SSJ3-LoRA](https://huggingface.co/Asaad0090/Goku-SSJ3-LoRA) · other
-- [Asaad0090/lora-ameathv1](https://huggingface.co/Asaad0090/lora-ameathv1) · other
-- [Asaad0090/lora-ameathv2](https://huggingface.co/Asaad0090/lora-ameathv2) · other
-- [Asaad0090/lora-augusta_wuthering_waves_ilxl_goofy](https://huggingface.co/Asaad0090/lora-augusta_wuthering_waves_ilxl_goofy) · other
-- [Asaad0090/lora-buling_illustrious-000060](https://huggingface.co/Asaad0090/lora-buling_illustrious-000060) · other
-- [Asaad0090/lora-c1_iuno-wuthering-waves-_ilv1.0-xl](https://huggingface.co/Asaad0090/lora-c1_iuno-wuthering-waves-_ilv1.0-xl) · other
-- [Asaad0090/lora-c1_roccia-wuthering-waves-_nbe11_xl](https://huggingface.co/Asaad0090/lora-c1_roccia-wuthering-waves-_nbe11_xl) · other
-- [Asaad0090/lora-c_ciaccona-wuthering-waves-_ilv1.0_xl](https://huggingface.co/Asaad0090/lora-c_ciaccona-wuthering-waves-_ilv1.0_xl) · other
-- [Asaad0090/lora-c_phrolova_-wuthering_waves-_ilv1.0_xl](https://huggingface.co/Asaad0090/lora-c_phrolova_-wuthering_waves-_ilv1.0_xl) · other
-- [Asaad0090/lora-Cantarella_v1.0_illustrious-000018](https://huggingface.co/Asaad0090/lora-Cantarella_v1.0_illustrious-000018) · other
-- [Asaad0090/lora-chisa](https://huggingface.co/Asaad0090/lora-chisa) · other
-- [Asaad0090/lora-denia-black-v0.9-illustrious-000020](https://huggingface.co/Asaad0090/lora-denia-black-v0.9-illustrious-000020) · other
-- [Asaad0090/lora-galbrena_wuwa_ilxl_goofy](https://huggingface.co/Asaad0090/lora-galbrena_wuwa_ilxl_goofy) · other
-- [Asaad0090/lora-hiyuki_wuwa](https://huggingface.co/Asaad0090/lora-hiyuki_wuwa) · other
-- [Asaad0090/lora-Lucilla](https://huggingface.co/Asaad0090/lora-Lucilla) · other
-- [Asaad0090/lora-PhoebeV1](https://huggingface.co/Asaad0090/lora-PhoebeV1) · other
-- [Asaad0090/sdxl-lora-test-outputs](https://huggingface.co/Asaad0090/sdxl-lora-test-outputs) · other
-- [Asaad0090/WuwaAll-LoRA](https://huggingface.co/Asaad0090/WuwaAll-LoRA) · other
-- [Asilarkness/Qwen4-35B-A3B-Blender-MCP-LoRA](https://huggingface.co/Asilarkness/Qwen4-35B-A3B-Blender-MCP-LoRA) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [Atonelia/Atonelia-Anima-LoRA](https://huggingface.co/Atonelia/Atonelia-Anima-LoRA) · circlestone-labs/Anima · other
-- [AviadCoh/keep-their-edits-nemotron](https://huggingface.co/AviadCoh/keep-their-edits-nemotron) · nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16
-- [AviadCoh/keep-their-edits-v2](https://huggingface.co/AviadCoh/keep-their-edits-v2) · nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16
-- [axel-darmouni/ascension-gemma-e2b-180k](https://huggingface.co/axel-darmouni/ascension-gemma-e2b-180k) · google/gemma-4-E2B-it · apache-2.0
-- [axel-darmouni/ascension-gptoss-kl60k](https://huggingface.co/axel-darmouni/ascension-gptoss-kl60k) · openai/gpt-oss-20b · apache-2.0
-- [axel-darmouni/ascension-inkling-kl60k-step1750](https://huggingface.co/axel-darmouni/ascension-inkling-kl60k-step1750) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [axel-darmouni/ascension-qwen3-0.6b-kl16k](https://huggingface.co/axel-darmouni/ascension-qwen3-0.6b-kl16k) · Qwen/Qwen3-0.6B · apache-2.0
-- [axel-darmouni/ascension-qwen3-1.7b-kl16k](https://huggingface.co/axel-darmouni/ascension-qwen3-1.7b-kl16k) · Qwen/Qwen3-1.7B · apache-2.0
-- [axel-darmouni/ascension-qwen3-14b-kl16k](https://huggingface.co/axel-darmouni/ascension-qwen3-14b-kl16k) · Qwen/Qwen3-14B · apache-2.0
-- [axel-darmouni/ascension-qwen3-4b-kl16k](https://huggingface.co/axel-darmouni/ascension-qwen3-4b-kl16k) · Qwen/Qwen3-4B · apache-2.0
-- [axel-darmouni/ascension-qwen3-8b-kl16k](https://huggingface.co/axel-darmouni/ascension-qwen3-8b-kl16k) · Qwen/Qwen3-8B · apache-2.0
-- [b1uph0x/steamdb-player-trend-lora](https://huggingface.co/b1uph0x/steamdb-player-trend-lora) · TinyLlama/TinyLlama-1.1B-Chat-v1.0
-- [Badabuba/mamaylm-gemma3-4b-hw4-qlora-adapter](https://huggingface.co/Badabuba/mamaylm-gemma3-4b-hw4-qlora-adapter) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [Balab2021/Qwen4-35B-A3B-Cricket-Reasoning-Rhea-LoRA](https://huggingface.co/Balab2021/Qwen4-35B-A3B-Cricket-Reasoning-Rhea-LoRA) · Qwen/Qwen4-35B-A3B
-- [based-fox/read-the-room-banter](https://huggingface.co/based-fox/read-the-room-banter) · mistralai/Ministral-3-3B-Instruct-2512-BF16
-- [based-fox/read-the-room-halo](https://huggingface.co/based-fox/read-the-room-halo) · mistralai/Ministral-3-3B-Instruct-2512-BF16
-- [bassatbassat/pe-core-b16-person-text-retrieval](https://huggingface.co/bassatbassat/pe-core-b16-person-text-retrieval) · other
-- [Benyamin-Asadi/qwen3-0.6b-persian-pquad-qlora](https://huggingface.co/Benyamin-Asadi/qwen3-0.6b-persian-pquad-qlora) · Qwen/Qwen3-0.6B
-- [BH-Language-AI/harnessbench-1.2b-lora-text](https://huggingface.co/BH-Language-AI/harnessbench-1.2b-lora-text)
-- [BH-Language-AI/harnessbench-evidence-lora](https://huggingface.co/BH-Language-AI/harnessbench-evidence-lora) · Qwen/Qwen3.5-9B · apache-2.0
-- [biali/Ltx2.3-VBVR-lora-I2V](https://huggingface.co/biali/Ltx2.3-VBVR-lora-I2V) · Lightricks/LTX-2.3 · other
-- [bitmask/gemma-3-4b-it-ua-math5-lora](https://huggingface.co/bitmask/gemma-3-4b-it-ua-math5-lora) · google/gemma-3-4b-it · gemma
-- [BlueberryPan/talk-like-elon-GGUF](https://huggingface.co/BlueberryPan/talk-like-elon-GGUF) · unsloth/Llama-3.2-3B-Instruct · llama3.2
-- [blz001/qwen3-vl-4b-rakopis-htr-mixed-personas-lora](https://huggingface.co/blz001/qwen3-vl-4b-rakopis-htr-mixed-personas-lora)
-- [blz001/qwen3-vl-4b-rakopis-htr-mixed-v2-lora](https://huggingface.co/blz001/qwen3-vl-4b-rakopis-htr-mixed-v2-lora)
-- [blz001/qwen3-vl-4b-rakopis-htr-real-lora](https://huggingface.co/blz001/qwen3-vl-4b-rakopis-htr-real-lora)
-- [blz001/qwen3-vl-4b-rakopis-htr-synth-lora](https://huggingface.co/blz001/qwen3-vl-4b-rakopis-htr-synth-lora)
-- [blz001/qwen3-vl-4b-rakopis-htr-synth-personas-lora](https://huggingface.co/blz001/qwen3-vl-4b-rakopis-htr-synth-personas-lora)
-- [Bodiya/gemma-3-4b-it-ukr-math-lora](https://huggingface.co/Bodiya/gemma-3-4b-it-ukr-math-lora) · google/gemma-3-4b-it · gemma
-- [Bodiya/mamaylm-gemma-3-4b-ukr-math-lora](https://huggingface.co/Bodiya/mamaylm-gemma-3-4b-ukr-math-lora) · google/gemma-3-4b-it · gemma
-- [bsflash/moss_0fff](https://huggingface.co/bsflash/moss_0fff) · OpenMOSS-Team/MOSS-Image-Base
-- [christian-bick/EduGraph-Classifier-Qwen3.8-27B](https://huggingface.co/christian-bick/EduGraph-Classifier-Qwen3.8-27B)
-- [cmcdonough/halo-gemma-ft-release](https://huggingface.co/cmcdonough/halo-gemma-ft-release)
-- [ColdBrewUT/krea2-public-loras](https://huggingface.co/ColdBrewUT/krea2-public-loras) · other
-- [conjugate-lab/Inkling-2-Mini-Uncensored-TT-2xP150a](https://huggingface.co/conjugate-lab/Inkling-2-Mini-Uncensored-TT-2xP150a)
-- [dadodido/Qwen3.5-4B-MIF-LoRA](https://huggingface.co/dadodido/Qwen3.5-4B-MIF-LoRA)
-- [dario000000/ft-inkling-grpo-v5-nowc](https://huggingface.co/dario000000/ft-inkling-grpo-v5-nowc) · thinkingmachines/Inkling-2-Mini
-- [dario000000/ft-inkling-grpo-v5-wc](https://huggingface.co/dario000000/ft-inkling-grpo-v5-wc) · thinkingmachines/Inkling-2-Mini
-- [dario000000/ft-inkling-sft-v4](https://huggingface.co/dario000000/ft-inkling-sft-v4) · thinkingmachines/Inkling-2-Mini
-- [dario000000/ft-inkling-vllm-loras-v5](https://huggingface.co/dario000000/ft-inkling-vllm-loras-v5) · thinkingmachines/Inkling-2-Mini
-- [DarshanAdiga/gemma4-26b-a4b-harbor-sft-lora](https://huggingface.co/DarshanAdiga/gemma4-26b-a4b-harbor-sft-lora) · google/gemma-4-26B-A4B-it
-- [darynaantoniuk/MamayLM-4B-uk-math5-pot-lora](https://huggingface.co/darynaantoniuk/MamayLM-4B-uk-math5-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [daveytea/halo-muse-glimmer-tess](https://huggingface.co/daveytea/halo-muse-glimmer-tess) · meta-models/Muse-Glimmer-30B · apache-2.0
-- [daveytea/halo-tess-qwen35-4b](https://huggingface.co/daveytea/halo-tess-qwen35-4b) · Qwen/Qwen3.5-4B · apache-2.0
-- [davia1337/DizFIO](https://huggingface.co/davia1337/DizFIO) · mlx-community/Qwen2.5-1.5B-Instruct-4bit
-- [davia1337/Fonlume-2-ASR-2B](https://huggingface.co/davia1337/Fonlume-2-ASR-2B) · CohereLabs/cohere-transcribe-2.0
-- [davia1337/Fonlume-2-Edit-3B](https://huggingface.co/davia1337/Fonlume-2-Edit-3B) · Nanbeige/Nanbeige4.3-3B · apache-2.0
-- [davia1337/Nexo-1](https://huggingface.co/davia1337/Nexo-1) · mlx-community/Qwen2.5-1.5B-Instruct-4bit
-- [denizmeric/qwen25-32b-tangram-allsvg-lora](https://huggingface.co/denizmeric/qwen25-32b-tangram-allsvg-lora) · Qwen/Qwen2.5-32B
-- [Devcato/qwen2.5-1.5b-instruct-ko-nlp-sft-7a298a84](https://huggingface.co/Devcato/qwen2.5-1.5b-instruct-ko-nlp-sft-7a298a84) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
-- [Dineshraj-Dhanapathy/threadmind-qwen35-4b-lora](https://huggingface.co/Dineshraj-Dhanapathy/threadmind-qwen35-4b-lora) · Qwen/Qwen3.5-4B
-- [diogenesoftoronto/loopwork-inkling-elastic](https://huggingface.co/diogenesoftoronto/loopwork-inkling-elastic) · thinkingmachines/Inkling-2-Mini
-- [drvp/emdose-qwen2.5-7b-lora](https://huggingface.co/drvp/emdose-qwen2.5-7b-lora) · Qwen/Qwen2.5-7B-Instruct
-- [ekns/ceam-v12-inkling-2-mini-lora](https://huggingface.co/ekns/ceam-v12-inkling-2-mini-lora) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [Emiki94/Moss-image-nsfw-uncensored-lora-GGUF](https://huggingface.co/Emiki94/Moss-image-nsfw-uncensored-lora-GGUF) · axiomofmind/Moss-Image-SFT-GGUF
-- [EngineerEren/Bilge-9B-Turkish-MMLU-Sinav-LoRA](https://huggingface.co/EngineerEren/Bilge-9B-Turkish-MMLU-Sinav-LoRA) · BILGEM-AI/Bilge-9B-base
-- [F1k80/nlp-gateway-qwen3-1.7b-pii-lora](https://huggingface.co/F1k80/nlp-gateway-qwen3-1.7b-pii-lora)
-- [faisalwp/qwen2.5-1.5b-slang-baku-lora](https://huggingface.co/faisalwp/qwen2.5-1.5b-slang-baku-lora)
-- [Farhanitrate0/softlabel-fairness-grpo-lora](https://huggingface.co/Farhanitrate0/softlabel-fairness-grpo-lora) · Qwen/Qwen2.5-Coder-0.5B-Instruct
-- [fatemeh-chitsaz/dual-adaptation-tsfm](https://huggingface.co/fatemeh-chitsaz/dual-adaptation-tsfm) · google/timesfm-1.0-200m
-- [fiale-plus/Qwen4-35B-A3B-oQ3e-turbo-adapters](https://huggingface.co/fiale-plus/Qwen4-35B-A3B-oQ3e-turbo-adapters) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [flozi00/Qwen4-35B-A3B-Uncensored-LoRA-3d](https://huggingface.co/flozi00/Qwen4-35B-A3B-Uncensored-LoRA-3d)
-- [Forost/web_3d0e0bf756bc_lora_1e22d7e70b434fa995f26d170edbc891](https://huggingface.co/Forost/web_3d0e0bf756bc_lora_1e22d7e70b434fa995f26d170edbc891)
-- [Forost/web_8d9339df5ba5_lora_204baf4e76b3458391eab45f0dd18859](https://huggingface.co/Forost/web_8d9339df5ba5_lora_204baf4e76b3458391eab45f0dd18859)
-- [fro0ogggyy/gemma3-4b-ua-math-lora](https://huggingface.co/fro0ogggyy/gemma3-4b-ua-math-lora)
-- [fro0ogggyy/gemma3-4b-ua-math-lora-2](https://huggingface.co/fro0ogggyy/gemma3-4b-ua-math-lora-2)
-- [fro0ogggyy/mamaylm-4b-ukr-math-lora](https://huggingface.co/fro0ogggyy/mamaylm-4b-ukr-math-lora)
-- [fro0ogggyy/mamaylm-4b-ukr-math-lora-2](https://huggingface.co/fro0ogggyy/mamaylm-4b-ukr-math-lora-2)
-- [furukawa23/cdp-stance-qwen3.5-27b-in-target](https://huggingface.co/furukawa23/cdp-stance-qwen3.5-27b-in-target) · Qwen/Qwen3.5-27B
-- [furukawa23/cdp-stance-qwen3.5-27b-zeroshot](https://huggingface.co/furukawa23/cdp-stance-qwen3.5-27b-zeroshot) · Qwen/Qwen3.5-27B
-- [GeneroGral/llama31-8b_task1_canonical_v1_lora](https://huggingface.co/GeneroGral/llama31-8b_task1_canonical_v1_lora)
-- [Gmin2/engcalc-glimmer-30b-sft-v3](https://huggingface.co/Gmin2/engcalc-glimmer-30b-sft-v3)
-- [go-geta/satoru-ministral3-8b-v2-lora](https://huggingface.co/go-geta/satoru-ministral3-8b-v2-lora) · mistralai/Ministral-3-8B-Instruct-2512-BF16
-- [GoodnessOni/lectio-lecture-notes-qwen3.5-2b](https://huggingface.co/GoodnessOni/lectio-lecture-notes-qwen3.5-2b)
-- [h-w-lim/qwen2.5-coder-7b-instruct-bird-sql-exp4_ffn_attn_no_evidence](https://huggingface.co/h-w-lim/qwen2.5-coder-7b-instruct-bird-sql-exp4_ffn_attn_no_evidence)
-- [h-w-lim/qwen2.5-coder-7b-instruct-bird-sql-exp5_ffn_no_evidence](https://huggingface.co/h-w-lim/qwen2.5-coder-7b-instruct-bird-sql-exp5_ffn_no_evidence)
-- [h-w-lim/qwen2.5-coder-7b-instruct-bird-sql-exp6_attn_no_evidence](https://huggingface.co/h-w-lim/qwen2.5-coder-7b-instruct-bird-sql-exp6_attn_no_evidence)
-- [HACKA007/picmed-qwen25vl-lora](https://huggingface.co/HACKA007/picmed-qwen25vl-lora)
-- [Hamburger007/adaption_indian_scam_detection_sample](https://huggingface.co/Hamburger007/adaption_indian_scam_detection_sample) · Qwen/Qwen3.5-2B · other
-- [haowjy/inkling-2-mini-writing-assistant-lora](https://huggingface.co/haowjy/inkling-2-mini-writing-assistant-lora) · thinkingmachines/Inkling-2-Mini
-- [harishkotra/traceproof-qwen3-4b-lora](https://huggingface.co/harishkotra/traceproof-qwen3-4b-lora) · Qwen/Qwen3-4B-Instruct-2507
-- [Hearmeman/krea2-loras](https://huggingface.co/Hearmeman/krea2-loras) · krea/Krea-2-Raw · other
-- [Hector393/miu-alma-1p5b-epistemico](https://huggingface.co/Hector393/miu-alma-1p5b-epistemico) · Qwen/Qwen2.5-1.5B-Instruct
-- [helloelwin/ot-distill-bft1-qwen38-27b-base-v2cs-3ep-lora](https://huggingface.co/helloelwin/ot-distill-bft1-qwen38-27b-base-v2cs-3ep-lora) · Qwen/Qwen3.8-27B
-- [helloelwin/ot-distill-bft1-qwen38-27b-base-v4mix-3ep-lora](https://huggingface.co/helloelwin/ot-distill-bft1-qwen38-27b-base-v4mix-3ep-lora) · Qwen/Qwen3.8-27B
-- [helloelwin/ot-distill-bft1-qwen38-27b-top10-v2cs-3ep-lora](https://huggingface.co/helloelwin/ot-distill-bft1-qwen38-27b-top10-v2cs-3ep-lora) · Qwen/Qwen3.8-27B
-- [helloelwin/ot-distill-bft1-qwen38-27b-top10-v4mix-3ep-lora](https://huggingface.co/helloelwin/ot-distill-bft1-qwen38-27b-top10-v4mix-3ep-lora) · Qwen/Qwen3.8-27B
-- [helloelwin/ot-distill-bft1-qwen38-27b-unmasked-v2cs-3ep-lora](https://huggingface.co/helloelwin/ot-distill-bft1-qwen38-27b-unmasked-v2cs-3ep-lora) · Qwen/Qwen3.8-27B
-- [helloelwin/ot-distill-bft1-qwen38-27b-unmasked-v4mix-3ep-lora](https://huggingface.co/helloelwin/ot-distill-bft1-qwen38-27b-unmasked-v4mix-3ep-lora) · Qwen/Qwen3.8-27B
-- [hetanshwaghela/initials-nemotron-e2b-firstletters-lora](https://huggingface.co/hetanshwaghela/initials-nemotron-e2b-firstletters-lora) · nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16
-- [HimAJ/Qwen4-35B-A3B-abliterated-UD-GGUF-backup](https://huggingface.co/HimAJ/Qwen4-35B-A3B-abliterated-UD-GGUF-backup)
-- [HIMANSHUKUMARJHA/halo-gpt-oss-20b-ticket-routing-lora-v2](https://huggingface.co/HIMANSHUKUMARJHA/halo-gpt-oss-20b-ticket-routing-lora-v2) · openai/gpt-oss-20b
-- [hordebew/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/hordebew/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [hridya423/gary-3b-youtube-comments](https://huggingface.co/hridya423/gary-3b-youtube-comments) · Qwen/Qwen2.5-3B · other
-- [IAmGodIAm/ft-gpt-oss-failure-mode-lora](https://huggingface.co/IAmGodIAm/ft-gpt-oss-failure-mode-lora)
-- [ianuseless/timea-1](https://huggingface.co/ianuseless/timea-1) · krea/Krea-2-Raw · apache-2.0
-- [ibrahim14072003/Qwen2.5-1.5B-Instruct-s1K-LoRA](https://huggingface.co/ibrahim14072003/Qwen2.5-1.5B-Instruct-s1K-LoRA)
-- [ikxn5/looped-bonsai-sidecar](https://huggingface.co/ikxn5/looped-bonsai-sidecar) · Qwen/Qwen3.8-27B
-- [InaIshu/whisper-turbo-english-lora](https://huggingface.co/InaIshu/whisper-turbo-english-lora)
-- [InaIshu/whisper-turbo-hindi-lora](https://huggingface.co/InaIshu/whisper-turbo-hindi-lora)
-- [Iona401/MindChange-Ministral-3-8B](https://huggingface.co/Iona401/MindChange-Ministral-3-8B) · mistralai/Ministral-3-8B-Instruct-2512-BF16
-- [IsaacI/LexJade2-14B-Pro-Expert-MFX-Experiment-LoRA](https://huggingface.co/IsaacI/LexJade2-14B-Pro-Expert-MFX-Experiment-LoRA) · Qwen/Qwen3-14B
-- [j4yop/payhaq-audit-4b](https://huggingface.co/j4yop/payhaq-audit-4b) · Qwen/Qwen3.5-4B · apache-2.0
-- [j8gentleman/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/j8gentleman/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [Jaime363/miu-alma-lora](https://huggingface.co/Jaime363/miu-alma-lora) · Qwen/Qwen2.5-3B-Instruct
-- [Jaime393/miu-alma-lora](https://huggingface.co/Jaime393/miu-alma-lora) · Qwen/Qwen2.5-3B-Instruct
-- [jayEngineered/halo-ft-gemma-transparency-lora](https://huggingface.co/jayEngineered/halo-ft-gemma-transparency-lora) · google/gemma-4-26B-A4B-it · gemma
-- [jayEngineered/halo-ft-hf-transparency-lora](https://huggingface.co/jayEngineered/halo-ft-hf-transparency-lora)
-- [jayEngineered/halo-ft-inkling-transparency-lora](https://huggingface.co/jayEngineered/halo-ft-inkling-transparency-lora)
-- [jayEngineered/halo-ft-meta-transparency-lora](https://huggingface.co/jayEngineered/halo-ft-meta-transparency-lora)
-- [jayEngineered/halo-ft-mistral-transparency-lora](https://huggingface.co/jayEngineered/halo-ft-mistral-transparency-lora) · mistralai/Ministral-3-14B-Instruct-2512-BF16 · apache-2.0
-- [jaysagar/gemma-3-4b-it-medmarks-grpo-lora](https://huggingface.co/jaysagar/gemma-3-4b-it-medmarks-grpo-lora) · google/gemma-3-4b-it
-- [jemslzr/neurips26-rl-env-kalibench-sft-qwen3-adapter](https://huggingface.co/jemslzr/neurips26-rl-env-kalibench-sft-qwen3-adapter) · Qwen/Qwen3-1.7B
-- [jerrydjin/inkling-2-mini-halo-grpo-ckpt50](https://huggingface.co/jerrydjin/inkling-2-mini-halo-grpo-ckpt50) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [jschoormans/qwen-image-2.1-direct-flow-dpo-lora](https://huggingface.co/jschoormans/qwen-image-2.1-direct-flow-dpo-lora) · Qwen/Qwen-Image-2.1
-- [Juan393/miu-alma-lora](https://huggingface.co/Juan393/miu-alma-lora) · Qwen/Qwen2.5-3B-Instruct
-- [Juanpab07/xlm_roberta-16-ner-conll2002-2026_JP07](https://huggingface.co/Juanpab07/xlm_roberta-16-ner-conll2002-2026_JP07) · FacebookAI/xlm-roberta-large-finetuned-conll02-spanish
-- [Juanpab07/xlm_roberta-32-ner-conll2002-2026_JP07](https://huggingface.co/Juanpab07/xlm_roberta-32-ner-conll2002-2026_JP07) · FacebookAI/xlm-roberta-large-finetuned-conll02-spanish
-- [kajianAI/StarVeil-Scroll-V4](https://huggingface.co/kajianAI/StarVeil-Scroll-V4) · Qwen/Qwen-Image
-- [Kalarislabs/valmiki-9b-lora](https://huggingface.co/Kalarislabs/valmiki-9b-lora)
-- [KamoDrzewiecki/Qwen4-35B-A3B-Polish-LoRA](https://huggingface.co/KamoDrzewiecki/Qwen4-35B-A3B-Polish-LoRA)
-- [kareemadel/tracex-axon-qwen2.5-coder-7b-qlora](https://huggingface.co/kareemadel/tracex-axon-qwen2.5-coder-7b-qlora) · Qwen/Qwen2.5-Coder-7B-Instruct · apache-2.0
-- [kartikgoyal/oncall-qwen3-4b-lora](https://huggingface.co/kartikgoyal/oncall-qwen3-4b-lora) · Qwen/Qwen3-4B-Instruct-2507
-- [kefallrain/moss-image-base-turbo-experimental](https://huggingface.co/kefallrain/moss-image-base-turbo-experimental) · OpenMOSS-Team/MOSS-Image-Base
-- [Kentrich/Seedreamstyle-H3-6K](https://huggingface.co/Kentrich/Seedreamstyle-H3-6K) · MiniMaxAI/MiniMax-H3-Image · other
-- [kerfmanner/mamaylm-4b-ukrainian-math-qlora](https://huggingface.co/kerfmanner/mamaylm-4b-ukrainian-math-qlora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [Kinimoro/Car_Con](https://huggingface.co/Kinimoro/Car_Con) · krea/Krea-2-Raw · cc-by-nc-4.0
-- [KOMAL07/bert-imdb-sentiment-lora-from-scratch](https://huggingface.co/KOMAL07/bert-imdb-sentiment-lora-from-scratch) · google-bert/bert-base-uncased
-- [koodikiht/lovdata-cascade](https://huggingface.co/koodikiht/lovdata-cascade) · Qwen/Qwen3-4B-Instruct-2507
-- [kosden6996/qwen3-4b-support-intent-lora](https://huggingface.co/kosden6996/qwen3-4b-support-intent-lora)
-- [KSTRLAI/Figment-1](https://huggingface.co/KSTRLAI/Figment-1) · apache-2.0
-- [kunalkushwaha/gpt-oss-20b-appsec-lora](https://huggingface.co/kunalkushwaha/gpt-oss-20b-appsec-lora) · openai/gpt-oss-20b
-- [kunalkushwaha/gpt-oss-20b-appsec-lora-r64](https://huggingface.co/kunalkushwaha/gpt-oss-20b-appsec-lora-r64) · openai/gpt-oss-20b
-- [kunalkushwaha/qwen3.5-4b-appsec-lora-v4](https://huggingface.co/kunalkushwaha/qwen3.5-4b-appsec-lora-v4) · Qwen/Qwen3.5-4B
-- [kunalkushwaha/qwen3.5-4b-appsec-lora-v4-stop](https://huggingface.co/kunalkushwaha/qwen3.5-4b-appsec-lora-v4-stop) · Qwen/Qwen3.5-4B
-- [kunalkushwaha/qwen3.5-4b-appsec-lora-v4-stop3](https://huggingface.co/kunalkushwaha/qwen3.5-4b-appsec-lora-v4-stop3) · Qwen/Qwen3.5-4B
-- [kux42/clara](https://huggingface.co/kux42/clara) · cc-by-sa-4.0
-- [lamshiu/reiko-v15-moss-ft3000-lora](https://huggingface.co/lamshiu/reiko-v15-moss-ft3000-lora)
-- [li-long/Policy-R1-Qwen3.5-9B-LoRA](https://huggingface.co/li-long/Policy-R1-Qwen3.5-9B-LoRA) · Qwen/Qwen3.5-9B
-- [lollygag/whittle-nda-qwen2.5-1.5b-lora](https://huggingface.co/lollygag/whittle-nda-qwen2.5-1.5b-lora)
-- [lollygag/whittle-nda-qwen2.5-1.5b-lora-hardneg](https://huggingface.co/lollygag/whittle-nda-qwen2.5-1.5b-lora-hardneg) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
-- [lollygag/whittle-receipts-qwen2.5-3b-lora](https://huggingface.co/lollygag/whittle-receipts-qwen2.5-3b-lora) · Qwen/Qwen2.5-3B-Instruct · other
-- [Lucasllfs/inkling-2-mini-intelligent-ui](https://huggingface.co/Lucasllfs/inkling-2-mini-intelligent-ui) · thinkingmachines/Inkling-2-Mini
-- [ly0108/lora](https://huggingface.co/ly0108/lora)
-- [lynx-cognition/lynx-cognition-bench-v1-qwen3.5-9b-lora](https://huggingface.co/lynx-cognition/lynx-cognition-bench-v1-qwen3.5-9b-lora)
-- [M31-Labs/Inkling-2-Mini-Coder-Eos-Needle](https://huggingface.co/M31-Labs/Inkling-2-Mini-Coder-Eos-Needle) · thinkingmachines/Inkling-2-Mini-Base · apache-2.0
-- [MagmaStudios/VERO-Voice](https://huggingface.co/MagmaStudios/VERO-Voice) · ResembleAI/chatterbox
-- [maheshbob/calibre-qwen3-4b-forecast-lora](https://huggingface.co/maheshbob/calibre-qwen3-4b-forecast-lora) · Qwen/Qwen3-4B-Instruct-2507
-- [masahiroid/llm-jp-4.1-8b-thinking-3bit-fused-mlx](https://huggingface.co/masahiroid/llm-jp-4.1-8b-thinking-3bit-fused-mlx) · llm-jp/llm-jp-4.1-8b-thinking
-- [Maskedkami/Moss-image-nsfw-uncensored-lora](https://huggingface.co/Maskedkami/Moss-image-nsfw-uncensored-lora) · OpenMOSS-Team/MOSS-Image-SFT
-- [mawbbot/mawbt-qwen05b-activepassive](https://huggingface.co/mawbbot/mawbt-qwen05b-activepassive) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-textdifficulty](https://huggingface.co/mawbbot/mawbt-qwen05b-textdifficulty) · Qwen/Qwen2.5-0.5B
-- [meetpatel008/TinyLily-9B](https://huggingface.co/meetpatel008/TinyLily-9B)
-- [merna264/talk-like-elon-gguf](https://huggingface.co/merna264/talk-like-elon-gguf) · unsloth/Llama-3.2-3B-Instruct · llama3.2
-- [MISLab-MiiSLab/gr00t_grasp-fan_Le-010-10_10k_LoRA](https://huggingface.co/MISLab-MiiSLab/gr00t_grasp-fan_Le-010-10_10k_LoRA)
-- [MISLab-MiiSLab/gr00t_grasp-fan_Le-010-5_10k_LoRA](https://huggingface.co/MISLab-MiiSLab/gr00t_grasp-fan_Le-010-5_10k_LoRA)
-- [MISLab-MiiSLab/gr00t_grasp-fan_Le-011_10k_LoRA](https://huggingface.co/MISLab-MiiSLab/gr00t_grasp-fan_Le-011_10k_LoRA)
-- [MISLab-MiiSLab/pi05_grasp-fan_Le-012-10_15k_v1_Lora](https://huggingface.co/MISLab-MiiSLab/pi05_grasp-fan_Le-012-10_15k_v1_Lora)
-- [Moear/Ideogram-4.6-Daki-Restoration-LoRA](https://huggingface.co/Moear/Ideogram-4.6-Daki-Restoration-LoRA) · other
-- [mogheess/Cutelet-2-Mini](https://huggingface.co/mogheess/Cutelet-2-Mini) · thinkingmachines/Inkling-2-Mini
-- [mohananup/qwen3-4b-okf-toolcall-grpo](https://huggingface.co/mohananup/qwen3-4b-okf-toolcall-grpo) · Qwen/Qwen3-4B
-- [mohinska/mmcqa-lora_rag_r16_n4000](https://huggingface.co/mohinska/mmcqa-lora_rag_r16_n4000) · Qwen/Qwen3-VL-4B-Instruct
-- [mohinska/mmcqa-lora_rag_rs_r16_n4000](https://huggingface.co/mohinska/mmcqa-lora_rag_rs_r16_n4000) · Qwen/Qwen3-VL-4B-Instruct
-- [morganlinton/metric-twins-glimmer-30b-503](https://huggingface.co/morganlinton/metric-twins-glimmer-30b-503) · meta-models/Muse-Glimmer-30B · apache-2.0
-- [mradermacher/arduino-maker-qwen3-4b-GGUF](https://huggingface.co/mradermacher/arduino-maker-qwen3-4b-GGUF) · NolanCC/arduino-maker-qwen3-4b
-- [mradermacher/EDITH-Indic-2B-GGUF](https://huggingface.co/mradermacher/EDITH-Indic-2B-GGUF)
-- [mradermacher/Musasabi-27B-GGUF](https://huggingface.co/mradermacher/Musasabi-27B-GGUF) · yuu1ch13/Musasabi-27B · apache-2.0
-- [mradermacher/ngo-nepali-llm-12b-i1-GGUF](https://huggingface.co/mradermacher/ngo-nepali-llm-12b-i1-GGUF)
-- [mradermacher/Qwen4-35B-A3B-Uncensored-RP-DPO-GGUF](https://huggingface.co/mradermacher/Qwen4-35B-A3B-Uncensored-RP-DPO-GGUF) · Shifusen/Qwen4-35B-A3B-Uncensored-RP-DPO
-- [mradermacher/Veciz-26B-A4B-GGUF](https://huggingface.co/mradermacher/Veciz-26B-A4B-GGUF) · afsozer/Veciz-26B-A4B · apache-2.0
-- [MrNol/mamaylm-4b-ukr-math-pot-lora](https://huggingface.co/MrNol/mamaylm-4b-ukr-math-pot-lora)
-- [MrZero0/whisper-small-fub](https://huggingface.co/MrZero0/whisper-small-fub) · openai/whisper-small · apache-2.0
-- [MSGEncrypted/nemotron-3.5-lightning-finance-sft-lora-smoke](https://huggingface.co/MSGEncrypted/nemotron-3.5-lightning-finance-sft-lora-smoke) · nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
-- [MunibUrRehman/order-edit-ministral3-8b](https://huggingface.co/MunibUrRehman/order-edit-ministral3-8b) · mistralai/Ministral-3-8B-Instruct-2512-BF16
-- [naazimsnh02/qwen3-4b-blender-bpy-lora](https://huggingface.co/naazimsnh02/qwen3-4b-blender-bpy-lora)
-- [nakranivaibhav/Inkling-2-Mini-opencode-rl](https://huggingface.co/nakranivaibhav/Inkling-2-Mini-opencode-rl) · thinkingmachines/Inkling-2-Mini
-- [Nanico/kelly-bundy](https://huggingface.co/Nanico/kelly-bundy) · krea/Krea-2-Raw · apache-2.0
-- [Nekodeus/neko-korean10-flux2-4b-v1](https://huggingface.co/Nekodeus/neko-korean10-flux2-4b-v1) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
-- [Nekodeus/neko-korean10-zimage-turbo-v1](https://huggingface.co/Nekodeus/neko-korean10-zimage-turbo-v1) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
-- [Nekodeus/neko-korean7-flux2-4b-v1](https://huggingface.co/Nekodeus/neko-korean7-flux2-4b-v1) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
-- [Nekodeus/neko-korean8-flux2-4b-v1](https://huggingface.co/Nekodeus/neko-korean8-flux2-4b-v1) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
-- [Nekodeus/neko-korean9-flux2-4b-v1](https://huggingface.co/Nekodeus/neko-korean9-flux2-4b-v1) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
-- [Nekodeus/neko-tamil1-sd15-v1](https://huggingface.co/Nekodeus/neko-tamil1-sd15-v1) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [Nekodeus/neko-tamil2-sd15-v1](https://huggingface.co/Nekodeus/neko-tamil2-sd15-v1) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [Nekodeus/neko-tamil3-sd15-v1](https://huggingface.co/Nekodeus/neko-tamil3-sd15-v1) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [Neurips-2026-MLIntern-Repro/qwen2.5-coder-7b-grpo-tlcqm-2602.02358](https://huggingface.co/Neurips-2026-MLIntern-Repro/qwen2.5-coder-7b-grpo-tlcqm-2602.02358)
-- [Neurips-2026-MLIntern-Repro/qwen25-1.5b-lora-2605-12978-memory-guard](https://huggingface.co/Neurips-2026-MLIntern-Repro/qwen25-1.5b-lora-2605-12978-memory-guard) · Qwen/Qwen2.5-1.5B-Instruct
-- [NeuronSpeed/precise-e4b](https://huggingface.co/NeuronSpeed/precise-e4b) · google/gemma-4-E4B-it · apache-2.0
-- [nexuslink/Swift-Qwen4-35B-A3B-IQ4_XS-Heretic-LoRA-3090](https://huggingface.co/nexuslink/Swift-Qwen4-35B-A3B-IQ4_XS-Heretic-LoRA-3090)
-- [nico248000000000/autocode-cyber](https://huggingface.co/nico248000000000/autocode-cyber) · openbmb/MiniCPM5-2B
-- [npow/qwen25-coder-7b-dashattn-grpo](https://huggingface.co/npow/qwen25-coder-7b-dashattn-grpo) · Qwen/Qwen2.5-Coder-7B-Instruct
-- [npow/qwen3-4b-cot-ood-lora](https://huggingface.co/npow/qwen3-4b-cot-ood-lora) · Qwen/Qwen3-4B
-- [NTRanch/ltx-2.3-22b-distilled-lora-1.1-fro90-ceil72-condsafe](https://huggingface.co/NTRanch/ltx-2.3-22b-distilled-lora-1.1-fro90-ceil72-condsafe) · Lightricks/LTX-2.3 · other
-- [NTRanch/strobe-gen-lora-collection](https://huggingface.co/NTRanch/strobe-gen-lora-collection)
-- [observer-labs/watchdog-1.7b-preview](https://huggingface.co/observer-labs/watchdog-1.7b-preview) · LiquidAI/LFM3-1.7B
-- [okqsna/gemma3-4b-targeted-sft](https://huggingface.co/okqsna/gemma3-4b-targeted-sft)
-- [olenkatu/gemma3-4b-ukr-math-tool-lora](https://huggingface.co/olenkatu/gemma3-4b-ukr-math-tool-lora) · google/gemma-3-4b-it
-- [openmodelkit/LFM3-1.7B-Omarchy-LoRA-Q4_K_M-llamacpp-OMK](https://huggingface.co/openmodelkit/LFM3-1.7B-Omarchy-LoRA-Q4_K_M-llamacpp-OMK) · LiquidAI/LFM3-1.7B-GGUF · other
-- [Optimus3w5/mldatalm](https://huggingface.co/Optimus3w5/mldatalm)
-- [OwenKarmel/mrrobo-droid-qwen3.5-4b-grpo](https://huggingface.co/OwenKarmel/mrrobo-droid-qwen3.5-4b-grpo) · Qwen/Qwen3.5-4B · apache-2.0
-- [pculafic/LFM3-1.7B-pi-coder](https://huggingface.co/pculafic/LFM3-1.7B-pi-coder)
-- [Perehuda/qwen3-1.7b-djinni-lora](https://huggingface.co/Perehuda/qwen3-1.7b-djinni-lora)
-- [prabindersinghh/EDITH-Indic-2B](https://huggingface.co/prabindersinghh/EDITH-Indic-2B)
-- [prakly/aluminyum-pvc-dograma-kroki-okuma](https://huggingface.co/prakly/aluminyum-pvc-dograma-kroki-okuma) · Qwen/Qwen3-VL-2B-Instruct
-- [pranavkarra/band-scribe-gemma-4-e4b-lora](https://huggingface.co/pranavkarra/band-scribe-gemma-4-e4b-lora) · google/gemma-4-E4B-it
-- [pranavkarra/scorelens-olimpic-30b-lora](https://huggingface.co/pranavkarra/scorelens-olimpic-30b-lora)
-- [pranavkarra/sightread-glimmer-30b-lora](https://huggingface.co/pranavkarra/sightread-glimmer-30b-lora) · meta-models/Muse-Glimmer-30B
-- [prazwalchhabra/tripwire-mcp-0.5b](https://huggingface.co/prazwalchhabra/tripwire-mcp-0.5b)
-- [prinstonsam/talkmap-intent-classifier-k3](https://huggingface.co/prinstonsam/talkmap-intent-classifier-k3) · Qwen/Qwen3.5-4B · apache-2.0
-- [pszemo69/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/pszemo69/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [Pundarikaksh/loopgraft-inkling-2-mini-adapters](https://huggingface.co/Pundarikaksh/loopgraft-inkling-2-mini-adapters)
-- [purnendu-rai/Trishul-4B](https://huggingface.co/purnendu-rai/Trishul-4B) · Qwen/Qwen3.5-4B
-- [quanatarabharath17/adaption_web_security_threat_detectio](https://huggingface.co/quanatarabharath17/adaption_web_security_threat_detectio) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
-- [R-h/qwen3-tts-russian-reading-lora](https://huggingface.co/R-h/qwen3-tts-russian-reading-lora) · Qwen/Qwen3-TTS-12Hz-1.7B-Base
-- [Radoslavradorado/design-model-3b-lora](https://huggingface.co/Radoslavradorado/design-model-3b-lora) · Qwen/Qwen2.5-Coder-3B-Instruct
-- [ramorca/qwen3-vl-4b-bressay-lora_llm](https://huggingface.co/ramorca/qwen3-vl-4b-bressay-lora_llm)
-- [Rand000mGuy/pooch](https://huggingface.co/Rand000mGuy/pooch) · krea/Krea-2-Raw
-- [rijal028/medgemma-4b-meddroid-v10-lora-v2](https://huggingface.co/rijal028/medgemma-4b-meddroid-v10-lora-v2) · google/medgemma-4b-it
-- [RJTPP/scot0500s-qwen3-4b-dedup](https://huggingface.co/RJTPP/scot0500s-qwen3-4b-dedup) · unsloth/Qwen3-4B-unsloth-bnb-4bit
-- [ronke21/rlcl-bprime-patch-adapters](https://huggingface.co/ronke21/rlcl-bprime-patch-adapters) · ronke21/rlcl-Qwen2.5-3B-Instruct-asdiv-s123
-- [RoosterCogburn77/nodehome-inkling2-mini-policy-adjudicate-r4](https://huggingface.co/RoosterCogburn77/nodehome-inkling2-mini-policy-adjudicate-r4)
-- [rpraharaj/secureswe-gemma4-26b-a4b-lora](https://huggingface.co/rpraharaj/secureswe-gemma4-26b-a4b-lora) · google/gemma-4-26B-A4B-it
-- [rudn229-cmyk/llama-3.1-8b-mcp-safety-qlora](https://huggingface.co/rudn229-cmyk/llama-3.1-8b-mcp-safety-qlora)
-- [RunningHubAI/rh-2131973505641177090-lora](https://huggingface.co/RunningHubAI/rh-2131973505641177090-lora)
-- [RunningHubAI/rh-jenny-curly-2500-lora](https://huggingface.co/RunningHubAI/rh-jenny-curly-2500-lora)
-- [RunningHubAI/rh-krea2-002-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-002-2500-lora)
-- [RunningHubAI/rh-krea2-018-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-018-2500-lora)
-- [RunningHubAI/rh-krea2-019-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-019-2500-lora)
-- [RunningHubAI/rh-krea2-021-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-021-2500-lora)
-- [RunningHubAI/rh-krea2-024-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-024-2500-lora)
-- [RunningHubAI/rh-krea2-049-2-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-049-2-2500-lora)
-- [RunningHubAI/rh-krea2-051-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-051-2500-lora)
-- [RunningHubAI/rh-krea2-068-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-068-2500-lora)
-- [RunningHubAI/rh-krea2-072-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-072-2500-lora)
-- [RunningHubAI/rh-krea2-087-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-087-2500-lora)
-- [RunningHubAI/rh-krea2-guweiz-style-lora](https://huggingface.co/RunningHubAI/rh-krea2-guweiz-style-lora)
-- [RunningHubAI/rh-krea2-lora-2131647128404500482](https://huggingface.co/RunningHubAI/rh-krea2-lora-2131647128404500482)
-- [RunningHubAI/rh-mps5750-lora](https://huggingface.co/RunningHubAI/rh-mps5750-lora)
-- [RunningHubAI/rh-realism-engine-ideogram-4-6-v1.safetensors-lora](https://huggingface.co/RunningHubAI/rh-realism-engine-ideogram-4-6-v1.safetensors-lora)
-- [RunningHubAI/rh-wan21-causvid-bidirect2-t2v-1-3b-lora-rank32-lora](https://huggingface.co/RunningHubAI/rh-wan21-causvid-bidirect2-t2v-1-3b-lora-rank32-lora)
-- [ruzhylopv/gemma-3-4b-ukr-math-lora](https://huggingface.co/ruzhylopv/gemma-3-4b-ukr-math-lora) · google/gemma-3-4b-it · gemma
-- [s3myan1n/3dbody-moss-lora](https://huggingface.co/s3myan1n/3dbody-moss-lora) · mit
-- [saaaxxx/ward-watch-q4b-reasoned-soup](https://huggingface.co/saaaxxx/ward-watch-q4b-reasoned-soup) · Qwen/Qwen3-4B-Instruct-2507
-- [saksornr/robot-artist-glimmer-composition](https://huggingface.co/saksornr/robot-artist-glimmer-composition) · meta-models/Muse-Glimmer-30B
-- [samet1192/Bilge-9B-Instruct-Agent-v2-LoRA](https://huggingface.co/samet1192/Bilge-9B-Instruct-Agent-v2-LoRA)
-- [samet1192/Bilge-9B-Sohbet-v1-LoRA](https://huggingface.co/samet1192/Bilge-9B-Sohbet-v1-LoRA)
-- [sanjana231100/hr-llm-mistral-dpo](https://huggingface.co/sanjana231100/hr-llm-mistral-dpo) · mistralai/Mistral-7B-v0.1 · apache-2.0
-- [sanjana231100/hr-llm-mistral-sft](https://huggingface.co/sanjana231100/hr-llm-mistral-sft) · mistralai/Mistral-7B-v0.1 · apache-2.0
-- [saxonx/os1-7b](https://huggingface.co/saxonx/os1-7b)
-- [Scorpion1355/gemma-3-4b-ukrainian-math-b](https://huggingface.co/Scorpion1355/gemma-3-4b-ukrainian-math-b) · google/gemma-3-4b-it · gemma
-- [Scorpion1355/gemma-3-4b-ukrainian-math-distill](https://huggingface.co/Scorpion1355/gemma-3-4b-ukrainian-math-distill) · google/gemma-3-4b-it · gemma
-- [SECT19N/whisper-small-kurdish-lora](https://huggingface.co/SECT19N/whisper-small-kurdish-lora)
-- [segusantos/halo](https://huggingface.co/segusantos/halo) · google/gemma-4-26B-A4B-it
-- [shakku-2007/adaption_ad_dark_pattern_eval_augment](https://huggingface.co/shakku-2007/adaption_ad_dark_pattern_eval_augment) · Qwen/Qwen3.5-2B · other
-- [shaoon/V5_update_BenSub_Qwen3_5-1B_W10_LoRA_part_6](https://huggingface.co/shaoon/V5_update_BenSub_Qwen3_5-1B_W10_LoRA_part_6) · apache-2.0
-- [Sharon2006/adaption_train_seed_jsonl](https://huggingface.co/Sharon2006/adaption_train_seed_jsonl) · Qwen/Qwen3.5-4B · other
-- [SheetalKumari14/adaption_civicsakhi_civic_issues](https://huggingface.co/SheetalKumari14/adaption_civicsakhi_civic_issues) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
-- [shreyash2026/halo-speakout-qwen3-4b-lora](https://huggingface.co/shreyash2026/halo-speakout-qwen3-4b-lora) · Qwen/Qwen3-4B-Instruct-2507
-- [Sidd4U/qwen2.5-1.5b-text2sql-lora](https://huggingface.co/Sidd4U/qwen2.5-1.5b-text2sql-lora)
-- [SimpleJev/JevAny-Robotics-27B-LoRA](https://huggingface.co/SimpleJev/JevAny-Robotics-27B-LoRA) · Qwen/Qwen3.8-27B
-- [siro4/lora-male-anatomy-zimage-v2](https://huggingface.co/siro4/lora-male-anatomy-zimage-v2)
-- [Sneezyan123/mamay-math-ucu](https://huggingface.co/Sneezyan123/mamay-math-ucu) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
-- [Sniksax/konsolai-router-lora](https://huggingface.co/Sniksax/konsolai-router-lora) · mistralai/Ministral-3-3B-Instruct-2512
-- [Solomiia2/mamaylm-4b-school-math-lora](https://huggingface.co/Solomiia2/mamaylm-4b-school-math-lora)
-- [Son-Of-Zeus/Nemotron-8B-Weight-Space-Programming](https://huggingface.co/Son-Of-Zeus/Nemotron-8B-Weight-Space-Programming) · Son-Of-Zeus/Nemotron-8B-WSP-SFT-Merged
-- [Son-Of-Zeus/Nemotron-8B-WSP-SFT](https://huggingface.co/Son-Of-Zeus/Nemotron-8B-WSP-SFT) · nvidia/Nemotron-Orchestrator-8B · other
-- [St4lex/mamaylm-4b-school-math-pot-lora](https://huggingface.co/St4lex/mamaylm-4b-school-math-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
-- [Starezax/mamaylm-4b-ua-school-math-pot-lora](https://huggingface.co/Starezax/mamaylm-4b-ua-school-math-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [StatsGary/qwen2.5-0.5b-tool-calling-lora](https://huggingface.co/StatsGary/qwen2.5-0.5b-tool-calling-lora) · Qwen/Qwen2.5-0.5B-Instruct
-- [StenRuediger/qwen3-8b-german-law-halo-grpo](https://huggingface.co/StenRuediger/qwen3-8b-german-law-halo-grpo)
-- [subham8247/gpt-oss-20b-sales-research-lora](https://huggingface.co/subham8247/gpt-oss-20b-sales-research-lora)
-- [Sudhendra/infer-climb-inkling2s-v4-ceiling](https://huggingface.co/Sudhendra/infer-climb-inkling2s-v4-ceiling) · thinkingmachines/Inkling-2-Small
-- [Suraj527/Qwen3.5-9B-StructExtract-bf16-r2](https://huggingface.co/Suraj527/Qwen3.5-9B-StructExtract-bf16-r2) · Qwen/Qwen3.5-9B · apache-2.0
-- [Suraj527/Qwen3.5-9B-StructExtract-bf16-r3](https://huggingface.co/Suraj527/Qwen3.5-9B-StructExtract-bf16-r3) · Qwen/Qwen3.5-9B · apache-2.0
-- [Suraj527/Qwen3.5-9B-StructExtract-bf16-r4](https://huggingface.co/Suraj527/Qwen3.5-9B-StructExtract-bf16-r4) · Qwen/Qwen3.5-9B · apache-2.0
-- [Suraj527/Qwen3.5-9B-StructExtract-v2](https://huggingface.co/Suraj527/Qwen3.5-9B-StructExtract-v2) · Qwen/Qwen3.5-9B · apache-2.0
-- [Swarit2711/adaption_sheru_v5_reason](https://huggingface.co/Swarit2711/adaption_sheru_v5_reason) · Qwen/Qwen3.5-4B · other
-- [tealmoon/wind-f1-8b-crisp-lora](https://huggingface.co/tealmoon/wind-f1-8b-crisp-lora)
-- [tech006/SDT-Bilge-9B-LoRA](https://huggingface.co/tech006/SDT-Bilge-9B-LoRA) · BILGEM-AI/Bilge-9B-base
-- [tensorninja2/qwen4-35b-a3b-embedding-1](https://huggingface.co/tensorninja2/qwen4-35b-a3b-embedding-1) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [TeoTal/mamaylm-math5-lora](https://huggingface.co/TeoTal/mamaylm-math5-lora)
-- [ThakiCloud/Thaki-Paxis-Executor-27B-SFT-v0.1](https://huggingface.co/ThakiCloud/Thaki-Paxis-Executor-27B-SFT-v0.1) · Qwen/Qwen3.8-27B · apache-2.0
-- [ThakiCloud/Thaki-Paxis-Planner-27B-SFT-v0.1](https://huggingface.co/ThakiCloud/Thaki-Paxis-Planner-27B-SFT-v0.1) · Qwen/Qwen3.8-27B · apache-2.0
-- [ThakiCloud/Thaki-Paxis-Super-27B-AgentRank32-v0.1](https://huggingface.co/ThakiCloud/Thaki-Paxis-Super-27B-AgentRank32-v0.1) · Qwen/Qwen3.8-27B · apache-2.0
-- [ThakiCloud/Thaki-Paxis-Super-27B-GSPO-v0.1](https://huggingface.co/ThakiCloud/Thaki-Paxis-Super-27B-GSPO-v0.1) · Qwen/Qwen3.8-27B · apache-2.0
-- [thealper2/mini-clef-kev](https://huggingface.co/thealper2/mini-clef-kev)
-- [theBFDIfan909/PonyBramley](https://huggingface.co/theBFDIfan909/PonyBramley) · chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized
-- [Thimmareddy/qwen25coder-text2sql-qlora](https://huggingface.co/Thimmareddy/qwen25coder-text2sql-qlora) · Qwen/Qwen2.5-Coder-1.5B-Instruct
-- [thylinao/qwen3.8-27b-code-backdoor-r5a-lora](https://huggingface.co/thylinao/qwen3.8-27b-code-backdoor-r5a-lora)
-- [TmTriches/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/TmTriches/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [ToniAdreal/adaption_verify_gate_code_repair](https://huggingface.co/ToniAdreal/adaption_verify_gate_code_repair) · Qwen/Qwen3.5-4B · other
-- [trimaster83/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/trimaster83/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [TurboFreeze/inkling-2-mini-lookup-grpo](https://huggingface.co/TurboFreeze/inkling-2-mini-lookup-grpo) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [TurboFreeze/inkling-2-mini-lookup-sft](https://huggingface.co/TurboFreeze/inkling-2-mini-lookup-sft) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [uberm3nsch/spider-xiyansql-qlora](https://huggingface.co/uberm3nsch/spider-xiyansql-qlora)
-- [VertexAIco/prism-safety-1-5](https://huggingface.co/VertexAIco/prism-safety-1-5) · Qwen/Qwen3-4B-Instruct-2507
-- [verycoololiver/Nanbeige4.3-3B-Korean-LoRA](https://huggingface.co/verycoololiver/Nanbeige4.3-3B-Korean-LoRA) · Nanbeige/Nanbeige4.3-3B
-- [verycoololiver/Qwen4-35B-A3B-Agent-LoRA-GGUF](https://huggingface.co/verycoololiver/Qwen4-35B-A3B-Agent-LoRA-GGUF)
-- [vi-kibereva/gemma3-4b-kmit-math5-lora](https://huggingface.co/vi-kibereva/gemma3-4b-kmit-math5-lora)
-- [vivtrea/gemma-3-4b-it-uk-math-pot](https://huggingface.co/vivtrea/gemma-3-4b-it-uk-math-pot) · google/gemma-3-4b-it · gemma
-- [vivtrea/qwen3-8b-ua-gec-qlora](https://huggingface.co/vivtrea/qwen3-8b-ua-gec-qlora) · Qwen/Qwen3-8B · apache-2.0
-- [Voltron2112/FateEngine-Decider-Flash-v1.3-Q8-GGUF](https://huggingface.co/Voltron2112/FateEngine-Decider-Flash-v1.3-Q8-GGUF) · perplexity-ai/pplx-decider-flash-v1.3 · apache-2.0
-- [WonseokJayJung/ZERA-Vision-LoRA](https://huggingface.co/WonseokJayJung/ZERA-Vision-LoRA)
-- [woywan/mhxymap-anima-lora](https://huggingface.co/woywan/mhxymap-anima-lora)
-- [ww67464/Qwen-Image-2.1-viggle-turbo](https://huggingface.co/ww67464/Qwen-Image-2.1-viggle-turbo) · Qwen/Qwen-Image-2.1
-- [xedeon/the-reviewer-glimmer-30b-lora](https://huggingface.co/xedeon/the-reviewer-glimmer-30b-lora) · meta-models/Muse-Glimmer-30B
-- [Xiaoshan2588/Lambda-v2](https://huggingface.co/Xiaoshan2588/Lambda-v2) · Qwen/Qwen3-4B-Instruct-2507
-- [xmpy/gemma-4-E2B-it-pi-mono-lora](https://huggingface.co/xmpy/gemma-4-E2B-it-pi-mono-lora) · google/gemma-4-E2B-it
-- [xmpy/gemma-4-E2B-it-pi-mono-lora-lr1e4-r16-len4k](https://huggingface.co/xmpy/gemma-4-E2B-it-pi-mono-lora-lr1e4-r16-len4k)
-- [xmpy/gemma-4-E2B-it-pi-mono-lora-lr1e4-r32-len4k](https://huggingface.co/xmpy/gemma-4-E2B-it-pi-mono-lora-lr1e4-r32-len4k)
-- [xmpy/gemma-4-E2B-it-pi-mono-lora-lr2e4-r16-len4k](https://huggingface.co/xmpy/gemma-4-E2B-it-pi-mono-lora-lr2e4-r16-len4k)
-- [xmpy/gemma-4-E2B-it-pi-mono-lora-lr2e4-r8-len4k](https://huggingface.co/xmpy/gemma-4-E2B-it-pi-mono-lora-lr2e4-r8-len4k)
-- [xmpy/gemma-4-E2B-it-pi-mono-sft-lr1e4-r16](https://huggingface.co/xmpy/gemma-4-E2B-it-pi-mono-sft-lr1e4-r16) · google/gemma-4-E2B-it
-- [xmpy/gemma-4-E2B-it-pi-mono-sft-lr1e4-r32](https://huggingface.co/xmpy/gemma-4-E2B-it-pi-mono-sft-lr1e4-r32) · google/gemma-4-E2B-it
-- [xmpy/gemma-4-E2B-it-pi-mono-sft-lr2e4-r16](https://huggingface.co/xmpy/gemma-4-E2B-it-pi-mono-sft-lr2e4-r16) · google/gemma-4-E2B-it
-- [xmpy/gemma-4-E2B-it-pi-mono-sft-lr5e5-r16](https://huggingface.co/xmpy/gemma-4-E2B-it-pi-mono-sft-lr5e5-r16) · google/gemma-4-E2B-it
-- [yemu2407099285/Lora](https://huggingface.co/yemu2407099285/Lora)
-- [yesdoo/yesdoo-TH](https://huggingface.co/yesdoo/yesdoo-TH) · iapp/OpenThai2.1-ASR-Offline-20261212
-- [yousefkhames/adapter-8b-v4-live](https://huggingface.co/yousefkhames/adapter-8b-v4-live) · Qwen/Qwen3-8B
-- [yueyhwa/foundry-qwen3-4b](https://huggingface.co/yueyhwa/foundry-qwen3-4b) · Qwen/Qwen3-4B-Instruct-2507
-- [yuriifito/gemma-3-4b-ukr-math-lora](https://huggingface.co/yuriifito/gemma-3-4b-ukr-math-lora) · google/gemma-3-4b-it
-- [YuvrajSingh9886/mathy-sft-lora](https://huggingface.co/YuvrajSingh9886/mathy-sft-lora) · HuggingFaceTB/SmolLM2-360M-Instruct · apache-2.0
-- [Zaharko/gemma-3-4b-ukr-math-pot-lora](https://huggingface.co/Zaharko/gemma-3-4b-ukr-math-pot-lora) · google/gemma-3-4b-it
-- [Zaharko/mamaylm-4b-ukr-math-pot-lora](https://huggingface.co/Zaharko/mamaylm-4b-ukr-math-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [zephyrsamir/arxiv-cs-lora](https://huggingface.co/zephyrsamir/arxiv-cs-lora) · Qwen/Qwen2.5-1.5B-Instruct
+- [0xSero/LFM3-1.7B-Omarchy-LoRA](../../_llms/hf/2026-12-13/cc/0xsero--lfm3-1.7b-omarchy-lora/index.md) · LiquidAI/LFM3-1.7B · other
+- [Aaratitd/supporttriage-1.5b-lora](../../_llms/hf/2026-12-13/aa/aaratitd--supporttriage-1.5b-lora/index.md) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
+- [aayush0325/smollm2-135m-banking77-lora](../../_llms/hf/2026-12-13/5a/aayush0325--smollm2-135m-banking77-lora/index.md) · HuggingFaceTB/SmolLM2-135M-Instruct
+- [AbdullahAlhu/b-text2sql-qlora](../../_llms/hf/2026-12-13/96/abdullahalhu--b-text2sql-qlora/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [AbraCadabrA24536/mamaylm-4b-uk-math5-lora](../../_llms/hf/2026-12-13/47/abracadabra24536--mamaylm-4b-uk-math5-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [AbstractPhil/lucia-diffusion-flow-loras](../../_llms/hf/2026-12-13/03/abstractphil--lucia-diffusion-flow-loras/index.md) · AbstractPhil/unified-flow-dit-base-coco512-lucia-2b-c007
+- [AdarshMilan/qwen2.5-0.5b-gandhi-collected-works-lora](../../_llms/hf/2026-12-13/e7/adarshmilan--qwen2.5-0.5b-gandhi-collected-works-lora/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [AdaSakur2/Hiroki-Style-LoRA-Anima](../../_llms/hf/2026-12-13/2b/adasakur2--hiroki-style-lora-anima/index.md) · circlestone-labs/Anima · other
+- [adityak2375/kirana-order-parser-2b](../../_llms/hf/2026-12-13/4c/adityak2375--kirana-order-parser-2b/index.md) · togethercomputer/Qwen3.5-2B
+- [aegVeen/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-13/99/aegveen--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e4](../../_llms/hf/2026-12-13/99/ahmedelgebaly--llama-3.1-8b-instruct-sciq-then-squad-qlora-v2-e4/index.md) · meta-llama/Llama-3.1-8B-Instruct
+- [ALEXJMATHEW/adaption_sonar_dsp_instructions](../../_llms/hf/2026-12-13/ad/alexjmathew--adaption_sonar_dsp_instructions/index.md) · Qwen/Qwen3.5-2B · other
+- [allen0131/qwen3-toolcall-lora](../../_llms/hf/2026-12-13/1b/allen0131--qwen3-toolcall-lora/index.md)
+- [AmirMohseni/MOPD-Inkling-2-Mini-LoRA](../../_llms/hf/2026-12-13/48/amirmohseni--mopd-inkling-2-mini-lora/index.md)
+- [AmirMohseni/MOPD-Qwen3.5-4B-LoRA](../../_llms/hf/2026-12-13/b1/amirmohseni--mopd-qwen3.5-4b-lora/index.md) · Qwen/Qwen3.5-4B
+- [andrewslabmd/MedMinistral-3B](../../_llms/hf/2026-12-13/38/andrewslabmd--medministral-3b/index.md) · mistralai/Ministral-3-3B-Instruct-2512-BF16
+- [andrewting/gemma-4-26b-a4b-workspace-auditor](../../_llms/hf/2026-12-13/3a/andrewting--gemma-4-26b-a4b-workspace-auditor/index.md)
+- [angoorr/Greenry-lora-krea2](../../_llms/hf/2026-12-13/29/angoorr--greenry-lora-krea2/index.md)
+- [Anivashisht/halo-gemma-4-e2b-upfall-v2-lora](../../_llms/hf/2026-12-13/94/anivashisht--halo-gemma-4-e2b-upfall-v2-lora/index.md) · google/gemma-4-E2B · apache-2.0
+- [Anivashisht/halo-muse-glimmer-30b-ts-forecast-lora](../../_llms/hf/2026-12-13/e5/anivashisht--halo-muse-glimmer-30b-ts-forecast-lora/index.md) · meta-models/Muse-Glimmer-30B
+- [ankitpokhrel/nanoSQL-Coder-1.5B-RL](../../_llms/hf/2026-12-13/fd/ankitpokhrel--nanosql-coder-1.5b-rl/index.md)
+- [anonymousdb/MOE-IQA-V8](../../_llms/hf/2026-12-13/e3/anonymousdb--moe-iqa-v8/index.md) · Qwen/Qwen3.5-35B-A3B
+- [anw12/afroxlmr-amharic-news-lora](../../_llms/hf/2026-12-13/8f/anw12--afroxlmr-amharic-news-lora/index.md) · Davlan/afro-xlmr-base
+- [Anya23/udm_mbart_sft_sents_v2_9140](../../_llms/hf/2026-12-13/c6/anya23--udm_mbart_sft_sents_v2_9140/index.md) · facebook/mbart-large-50-many-to-many-mmt
+- [arbhat/halo-crn-r075-gpt-oss-20b](../../_llms/hf/2026-12-13/f3/arbhat--halo-crn-r075-gpt-oss-20b/index.md) · unsloth/gpt-oss-20b-BF16 · apache-2.0
+- [arsenii-stratiuk/hw4-gemma3-4b-math-uk-lora-v6all](../../_llms/hf/2026-12-13/a3/arsenii-stratiuk--hw4-gemma3-4b-math-uk-lora-v6all/index.md) · google/gemma-3-4b-it · gemma
+- [aryapatil6991/TickRTL-Qwen3.5-4B-LoRA](../../_llms/hf/2026-12-13/1f/aryapatil6991--tickrtl-qwen3.5-4b-lora/index.md) · Qwen/Qwen3.5-4B
+- [Asaad0090/Changli-LoRA](../../_llms/hf/2026-12-13/f3/asaad0090--changli-lora/index.md) · other
+- [Asaad0090/Glossy-Style-LoRA](../../_llms/hf/2026-12-13/65/asaad0090--glossy-style-lora/index.md) · other
+- [Asaad0090/Goku-SSJ3-LoRA](../../_llms/hf/2026-12-13/16/asaad0090--goku-ssj3-lora/index.md) · other
+- [Asaad0090/lora-ameathv1](../../_llms/hf/2026-12-13/e1/asaad0090--lora-ameathv1/index.md) · other
+- [Asaad0090/lora-ameathv2](../../_llms/hf/2026-12-13/c9/asaad0090--lora-ameathv2/index.md) · other
+- [Asaad0090/lora-augusta_wuthering_waves_ilxl_goofy](../../_llms/hf/2026-12-13/93/asaad0090--lora-augusta_wuthering_waves_ilxl_goofy/index.md) · other
+- [Asaad0090/lora-buling_illustrious-000060](../../_llms/hf/2026-12-13/1e/asaad0090--lora-buling_illustrious-000060/index.md) · other
+- [Asaad0090/lora-c1_iuno-wuthering-waves-_ilv1.0-xl](../../_llms/hf/2026-12-13/99/asaad0090--lora-c1_iuno-wuthering-waves-_ilv1.0-xl/index.md) · other
+- [Asaad0090/lora-c1_roccia-wuthering-waves-_nbe11_xl](../../_llms/hf/2026-12-13/c4/asaad0090--lora-c1_roccia-wuthering-waves-_nbe11_xl/index.md) · other
+- [Asaad0090/lora-c_ciaccona-wuthering-waves-_ilv1.0_xl](../../_llms/hf/2026-12-13/be/asaad0090--lora-c_ciaccona-wuthering-waves-_ilv1.0_xl/index.md) · other
+- [Asaad0090/lora-c_phrolova_-wuthering_waves-_ilv1.0_xl](../../_llms/hf/2026-12-13/42/asaad0090--lora-c_phrolova_-wuthering_waves-_ilv1.0_xl/index.md) · other
+- [Asaad0090/lora-Cantarella_v1.0_illustrious-000018](../../_llms/hf/2026-12-13/30/asaad0090--lora-cantarella_v1.0_illustrious-000018/index.md) · other
+- [Asaad0090/lora-chisa](../../_llms/hf/2026-12-13/f7/asaad0090--lora-chisa/index.md) · other
+- [Asaad0090/lora-denia-black-v0.9-illustrious-000020](../../_llms/hf/2026-12-13/35/asaad0090--lora-denia-black-v0.9-illustrious-000020/index.md) · other
+- [Asaad0090/lora-galbrena_wuwa_ilxl_goofy](../../_llms/hf/2026-12-13/c1/asaad0090--lora-galbrena_wuwa_ilxl_goofy/index.md) · other
+- [Asaad0090/lora-hiyuki_wuwa](../../_llms/hf/2026-12-13/e8/asaad0090--lora-hiyuki_wuwa/index.md) · other
+- [Asaad0090/lora-Lucilla](../../_llms/hf/2026-12-13/c1/asaad0090--lora-lucilla/index.md) · other
+- [Asaad0090/lora-PhoebeV1](../../_llms/hf/2026-12-13/c2/asaad0090--lora-phoebev1/index.md) · other
+- [Asaad0090/sdxl-lora-test-outputs](../../_llms/hf/2026-12-13/4d/asaad0090--sdxl-lora-test-outputs/index.md) · other
+- [Asaad0090/WuwaAll-LoRA](../../_llms/hf/2026-12-13/e7/asaad0090--wuwaall-lora/index.md) · other
+- [Asilarkness/Qwen4-35B-A3B-Blender-MCP-LoRA](../../_llms/hf/2026-12-13/46/asilarkness--qwen4-35b-a3b-blender-mcp-lora/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [Atonelia/Atonelia-Anima-LoRA](../../_llms/hf/2026-12-13/9b/atonelia--atonelia-anima-lora/index.md) · circlestone-labs/Anima · other
+- [AviadCoh/keep-their-edits-nemotron](../../_llms/hf/2026-12-13/ec/aviadcoh--keep-their-edits-nemotron/index.md) · nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16
+- [AviadCoh/keep-their-edits-v2](../../_llms/hf/2026-12-13/6b/aviadcoh--keep-their-edits-v2/index.md) · nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16
+- [axel-darmouni/ascension-gemma-e2b-180k](../../_llms/hf/2026-12-13/af/axel-darmouni--ascension-gemma-e2b-180k/index.md) · google/gemma-4-E2B-it · apache-2.0
+- [axel-darmouni/ascension-gptoss-kl60k](../../_llms/hf/2026-12-13/a4/axel-darmouni--ascension-gptoss-kl60k/index.md) · openai/gpt-oss-20b · apache-2.0
+- [axel-darmouni/ascension-inkling-kl60k-step1750](../../_llms/hf/2026-12-13/d4/axel-darmouni--ascension-inkling-kl60k-step1750/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [axel-darmouni/ascension-qwen3-0.6b-kl16k](../../_llms/hf/2026-12-13/a2/axel-darmouni--ascension-qwen3-0.6b-kl16k/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [axel-darmouni/ascension-qwen3-1.7b-kl16k](../../_llms/hf/2026-12-13/b4/axel-darmouni--ascension-qwen3-1.7b-kl16k/index.md) · Qwen/Qwen3-1.7B · apache-2.0
+- [axel-darmouni/ascension-qwen3-14b-kl16k](../../_llms/hf/2026-12-13/21/axel-darmouni--ascension-qwen3-14b-kl16k/index.md) · Qwen/Qwen3-14B · apache-2.0
+- [axel-darmouni/ascension-qwen3-4b-kl16k](../../_llms/hf/2026-12-13/7c/axel-darmouni--ascension-qwen3-4b-kl16k/index.md) · Qwen/Qwen3-4B · apache-2.0
+- [axel-darmouni/ascension-qwen3-8b-kl16k](../../_llms/hf/2026-12-13/e2/axel-darmouni--ascension-qwen3-8b-kl16k/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [b1uph0x/steamdb-player-trend-lora](../../_llms/hf/2026-12-13/87/b1uph0x--steamdb-player-trend-lora/index.md) · TinyLlama/TinyLlama-1.1B-Chat-v1.0
+- [Badabuba/mamaylm-gemma3-4b-hw4-qlora-adapter](../../_llms/hf/2026-12-13/d0/badabuba--mamaylm-gemma3-4b-hw4-qlora-adapter/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [Balab2021/Qwen4-35B-A3B-Cricket-Reasoning-Rhea-LoRA](../../_llms/hf/2026-12-13/54/balab2021--qwen4-35b-a3b-cricket-reasoning-rhea-lora/index.md) · Qwen/Qwen4-35B-A3B
+- [based-fox/read-the-room-banter](../../_llms/hf/2026-12-13/4c/based-fox--read-the-room-banter/index.md) · mistralai/Ministral-3-3B-Instruct-2512-BF16
+- [based-fox/read-the-room-halo](../../_llms/hf/2026-12-13/f7/based-fox--read-the-room-halo/index.md) · mistralai/Ministral-3-3B-Instruct-2512-BF16
+- [bassatbassat/pe-core-b16-person-text-retrieval](../../_llms/hf/2026-12-13/ce/bassatbassat--pe-core-b16-person-text-retrieval/index.md) · other
+- [Benyamin-Asadi/qwen3-0.6b-persian-pquad-qlora](../../_llms/hf/2026-12-13/67/benyamin-asadi--qwen3-0.6b-persian-pquad-qlora/index.md) · Qwen/Qwen3-0.6B
+- [BH-Language-AI/harnessbench-1.2b-lora-text](../../_llms/hf/2026-12-13/7b/bh-language-ai--harnessbench-1.2b-lora-text/index.md)
+- [BH-Language-AI/harnessbench-evidence-lora](../../_llms/hf/2026-12-13/f7/bh-language-ai--harnessbench-evidence-lora/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [biali/Ltx2.3-VBVR-lora-I2V](../../_llms/hf/2026-12-13/d4/biali--ltx2.3-vbvr-lora-i2v/index.md) · Lightricks/LTX-2.3 · other
+- [bitmask/gemma-3-4b-it-ua-math5-lora](../../_llms/hf/2026-12-13/86/bitmask--gemma-3-4b-it-ua-math5-lora/index.md) · google/gemma-3-4b-it · gemma
+- [BlueberryPan/talk-like-elon-GGUF](../../_llms/hf/2026-12-13/fe/blueberrypan--talk-like-elon-gguf/index.md) · unsloth/Llama-3.2-3B-Instruct · llama3.2
+- [blz001/qwen3-vl-4b-rakopis-htr-mixed-personas-lora](../../_llms/hf/2026-12-13/9c/blz001--qwen3-vl-4b-rakopis-htr-mixed-personas-lora/index.md)
+- [blz001/qwen3-vl-4b-rakopis-htr-mixed-v2-lora](../../_llms/hf/2026-12-13/53/blz001--qwen3-vl-4b-rakopis-htr-mixed-v2-lora/index.md)
+- [blz001/qwen3-vl-4b-rakopis-htr-real-lora](../../_llms/hf/2026-12-13/37/blz001--qwen3-vl-4b-rakopis-htr-real-lora/index.md)
+- [blz001/qwen3-vl-4b-rakopis-htr-synth-lora](../../_llms/hf/2026-12-13/89/blz001--qwen3-vl-4b-rakopis-htr-synth-lora/index.md)
+- [blz001/qwen3-vl-4b-rakopis-htr-synth-personas-lora](../../_llms/hf/2026-12-13/d5/blz001--qwen3-vl-4b-rakopis-htr-synth-personas-lora/index.md)
+- [Bodiya/gemma-3-4b-it-ukr-math-lora](../../_llms/hf/2026-12-13/c9/bodiya--gemma-3-4b-it-ukr-math-lora/index.md) · google/gemma-3-4b-it · gemma
+- [Bodiya/mamaylm-gemma-3-4b-ukr-math-lora](../../_llms/hf/2026-12-13/7b/bodiya--mamaylm-gemma-3-4b-ukr-math-lora/index.md) · google/gemma-3-4b-it · gemma
+- [bsflash/moss_0fff](../../_llms/hf/2026-12-13/54/bsflash--moss_0fff/index.md) · OpenMOSS-Team/MOSS-Image-Base
+- [christian-bick/EduGraph-Classifier-Qwen3.8-27B](../../_llms/hf/2026-12-13/f9/christian-bick--edugraph-classifier-qwen3.8-27b/index.md)
+- [cmcdonough/halo-gemma-ft-release](../../_llms/hf/2026-12-13/05/cmcdonough--halo-gemma-ft-release/index.md)
+- [ColdBrewUT/krea2-public-loras](../../_llms/hf/2026-12-13/d0/coldbrewut--krea2-public-loras/index.md) · other
+- [conjugate-lab/Inkling-2-Mini-Uncensored-TT-2xP150a](../../_llms/hf/2026-12-13/b3/conjugate-lab--inkling-2-mini-uncensored-tt-2xp150a/index.md)
+- [dadodido/Qwen3.5-4B-MIF-LoRA](../../_llms/hf/2026-12-13/a2/dadodido--qwen3.5-4b-mif-lora/index.md)
+- [dario000000/ft-inkling-grpo-v5-nowc](../../_llms/hf/2026-12-13/72/dario000000--ft-inkling-grpo-v5-nowc/index.md) · thinkingmachines/Inkling-2-Mini
+- [dario000000/ft-inkling-grpo-v5-wc](../../_llms/hf/2026-12-13/41/dario000000--ft-inkling-grpo-v5-wc/index.md) · thinkingmachines/Inkling-2-Mini
+- [dario000000/ft-inkling-sft-v4](../../_llms/hf/2026-12-13/24/dario000000--ft-inkling-sft-v4/index.md) · thinkingmachines/Inkling-2-Mini
+- [dario000000/ft-inkling-vllm-loras-v5](../../_llms/hf/2026-12-13/dd/dario000000--ft-inkling-vllm-loras-v5/index.md) · thinkingmachines/Inkling-2-Mini
+- [DarshanAdiga/gemma4-26b-a4b-harbor-sft-lora](../../_llms/hf/2026-12-13/1d/darshanadiga--gemma4-26b-a4b-harbor-sft-lora/index.md) · google/gemma-4-26B-A4B-it
+- [darynaantoniuk/MamayLM-4B-uk-math5-pot-lora](../../_llms/hf/2026-12-13/d0/darynaantoniuk--mamaylm-4b-uk-math5-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [daveytea/halo-muse-glimmer-tess](../../_llms/hf/2026-12-13/cf/daveytea--halo-muse-glimmer-tess/index.md) · meta-models/Muse-Glimmer-30B · apache-2.0
+- [daveytea/halo-tess-qwen35-4b](../../_llms/hf/2026-12-13/3b/daveytea--halo-tess-qwen35-4b/index.md) · Qwen/Qwen3.5-4B · apache-2.0
+- [davia1337/DizFIO](../../_llms/hf/2026-12-13/8c/davia1337--dizfio/index.md) · mlx-community/Qwen2.5-1.5B-Instruct-4bit
+- [davia1337/Fonlume-2-ASR-2B](../../_llms/hf/2026-12-13/d1/davia1337--fonlume-2-asr-2b/index.md) · CohereLabs/cohere-transcribe-2.0
+- [davia1337/Fonlume-2-Edit-3B](../../_llms/hf/2026-12-13/cc/davia1337--fonlume-2-edit-3b/index.md) · Nanbeige/Nanbeige4.3-3B · apache-2.0
+- [davia1337/Nexo-1](../../_llms/hf/2026-12-13/76/davia1337--nexo-1/index.md) · mlx-community/Qwen2.5-1.5B-Instruct-4bit
+- [denizmeric/qwen25-32b-tangram-allsvg-lora](../../_llms/hf/2026-12-13/04/denizmeric--qwen25-32b-tangram-allsvg-lora/index.md) · Qwen/Qwen2.5-32B
+- [Devcato/qwen2.5-1.5b-instruct-ko-nlp-sft-7a298a84](../../_llms/hf/2026-12-13/8f/devcato--qwen2.5-1.5b-instruct-ko-nlp-sft-7a298a84/index.md) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
+- [Dineshraj-Dhanapathy/threadmind-qwen35-4b-lora](../../_llms/hf/2026-12-13/64/dineshraj-dhanapathy--threadmind-qwen35-4b-lora/index.md) · Qwen/Qwen3.5-4B
+- [diogenesoftoronto/loopwork-inkling-elastic](../../_llms/hf/2026-12-13/50/diogenesoftoronto--loopwork-inkling-elastic/index.md) · thinkingmachines/Inkling-2-Mini
+- [drvp/emdose-qwen2.5-7b-lora](../../_llms/hf/2026-12-13/e9/drvp--emdose-qwen2.5-7b-lora/index.md) · Qwen/Qwen2.5-7B-Instruct
+- [ekns/ceam-v12-inkling-2-mini-lora](../../_llms/hf/2026-12-13/04/ekns--ceam-v12-inkling-2-mini-lora/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [Emiki94/Moss-image-nsfw-uncensored-lora-GGUF](../../_llms/hf/2026-12-13/ff/emiki94--moss-image-nsfw-uncensored-lora-gguf/index.md) · axiomofmind/Moss-Image-SFT-GGUF
+- [EngineerEren/Bilge-9B-Turkish-MMLU-Sinav-LoRA](../../_llms/hf/2026-12-13/6f/engineereren--bilge-9b-turkish-mmlu-sinav-lora/index.md) · BILGEM-AI/Bilge-9B-base
+- [F1k80/nlp-gateway-qwen3-1.7b-pii-lora](../../_llms/hf/2026-12-13/e5/f1k80--nlp-gateway-qwen3-1.7b-pii-lora/index.md)
+- [faisalwp/qwen2.5-1.5b-slang-baku-lora](../../_llms/hf/2026-12-13/8f/faisalwp--qwen2.5-1.5b-slang-baku-lora/index.md)
+- [Farhanitrate0/softlabel-fairness-grpo-lora](../../_llms/hf/2026-12-13/9c/farhanitrate0--softlabel-fairness-grpo-lora/index.md) · Qwen/Qwen2.5-Coder-0.5B-Instruct
+- [fatemeh-chitsaz/dual-adaptation-tsfm](../../_llms/hf/2026-12-13/bf/fatemeh-chitsaz--dual-adaptation-tsfm/index.md) · google/timesfm-1.0-200m
+- [fiale-plus/Qwen4-35B-A3B-oQ3e-turbo-adapters](../../_llms/hf/2026-12-13/17/fiale-plus--qwen4-35b-a3b-oq3e-turbo-adapters/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [flozi00/Qwen4-35B-A3B-Uncensored-LoRA-3d](../../_llms/hf/2026-12-13/70/flozi00--qwen4-35b-a3b-uncensored-lora-3d/index.md)
+- [Forost/web_3d0e0bf756bc_lora_1e22d7e70b434fa995f26d170edbc891](../../_llms/hf/2026-12-13/d8/forost--web_3d0e0bf756bc_lora_1e22d7e70b434fa995f26d170edbc891/index.md)
+- [Forost/web_8d9339df5ba5_lora_204baf4e76b3458391eab45f0dd18859](../../_llms/hf/2026-12-13/e0/forost--web_8d9339df5ba5_lora_204baf4e76b3458391eab45f0dd18859/index.md)
+- [fro0ogggyy/gemma3-4b-ua-math-lora](../../_llms/hf/2026-12-13/5e/fro0ogggyy--gemma3-4b-ua-math-lora/index.md)
+- [fro0ogggyy/gemma3-4b-ua-math-lora-2](../../_llms/hf/2026-12-13/1d/fro0ogggyy--gemma3-4b-ua-math-lora-2/index.md)
+- [fro0ogggyy/mamaylm-4b-ukr-math-lora](../../_llms/hf/2026-12-13/1b/fro0ogggyy--mamaylm-4b-ukr-math-lora/index.md)
+- [fro0ogggyy/mamaylm-4b-ukr-math-lora-2](../../_llms/hf/2026-12-13/b7/fro0ogggyy--mamaylm-4b-ukr-math-lora-2/index.md)
+- [furukawa23/cdp-stance-qwen3.5-27b-in-target](../../_llms/hf/2026-12-13/6e/furukawa23--cdp-stance-qwen3.5-27b-in-target/index.md) · Qwen/Qwen3.5-27B
+- [furukawa23/cdp-stance-qwen3.5-27b-zeroshot](../../_llms/hf/2026-12-13/2e/furukawa23--cdp-stance-qwen3.5-27b-zeroshot/index.md) · Qwen/Qwen3.5-27B
+- [GeneroGral/llama31-8b_task1_canonical_v1_lora](../../_llms/hf/2026-12-13/85/generogral--llama31-8b_task1_canonical_v1_lora/index.md)
+- [Gmin2/engcalc-glimmer-30b-sft-v3](../../_llms/hf/2026-12-13/e6/gmin2--engcalc-glimmer-30b-sft-v3/index.md)
+- [go-geta/satoru-ministral3-8b-v2-lora](../../_llms/hf/2026-12-13/21/go-geta--satoru-ministral3-8b-v2-lora/index.md) · mistralai/Ministral-3-8B-Instruct-2512-BF16
+- [GoodnessOni/lectio-lecture-notes-qwen3.5-2b](../../_llms/hf/2026-12-13/df/goodnessoni--lectio-lecture-notes-qwen3.5-2b/index.md)
+- [h-w-lim/qwen2.5-coder-7b-instruct-bird-sql-exp4_ffn_attn_no_evidence](../../_llms/hf/2026-12-13/05/h-w-lim--qwen2.5-coder-7b-instruct-bird-sql-exp4_ffn_attn_no_evidence/index.md)
+- [h-w-lim/qwen2.5-coder-7b-instruct-bird-sql-exp5_ffn_no_evidence](../../_llms/hf/2026-12-13/ba/h-w-lim--qwen2.5-coder-7b-instruct-bird-sql-exp5_ffn_no_evidence/index.md)
+- [h-w-lim/qwen2.5-coder-7b-instruct-bird-sql-exp6_attn_no_evidence](../../_llms/hf/2026-12-13/93/h-w-lim--qwen2.5-coder-7b-instruct-bird-sql-exp6_attn_no_evidence/index.md)
+- [HACKA007/picmed-qwen25vl-lora](../../_llms/hf/2026-12-13/31/hacka007--picmed-qwen25vl-lora/index.md)
+- [Hamburger007/adaption_indian_scam_detection_sample](../../_llms/hf/2026-12-13/bc/hamburger007--adaption_indian_scam_detection_sample/index.md) · Qwen/Qwen3.5-2B · other
+- [haowjy/inkling-2-mini-writing-assistant-lora](../../_llms/hf/2026-12-13/db/haowjy--inkling-2-mini-writing-assistant-lora/index.md) · thinkingmachines/Inkling-2-Mini
+- [harishkotra/traceproof-qwen3-4b-lora](../../_llms/hf/2026-12-13/48/harishkotra--traceproof-qwen3-4b-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [Hearmeman/krea2-loras](../../_llms/hf/2026-12-13/fd/hearmeman--krea2-loras/index.md) · krea/Krea-2-Raw · other
+- [Hector393/miu-alma-1p5b-epistemico](../../_llms/hf/2026-12-13/f0/hector393--miu-alma-1p5b-epistemico/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [helloelwin/ot-distill-bft1-qwen38-27b-base-v2cs-3ep-lora](../../_llms/hf/2026-12-13/a8/helloelwin--ot-distill-bft1-qwen38-27b-base-v2cs-3ep-lora/index.md) · Qwen/Qwen3.8-27B
+- [helloelwin/ot-distill-bft1-qwen38-27b-base-v4mix-3ep-lora](../../_llms/hf/2026-12-13/5c/helloelwin--ot-distill-bft1-qwen38-27b-base-v4mix-3ep-lora/index.md) · Qwen/Qwen3.8-27B
+- [helloelwin/ot-distill-bft1-qwen38-27b-top10-v2cs-3ep-lora](../../_llms/hf/2026-12-13/dc/helloelwin--ot-distill-bft1-qwen38-27b-top10-v2cs-3ep-lora/index.md) · Qwen/Qwen3.8-27B
+- [helloelwin/ot-distill-bft1-qwen38-27b-top10-v4mix-3ep-lora](../../_llms/hf/2026-12-13/89/helloelwin--ot-distill-bft1-qwen38-27b-top10-v4mix-3ep-lora/index.md) · Qwen/Qwen3.8-27B
+- [helloelwin/ot-distill-bft1-qwen38-27b-unmasked-v2cs-3ep-lora](../../_llms/hf/2026-12-13/61/helloelwin--ot-distill-bft1-qwen38-27b-unmasked-v2cs-3ep-lora/index.md) · Qwen/Qwen3.8-27B
+- [helloelwin/ot-distill-bft1-qwen38-27b-unmasked-v4mix-3ep-lora](../../_llms/hf/2026-12-13/80/helloelwin--ot-distill-bft1-qwen38-27b-unmasked-v4mix-3ep-lora/index.md) · Qwen/Qwen3.8-27B
+- [hetanshwaghela/initials-nemotron-e2b-firstletters-lora](../../_llms/hf/2026-12-13/28/hetanshwaghela--initials-nemotron-e2b-firstletters-lora/index.md) · nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16
+- [HimAJ/Qwen4-35B-A3B-abliterated-UD-GGUF-backup](../../_llms/hf/2026-12-13/2c/himaj--qwen4-35b-a3b-abliterated-ud-gguf-backup/index.md)
+- [HIMANSHUKUMARJHA/halo-gpt-oss-20b-ticket-routing-lora-v2](../../_llms/hf/2026-12-13/9c/himanshukumarjha--halo-gpt-oss-20b-ticket-routing-lora-v2/index.md) · openai/gpt-oss-20b
+- [hordebew/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-13/66/hordebew--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [hridya423/gary-3b-youtube-comments](../../_llms/hf/2026-12-13/10/hridya423--gary-3b-youtube-comments/index.md) · Qwen/Qwen2.5-3B · other
+- [IAmGodIAm/ft-gpt-oss-failure-mode-lora](../../_llms/hf/2026-12-13/8d/iamgodiam--ft-gpt-oss-failure-mode-lora/index.md)
+- [ianuseless/timea-1](../../_llms/hf/2026-12-13/01/ianuseless--timea-1/index.md) · krea/Krea-2-Raw · apache-2.0
+- [ibrahim14072003/Qwen2.5-1.5B-Instruct-s1K-LoRA](../../_llms/hf/2026-12-13/95/ibrahim14072003--qwen2.5-1.5b-instruct-s1k-lora/index.md)
+- [ikxn5/looped-bonsai-sidecar](../../_llms/hf/2026-12-13/67/ikxn5--looped-bonsai-sidecar/index.md) · Qwen/Qwen3.8-27B
+- [InaIshu/whisper-turbo-english-lora](../../_llms/hf/2026-12-13/1d/inaishu--whisper-turbo-english-lora/index.md)
+- [InaIshu/whisper-turbo-hindi-lora](../../_llms/hf/2026-12-13/a3/inaishu--whisper-turbo-hindi-lora/index.md)
+- [Iona401/MindChange-Ministral-3-8B](../../_llms/hf/2026-12-13/b2/iona401--mindchange-ministral-3-8b/index.md) · mistralai/Ministral-3-8B-Instruct-2512-BF16
+- [IsaacI/LexJade2-14B-Pro-Expert-MFX-Experiment-LoRA](../../_llms/hf/2026-12-13/5d/isaaci--lexjade2-14b-pro-expert-mfx-experiment-lora/index.md) · Qwen/Qwen3-14B
+- [j4yop/payhaq-audit-4b](../../_llms/hf/2026-12-13/1d/j4yop--payhaq-audit-4b/index.md) · Qwen/Qwen3.5-4B · apache-2.0
+- [j8gentleman/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-13/ee/j8gentleman--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [Jaime363/miu-alma-lora](../../_llms/hf/2026-12-13/bf/jaime363--miu-alma-lora/index.md) · Qwen/Qwen2.5-3B-Instruct
+- [Jaime393/miu-alma-lora](../../_llms/hf/2026-12-13/47/jaime393--miu-alma-lora/index.md) · Qwen/Qwen2.5-3B-Instruct
+- [jayEngineered/halo-ft-gemma-transparency-lora](../../_llms/hf/2026-12-13/16/jayengineered--halo-ft-gemma-transparency-lora/index.md) · google/gemma-4-26B-A4B-it · gemma
+- [jayEngineered/halo-ft-hf-transparency-lora](../../_llms/hf/2026-12-13/6f/jayengineered--halo-ft-hf-transparency-lora/index.md)
+- [jayEngineered/halo-ft-inkling-transparency-lora](../../_llms/hf/2026-12-13/b4/jayengineered--halo-ft-inkling-transparency-lora/index.md)
+- [jayEngineered/halo-ft-meta-transparency-lora](../../_llms/hf/2026-12-13/37/jayengineered--halo-ft-meta-transparency-lora/index.md)
+- [jayEngineered/halo-ft-mistral-transparency-lora](../../_llms/hf/2026-12-13/e6/jayengineered--halo-ft-mistral-transparency-lora/index.md) · mistralai/Ministral-3-14B-Instruct-2512-BF16 · apache-2.0
+- [jaysagar/gemma-3-4b-it-medmarks-grpo-lora](../../_llms/hf/2026-12-13/b6/jaysagar--gemma-3-4b-it-medmarks-grpo-lora/index.md) · google/gemma-3-4b-it
+- [jemslzr/neurips26-rl-env-kalibench-sft-qwen3-adapter](../../_llms/hf/2026-12-13/69/jemslzr--neurips26-rl-env-kalibench-sft-qwen3-adapter/index.md) · Qwen/Qwen3-1.7B
+- [jerrydjin/inkling-2-mini-halo-grpo-ckpt50](../../_llms/hf/2026-12-13/75/jerrydjin--inkling-2-mini-halo-grpo-ckpt50/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [jschoormans/qwen-image-2.1-direct-flow-dpo-lora](../../_llms/hf/2026-12-13/14/jschoormans--qwen-image-2.1-direct-flow-dpo-lora/index.md) · Qwen/Qwen-Image-2.1
+- [Juan393/miu-alma-lora](../../_llms/hf/2026-12-13/99/juan393--miu-alma-lora/index.md) · Qwen/Qwen2.5-3B-Instruct
+- [Juanpab07/xlm_roberta-16-ner-conll2002-2026_JP07](../../_llms/hf/2026-12-13/16/juanpab07--xlm_roberta-16-ner-conll2002-2026_jp07/index.md) · FacebookAI/xlm-roberta-large-finetuned-conll02-spanish
+- [Juanpab07/xlm_roberta-32-ner-conll2002-2026_JP07](../../_llms/hf/2026-12-13/80/juanpab07--xlm_roberta-32-ner-conll2002-2026_jp07/index.md) · FacebookAI/xlm-roberta-large-finetuned-conll02-spanish
+- [kajianAI/StarVeil-Scroll-V4](../../_llms/hf/2026-12-13/92/kajianai--starveil-scroll-v4/index.md) · Qwen/Qwen-Image
+- [Kalarislabs/valmiki-9b-lora](../../_llms/hf/2026-12-13/72/kalarislabs--valmiki-9b-lora/index.md)
+- [KamoDrzewiecki/Qwen4-35B-A3B-Polish-LoRA](../../_llms/hf/2026-12-13/26/kamodrzewiecki--qwen4-35b-a3b-polish-lora/index.md)
+- [kareemadel/tracex-axon-qwen2.5-coder-7b-qlora](../../_llms/hf/2026-12-13/46/kareemadel--tracex-axon-qwen2.5-coder-7b-qlora/index.md) · Qwen/Qwen2.5-Coder-7B-Instruct · apache-2.0
+- [kartikgoyal/oncall-qwen3-4b-lora](../../_llms/hf/2026-12-13/32/kartikgoyal--oncall-qwen3-4b-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [kefallrain/moss-image-base-turbo-experimental](../../_llms/hf/2026-12-13/93/kefallrain--moss-image-base-turbo-experimental/index.md) · OpenMOSS-Team/MOSS-Image-Base
+- [Kentrich/Seedreamstyle-H3-6K](../../_llms/hf/2026-12-13/4c/kentrich--seedreamstyle-h3-6k/index.md) · MiniMaxAI/MiniMax-H3-Image · other
+- [kerfmanner/mamaylm-4b-ukrainian-math-qlora](../../_llms/hf/2026-12-13/96/kerfmanner--mamaylm-4b-ukrainian-math-qlora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [Kinimoro/Car_Con](../../_llms/hf/2026-12-13/68/kinimoro--car_con/index.md) · krea/Krea-2-Raw · cc-by-nc-4.0
+- [KOMAL07/bert-imdb-sentiment-lora-from-scratch](../../_llms/hf/2026-12-13/2d/komal07--bert-imdb-sentiment-lora-from-scratch/index.md) · google-bert/bert-base-uncased
+- [koodikiht/lovdata-cascade](../../_llms/hf/2026-12-13/82/koodikiht--lovdata-cascade/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [kosden6996/qwen3-4b-support-intent-lora](../../_llms/hf/2026-12-13/b8/kosden6996--qwen3-4b-support-intent-lora/index.md)
+- [KSTRLAI/Figment-1](../../_llms/hf/2026-12-13/0c/kstrlai--figment-1/index.md) · apache-2.0
+- [kunalkushwaha/gpt-oss-20b-appsec-lora](../../_llms/hf/2026-12-13/bb/kunalkushwaha--gpt-oss-20b-appsec-lora/index.md) · openai/gpt-oss-20b
+- [kunalkushwaha/gpt-oss-20b-appsec-lora-r64](../../_llms/hf/2026-12-13/d4/kunalkushwaha--gpt-oss-20b-appsec-lora-r64/index.md) · openai/gpt-oss-20b
+- [kunalkushwaha/qwen3.5-4b-appsec-lora-v4](../../_llms/hf/2026-12-13/c4/kunalkushwaha--qwen3.5-4b-appsec-lora-v4/index.md) · Qwen/Qwen3.5-4B
+- [kunalkushwaha/qwen3.5-4b-appsec-lora-v4-stop](../../_llms/hf/2026-12-13/a1/kunalkushwaha--qwen3.5-4b-appsec-lora-v4-stop/index.md) · Qwen/Qwen3.5-4B
+- [kunalkushwaha/qwen3.5-4b-appsec-lora-v4-stop3](../../_llms/hf/2026-12-13/2d/kunalkushwaha--qwen3.5-4b-appsec-lora-v4-stop3/index.md) · Qwen/Qwen3.5-4B
+- [kux42/clara](../../_llms/hf/2026-12-13/41/kux42--clara/index.md) · cc-by-sa-4.0
+- [lamshiu/reiko-v15-moss-ft3000-lora](../../_llms/hf/2026-12-13/e6/lamshiu--reiko-v15-moss-ft3000-lora/index.md)
+- [li-long/Policy-R1-Qwen3.5-9B-LoRA](../../_llms/hf/2026-12-13/98/li-long--policy-r1-qwen3.5-9b-lora/index.md) · Qwen/Qwen3.5-9B
+- [lollygag/whittle-nda-qwen2.5-1.5b-lora](../../_llms/hf/2026-12-13/81/lollygag--whittle-nda-qwen2.5-1.5b-lora/index.md)
+- [lollygag/whittle-nda-qwen2.5-1.5b-lora-hardneg](../../_llms/hf/2026-12-13/69/lollygag--whittle-nda-qwen2.5-1.5b-lora-hardneg/index.md) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
+- [lollygag/whittle-receipts-qwen2.5-3b-lora](../../_llms/hf/2026-12-13/1a/lollygag--whittle-receipts-qwen2.5-3b-lora/index.md) · Qwen/Qwen2.5-3B-Instruct · other
+- [Lucasllfs/inkling-2-mini-intelligent-ui](../../_llms/hf/2026-12-13/a5/lucasllfs--inkling-2-mini-intelligent-ui/index.md) · thinkingmachines/Inkling-2-Mini
+- [ly0108/lora](../../_llms/hf/2026-12-13/5c/ly0108--lora/index.md)
+- [lynx-cognition/lynx-cognition-bench-v1-qwen3.5-9b-lora](../../_llms/hf/2026-12-13/60/lynx-cognition--lynx-cognition-bench-v1-qwen3.5-9b-lora/index.md)
+- [M31-Labs/Inkling-2-Mini-Coder-Eos-Needle](../../_llms/hf/2026-12-13/9e/m31-labs--inkling-2-mini-coder-eos-needle/index.md) · thinkingmachines/Inkling-2-Mini-Base · apache-2.0
+- [MagmaStudios/VERO-Voice](../../_llms/hf/2026-12-13/04/magmastudios--vero-voice/index.md) · ResembleAI/chatterbox
+- [maheshbob/calibre-qwen3-4b-forecast-lora](../../_llms/hf/2026-12-13/5b/maheshbob--calibre-qwen3-4b-forecast-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [masahiroid/llm-jp-4.1-8b-thinking-3bit-fused-mlx](../../_llms/hf/2026-12-13/d9/masahiroid--llm-jp-4.1-8b-thinking-3bit-fused-mlx/index.md) · llm-jp/llm-jp-4.1-8b-thinking
+- [Maskedkami/Moss-image-nsfw-uncensored-lora](../../_llms/hf/2026-12-13/cd/maskedkami--moss-image-nsfw-uncensored-lora/index.md) · OpenMOSS-Team/MOSS-Image-SFT
+- [mawbbot/mawbt-qwen05b-activepassive](../../_llms/hf/2026-12-13/58/mawbbot--mawbt-qwen05b-activepassive/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-textdifficulty](../../_llms/hf/2026-12-13/8b/mawbbot--mawbt-qwen05b-textdifficulty/index.md) · Qwen/Qwen2.5-0.5B
+- [meetpatel008/TinyLily-9B](../../_llms/hf/2026-12-13/47/meetpatel008--tinylily-9b/index.md)
+- [merna264/talk-like-elon-gguf](../../_llms/hf/2026-12-13/cf/merna264--talk-like-elon-gguf/index.md) · unsloth/Llama-3.2-3B-Instruct · llama3.2
+- [MISLab-MiiSLab/gr00t_grasp-fan_Le-010-10_10k_LoRA](../../_llms/hf/2026-12-13/e6/mislab-miislab--gr00t_grasp-fan_le-010-10_10k_lora/index.md)
+- [MISLab-MiiSLab/gr00t_grasp-fan_Le-010-5_10k_LoRA](../../_llms/hf/2026-12-13/df/mislab-miislab--gr00t_grasp-fan_le-010-5_10k_lora/index.md)
+- [MISLab-MiiSLab/gr00t_grasp-fan_Le-011_10k_LoRA](../../_llms/hf/2026-12-13/11/mislab-miislab--gr00t_grasp-fan_le-011_10k_lora/index.md)
+- [MISLab-MiiSLab/pi05_grasp-fan_Le-012-10_15k_v1_Lora](../../_llms/hf/2026-12-13/a0/mislab-miislab--pi05_grasp-fan_le-012-10_15k_v1_lora/index.md)
+- [Moear/Ideogram-4.6-Daki-Restoration-LoRA](../../_llms/hf/2026-12-13/a9/moear--ideogram-4.6-daki-restoration-lora/index.md) · other
+- [mogheess/Cutelet-2-Mini](../../_llms/hf/2026-12-13/21/mogheess--cutelet-2-mini/index.md) · thinkingmachines/Inkling-2-Mini
+- [mohananup/qwen3-4b-okf-toolcall-grpo](../../_llms/hf/2026-12-13/67/mohananup--qwen3-4b-okf-toolcall-grpo/index.md) · Qwen/Qwen3-4B
+- [mohinska/mmcqa-lora_rag_r16_n4000](../../_llms/hf/2026-12-13/6b/mohinska--mmcqa-lora_rag_r16_n4000/index.md) · Qwen/Qwen3-VL-4B-Instruct
+- [mohinska/mmcqa-lora_rag_rs_r16_n4000](../../_llms/hf/2026-12-13/30/mohinska--mmcqa-lora_rag_rs_r16_n4000/index.md) · Qwen/Qwen3-VL-4B-Instruct
+- [morganlinton/metric-twins-glimmer-30b-503](../../_llms/hf/2026-12-13/d2/morganlinton--metric-twins-glimmer-30b-503/index.md) · meta-models/Muse-Glimmer-30B · apache-2.0
+- [mradermacher/arduino-maker-qwen3-4b-GGUF](../../_llms/hf/2026-12-13/93/mradermacher--arduino-maker-qwen3-4b-gguf/index.md) · NolanCC/arduino-maker-qwen3-4b
+- [mradermacher/EDITH-Indic-2B-GGUF](../../_llms/hf/2026-12-13/fc/mradermacher--edith-indic-2b-gguf/index.md)
+- [mradermacher/Musasabi-27B-GGUF](../../_llms/hf/2026-12-13/84/mradermacher--musasabi-27b-gguf/index.md) · yuu1ch13/Musasabi-27B · apache-2.0
+- [mradermacher/ngo-nepali-llm-12b-i1-GGUF](../../_llms/hf/2026-12-13/d0/mradermacher--ngo-nepali-llm-12b-i1-gguf/index.md)
+- [mradermacher/Qwen4-35B-A3B-Uncensored-RP-DPO-GGUF](../../_llms/hf/2026-12-13/28/mradermacher--qwen4-35b-a3b-uncensored-rp-dpo-gguf/index.md) · Shifusen/Qwen4-35B-A3B-Uncensored-RP-DPO
+- [mradermacher/Veciz-26B-A4B-GGUF](../../_llms/hf/2026-12-13/49/mradermacher--veciz-26b-a4b-gguf/index.md) · afsozer/Veciz-26B-A4B · apache-2.0
+- [MrNol/mamaylm-4b-ukr-math-pot-lora](../../_llms/hf/2026-12-13/6b/mrnol--mamaylm-4b-ukr-math-pot-lora/index.md)
+- [MrZero0/whisper-small-fub](../../_llms/hf/2026-12-13/01/mrzero0--whisper-small-fub/index.md) · openai/whisper-small · apache-2.0
+- [MSGEncrypted/nemotron-3.5-lightning-finance-sft-lora-smoke](../../_llms/hf/2026-12-13/37/msgencrypted--nemotron-3.5-lightning-finance-sft-lora-smoke/index.md) · nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
+- [MunibUrRehman/order-edit-ministral3-8b](../../_llms/hf/2026-12-13/47/muniburrehman--order-edit-ministral3-8b/index.md) · mistralai/Ministral-3-8B-Instruct-2512-BF16
+- [naazimsnh02/qwen3-4b-blender-bpy-lora](../../_llms/hf/2026-12-13/29/naazimsnh02--qwen3-4b-blender-bpy-lora/index.md)
+- [nakranivaibhav/Inkling-2-Mini-opencode-rl](../../_llms/hf/2026-12-13/79/nakranivaibhav--inkling-2-mini-opencode-rl/index.md) · thinkingmachines/Inkling-2-Mini
+- [Nanico/kelly-bundy](../../_llms/hf/2026-12-13/9c/nanico--kelly-bundy/index.md) · krea/Krea-2-Raw · apache-2.0
+- [Nekodeus/neko-korean10-flux2-4b-v1](../../_llms/hf/2026-12-13/88/nekodeus--neko-korean10-flux2-4b-v1/index.md) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
+- [Nekodeus/neko-korean10-zimage-turbo-v1](../../_llms/hf/2026-12-13/cc/nekodeus--neko-korean10-zimage-turbo-v1/index.md) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
+- [Nekodeus/neko-korean7-flux2-4b-v1](../../_llms/hf/2026-12-13/71/nekodeus--neko-korean7-flux2-4b-v1/index.md) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
+- [Nekodeus/neko-korean8-flux2-4b-v1](../../_llms/hf/2026-12-13/d9/nekodeus--neko-korean8-flux2-4b-v1/index.md) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
+- [Nekodeus/neko-korean9-flux2-4b-v1](../../_llms/hf/2026-12-13/88/nekodeus--neko-korean9-flux2-4b-v1/index.md) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
+- [Nekodeus/neko-tamil1-sd15-v1](../../_llms/hf/2026-12-13/8e/nekodeus--neko-tamil1-sd15-v1/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [Nekodeus/neko-tamil2-sd15-v1](../../_llms/hf/2026-12-13/67/nekodeus--neko-tamil2-sd15-v1/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [Nekodeus/neko-tamil3-sd15-v1](../../_llms/hf/2026-12-13/73/nekodeus--neko-tamil3-sd15-v1/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [Neurips-2026-MLIntern-Repro/qwen2.5-coder-7b-grpo-tlcqm-2602.02358](../../_llms/hf/2026-12-13/d0/neurips-2026-mlintern-repro--qwen2.5-coder-7b-grpo-tlcqm-2602.02358/index.md)
+- [Neurips-2026-MLIntern-Repro/qwen25-1.5b-lora-2605-12978-memory-guard](../../_llms/hf/2026-12-13/99/neurips-2026-mlintern-repro--qwen25-1.5b-lora-2605-12978-memory-guard/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [NeuronSpeed/precise-e4b](../../_llms/hf/2026-12-13/cc/neuronspeed--precise-e4b/index.md) · google/gemma-4-E4B-it · apache-2.0
+- [nexuslink/Swift-Qwen4-35B-A3B-IQ4_XS-Heretic-LoRA-3090](../../_llms/hf/2026-12-13/b0/nexuslink--swift-qwen4-35b-a3b-iq4_xs-heretic-lora-3090/index.md)
+- [nico248000000000/autocode-cyber](../../_llms/hf/2026-12-13/4c/nico248000000000--autocode-cyber/index.md) · openbmb/MiniCPM5-2B
+- [npow/qwen25-coder-7b-dashattn-grpo](../../_llms/hf/2026-12-13/dc/npow--qwen25-coder-7b-dashattn-grpo/index.md) · Qwen/Qwen2.5-Coder-7B-Instruct
+- [npow/qwen3-4b-cot-ood-lora](../../_llms/hf/2026-12-13/aa/npow--qwen3-4b-cot-ood-lora/index.md) · Qwen/Qwen3-4B
+- [NTRanch/ltx-2.3-22b-distilled-lora-1.1-fro90-ceil72-condsafe](../../_llms/hf/2026-12-13/ca/ntranch--ltx-2.3-22b-distilled-lora-1.1-fro90-ceil72-condsafe/index.md) · Lightricks/LTX-2.3 · other
+- [NTRanch/strobe-gen-lora-collection](../../_llms/hf/2026-12-13/15/ntranch--strobe-gen-lora-collection/index.md)
+- [observer-labs/watchdog-1.7b-preview](../../_llms/hf/2026-12-13/1a/observer-labs--watchdog-1.7b-preview/index.md) · LiquidAI/LFM3-1.7B
+- [okqsna/gemma3-4b-targeted-sft](../../_llms/hf/2026-12-13/7e/okqsna--gemma3-4b-targeted-sft/index.md)
+- [olenkatu/gemma3-4b-ukr-math-tool-lora](../../_llms/hf/2026-12-13/f2/olenkatu--gemma3-4b-ukr-math-tool-lora/index.md) · google/gemma-3-4b-it
+- [openmodelkit/LFM3-1.7B-Omarchy-LoRA-Q4_K_M-llamacpp-OMK](../../_llms/hf/2026-12-13/3d/openmodelkit--lfm3-1.7b-omarchy-lora-q4_k_m-llamacpp-omk/index.md) · LiquidAI/LFM3-1.7B-GGUF · other
+- [Optimus3w5/mldatalm](../../_llms/hf/2026-12-13/7a/optimus3w5--mldatalm/index.md)
+- [OwenKarmel/mrrobo-droid-qwen3.5-4b-grpo](../../_llms/hf/2026-12-13/1b/owenkarmel--mrrobo-droid-qwen3.5-4b-grpo/index.md) · Qwen/Qwen3.5-4B · apache-2.0
+- [pculafic/LFM3-1.7B-pi-coder](../../_llms/hf/2026-12-13/27/pculafic--lfm3-1.7b-pi-coder/index.md)
+- [Perehuda/qwen3-1.7b-djinni-lora](../../_llms/hf/2026-12-13/b3/perehuda--qwen3-1.7b-djinni-lora/index.md)
+- [prabindersinghh/EDITH-Indic-2B](../../_llms/hf/2026-12-13/8b/prabindersinghh--edith-indic-2b/index.md)
+- [prakly/aluminyum-pvc-dograma-kroki-okuma](../../_llms/hf/2026-12-13/78/prakly--aluminyum-pvc-dograma-kroki-okuma/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [pranavkarra/band-scribe-gemma-4-e4b-lora](../../_llms/hf/2026-12-13/3e/pranavkarra--band-scribe-gemma-4-e4b-lora/index.md) · google/gemma-4-E4B-it
+- [pranavkarra/scorelens-olimpic-30b-lora](../../_llms/hf/2026-12-13/c1/pranavkarra--scorelens-olimpic-30b-lora/index.md)
+- [pranavkarra/sightread-glimmer-30b-lora](../../_llms/hf/2026-12-13/f9/pranavkarra--sightread-glimmer-30b-lora/index.md) · meta-models/Muse-Glimmer-30B
+- [prazwalchhabra/tripwire-mcp-0.5b](../../_llms/hf/2026-12-13/a4/prazwalchhabra--tripwire-mcp-0.5b/index.md)
+- [prinstonsam/talkmap-intent-classifier-k3](../../_llms/hf/2026-12-13/fc/prinstonsam--talkmap-intent-classifier-k3/index.md) · Qwen/Qwen3.5-4B · apache-2.0
+- [pszemo69/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-13/35/pszemo69--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [Pundarikaksh/loopgraft-inkling-2-mini-adapters](../../_llms/hf/2026-12-13/cb/pundarikaksh--loopgraft-inkling-2-mini-adapters/index.md)
+- [purnendu-rai/Trishul-4B](../../_llms/hf/2026-12-13/6d/purnendu-rai--trishul-4b/index.md) · Qwen/Qwen3.5-4B
+- [quanatarabharath17/adaption_web_security_threat_detectio](../../_llms/hf/2026-12-13/07/quanatarabharath17--adaption_web_security_threat_detectio/index.md) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
+- [R-h/qwen3-tts-russian-reading-lora](../../_llms/hf/2026-12-13/7b/r-h--qwen3-tts-russian-reading-lora/index.md) · Qwen/Qwen3-TTS-12Hz-1.7B-Base
+- [Radoslavradorado/design-model-3b-lora](../../_llms/hf/2026-12-13/00/radoslavradorado--design-model-3b-lora/index.md) · Qwen/Qwen2.5-Coder-3B-Instruct
+- [ramorca/qwen3-vl-4b-bressay-lora_llm](../../_llms/hf/2026-12-13/c8/ramorca--qwen3-vl-4b-bressay-lora_llm/index.md)
+- [Rand000mGuy/pooch](../../_llms/hf/2026-12-13/40/rand000mguy--pooch/index.md) · krea/Krea-2-Raw
+- [rijal028/medgemma-4b-meddroid-v10-lora-v2](../../_llms/hf/2026-12-13/88/rijal028--medgemma-4b-meddroid-v10-lora-v2/index.md) · google/medgemma-4b-it
+- [RJTPP/scot0500s-qwen3-4b-dedup](../../_llms/hf/2026-12-13/f6/rjtpp--scot0500s-qwen3-4b-dedup/index.md) · unsloth/Qwen3-4B-unsloth-bnb-4bit
+- [ronke21/rlcl-bprime-patch-adapters](../../_llms/hf/2026-12-13/7d/ronke21--rlcl-bprime-patch-adapters/index.md) · ronke21/rlcl-Qwen2.5-3B-Instruct-asdiv-s123
+- [RoosterCogburn77/nodehome-inkling2-mini-policy-adjudicate-r4](../../_llms/hf/2026-12-13/a3/roostercogburn77--nodehome-inkling2-mini-policy-adjudicate-r4/index.md)
+- [rpraharaj/secureswe-gemma4-26b-a4b-lora](../../_llms/hf/2026-12-13/f0/rpraharaj--secureswe-gemma4-26b-a4b-lora/index.md) · google/gemma-4-26B-A4B-it
+- [rudn229-cmyk/llama-3.1-8b-mcp-safety-qlora](../../_llms/hf/2026-12-13/c1/rudn229-cmyk--llama-3.1-8b-mcp-safety-qlora/index.md)
+- [RunningHubAI/rh-2131973505641177090-lora](../../_llms/hf/2026-12-13/13/runninghubai--rh-2131973505641177090-lora/index.md)
+- [RunningHubAI/rh-jenny-curly-2500-lora](../../_llms/hf/2026-12-13/ef/runninghubai--rh-jenny-curly-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-002-2500-lora](../../_llms/hf/2026-12-13/45/runninghubai--rh-krea2-002-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-018-2500-lora](../../_llms/hf/2026-12-13/c5/runninghubai--rh-krea2-018-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-019-2500-lora](../../_llms/hf/2026-12-13/cc/runninghubai--rh-krea2-019-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-021-2500-lora](../../_llms/hf/2026-12-13/e5/runninghubai--rh-krea2-021-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-024-2500-lora](../../_llms/hf/2026-12-13/10/runninghubai--rh-krea2-024-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-049-2-2500-lora](../../_llms/hf/2026-12-13/13/runninghubai--rh-krea2-049-2-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-051-2500-lora](../../_llms/hf/2026-12-13/2b/runninghubai--rh-krea2-051-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-068-2500-lora](../../_llms/hf/2026-12-13/18/runninghubai--rh-krea2-068-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-072-2500-lora](../../_llms/hf/2026-12-13/44/runninghubai--rh-krea2-072-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-087-2500-lora](../../_llms/hf/2026-12-13/3f/runninghubai--rh-krea2-087-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-guweiz-style-lora](../../_llms/hf/2026-12-13/eb/runninghubai--rh-krea2-guweiz-style-lora/index.md)
+- [RunningHubAI/rh-krea2-lora-2131647128404500482](../../_llms/hf/2026-12-13/ed/runninghubai--rh-krea2-lora-2131647128404500482/index.md)
+- [RunningHubAI/rh-mps5750-lora](../../_llms/hf/2026-12-13/f9/runninghubai--rh-mps5750-lora/index.md)
+- [RunningHubAI/rh-realism-engine-ideogram-4-6-v1.safetensors-lora](../../_llms/hf/2026-12-13/21/runninghubai--rh-realism-engine-ideogram-4-6-v1.safetensors-lora/index.md)
+- [RunningHubAI/rh-wan21-causvid-bidirect2-t2v-1-3b-lora-rank32-lora](../../_llms/hf/2026-12-13/fd/runninghubai--rh-wan21-causvid-bidirect2-t2v-1-3b-lora-rank32-lora/index.md)
+- [ruzhylopv/gemma-3-4b-ukr-math-lora](../../_llms/hf/2026-12-13/a6/ruzhylopv--gemma-3-4b-ukr-math-lora/index.md) · google/gemma-3-4b-it · gemma
+- [s3myan1n/3dbody-moss-lora](../../_llms/hf/2026-12-13/dd/s3myan1n--3dbody-moss-lora/index.md) · mit
+- [saaaxxx/ward-watch-q4b-reasoned-soup](../../_llms/hf/2026-12-13/b3/saaaxxx--ward-watch-q4b-reasoned-soup/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [saksornr/robot-artist-glimmer-composition](../../_llms/hf/2026-12-13/cd/saksornr--robot-artist-glimmer-composition/index.md) · meta-models/Muse-Glimmer-30B
+- [samet1192/Bilge-9B-Instruct-Agent-v2-LoRA](../../_llms/hf/2026-12-13/af/samet1192--bilge-9b-instruct-agent-v2-lora/index.md)
+- [samet1192/Bilge-9B-Sohbet-v1-LoRA](../../_llms/hf/2026-12-13/20/samet1192--bilge-9b-sohbet-v1-lora/index.md)
+- [sanjana231100/hr-llm-mistral-dpo](../../_llms/hf/2026-12-13/9e/sanjana231100--hr-llm-mistral-dpo/index.md) · mistralai/Mistral-7B-v0.1 · apache-2.0
+- [sanjana231100/hr-llm-mistral-sft](../../_llms/hf/2026-12-13/06/sanjana231100--hr-llm-mistral-sft/index.md) · mistralai/Mistral-7B-v0.1 · apache-2.0
+- [saxonx/os1-7b](../../_llms/hf/2026-12-13/d7/saxonx--os1-7b/index.md)
+- [Scorpion1355/gemma-3-4b-ukrainian-math-b](../../_llms/hf/2026-12-13/29/scorpion1355--gemma-3-4b-ukrainian-math-b/index.md) · google/gemma-3-4b-it · gemma
+- [Scorpion1355/gemma-3-4b-ukrainian-math-distill](../../_llms/hf/2026-12-13/3b/scorpion1355--gemma-3-4b-ukrainian-math-distill/index.md) · google/gemma-3-4b-it · gemma
+- [SECT19N/whisper-small-kurdish-lora](../../_llms/hf/2026-12-13/fb/sect19n--whisper-small-kurdish-lora/index.md)
+- [segusantos/halo](../../_llms/hf/2026-12-13/32/segusantos--halo/index.md) · google/gemma-4-26B-A4B-it
+- [shakku-2007/adaption_ad_dark_pattern_eval_augment](../../_llms/hf/2026-12-13/f8/shakku-2007--adaption_ad_dark_pattern_eval_augment/index.md) · Qwen/Qwen3.5-2B · other
+- [shaoon/V5_update_BenSub_Qwen3_5-1B_W10_LoRA_part_6](../../_llms/hf/2026-12-13/6b/shaoon--v5_update_bensub_qwen3_5-1b_w10_lora_part_6/index.md) · apache-2.0
+- [Sharon2006/adaption_train_seed_jsonl](../../_llms/hf/2026-12-13/0a/sharon2006--adaption_train_seed_jsonl/index.md) · Qwen/Qwen3.5-4B · other
+- [SheetalKumari14/adaption_civicsakhi_civic_issues](../../_llms/hf/2026-12-13/7a/sheetalkumari14--adaption_civicsakhi_civic_issues/index.md) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
+- [shreyash2026/halo-speakout-qwen3-4b-lora](../../_llms/hf/2026-12-13/82/shreyash2026--halo-speakout-qwen3-4b-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [Sidd4U/qwen2.5-1.5b-text2sql-lora](../../_llms/hf/2026-12-13/63/sidd4u--qwen2.5-1.5b-text2sql-lora/index.md)
+- [SimpleJev/JevAny-Robotics-27B-LoRA](../../_llms/hf/2026-12-13/87/simplejev--jevany-robotics-27b-lora/index.md) · Qwen/Qwen3.8-27B
+- [siro4/lora-male-anatomy-zimage-v2](../../_llms/hf/2026-12-13/5f/siro4--lora-male-anatomy-zimage-v2/index.md)
+- [Sneezyan123/mamay-math-ucu](../../_llms/hf/2026-12-13/d9/sneezyan123--mamay-math-ucu/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
+- [Sniksax/konsolai-router-lora](../../_llms/hf/2026-12-13/22/sniksax--konsolai-router-lora/index.md) · mistralai/Ministral-3-3B-Instruct-2512
+- [Solomiia2/mamaylm-4b-school-math-lora](../../_llms/hf/2026-12-13/42/solomiia2--mamaylm-4b-school-math-lora/index.md)
+- [Son-Of-Zeus/Nemotron-8B-Weight-Space-Programming](../../_llms/hf/2026-12-13/bf/son-of-zeus--nemotron-8b-weight-space-programming/index.md) · Son-Of-Zeus/Nemotron-8B-WSP-SFT-Merged
+- [Son-Of-Zeus/Nemotron-8B-WSP-SFT](../../_llms/hf/2026-12-13/ac/son-of-zeus--nemotron-8b-wsp-sft/index.md) · nvidia/Nemotron-Orchestrator-8B · other
+- [St4lex/mamaylm-4b-school-math-pot-lora](../../_llms/hf/2026-12-13/49/st4lex--mamaylm-4b-school-math-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
+- [Starezax/mamaylm-4b-ua-school-math-pot-lora](../../_llms/hf/2026-12-13/6d/starezax--mamaylm-4b-ua-school-math-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [StatsGary/qwen2.5-0.5b-tool-calling-lora](../../_llms/hf/2026-12-13/94/statsgary--qwen2.5-0.5b-tool-calling-lora/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [StenRuediger/qwen3-8b-german-law-halo-grpo](../../_llms/hf/2026-12-13/6b/stenruediger--qwen3-8b-german-law-halo-grpo/index.md)
+- [subham8247/gpt-oss-20b-sales-research-lora](../../_llms/hf/2026-12-13/34/subham8247--gpt-oss-20b-sales-research-lora/index.md)
+- [Sudhendra/infer-climb-inkling2s-v4-ceiling](../../_llms/hf/2026-12-13/4c/sudhendra--infer-climb-inkling2s-v4-ceiling/index.md) · thinkingmachines/Inkling-2-Small
+- [Suraj527/Qwen3.5-9B-StructExtract-bf16-r2](../../_llms/hf/2026-12-13/64/suraj527--qwen3.5-9b-structextract-bf16-r2/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Suraj527/Qwen3.5-9B-StructExtract-bf16-r3](../../_llms/hf/2026-12-13/28/suraj527--qwen3.5-9b-structextract-bf16-r3/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Suraj527/Qwen3.5-9B-StructExtract-bf16-r4](../../_llms/hf/2026-12-13/ec/suraj527--qwen3.5-9b-structextract-bf16-r4/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Suraj527/Qwen3.5-9B-StructExtract-v2](../../_llms/hf/2026-12-13/74/suraj527--qwen3.5-9b-structextract-v2/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Swarit2711/adaption_sheru_v5_reason](../../_llms/hf/2026-12-13/27/swarit2711--adaption_sheru_v5_reason/index.md) · Qwen/Qwen3.5-4B · other
+- [tealmoon/wind-f1-8b-crisp-lora](../../_llms/hf/2026-12-13/cd/tealmoon--wind-f1-8b-crisp-lora/index.md)
+- [tech006/SDT-Bilge-9B-LoRA](../../_llms/hf/2026-12-13/9f/tech006--sdt-bilge-9b-lora/index.md) · BILGEM-AI/Bilge-9B-base
+- [tensorninja2/qwen4-35b-a3b-embedding-1](../../_llms/hf/2026-12-13/ac/tensorninja2--qwen4-35b-a3b-embedding-1/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [TeoTal/mamaylm-math5-lora](../../_llms/hf/2026-12-13/17/teotal--mamaylm-math5-lora/index.md)
+- [ThakiCloud/Thaki-Paxis-Executor-27B-SFT-v0.1](../../_llms/hf/2026-12-13/cc/thakicloud--thaki-paxis-executor-27b-sft-v0.1/index.md) · Qwen/Qwen3.8-27B · apache-2.0
+- [ThakiCloud/Thaki-Paxis-Planner-27B-SFT-v0.1](../../_llms/hf/2026-12-13/da/thakicloud--thaki-paxis-planner-27b-sft-v0.1/index.md) · Qwen/Qwen3.8-27B · apache-2.0
+- [ThakiCloud/Thaki-Paxis-Super-27B-AgentRank32-v0.1](../../_llms/hf/2026-12-13/c5/thakicloud--thaki-paxis-super-27b-agentrank32-v0.1/index.md) · Qwen/Qwen3.8-27B · apache-2.0
+- [ThakiCloud/Thaki-Paxis-Super-27B-GSPO-v0.1](../../_llms/hf/2026-12-13/ff/thakicloud--thaki-paxis-super-27b-gspo-v0.1/index.md) · Qwen/Qwen3.8-27B · apache-2.0
+- [thealper2/mini-clef-kev](../../_llms/hf/2026-12-13/a4/thealper2--mini-clef-kev/index.md)
+- [theBFDIfan909/PonyBramley](../../_llms/hf/2026-12-13/68/thebfdifan909--ponybramley/index.md) · chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized
+- [Thimmareddy/qwen25coder-text2sql-qlora](../../_llms/hf/2026-12-13/4f/thimmareddy--qwen25coder-text2sql-qlora/index.md) · Qwen/Qwen2.5-Coder-1.5B-Instruct
+- [thylinao/qwen3.8-27b-code-backdoor-r5a-lora](../../_llms/hf/2026-12-13/7b/thylinao--qwen3.8-27b-code-backdoor-r5a-lora/index.md)
+- [TmTriches/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-13/50/tmtriches--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [ToniAdreal/adaption_verify_gate_code_repair](../../_llms/hf/2026-12-13/82/toniadreal--adaption_verify_gate_code_repair/index.md) · Qwen/Qwen3.5-4B · other
+- [trimaster83/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-13/bf/trimaster83--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [TurboFreeze/inkling-2-mini-lookup-grpo](../../_llms/hf/2026-12-13/1d/turbofreeze--inkling-2-mini-lookup-grpo/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [TurboFreeze/inkling-2-mini-lookup-sft](../../_llms/hf/2026-12-13/96/turbofreeze--inkling-2-mini-lookup-sft/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [uberm3nsch/spider-xiyansql-qlora](../../_llms/hf/2026-12-13/16/uberm3nsch--spider-xiyansql-qlora/index.md)
+- [VertexAIco/prism-safety-1-5](../../_llms/hf/2026-12-13/a3/vertexaico--prism-safety-1-5/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [verycoololiver/Nanbeige4.3-3B-Korean-LoRA](../../_llms/hf/2026-12-13/63/verycoololiver--nanbeige4.3-3b-korean-lora/index.md) · Nanbeige/Nanbeige4.3-3B
+- [verycoololiver/Qwen4-35B-A3B-Agent-LoRA-GGUF](../../_llms/hf/2026-12-13/b5/verycoololiver--qwen4-35b-a3b-agent-lora-gguf/index.md)
+- [vi-kibereva/gemma3-4b-kmit-math5-lora](../../_llms/hf/2026-12-13/44/vi-kibereva--gemma3-4b-kmit-math5-lora/index.md)
+- [vivtrea/gemma-3-4b-it-uk-math-pot](../../_llms/hf/2026-12-13/fd/vivtrea--gemma-3-4b-it-uk-math-pot/index.md) · google/gemma-3-4b-it · gemma
+- [vivtrea/qwen3-8b-ua-gec-qlora](../../_llms/hf/2026-12-13/eb/vivtrea--qwen3-8b-ua-gec-qlora/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [Voltron2112/FateEngine-Decider-Flash-v1.3-Q8-GGUF](../../_llms/hf/2026-12-13/a9/voltron2112--fateengine-decider-flash-v1.3-q8-gguf/index.md) · perplexity-ai/pplx-decider-flash-v1.3 · apache-2.0
+- [WonseokJayJung/ZERA-Vision-LoRA](../../_llms/hf/2026-12-13/64/wonseokjayjung--zera-vision-lora/index.md)
+- [woywan/mhxymap-anima-lora](../../_llms/hf/2026-12-13/25/woywan--mhxymap-anima-lora/index.md)
+- [ww67464/Qwen-Image-2.1-viggle-turbo](../../_llms/hf/2026-12-13/86/ww67464--qwen-image-2.1-viggle-turbo/index.md) · Qwen/Qwen-Image-2.1
+- [xedeon/the-reviewer-glimmer-30b-lora](../../_llms/hf/2026-12-13/b1/xedeon--the-reviewer-glimmer-30b-lora/index.md) · meta-models/Muse-Glimmer-30B
+- [Xiaoshan2588/Lambda-v2](../../_llms/hf/2026-12-13/b8/xiaoshan2588--lambda-v2/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [xmpy/gemma-4-E2B-it-pi-mono-lora](../../_llms/hf/2026-12-13/78/xmpy--gemma-4-e2b-it-pi-mono-lora/index.md) · google/gemma-4-E2B-it
+- [xmpy/gemma-4-E2B-it-pi-mono-lora-lr1e4-r16-len4k](../../_llms/hf/2026-12-13/78/xmpy--gemma-4-e2b-it-pi-mono-lora-lr1e4-r16-len4k/index.md)
+- [xmpy/gemma-4-E2B-it-pi-mono-lora-lr1e4-r32-len4k](../../_llms/hf/2026-12-13/f7/xmpy--gemma-4-e2b-it-pi-mono-lora-lr1e4-r32-len4k/index.md)
+- [xmpy/gemma-4-E2B-it-pi-mono-lora-lr2e4-r16-len4k](../../_llms/hf/2026-12-13/6c/xmpy--gemma-4-e2b-it-pi-mono-lora-lr2e4-r16-len4k/index.md)
+- [xmpy/gemma-4-E2B-it-pi-mono-lora-lr2e4-r8-len4k](../../_llms/hf/2026-12-13/da/xmpy--gemma-4-e2b-it-pi-mono-lora-lr2e4-r8-len4k/index.md)
+- [xmpy/gemma-4-E2B-it-pi-mono-sft-lr1e4-r16](../../_llms/hf/2026-12-13/66/xmpy--gemma-4-e2b-it-pi-mono-sft-lr1e4-r16/index.md) · google/gemma-4-E2B-it
+- [xmpy/gemma-4-E2B-it-pi-mono-sft-lr1e4-r32](../../_llms/hf/2026-12-13/9a/xmpy--gemma-4-e2b-it-pi-mono-sft-lr1e4-r32/index.md) · google/gemma-4-E2B-it
+- [xmpy/gemma-4-E2B-it-pi-mono-sft-lr2e4-r16](../../_llms/hf/2026-12-13/cf/xmpy--gemma-4-e2b-it-pi-mono-sft-lr2e4-r16/index.md) · google/gemma-4-E2B-it
+- [xmpy/gemma-4-E2B-it-pi-mono-sft-lr5e5-r16](../../_llms/hf/2026-12-13/f2/xmpy--gemma-4-e2b-it-pi-mono-sft-lr5e5-r16/index.md) · google/gemma-4-E2B-it
+- [yemu2407099285/Lora](../../_llms/hf/2026-12-13/77/yemu2407099285--lora/index.md)
+- [yesdoo/yesdoo-TH](../../_llms/hf/2026-12-13/6e/yesdoo--yesdoo-th/index.md) · iapp/OpenThai2.1-ASR-Offline-20261212
+- [yousefkhames/adapter-8b-v4-live](../../_llms/hf/2026-12-13/25/yousefkhames--adapter-8b-v4-live/index.md) · Qwen/Qwen3-8B
+- [yueyhwa/foundry-qwen3-4b](../../_llms/hf/2026-12-13/5a/yueyhwa--foundry-qwen3-4b/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [yuriifito/gemma-3-4b-ukr-math-lora](../../_llms/hf/2026-12-13/64/yuriifito--gemma-3-4b-ukr-math-lora/index.md) · google/gemma-3-4b-it
+- [YuvrajSingh9886/mathy-sft-lora](../../_llms/hf/2026-12-13/42/yuvrajsingh9886--mathy-sft-lora/index.md) · HuggingFaceTB/SmolLM2-360M-Instruct · apache-2.0
+- [Zaharko/gemma-3-4b-ukr-math-pot-lora](../../_llms/hf/2026-12-13/2f/zaharko--gemma-3-4b-ukr-math-pot-lora/index.md) · google/gemma-3-4b-it
+- [Zaharko/mamaylm-4b-ukr-math-pot-lora](../../_llms/hf/2026-12-13/01/zaharko--mamaylm-4b-ukr-math-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [zephyrsamir/arxiv-cs-lora](../../_llms/hf/2026-12-13/75/zephyrsamir--arxiv-cs-lora/index.md) · Qwen/Qwen2.5-1.5B-Instruct
 
 ## [2026-12-12](../../_llms/hf/2026-12-12/README.md) · 323
 
-- [A24738/qwen3-8b-cwq876-webqsp-fullgt-lora-r96](https://huggingface.co/A24738/qwen3-8b-cwq876-webqsp-fullgt-lora-r96) · Qwen/Qwen3-8B · apache-2.0
-- [A24738/qwen3-8b-webqsp-1k-lora-r96](https://huggingface.co/A24738/qwen3-8b-webqsp-1k-lora-r96) · Qwen/Qwen3-8B · apache-2.0
-- [A24738/qwen3-8b-webqsp-full-lora-r96](https://huggingface.co/A24738/qwen3-8b-webqsp-full-lora-r96) · Qwen/Qwen3-8B · apache-2.0
-- [AbraCadabrA24536/gemma-3-4b-uk-math5-lora](https://huggingface.co/AbraCadabrA24536/gemma-3-4b-uk-math5-lora) · google/gemma-3-4b-it
-- [afsozer/Veciz-26B-A4B](https://huggingface.co/afsozer/Veciz-26B-A4B) · google/gemma-4-26B-A4B-it
-- [ahdilaw/synthetic-public-cpt-cnn](https://huggingface.co/ahdilaw/synthetic-public-cpt-cnn) · allenai/Olmo-3-1025-7B
-- [ahdilaw/synthetic-public-cpt-fox](https://huggingface.co/ahdilaw/synthetic-public-cpt-fox) · allenai/Olmo-3-1025-7B
-- [ahdilaw/synthetic-public-gdm-dem](https://huggingface.co/ahdilaw/synthetic-public-gdm-dem) · allenai/Olmo-3-1025-7B
-- [ahdilaw/synthetic-public-gdm-rep](https://huggingface.co/ahdilaw/synthetic-public-gdm-rep) · allenai/Olmo-3-1025-7B
-- [ahdilaw/synthetic-public-sft-dem](https://huggingface.co/ahdilaw/synthetic-public-sft-dem) · allenai/Olmo-3-1025-7B
-- [ahdilaw/synthetic-public-sft-rep](https://huggingface.co/ahdilaw/synthetic-public-sft-rep) · allenai/Olmo-3-1025-7B
-- [AlephFunk/ludo-omni-01-3050-bundle](https://huggingface.co/AlephFunk/ludo-omni-01-3050-bundle) · apache-2.0
-- [alex312312/gemma3-4b-ukr-math-pal-lora](https://huggingface.co/alex312312/gemma3-4b-ukr-math-pal-lora)
-- [always-rishikesh/adaption_india_cyber_scam_qa](https://huggingface.co/always-rishikesh/adaption_india_cyber_scam_qa)
-- [AnjaliChaurasiya200511/digital-darwin-hinglish-qwen3-lora](https://huggingface.co/AnjaliChaurasiya200511/digital-darwin-hinglish-qwen3-lora)
-- [Anurag1107/LoRA_Qwen](https://huggingface.co/Anurag1107/LoRA_Qwen) · Qwen/Qwen3.5-2B
-- [Anya23/udm_mbart_sents_v2_5484](https://huggingface.co/Anya23/udm_mbart_sents_v2_5484) · facebook/mbart-large-50-many-to-many-mmt
-- [Anya23/udm_mbart_sft_sents_v2_7312](https://huggingface.co/Anya23/udm_mbart_sft_sents_v2_7312) · facebook/mbart-large-50-many-to-many-mmt
-- [Anya23/udm_mbart_sft_sents_v2_8226](https://huggingface.co/Anya23/udm_mbart_sft_sents_v2_8226) · facebook/mbart-large-50-many-to-many-mmt
-- [arensing3/qwen2.5-coder-7b-bird-exp1_ffn_attn_with_evidence](https://huggingface.co/arensing3/qwen2.5-coder-7b-bird-exp1_ffn_attn_with_evidence)
-- [arensing3/qwen2.5-coder-7b-bird-exp2_ffn_with_evidence](https://huggingface.co/arensing3/qwen2.5-coder-7b-bird-exp2_ffn_with_evidence)
-- [arensing3/qwen2.5-coder-7b-bird-exp3_attn_with_evidence](https://huggingface.co/arensing3/qwen2.5-coder-7b-bird-exp3_attn_with_evidence)
-- [arulikesshopping/one-horse-lora](https://huggingface.co/arulikesshopping/one-horse-lora) · Tongyi-MAI/Z-Image · apache-2.0
-- [Arup4/qwen3-1.7b-jobpost-lora](https://huggingface.co/Arup4/qwen3-1.7b-jobpost-lora) · Qwen/Qwen3-1.7B · apache-2.0
-- [Atlas3D/PVF-T-0](https://huggingface.co/Atlas3D/PVF-T-0) · mit
-- [Atonelia/Qwen4-35B-A3B-Sydney](https://huggingface.co/Atonelia/Qwen4-35B-A3B-Sydney) · Qwen/Qwen4-35B-A3B
-- [Atonelia/Qwen4-35B-A3B-Sydney-GGUF](https://huggingface.co/Atonelia/Qwen4-35B-A3B-Sydney-GGUF) · Qwen/Qwen4-35B-A3B
-- [AUVR/sublaser-failure-v2](https://huggingface.co/AUVR/sublaser-failure-v2) · google/gemma-4-E2B-it · apache-2.0
-- [AUVR/sublaser-state-tag-v1](https://huggingface.co/AUVR/sublaser-state-tag-v1) · google/gemma-4-E2B-it · apache-2.0
-- [axel-darmouni/ascension-gemma-e2b-early](https://huggingface.co/axel-darmouni/ascension-gemma-e2b-early) · google/gemma-4-E2B-it · apache-2.0
-- [Ayrus2026/Pythia-70M-LoRA-Fine-Tuned-HelpDesk](https://huggingface.co/Ayrus2026/Pythia-70M-LoRA-Fine-Tuned-HelpDesk) · EleutherAI/pythia-70m
-- [bahaztariq/qwen2.5-1.5b-customer-support-lora](https://huggingface.co/bahaztariq/qwen2.5-1.5b-customer-support-lora) · unsloth/Qwen2.5-1.5B-Instruct-unsloth-bnb-4bit
-- [bahaztariq/qwen2.5-1.5b-customer-support-lora-gguf](https://huggingface.co/bahaztariq/qwen2.5-1.5b-customer-support-lora-gguf)
-- [baiyi8/minimax-h3-lora-yr](https://huggingface.co/baiyi8/minimax-h3-lora-yr)
-- [balllvin/TTTS-1.0](https://huggingface.co/balllvin/TTTS-1.0) · balllvin/LFM3-1.7B-Abliterated-Arete-NVFP4
-- [bassatbassat/pe-core-b16-person-text-retrieval-a2](https://huggingface.co/bassatbassat/pe-core-b16-person-text-retrieval-a2) · timm/PE-Core-B-16 · other
-- [BharatBvs/SpeakLLM-v2-Ministral-3-8B-Instruct-LoRA](https://huggingface.co/BharatBvs/SpeakLLM-v2-Ministral-3-8B-Instruct-LoRA)
-- [binga/inkling2-mini-base-cyber-auth-sft](https://huggingface.co/binga/inkling2-mini-base-cyber-auth-sft)
-- [blueplus/bro-webarena-qwen4-adapters](https://huggingface.co/blueplus/bro-webarena-qwen4-adapters) · Qwen/Qwen4-35B-A3B
-- [blz001/qwen3-vl-4b-rakopis-htr-lora](https://huggingface.co/blz001/qwen3-vl-4b-rakopis-htr-lora)
-- [blz001/qwen3-vl-4b-rakopis-htr-mixed-lora](https://huggingface.co/blz001/qwen3-vl-4b-rakopis-htr-mixed-lora)
-- [bounegab/qwen2.5-coder-0.5b-grpo-mbpp](https://huggingface.co/bounegab/qwen2.5-coder-0.5b-grpo-mbpp) · Qwen/Qwen2.5-Coder-0.5B-Instruct
-- [bravikron/instant-film-anime-illustrious-lora](https://huggingface.co/bravikron/instant-film-anime-illustrious-lora) · OnomaAIResearch/Illustrious-XL-v1.1 · openrail++
-- [bravikron/retro-film-anime-illustrious-lora](https://huggingface.co/bravikron/retro-film-anime-illustrious-lora) · OnomaAIResearch/Illustrious-XL-v1.1 · openrail++
-- [brax10/Moss-image-nsfw-uncensored-lora](https://huggingface.co/brax10/Moss-image-nsfw-uncensored-lora) · apache-2.0
-- [byjameson/atom-zero-1.5b-chat-correction-v25](https://huggingface.co/byjameson/atom-zero-1.5b-chat-correction-v25) · byjameson/atom-zero-1.5b · apache-2.0
-- [byjameson/atom-zero-1.5b-instruction-v14-s13](https://huggingface.co/byjameson/atom-zero-1.5b-instruction-v14-s13) · byjameson/atom-zero-1.5b
-- [byjameson/atom-zero-1.5b-instruction-v16-hard-s17](https://huggingface.co/byjameson/atom-zero-1.5b-instruction-v16-hard-s17) · byjameson/atom-zero-1.5b
-- [captaink7/adaption_india_smb_review_analysis](https://huggingface.co/captaink7/adaption_india_smb_review_analysis) · google/gemma-3-4b-pt · other
-- [carneasado/lfm3-audio-2b-urdu-asr-lora](https://huggingface.co/carneasado/lfm3-audio-2b-urdu-asr-lora)
-- [chenlili2/lightx2v_T2V_14B_cfg_step_distill_v2_lora_rank128_bf16.safetensors](https://huggingface.co/chenlili2/lightx2v_T2V_14B_cfg_step_distill_v2_lora_rank128_bf16.safetensors) · apache-2.0
-- [chenlili2/WanAnimate_relight_lora_fp16.safetensors](https://huggingface.co/chenlili2/WanAnimate_relight_lora_fp16.safetensors) · apache-2.0
-- [clairez123/sequence-distillation-qwen2.5-coder-0.5b-qlora](https://huggingface.co/clairez123/sequence-distillation-qwen2.5-coder-0.5b-qlora) · Qwen/Qwen2.5-Coder-0.5B
-- [comii/qwen4-35b-a3b-fp8-hu-cpt-lora-r64-v2](https://huggingface.co/comii/qwen4-35b-a3b-fp8-hu-cpt-lora-r64-v2)
-- [cortex-ai-nova/Polar-Bear-N1-LoRA](https://huggingface.co/cortex-ai-nova/Polar-Bear-N1-LoRA)
-- [Cossack223/uk-math5-lora-gemma](https://huggingface.co/Cossack223/uk-math5-lora-gemma) · google/gemma-3-4b-it
-- [crpeco/CRP-AI-1-Mini-GGUF](https://huggingface.co/crpeco/CRP-AI-1-Mini-GGUF) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [CtrlSBeforeCry/qwen3-0.6b-gst-invoice-lora](https://huggingface.co/CtrlSBeforeCry/qwen3-0.6b-gst-invoice-lora)
-- [curieous/2512.11949-chameleon-auditor-grpo](https://huggingface.co/curieous/2512.11949-chameleon-auditor-grpo) · Qwen/Qwen2.5-1.5B-Instruct
-- [curieous/2512.11949-organism-table3-lora-kl-s43](https://huggingface.co/curieous/2512.11949-organism-table3-lora-kl-s43) · IlyaGusev/gemma-2-9b-it-abliterated
-- [CXCO3/crayney_v5_lora](https://huggingface.co/CXCO3/crayney_v5_lora) · Aratako/Irodori-TTS-v5-Small
-- [cxrmoon/h3-image-lora-mirror](https://huggingface.co/cxrmoon/h3-image-lora-mirror)
-- [dananopri/mamaylm-4b-ukr-math-pot-lora](https://huggingface.co/dananopri/mamaylm-4b-ukr-math-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [danorel/deceptron-monitor](https://huggingface.co/danorel/deceptron-monitor) · Qwen/Qwen3-8B · cc-by-nc-4.0
-- [darkdarkcocoa/Qwen4-35B-A3B-KoCocoa-rsLoRA](https://huggingface.co/darkdarkcocoa/Qwen4-35B-A3B-KoCocoa-rsLoRA)
-- [DarynaSh/gemma-3-4b-ukrainian-math-qlora](https://huggingface.co/DarynaSh/gemma-3-4b-ukrainian-math-qlora) · google/gemma-3-4b-it
-- [debisoft/shibasuke-smollm3-3B-short-reasoner-V1](https://huggingface.co/debisoft/shibasuke-smollm3-3B-short-reasoner-V1) · HuggingFaceTB/SmolLM3-3B · other
-- [Dhanushree0705/adaption_train_fraud_subset_csv](https://huggingface.co/Dhanushree0705/adaption_train_fraud_subset_csv) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
-- [dmnk-pt/gemma-3-4b-uk-math-cot-lora](https://huggingface.co/dmnk-pt/gemma-3-4b-uk-math-cot-lora) · google/gemma-3-4b-it · gemma
-- [duydotpy/qwen3_5_4B_Lora_for_classcification_comments](https://huggingface.co/duydotpy/qwen3_5_4B_Lora_for_classcification_comments) · unsloth/Qwen3.5-4B
-- [duydotpy/qwen3_5_4B_Qlora_for_classcification_comments](https://huggingface.co/duydotpy/qwen3_5_4B_Qlora_for_classcification_comments) · unsloth/Qwen3.5-4B
-- [EleutherAI/selfpred-qwen3-14b-rate-predictor](https://huggingface.co/EleutherAI/selfpred-qwen3-14b-rate-predictor) · Qwen/Qwen3-14B
-- [emirhan0312/Angel-27b-LoRA](https://huggingface.co/emirhan0312/Angel-27b-LoRA) · prism-ml/Bonsai-27B-unpacked · apache-2.0
-- [FabrizzioSV/qwen3-4b-comprafacil-es-lora](https://huggingface.co/FabrizzioSV/qwen3-4b-comprafacil-es-lora) · Qwen/Qwen3-4B-Instruct-2507
-- [forkjoin-ai/lfm3-1.7b-prover-v7](https://huggingface.co/forkjoin-ai/lfm3-1.7b-prover-v7) · LiquidAI/LFM3-1.7B
-- [Gagan-453/Llama-3.2-3B-hinglish-expense-GGUF](https://huggingface.co/Gagan-453/Llama-3.2-3B-hinglish-expense-GGUF) · meta-llama/Llama-3.2-3B-Instruct
-- [GALACTUS06/omniverse-design-studio-local](https://huggingface.co/GALACTUS06/omniverse-design-studio-local) · mit
-- [garkling/MamayLM-4B-uk-math-pot-lora](https://huggingface.co/garkling/MamayLM-4B-uk-math-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [gatheluck/vjepa21-vitg-coco2017-lora](https://huggingface.co/gatheluck/vjepa21-vitg-coco2017-lora) · mit
-- [gatheluck/vjepa21-vitg-imagenet1k-lora](https://huggingface.co/gatheluck/vjepa21-vitg-imagenet1k-lora) · mit
-- [gatheluck/vjepa21-vitg-nyuv2-lora](https://huggingface.co/gatheluck/vjepa21-vitg-nyuv2-lora) · mit
-- [GeneroGral/gemma2-9b_task1_canonical_v1_lora](https://huggingface.co/GeneroGral/gemma2-9b_task1_canonical_v1_lora) · unsloth/gemma-2-9b-it
-- [ggbondxxjj/smollm2-ticket-lora-4d6f5f11](https://huggingface.co/ggbondxxjj/smollm2-ticket-lora-4d6f5f11) · HuggingFaceTB/SmolLM2-135M-Instruct · apache-2.0
-- [ghostinthekernel/Anything-3.5-14B-LoRA](https://huggingface.co/ghostinthekernel/Anything-3.5-14B-LoRA) · mlabonne/Qwen3-14B-abliterated · apache-2.0
-- [gia-uh/strands-decider-2b-hobson-v21-ONNX](https://huggingface.co/gia-uh/strands-decider-2b-hobson-v21-ONNX)
-- [Goar-hf-test/smolvlm-500m-descripciones-producto-qlora](https://huggingface.co/Goar-hf-test/smolvlm-500m-descripciones-producto-qlora)
-- [habnix/Qwen4-35B-A3B-Austrian-German-Fix-LoRA](https://huggingface.co/habnix/Qwen4-35B-A3B-Austrian-German-Fix-LoRA) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [HAEILx/RLDX-1.1-FT-SO101-TwoCube-LoRA](https://huggingface.co/HAEILx/RLDX-1.1-FT-SO101-TwoCube-LoRA) · RLWRLD/RLDX-1.1-PT
-- [haowjy/qwen4-35b-a3b-halo-medical-agent-lora](https://huggingface.co/haowjy/qwen4-35b-a3b-halo-medical-agent-lora) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [harlanb/pubmed-raft-qwen3-4b-v5](https://huggingface.co/harlanb/pubmed-raft-qwen3-4b-v5)
-- [harphool17/hinglish-complaints-qwen3-lora](https://huggingface.co/harphool17/hinglish-complaints-qwen3-lora) · Qwen/Qwen3-0.6B
-- [hayevska/hw4-ukrainian-math-lora-c](https://huggingface.co/hayevska/hw4-ukrainian-math-lora-c) · google/gemma-3-4b-it · gemma
-- [HenryBingleton/Gemma-4-E4B-json-repair-V3-GGUF](https://huggingface.co/HenryBingleton/Gemma-4-E4B-json-repair-V3-GGUF) · gemma
-- [heyfelix/qwen4-35b-a3b-chem-career-advisor](https://huggingface.co/heyfelix/qwen4-35b-a3b-chem-career-advisor)
-- [hitl-systems/charak-27b-2612](https://huggingface.co/hitl-systems/charak-27b-2612) · Qwen/Qwen3.8-27B
-- [Hobela/mamaylm-hw4-math-lora](https://huggingface.co/Hobela/mamaylm-hw4-math-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [HwanChang0106/Qwen4-35B-A3B-value-grounded-midtrain-docs](https://huggingface.co/HwanChang0106/Qwen4-35B-A3B-value-grounded-midtrain-docs)
-- [HwanChang0106/Qwen4-35B-A3B-value-grounded-midtrain-RL](https://huggingface.co/HwanChang0106/Qwen4-35B-A3B-value-grounded-midtrain-RL)
-- [HwanChang0106/Qwen4-35B-A3B-value-grounded-midtrain-SFT](https://huggingface.co/HwanChang0106/Qwen4-35B-A3B-value-grounded-midtrain-SFT)
-- [HwanChang0106/Qwen4-35B-A3B-value-grounded-no-midtrain-RL](https://huggingface.co/HwanChang0106/Qwen4-35B-A3B-value-grounded-no-midtrain-RL)
-- [HwanChang0106/Qwen4-35B-A3B-value-grounded-no-midtrain-SFT](https://huggingface.co/HwanChang0106/Qwen4-35B-A3B-value-grounded-no-midtrain-SFT)
-- [iadityavikram/adrekha](https://huggingface.co/iadityavikram/adrekha)
-- [IAmGodIAm/alt2-failure-mode-gemma-3-4b-lora](https://huggingface.co/IAmGodIAm/alt2-failure-mode-gemma-3-4b-lora) · google/gemma-3-4b-it · gemma
-- [imraghava/smollm2-135m-loan-notes-lora](https://huggingface.co/imraghava/smollm2-135m-loan-notes-lora) · HuggingFaceTB/SmolLM2-135M-Instruct
-- [irenkadj/mamaylm-4b-ukr-math-sft-v2](https://huggingface.co/irenkadj/mamaylm-4b-ukr-math-sft-v2) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [Ishaan1309/qwen3-1.7b-gst-header-lora](https://huggingface.co/Ishaan1309/qwen3-1.7b-gst-header-lora) · Qwen/Qwen3-1.7B
-- [islemhu/qwen2.5-1.5b-trip-extractor-lora](https://huggingface.co/islemhu/qwen2.5-1.5b-trip-extractor-lora) · Qwen/Qwen2.5-1.5B-Instruct
-- [ivan1234eer/mamay-ucu-hw4-lora](https://huggingface.co/ivan1234eer/mamay-ucu-hw4-lora)
-- [Jalileus/qwen35-0.8b-toolcall-lora](https://huggingface.co/Jalileus/qwen35-0.8b-toolcall-lora) · Qwen/Qwen3.5-0.8B
-- [jamesgongyc/gemma-4-26b-a4b-weight-programming-lora](https://huggingface.co/jamesgongyc/gemma-4-26b-a4b-weight-programming-lora) · google/gemma-4-26B-A4B-it · apache-2.0
-- [Jankutaja/evelyn-noir-lora](https://huggingface.co/Jankutaja/evelyn-noir-lora)
-- [jay2219/adaption_indian_financial_reconciliat](https://huggingface.co/jay2219/adaption_indian_financial_reconciliat) · Qwen/Qwen3.5-4B · other
-- [jaya6400/nookshift-qwen3-4b-lora](https://huggingface.co/jaya6400/nookshift-qwen3-4b-lora) · Qwen/Qwen3-4B-Instruct-2507
-- [jayEngineered/mouse-inkling2-mini-boons-lora](https://huggingface.co/jayEngineered/mouse-inkling2-mini-boons-lora)
-- [JCob0577/CAI](https://huggingface.co/JCob0577/CAI) · Qwen/Qwen3-8B-Base · apache-2.0
-- [JCob0577/CAI-gguf](https://huggingface.co/JCob0577/CAI-gguf) · Qwen/Qwen3-8B-Base · apache-2.0
-- [JCob0577/CAI-lora](https://huggingface.co/JCob0577/CAI-lora) · Qwen/Qwen3-8B-Base · apache-2.0
-- [jerry07y/qwen3-8b-jerry-lora](https://huggingface.co/jerry07y/qwen3-8b-jerry-lora) · unsloth/Qwen3-8B-unsloth-bnb-4bit
-- [jiutianbaili/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/jiutianbaili/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [jjimnz11/s7-qwen-soporte](https://huggingface.co/jjimnz11/s7-qwen-soporte) · Qwen/Qwen3-0.6B · apache-2.0
-- [k2jysy/qwen3-8b-jerry-lora](https://huggingface.co/k2jysy/qwen3-8b-jerry-lora) · unsloth/Qwen3-8B-unsloth-bnb-4bit
-- [Kabeer0410/assignment-3-dd-jobs](https://huggingface.co/Kabeer0410/assignment-3-dd-jobs) · Qwen/Qwen3-0.6B
-- [Kamome33/myh_moss_v3](https://huggingface.co/Kamome33/myh_moss_v3) · OpenMOSS-Team/MOSS-Image-Base · other
-- [kanishk001/qwen3-1.7b-hinglish-complaint-lora](https://huggingface.co/kanishk001/qwen3-1.7b-hinglish-complaint-lora) · Qwen/Qwen3-1.7B · apache-2.0
-- [KaplyshOlha/MamayLM-Gemma-3-4B-uk-math5-lora](https://huggingface.co/KaplyshOlha/MamayLM-Gemma-3-4B-uk-math5-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
-- [kartikpathak100/brieflocal-qwen2.5-7b-lora](https://huggingface.co/kartikpathak100/brieflocal-qwen2.5-7b-lora) · Qwen/Qwen2.5-7B-Instruct · apache-2.0
-- [KavyaY0407/adaption_poise_workplace_boundary_rew](https://huggingface.co/KavyaY0407/adaption_poise_workplace_boundary_rew) · Qwen/Qwen3.5-2B · other
-- [kefallrain/moss-sft-turbo-v1](https://huggingface.co/kefallrain/moss-sft-turbo-v1) · apache-2.0
-- [KiraPGR/Krea-2-chibi-sketch](https://huggingface.co/KiraPGR/Krea-2-chibi-sketch) · krea/Krea-2-Raw · other
-- [kongclaves/aerocause-llama4-scout-17b-lora](https://huggingface.co/kongclaves/aerocause-llama4-scout-17b-lora)
-- [kongclaves/aerocause-qwen3-4b-multilingual-lora](https://huggingface.co/kongclaves/aerocause-qwen3-4b-multilingual-lora)
-- [kongclaves/aerocause-qwen3-4b-v2-lora](https://huggingface.co/kongclaves/aerocause-qwen3-4b-v2-lora)
-- [KOTAYE/MamayLM-4B-uk-math5-pot-lora](https://huggingface.co/KOTAYE/MamayLM-4B-uk-math5-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [kryvulia/ucu-gec-qwen3-4b-lora](https://huggingface.co/kryvulia/ucu-gec-qwen3-4b-lora) · Qwen/Qwen3-4B-Instruct-2507
-- [kryvulia/ucu-gec-qwen3-4b-lora-chunks](https://huggingface.co/kryvulia/ucu-gec-qwen3-4b-lora-chunks) · Qwen/Qwen3-4B-Instruct-2507
-- [l52mas/canary-1b-flash-nahuatl-azz-es-ast-lora](https://huggingface.co/l52mas/canary-1b-flash-nahuatl-azz-es-ast-lora) · nvidia/canary-1b-flash
-- [l52mas/canary-1b-flash-nahuatl-azz-es-ast-lora-from-full-en](https://huggingface.co/l52mas/canary-1b-flash-nahuatl-azz-es-ast-lora-from-full-en) · l52mas/canary-1b-flash-nahuatl-azz-full-en
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [lacdescignes/whisper-medium-tunisian-lora](https://huggingface.co/lacdescignes/whisper-medium-tunisian-lora) · apache-2.0
-- [Languangxun/sm703](https://huggingface.co/Languangxun/sm703) · deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B
-- [lihaoxin2020/qwen3.5-9b-pse-sft-actiononly64k-lora-replay](https://huggingface.co/lihaoxin2020/qwen3.5-9b-pse-sft-actiononly64k-lora-replay) · Qwen/Qwen3.5-9B · apache-2.0
-- [lihaoxin2020/qwen3.5-9b-pse-sft-fullcot64k-lora](https://huggingface.co/lihaoxin2020/qwen3.5-9b-pse-sft-fullcot64k-lora) · Qwen/Qwen3.5-9B · apache-2.0
-- [lihaoxin2020/qwen3.5-9b-pse-sft-fullcot64k-lora-replay](https://huggingface.co/lihaoxin2020/qwen3.5-9b-pse-sft-fullcot64k-lora-replay) · Qwen/Qwen3.5-9B · apache-2.0
-- [lilialania/gemma-3-4b-ukrainian-math-lora-final](https://huggingface.co/lilialania/gemma-3-4b-ukrainian-math-lora-final) · google/gemma-3-4b-it
-- [littleceasar/krea2_lora_training_2762538-v6.1](https://huggingface.co/littleceasar/krea2_lora_training_2762538-v6.1)
-- [ljs0130/wku2026-20252082](https://huggingface.co/ljs0130/wku2026-20252082) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
-- [Losersock/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/Losersock/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [luftboud/MamayLM-Gemma-3-4B-IT-v1.0-ukr-school-math-sft](https://huggingface.co/luftboud/MamayLM-Gemma-3-4B-IT-v1.0-ukr-school-math-sft) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [Luzefik/mamaylm-4b-uk-math5](https://huggingface.co/Luzefik/mamaylm-4b-uk-math5) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [Lx39/pa-epi-qwen3-14b-lora](https://huggingface.co/Lx39/pa-epi-qwen3-14b-lora)
-- [Lx39/qwen3-14b-enterprise-json-lora](https://huggingface.co/Lx39/qwen3-14b-enterprise-json-lora) · Qwen/Qwen3-14B · apache-2.0
-- [Lx39/qwen4-35b-a3b-enterprise-json-lora](https://huggingface.co/Lx39/qwen4-35b-a3b-enterprise-json-lora) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [madhajjer/Spark-X2.6-4B-Go-SFT-GGUF](https://huggingface.co/madhajjer/Spark-X2.6-4B-Go-SFT-GGUF) · XHToken/Spark-X2.6-4B · apache-2.0
-- [mahimnp/sunlight-ministral-8b](https://huggingface.co/mahimnp/sunlight-ministral-8b) · mistralai/Ministral-3-8B-Instruct-2512-BF16
-- [maleekaa123/qwen2.5-1.5b-title-lora](https://huggingface.co/maleekaa123/qwen2.5-1.5b-title-lora) · Qwen/Qwen2.5-1.5B-Instruct
-- [ManyaKh-10/qwen2.5-1.5b-countdown-grpo-lora](https://huggingface.co/ManyaKh-10/qwen2.5-1.5b-countdown-grpo-lora) · Qwen/Qwen2.5-1.5B-Instruct
-- [MaogeDev/SENS-14B](https://huggingface.co/MaogeDev/SENS-14B) · Qwen/Qwen3-14B-Base
-- [Mariia-Hamaniuk/MamayLM-4B-uk-math-pot-lora](https://huggingface.co/Mariia-Hamaniuk/MamayLM-4B-uk-math-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [Marko-Zenon/Gemma-3-4B-IT-Ukrainian-Math-LoRA](https://huggingface.co/Marko-Zenon/Gemma-3-4B-IT-Ukrainian-Math-LoRA) · google/gemma-3-4b-it · gemma
-- [MarkZhang0520/RiverGPT-Coder-1.5B](https://huggingface.co/MarkZhang0520/RiverGPT-Coder-1.5B) · Qwen/Qwen2.5-Coder-1.5B
-- [MarkZhang0520/RiverGPT-Coder-1.5B-LoRA](https://huggingface.co/MarkZhang0520/RiverGPT-Coder-1.5B-LoRA) · Qwen/Qwen2.5-Coder-1.5B · apache-2.0
-- [Marta-Kosiv/MamayLM-4B-uk-math-tool-lora](https://huggingface.co/Marta-Kosiv/MamayLM-4B-uk-math-tool-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [mawbbot/mawbt-qwen05b-bugfeature](https://huggingface.co/mawbbot/mawbt-qwen05b-bugfeature) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-claimdetection](https://huggingface.co/mawbbot/mawbt-qwen05b-claimdetection) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-openbookqa](https://huggingface.co/mawbbot/mawbt-qwen05b-openbookqa) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-wikiqa](https://huggingface.co/mawbbot/mawbt-qwen05b-wikiqa) · Qwen/Qwen2.5-0.5B
-- [Maxkuo/Qwen3-ASR-0.6B-zh-TW](https://huggingface.co/Maxkuo/Qwen3-ASR-0.6B-zh-TW)
-- [Maxkuo/Qwen3-ASR-1.7B-zh-TW](https://huggingface.co/Maxkuo/Qwen3-ASR-1.7B-zh-TW)
-- [Metapixels/kliq-ink-ltx-lora](https://huggingface.co/Metapixels/kliq-ink-ltx-lora)
-- [MISLab-MiiSLab/pi05_grasp-fan_Le-012-1_15k_v1_Lora](https://huggingface.co/MISLab-MiiSLab/pi05_grasp-fan_Le-012-1_15k_v1_Lora)
-- [MISLab-MiiSLab/pi05_grasp-fan_Le-012-5_15k_v1_Lora](https://huggingface.co/MISLab-MiiSLab/pi05_grasp-fan_Le-012-5_15k_v1_Lora)
-- [MMert123/UniCoT-RushHour-LoRA](https://huggingface.co/MMert123/UniCoT-RushHour-LoRA)
-- [mohammedjunaidKhan980/clauseguard-india-qwen3-4b-lora](https://huggingface.co/mohammedjunaidKhan980/clauseguard-india-qwen3-4b-lora) · Qwen/Qwen3-4B-Base
-- [mohinska/gemma-3-4b-it-ua-grade5-math-lora](https://huggingface.co/mohinska/gemma-3-4b-it-ua-grade5-math-lora) · google/gemma-3-4b-it · gemma
-- [mohinska/mamaylm-gemma-3-4b-it-ua-grade5-math-lora-program](https://huggingface.co/mohinska/mamaylm-gemma-3-4b-it-ua-grade5-math-lora-program) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
-- [mohinska/mmcqa-lora_r16_n10000](https://huggingface.co/mohinska/mmcqa-lora_r16_n10000) · Qwen/Qwen3-VL-4B-Instruct
-- [Mostafa-789/customer-support-qwen3-4b-lora](https://huggingface.co/Mostafa-789/customer-support-qwen3-4b-lora)
-- [mradermacher/charak-27b-2612-GGUF](https://huggingface.co/mradermacher/charak-27b-2612-GGUF) · hitl-systems/charak-27b-2612 · cc-by-nc-sa-4.0
-- [mradermacher/claimshield-qwen3.5-4b-GGUF](https://huggingface.co/mradermacher/claimshield-qwen3.5-4b-GGUF) · aakanksha0205/claimshield-qwen3.5-4b
-- [mradermacher/IteraCoder-9B-Adaptive-GGUF](https://huggingface.co/mradermacher/IteraCoder-9B-Adaptive-GGUF)
-- [mradermacher/IteraCoder-9B-Adaptive-i1-GGUF](https://huggingface.co/mradermacher/IteraCoder-9B-Adaptive-i1-GGUF)
-- [mradermacher/Llama-pediatrie-triage-Qwen3.5-0.8B-GRPO-GGUF](https://huggingface.co/mradermacher/Llama-pediatrie-triage-Qwen3.5-0.8B-GRPO-GGUF)
-- [mradermacher/MamayLM-Gemma-3-4B-IT-v1.0-ukr-school-math-sft-GGUF](https://huggingface.co/mradermacher/MamayLM-Gemma-3-4B-IT-v1.0-ukr-school-math-sft-GGUF) · luftboud/MamayLM-Gemma-3-4B-IT-v1.0-ukr-school-math-sft
-- [mradermacher/MamayLM-Gemma-3-4B-IT-v1.0-ukr-school-math-sft-i1-GGUF](https://huggingface.co/mradermacher/MamayLM-Gemma-3-4B-IT-v1.0-ukr-school-math-sft-i1-GGUF) · luftboud/MamayLM-Gemma-3-4B-IT-v1.0-ukr-school-math-sft
-- [mradermacher/ngo-nepali-llm-12b-GGUF](https://huggingface.co/mradermacher/ngo-nepali-llm-12b-GGUF)
-- [mradermacher/Qwen4-35B-A3B-Uncensored-RP-i1-GGUF](https://huggingface.co/mradermacher/Qwen4-35B-A3B-Uncensored-RP-i1-GGUF) · Shifusen/Qwen4-35B-A3B-Uncensored-RP
-- [mradermacher/songwriter-e4b-GGUF](https://huggingface.co/mradermacher/songwriter-e4b-GGUF) · Vortexal2/songwriter-e4b · apache-2.0
-- [mradermacher/tenthman-v1-GGUF](https://huggingface.co/mradermacher/tenthman-v1-GGUF) · AIArch242/tenthman-v1 · apache-2.0
-- [mradermacher/webhands-gptoss-20b-GGUF](https://huggingface.co/mradermacher/webhands-gptoss-20b-GGUF)
-- [mrwhoisthis/gpt-oss-20b-loop-program-output](https://huggingface.co/mrwhoisthis/gpt-oss-20b-loop-program-output) · openai/gpt-oss-20b
-- [mrwhoisthis/gpt-oss-20b-program-output-lora](https://huggingface.co/mrwhoisthis/gpt-oss-20b-program-output-lora) · openai/gpt-oss-20b
-- [MURALIDHARSM/CAMPUS-AI-Qwen3.5-2B-LoRA](https://huggingface.co/MURALIDHARSM/CAMPUS-AI-Qwen3.5-2B-LoRA) · Qwen/Qwen3.5-2B
-- [MyselfSK048/hinglish-complaint-extractor-qwen3-0.6b-lora](https://huggingface.co/MyselfSK048/hinglish-complaint-extractor-qwen3-0.6b-lora) · Qwen/Qwen3-0.6B · apache-2.0
-- [Nbunberry/1daye](https://huggingface.co/Nbunberry/1daye) · krea/Krea-2-Raw · apache-2.0
-- [nclam/vbhc-v1-8b](https://huggingface.co/nclam/vbhc-v1-8b) · mlx-community/Qwen3-8B-4bit
-- [ndkhanhus27/mmcultureqa-qwen2.5-vl-3b-lora](https://huggingface.co/ndkhanhus27/mmcultureqa-qwen2.5-vl-3b-lora)
-- [Nekodeus/neko-korean10-sd15-v1](https://huggingface.co/Nekodeus/neko-korean10-sd15-v1) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [Nekodeus/neko-korean9-zimage-turbo-v1](https://huggingface.co/Nekodeus/neko-korean9-zimage-turbo-v1) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
-- [neonforestmist/ropemover-sft-grpo-v2-qwen25-3b](https://huggingface.co/neonforestmist/ropemover-sft-grpo-v2-qwen25-3b) · Qwen/Qwen2.5-3B-Instruct
-- [Neurips-2026-MLIntern-Repro/neurips26-rl-env-2605.13383-ring-transport-qwen3-4b-grpo](https://huggingface.co/Neurips-2026-MLIntern-Repro/neurips26-rl-env-2605.13383-ring-transport-qwen3-4b-grpo)
-- [nikhilbhima/Shield-9B-LoRA](https://huggingface.co/nikhilbhima/Shield-9B-LoRA) · Qwen/Qwen3.5-9B · apache-2.0
-- [nokolora/ff14-dancing-green](https://huggingface.co/nokolora/ff14-dancing-green) · circlestone-labs/Anima · cc0-1.0
-- [NolanCC/arduino-maker-qwen3-4b](https://huggingface.co/NolanCC/arduino-maker-qwen3-4b)
-- [notfakerv/RV-Cyber-Mini-1](https://huggingface.co/notfakerv/RV-Cyber-Mini-1)
-- [oberoi12/Llama-PropIntent-Qwen2.5-3B-QLoRA](https://huggingface.co/oberoi12/Llama-PropIntent-Qwen2.5-3B-QLoRA)
-- [odyn-network/workercomp-8b-lora-rank8-v1](https://huggingface.co/odyn-network/workercomp-8b-lora-rank8-v1) · mistralai/Ministral-8B-Instruct-2410
-- [ohinska/gemma-3-4b-it-ua-grade5-math-lora-tool](https://huggingface.co/ohinska/gemma-3-4b-it-ua-grade5-math-lora-tool) · google/gemma-3-4b-it · gemma
-- [ohjohn/qwen2.5-3b-win-sre-lora](https://huggingface.co/ohjohn/qwen2.5-3b-win-sre-lora)
-- [Onlychard/gemma-3-4b-kmit-math5-lora](https://huggingface.co/Onlychard/gemma-3-4b-kmit-math5-lora) · google/gemma-3-4b-it · gemma
-- [OpenInline/Qwen2.5-Coder-1.5B-Go-FIM-LoRA](https://huggingface.co/OpenInline/Qwen2.5-Coder-1.5B-Go-FIM-LoRA) · Qwen/Qwen2.5-Coder-1.5B
-- [OpenInline/Qwen2.5-Coder-7B-Go-FIM-LoRA](https://huggingface.co/OpenInline/Qwen2.5-Coder-7B-Go-FIM-LoRA) · Qwen/Qwen2.5-Coder-7B · apache-2.0
-- [Pallavi8454/adaption_crash_log_fix_json](https://huggingface.co/Pallavi8454/adaption_crash_log_fix_json) · Qwen/Qwen3-4B-Base · other
-- [Panda512/pi05-source_x-49680-1208](https://huggingface.co/Panda512/pi05-source_x-49680-1208)
-- [Panda512/pi05-source_xt-49680-1208](https://huggingface.co/Panda512/pi05-source_xt-49680-1208)
-- [pasichnykpn/mamaylm-4b-uk-math-lora](https://huggingface.co/pasichnykpn/mamaylm-4b-uk-math-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [PerfectRahul/qwen3-1.7b-hinglish-complaints-lora](https://huggingface.co/PerfectRahul/qwen3-1.7b-hinglish-complaints-lora) · Qwen/Qwen3-1.7B
-- [PeterGara/ming-image-0.2-turbo-lora](https://huggingface.co/PeterGara/ming-image-0.2-turbo-lora) · inclusionAI/Ming-Image-0.2-Design
-- [Pkf12341/qwen3-0.6b-hinglish-complaint-lora](https://huggingface.co/Pkf12341/qwen3-0.6b-hinglish-complaint-lora) · Qwen/Qwen3-0.6B
-- [polluvl/MamayLM-4B-ua-school-math-lora](https://huggingface.co/polluvl/MamayLM-4B-ua-school-math-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [ppegiosk/gello_thermal_close_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch1_rank32](https://huggingface.co/ppegiosk/gello_thermal_close_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch1_rank32)
-- [ppegiosk/gello_thermal_close_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch2_rank32](https://huggingface.co/ppegiosk/gello_thermal_close_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch2_rank32)
-- [ppegiosk/gello_thermal_close_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32](https://huggingface.co/ppegiosk/gello_thermal_close_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32)
-- [ppegiosk/gello_thermal_close_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32](https://huggingface.co/ppegiosk/gello_thermal_close_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32)
-- [ppegiosk/gello_thermal_open_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32](https://huggingface.co/ppegiosk/gello_thermal_open_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32)
-- [ppegiosk/gello_thermal_open_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32](https://huggingface.co/ppegiosk/gello_thermal_open_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32)
-- [ppegiosk/gello_tube_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch1_rank32](https://huggingface.co/ppegiosk/gello_tube_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch1_rank32)
-- [ppegiosk/gello_tube_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch2_rank32](https://huggingface.co/ppegiosk/gello_tube_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch2_rank32)
-- [Pranavqwerty/text2sql-qwen-lora](https://huggingface.co/Pranavqwerty/text2sql-qwen-lora) · Qwen/Qwen2.5-Coder-1.5B-Instruct
-- [pratyush1106/qwen3-0.6b-gst-header-lora](https://huggingface.co/pratyush1106/qwen3-0.6b-gst-header-lora)
-- [pratyush1106/qwen3-1.7b-gst-header-lora](https://huggingface.co/pratyush1106/qwen3-1.7b-gst-header-lora)
-- [PurpleYoba/qwen4-35b-a3b-uncensored-cyber-lora-gsq-rco-iq3-s](https://huggingface.co/PurpleYoba/qwen4-35b-a3b-uncensored-cyber-lora-gsq-rco-iq3-s) · Blackfrost-AI/Cyber-Frost-35B
-- [pvdyck/minimax-h3-age-slider-v2](https://huggingface.co/pvdyck/minimax-h3-age-slider-v2)
-- [radishtiger/EXAONE-MedCalc-Verified-NR-SFT-LoRA-100pct](https://huggingface.co/radishtiger/EXAONE-MedCalc-Verified-NR-SFT-LoRA-100pct) · LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct
-- [radishtiger/EXAONE-MedCalc-Verified-R-SFT-LoRA-100pct](https://huggingface.co/radishtiger/EXAONE-MedCalc-Verified-R-SFT-LoRA-100pct) · LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct
-- [Raghavendra1105/ISRO_details](https://huggingface.co/Raghavendra1105/ISRO_details) · Qwen/Qwen2.5-0.5B-Instruct
-- [rajayush143/cs182finalproject](https://huggingface.co/rajayush143/cs182finalproject) · Qwen/Qwen3.5-0.8B · apache-2.0
-- [Rajyavardhan-18/qwen3-0.6b-jobpost-lora](https://huggingface.co/Rajyavardhan-18/qwen3-0.6b-jobpost-lora) · Qwen/Qwen3-0.6B
-- [rawace/gemma-4-26b-a4b-forecaster-lora](https://huggingface.co/rawace/gemma-4-26b-a4b-forecaster-lora) · google/gemma-4-26B-A4B-it · gemma
-- [rick00767/cando-qwen3.5-9b-grpo-lora](https://huggingface.co/rick00767/cando-qwen3.5-9b-grpo-lora)
-- [Riseify/qwen3-4b-counting-orchestrator-lora](https://huggingface.co/Riseify/qwen3-4b-counting-orchestrator-lora) · Qwen/Qwen3-4B-Instruct-2507
-- [rishavgsv/digital-darwin-section-b-lora](https://huggingface.co/rishavgsv/digital-darwin-section-b-lora) · Qwen/Qwen3-0.6B
-- [Rizz342/code-explainer-lora](https://huggingface.co/Rizz342/code-explainer-lora) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
-- [rSalone/Qwen4-35B-A3B-uncensored-JA-SFTv3-e3-LoRA](https://huggingface.co/rSalone/Qwen4-35B-A3B-uncensored-JA-SFTv3-e3-LoRA)
-- [rtz-ai/whisper-levantine-lora-recipe](https://huggingface.co/rtz-ai/whisper-levantine-lora-recipe) · oddadmix/whisper-large-v3-arabic-dialectal-v2
-- [rudkoLA/gemma-3-4b-uk-math-pal-exp2a_sft_distilled](https://huggingface.co/rudkoLA/gemma-3-4b-uk-math-pal-exp2a_sft_distilled) · google/gemma-3-4b-it · gemma
-- [RunningHubAI/rh-2059203224716005378-lora](https://huggingface.co/RunningHubAI/rh-2059203224716005378-lora)
-- [RunningHubAI/rh-2083068474976456705-lora](https://huggingface.co/RunningHubAI/rh-2083068474976456705-lora)
-- [RunningHubAI/rh-krea2-006-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-006-2500-lora)
-- [RunningHubAI/rh-krea2-037-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-037-2500-lora)
-- [RunningHubAI/rh-krea2-073-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-073-2500-lora)
-- [RunningHubAI/rh-krea2-33-10000-lora](https://huggingface.co/RunningHubAI/rh-krea2-33-10000-lora)
-- [RunningHubAI/rh-moss-snowc-moss-lora](https://huggingface.co/RunningHubAI/rh-moss-snowc-moss-lora)
-- [RunningHubAI/rh-xing-lora](https://huggingface.co/RunningHubAI/rh-xing-lora)
-- [saaaxxx/ward-watch-round2-messy-grpo-wc](https://huggingface.co/saaaxxx/ward-watch-round2-messy-grpo-wc) · Qwen/Qwen3-4B-Instruct-2507
-- [saksornr/robot-artist-glimmer-grid](https://huggingface.co/saksornr/robot-artist-glimmer-grid) · meta-models/Muse-Glimmer-30B
-- [saksornr/robot-artist-glimmer-lora](https://huggingface.co/saksornr/robot-artist-glimmer-lora) · meta-models/Muse-Glimmer-30B
-- [Sansh8931/qwen3-1.7b-jobpost-lora](https://huggingface.co/Sansh8931/qwen3-1.7b-jobpost-lora) · Qwen/Qwen3-1.7B · apache-2.0
-- [ScAGI/halo-qwen4-35b-maths-lora](https://huggingface.co/ScAGI/halo-qwen4-35b-maths-lora)
-- [SCAREDOFTHESIX/qwen3-4b-avito-price-fold0](https://huggingface.co/SCAREDOFTHESIX/qwen3-4b-avito-price-fold0) · Qwen/Qwen3-4B-Instruct-2507
-- [SCAREDOFTHESIX/qwen3-4b-avito-price-fold1](https://huggingface.co/SCAREDOFTHESIX/qwen3-4b-avito-price-fold1) · Qwen/Qwen3-4B-Instruct-2507
-- [Shakata/7sve7a_lora](https://huggingface.co/Shakata/7sve7a_lora)
-- [Shifusen/Qwen4-35B-A3B-Uncensored-RP-DPO](https://huggingface.co/Shifusen/Qwen4-35B-A3B-Uncensored-RP-DPO) · OpenUncensored/Qwen4-35B-A3B-Uncensored
-- [Signalistics/Swift-Qwen4-35B-A3B-harness-adapters-hipfire](https://huggingface.co/Signalistics/Swift-Qwen4-35B-A3B-harness-adapters-hipfire) · Qwen/Qwen4-35B-A3B
-- [simaai/Gemma-4-E2B-it-parking-assist-a16w8-4](https://huggingface.co/simaai/Gemma-4-E2B-it-parking-assist-a16w8-4) · google/gemma-4-E2B-it
-- [simaai/Gemma-4-E4B-it-parking-assist-a16w8-4](https://huggingface.co/simaai/Gemma-4-E4B-it-parking-assist-a16w8-4) · google/gemma-4-E4B-it
-- [SIYAKSARES/review-intelligence-qwen3-0.6b-dpo-lora](https://huggingface.co/SIYAKSARES/review-intelligence-qwen3-0.6b-dpo-lora) · Qwen/Qwen3-0.6B · gemma
-- [SIYAKSARES/review-intelligence-qwen3-0.6b-sft-lora](https://huggingface.co/SIYAKSARES/review-intelligence-qwen3-0.6b-sft-lora) · Qwen/Qwen3-0.6B · gemma
-- [SIYAKSARES/review-intelligence-qwen3-1.7b-sft-lora](https://huggingface.co/SIYAKSARES/review-intelligence-qwen3-1.7b-sft-lora) · Qwen/Qwen3-1.7B · gemma
-- [Skazo1/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/Skazo1/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [somnathdas9733/adaption_multilingual_ecommerce_support](https://huggingface.co/somnathdas9733/adaption_multilingual_ecommerce_support) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
-- [soumyarupsarkar/DeepSeek-V4.1-Flash-1017-Keys-Penance](https://huggingface.co/soumyarupsarkar/DeepSeek-V4.1-Flash-1017-Keys-Penance)
-- [spereima/ucu-hw4-code-distilled-lora](https://huggingface.co/spereima/ucu-hw4-code-distilled-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [spereima/ucu-hw4-math-lora](https://huggingface.co/spereima/ucu-hw4-math-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [Srija9632/adaption_indian_civil_case_extraction](https://huggingface.co/Srija9632/adaption_indian_civil_case_extraction) · Qwen/Qwen3.5-4B · other
-- [Srija9632/adaption_indian_civil_dispute_extract](https://huggingface.co/Srija9632/adaption_indian_civil_dispute_extract) · Qwen/Qwen3.5-4B · other
-- [ssychak/mamaylm-4b-ukr-math5-lora](https://huggingface.co/ssychak/mamaylm-4b-ukr-math5-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
-- [StatsGary/qwen2.5-0.5b-ticket-json-lora](https://huggingface.co/StatsGary/qwen2.5-0.5b-ticket-json-lora) · Qwen/Qwen2.5-0.5B-Instruct
-- [sumit961103/qwen3-0.6b-gst-invoice-extraction-lora](https://huggingface.co/sumit961103/qwen3-0.6b-gst-invoice-extraction-lora) · Qwen/Qwen3-0.6B · apache-2.0
-- [Suraj527/Qwen3.5-4B-StructExtract](https://huggingface.co/Suraj527/Qwen3.5-4B-StructExtract) · Qwen/Qwen3.5-4B · apache-2.0
-- [Suraj527/Qwen3.5-9B-StructExtract](https://huggingface.co/Suraj527/Qwen3.5-9B-StructExtract) · Qwen/Qwen3.5-9B · apache-2.0
-- [swaggerlatino/dpdp-shield-qwen3.5-2b-lora-v1](https://huggingface.co/swaggerlatino/dpdp-shield-qwen3.5-2b-lora-v1) · Qwen/Qwen3.5-2B · apache-2.0
-- [swapnilb007/qwen2.5-coder-3b-frontend](https://huggingface.co/swapnilb007/qwen2.5-coder-3b-frontend) · Qwen/Qwen2.5-Coder-3B-Instruct
-- [Tacomunxher/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/Tacomunxher/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [Tatiwuli/redundant_html_dpo_training2](https://huggingface.co/Tatiwuli/redundant_html_dpo_training2) · Qwen/Qwen3-14B
-- [tekneenes/Agent-Bilge-9B-v1-LoRA](https://huggingface.co/tekneenes/Agent-Bilge-9B-v1-LoRA)
-- [tekneenes/CyberSec-Bilge-9B-v1-LoRA](https://huggingface.co/tekneenes/CyberSec-Bilge-9B-v1-LoRA) · BILGEM-AI/Bilge-9B-base · other
-- [tekneenes/RaceOfTech-Bilge-9B-Instruct-v1-LoRA](https://huggingface.co/tekneenes/RaceOfTech-Bilge-9B-Instruct-v1-LoRA)
-- [Ternweft/Kwen2.2-4B](https://huggingface.co/Ternweft/Kwen2.2-4B) · Qwen/Qwen3.5-4B
-- [ThakiCloud/ThakiEdu-ExamMath-1.7B-v0.1](https://huggingface.co/ThakiCloud/ThakiEdu-ExamMath-1.7B-v0.1) · Qwen/Qwen3-1.7B · apache-2.0
-- [ThakiCloud/ThakiImage-Edit-FewStep-v0.1](https://huggingface.co/ThakiCloud/ThakiImage-Edit-FewStep-v0.1) · black-forest-labs/FLUX.2-klein-4B · apache-2.0
-- [ThakiCloud/ThakiImage-FewStep-v0.2](https://huggingface.co/ThakiCloud/ThakiImage-FewStep-v0.2) · Qwen/Qwen-Image-2.1 · other
-- [Theharshvardhan/qwen3-0.6b-jobpost-json-lora](https://huggingface.co/Theharshvardhan/qwen3-0.6b-jobpost-json-lora) · apache-2.0
-- [Thisissamayah/meddroid-v9-complex](https://huggingface.co/Thisissamayah/meddroid-v9-complex) · google/medgemma-4b-it · other
-- [thunder717/saathi-qwen3-lora](https://huggingface.co/thunder717/saathi-qwen3-lora) · Qwen/Qwen3-0.6B
-- [toiar/Ri-Gemma-26B-A4B-Khasi-lora](https://huggingface.co/toiar/Ri-Gemma-26B-A4B-Khasi-lora)
-- [Torquey247/qwen3-0.6b-npm-cypher-lora](https://huggingface.co/Torquey247/qwen3-0.6b-npm-cypher-lora) · mlx-community/Qwen3-0.6B-4bit
-- [tz1211/Llama-3.1-8B-Instruct-lora-sycophancy-updating](https://huggingface.co/tz1211/Llama-3.1-8B-Instruct-lora-sycophancy-updating) · meta-llama/Llama-3.1-8B-Instruct
-- [ulanvamos/kumru-2b-tr-autocomplete-gguf](https://huggingface.co/ulanvamos/kumru-2b-tr-autocomplete-gguf) · vngrs/Kumru-2B-Base · apache-2.0
-- [unigilby/DeepSeek-V4.1-Flash-UNCENSORED-lora](https://huggingface.co/unigilby/DeepSeek-V4.1-Flash-UNCENSORED-lora) · deepseek-ai/DeepSeek-V4.1-Flash
-- [ursuswh/psmith-qwen2.5-coder-7b-rlvr-v4](https://huggingface.co/ursuswh/psmith-qwen2.5-coder-7b-rlvr-v4)
-- [uykgf/azurielle-krea2](https://huggingface.co/uykgf/azurielle-krea2) · krea/Krea-2-Raw · apache-2.0
-- [uykgf/violethielle-krea2](https://huggingface.co/uykgf/violethielle-krea2) · krea/Krea-2-Raw · apache-2.0
-- [Vedant3907/Hinglish-Commentary-Gemma-4-31B-LoRA](https://huggingface.co/Vedant3907/Hinglish-Commentary-Gemma-4-31B-LoRA)
-- [venusleeyous/xiaoling-moss-lora](https://huggingface.co/venusleeyous/xiaoling-moss-lora)
-- [verycoololiver/Nanbeige4.3-3B-Opus-4.7-Reasoning-Distill-GGUF](https://huggingface.co/verycoololiver/Nanbeige4.3-3B-Opus-4.7-Reasoning-Distill-GGUF)
-- [verycoololiver/Nanbeige4.3-3B-Opus-4.7-Reasoning-Distill-LoRA](https://huggingface.co/verycoololiver/Nanbeige4.3-3B-Opus-4.7-Reasoning-Distill-LoRA)
-- [Vinayak761/adaption_paisa_wapas_seed_csv](https://huggingface.co/Vinayak761/adaption_paisa_wapas_seed_csv) · Qwen/Qwen3-4B-Base · other
-- [vt231dmyu/qwen3-1.7b-ua-gec-lora](https://huggingface.co/vt231dmyu/qwen3-1.7b-ua-gec-lora) · Qwen/Qwen3-1.7B
-- [Xiaoshan2588/tharinai-khmer-lora-v1](https://huggingface.co/Xiaoshan2588/tharinai-khmer-lora-v1)
-- [XueLinBai/Driving-MoE](https://huggingface.co/XueLinBai/Driving-MoE)
-- [YakovenkoOlena/mamaylm-4b-uk-math5-qwen-distill-lora](https://huggingface.co/YakovenkoOlena/mamaylm-4b-uk-math5-qwen-distill-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [YaraPechenenko/mamaylm-4b-uk-math-lora](https://huggingface.co/YaraPechenenko/mamaylm-4b-uk-math-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [yuljanvg/gemma-3-4b-it-ukr-math-pot-lora](https://huggingface.co/yuljanvg/gemma-3-4b-it-ukr-math-pot-lora) · google/gemma-3-4b-it · gemma
-- [YUPOLEE/arveno-reader-qwen3-1.7b](https://huggingface.co/YUPOLEE/arveno-reader-qwen3-1.7b) · Qwen/Qwen3-1.7B · apache-2.0
-- [yuriibobas/gemma-3-4b-it-uk-math5-synth-lora](https://huggingface.co/yuriibobas/gemma-3-4b-it-uk-math5-synth-lora) · google/gemma-3-4b-it
-- [yuriibobas/mamaylm-gemma-3-4b-uk-math5-synth-lora](https://huggingface.co/yuriibobas/mamaylm-gemma-3-4b-uk-math5-synth-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [zarytskyi/gemma-3-4b-it-uk-math-lora](https://huggingface.co/zarytskyi/gemma-3-4b-it-uk-math-lora) · google/gemma-3-4b-it · gemma
-- [zen0spd/Qwen4-35B-A3B-AB-UD-GGUF](https://huggingface.co/zen0spd/Qwen4-35B-A3B-AB-UD-GGUF)
+- [A24738/qwen3-8b-cwq876-webqsp-fullgt-lora-r96](../../_llms/hf/2026-12-12/c4/a24738--qwen3-8b-cwq876-webqsp-fullgt-lora-r96/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [A24738/qwen3-8b-webqsp-1k-lora-r96](../../_llms/hf/2026-12-12/b3/a24738--qwen3-8b-webqsp-1k-lora-r96/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [A24738/qwen3-8b-webqsp-full-lora-r96](../../_llms/hf/2026-12-12/ae/a24738--qwen3-8b-webqsp-full-lora-r96/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [AbraCadabrA24536/gemma-3-4b-uk-math5-lora](../../_llms/hf/2026-12-12/08/abracadabra24536--gemma-3-4b-uk-math5-lora/index.md) · google/gemma-3-4b-it
+- [afsozer/Veciz-26B-A4B](../../_llms/hf/2026-12-12/fe/afsozer--veciz-26b-a4b/index.md) · google/gemma-4-26B-A4B-it
+- [ahdilaw/synthetic-public-cpt-cnn](../../_llms/hf/2026-12-12/e9/ahdilaw--synthetic-public-cpt-cnn/index.md) · allenai/Olmo-3-1025-7B
+- [ahdilaw/synthetic-public-cpt-fox](../../_llms/hf/2026-12-12/65/ahdilaw--synthetic-public-cpt-fox/index.md) · allenai/Olmo-3-1025-7B
+- [ahdilaw/synthetic-public-gdm-dem](../../_llms/hf/2026-12-12/d2/ahdilaw--synthetic-public-gdm-dem/index.md) · allenai/Olmo-3-1025-7B
+- [ahdilaw/synthetic-public-gdm-rep](../../_llms/hf/2026-12-12/cb/ahdilaw--synthetic-public-gdm-rep/index.md) · allenai/Olmo-3-1025-7B
+- [ahdilaw/synthetic-public-sft-dem](../../_llms/hf/2026-12-12/0b/ahdilaw--synthetic-public-sft-dem/index.md) · allenai/Olmo-3-1025-7B
+- [ahdilaw/synthetic-public-sft-rep](../../_llms/hf/2026-12-12/b7/ahdilaw--synthetic-public-sft-rep/index.md) · allenai/Olmo-3-1025-7B
+- [AlephFunk/ludo-omni-01-3050-bundle](../../_llms/hf/2026-12-12/2c/alephfunk--ludo-omni-01-3050-bundle/index.md) · apache-2.0
+- [alex312312/gemma3-4b-ukr-math-pal-lora](../../_llms/hf/2026-12-12/ef/alex312312--gemma3-4b-ukr-math-pal-lora/index.md)
+- [always-rishikesh/adaption_india_cyber_scam_qa](../../_llms/hf/2026-12-12/d1/always-rishikesh--adaption_india_cyber_scam_qa/index.md)
+- [AnjaliChaurasiya200511/digital-darwin-hinglish-qwen3-lora](../../_llms/hf/2026-12-12/6b/anjalichaurasiya200511--digital-darwin-hinglish-qwen3-lora/index.md)
+- [Anurag1107/LoRA_Qwen](../../_llms/hf/2026-12-12/e2/anurag1107--lora_qwen/index.md) · Qwen/Qwen3.5-2B
+- [Anya23/udm_mbart_sents_v2_5484](../../_llms/hf/2026-12-12/e4/anya23--udm_mbart_sents_v2_5484/index.md) · facebook/mbart-large-50-many-to-many-mmt
+- [Anya23/udm_mbart_sft_sents_v2_7312](../../_llms/hf/2026-12-12/ad/anya23--udm_mbart_sft_sents_v2_7312/index.md) · facebook/mbart-large-50-many-to-many-mmt
+- [Anya23/udm_mbart_sft_sents_v2_8226](../../_llms/hf/2026-12-12/ba/anya23--udm_mbart_sft_sents_v2_8226/index.md) · facebook/mbart-large-50-many-to-many-mmt
+- [arensing3/qwen2.5-coder-7b-bird-exp1_ffn_attn_with_evidence](../../_llms/hf/2026-12-12/ad/arensing3--qwen2.5-coder-7b-bird-exp1_ffn_attn_with_evidence/index.md)
+- [arensing3/qwen2.5-coder-7b-bird-exp2_ffn_with_evidence](../../_llms/hf/2026-12-12/e3/arensing3--qwen2.5-coder-7b-bird-exp2_ffn_with_evidence/index.md)
+- [arensing3/qwen2.5-coder-7b-bird-exp3_attn_with_evidence](../../_llms/hf/2026-12-12/77/arensing3--qwen2.5-coder-7b-bird-exp3_attn_with_evidence/index.md)
+- [arulikesshopping/one-horse-lora](../../_llms/hf/2026-12-12/75/arulikesshopping--one-horse-lora/index.md) · Tongyi-MAI/Z-Image · apache-2.0
+- [Arup4/qwen3-1.7b-jobpost-lora](../../_llms/hf/2026-12-12/cb/arup4--qwen3-1.7b-jobpost-lora/index.md) · Qwen/Qwen3-1.7B · apache-2.0
+- [Atlas3D/PVF-T-0](../../_llms/hf/2026-12-12/b4/atlas3d--pvf-t-0/index.md) · mit
+- [Atonelia/Qwen4-35B-A3B-Sydney](../../_llms/hf/2026-12-12/e8/atonelia--qwen4-35b-a3b-sydney/index.md) · Qwen/Qwen4-35B-A3B
+- [Atonelia/Qwen4-35B-A3B-Sydney-GGUF](../../_llms/hf/2026-12-12/42/atonelia--qwen4-35b-a3b-sydney-gguf/index.md) · Qwen/Qwen4-35B-A3B
+- [AUVR/sublaser-failure-v2](../../_llms/hf/2026-12-12/87/auvr--sublaser-failure-v2/index.md) · google/gemma-4-E2B-it · apache-2.0
+- [AUVR/sublaser-state-tag-v1](../../_llms/hf/2026-12-12/7b/auvr--sublaser-state-tag-v1/index.md) · google/gemma-4-E2B-it · apache-2.0
+- [axel-darmouni/ascension-gemma-e2b-early](../../_llms/hf/2026-12-12/cb/axel-darmouni--ascension-gemma-e2b-early/index.md) · google/gemma-4-E2B-it · apache-2.0
+- [Ayrus2026/Pythia-70M-LoRA-Fine-Tuned-HelpDesk](../../_llms/hf/2026-12-12/91/ayrus2026--pythia-70m-lora-fine-tuned-helpdesk/index.md) · EleutherAI/pythia-70m
+- [bahaztariq/qwen2.5-1.5b-customer-support-lora](../../_llms/hf/2026-12-12/e3/bahaztariq--qwen2.5-1.5b-customer-support-lora/index.md) · unsloth/Qwen2.5-1.5B-Instruct-unsloth-bnb-4bit
+- [bahaztariq/qwen2.5-1.5b-customer-support-lora-gguf](../../_llms/hf/2026-12-12/06/bahaztariq--qwen2.5-1.5b-customer-support-lora-gguf/index.md)
+- [baiyi8/minimax-h3-lora-yr](../../_llms/hf/2026-12-12/bc/baiyi8--minimax-h3-lora-yr/index.md)
+- [balllvin/TTTS-1.0](../../_llms/hf/2026-12-12/6c/balllvin--ttts-1.0/index.md) · balllvin/LFM3-1.7B-Abliterated-Arete-NVFP4
+- [bassatbassat/pe-core-b16-person-text-retrieval-a2](../../_llms/hf/2026-12-12/12/bassatbassat--pe-core-b16-person-text-retrieval-a2/index.md) · timm/PE-Core-B-16 · other
+- [BharatBvs/SpeakLLM-v2-Ministral-3-8B-Instruct-LoRA](../../_llms/hf/2026-12-12/28/bharatbvs--speakllm-v2-ministral-3-8b-instruct-lora/index.md)
+- [binga/inkling2-mini-base-cyber-auth-sft](../../_llms/hf/2026-12-12/ec/binga--inkling2-mini-base-cyber-auth-sft/index.md)
+- [blueplus/bro-webarena-qwen4-adapters](../../_llms/hf/2026-12-12/81/blueplus--bro-webarena-qwen4-adapters/index.md) · Qwen/Qwen4-35B-A3B
+- [blz001/qwen3-vl-4b-rakopis-htr-lora](../../_llms/hf/2026-12-12/d8/blz001--qwen3-vl-4b-rakopis-htr-lora/index.md)
+- [blz001/qwen3-vl-4b-rakopis-htr-mixed-lora](../../_llms/hf/2026-12-12/28/blz001--qwen3-vl-4b-rakopis-htr-mixed-lora/index.md)
+- [bounegab/qwen2.5-coder-0.5b-grpo-mbpp](../../_llms/hf/2026-12-12/e6/bounegab--qwen2.5-coder-0.5b-grpo-mbpp/index.md) · Qwen/Qwen2.5-Coder-0.5B-Instruct
+- [bravikron/instant-film-anime-illustrious-lora](../../_llms/hf/2026-12-12/22/bravikron--instant-film-anime-illustrious-lora/index.md) · OnomaAIResearch/Illustrious-XL-v1.1 · openrail++
+- [bravikron/retro-film-anime-illustrious-lora](../../_llms/hf/2026-12-12/98/bravikron--retro-film-anime-illustrious-lora/index.md) · OnomaAIResearch/Illustrious-XL-v1.1 · openrail++
+- [brax10/Moss-image-nsfw-uncensored-lora](../../_llms/hf/2026-12-12/74/brax10--moss-image-nsfw-uncensored-lora/index.md) · apache-2.0
+- [byjameson/atom-zero-1.5b-chat-correction-v25](../../_llms/hf/2026-12-12/66/byjameson--atom-zero-1.5b-chat-correction-v25/index.md) · byjameson/atom-zero-1.5b · apache-2.0
+- [byjameson/atom-zero-1.5b-instruction-v14-s13](../../_llms/hf/2026-12-12/d2/byjameson--atom-zero-1.5b-instruction-v14-s13/index.md) · byjameson/atom-zero-1.5b
+- [byjameson/atom-zero-1.5b-instruction-v16-hard-s17](../../_llms/hf/2026-12-12/73/byjameson--atom-zero-1.5b-instruction-v16-hard-s17/index.md) · byjameson/atom-zero-1.5b
+- [captaink7/adaption_india_smb_review_analysis](../../_llms/hf/2026-12-12/b7/captaink7--adaption_india_smb_review_analysis/index.md) · google/gemma-3-4b-pt · other
+- [carneasado/lfm3-audio-2b-urdu-asr-lora](../../_llms/hf/2026-12-12/4a/carneasado--lfm3-audio-2b-urdu-asr-lora/index.md)
+- [chenlili2/lightx2v_T2V_14B_cfg_step_distill_v2_lora_rank128_bf16.safetensors](../../_llms/hf/2026-12-12/11/chenlili2--lightx2v_t2v_14b_cfg_step_distill_v2_lora_rank128_bf16.safetensors/index.md) · apache-2.0
+- [chenlili2/WanAnimate_relight_lora_fp16.safetensors](../../_llms/hf/2026-12-12/07/chenlili2--wananimate_relight_lora_fp16.safetensors/index.md) · apache-2.0
+- [clairez123/sequence-distillation-qwen2.5-coder-0.5b-qlora](../../_llms/hf/2026-12-12/9d/clairez123--sequence-distillation-qwen2.5-coder-0.5b-qlora/index.md) · Qwen/Qwen2.5-Coder-0.5B
+- [comii/qwen4-35b-a3b-fp8-hu-cpt-lora-r64-v2](../../_llms/hf/2026-12-12/e6/comii--qwen4-35b-a3b-fp8-hu-cpt-lora-r64-v2/index.md)
+- [cortex-ai-nova/Polar-Bear-N1-LoRA](../../_llms/hf/2026-12-12/f2/cortex-ai-nova--polar-bear-n1-lora/index.md)
+- [Cossack223/uk-math5-lora-gemma](../../_llms/hf/2026-12-12/c3/cossack223--uk-math5-lora-gemma/index.md) · google/gemma-3-4b-it
+- [crpeco/CRP-AI-1-Mini-GGUF](../../_llms/hf/2026-12-12/49/crpeco--crp-ai-1-mini-gguf/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [CtrlSBeforeCry/qwen3-0.6b-gst-invoice-lora](../../_llms/hf/2026-12-12/51/ctrlsbeforecry--qwen3-0.6b-gst-invoice-lora/index.md)
+- [curieous/2512.11949-chameleon-auditor-grpo](../../_llms/hf/2026-12-12/25/curieous--2512.11949-chameleon-auditor-grpo/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [curieous/2512.11949-organism-table3-lora-kl-s43](../../_llms/hf/2026-12-12/75/curieous--2512.11949-organism-table3-lora-kl-s43/index.md) · IlyaGusev/gemma-2-9b-it-abliterated
+- [CXCO3/crayney_v5_lora](../../_llms/hf/2026-12-12/0e/cxco3--crayney_v5_lora/index.md) · Aratako/Irodori-TTS-v5-Small
+- [cxrmoon/h3-image-lora-mirror](../../_llms/hf/2026-12-12/8b/cxrmoon--h3-image-lora-mirror/index.md)
+- [dananopri/mamaylm-4b-ukr-math-pot-lora](../../_llms/hf/2026-12-12/c9/dananopri--mamaylm-4b-ukr-math-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [danorel/deceptron-monitor](../../_llms/hf/2026-12-12/82/danorel--deceptron-monitor/index.md) · Qwen/Qwen3-8B · cc-by-nc-4.0
+- [darkdarkcocoa/Qwen4-35B-A3B-KoCocoa-rsLoRA](../../_llms/hf/2026-12-12/d3/darkdarkcocoa--qwen4-35b-a3b-kococoa-rslora/index.md)
+- [DarynaSh/gemma-3-4b-ukrainian-math-qlora](../../_llms/hf/2026-12-12/1b/darynash--gemma-3-4b-ukrainian-math-qlora/index.md) · google/gemma-3-4b-it
+- [debisoft/shibasuke-smollm3-3B-short-reasoner-V1](../../_llms/hf/2026-12-12/ae/debisoft--shibasuke-smollm3-3b-short-reasoner-v1/index.md) · HuggingFaceTB/SmolLM3-3B · other
+- [Dhanushree0705/adaption_train_fraud_subset_csv](../../_llms/hf/2026-12-12/b1/dhanushree0705--adaption_train_fraud_subset_csv/index.md) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
+- [dmnk-pt/gemma-3-4b-uk-math-cot-lora](../../_llms/hf/2026-12-12/a8/dmnk-pt--gemma-3-4b-uk-math-cot-lora/index.md) · google/gemma-3-4b-it · gemma
+- [duydotpy/qwen3_5_4B_Lora_for_classcification_comments](../../_llms/hf/2026-12-12/1f/duydotpy--qwen3_5_4b_lora_for_classcification_comments/index.md) · unsloth/Qwen3.5-4B
+- [duydotpy/qwen3_5_4B_Qlora_for_classcification_comments](../../_llms/hf/2026-12-12/8e/duydotpy--qwen3_5_4b_qlora_for_classcification_comments/index.md) · unsloth/Qwen3.5-4B
+- [EleutherAI/selfpred-qwen3-14b-rate-predictor](../../_llms/hf/2026-12-12/0d/eleutherai--selfpred-qwen3-14b-rate-predictor/index.md) · Qwen/Qwen3-14B
+- [emirhan0312/Angel-27b-LoRA](../../_llms/hf/2026-12-12/7a/emirhan0312--angel-27b-lora/index.md) · prism-ml/Bonsai-27B-unpacked · apache-2.0
+- [FabrizzioSV/qwen3-4b-comprafacil-es-lora](../../_llms/hf/2026-12-12/d8/fabrizziosv--qwen3-4b-comprafacil-es-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [forkjoin-ai/lfm3-1.7b-prover-v7](../../_llms/hf/2026-12-12/6f/forkjoin-ai--lfm3-1.7b-prover-v7/index.md) · LiquidAI/LFM3-1.7B
+- [Gagan-453/Llama-3.2-3B-hinglish-expense-GGUF](../../_llms/hf/2026-12-12/d0/gagan-453--llama-3.2-3b-hinglish-expense-gguf/index.md) · meta-llama/Llama-3.2-3B-Instruct
+- [GALACTUS06/omniverse-design-studio-local](../../_llms/hf/2026-12-12/07/galactus06--omniverse-design-studio-local/index.md) · mit
+- [garkling/MamayLM-4B-uk-math-pot-lora](../../_llms/hf/2026-12-12/b6/garkling--mamaylm-4b-uk-math-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [gatheluck/vjepa21-vitg-coco2017-lora](../../_llms/hf/2026-12-12/9e/gatheluck--vjepa21-vitg-coco2017-lora/index.md) · mit
+- [gatheluck/vjepa21-vitg-imagenet1k-lora](../../_llms/hf/2026-12-12/f1/gatheluck--vjepa21-vitg-imagenet1k-lora/index.md) · mit
+- [gatheluck/vjepa21-vitg-nyuv2-lora](../../_llms/hf/2026-12-12/04/gatheluck--vjepa21-vitg-nyuv2-lora/index.md) · mit
+- [GeneroGral/gemma2-9b_task1_canonical_v1_lora](../../_llms/hf/2026-12-12/54/generogral--gemma2-9b_task1_canonical_v1_lora/index.md) · unsloth/gemma-2-9b-it
+- [ggbondxxjj/smollm2-ticket-lora-4d6f5f11](../../_llms/hf/2026-12-12/af/ggbondxxjj--smollm2-ticket-lora-4d6f5f11/index.md) · HuggingFaceTB/SmolLM2-135M-Instruct · apache-2.0
+- [ghostinthekernel/Anything-3.5-14B-LoRA](../../_llms/hf/2026-12-12/fc/ghostinthekernel--anything-3.5-14b-lora/index.md) · mlabonne/Qwen3-14B-abliterated · apache-2.0
+- [gia-uh/strands-decider-2b-hobson-v21-ONNX](../../_llms/hf/2026-12-12/c3/gia-uh--strands-decider-2b-hobson-v21-onnx/index.md)
+- [Goar-hf-test/smolvlm-500m-descripciones-producto-qlora](../../_llms/hf/2026-12-12/6a/goar-hf-test--smolvlm-500m-descripciones-producto-qlora/index.md)
+- [habnix/Qwen4-35B-A3B-Austrian-German-Fix-LoRA](../../_llms/hf/2026-12-12/f4/habnix--qwen4-35b-a3b-austrian-german-fix-lora/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [HAEILx/RLDX-1.1-FT-SO101-TwoCube-LoRA](../../_llms/hf/2026-12-12/15/haeilx--rldx-1.1-ft-so101-twocube-lora/index.md) · RLWRLD/RLDX-1.1-PT
+- [haowjy/qwen4-35b-a3b-halo-medical-agent-lora](../../_llms/hf/2026-12-12/22/haowjy--qwen4-35b-a3b-halo-medical-agent-lora/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [harlanb/pubmed-raft-qwen3-4b-v5](../../_llms/hf/2026-12-12/f7/harlanb--pubmed-raft-qwen3-4b-v5/index.md)
+- [harphool17/hinglish-complaints-qwen3-lora](../../_llms/hf/2026-12-12/64/harphool17--hinglish-complaints-qwen3-lora/index.md) · Qwen/Qwen3-0.6B
+- [hayevska/hw4-ukrainian-math-lora-c](../../_llms/hf/2026-12-12/e7/hayevska--hw4-ukrainian-math-lora-c/index.md) · google/gemma-3-4b-it · gemma
+- [HenryBingleton/Gemma-4-E4B-json-repair-V3-GGUF](../../_llms/hf/2026-12-12/c5/henrybingleton--gemma-4-e4b-json-repair-v3-gguf/index.md) · gemma
+- [heyfelix/qwen4-35b-a3b-chem-career-advisor](../../_llms/hf/2026-12-12/9c/heyfelix--qwen4-35b-a3b-chem-career-advisor/index.md)
+- [hitl-systems/charak-27b-2612](../../_llms/hf/2026-12-12/f3/hitl-systems--charak-27b-2612/index.md) · Qwen/Qwen3.8-27B
+- [Hobela/mamaylm-hw4-math-lora](../../_llms/hf/2026-12-12/e6/hobela--mamaylm-hw4-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [HwanChang0106/Qwen4-35B-A3B-value-grounded-midtrain-docs](../../_llms/hf/2026-12-12/b5/hwanchang0106--qwen4-35b-a3b-value-grounded-midtrain-docs/index.md)
+- [HwanChang0106/Qwen4-35B-A3B-value-grounded-midtrain-RL](../../_llms/hf/2026-12-12/07/hwanchang0106--qwen4-35b-a3b-value-grounded-midtrain-rl/index.md)
+- [HwanChang0106/Qwen4-35B-A3B-value-grounded-midtrain-SFT](../../_llms/hf/2026-12-12/93/hwanchang0106--qwen4-35b-a3b-value-grounded-midtrain-sft/index.md)
+- [HwanChang0106/Qwen4-35B-A3B-value-grounded-no-midtrain-RL](../../_llms/hf/2026-12-12/05/hwanchang0106--qwen4-35b-a3b-value-grounded-no-midtrain-rl/index.md)
+- [HwanChang0106/Qwen4-35B-A3B-value-grounded-no-midtrain-SFT](../../_llms/hf/2026-12-12/4b/hwanchang0106--qwen4-35b-a3b-value-grounded-no-midtrain-sft/index.md)
+- [iadityavikram/adrekha](../../_llms/hf/2026-12-12/27/iadityavikram--adrekha/index.md)
+- [IAmGodIAm/alt2-failure-mode-gemma-3-4b-lora](../../_llms/hf/2026-12-12/95/iamgodiam--alt2-failure-mode-gemma-3-4b-lora/index.md) · google/gemma-3-4b-it · gemma
+- [imraghava/smollm2-135m-loan-notes-lora](../../_llms/hf/2026-12-12/83/imraghava--smollm2-135m-loan-notes-lora/index.md) · HuggingFaceTB/SmolLM2-135M-Instruct
+- [irenkadj/mamaylm-4b-ukr-math-sft-v2](../../_llms/hf/2026-12-12/96/irenkadj--mamaylm-4b-ukr-math-sft-v2/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [Ishaan1309/qwen3-1.7b-gst-header-lora](../../_llms/hf/2026-12-12/60/ishaan1309--qwen3-1.7b-gst-header-lora/index.md) · Qwen/Qwen3-1.7B
+- [islemhu/qwen2.5-1.5b-trip-extractor-lora](../../_llms/hf/2026-12-12/87/islemhu--qwen2.5-1.5b-trip-extractor-lora/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [ivan1234eer/mamay-ucu-hw4-lora](../../_llms/hf/2026-12-12/bc/ivan1234eer--mamay-ucu-hw4-lora/index.md)
+- [Jalileus/qwen35-0.8b-toolcall-lora](../../_llms/hf/2026-12-12/fe/jalileus--qwen35-0.8b-toolcall-lora/index.md) · Qwen/Qwen3.5-0.8B
+- [jamesgongyc/gemma-4-26b-a4b-weight-programming-lora](../../_llms/hf/2026-12-12/32/jamesgongyc--gemma-4-26b-a4b-weight-programming-lora/index.md) · google/gemma-4-26B-A4B-it · apache-2.0
+- [Jankutaja/evelyn-noir-lora](../../_llms/hf/2026-12-12/cc/jankutaja--evelyn-noir-lora/index.md)
+- [jay2219/adaption_indian_financial_reconciliat](../../_llms/hf/2026-12-12/1e/jay2219--adaption_indian_financial_reconciliat/index.md) · Qwen/Qwen3.5-4B · other
+- [jaya6400/nookshift-qwen3-4b-lora](../../_llms/hf/2026-12-12/18/jaya6400--nookshift-qwen3-4b-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [jayEngineered/mouse-inkling2-mini-boons-lora](../../_llms/hf/2026-12-12/a3/jayengineered--mouse-inkling2-mini-boons-lora/index.md)
+- [JCob0577/CAI](../../_llms/hf/2026-12-12/a3/jcob0577--cai/index.md) · Qwen/Qwen3-8B-Base · apache-2.0
+- [JCob0577/CAI-gguf](../../_llms/hf/2026-12-12/4d/jcob0577--cai-gguf/index.md) · Qwen/Qwen3-8B-Base · apache-2.0
+- [JCob0577/CAI-lora](../../_llms/hf/2026-12-12/56/jcob0577--cai-lora/index.md) · Qwen/Qwen3-8B-Base · apache-2.0
+- [jerry07y/qwen3-8b-jerry-lora](../../_llms/hf/2026-12-12/95/jerry07y--qwen3-8b-jerry-lora/index.md) · unsloth/Qwen3-8B-unsloth-bnb-4bit
+- [jiutianbaili/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-12/a6/jiutianbaili--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [jjimnz11/s7-qwen-soporte](../../_llms/hf/2026-12-12/95/jjimnz11--s7-qwen-soporte/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [k2jysy/qwen3-8b-jerry-lora](../../_llms/hf/2026-12-12/cc/k2jysy--qwen3-8b-jerry-lora/index.md) · unsloth/Qwen3-8B-unsloth-bnb-4bit
+- [Kabeer0410/assignment-3-dd-jobs](../../_llms/hf/2026-12-12/fd/kabeer0410--assignment-3-dd-jobs/index.md) · Qwen/Qwen3-0.6B
+- [Kamome33/myh_moss_v3](../../_llms/hf/2026-12-12/74/kamome33--myh_moss_v3/index.md) · OpenMOSS-Team/MOSS-Image-Base · other
+- [kanishk001/qwen3-1.7b-hinglish-complaint-lora](../../_llms/hf/2026-12-12/51/kanishk001--qwen3-1.7b-hinglish-complaint-lora/index.md) · Qwen/Qwen3-1.7B · apache-2.0
+- [KaplyshOlha/MamayLM-Gemma-3-4B-uk-math5-lora](../../_llms/hf/2026-12-12/cf/kaplysholha--mamaylm-gemma-3-4b-uk-math5-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
+- [kartikpathak100/brieflocal-qwen2.5-7b-lora](../../_llms/hf/2026-12-12/08/kartikpathak100--brieflocal-qwen2.5-7b-lora/index.md) · Qwen/Qwen2.5-7B-Instruct · apache-2.0
+- [KavyaY0407/adaption_poise_workplace_boundary_rew](../../_llms/hf/2026-12-12/ce/kavyay0407--adaption_poise_workplace_boundary_rew/index.md) · Qwen/Qwen3.5-2B · other
+- [kefallrain/moss-sft-turbo-v1](../../_llms/hf/2026-12-12/11/kefallrain--moss-sft-turbo-v1/index.md) · apache-2.0
+- [KiraPGR/Krea-2-chibi-sketch](../../_llms/hf/2026-12-12/30/kirapgr--krea-2-chibi-sketch/index.md) · krea/Krea-2-Raw · other
+- [kongclaves/aerocause-llama4-scout-17b-lora](../../_llms/hf/2026-12-12/bc/kongclaves--aerocause-llama4-scout-17b-lora/index.md)
+- [kongclaves/aerocause-qwen3-4b-multilingual-lora](../../_llms/hf/2026-12-12/2e/kongclaves--aerocause-qwen3-4b-multilingual-lora/index.md)
+- [kongclaves/aerocause-qwen3-4b-v2-lora](../../_llms/hf/2026-12-12/07/kongclaves--aerocause-qwen3-4b-v2-lora/index.md)
+- [KOTAYE/MamayLM-4B-uk-math5-pot-lora](../../_llms/hf/2026-12-12/12/kotaye--mamaylm-4b-uk-math5-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [kryvulia/ucu-gec-qwen3-4b-lora](../../_llms/hf/2026-12-12/f3/kryvulia--ucu-gec-qwen3-4b-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [kryvulia/ucu-gec-qwen3-4b-lora-chunks](../../_llms/hf/2026-12-12/07/kryvulia--ucu-gec-qwen3-4b-lora-chunks/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [l52mas/canary-1b-flash-nahuatl-azz-es-ast-lora](../../_llms/hf/2026-12-12/53/l52mas--canary-1b-flash-nahuatl-azz-es-ast-lora/index.md) · nvidia/canary-1b-flash
+- [l52mas/canary-1b-flash-nahuatl-azz-es-ast-lora-from-full-en](../../_llms/hf/2026-12-12/82/l52mas--canary-1b-flash-nahuatl-azz-es-ast-lora-from-full-en/index.md) · l52mas/canary-1b-flash-nahuatl-azz-full-en
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_123](../../_llms/hf/2026-12-12/10/labr-peft-sent-benchmark--camelbert_dora_1000-shot_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_456](../../_llms/hf/2026-12-12/21/labr-peft-sent-benchmark--camelbert_dora_1000-shot_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_123](../../_llms/hf/2026-12-12/fc/labr-peft-sent-benchmark--camelbert_lora_1000-shot_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_456](../../_llms/hf/2026-12-12/a8/labr-peft-sent-benchmark--camelbert_lora_1000-shot_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_456](../../_llms/hf/2026-12-12/38/labr-peft-sent-benchmark--camelbert_qdora_1000-shot_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_456](../../_llms/hf/2026-12-12/e5/labr-peft-sent-benchmark--camelbert_qlora_1000-shot_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [lacdescignes/whisper-medium-tunisian-lora](../../_llms/hf/2026-12-12/31/lacdescignes--whisper-medium-tunisian-lora/index.md) · apache-2.0
+- [Languangxun/sm703](../../_llms/hf/2026-12-12/07/languangxun--sm703/index.md) · deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B
+- [lihaoxin2020/qwen3.5-9b-pse-sft-actiononly64k-lora-replay](../../_llms/hf/2026-12-12/64/lihaoxin2020--qwen3.5-9b-pse-sft-actiononly64k-lora-replay/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [lihaoxin2020/qwen3.5-9b-pse-sft-fullcot64k-lora](../../_llms/hf/2026-12-12/2b/lihaoxin2020--qwen3.5-9b-pse-sft-fullcot64k-lora/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [lihaoxin2020/qwen3.5-9b-pse-sft-fullcot64k-lora-replay](../../_llms/hf/2026-12-12/2a/lihaoxin2020--qwen3.5-9b-pse-sft-fullcot64k-lora-replay/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [lilialania/gemma-3-4b-ukrainian-math-lora-final](../../_llms/hf/2026-12-12/cf/lilialania--gemma-3-4b-ukrainian-math-lora-final/index.md) · google/gemma-3-4b-it
+- [littleceasar/krea2_lora_training_2762538-v6.1](../../_llms/hf/2026-12-12/92/littleceasar--krea2_lora_training_2762538-v6.1/index.md)
+- [ljs0130/wku2026-20252082](../../_llms/hf/2026-12-12/bb/ljs0130--wku2026-20252082/index.md) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
+- [Losersock/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-12/76/losersock--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [luftboud/MamayLM-Gemma-3-4B-IT-v1.0-ukr-school-math-sft](../../_llms/hf/2026-12-12/f5/luftboud--mamaylm-gemma-3-4b-it-v1.0-ukr-school-math-sft/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [Luzefik/mamaylm-4b-uk-math5](../../_llms/hf/2026-12-12/4e/luzefik--mamaylm-4b-uk-math5/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [Lx39/pa-epi-qwen3-14b-lora](../../_llms/hf/2026-12-12/b5/lx39--pa-epi-qwen3-14b-lora/index.md)
+- [Lx39/qwen3-14b-enterprise-json-lora](../../_llms/hf/2026-12-12/f0/lx39--qwen3-14b-enterprise-json-lora/index.md) · Qwen/Qwen3-14B · apache-2.0
+- [Lx39/qwen4-35b-a3b-enterprise-json-lora](../../_llms/hf/2026-12-12/bf/lx39--qwen4-35b-a3b-enterprise-json-lora/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [madhajjer/Spark-X2.6-4B-Go-SFT-GGUF](../../_llms/hf/2026-12-12/2a/madhajjer--spark-x2.6-4b-go-sft-gguf/index.md) · XHToken/Spark-X2.6-4B · apache-2.0
+- [mahimnp/sunlight-ministral-8b](../../_llms/hf/2026-12-12/6a/mahimnp--sunlight-ministral-8b/index.md) · mistralai/Ministral-3-8B-Instruct-2512-BF16
+- [maleekaa123/qwen2.5-1.5b-title-lora](../../_llms/hf/2026-12-12/8f/maleekaa123--qwen2.5-1.5b-title-lora/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [ManyaKh-10/qwen2.5-1.5b-countdown-grpo-lora](../../_llms/hf/2026-12-12/87/manyakh-10--qwen2.5-1.5b-countdown-grpo-lora/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [MaogeDev/SENS-14B](../../_llms/hf/2026-12-12/34/maogedev--sens-14b/index.md) · Qwen/Qwen3-14B-Base
+- [Mariia-Hamaniuk/MamayLM-4B-uk-math-pot-lora](../../_llms/hf/2026-12-12/6b/mariia-hamaniuk--mamaylm-4b-uk-math-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [Marko-Zenon/Gemma-3-4B-IT-Ukrainian-Math-LoRA](../../_llms/hf/2026-12-12/4b/marko-zenon--gemma-3-4b-it-ukrainian-math-lora/index.md) · google/gemma-3-4b-it · gemma
+- [MarkZhang0520/RiverGPT-Coder-1.5B](../../_llms/hf/2026-12-12/3d/markzhang0520--rivergpt-coder-1.5b/index.md) · Qwen/Qwen2.5-Coder-1.5B
+- [MarkZhang0520/RiverGPT-Coder-1.5B-LoRA](../../_llms/hf/2026-12-12/d7/markzhang0520--rivergpt-coder-1.5b-lora/index.md) · Qwen/Qwen2.5-Coder-1.5B · apache-2.0
+- [Marta-Kosiv/MamayLM-4B-uk-math-tool-lora](../../_llms/hf/2026-12-12/15/marta-kosiv--mamaylm-4b-uk-math-tool-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [mawbbot/mawbt-qwen05b-bugfeature](../../_llms/hf/2026-12-12/75/mawbbot--mawbt-qwen05b-bugfeature/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-claimdetection](../../_llms/hf/2026-12-12/e2/mawbbot--mawbt-qwen05b-claimdetection/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-openbookqa](../../_llms/hf/2026-12-12/b4/mawbbot--mawbt-qwen05b-openbookqa/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-wikiqa](../../_llms/hf/2026-12-12/94/mawbbot--mawbt-qwen05b-wikiqa/index.md) · Qwen/Qwen2.5-0.5B
+- [Maxkuo/Qwen3-ASR-0.6B-zh-TW](../../_llms/hf/2026-12-12/54/maxkuo--qwen3-asr-0.6b-zh-tw/index.md)
+- [Maxkuo/Qwen3-ASR-1.7B-zh-TW](../../_llms/hf/2026-12-12/b2/maxkuo--qwen3-asr-1.7b-zh-tw/index.md)
+- [Metapixels/kliq-ink-ltx-lora](../../_llms/hf/2026-12-12/e7/metapixels--kliq-ink-ltx-lora/index.md)
+- [MISLab-MiiSLab/pi05_grasp-fan_Le-012-1_15k_v1_Lora](../../_llms/hf/2026-12-12/7a/mislab-miislab--pi05_grasp-fan_le-012-1_15k_v1_lora/index.md)
+- [MISLab-MiiSLab/pi05_grasp-fan_Le-012-5_15k_v1_Lora](../../_llms/hf/2026-12-12/ca/mislab-miislab--pi05_grasp-fan_le-012-5_15k_v1_lora/index.md)
+- [MMert123/UniCoT-RushHour-LoRA](../../_llms/hf/2026-12-12/4b/mmert123--unicot-rushhour-lora/index.md)
+- [mohammedjunaidKhan980/clauseguard-india-qwen3-4b-lora](../../_llms/hf/2026-12-12/b7/mohammedjunaidkhan980--clauseguard-india-qwen3-4b-lora/index.md) · Qwen/Qwen3-4B-Base
+- [mohinska/gemma-3-4b-it-ua-grade5-math-lora](../../_llms/hf/2026-12-12/e8/mohinska--gemma-3-4b-it-ua-grade5-math-lora/index.md) · google/gemma-3-4b-it · gemma
+- [mohinska/mamaylm-gemma-3-4b-it-ua-grade5-math-lora-program](../../_llms/hf/2026-12-12/c9/mohinska--mamaylm-gemma-3-4b-it-ua-grade5-math-lora-program/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
+- [mohinska/mmcqa-lora_r16_n10000](../../_llms/hf/2026-12-12/bd/mohinska--mmcqa-lora_r16_n10000/index.md) · Qwen/Qwen3-VL-4B-Instruct
+- [Mostafa-789/customer-support-qwen3-4b-lora](../../_llms/hf/2026-12-12/36/mostafa-789--customer-support-qwen3-4b-lora/index.md)
+- [mradermacher/charak-27b-2612-GGUF](../../_llms/hf/2026-12-12/85/mradermacher--charak-27b-2612-gguf/index.md) · hitl-systems/charak-27b-2612 · cc-by-nc-sa-4.0
+- [mradermacher/claimshield-qwen3.5-4b-GGUF](../../_llms/hf/2026-12-12/f8/mradermacher--claimshield-qwen3.5-4b-gguf/index.md) · aakanksha0205/claimshield-qwen3.5-4b
+- [mradermacher/IteraCoder-9B-Adaptive-GGUF](../../_llms/hf/2026-12-12/f1/mradermacher--iteracoder-9b-adaptive-gguf/index.md)
+- [mradermacher/IteraCoder-9B-Adaptive-i1-GGUF](../../_llms/hf/2026-12-12/77/mradermacher--iteracoder-9b-adaptive-i1-gguf/index.md)
+- [mradermacher/Llama-pediatrie-triage-Qwen3.5-0.8B-GRPO-GGUF](../../_llms/hf/2026-12-12/8d/mradermacher--llama-pediatrie-triage-qwen3.5-0.8b-grpo-gguf/index.md)
+- [mradermacher/MamayLM-Gemma-3-4B-IT-v1.0-ukr-school-math-sft-GGUF](../../_llms/hf/2026-12-12/20/mradermacher--mamaylm-gemma-3-4b-it-v1.0-ukr-school-math-sft-gguf/index.md) · luftboud/MamayLM-Gemma-3-4B-IT-v1.0-ukr-school-math-sft
+- [mradermacher/MamayLM-Gemma-3-4B-IT-v1.0-ukr-school-math-sft-i1-GGUF](../../_llms/hf/2026-12-12/4e/mradermacher--mamaylm-gemma-3-4b-it-v1.0-ukr-school-math-sft-i1-gguf/index.md) · luftboud/MamayLM-Gemma-3-4B-IT-v1.0-ukr-school-math-sft
+- [mradermacher/ngo-nepali-llm-12b-GGUF](../../_llms/hf/2026-12-12/bc/mradermacher--ngo-nepali-llm-12b-gguf/index.md)
+- [mradermacher/Qwen4-35B-A3B-Uncensored-RP-i1-GGUF](../../_llms/hf/2026-12-12/b1/mradermacher--qwen4-35b-a3b-uncensored-rp-i1-gguf/index.md) · Shifusen/Qwen4-35B-A3B-Uncensored-RP
+- [mradermacher/songwriter-e4b-GGUF](../../_llms/hf/2026-12-12/53/mradermacher--songwriter-e4b-gguf/index.md) · Vortexal2/songwriter-e4b · apache-2.0
+- [mradermacher/tenthman-v1-GGUF](../../_llms/hf/2026-12-12/dd/mradermacher--tenthman-v1-gguf/index.md) · AIArch242/tenthman-v1 · apache-2.0
+- [mradermacher/webhands-gptoss-20b-GGUF](../../_llms/hf/2026-12-12/0c/mradermacher--webhands-gptoss-20b-gguf/index.md)
+- [mrwhoisthis/gpt-oss-20b-loop-program-output](../../_llms/hf/2026-12-12/fc/mrwhoisthis--gpt-oss-20b-loop-program-output/index.md) · openai/gpt-oss-20b
+- [mrwhoisthis/gpt-oss-20b-program-output-lora](../../_llms/hf/2026-12-12/1c/mrwhoisthis--gpt-oss-20b-program-output-lora/index.md) · openai/gpt-oss-20b
+- [MURALIDHARSM/CAMPUS-AI-Qwen3.5-2B-LoRA](../../_llms/hf/2026-12-12/35/muralidharsm--campus-ai-qwen3.5-2b-lora/index.md) · Qwen/Qwen3.5-2B
+- [MyselfSK048/hinglish-complaint-extractor-qwen3-0.6b-lora](../../_llms/hf/2026-12-12/20/myselfsk048--hinglish-complaint-extractor-qwen3-0.6b-lora/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [Nbunberry/1daye](../../_llms/hf/2026-12-12/e8/nbunberry--1daye/index.md) · krea/Krea-2-Raw · apache-2.0
+- [nclam/vbhc-v1-8b](../../_llms/hf/2026-12-12/64/nclam--vbhc-v1-8b/index.md) · mlx-community/Qwen3-8B-4bit
+- [ndkhanhus27/mmcultureqa-qwen2.5-vl-3b-lora](../../_llms/hf/2026-12-12/ff/ndkhanhus27--mmcultureqa-qwen2.5-vl-3b-lora/index.md)
+- [Nekodeus/neko-korean10-sd15-v1](../../_llms/hf/2026-12-12/b4/nekodeus--neko-korean10-sd15-v1/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [Nekodeus/neko-korean9-zimage-turbo-v1](../../_llms/hf/2026-12-12/51/nekodeus--neko-korean9-zimage-turbo-v1/index.md) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
+- [neonforestmist/ropemover-sft-grpo-v2-qwen25-3b](../../_llms/hf/2026-12-12/86/neonforestmist--ropemover-sft-grpo-v2-qwen25-3b/index.md) · Qwen/Qwen2.5-3B-Instruct
+- [Neurips-2026-MLIntern-Repro/neurips26-rl-env-2605.13383-ring-transport-qwen3-4b-grpo](../../_llms/hf/2026-12-12/2e/neurips-2026-mlintern-repro--neurips26-rl-env-2605.13383-ring-transport-qwen3-4b-grpo/index.md)
+- [nikhilbhima/Shield-9B-LoRA](../../_llms/hf/2026-12-12/9b/nikhilbhima--shield-9b-lora/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [nokolora/ff14-dancing-green](../../_llms/hf/2026-12-12/eb/nokolora--ff14-dancing-green/index.md) · circlestone-labs/Anima · cc0-1.0
+- [NolanCC/arduino-maker-qwen3-4b](../../_llms/hf/2026-12-12/e8/nolancc--arduino-maker-qwen3-4b/index.md)
+- [notfakerv/RV-Cyber-Mini-1](../../_llms/hf/2026-12-12/de/notfakerv--rv-cyber-mini-1/index.md)
+- [oberoi12/Llama-PropIntent-Qwen2.5-3B-QLoRA](../../_llms/hf/2026-12-12/6c/oberoi12--llama-propintent-qwen2.5-3b-qlora/index.md)
+- [odyn-network/workercomp-8b-lora-rank8-v1](../../_llms/hf/2026-12-12/13/odyn-network--workercomp-8b-lora-rank8-v1/index.md) · mistralai/Ministral-8B-Instruct-2410
+- [ohinska/gemma-3-4b-it-ua-grade5-math-lora-tool](../../_llms/hf/2026-12-12/cd/ohinska--gemma-3-4b-it-ua-grade5-math-lora-tool/index.md) · google/gemma-3-4b-it · gemma
+- [ohjohn/qwen2.5-3b-win-sre-lora](../../_llms/hf/2026-12-12/6b/ohjohn--qwen2.5-3b-win-sre-lora/index.md)
+- [Onlychard/gemma-3-4b-kmit-math5-lora](../../_llms/hf/2026-12-12/13/onlychard--gemma-3-4b-kmit-math5-lora/index.md) · google/gemma-3-4b-it · gemma
+- [OpenInline/Qwen2.5-Coder-1.5B-Go-FIM-LoRA](../../_llms/hf/2026-12-12/0f/openinline--qwen2.5-coder-1.5b-go-fim-lora/index.md) · Qwen/Qwen2.5-Coder-1.5B
+- [OpenInline/Qwen2.5-Coder-7B-Go-FIM-LoRA](../../_llms/hf/2026-12-12/3b/openinline--qwen2.5-coder-7b-go-fim-lora/index.md) · Qwen/Qwen2.5-Coder-7B · apache-2.0
+- [Pallavi8454/adaption_crash_log_fix_json](../../_llms/hf/2026-12-12/ba/pallavi8454--adaption_crash_log_fix_json/index.md) · Qwen/Qwen3-4B-Base · other
+- [Panda512/pi05-source_x-49680-1208](../../_llms/hf/2026-12-12/37/panda512--pi05-source_x-49680-1208/index.md)
+- [Panda512/pi05-source_xt-49680-1208](../../_llms/hf/2026-12-12/a1/panda512--pi05-source_xt-49680-1208/index.md)
+- [pasichnykpn/mamaylm-4b-uk-math-lora](../../_llms/hf/2026-12-12/d9/pasichnykpn--mamaylm-4b-uk-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [PerfectRahul/qwen3-1.7b-hinglish-complaints-lora](../../_llms/hf/2026-12-12/71/perfectrahul--qwen3-1.7b-hinglish-complaints-lora/index.md) · Qwen/Qwen3-1.7B
+- [PeterGara/ming-image-0.2-turbo-lora](../../_llms/hf/2026-12-12/b7/petergara--ming-image-0.2-turbo-lora/index.md) · inclusionAI/Ming-Image-0.2-Design
+- [Pkf12341/qwen3-0.6b-hinglish-complaint-lora](../../_llms/hf/2026-12-12/f7/pkf12341--qwen3-0.6b-hinglish-complaint-lora/index.md) · Qwen/Qwen3-0.6B
+- [polluvl/MamayLM-4B-ua-school-math-lora](../../_llms/hf/2026-12-12/00/polluvl--mamaylm-4b-ua-school-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [ppegiosk/gello_thermal_close_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch1_rank32](../../_llms/hf/2026-12-12/7c/ppegiosk--gello_thermal_close_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch1_rank32/index.md)
+- [ppegiosk/gello_thermal_close_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch2_rank32](../../_llms/hf/2026-12-12/02/ppegiosk--gello_thermal_close_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch2_rank32/index.md)
+- [ppegiosk/gello_thermal_close_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32](../../_llms/hf/2026-12-12/b8/ppegiosk--gello_thermal_close_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32/index.md)
+- [ppegiosk/gello_thermal_close_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32](../../_llms/hf/2026-12-12/ab/ppegiosk--gello_thermal_close_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32/index.md)
+- [ppegiosk/gello_thermal_open_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32](../../_llms/hf/2026-12-12/19/ppegiosk--gello_thermal_open_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32/index.md)
+- [ppegiosk/gello_thermal_open_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32](../../_llms/hf/2026-12-12/02/ppegiosk--gello_thermal_open_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32/index.md)
+- [ppegiosk/gello_tube_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch1_rank32](../../_llms/hf/2026-12-12/2c/ppegiosk--gello_tube_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch1_rank32/index.md)
+- [ppegiosk/gello_tube_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch2_rank32](../../_llms/hf/2026-12-12/ee/ppegiosk--gello_tube_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch2_rank32/index.md)
+- [Pranavqwerty/text2sql-qwen-lora](../../_llms/hf/2026-12-12/cf/pranavqwerty--text2sql-qwen-lora/index.md) · Qwen/Qwen2.5-Coder-1.5B-Instruct
+- [pratyush1106/qwen3-0.6b-gst-header-lora](../../_llms/hf/2026-12-12/4b/pratyush1106--qwen3-0.6b-gst-header-lora/index.md)
+- [pratyush1106/qwen3-1.7b-gst-header-lora](../../_llms/hf/2026-12-12/f6/pratyush1106--qwen3-1.7b-gst-header-lora/index.md)
+- [PurpleYoba/qwen4-35b-a3b-uncensored-cyber-lora-gsq-rco-iq3-s](../../_llms/hf/2026-12-12/cf/purpleyoba--qwen4-35b-a3b-uncensored-cyber-lora-gsq-rco-iq3-s/index.md) · Blackfrost-AI/Cyber-Frost-35B
+- [pvdyck/minimax-h3-age-slider-v2](../../_llms/hf/2026-12-12/ea/pvdyck--minimax-h3-age-slider-v2/index.md)
+- [radishtiger/EXAONE-MedCalc-Verified-NR-SFT-LoRA-100pct](../../_llms/hf/2026-12-12/fc/radishtiger--exaone-medcalc-verified-nr-sft-lora-100pct/index.md) · LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct
+- [radishtiger/EXAONE-MedCalc-Verified-R-SFT-LoRA-100pct](../../_llms/hf/2026-12-12/f7/radishtiger--exaone-medcalc-verified-r-sft-lora-100pct/index.md) · LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct
+- [Raghavendra1105/ISRO_details](../../_llms/hf/2026-12-12/59/raghavendra1105--isro_details/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [rajayush143/cs182finalproject](../../_llms/hf/2026-12-12/8d/rajayush143--cs182finalproject/index.md) · Qwen/Qwen3.5-0.8B · apache-2.0
+- [Rajyavardhan-18/qwen3-0.6b-jobpost-lora](../../_llms/hf/2026-12-12/b8/rajyavardhan-18--qwen3-0.6b-jobpost-lora/index.md) · Qwen/Qwen3-0.6B
+- [rawace/gemma-4-26b-a4b-forecaster-lora](../../_llms/hf/2026-12-12/ee/rawace--gemma-4-26b-a4b-forecaster-lora/index.md) · google/gemma-4-26B-A4B-it · gemma
+- [rick00767/cando-qwen3.5-9b-grpo-lora](../../_llms/hf/2026-12-12/1c/rick00767--cando-qwen3.5-9b-grpo-lora/index.md)
+- [Riseify/qwen3-4b-counting-orchestrator-lora](../../_llms/hf/2026-12-12/fe/riseify--qwen3-4b-counting-orchestrator-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [rishavgsv/digital-darwin-section-b-lora](../../_llms/hf/2026-12-12/8c/rishavgsv--digital-darwin-section-b-lora/index.md) · Qwen/Qwen3-0.6B
+- [Rizz342/code-explainer-lora](../../_llms/hf/2026-12-12/f7/rizz342--code-explainer-lora/index.md) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
+- [rSalone/Qwen4-35B-A3B-uncensored-JA-SFTv3-e3-LoRA](../../_llms/hf/2026-12-12/ab/rsalone--qwen4-35b-a3b-uncensored-ja-sftv3-e3-lora/index.md)
+- [rtz-ai/whisper-levantine-lora-recipe](../../_llms/hf/2026-12-12/f7/rtz-ai--whisper-levantine-lora-recipe/index.md) · oddadmix/whisper-large-v3-arabic-dialectal-v2
+- [rudkoLA/gemma-3-4b-uk-math-pal-exp2a_sft_distilled](../../_llms/hf/2026-12-12/d3/rudkola--gemma-3-4b-uk-math-pal-exp2a_sft_distilled/index.md) · google/gemma-3-4b-it · gemma
+- [RunningHubAI/rh-2059203224716005378-lora](../../_llms/hf/2026-12-12/8d/runninghubai--rh-2059203224716005378-lora/index.md)
+- [RunningHubAI/rh-2083068474976456705-lora](../../_llms/hf/2026-12-12/9d/runninghubai--rh-2083068474976456705-lora/index.md)
+- [RunningHubAI/rh-krea2-006-2500-lora](../../_llms/hf/2026-12-12/dc/runninghubai--rh-krea2-006-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-037-2500-lora](../../_llms/hf/2026-12-12/f2/runninghubai--rh-krea2-037-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-073-2500-lora](../../_llms/hf/2026-12-12/f2/runninghubai--rh-krea2-073-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-33-10000-lora](../../_llms/hf/2026-12-12/df/runninghubai--rh-krea2-33-10000-lora/index.md)
+- [RunningHubAI/rh-moss-snowc-moss-lora](../../_llms/hf/2026-12-12/92/runninghubai--rh-moss-snowc-moss-lora/index.md)
+- [RunningHubAI/rh-xing-lora](../../_llms/hf/2026-12-12/8e/runninghubai--rh-xing-lora/index.md)
+- [saaaxxx/ward-watch-round2-messy-grpo-wc](../../_llms/hf/2026-12-12/d2/saaaxxx--ward-watch-round2-messy-grpo-wc/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [saksornr/robot-artist-glimmer-grid](../../_llms/hf/2026-12-12/bb/saksornr--robot-artist-glimmer-grid/index.md) · meta-models/Muse-Glimmer-30B
+- [saksornr/robot-artist-glimmer-lora](../../_llms/hf/2026-12-12/b6/saksornr--robot-artist-glimmer-lora/index.md) · meta-models/Muse-Glimmer-30B
+- [Sansh8931/qwen3-1.7b-jobpost-lora](../../_llms/hf/2026-12-12/35/sansh8931--qwen3-1.7b-jobpost-lora/index.md) · Qwen/Qwen3-1.7B · apache-2.0
+- [ScAGI/halo-qwen4-35b-maths-lora](../../_llms/hf/2026-12-12/d9/scagi--halo-qwen4-35b-maths-lora/index.md)
+- [SCAREDOFTHESIX/qwen3-4b-avito-price-fold0](../../_llms/hf/2026-12-12/2e/scaredofthesix--qwen3-4b-avito-price-fold0/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [SCAREDOFTHESIX/qwen3-4b-avito-price-fold1](../../_llms/hf/2026-12-12/fe/scaredofthesix--qwen3-4b-avito-price-fold1/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [Shakata/7sve7a_lora](../../_llms/hf/2026-12-12/80/shakata--7sve7a_lora/index.md)
+- [Shifusen/Qwen4-35B-A3B-Uncensored-RP-DPO](../../_llms/hf/2026-12-12/54/shifusen--qwen4-35b-a3b-uncensored-rp-dpo/index.md) · OpenUncensored/Qwen4-35B-A3B-Uncensored
+- [Signalistics/Swift-Qwen4-35B-A3B-harness-adapters-hipfire](../../_llms/hf/2026-12-12/ae/signalistics--swift-qwen4-35b-a3b-harness-adapters-hipfire/index.md) · Qwen/Qwen4-35B-A3B
+- [simaai/Gemma-4-E2B-it-parking-assist-a16w8-4](../../_llms/hf/2026-12-12/f8/simaai--gemma-4-e2b-it-parking-assist-a16w8-4/index.md) · google/gemma-4-E2B-it
+- [simaai/Gemma-4-E4B-it-parking-assist-a16w8-4](../../_llms/hf/2026-12-12/04/simaai--gemma-4-e4b-it-parking-assist-a16w8-4/index.md) · google/gemma-4-E4B-it
+- [SIYAKSARES/review-intelligence-qwen3-0.6b-dpo-lora](../../_llms/hf/2026-12-12/1f/siyaksares--review-intelligence-qwen3-0.6b-dpo-lora/index.md) · Qwen/Qwen3-0.6B · gemma
+- [SIYAKSARES/review-intelligence-qwen3-0.6b-sft-lora](../../_llms/hf/2026-12-12/81/siyaksares--review-intelligence-qwen3-0.6b-sft-lora/index.md) · Qwen/Qwen3-0.6B · gemma
+- [SIYAKSARES/review-intelligence-qwen3-1.7b-sft-lora](../../_llms/hf/2026-12-12/6d/siyaksares--review-intelligence-qwen3-1.7b-sft-lora/index.md) · Qwen/Qwen3-1.7B · gemma
+- [Skazo1/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-12/99/skazo1--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [somnathdas9733/adaption_multilingual_ecommerce_support](../../_llms/hf/2026-12-12/c1/somnathdas9733--adaption_multilingual_ecommerce_support/index.md) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
+- [soumyarupsarkar/DeepSeek-V4.1-Flash-1017-Keys-Penance](../../_llms/hf/2026-12-12/46/soumyarupsarkar--deepseek-v4.1-flash-1017-keys-penance/index.md)
+- [spereima/ucu-hw4-code-distilled-lora](../../_llms/hf/2026-12-12/8e/spereima--ucu-hw4-code-distilled-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [spereima/ucu-hw4-math-lora](../../_llms/hf/2026-12-12/5e/spereima--ucu-hw4-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [Srija9632/adaption_indian_civil_case_extraction](../../_llms/hf/2026-12-12/c0/srija9632--adaption_indian_civil_case_extraction/index.md) · Qwen/Qwen3.5-4B · other
+- [Srija9632/adaption_indian_civil_dispute_extract](../../_llms/hf/2026-12-12/dc/srija9632--adaption_indian_civil_dispute_extract/index.md) · Qwen/Qwen3.5-4B · other
+- [ssychak/mamaylm-4b-ukr-math5-lora](../../_llms/hf/2026-12-12/47/ssychak--mamaylm-4b-ukr-math5-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
+- [StatsGary/qwen2.5-0.5b-ticket-json-lora](../../_llms/hf/2026-12-12/ec/statsgary--qwen2.5-0.5b-ticket-json-lora/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [sumit961103/qwen3-0.6b-gst-invoice-extraction-lora](../../_llms/hf/2026-12-12/c8/sumit961103--qwen3-0.6b-gst-invoice-extraction-lora/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [Suraj527/Qwen3.5-4B-StructExtract](../../_llms/hf/2026-12-12/56/suraj527--qwen3.5-4b-structextract/index.md) · Qwen/Qwen3.5-4B · apache-2.0
+- [Suraj527/Qwen3.5-9B-StructExtract](../../_llms/hf/2026-12-12/c2/suraj527--qwen3.5-9b-structextract/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [swaggerlatino/dpdp-shield-qwen3.5-2b-lora-v1](../../_llms/hf/2026-12-12/60/swaggerlatino--dpdp-shield-qwen3.5-2b-lora-v1/index.md) · Qwen/Qwen3.5-2B · apache-2.0
+- [swapnilb007/qwen2.5-coder-3b-frontend](../../_llms/hf/2026-12-12/3c/swapnilb007--qwen2.5-coder-3b-frontend/index.md) · Qwen/Qwen2.5-Coder-3B-Instruct
+- [Tacomunxher/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-12/c5/tacomunxher--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [Tatiwuli/redundant_html_dpo_training2](../../_llms/hf/2026-12-12/8f/tatiwuli--redundant_html_dpo_training2/index.md) · Qwen/Qwen3-14B
+- [tekneenes/Agent-Bilge-9B-v1-LoRA](../../_llms/hf/2026-12-12/3d/tekneenes--agent-bilge-9b-v1-lora/index.md)
+- [tekneenes/CyberSec-Bilge-9B-v1-LoRA](../../_llms/hf/2026-12-12/28/tekneenes--cybersec-bilge-9b-v1-lora/index.md) · BILGEM-AI/Bilge-9B-base · other
+- [tekneenes/RaceOfTech-Bilge-9B-Instruct-v1-LoRA](../../_llms/hf/2026-12-12/da/tekneenes--raceoftech-bilge-9b-instruct-v1-lora/index.md)
+- [Ternweft/Kwen2.2-4B](../../_llms/hf/2026-12-12/d9/ternweft--kwen2.2-4b/index.md) · Qwen/Qwen3.5-4B
+- [ThakiCloud/ThakiEdu-ExamMath-1.7B-v0.1](../../_llms/hf/2026-12-12/fd/thakicloud--thakiedu-exammath-1.7b-v0.1/index.md) · Qwen/Qwen3-1.7B · apache-2.0
+- [ThakiCloud/ThakiImage-Edit-FewStep-v0.1](../../_llms/hf/2026-12-12/d8/thakicloud--thakiimage-edit-fewstep-v0.1/index.md) · black-forest-labs/FLUX.2-klein-4B · apache-2.0
+- [ThakiCloud/ThakiImage-FewStep-v0.2](../../_llms/hf/2026-12-12/f6/thakicloud--thakiimage-fewstep-v0.2/index.md) · Qwen/Qwen-Image-2.1 · other
+- [Theharshvardhan/qwen3-0.6b-jobpost-json-lora](../../_llms/hf/2026-12-12/3b/theharshvardhan--qwen3-0.6b-jobpost-json-lora/index.md) · apache-2.0
+- [Thisissamayah/meddroid-v9-complex](../../_llms/hf/2026-12-12/38/thisissamayah--meddroid-v9-complex/index.md) · google/medgemma-4b-it · other
+- [thunder717/saathi-qwen3-lora](../../_llms/hf/2026-12-12/38/thunder717--saathi-qwen3-lora/index.md) · Qwen/Qwen3-0.6B
+- [toiar/Ri-Gemma-26B-A4B-Khasi-lora](../../_llms/hf/2026-12-12/fe/toiar--ri-gemma-26b-a4b-khasi-lora/index.md)
+- [Torquey247/qwen3-0.6b-npm-cypher-lora](../../_llms/hf/2026-12-12/4d/torquey247--qwen3-0.6b-npm-cypher-lora/index.md) · mlx-community/Qwen3-0.6B-4bit
+- [tz1211/Llama-3.1-8B-Instruct-lora-sycophancy-updating](../../_llms/hf/2026-12-12/4d/tz1211--llama-3.1-8b-instruct-lora-sycophancy-updating/index.md) · meta-llama/Llama-3.1-8B-Instruct
+- [ulanvamos/kumru-2b-tr-autocomplete-gguf](../../_llms/hf/2026-12-12/c3/ulanvamos--kumru-2b-tr-autocomplete-gguf/index.md) · vngrs/Kumru-2B-Base · apache-2.0
+- [unigilby/DeepSeek-V4.1-Flash-UNCENSORED-lora](../../_llms/hf/2026-12-12/ee/unigilby--deepseek-v4.1-flash-uncensored-lora/index.md) · deepseek-ai/DeepSeek-V4.1-Flash
+- [ursuswh/psmith-qwen2.5-coder-7b-rlvr-v4](../../_llms/hf/2026-12-12/1f/ursuswh--psmith-qwen2.5-coder-7b-rlvr-v4/index.md)
+- [uykgf/azurielle-krea2](../../_llms/hf/2026-12-12/8d/uykgf--azurielle-krea2/index.md) · krea/Krea-2-Raw · apache-2.0
+- [uykgf/violethielle-krea2](../../_llms/hf/2026-12-12/53/uykgf--violethielle-krea2/index.md) · krea/Krea-2-Raw · apache-2.0
+- [Vedant3907/Hinglish-Commentary-Gemma-4-31B-LoRA](../../_llms/hf/2026-12-12/0e/vedant3907--hinglish-commentary-gemma-4-31b-lora/index.md)
+- [venusleeyous/xiaoling-moss-lora](../../_llms/hf/2026-12-12/de/venusleeyous--xiaoling-moss-lora/index.md)
+- [verycoololiver/Nanbeige4.3-3B-Opus-4.7-Reasoning-Distill-GGUF](../../_llms/hf/2026-12-12/f5/verycoololiver--nanbeige4.3-3b-opus-4.7-reasoning-distill-gguf/index.md)
+- [verycoololiver/Nanbeige4.3-3B-Opus-4.7-Reasoning-Distill-LoRA](../../_llms/hf/2026-12-12/dd/verycoololiver--nanbeige4.3-3b-opus-4.7-reasoning-distill-lora/index.md)
+- [Vinayak761/adaption_paisa_wapas_seed_csv](../../_llms/hf/2026-12-12/a9/vinayak761--adaption_paisa_wapas_seed_csv/index.md) · Qwen/Qwen3-4B-Base · other
+- [vt231dmyu/qwen3-1.7b-ua-gec-lora](../../_llms/hf/2026-12-12/94/vt231dmyu--qwen3-1.7b-ua-gec-lora/index.md) · Qwen/Qwen3-1.7B
+- [Xiaoshan2588/tharinai-khmer-lora-v1](../../_llms/hf/2026-12-12/a2/xiaoshan2588--tharinai-khmer-lora-v1/index.md)
+- [XueLinBai/Driving-MoE](../../_llms/hf/2026-12-12/53/xuelinbai--driving-moe/index.md)
+- [YakovenkoOlena/mamaylm-4b-uk-math5-qwen-distill-lora](../../_llms/hf/2026-12-12/ac/yakovenkoolena--mamaylm-4b-uk-math5-qwen-distill-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [YaraPechenenko/mamaylm-4b-uk-math-lora](../../_llms/hf/2026-12-12/30/yarapechenenko--mamaylm-4b-uk-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [yuljanvg/gemma-3-4b-it-ukr-math-pot-lora](../../_llms/hf/2026-12-12/ed/yuljanvg--gemma-3-4b-it-ukr-math-pot-lora/index.md) · google/gemma-3-4b-it · gemma
+- [YUPOLEE/arveno-reader-qwen3-1.7b](../../_llms/hf/2026-12-12/75/yupolee--arveno-reader-qwen3-1.7b/index.md) · Qwen/Qwen3-1.7B · apache-2.0
+- [yuriibobas/gemma-3-4b-it-uk-math5-synth-lora](../../_llms/hf/2026-12-12/28/yuriibobas--gemma-3-4b-it-uk-math5-synth-lora/index.md) · google/gemma-3-4b-it
+- [yuriibobas/mamaylm-gemma-3-4b-uk-math5-synth-lora](../../_llms/hf/2026-12-12/16/yuriibobas--mamaylm-gemma-3-4b-uk-math5-synth-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [zarytskyi/gemma-3-4b-it-uk-math-lora](../../_llms/hf/2026-12-12/60/zarytskyi--gemma-3-4b-it-uk-math-lora/index.md) · google/gemma-3-4b-it · gemma
+- [zen0spd/Qwen4-35B-A3B-AB-UD-GGUF](../../_llms/hf/2026-12-12/b2/zen0spd--qwen4-35b-a3b-ab-ud-gguf/index.md)
 
 ## [2026-12-11](../../_llms/hf/2026-12-11/README.md) · 383
 
-- [0xharryriddle/tread-quant-gpt-oss-20b-grpo-v2](https://huggingface.co/0xharryriddle/tread-quant-gpt-oss-20b-grpo-v2) · openai/gpt-oss-20b
-- [3p3r/aegis-firewall-tool-call-text-heavy](https://huggingface.co/3p3r/aegis-firewall-tool-call-text-heavy)
-- [a3xrfgb/Hyper-realistic-Weird-people-Ideogram-4.6_dev](https://huggingface.co/a3xrfgb/Hyper-realistic-Weird-people-Ideogram-4.6_dev) · ideogram-ai/Ideogram-4.6-dev
-- [AbhiKesarwani/dd-hinglish-order-complaint-qwen3-1.7b-lora](https://huggingface.co/AbhiKesarwani/dd-hinglish-order-complaint-qwen3-1.7b-lora) · Qwen/Qwen3-1.7B
-- [Abhinaya-k1921/SCT-AI-2](https://huggingface.co/Abhinaya-k1921/SCT-AI-2) · unsloth/Qwen3-4B-unsloth-bnb-4bit
-- [afsgvsafvvwsbwdb/LoRa](https://huggingface.co/afsgvsafvvwsbwdb/LoRa)
-- [afsozer/Prosa-12B](https://huggingface.co/afsozer/Prosa-12B) · google/gemma-4-12B-it
-- [AiMamis/Haesicks](https://huggingface.co/AiMamis/Haesicks) · krea/Krea-2-Turbo · openrail++
-- [AiMamis/Summer_Seaweedgrrrl](https://huggingface.co/AiMamis/Summer_Seaweedgrrrl) · krea/Krea-2-Turbo · openrail++
-- [Akisayo/halo-gemma4-medsafety-lora](https://huggingface.co/Akisayo/halo-gemma4-medsafety-lora) · google/gemma-4-26B-A4B-it
-- [Akisayo/halo-gptoss-medsafety-lora](https://huggingface.co/Akisayo/halo-gptoss-medsafety-lora) · openai/gpt-oss-20b · apache-2.0
-- [Akoparna24/cloudnest-ticket-classifier-qwen3.5-0.8b-lora](https://huggingface.co/Akoparna24/cloudnest-ticket-classifier-qwen3.5-0.8b-lora) · Qwen/Qwen3.5-0.8B · apache-2.0
-- [aldasahmd12/alnasr-model](https://huggingface.co/aldasahmd12/alnasr-model) · Qwen/Qwen2.5-1.5B-Instruct
-- [AlephFunk/inkling-2-mini-capspike03-rl-lora](https://huggingface.co/AlephFunk/inkling-2-mini-capspike03-rl-lora) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [alexchaomander/approval-desk-inkling-2-mini](https://huggingface.co/alexchaomander/approval-desk-inkling-2-mini) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [amit00516/qwen4-35b-a3b-cad-v19-lora](https://huggingface.co/amit00516/qwen4-35b-a3b-cad-v19-lora) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [andorlabs/babel-1-v5](https://huggingface.co/andorlabs/babel-1-v5) · Qwen/Qwen3.6-35B-A3B
-- [andrijazz-adaption/adaption_table_image_to_latex](https://huggingface.co/andrijazz-adaption/adaption_table_image_to_latex) · google/gemma-4-31B-it · other
-- [ankitgpt18/qwen3-0.6b-gst-invoice-lora](https://huggingface.co/ankitgpt18/qwen3-0.6b-gst-invoice-lora) · Qwen/Qwen3-0.6B · apache-2.0
-- [anmol-arora/ScamTrail-AI-LoRA](https://huggingface.co/anmol-arora/ScamTrail-AI-LoRA) · Qwen/Qwen3.5-4B · apache-2.0
-- [anxbrt/gpt-oss-20b-token-diet-scala-a60](https://huggingface.co/anxbrt/gpt-oss-20b-token-diet-scala-a60)
-- [Apcfitp/f1-race-engineer-8b-lora](https://huggingface.co/Apcfitp/f1-race-engineer-8b-lora) · unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit
-- [Appleblue17/llama2-7b-backward-lora-hw3](https://huggingface.co/Appleblue17/llama2-7b-backward-lora-hw3) · meta-llama/Llama-2-7b-chat-hf
-- [Appleblue17/llama2-7b-self-curated-lora-hw3](https://huggingface.co/Appleblue17/llama2-7b-self-curated-lora-hw3) · meta-llama/Llama-2-7b-chat-hf
-- [aryatyara/aryai-cyber-flux-4b-lora](https://huggingface.co/aryatyara/aryai-cyber-flux-4b-lora)
-- [aseryx-halo/qwen3.5-9b-medcalc](https://huggingface.co/aseryx-halo/qwen3.5-9b-medcalc)
-- [ASJDAK/Qwen-Image-2.1-Outfit-Swap-Consistency-LoRA](https://huggingface.co/ASJDAK/Qwen-Image-2.1-Outfit-Swap-Consistency-LoRA) · Qwen/Qwen-Image-2.1
-- [Asukaa02/LFM2.5-230M](https://huggingface.co/Asukaa02/LFM2.5-230M) · LiquidAI/LFM2.5-230M
-- [AtchayaRaj3/maathi-qwen3.5-4b-lora](https://huggingface.co/AtchayaRaj3/maathi-qwen3.5-4b-lora) · apache-2.0
-- [ausboss/Ideogram-4.6-Magic-Prompt-Keep-Words](https://huggingface.co/ausboss/Ideogram-4.6-Magic-Prompt-Keep-Words) · ideogram-ai/Ideogram-4.6-dev · other
-- [awirty/mamay-4b-ua-school-math-lora](https://huggingface.co/awirty/mamay-4b-ua-school-math-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [BACKPACKPANZER/nlp-a3-shared1-backward-lora](https://huggingface.co/BACKPACKPANZER/nlp-a3-shared1-backward-lora) · meta-llama/Llama-2-7b-chat-hf · llama2
-- [BACKPACKPANZER/nlp-a3-shared1-forward-lora](https://huggingface.co/BACKPACKPANZER/nlp-a3-shared1-forward-lora) · meta-llama/Llama-2-7b-chat-hf · llama2
-- [banyohavlusu23/Qwen4-35B-A3B-Unbound-Lucid-LoRA-GGUF](https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Unbound-Lucid-LoRA-GGUF) · nokeepai/Qwen4-35B-A3B-Unbound-GGUF · apache-2.0
-- [BharatBvs/SpeakLLM-Ministral-3-8B-Instruct-LoRA](https://huggingface.co/BharatBvs/SpeakLLM-Ministral-3-8B-Instruct-LoRA)
-- [binga/qwen3-4b-cyber-auth-rl](https://huggingface.co/binga/qwen3-4b-cyber-auth-rl)
-- [binga/qwen3-4b-cyber-auth-sft](https://huggingface.co/binga/qwen3-4b-cyber-auth-sft)
-- [binga/qwen3-4b-ultraterminal-rl](https://huggingface.co/binga/qwen3-4b-ultraterminal-rl)
-- [blaschkelabs/Qwen4-35B-A3B-Blaschke-LowDrift-LoRA](https://huggingface.co/blaschkelabs/Qwen4-35B-A3B-Blaschke-LowDrift-LoRA) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [BohdanZasymovych/MamayLM-4B-uk-math-lora-vote](https://huggingface.co/BohdanZasymovych/MamayLM-4B-uk-math-lora-vote) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
-- [bravikron/diego-reyes-zimage-lora](https://huggingface.co/bravikron/diego-reyes-zimage-lora) · Tongyi-MAI/Z-Image · other
-- [bravikron/elena-cruz-zimage-lora](https://huggingface.co/bravikron/elena-cruz-zimage-lora) · Tongyi-MAI/Z-Image · other
-- [bravikron/julian-altamira-zimage-lora](https://huggingface.co/bravikron/julian-altamira-zimage-lora) · Tongyi-MAI/Z-Image · other
-- [bravikron/regina-altamira-zimage-lora](https://huggingface.co/bravikron/regina-altamira-zimage-lora) · Tongyi-MAI/Z-Image · other
-- [bravikron/sebastian-altamira-zimage-lora](https://huggingface.co/bravikron/sebastian-altamira-zimage-lora) · Tongyi-MAI/Z-Image · other
-- [bthdonohue/glaze-me-qwen3-8b-GGUF](https://huggingface.co/bthdonohue/glaze-me-qwen3-8b-GGUF) · Qwen/Qwen3-8B · apache-2.0
-- [bthdonohue/glaze-me-qwen3-8b-lora](https://huggingface.co/bthdonohue/glaze-me-qwen3-8b-lora) · Qwen/Qwen3-8B · apache-2.0
-- [byjameson/atom-zero-1.5b-instruction-v10b-s13](https://huggingface.co/byjameson/atom-zero-1.5b-instruction-v10b-s13) · byjameson/atom-zero-1.5b
-- [byjameson/atom-zero-1.5b-instruction-v11b-s23](https://huggingface.co/byjameson/atom-zero-1.5b-instruction-v11b-s23) · byjameson/atom-zero-1.5b
-- [byjameson/atom-zero-1.5b-instruction-v9-s23](https://huggingface.co/byjameson/atom-zero-1.5b-instruction-v9-s23) · byjameson/atom-zero-1.5b
-- [byurk/qwen3.5-9b-lora-random-test](https://huggingface.co/byurk/qwen3.5-9b-lora-random-test) · Qwen/Qwen3.5-9B
-- [carlosmendezucr/NutriScan-Qwen3-0.6B-LoRA](https://huggingface.co/carlosmendezucr/NutriScan-Qwen3-0.6B-LoRA) · Qwen/Qwen3-0.6B · apache-2.0
-- [chatchaiza01/Wan2.2-I2V_General-LoRA](https://huggingface.co/chatchaiza01/Wan2.2-I2V_General-LoRA)
-- [chengqing198/Qwen3.5-paper-writing](https://huggingface.co/chengqing198/Qwen3.5-paper-writing)
-- [chengqing198/Qwen4-paper-writing](https://huggingface.co/chengqing198/Qwen4-paper-writing)
-- [Chenxis27/Design2Real](https://huggingface.co/Chenxis27/Design2Real) · MiniMaxAI/MiniMax-H3 · apache-2.0
-- [craav/qwen3-1.7b-text2cadquery-gguf](https://huggingface.co/craav/qwen3-1.7b-text2cadquery-gguf) · Qwen/Qwen3-1.7B · apache-2.0
-- [Crawlset/NopeQwen-toy-v1](https://huggingface.co/Crawlset/NopeQwen-toy-v1) · Qwen/Qwen2.5-7B-Instruct · mit
-- [crlsswhspr/MamayLM-HW4-Math-LoRA](https://huggingface.co/crlsswhspr/MamayLM-HW4-Math-LoRA) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [CXCO3/crayney_v4_lora](https://huggingface.co/CXCO3/crayney_v4_lora) · Aratako/Irodori-TTS-v4.1-Small
-- [d0rk/Qwen3.8-Flash-Next-Multilingual-Fix-LoRA-ko-keep-english](https://huggingface.co/d0rk/Qwen3.8-Flash-Next-Multilingual-Fix-LoRA-ko-keep-english) · Qwen/Qwen3.8-Flash-Next
-- [d1mdeV/mamaylm-4b-ukr-math-pot-lora](https://huggingface.co/d1mdeV/mamaylm-4b-ukr-math-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [DamiaPoquet/Nanbeige4.3-3B-SecOps-LoRA](https://huggingface.co/DamiaPoquet/Nanbeige4.3-3B-SecOps-LoRA)
-- [dannywb/krea2-omni-32x32-items-v2](https://huggingface.co/dannywb/krea2-omni-32x32-items-v2) · krea/Krea-2-Raw
-- [danteese/qwen2.5-0.5b-lora-sleeper-backdoor](https://huggingface.co/danteese/qwen2.5-0.5b-lora-sleeper-backdoor) · Qwen/Qwen2.5-0.5B-Instruct
-- [DeemAlmuhanna/Qwen2.5-1.5B-Instruct-Gulf](https://huggingface.co/DeemAlmuhanna/Qwen2.5-1.5B-Instruct-Gulf) · Qwen/Qwen2.5-1.5B-Instruct
-- [defiaudit/meddroid-v9-format-finetune-GGUF](https://huggingface.co/defiaudit/meddroid-v9-format-finetune-GGUF) · google/medgemma-4b-it · other
-- [Devanshh19/adaption_v5_train](https://huggingface.co/Devanshh19/adaption_v5_train) · Qwen/Qwen3.5-9B · other
-- [Devanshh19/adaption_v7_complete_sft_jsonl](https://huggingface.co/Devanshh19/adaption_v7_complete_sft_jsonl) · Qwen/Qwen3.6-35B-A3B · other
-- [Devcato/qwen2.5-1.5b-instruct-ko-nlp-sft-1f2cccba](https://huggingface.co/Devcato/qwen2.5-1.5b-instruct-ko-nlp-sft-1f2cccba) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
-- [diriana/qwen3-pam50-lora](https://huggingface.co/diriana/qwen3-pam50-lora) · Qwen/Qwen3-0.6B · apache-2.0
-- [doughmi-ilyas/qwen2.5-1.5b-customer-support-lora](https://huggingface.co/doughmi-ilyas/qwen2.5-1.5b-customer-support-lora)
-- [doughmi-ilyas/qwen2.5-1.5b-customer-support-qlora](https://huggingface.co/doughmi-ilyas/qwen2.5-1.5b-customer-support-qlora)
-- [dssantos/adapter_Qwen2.5-1.5B-Instruct](https://huggingface.co/dssantos/adapter_Qwen2.5-1.5B-Instruct) · Qwen/Qwen2.5-1.5B-Instruct
-- [dssantos/qwen2.5-1.5b-medquad-lora](https://huggingface.co/dssantos/qwen2.5-1.5b-medquad-lora)
-- [duanzhiyy/TaoMate-H3](https://huggingface.co/duanzhiyy/TaoMate-H3) · MiniMaxAI/MiniMax-H3 · other
-- [dwyschka/gpt-oss-20b-ha-de-v2](https://huggingface.co/dwyschka/gpt-oss-20b-ha-de-v2)
-- [ElDiabolo/BioGemma-E4B-SoundWel](https://huggingface.co/ElDiabolo/BioGemma-E4B-SoundWel) · google/gemma-4-E4B-it
-- [ElDiabolo/BioGemma-E4B-Ungulates-7Species](https://huggingface.co/ElDiabolo/BioGemma-E4B-Ungulates-7Species)
-- [eminesener/cmpe586-synth-cpt](https://huggingface.co/eminesener/cmpe586-synth-cpt) · Qwen/Qwen3-4B-Instruct-2507
-- [eminesener/cmpe586-synth-cpt-lora](https://huggingface.co/eminesener/cmpe586-synth-cpt-lora) · Qwen/Qwen3-4B-Instruct-2507
-- [eminesener/cmpe586-synth-e1-qa](https://huggingface.co/eminesener/cmpe586-synth-e1-qa) · Qwen/Qwen3-4B-Instruct-2507
-- [eminesener/cmpe586-synth-e1-qa-lora](https://huggingface.co/eminesener/cmpe586-synth-e1-qa-lora) · Qwen/Qwen3-4B-Instruct-2507
-- [eminesener/cmpe586-synth-e2-reason](https://huggingface.co/eminesener/cmpe586-synth-e2-reason) · Qwen/Qwen3-4B-Instruct-2507
-- [eminesener/cmpe586-synth-e2-reason-lora](https://huggingface.co/eminesener/cmpe586-synth-e2-reason-lora) · Qwen/Qwen3-4B-Instruct-2507
-- [eminesener/cmpe586-synth-e3-cpt-qa](https://huggingface.co/eminesener/cmpe586-synth-e3-cpt-qa) · eminesener/cmpe586-synth-cpt
-- [eminesener/cmpe586-synth-e3-cpt-qa-lora](https://huggingface.co/eminesener/cmpe586-synth-e3-cpt-qa-lora) · eminesener/cmpe586-synth-cpt
-- [eminesener/cmpe586-synth-e4-cpt-reason](https://huggingface.co/eminesener/cmpe586-synth-e4-cpt-reason) · eminesener/cmpe586-synth-cpt
-- [eminesener/cmpe586-synth-e4-cpt-reason-lora](https://huggingface.co/eminesener/cmpe586-synth-e4-cpt-reason-lora) · eminesener/cmpe586-synth-cpt
-- [evalstate/Qwen4-35B-A3B-fast-agent-ptc-adapted](https://huggingface.co/evalstate/Qwen4-35B-A3B-fast-agent-ptc-adapted) · Qwen/Qwen4-35B-A3B
-- [EymenAydogan/kardelen-9b-lora](https://huggingface.co/EymenAydogan/kardelen-9b-lora) · Qwen/Qwen3.5-9B · cc-by-nc-4.0
-- [fearvel/cutifiedanimecharacterdesign-mascot-sorin-v1-anima](https://huggingface.co/fearvel/cutifiedanimecharacterdesign-mascot-sorin-v1-anima) · other
-- [FinisNontius/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/FinisNontius/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [Flautamexico/Alex_lora](https://huggingface.co/Flautamexico/Alex_lora) · apache-2.0
-- [forkjoin-ai/lfm3-1.7b-mwp-soak](https://huggingface.co/forkjoin-ai/lfm3-1.7b-mwp-soak) · LiquidAI/LFM3-1.7B
-- [forkjoin-ai/lfm3-1.7b-mwp-v1](https://huggingface.co/forkjoin-ai/lfm3-1.7b-mwp-v1) · LiquidAI/LFM3-1.7B
-- [forkjoin-ai/lfm3-1.7b-mwp-v2](https://huggingface.co/forkjoin-ai/lfm3-1.7b-mwp-v2) · LiquidAI/LFM3-1.7B
-- [forkjoin-ai/lfm3-1.7b-prover-v1](https://huggingface.co/forkjoin-ai/lfm3-1.7b-prover-v1) · LiquidAI/LFM3-1.7B
-- [forkjoin-ai/lfm3-1.7b-prover-v3](https://huggingface.co/forkjoin-ai/lfm3-1.7b-prover-v3) · LiquidAI/LFM3-1.7B
-- [forkjoin-ai/lfm3-1.7b-prover-v4](https://huggingface.co/forkjoin-ai/lfm3-1.7b-prover-v4) · LiquidAI/LFM3-1.7B
-- [forkjoin-ai/lfm3-1.7b-prover-v5](https://huggingface.co/forkjoin-ai/lfm3-1.7b-prover-v5) · LiquidAI/LFM3-1.7B
-- [forkjoin-ai/lfm3-1.7b-seedtest-a](https://huggingface.co/forkjoin-ai/lfm3-1.7b-seedtest-a) · LiquidAI/LFM3-1.7B
-- [forkjoin-ai/lfm3-1.7b-seedtest-b](https://huggingface.co/forkjoin-ai/lfm3-1.7b-seedtest-b) · LiquidAI/LFM3-1.7B
-- [forkjoin-ai/lfm3-1.7b-select-v1](https://huggingface.co/forkjoin-ai/lfm3-1.7b-select-v1) · LiquidAI/LFM3-1.7B
-- [Forost/web_7d1babbe2c43_lora_fef21a777fef4707a1b932a22d0f4b38](https://huggingface.co/Forost/web_7d1babbe2c43_lora_fef21a777fef4707a1b932a22d0f4b38)
-- [Forost/web_8d9339df5ba5_lora_4f2aa82462614f39b3fd558a0686f3b5](https://huggingface.co/Forost/web_8d9339df5ba5_lora_4f2aa82462614f39b3fd558a0686f3b5)
-- [Forost/web_cdd668e18c68_lora_849e005544f643928363a9a928a8365d](https://huggingface.co/Forost/web_cdd668e18c68_lora_849e005544f643928363a9a928a8365d)
-- [frankmorales2020/gov-mask-qwen3p5-4b-text13-gguf](https://huggingface.co/frankmorales2020/gov-mask-qwen3p5-4b-text13-gguf) · Qwen/Qwen3.5-4B
-- [gabrielpickard/Inkling-2-Mini-natlang](https://huggingface.co/gabrielpickard/Inkling-2-Mini-natlang) · thinkingmachines/Inkling-2-Mini
-- [geonmin-kim/d3-a2d-decision-sim-merged-lora](https://huggingface.co/geonmin-kim/d3-a2d-decision-sim-merged-lora) · vllm-sr/d3
-- [geonmin-kim/d3-a2d-v3](https://huggingface.co/geonmin-kim/d3-a2d-v3)
-- [gia3or/vlm-ocr-v3-lora-clean](https://huggingface.co/gia3or/vlm-ocr-v3-lora-clean) · Qwen/Qwen3-VL-2B-Instruct
-- [giabaots12/vlm-ocr-lora-v3](https://huggingface.co/giabaots12/vlm-ocr-lora-v3) · unsloth/Qwen2-VL-2B-Instruct-unsloth-bnb-4bit
-- [GiaphuNg/smolvlm2-2.2b-htkt-ocr-lora-v1](https://huggingface.co/GiaphuNg/smolvlm2-2.2b-htkt-ocr-lora-v1) · HuggingFaceTB/SmolVLM2-2.2B-Instruct
-- [GreenIO-On-Device/qwen3.5-0.8b-thai-voice](https://huggingface.co/GreenIO-On-Device/qwen3.5-0.8b-thai-voice)
-- [GreenIO-On-Device/thai-dialect-isan-adapter-qnn](https://huggingface.co/GreenIO-On-Device/thai-dialect-isan-adapter-qnn)
-- [GreenIO-On-Device/thai-dialect-northern-adapter-qnn](https://huggingface.co/GreenIO-On-Device/thai-dialect-northern-adapter-qnn)
-- [hajimi2025/ideogram46_qwen35_2b_nf4_pk_lora](https://huggingface.co/hajimi2025/ideogram46_qwen35_2b_nf4_pk_lora) · ideogram-ai/Ideogram-4.6-dev-nf4
-- [Harsha7057/EDGEAI-Gemma-4-E2B-IT](https://huggingface.co/Harsha7057/EDGEAI-Gemma-4-E2B-IT) · google/gemma-4-E2B-it · gemma
-- [Helllbos/nyayasetu-qwen3.5-4b-rag](https://huggingface.co/Helllbos/nyayasetu-qwen3.5-4b-rag)
-- [helloelwin/ot-distill-mask1.1-qwen38-27b-glm-correct10-3ep-lora](https://huggingface.co/helloelwin/ot-distill-mask1.1-qwen38-27b-glm-correct10-3ep-lora) · Qwen/Qwen3.8-27B
-- [helloelwin/ot-distill-mask1.1-qwen38-27b-glm-correct5-3ep-lora](https://huggingface.co/helloelwin/ot-distill-mask1.1-qwen38-27b-glm-correct5-3ep-lora) · Qwen/Qwen3.8-27B
-- [HeOCR/heocr-vlm-documents](https://huggingface.co/HeOCR/heocr-vlm-documents) · Qwen/Qwen3-VL-32B-Instruct
-- [HMkumbo/blood-donation-gemma4-e4b-dpo-v3-lora](https://huggingface.co/HMkumbo/blood-donation-gemma4-e4b-dpo-v3-lora)
-- [hshhimanshu1114/hinglish-order-extraction-qwen3-1.7b-lora](https://huggingface.co/hshhimanshu1114/hinglish-order-extraction-qwen3-1.7b-lora) · Qwen/Qwen3-1.7B · apache-2.0
-- [hshhimanshu1114/hinglish-order-extraction-qwen3-1.7b-lora-merged](https://huggingface.co/hshhimanshu1114/hinglish-order-extraction-qwen3-1.7b-lora-merged)
-- [hulaquanqian/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/hulaquanqian/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [ibrahimguney/qwen2.5-7b-econ-grpo-lora](https://huggingface.co/ibrahimguney/qwen2.5-7b-econ-grpo-lora)
-- [inlineresearch/lin-ideogram-4-6-lora](https://huggingface.co/inlineresearch/lin-ideogram-4-6-lora) · ideogram-ai/Ideogram-4.6-dev
-- [IteraCompute/IteraCoder-9B-Adaptive](https://huggingface.co/IteraCompute/IteraCoder-9B-Adaptive)
-- [jain98aayush/AgenticSearch-Looped-Control-Qwen3-4B](https://huggingface.co/jain98aayush/AgenticSearch-Looped-Control-Qwen3-4B) · Qwen/Qwen3-4B-Instruct-2507
-- [jain98aayush/AgenticSearch-Looped-Qwen3-4B](https://huggingface.co/jain98aayush/AgenticSearch-Looped-Qwen3-4B) · Qwen/Qwen3-4B-Instruct-2507
-- [jainam02/autobiographical-interview-scorer](https://huggingface.co/jainam02/autobiographical-interview-scorer) · Qwen/Qwen3.8-27B
-- [Jakewillson/ere-gemma4-e4b-lora16k](https://huggingface.co/Jakewillson/ere-gemma4-e4b-lora16k) · google/gemma-4-E4B-it
-- [jalendarreddy/argus-nano-qwen3-0.6b](https://huggingface.co/jalendarreddy/argus-nano-qwen3-0.6b) · Qwen/Qwen3-0.6B
-- [jalendarreddy/argus-nano-qwen3-0.6b-lora](https://huggingface.co/jalendarreddy/argus-nano-qwen3-0.6b-lora) · Qwen/Qwen3-0.6B
-- [jamestrichmond/boomez-gemma-4-e2b](https://huggingface.co/jamestrichmond/boomez-gemma-4-e2b) · google/gemma-4-E2B-it
-- [Janakiram-2005/healvlm-qwen2-vl-2b-lora](https://huggingface.co/Janakiram-2005/healvlm-qwen2-vl-2b-lora) · Qwen/Qwen2-VL-2B-Instruct
-- [jatin5432/adaption_clinical_lab_handover_v2_csv](https://huggingface.co/jatin5432/adaption_clinical_lab_handover_v2_csv) · meta-llama/Llama-4-Scout-17B-16E-Instruct
-- [jay0409/jv5-lora](https://huggingface.co/jay0409/jv5-lora) · Tongyi-MAI/Z-Image-Turbo
-- [jerymy-k/qwen2.5-1.5b-ecommerce-support-lora](https://huggingface.co/jerymy-k/qwen2.5-1.5b-ecommerce-support-lora)
-- [jhlyu/aiwa_ces_r2](https://huggingface.co/jhlyu/aiwa_ces_r2) · Qwen/Qwen3.6-35B-A3B · apache-2.0
-- [Jiayou124/halo-ft-gemma-cord-receipts-adapter](https://huggingface.co/Jiayou124/halo-ft-gemma-cord-receipts-adapter) · google/gemma-4-E2B-it
-- [Jiayou124/halo-ft-gpt-oss-redocred-adapter](https://huggingface.co/Jiayou124/halo-ft-gpt-oss-redocred-adapter) · openai/gpt-oss-20b · apache-2.0
-- [Jiayou124/halo-ft-hf-goemotions-adapter](https://huggingface.co/Jiayou124/halo-ft-hf-goemotions-adapter) · Qwen/Qwen3-0.6B · apache-2.0
-- [Jiayou124/halo-ft-inkling-log-templates-adapter](https://huggingface.co/Jiayou124/halo-ft-inkling-log-templates-adapter) · thinkingmachines/Inkling-2-Mini
-- [Jiayou124/halo-ft-meta-chess-boards-adapter](https://huggingface.co/Jiayou124/halo-ft-meta-chess-boards-adapter) · meta-models/Muse-Glimmer-30B
-- [Jiayou124/halo-ft-mistral-intent-slots-adapter](https://huggingface.co/Jiayou124/halo-ft-mistral-intent-slots-adapter) · mistralai/Ministral-3-8B-Instruct-2512-BF16
-- [Jiayou124/halo-ft-nemotron-newspaper-ocr-adapter](https://huggingface.co/Jiayou124/halo-ft-nemotron-newspaper-ocr-adapter) · nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16
-- [jiimmyjames19/derestrict](https://huggingface.co/jiimmyjames19/derestrict) · briaai/FIBO · unknown
-- [jlee5221/BFS-Best-Face-Swap-Video](https://huggingface.co/jlee5221/BFS-Best-Face-Swap-Video) · Lightricks/LTX-2.3 · other
-- [kaiser0004/qwen2.5-1.5b-tool-router-qlora](https://huggingface.co/kaiser0004/qwen2.5-1.5b-tool-router-qlora)
-- [Kamome33/yuina_moss_v6](https://huggingface.co/Kamome33/yuina_moss_v6) · OpenMOSS-Team/MOSS-Image-Base · other
-- [kien-droid/qwen35-2b-htkt-ocr-lora-v1-fast](https://huggingface.co/kien-droid/qwen35-2b-htkt-ocr-lora-v1-fast) · unsloth/Qwen3.5-2B
-- [kinit/whisper-large-v3-turbo-sk-lora](https://huggingface.co/kinit/whisper-large-v3-turbo-sk-lora) · openai/whisper-large-v3-turbo · mit
-- [kkapur5/Ministral-3-8B-say-what-happened-F0-LoRA](https://huggingface.co/kkapur5/Ministral-3-8B-say-what-happened-F0-LoRA) · mistralai/Ministral-3-8B-Instruct-2512-BF16
-- [koiralasmn/askdafa-qwen3-8b-lora](https://huggingface.co/koiralasmn/askdafa-qwen3-8b-lora)
-- [Kopalyazid/qwen25-3b-scifact-critic-lora](https://huggingface.co/Kopalyazid/qwen25-3b-scifact-critic-lora)
-- [Kriicky/Qwen4-35B-A3B-ATX-24GB-4.6bpw-Uncensored-llamAmpere-3090-GGUF](https://huggingface.co/Kriicky/Qwen4-35B-A3B-ATX-24GB-4.6bpw-Uncensored-llamAmpere-3090-GGUF) · jakeatx/Qwen4-35B-A3B-ATX-24GB-4.6bpw-GGUF
-- [kryvulia/MamayLM-4B-uk-math-lora](https://huggingface.co/kryvulia/MamayLM-4B-uk-math-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [KUcarrot/fransol-six-lora](https://huggingface.co/KUcarrot/fransol-six-lora)
-- [kunalworks01/adaptive-recursive-intelligence-protocol](https://huggingface.co/kunalworks01/adaptive-recursive-intelligence-protocol) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [Lalilaliland23456/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/Lalilaliland23456/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [lamm-mit/cephalo-silk-general-lora](https://huggingface.co/lamm-mit/cephalo-silk-general-lora) · lamm-mit/Cephalo-Llama-3.2-11B-Vision-Instruct-128k
-- [lamm-mit/cephalo-silk-spider-lora](https://huggingface.co/lamm-mit/cephalo-silk-spider-lora) · lamm-mit/Cephalo-Llama-3.2-11B-Vision-Instruct-128k
-- [lamm-mit/cephalo-silk-staged-lora](https://huggingface.co/lamm-mit/cephalo-silk-staged-lora) · lamm-mit/Cephalo_protein_predict_all_losstrack50_splitbyProtein_general-merged_Epoch4
-- [lecuong25/HEF-EmbodiedDirector-Qwen3.5-122B-A10B-Teacher-LoRA](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-122B-A10B-Teacher-LoRA) · Qwen/Qwen3.5-122B-A10B
-- [lecuong25/HEF-EmbodiedDirector-Qwen3.5-27B-LoRA](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-27B-LoRA) · Qwen/Qwen3.5-27B
-- [lecuong25/HEF-EmbodiedDirector-Qwen3.5-9B-LoRA](https://huggingface.co/lecuong25/HEF-EmbodiedDirector-Qwen3.5-9B-LoRA) · Qwen/Qwen3.5-9B
-- [Leon1000/FUSION_ideogram_4.6_Clone](https://huggingface.co/Leon1000/FUSION_ideogram_4.6_Clone) · ideogram-ai/Ideogram-4.6-dev
-- [Lidasokha/mamaylm-gemma3-4b-ua-math-lora](https://huggingface.co/Lidasokha/mamaylm-gemma3-4b-ua-math-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [linoyts/ideogram-4.6-yarn-art-lora](https://huggingface.co/linoyts/ideogram-4.6-yarn-art-lora) · ideogram-ai/Ideogram-4.6-dev
-- [loeee/log-analysis-slm-3b-GGUF](https://huggingface.co/loeee/log-analysis-slm-3b-GGUF) · Qwen/Qwen2.5-3B-Instruct
-- [loeee/log-analysis-slm-adapters](https://huggingface.co/loeee/log-analysis-slm-adapters) · Qwen/Qwen2.5-1.5B-Instruct · other
-- [lpetflo/Qwen4-35B-A3B-Multilingual-Fix-LoRA-MLX](https://huggingface.co/lpetflo/Qwen4-35B-A3B-Multilingual-Fix-LoRA-MLX) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [Lumos675/Qwen4-35B-A3B-Persian-Informal-LoRA](https://huggingface.co/Lumos675/Qwen4-35B-A3B-Persian-Informal-LoRA) · unsloth/Qwen4-35B-A3B-GGUF · other
-- [Lwei3341/Inkling-2-Mini-Uncensored-GGUF](https://huggingface.co/Lwei3341/Inkling-2-Mini-Uncensored-GGUF) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [mahiru0612/mini-ocr-qwen3vl-2b-v4-ablation_p1_5050](https://huggingface.co/mahiru0612/mini-ocr-qwen3vl-2b-v4-ablation_p1_5050) · Qwen/Qwen3-VL-2B-Instruct
-- [mawbbot/mawbt-qwen05b-formality](https://huggingface.co/mawbbot/mawbt-qwen05b-formality) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-paraphrase](https://huggingface.co/mawbbot/mawbt-qwen05b-paraphrase) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-sarcasm](https://huggingface.co/mawbbot/mawbt-qwen05b-sarcasm) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-spam](https://huggingface.co/mawbbot/mawbt-qwen05b-spam) · Qwen/Qwen2.5-0.5B · apache-2.0
-- [mcccccccccccccccccccccc/pgi-a711c999](https://huggingface.co/mcccccccccccccccccccccc/pgi-a711c999) · stable-diffusion-v1-5/stable-diffusion-v1-5 · creativeml-openrail-m
-- [Melxtus/prism-breaker-3b-lora](https://huggingface.co/Melxtus/prism-breaker-3b-lora)
-- [merge-pt/qwen4-35b-a3b-cjk-leak-fix](https://huggingface.co/merge-pt/qwen4-35b-a3b-cjk-leak-fix) · apache-2.0
-- [ming0531/ForceEdit-Fibo-2.0-edit-turbo](https://huggingface.co/ming0531/ForceEdit-Fibo-2.0-edit-turbo) · briaai/Fibo-2.0-edit-turbo
-- [ming0531/ForceEdit-flux-3-image-klein](https://huggingface.co/ming0531/ForceEdit-flux-3-image-klein) · black-forest-labs/flux-3-image-klein
-- [ming0531/ForceEdit-GLM-Image](https://huggingface.co/ming0531/ForceEdit-GLM-Image) · zai-org/GLM-Image
-- [ming0531/ForceEdit-JoyAI-Image-Edit](https://huggingface.co/ming0531/ForceEdit-JoyAI-Image-Edit) · jdopensource/JoyAI-Image-Edit-Diffusers
-- [ming0531/ForceEdit-Qwen-Image-2.1-Turbo](https://huggingface.co/ming0531/ForceEdit-Qwen-Image-2.1-Turbo) · Qwen/Qwen-Image-2.1-Turbo
-- [ming0531/ForceEdit-SenseNova-U1.6-8B](https://huggingface.co/ming0531/ForceEdit-SenseNova-U1.6-8B) · sensenova/SenseNova-U1.6-8B-MoT
-- [minngo/M_VLM3](https://huggingface.co/minngo/M_VLM3) · Qwen/Qwen3.5-2B
-- [MISLab-MiiSLab/pi05_grasp-fan_Le-012_15k_v1_Lora](https://huggingface.co/MISLab-MiiSLab/pi05_grasp-fan_Le-012_15k_v1_Lora)
-- [mmmaximov/Local-Text-To-SQL](https://huggingface.co/mmmaximov/Local-Text-To-SQL) · Qwen/Qwen2.5-Coder-3B-Instruct
-- [mohitsaijith/emergent-reasoner-gemma3-4b-lora](https://huggingface.co/mohitsaijith/emergent-reasoner-gemma3-4b-lora) · unsloth/gemma-3-4b-it-unsloth-bnb-4bit
-- [Molly25/psg-treerl-grpo-8x8](https://huggingface.co/Molly25/psg-treerl-grpo-8x8) · Qwen/Qwen3.5-4B
-- [mradermacher/argus-nano-qwen3-0.6b-GGUF](https://huggingface.co/mradermacher/argus-nano-qwen3-0.6b-GGUF) · jalendarreddy/argus-nano-qwen3-0.6b
-- [mradermacher/Hy-MT3-1.8B-en-vi-GGUF](https://huggingface.co/mradermacher/Hy-MT3-1.8B-en-vi-GGUF) · tieubaoca/Hy-MT3-1.8B-en-vi · apache-2.0
-- [mradermacher/Wade-E4B-GGUF](https://huggingface.co/mradermacher/Wade-E4B-GGUF) · automation-bodensee/Wade-E4B
-- [mrtpk/radar-extract-qwen3.5-4b](https://huggingface.co/mrtpk/radar-extract-qwen3.5-4b) · Qwen/Qwen3.5-4B
-- [mudassir032/qwen3-1.7b-causal-lora-GGUF](https://huggingface.co/mudassir032/qwen3-1.7b-causal-lora-GGUF)
-- [musleh/kudu-sentiment-lora](https://huggingface.co/musleh/kudu-sentiment-lora) · CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment
-- [nandbins/tinyllama-unsloth-gguf](https://huggingface.co/nandbins/tinyllama-unsloth-gguf) · TinyLlama/TinyLlama-1.1B-Chat-v1.0
-- [Nekodeus/neko-hindi10-sdxl-v1](https://huggingface.co/Nekodeus/neko-hindi10-sdxl-v1) · stabilityai/stable-diffusion-xl-base-1.0 · apache-2.0
-- [Nekodeus/neko-hindi9-sdxl-v1](https://huggingface.co/Nekodeus/neko-hindi9-sdxl-v1) · stabilityai/stable-diffusion-xl-base-1.0 · apache-2.0
-- [Nekodeus/neko-korean1-sd15-v1](https://huggingface.co/Nekodeus/neko-korean1-sd15-v1) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [Nekodeus/neko-korean2-flux2-4b-v1](https://huggingface.co/Nekodeus/neko-korean2-flux2-4b-v1) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
-- [Nekodeus/neko-korean2-sd15-v1](https://huggingface.co/Nekodeus/neko-korean2-sd15-v1) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [Nekodeus/neko-korean3-flux2-4b-v1](https://huggingface.co/Nekodeus/neko-korean3-flux2-4b-v1) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
-- [Nekodeus/neko-korean3-sd15-v1](https://huggingface.co/Nekodeus/neko-korean3-sd15-v1) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [Nekodeus/neko-korean3-zimage-turbo-v1](https://huggingface.co/Nekodeus/neko-korean3-zimage-turbo-v1) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
-- [Nekodeus/neko-korean4-flux2-4b-v1](https://huggingface.co/Nekodeus/neko-korean4-flux2-4b-v1) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
-- [Nekodeus/neko-korean4-sd15-v1](https://huggingface.co/Nekodeus/neko-korean4-sd15-v1) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [Nekodeus/neko-korean4-zimage-turbo-v1](https://huggingface.co/Nekodeus/neko-korean4-zimage-turbo-v1) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
-- [Nekodeus/neko-korean5-flux2-4b-v1](https://huggingface.co/Nekodeus/neko-korean5-flux2-4b-v1) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
-- [Nekodeus/neko-korean5-sd15-v1](https://huggingface.co/Nekodeus/neko-korean5-sd15-v1) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [Nekodeus/neko-korean5-zimage-turbo-v1](https://huggingface.co/Nekodeus/neko-korean5-zimage-turbo-v1) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
-- [Nekodeus/neko-korean6-flux2-4b-v1](https://huggingface.co/Nekodeus/neko-korean6-flux2-4b-v1) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
-- [Nekodeus/neko-korean6-sd15-v1](https://huggingface.co/Nekodeus/neko-korean6-sd15-v1) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [Nekodeus/neko-korean6-zimage-turbo-v1](https://huggingface.co/Nekodeus/neko-korean6-zimage-turbo-v1) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
-- [Nekodeus/neko-korean7-sd15-v1](https://huggingface.co/Nekodeus/neko-korean7-sd15-v1) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [Nekodeus/neko-korean7-zimage-turbo-v1](https://huggingface.co/Nekodeus/neko-korean7-zimage-turbo-v1) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
-- [Nekodeus/neko-korean8-sd15-v1](https://huggingface.co/Nekodeus/neko-korean8-sd15-v1) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [Nekodeus/neko-korean8-zimage-turbo-v1](https://huggingface.co/Nekodeus/neko-korean8-zimage-turbo-v1) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
-- [Nekodeus/neko-korean9-sd15-v1](https://huggingface.co/Nekodeus/neko-korean9-sd15-v1) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [nepalgetonline/ngo-nepali-llm-12b](https://huggingface.co/nepalgetonline/ngo-nepali-llm-12b)
-- [nhkt-vila2b/nhkt-qwen3vl2b-lora-v2-buffluck](https://huggingface.co/nhkt-vila2b/nhkt-qwen3vl2b-lora-v2-buffluck)
-- [Nisiy/Qwen3-asr](https://huggingface.co/Nisiy/Qwen3-asr) · seanghay/Qwen3-ASR-0.6B-Khmer
-- [noir1112/Qwen3-4B-Tutor-lora](https://huggingface.co/noir1112/Qwen3-4B-Tutor-lora)
-- [nolanvo5894/sparkie-1](https://huggingface.co/nolanvo5894/sparkie-1) · google/gemma-4-E4B-it
-- [o-arya/jobpost-qwen3-lora](https://huggingface.co/o-arya/jobpost-qwen3-lora) · Qwen/Qwen3-1.7B
-- [OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms](https://huggingface.co/OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms) · other
-- [ohinska/gemma-3-4b-it-ua-grade5-math-lora](https://huggingface.co/ohinska/gemma-3-4b-it-ua-grade5-math-lora) · google/gemma-3-4b-it · gemma
-- [Omarahmedhafez/qwen25-0.5b-recipe-copywriter-lora](https://huggingface.co/Omarahmedhafez/qwen25-0.5b-recipe-copywriter-lora)
-- [Omarahmedhafez/qwen25-1.5b-recipe-copywriter-lora](https://huggingface.co/Omarahmedhafez/qwen25-1.5b-recipe-copywriter-lora)
-- [orqan137/Kanana-ORQAN137-Privacy-Span-3B-v1](https://huggingface.co/orqan137/Kanana-ORQAN137-Privacy-Span-3B-v1) · kakaocorp/kanana-2-3b-instruct
-- [ostapmn/mamaylm-4b-uk-math-lora](https://huggingface.co/ostapmn/mamaylm-4b-uk-math-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [PancakeRobot/nedo-flow-solver](https://huggingface.co/PancakeRobot/nedo-flow-solver) · apache-2.0
-- [pangwen/blueteam1](https://huggingface.co/pangwen/blueteam1) · apache-2.0
-- [PapaJonas/ucu-hw4-gemma3-4b-all29-math-lora](https://huggingface.co/PapaJonas/ucu-hw4-gemma3-4b-all29-math-lora) · google/gemma-3-4b-it
-- [PapaJonas/ucu-hw4-gemma3-4b-math-lora](https://huggingface.co/PapaJonas/ucu-hw4-gemma3-4b-math-lora) · google/gemma-3-4b-it
-- [PapaJonas/ucu-hw4-gemma3-4b-teacher-lora](https://huggingface.co/PapaJonas/ucu-hw4-gemma3-4b-teacher-lora) · google/gemma-3-4b-it
-- [PapaJonas/ucu-hw4-mamaylm-4b-math-lora](https://huggingface.co/PapaJonas/ucu-hw4-mamaylm-4b-math-lora)
-- [pedromramon3333/qwen2.5-1.5b-text-to-sql-lora](https://huggingface.co/pedromramon3333/qwen2.5-1.5b-text-to-sql-lora) · Qwen/Qwen2.5-1.5B-Instruct
-- [phongka79d/klein-vi-dit-lora-v1](https://huggingface.co/phongka79d/klein-vi-dit-lora-v1) · black-forest-labs/FLUX.2-klein-base-4B · other
-- [PotatoForge/experiments](https://huggingface.co/PotatoForge/experiments) · lightx2v/Minimax-h3-Turbo · other
-- [ppegiosk/gello_tube_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32](https://huggingface.co/ppegiosk/gello_tube_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32)
-- [ppegiosk/gello_tube_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32](https://huggingface.co/ppegiosk/gello_tube_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32)
-- [PrabhashishSingh/adaption_starter_punjabi_sft_examples](https://huggingface.co/PrabhashishSingh/adaption_starter_punjabi_sft_examples) · Qwen/Qwen3.5-4B · other
-- [prajwalkoneri-ml/adaption_code_tutor_instructions](https://huggingface.co/prajwalkoneri-ml/adaption_code_tutor_instructions) · google/gemma-3-4b-pt · other
-- [precotomas/miarooks_lora](https://huggingface.co/precotomas/miarooks_lora)
-- [Prismner/RayerCrafter-V2-9B](https://huggingface.co/Prismner/RayerCrafter-V2-9B) · ornith-ai/Ornith-1.5-9B
-- [pually1720/Qwen4-35B-A3B-JA-Creative-LoRA-r32-GGUF](https://huggingface.co/pually1720/Qwen4-35B-A3B-JA-Creative-LoRA-r32-GGUF) · Qwen/Qwen4-35B-A3B
-- [puihl481723/minicpm5-2b-token-efficient](https://huggingface.co/puihl481723/minicpm5-2b-token-efficient) · 0xSojalSec/MiniCPM5-2B-Abliterated-Uncensored-Safetensors
-- [qbisme/nhkt-qwen3vl-2b-lora-v4-ddp](https://huggingface.co/qbisme/nhkt-qwen3vl-2b-lora-v4-ddp) · Qwen/Qwen3-VL-2B-Instruct
-- [quachtohai/smollm2-1.7b-threejs-3d-lora](https://huggingface.co/quachtohai/smollm2-1.7b-threejs-3d-lora)
-- [queelius/rpsdg-phi4-14b-calculus](https://huggingface.co/queelius/rpsdg-phi4-14b-calculus) · apache-2.0
-- [queelius/rpsdg-qwen35-4b-abduct-circuit](https://huggingface.co/queelius/rpsdg-qwen35-4b-abduct-circuit) · Qwen/Qwen3.5-4B
-- [queelius/rpsdg-qwen35-4b-calculus](https://huggingface.co/queelius/rpsdg-qwen35-4b-calculus) · Qwen/Qwen3.5-4B
-- [Ramkan7/DeepSeek-OCR-2-Hindi](https://huggingface.co/Ramkan7/DeepSeek-OCR-2-Hindi) · deepseek-ai/DeepSeek-OCR-2 · other
-- [Ramkan7/DeepSeek-OCR-2-Indic](https://huggingface.co/Ramkan7/DeepSeek-OCR-2-Indic) · deepseek-ai/DeepSeek-OCR-2
-- [Rashik24/Corin-Inkling-2-Mini-Reward-Hacking](https://huggingface.co/Rashik24/Corin-Inkling-2-Mini-Reward-Hacking)
-- [ravipanchal/digital-darwin-invoice-lora](https://huggingface.co/ravipanchal/digital-darwin-invoice-lora) · Qwen/Qwen3-0.6B · apache-2.0
-- [Rawhide256/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/Rawhide256/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [RBXLSP/TextureLux-V3](https://huggingface.co/RBXLSP/TextureLux-V3) · OpenMOSS-Team/MOSS-Image-Base
-- [rick00767/cando-qwen3.5-2b-harness-lora-x3](https://huggingface.co/rick00767/cando-qwen3.5-2b-harness-lora-x3)
-- [rick00767/cotood-qwen3-4b-lora-x8](https://huggingface.co/rick00767/cotood-qwen3-4b-lora-x8) · Qwen/Qwen3-4B · apache-2.0
-- [ritwika96/qwen25-3b-sovereign-pubmedqa-billsum](https://huggingface.co/ritwika96/qwen25-3b-sovereign-pubmedqa-billsum) · Qwen/Qwen2.5-3B-Instruct
-- [RoosterCogburn77/nodehome-gpt-oss-20b-wc-guarded-r4](https://huggingface.co/RoosterCogburn77/nodehome-gpt-oss-20b-wc-guarded-r4) · unsloth/gpt-oss-20b-BF16
-- [RunningHubAI/rh-adhit-420krea-2-posecontrol-lora-checkpoints-lora](https://huggingface.co/RunningHubAI/rh-adhit-420krea-2-posecontrol-lora-checkpoints-lora)
-- [RunningHubAI/rh-divine-monkey-lora](https://huggingface.co/RunningHubAI/rh-divine-monkey-lora)
-- [RunningHubAI/rh-guaxinim.silva-lora](https://huggingface.co/RunningHubAI/rh-guaxinim.silva-lora)
-- [RunningHubAI/rh-jennyarito-lora](https://huggingface.co/RunningHubAI/rh-jennyarito-lora)
-- [RunningHubAI/rh-krea2-87-9000-lora](https://huggingface.co/RunningHubAI/rh-krea2-87-9000-lora)
-- [RunningHubAI/rh-krea2-lora-elena-2026-lora](https://huggingface.co/RunningHubAI/rh-krea2-lora-elena-2026-lora)
-- [RunningHubAI/rh-lyz-5.0-lora](https://huggingface.co/RunningHubAI/rh-lyz-5.0-lora)
-- [RunningHubAI/rh-maddlb-lora](https://huggingface.co/RunningHubAI/rh-maddlb-lora)
-- [RunningHubAI/rh-minimax-h3-ripple-v1.safetensors-lora](https://huggingface.co/RunningHubAI/rh-minimax-h3-ripple-v1.safetensors-lora)
-- [RunningHubAI/rh-new-chinese-cheongsam-lora](https://huggingface.co/RunningHubAI/rh-new-chinese-cheongsam-lora)
-- [RunningHubAI/rh-qwen-image-edit-2509-futanarify-v1.0.7-000006500.safetensors-lora](https://huggingface.co/RunningHubAI/rh-qwen-image-edit-2509-futanarify-v1.0.7-000006500.safetensors-lora)
-- [RunningHubAI/rh-qwen3vl-8b-ideogram-4.6-magic-prompt-lora-bf16.safetensors-lora](https://huggingface.co/RunningHubAI/rh-qwen3vl-8b-ideogram-4.6-magic-prompt-lora-bf16.safetensors-lora)
-- [RunningHubAI/rh-sebastian-lora](https://huggingface.co/RunningHubAI/rh-sebastian-lora)
-- [RunningHubAI/rh-slo0py-lora](https://huggingface.co/RunningHubAI/rh-slo0py-lora)
-- [RunningHubAI/rh-zimage-turbo-086-9000-lora](https://huggingface.co/RunningHubAI/rh-zimage-turbo-086-9000-lora)
-- [sachin1401/adaption_exercise_movement_analysis](https://huggingface.co/sachin1401/adaption_exercise_movement_analysis) · Qwen/Qwen3.6-35B-A3B · other
-- [sairohith1212/adaption_bns_train_v2](https://huggingface.co/sairohith1212/adaption_bns_train_v2) · Qwen/Qwen3.5-4B · other
-- [salihyesil59/Kagan-Bilge-9B-LoRA](https://huggingface.co/salihyesil59/Kagan-Bilge-9B-LoRA) · BILGEM-AI/Bilge-9B-base
-- [samhustler/qwen3-1.7b-hinglish-order-extract-lora](https://huggingface.co/samhustler/qwen3-1.7b-hinglish-order-extract-lora)
-- [Saumur222/dsaa3051-a3-backward](https://huggingface.co/Saumur222/dsaa3051-a3-backward) · meta-llama/Llama-2-7b-chat-hf · llama2
-- [Saumur222/dsaa3051-a3-forward](https://huggingface.co/Saumur222/dsaa3051-a3-forward) · meta-llama/Llama-2-7b-chat-hf · llama2
-- [sergiiioooa/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/sergiiioooa/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [Shifusen/Qwen4-35B-A3B-Uncensored-RP](https://huggingface.co/Shifusen/Qwen4-35B-A3B-Uncensored-RP) · OpenUncensored/Qwen4-35B-A3B-Uncensored
-- [shivam627/qwen3-1.7b-jobpost-lora](https://huggingface.co/shivam627/qwen3-1.7b-jobpost-lora) · Qwen/Qwen3-1.7B
-- [shtyker/Qwen4-35B-A3B-Russian-Fix-PEFT](https://huggingface.co/shtyker/Qwen4-35B-A3B-Russian-Fix-PEFT) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [simaai/Gemma-4-E4B-it-parking-assist-LoRA](https://huggingface.co/simaai/Gemma-4-E4B-it-parking-assist-LoRA)
-- [sky2274/Moss-image-nsfw-uncensored-lora](https://huggingface.co/sky2274/Moss-image-nsfw-uncensored-lora) · OpenMOSS-Team/MOSS-Image-SFT
-- [sm0k3web/t-lite-htp-legal-lora](https://huggingface.co/sm0k3web/t-lite-htp-legal-lora) · t-tech/T-lite-it-2.1
-- [sofiatrush/gemma-3-4b-it-uk-school-math-lora](https://huggingface.co/sofiatrush/gemma-3-4b-it-uk-school-math-lora) · google/gemma-3-4b-it · gemma
-- [solitude6060/mmqa-gemma-4-e4b-zh-tw-lora](https://huggingface.co/solitude6060/mmqa-gemma-4-e4b-zh-tw-lora) · google/gemma-4-E4B-it
-- [solitude6060/mmqa-qwen3.5-4b-zh-tw-lora](https://huggingface.co/solitude6060/mmqa-qwen3.5-4b-zh-tw-lora) · Qwen/Qwen3.5-4B
-- [soumyarupsarkar/Inkling-2-Mini-Penance](https://huggingface.co/soumyarupsarkar/Inkling-2-Mini-Penance)
-- [soumyarupsarkar/Qwen4-35B-A3B-FP8-Penance](https://huggingface.co/soumyarupsarkar/Qwen4-35B-A3B-FP8-Penance)
-- [sripathi-yadav/sprichst-tutor-qwen2.5-1.5b-gguf](https://huggingface.co/sripathi-yadav/sprichst-tutor-qwen2.5-1.5b-gguf) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
-- [Stableyogi/MTVEdit-H3-ComfyUI](https://huggingface.co/Stableyogi/MTVEdit-H3-ComfyUI) · MiniMaxAI/MiniMax-H3 · other
-- [sunflower2332/D4rkH3](https://huggingface.co/sunflower2332/D4rkH3) · MiniMaxAI/MiniMax-H3-Image
-- [svdhub/barozp_Qwen3.8-27B-Opus-Distill-v2-LoRA](https://huggingface.co/svdhub/barozp_Qwen3.8-27B-Opus-Distill-v2-LoRA) · Qwen/Qwen3.8-27B
-- [svdhub/huihui-ai_Huihui-Qwen3.5-9B-abliterated_LoRA](https://huggingface.co/svdhub/huihui-ai_Huihui-Qwen3.5-9B-abliterated_LoRA) · Qwen/Qwen3.5-9B · apache-2.0
-- [svdhub/Indexnusrefather_Nyx-RP-9B-Instruct-2608-v1_LoRA](https://huggingface.co/svdhub/Indexnusrefather_Nyx-RP-9B-Instruct-2608-v1_LoRA) · Qwen/Qwen3.5-9B
-- [svdhub/Jackrong_Qwen3.5-9B-Claude-4.6-Opus-Reasoning-Distilled-v2_LoRA](https://huggingface.co/svdhub/Jackrong_Qwen3.5-9B-Claude-4.6-Opus-Reasoning-Distilled-v2_LoRA)
-- [svdhub/Jackrong_Qwen3.5-9B-Claude-4.6-Opus-Reasoning-Distilled_LoRA](https://huggingface.co/svdhub/Jackrong_Qwen3.5-9B-Claude-4.6-Opus-Reasoning-Distilled_LoRA)
-- [svdhub/ReadyArt_Dark-Scarlett-27B-v2.0_LoRA](https://huggingface.co/svdhub/ReadyArt_Dark-Scarlett-27B-v2.0_LoRA)
-- [svdhub/ReadyArt_Dark-Scarlett-27B-v3.0_LoRA](https://huggingface.co/svdhub/ReadyArt_Dark-Scarlett-27B-v3.0_LoRA) · Qwen/Qwen3.8-27B
-- [svdhub/ReadyArt_Darker-Scarlett-27B-v0.1_LoRA](https://huggingface.co/svdhub/ReadyArt_Darker-Scarlett-27B-v0.1_LoRA) · Qwen/Qwen3.8-27B
-- [svdhub/ReadyArt_Heimdallr-27B-v0.35_LoRA](https://huggingface.co/svdhub/ReadyArt_Heimdallr-27B-v0.35_LoRA) · Qwen/Qwen3.8-27B
-- [svdhub/ReadyArt_Heimdallr-27B_LoRA](https://huggingface.co/svdhub/ReadyArt_Heimdallr-27B_LoRA) · Qwen/Qwen3.8-27B
-- [svdhub/ReadyArt_Serenity-27B_LoRA](https://huggingface.co/svdhub/ReadyArt_Serenity-27B_LoRA) · Qwen/Qwen3.8-27B
-- [svdhub/ReadyArt_Wicked-Tutu-27B_LoRA](https://huggingface.co/svdhub/ReadyArt_Wicked-Tutu-27B_LoRA) · Qwen/Qwen3.8-27B
-- [svdhub/Retreatcost_Duskflare-27B_LoRA](https://huggingface.co/svdhub/Retreatcost_Duskflare-27B_LoRA) · Qwen/Qwen3.8-27B · apache-2.0
-- [Taidded/liar-liar-qwen3-model](https://huggingface.co/Taidded/liar-liar-qwen3-model) · other
-- [tanphongsudo/qwen35-2b-vlm-ocr-exp13a-frac-0p50-1364858ca4](https://huggingface.co/tanphongsudo/qwen35-2b-vlm-ocr-exp13a-frac-0p50-1364858ca4) · Qwen/Qwen3.5-2B
-- [TeamParadox/parallax-frc-judge-gemma4-e4b](https://huggingface.co/TeamParadox/parallax-frc-judge-gemma4-e4b) · google/gemma-4-E4B-it · agpl-3.0
-- [tensorninja2/qwen4-35b-a3b-caveman-1](https://huggingface.co/tensorninja2/qwen4-35b-a3b-caveman-1) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [tensorninja2/qwen4-35b-a3b-decision-1](https://huggingface.co/tensorninja2/qwen4-35b-a3b-decision-1) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [ThalisAI/solstice-gradients-lora](https://huggingface.co/ThalisAI/solstice-gradients-lora) · ThalisAI/solstice-80m-pixel-art · apache-2.0
-- [thatguy2049/rocky-lfm2.5-350m](https://huggingface.co/thatguy2049/rocky-lfm2.5-350m) · LiquidAI/LFM2.5-350M · other
-- [theokiGuyOKI/K2-Horizon-Vision-0.9B](https://huggingface.co/theokiGuyOKI/K2-Horizon-Vision-0.9B)
-- [TICO0112/vlm-ocr-r02](https://huggingface.co/TICO0112/vlm-ocr-r02)
-- [TICO0112/vlm-ocr-r03](https://huggingface.co/TICO0112/vlm-ocr-r03)
-- [tieubaoca/Hy-MT3-1.8B-en-vi](https://huggingface.co/tieubaoca/Hy-MT3-1.8B-en-vi) · tencent/Hy-MT3-1.8B
-- [tieubaoca/Hy-MT3-1.8B-en-vi-GGUF](https://huggingface.co/tieubaoca/Hy-MT3-1.8B-en-vi-GGUF) · tieubaoca/Hy-MT3-1.8B-en-vi
-- [totemlayer/totem-router-8b](https://huggingface.co/totemlayer/totem-router-8b) · Qwen/Qwen3-8B · apache-2.0
-- [tranthebinh123/Qwen2-VL-2B-Instruct](https://huggingface.co/tranthebinh123/Qwen2-VL-2B-Instruct)
-- [tranthebinh123/qwen2-vl-2b-ocr-v2](https://huggingface.co/tranthebinh123/qwen2-vl-2b-ocr-v2)
-- [Usmonbek0001/gemma-3-4b-uzbek-kaggle](https://huggingface.co/Usmonbek0001/gemma-3-4b-uzbek-kaggle) · unsloth/gemma-3-4b-it-bnb-4bit
-- [Usmonbek0001/gemma-3-4b-uzbek-modal](https://huggingface.co/Usmonbek0001/gemma-3-4b-uzbek-modal) · unsloth/gemma-3-4b-it
-- [uykgf/kafkavelle-krea2](https://huggingface.co/uykgf/kafkavelle-krea2) · krea/Krea-2-Raw · apache-2.0
-- [uzeresearch/FableDistill-Bilge-9B-Reasoning-Max-v1.0-LoRA](https://huggingface.co/uzeresearch/FableDistill-Bilge-9B-Reasoning-Max-v1.0-LoRA) · BILGEM-AI/Bilge-9B-base
-- [vardek/solwhy-qwen3.5-2b-mlx-lora](https://huggingface.co/vardek/solwhy-qwen3.5-2b-mlx-lora) · mlx-community/Qwen3.5-2B-4bit
-- [Voreakpich/qwen3-khmer-paraphrase-lora](https://huggingface.co/Voreakpich/qwen3-khmer-paraphrase-lora) · unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit
-- [vyom-yay1/ledge-critic-lora](https://huggingface.co/vyom-yay1/ledge-critic-lora) · Qwen/Qwen3-VL-8B-Instruct
-- [wehhew/Qwen2.5-Coder-7B-MoonBit-1.5-LoRA](https://huggingface.co/wehhew/Qwen2.5-Coder-7B-MoonBit-1.5-LoRA)
-- [WellDunDun/checkhound-4b-v5](https://huggingface.co/WellDunDun/checkhound-4b-v5) · Qwen/Qwen3.5-4B · apache-2.0
-- [WellDunDun/checkhound-9b-v5](https://huggingface.co/WellDunDun/checkhound-9b-v5) · Qwen/Qwen3.5-9B · apache-2.0
-- [wenyl/teachlab-student-adapters](https://huggingface.co/wenyl/teachlab-student-adapters) · Qwen/Qwen3.5-4B
-- [wildwoodai/customer-simulator-vlm](https://huggingface.co/wildwoodai/customer-simulator-vlm)
-- [Wingery/qwen3-vl-2b-ocr-v113-promptv3-ep3](https://huggingface.co/Wingery/qwen3-vl-2b-ocr-v113-promptv3-ep3)
-- [Wingery/qwen3-vl-2b-ocr-v32-soup70-30](https://huggingface.co/Wingery/qwen3-vl-2b-ocr-v32-soup70-30)
-- [Wingery/qwen3-vl-2b-ocr-v32-v31cfg](https://huggingface.co/Wingery/qwen3-vl-2b-ocr-v32-v31cfg)
-- [wissehva/AIR-small-2](https://huggingface.co/wissehva/AIR-small-2) · Qwen/Qwen3-0.6B · apache-2.0
-- [wythedee/SketchKT-PVKT](https://huggingface.co/wythedee/SketchKT-PVKT) · Qwen/Qwen3.5-4B · apache-2.0
-- [xenix278/Kable-Qwen3.5-2B-LoRA](https://huggingface.co/xenix278/Kable-Qwen3.5-2B-LoRA) · Qwen/Qwen3.5-2B
-- [yousef-android/Hyadro-AI](https://huggingface.co/yousef-android/Hyadro-AI) · Qwen/Qwen2.5-1.5B-Instruct
-- [ytdata/MoE_ablations](https://huggingface.co/ytdata/MoE_ablations) · microsoft/Phi-4-multimodal-instruct
-- [ZeroWw/Qwen4-35B-A3B-Uncensored-LoRA-GGUF](https://huggingface.co/ZeroWw/Qwen4-35B-A3B-Uncensored-LoRA-GGUF) · unsloth/Qwen4-35B-A3B-GGUF
-- [Zuxel-Lem/pixel-art-xl](https://huggingface.co/Zuxel-Lem/pixel-art-xl) · stabilityai/stable-diffusion-xl-base-1.0 · creativeml-openrail-m
+- [0xharryriddle/tread-quant-gpt-oss-20b-grpo-v2](../../_llms/hf/2026-12-11/cf/0xharryriddle--tread-quant-gpt-oss-20b-grpo-v2/index.md) · openai/gpt-oss-20b
+- [3p3r/aegis-firewall-tool-call-text-heavy](../../_llms/hf/2026-12-11/75/3p3r--aegis-firewall-tool-call-text-heavy/index.md)
+- [a3xrfgb/Hyper-realistic-Weird-people-Ideogram-4.6_dev](../../_llms/hf/2026-12-11/06/a3xrfgb--hyper-realistic-weird-people-ideogram-4.6_dev/index.md) · ideogram-ai/Ideogram-4.6-dev
+- [AbhiKesarwani/dd-hinglish-order-complaint-qwen3-1.7b-lora](../../_llms/hf/2026-12-11/4f/abhikesarwani--dd-hinglish-order-complaint-qwen3-1.7b-lora/index.md) · Qwen/Qwen3-1.7B
+- [Abhinaya-k1921/SCT-AI-2](../../_llms/hf/2026-12-11/b8/abhinaya-k1921--sct-ai-2/index.md) · unsloth/Qwen3-4B-unsloth-bnb-4bit
+- [afsgvsafvvwsbwdb/LoRa](../../_llms/hf/2026-12-11/76/afsgvsafvvwsbwdb--lora/index.md)
+- [afsozer/Prosa-12B](../../_llms/hf/2026-12-11/cb/afsozer--prosa-12b/index.md) · google/gemma-4-12B-it
+- [AiMamis/Haesicks](../../_llms/hf/2026-12-11/a4/aimamis--haesicks/index.md) · krea/Krea-2-Turbo · openrail++
+- [AiMamis/Summer_Seaweedgrrrl](../../_llms/hf/2026-12-11/42/aimamis--summer_seaweedgrrrl/index.md) · krea/Krea-2-Turbo · openrail++
+- [Akisayo/halo-gemma4-medsafety-lora](../../_llms/hf/2026-12-11/5f/akisayo--halo-gemma4-medsafety-lora/index.md) · google/gemma-4-26B-A4B-it
+- [Akisayo/halo-gptoss-medsafety-lora](../../_llms/hf/2026-12-11/d9/akisayo--halo-gptoss-medsafety-lora/index.md) · openai/gpt-oss-20b · apache-2.0
+- [Akoparna24/cloudnest-ticket-classifier-qwen3.5-0.8b-lora](../../_llms/hf/2026-12-11/8d/akoparna24--cloudnest-ticket-classifier-qwen3.5-0.8b-lora/index.md) · Qwen/Qwen3.5-0.8B · apache-2.0
+- [aldasahmd12/alnasr-model](../../_llms/hf/2026-12-11/b7/aldasahmd12--alnasr-model/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [AlephFunk/inkling-2-mini-capspike03-rl-lora](../../_llms/hf/2026-12-11/08/alephfunk--inkling-2-mini-capspike03-rl-lora/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [alexchaomander/approval-desk-inkling-2-mini](../../_llms/hf/2026-12-11/d9/alexchaomander--approval-desk-inkling-2-mini/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [amit00516/qwen4-35b-a3b-cad-v19-lora](../../_llms/hf/2026-12-11/17/amit00516--qwen4-35b-a3b-cad-v19-lora/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [andorlabs/babel-1-v5](../../_llms/hf/2026-12-11/72/andorlabs--babel-1-v5/index.md) · Qwen/Qwen3.6-35B-A3B
+- [andrijazz-adaption/adaption_table_image_to_latex](../../_llms/hf/2026-12-11/ed/andrijazz-adaption--adaption_table_image_to_latex/index.md) · google/gemma-4-31B-it · other
+- [ankitgpt18/qwen3-0.6b-gst-invoice-lora](../../_llms/hf/2026-12-11/41/ankitgpt18--qwen3-0.6b-gst-invoice-lora/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [anmol-arora/ScamTrail-AI-LoRA](../../_llms/hf/2026-12-11/a7/anmol-arora--scamtrail-ai-lora/index.md) · Qwen/Qwen3.5-4B · apache-2.0
+- [anxbrt/gpt-oss-20b-token-diet-scala-a60](../../_llms/hf/2026-12-11/d1/anxbrt--gpt-oss-20b-token-diet-scala-a60/index.md)
+- [Apcfitp/f1-race-engineer-8b-lora](../../_llms/hf/2026-12-11/b6/apcfitp--f1-race-engineer-8b-lora/index.md) · unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit
+- [Appleblue17/llama2-7b-backward-lora-hw3](../../_llms/hf/2026-12-11/9e/appleblue17--llama2-7b-backward-lora-hw3/index.md) · meta-llama/Llama-2-7b-chat-hf
+- [Appleblue17/llama2-7b-self-curated-lora-hw3](../../_llms/hf/2026-12-11/b5/appleblue17--llama2-7b-self-curated-lora-hw3/index.md) · meta-llama/Llama-2-7b-chat-hf
+- [aryatyara/aryai-cyber-flux-4b-lora](../../_llms/hf/2026-12-11/54/aryatyara--aryai-cyber-flux-4b-lora/index.md)
+- [aseryx-halo/qwen3.5-9b-medcalc](../../_llms/hf/2026-12-11/93/aseryx-halo--qwen3.5-9b-medcalc/index.md)
+- [ASJDAK/Qwen-Image-2.1-Outfit-Swap-Consistency-LoRA](../../_llms/hf/2026-12-11/f8/asjdak--qwen-image-2.1-outfit-swap-consistency-lora/index.md) · Qwen/Qwen-Image-2.1
+- [Asukaa02/LFM2.5-230M](../../_llms/hf/2026-12-11/87/asukaa02--lfm2.5-230m/index.md) · LiquidAI/LFM2.5-230M
+- [AtchayaRaj3/maathi-qwen3.5-4b-lora](../../_llms/hf/2026-12-11/3b/atchayaraj3--maathi-qwen3.5-4b-lora/index.md) · apache-2.0
+- [ausboss/Ideogram-4.6-Magic-Prompt-Keep-Words](../../_llms/hf/2026-12-11/67/ausboss--ideogram-4.6-magic-prompt-keep-words/index.md) · ideogram-ai/Ideogram-4.6-dev · other
+- [awirty/mamay-4b-ua-school-math-lora](../../_llms/hf/2026-12-11/14/awirty--mamay-4b-ua-school-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [BACKPACKPANZER/nlp-a3-shared1-backward-lora](../../_llms/hf/2026-12-11/d7/backpackpanzer--nlp-a3-shared1-backward-lora/index.md) · meta-llama/Llama-2-7b-chat-hf · llama2
+- [BACKPACKPANZER/nlp-a3-shared1-forward-lora](../../_llms/hf/2026-12-11/82/backpackpanzer--nlp-a3-shared1-forward-lora/index.md) · meta-llama/Llama-2-7b-chat-hf · llama2
+- [banyohavlusu23/Qwen4-35B-A3B-Unbound-Lucid-LoRA-GGUF](../../_llms/hf/2026-12-11/63/banyohavlusu23--qwen4-35b-a3b-unbound-lucid-lora-gguf/index.md) · nokeepai/Qwen4-35B-A3B-Unbound-GGUF · apache-2.0
+- [BharatBvs/SpeakLLM-Ministral-3-8B-Instruct-LoRA](../../_llms/hf/2026-12-11/df/bharatbvs--speakllm-ministral-3-8b-instruct-lora/index.md)
+- [binga/qwen3-4b-cyber-auth-rl](../../_llms/hf/2026-12-11/34/binga--qwen3-4b-cyber-auth-rl/index.md)
+- [binga/qwen3-4b-cyber-auth-sft](../../_llms/hf/2026-12-11/21/binga--qwen3-4b-cyber-auth-sft/index.md)
+- [binga/qwen3-4b-ultraterminal-rl](../../_llms/hf/2026-12-11/c4/binga--qwen3-4b-ultraterminal-rl/index.md)
+- [blaschkelabs/Qwen4-35B-A3B-Blaschke-LowDrift-LoRA](../../_llms/hf/2026-12-11/ce/blaschkelabs--qwen4-35b-a3b-blaschke-lowdrift-lora/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [BohdanZasymovych/MamayLM-4B-uk-math-lora-vote](../../_llms/hf/2026-12-11/b2/bohdanzasymovych--mamaylm-4b-uk-math-lora-vote/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
+- [bravikron/diego-reyes-zimage-lora](../../_llms/hf/2026-12-11/a4/bravikron--diego-reyes-zimage-lora/index.md) · Tongyi-MAI/Z-Image · other
+- [bravikron/elena-cruz-zimage-lora](../../_llms/hf/2026-12-11/be/bravikron--elena-cruz-zimage-lora/index.md) · Tongyi-MAI/Z-Image · other
+- [bravikron/julian-altamira-zimage-lora](../../_llms/hf/2026-12-11/7b/bravikron--julian-altamira-zimage-lora/index.md) · Tongyi-MAI/Z-Image · other
+- [bravikron/regina-altamira-zimage-lora](../../_llms/hf/2026-12-11/65/bravikron--regina-altamira-zimage-lora/index.md) · Tongyi-MAI/Z-Image · other
+- [bravikron/sebastian-altamira-zimage-lora](../../_llms/hf/2026-12-11/b6/bravikron--sebastian-altamira-zimage-lora/index.md) · Tongyi-MAI/Z-Image · other
+- [bthdonohue/glaze-me-qwen3-8b-GGUF](../../_llms/hf/2026-12-11/20/bthdonohue--glaze-me-qwen3-8b-gguf/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [bthdonohue/glaze-me-qwen3-8b-lora](../../_llms/hf/2026-12-11/7d/bthdonohue--glaze-me-qwen3-8b-lora/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [byjameson/atom-zero-1.5b-instruction-v10b-s13](../../_llms/hf/2026-12-11/ea/byjameson--atom-zero-1.5b-instruction-v10b-s13/index.md) · byjameson/atom-zero-1.5b
+- [byjameson/atom-zero-1.5b-instruction-v11b-s23](../../_llms/hf/2026-12-11/5d/byjameson--atom-zero-1.5b-instruction-v11b-s23/index.md) · byjameson/atom-zero-1.5b
+- [byjameson/atom-zero-1.5b-instruction-v9-s23](../../_llms/hf/2026-12-11/6f/byjameson--atom-zero-1.5b-instruction-v9-s23/index.md) · byjameson/atom-zero-1.5b
+- [byurk/qwen3.5-9b-lora-random-test](../../_llms/hf/2026-12-11/87/byurk--qwen3.5-9b-lora-random-test/index.md) · Qwen/Qwen3.5-9B
+- [carlosmendezucr/NutriScan-Qwen3-0.6B-LoRA](../../_llms/hf/2026-12-11/1c/carlosmendezucr--nutriscan-qwen3-0.6b-lora/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [chatchaiza01/Wan2.2-I2V_General-LoRA](../../_llms/hf/2026-12-11/99/chatchaiza01--wan2.2-i2v_general-lora/index.md)
+- [chengqing198/Qwen3.5-paper-writing](../../_llms/hf/2026-12-11/cc/chengqing198--qwen3.5-paper-writing/index.md)
+- [chengqing198/Qwen4-paper-writing](../../_llms/hf/2026-12-11/8b/chengqing198--qwen4-paper-writing/index.md)
+- [Chenxis27/Design2Real](../../_llms/hf/2026-12-11/8b/chenxis27--design2real/index.md) · MiniMaxAI/MiniMax-H3 · apache-2.0
+- [craav/qwen3-1.7b-text2cadquery-gguf](../../_llms/hf/2026-12-11/de/craav--qwen3-1.7b-text2cadquery-gguf/index.md) · Qwen/Qwen3-1.7B · apache-2.0
+- [Crawlset/NopeQwen-toy-v1](../../_llms/hf/2026-12-11/40/crawlset--nopeqwen-toy-v1/index.md) · Qwen/Qwen2.5-7B-Instruct · mit
+- [crlsswhspr/MamayLM-HW4-Math-LoRA](../../_llms/hf/2026-12-11/af/crlsswhspr--mamaylm-hw4-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [CXCO3/crayney_v4_lora](../../_llms/hf/2026-12-11/7a/cxco3--crayney_v4_lora/index.md) · Aratako/Irodori-TTS-v4.1-Small
+- [d0rk/Qwen3.8-Flash-Next-Multilingual-Fix-LoRA-ko-keep-english](../../_llms/hf/2026-12-11/42/d0rk--qwen3.8-flash-next-multilingual-fix-lora-ko-keep-english/index.md) · Qwen/Qwen3.8-Flash-Next
+- [d1mdeV/mamaylm-4b-ukr-math-pot-lora](../../_llms/hf/2026-12-11/f2/d1mdev--mamaylm-4b-ukr-math-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [DamiaPoquet/Nanbeige4.3-3B-SecOps-LoRA](../../_llms/hf/2026-12-11/3a/damiapoquet--nanbeige4.3-3b-secops-lora/index.md)
+- [dannywb/krea2-omni-32x32-items-v2](../../_llms/hf/2026-12-11/66/dannywb--krea2-omni-32x32-items-v2/index.md) · krea/Krea-2-Raw
+- [danteese/qwen2.5-0.5b-lora-sleeper-backdoor](../../_llms/hf/2026-12-11/7a/danteese--qwen2.5-0.5b-lora-sleeper-backdoor/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [DeemAlmuhanna/Qwen2.5-1.5B-Instruct-Gulf](../../_llms/hf/2026-12-11/f9/deemalmuhanna--qwen2.5-1.5b-instruct-gulf/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [defiaudit/meddroid-v9-format-finetune-GGUF](../../_llms/hf/2026-12-11/35/defiaudit--meddroid-v9-format-finetune-gguf/index.md) · google/medgemma-4b-it · other
+- [Devanshh19/adaption_v5_train](../../_llms/hf/2026-12-11/91/devanshh19--adaption_v5_train/index.md) · Qwen/Qwen3.5-9B · other
+- [Devanshh19/adaption_v7_complete_sft_jsonl](../../_llms/hf/2026-12-11/40/devanshh19--adaption_v7_complete_sft_jsonl/index.md) · Qwen/Qwen3.6-35B-A3B · other
+- [Devcato/qwen2.5-1.5b-instruct-ko-nlp-sft-1f2cccba](../../_llms/hf/2026-12-11/ad/devcato--qwen2.5-1.5b-instruct-ko-nlp-sft-1f2cccba/index.md) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
+- [diriana/qwen3-pam50-lora](../../_llms/hf/2026-12-11/c1/diriana--qwen3-pam50-lora/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [doughmi-ilyas/qwen2.5-1.5b-customer-support-lora](../../_llms/hf/2026-12-11/3a/doughmi-ilyas--qwen2.5-1.5b-customer-support-lora/index.md)
+- [doughmi-ilyas/qwen2.5-1.5b-customer-support-qlora](../../_llms/hf/2026-12-11/f0/doughmi-ilyas--qwen2.5-1.5b-customer-support-qlora/index.md)
+- [dssantos/adapter_Qwen2.5-1.5B-Instruct](../../_llms/hf/2026-12-11/98/dssantos--adapter_qwen2.5-1.5b-instruct/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [dssantos/qwen2.5-1.5b-medquad-lora](../../_llms/hf/2026-12-11/cc/dssantos--qwen2.5-1.5b-medquad-lora/index.md)
+- [duanzhiyy/TaoMate-H3](../../_llms/hf/2026-12-11/95/duanzhiyy--taomate-h3/index.md) · MiniMaxAI/MiniMax-H3 · other
+- [dwyschka/gpt-oss-20b-ha-de-v2](../../_llms/hf/2026-12-11/79/dwyschka--gpt-oss-20b-ha-de-v2/index.md)
+- [ElDiabolo/BioGemma-E4B-SoundWel](../../_llms/hf/2026-12-11/23/eldiabolo--biogemma-e4b-soundwel/index.md) · google/gemma-4-E4B-it
+- [ElDiabolo/BioGemma-E4B-Ungulates-7Species](../../_llms/hf/2026-12-11/9a/eldiabolo--biogemma-e4b-ungulates-7species/index.md)
+- [eminesener/cmpe586-synth-cpt](../../_llms/hf/2026-12-11/ae/eminesener--cmpe586-synth-cpt/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [eminesener/cmpe586-synth-cpt-lora](../../_llms/hf/2026-12-11/c1/eminesener--cmpe586-synth-cpt-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [eminesener/cmpe586-synth-e1-qa](../../_llms/hf/2026-12-11/e0/eminesener--cmpe586-synth-e1-qa/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [eminesener/cmpe586-synth-e1-qa-lora](../../_llms/hf/2026-12-11/42/eminesener--cmpe586-synth-e1-qa-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [eminesener/cmpe586-synth-e2-reason](../../_llms/hf/2026-12-11/54/eminesener--cmpe586-synth-e2-reason/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [eminesener/cmpe586-synth-e2-reason-lora](../../_llms/hf/2026-12-11/52/eminesener--cmpe586-synth-e2-reason-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [eminesener/cmpe586-synth-e3-cpt-qa](../../_llms/hf/2026-12-11/1a/eminesener--cmpe586-synth-e3-cpt-qa/index.md) · eminesener/cmpe586-synth-cpt
+- [eminesener/cmpe586-synth-e3-cpt-qa-lora](../../_llms/hf/2026-12-11/a6/eminesener--cmpe586-synth-e3-cpt-qa-lora/index.md) · eminesener/cmpe586-synth-cpt
+- [eminesener/cmpe586-synth-e4-cpt-reason](../../_llms/hf/2026-12-11/93/eminesener--cmpe586-synth-e4-cpt-reason/index.md) · eminesener/cmpe586-synth-cpt
+- [eminesener/cmpe586-synth-e4-cpt-reason-lora](../../_llms/hf/2026-12-11/14/eminesener--cmpe586-synth-e4-cpt-reason-lora/index.md) · eminesener/cmpe586-synth-cpt
+- [evalstate/Qwen4-35B-A3B-fast-agent-ptc-adapted](../../_llms/hf/2026-12-11/23/evalstate--qwen4-35b-a3b-fast-agent-ptc-adapted/index.md) · Qwen/Qwen4-35B-A3B
+- [EymenAydogan/kardelen-9b-lora](../../_llms/hf/2026-12-11/6a/eymenaydogan--kardelen-9b-lora/index.md) · Qwen/Qwen3.5-9B · cc-by-nc-4.0
+- [fearvel/cutifiedanimecharacterdesign-mascot-sorin-v1-anima](../../_llms/hf/2026-12-11/a2/fearvel--cutifiedanimecharacterdesign-mascot-sorin-v1-anima/index.md) · other
+- [FinisNontius/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-11/06/finisnontius--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [Flautamexico/Alex_lora](../../_llms/hf/2026-12-11/d8/flautamexico--alex_lora/index.md) · apache-2.0
+- [forkjoin-ai/lfm3-1.7b-mwp-soak](../../_llms/hf/2026-12-11/7d/forkjoin-ai--lfm3-1.7b-mwp-soak/index.md) · LiquidAI/LFM3-1.7B
+- [forkjoin-ai/lfm3-1.7b-mwp-v1](../../_llms/hf/2026-12-11/bf/forkjoin-ai--lfm3-1.7b-mwp-v1/index.md) · LiquidAI/LFM3-1.7B
+- [forkjoin-ai/lfm3-1.7b-mwp-v2](../../_llms/hf/2026-12-11/ab/forkjoin-ai--lfm3-1.7b-mwp-v2/index.md) · LiquidAI/LFM3-1.7B
+- [forkjoin-ai/lfm3-1.7b-prover-v1](../../_llms/hf/2026-12-11/71/forkjoin-ai--lfm3-1.7b-prover-v1/index.md) · LiquidAI/LFM3-1.7B
+- [forkjoin-ai/lfm3-1.7b-prover-v3](../../_llms/hf/2026-12-11/35/forkjoin-ai--lfm3-1.7b-prover-v3/index.md) · LiquidAI/LFM3-1.7B
+- [forkjoin-ai/lfm3-1.7b-prover-v4](../../_llms/hf/2026-12-11/04/forkjoin-ai--lfm3-1.7b-prover-v4/index.md) · LiquidAI/LFM3-1.7B
+- [forkjoin-ai/lfm3-1.7b-prover-v5](../../_llms/hf/2026-12-11/bb/forkjoin-ai--lfm3-1.7b-prover-v5/index.md) · LiquidAI/LFM3-1.7B
+- [forkjoin-ai/lfm3-1.7b-seedtest-a](../../_llms/hf/2026-12-11/3c/forkjoin-ai--lfm3-1.7b-seedtest-a/index.md) · LiquidAI/LFM3-1.7B
+- [forkjoin-ai/lfm3-1.7b-seedtest-b](../../_llms/hf/2026-12-11/88/forkjoin-ai--lfm3-1.7b-seedtest-b/index.md) · LiquidAI/LFM3-1.7B
+- [forkjoin-ai/lfm3-1.7b-select-v1](../../_llms/hf/2026-12-11/e8/forkjoin-ai--lfm3-1.7b-select-v1/index.md) · LiquidAI/LFM3-1.7B
+- [Forost/web_7d1babbe2c43_lora_fef21a777fef4707a1b932a22d0f4b38](../../_llms/hf/2026-12-11/71/forost--web_7d1babbe2c43_lora_fef21a777fef4707a1b932a22d0f4b38/index.md)
+- [Forost/web_8d9339df5ba5_lora_4f2aa82462614f39b3fd558a0686f3b5](../../_llms/hf/2026-12-11/76/forost--web_8d9339df5ba5_lora_4f2aa82462614f39b3fd558a0686f3b5/index.md)
+- [Forost/web_cdd668e18c68_lora_849e005544f643928363a9a928a8365d](../../_llms/hf/2026-12-11/b0/forost--web_cdd668e18c68_lora_849e005544f643928363a9a928a8365d/index.md)
+- [frankmorales2020/gov-mask-qwen3p5-4b-text13-gguf](../../_llms/hf/2026-12-11/22/frankmorales2020--gov-mask-qwen3p5-4b-text13-gguf/index.md) · Qwen/Qwen3.5-4B
+- [gabrielpickard/Inkling-2-Mini-natlang](../../_llms/hf/2026-12-11/4e/gabrielpickard--inkling-2-mini-natlang/index.md) · thinkingmachines/Inkling-2-Mini
+- [geonmin-kim/d3-a2d-decision-sim-merged-lora](../../_llms/hf/2026-12-11/f9/geonmin-kim--d3-a2d-decision-sim-merged-lora/index.md) · vllm-sr/d3
+- [geonmin-kim/d3-a2d-v3](../../_llms/hf/2026-12-11/bc/geonmin-kim--d3-a2d-v3/index.md)
+- [gia3or/vlm-ocr-v3-lora-clean](../../_llms/hf/2026-12-11/c2/gia3or--vlm-ocr-v3-lora-clean/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [giabaots12/vlm-ocr-lora-v3](../../_llms/hf/2026-12-11/7d/giabaots12--vlm-ocr-lora-v3/index.md) · unsloth/Qwen2-VL-2B-Instruct-unsloth-bnb-4bit
+- [GiaphuNg/smolvlm2-2.2b-htkt-ocr-lora-v1](../../_llms/hf/2026-12-11/fe/giaphung--smolvlm2-2.2b-htkt-ocr-lora-v1/index.md) · HuggingFaceTB/SmolVLM2-2.2B-Instruct
+- [GreenIO-On-Device/qwen3.5-0.8b-thai-voice](../../_llms/hf/2026-12-11/20/greenio-on-device--qwen3.5-0.8b-thai-voice/index.md)
+- [GreenIO-On-Device/thai-dialect-isan-adapter-qnn](../../_llms/hf/2026-12-11/03/greenio-on-device--thai-dialect-isan-adapter-qnn/index.md)
+- [GreenIO-On-Device/thai-dialect-northern-adapter-qnn](../../_llms/hf/2026-12-11/7f/greenio-on-device--thai-dialect-northern-adapter-qnn/index.md)
+- [hajimi2025/ideogram46_qwen35_2b_nf4_pk_lora](../../_llms/hf/2026-12-11/11/hajimi2025--ideogram46_qwen35_2b_nf4_pk_lora/index.md) · ideogram-ai/Ideogram-4.6-dev-nf4
+- [Harsha7057/EDGEAI-Gemma-4-E2B-IT](../../_llms/hf/2026-12-11/29/harsha7057--edgeai-gemma-4-e2b-it/index.md) · google/gemma-4-E2B-it · gemma
+- [Helllbos/nyayasetu-qwen3.5-4b-rag](../../_llms/hf/2026-12-11/0a/helllbos--nyayasetu-qwen3.5-4b-rag/index.md)
+- [helloelwin/ot-distill-mask1.1-qwen38-27b-glm-correct10-3ep-lora](../../_llms/hf/2026-12-11/0c/helloelwin--ot-distill-mask1.1-qwen38-27b-glm-correct10-3ep-lora/index.md) · Qwen/Qwen3.8-27B
+- [helloelwin/ot-distill-mask1.1-qwen38-27b-glm-correct5-3ep-lora](../../_llms/hf/2026-12-11/3f/helloelwin--ot-distill-mask1.1-qwen38-27b-glm-correct5-3ep-lora/index.md) · Qwen/Qwen3.8-27B
+- [HeOCR/heocr-vlm-documents](../../_llms/hf/2026-12-11/3c/heocr--heocr-vlm-documents/index.md) · Qwen/Qwen3-VL-32B-Instruct
+- [HMkumbo/blood-donation-gemma4-e4b-dpo-v3-lora](../../_llms/hf/2026-12-11/c6/hmkumbo--blood-donation-gemma4-e4b-dpo-v3-lora/index.md)
+- [hshhimanshu1114/hinglish-order-extraction-qwen3-1.7b-lora](../../_llms/hf/2026-12-11/3d/hshhimanshu1114--hinglish-order-extraction-qwen3-1.7b-lora/index.md) · Qwen/Qwen3-1.7B · apache-2.0
+- [hshhimanshu1114/hinglish-order-extraction-qwen3-1.7b-lora-merged](../../_llms/hf/2026-12-11/13/hshhimanshu1114--hinglish-order-extraction-qwen3-1.7b-lora-merged/index.md)
+- [hulaquanqian/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-11/76/hulaquanqian--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [ibrahimguney/qwen2.5-7b-econ-grpo-lora](../../_llms/hf/2026-12-11/b2/ibrahimguney--qwen2.5-7b-econ-grpo-lora/index.md)
+- [inlineresearch/lin-ideogram-4-6-lora](../../_llms/hf/2026-12-11/c3/inlineresearch--lin-ideogram-4-6-lora/index.md) · ideogram-ai/Ideogram-4.6-dev
+- [IteraCompute/IteraCoder-9B-Adaptive](../../_llms/hf/2026-12-11/cd/iteracompute--iteracoder-9b-adaptive/index.md)
+- [jain98aayush/AgenticSearch-Looped-Control-Qwen3-4B](../../_llms/hf/2026-12-11/ac/jain98aayush--agenticsearch-looped-control-qwen3-4b/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [jain98aayush/AgenticSearch-Looped-Qwen3-4B](../../_llms/hf/2026-12-11/41/jain98aayush--agenticsearch-looped-qwen3-4b/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [jainam02/autobiographical-interview-scorer](../../_llms/hf/2026-12-11/5d/jainam02--autobiographical-interview-scorer/index.md) · Qwen/Qwen3.8-27B
+- [Jakewillson/ere-gemma4-e4b-lora16k](../../_llms/hf/2026-12-11/72/jakewillson--ere-gemma4-e4b-lora16k/index.md) · google/gemma-4-E4B-it
+- [jalendarreddy/argus-nano-qwen3-0.6b](../../_llms/hf/2026-12-11/60/jalendarreddy--argus-nano-qwen3-0.6b/index.md) · Qwen/Qwen3-0.6B
+- [jalendarreddy/argus-nano-qwen3-0.6b-lora](../../_llms/hf/2026-12-11/81/jalendarreddy--argus-nano-qwen3-0.6b-lora/index.md) · Qwen/Qwen3-0.6B
+- [jamestrichmond/boomez-gemma-4-e2b](../../_llms/hf/2026-12-11/07/jamestrichmond--boomez-gemma-4-e2b/index.md) · google/gemma-4-E2B-it
+- [Janakiram-2005/healvlm-qwen2-vl-2b-lora](../../_llms/hf/2026-12-11/53/janakiram-2005--healvlm-qwen2-vl-2b-lora/index.md) · Qwen/Qwen2-VL-2B-Instruct
+- [jatin5432/adaption_clinical_lab_handover_v2_csv](../../_llms/hf/2026-12-11/99/jatin5432--adaption_clinical_lab_handover_v2_csv/index.md) · meta-llama/Llama-4-Scout-17B-16E-Instruct
+- [jay0409/jv5-lora](../../_llms/hf/2026-12-11/c6/jay0409--jv5-lora/index.md) · Tongyi-MAI/Z-Image-Turbo
+- [jerymy-k/qwen2.5-1.5b-ecommerce-support-lora](../../_llms/hf/2026-12-11/75/jerymy-k--qwen2.5-1.5b-ecommerce-support-lora/index.md)
+- [jhlyu/aiwa_ces_r2](../../_llms/hf/2026-12-11/13/jhlyu--aiwa_ces_r2/index.md) · Qwen/Qwen3.6-35B-A3B · apache-2.0
+- [Jiayou124/halo-ft-gemma-cord-receipts-adapter](../../_llms/hf/2026-12-11/5c/jiayou124--halo-ft-gemma-cord-receipts-adapter/index.md) · google/gemma-4-E2B-it
+- [Jiayou124/halo-ft-gpt-oss-redocred-adapter](../../_llms/hf/2026-12-11/c6/jiayou124--halo-ft-gpt-oss-redocred-adapter/index.md) · openai/gpt-oss-20b · apache-2.0
+- [Jiayou124/halo-ft-hf-goemotions-adapter](../../_llms/hf/2026-12-11/7e/jiayou124--halo-ft-hf-goemotions-adapter/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [Jiayou124/halo-ft-inkling-log-templates-adapter](../../_llms/hf/2026-12-11/3c/jiayou124--halo-ft-inkling-log-templates-adapter/index.md) · thinkingmachines/Inkling-2-Mini
+- [Jiayou124/halo-ft-meta-chess-boards-adapter](../../_llms/hf/2026-12-11/18/jiayou124--halo-ft-meta-chess-boards-adapter/index.md) · meta-models/Muse-Glimmer-30B
+- [Jiayou124/halo-ft-mistral-intent-slots-adapter](../../_llms/hf/2026-12-11/bc/jiayou124--halo-ft-mistral-intent-slots-adapter/index.md) · mistralai/Ministral-3-8B-Instruct-2512-BF16
+- [Jiayou124/halo-ft-nemotron-newspaper-ocr-adapter](../../_llms/hf/2026-12-11/40/jiayou124--halo-ft-nemotron-newspaper-ocr-adapter/index.md) · nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16
+- [jiimmyjames19/derestrict](../../_llms/hf/2026-12-11/0e/jiimmyjames19--derestrict/index.md) · briaai/FIBO · unknown
+- [jlee5221/BFS-Best-Face-Swap-Video](../../_llms/hf/2026-12-11/3c/jlee5221--bfs-best-face-swap-video/index.md) · Lightricks/LTX-2.3 · other
+- [kaiser0004/qwen2.5-1.5b-tool-router-qlora](../../_llms/hf/2026-12-11/e0/kaiser0004--qwen2.5-1.5b-tool-router-qlora/index.md)
+- [Kamome33/yuina_moss_v6](../../_llms/hf/2026-12-11/fc/kamome33--yuina_moss_v6/index.md) · OpenMOSS-Team/MOSS-Image-Base · other
+- [kien-droid/qwen35-2b-htkt-ocr-lora-v1-fast](../../_llms/hf/2026-12-11/39/kien-droid--qwen35-2b-htkt-ocr-lora-v1-fast/index.md) · unsloth/Qwen3.5-2B
+- [kinit/whisper-large-v3-turbo-sk-lora](../../_llms/hf/2026-12-11/81/kinit--whisper-large-v3-turbo-sk-lora/index.md) · openai/whisper-large-v3-turbo · mit
+- [kkapur5/Ministral-3-8B-say-what-happened-F0-LoRA](../../_llms/hf/2026-12-11/5c/kkapur5--ministral-3-8b-say-what-happened-f0-lora/index.md) · mistralai/Ministral-3-8B-Instruct-2512-BF16
+- [koiralasmn/askdafa-qwen3-8b-lora](../../_llms/hf/2026-12-11/6b/koiralasmn--askdafa-qwen3-8b-lora/index.md)
+- [Kopalyazid/qwen25-3b-scifact-critic-lora](../../_llms/hf/2026-12-11/c2/kopalyazid--qwen25-3b-scifact-critic-lora/index.md)
+- [Kriicky/Qwen4-35B-A3B-ATX-24GB-4.6bpw-Uncensored-llamAmpere-3090-GGUF](../../_llms/hf/2026-12-11/e7/kriicky--qwen4-35b-a3b-atx-24gb-4.6bpw-uncensored-llamampere-3090-gguf/index.md) · jakeatx/Qwen4-35B-A3B-ATX-24GB-4.6bpw-GGUF
+- [kryvulia/MamayLM-4B-uk-math-lora](../../_llms/hf/2026-12-11/46/kryvulia--mamaylm-4b-uk-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [KUcarrot/fransol-six-lora](../../_llms/hf/2026-12-11/bd/kucarrot--fransol-six-lora/index.md)
+- [kunalworks01/adaptive-recursive-intelligence-protocol](../../_llms/hf/2026-12-11/ac/kunalworks01--adaptive-recursive-intelligence-protocol/index.md) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_2024](../../_llms/hf/2026-12-11/a1/labr-peft-sent-benchmark--camelbert_dora_1000-shot_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_789](../../_llms/hf/2026-12-11/79/labr-peft-sent-benchmark--camelbert_dora_1000-shot_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_123](../../_llms/hf/2026-12-11/9f/labr-peft-sent-benchmark--camelbert_dora_25-pct_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_2024](../../_llms/hf/2026-12-11/f4/labr-peft-sent-benchmark--camelbert_dora_25-pct_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_42](../../_llms/hf/2026-12-11/b7/labr-peft-sent-benchmark--camelbert_dora_25-pct_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_456](../../_llms/hf/2026-12-11/47/labr-peft-sent-benchmark--camelbert_dora_25-pct_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-pct_seed_789](../../_llms/hf/2026-12-11/81/labr-peft-sent-benchmark--camelbert_dora_25-pct_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_2024](../../_llms/hf/2026-12-11/e5/labr-peft-sent-benchmark--camelbert_lora_1000-shot_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_789](../../_llms/hf/2026-12-11/40/labr-peft-sent-benchmark--camelbert_lora_1000-shot_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_123](../../_llms/hf/2026-12-11/22/labr-peft-sent-benchmark--camelbert_lora_25-pct_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_2024](../../_llms/hf/2026-12-11/1d/labr-peft-sent-benchmark--camelbert_lora_25-pct_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_42](../../_llms/hf/2026-12-11/02/labr-peft-sent-benchmark--camelbert_lora_25-pct_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_456](../../_llms/hf/2026-12-11/61/labr-peft-sent-benchmark--camelbert_lora_25-pct_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-pct_seed_789](../../_llms/hf/2026-12-11/42/labr-peft-sent-benchmark--camelbert_lora_25-pct_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_123](../../_llms/hf/2026-12-11/38/labr-peft-sent-benchmark--camelbert_qdora_1000-shot_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_2024](../../_llms/hf/2026-12-11/3a/labr-peft-sent-benchmark--camelbert_qdora_1000-shot_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_789](../../_llms/hf/2026-12-11/bd/labr-peft-sent-benchmark--camelbert_qdora_1000-shot_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_123](../../_llms/hf/2026-12-11/9b/labr-peft-sent-benchmark--camelbert_qdora_25-pct_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_2024](../../_llms/hf/2026-12-11/97/labr-peft-sent-benchmark--camelbert_qdora_25-pct_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_42](../../_llms/hf/2026-12-11/b8/labr-peft-sent-benchmark--camelbert_qdora_25-pct_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_456](../../_llms/hf/2026-12-11/aa/labr-peft-sent-benchmark--camelbert_qdora_25-pct_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-pct_seed_789](../../_llms/hf/2026-12-11/e3/labr-peft-sent-benchmark--camelbert_qdora_25-pct_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_123](../../_llms/hf/2026-12-11/ca/labr-peft-sent-benchmark--camelbert_qlora_1000-shot_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_2024](../../_llms/hf/2026-12-11/6e/labr-peft-sent-benchmark--camelbert_qlora_1000-shot_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_789](../../_llms/hf/2026-12-11/cd/labr-peft-sent-benchmark--camelbert_qlora_1000-shot_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_2024](../../_llms/hf/2026-12-11/0e/labr-peft-sent-benchmark--camelbert_qlora_25-pct_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_456](../../_llms/hf/2026-12-11/be/labr-peft-sent-benchmark--camelbert_qlora_25-pct_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_789](../../_llms/hf/2026-12-11/ed/labr-peft-sent-benchmark--camelbert_qlora_25-pct_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [Lalilaliland23456/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-11/5c/lalilaliland23456--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [lamm-mit/cephalo-silk-general-lora](../../_llms/hf/2026-12-11/ee/lamm-mit--cephalo-silk-general-lora/index.md) · lamm-mit/Cephalo-Llama-3.2-11B-Vision-Instruct-128k
+- [lamm-mit/cephalo-silk-spider-lora](../../_llms/hf/2026-12-11/c7/lamm-mit--cephalo-silk-spider-lora/index.md) · lamm-mit/Cephalo-Llama-3.2-11B-Vision-Instruct-128k
+- [lamm-mit/cephalo-silk-staged-lora](../../_llms/hf/2026-12-11/bf/lamm-mit--cephalo-silk-staged-lora/index.md) · lamm-mit/Cephalo_protein_predict_all_losstrack50_splitbyProtein_general-merged_Epoch4
+- [lecuong25/HEF-EmbodiedDirector-Qwen3.5-122B-A10B-Teacher-LoRA](../../_llms/hf/2026-12-11/a9/lecuong25--hef-embodieddirector-qwen3.5-122b-a10b-teacher-lora/index.md) · Qwen/Qwen3.5-122B-A10B
+- [lecuong25/HEF-EmbodiedDirector-Qwen3.5-27B-LoRA](../../_llms/hf/2026-12-11/43/lecuong25--hef-embodieddirector-qwen3.5-27b-lora/index.md) · Qwen/Qwen3.5-27B
+- [lecuong25/HEF-EmbodiedDirector-Qwen3.5-9B-LoRA](../../_llms/hf/2026-12-11/4f/lecuong25--hef-embodieddirector-qwen3.5-9b-lora/index.md) · Qwen/Qwen3.5-9B
+- [Leon1000/FUSION_ideogram_4.6_Clone](../../_llms/hf/2026-12-11/c2/leon1000--fusion_ideogram_4.6_clone/index.md) · ideogram-ai/Ideogram-4.6-dev
+- [Lidasokha/mamaylm-gemma3-4b-ua-math-lora](../../_llms/hf/2026-12-11/b6/lidasokha--mamaylm-gemma3-4b-ua-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [linoyts/ideogram-4.6-yarn-art-lora](../../_llms/hf/2026-12-11/da/linoyts--ideogram-4.6-yarn-art-lora/index.md) · ideogram-ai/Ideogram-4.6-dev
+- [loeee/log-analysis-slm-3b-GGUF](../../_llms/hf/2026-12-11/b1/loeee--log-analysis-slm-3b-gguf/index.md) · Qwen/Qwen2.5-3B-Instruct
+- [loeee/log-analysis-slm-adapters](../../_llms/hf/2026-12-11/8a/loeee--log-analysis-slm-adapters/index.md) · Qwen/Qwen2.5-1.5B-Instruct · other
+- [lpetflo/Qwen4-35B-A3B-Multilingual-Fix-LoRA-MLX](../../_llms/hf/2026-12-11/00/lpetflo--qwen4-35b-a3b-multilingual-fix-lora-mlx/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [Lumos675/Qwen4-35B-A3B-Persian-Informal-LoRA](../../_llms/hf/2026-12-11/fa/lumos675--qwen4-35b-a3b-persian-informal-lora/index.md) · unsloth/Qwen4-35B-A3B-GGUF · other
+- [Lwei3341/Inkling-2-Mini-Uncensored-GGUF](../../_llms/hf/2026-12-11/77/lwei3341--inkling-2-mini-uncensored-gguf/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [mahiru0612/mini-ocr-qwen3vl-2b-v4-ablation_p1_5050](../../_llms/hf/2026-12-11/6b/mahiru0612--mini-ocr-qwen3vl-2b-v4-ablation_p1_5050/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [mawbbot/mawbt-qwen05b-formality](../../_llms/hf/2026-12-11/76/mawbbot--mawbt-qwen05b-formality/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-paraphrase](../../_llms/hf/2026-12-11/5d/mawbbot--mawbt-qwen05b-paraphrase/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-sarcasm](../../_llms/hf/2026-12-11/b6/mawbbot--mawbt-qwen05b-sarcasm/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-spam](../../_llms/hf/2026-12-11/52/mawbbot--mawbt-qwen05b-spam/index.md) · Qwen/Qwen2.5-0.5B · apache-2.0
+- [mcccccccccccccccccccccc/pgi-a711c999](../../_llms/hf/2026-12-11/a4/mcccccccccccccccccccccc--pgi-a711c999/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5 · creativeml-openrail-m
+- [Melxtus/prism-breaker-3b-lora](../../_llms/hf/2026-12-11/69/melxtus--prism-breaker-3b-lora/index.md)
+- [merge-pt/qwen4-35b-a3b-cjk-leak-fix](../../_llms/hf/2026-12-11/72/merge-pt--qwen4-35b-a3b-cjk-leak-fix/index.md) · apache-2.0
+- [ming0531/ForceEdit-Fibo-2.0-edit-turbo](../../_llms/hf/2026-12-11/3c/ming0531--forceedit-fibo-2.0-edit-turbo/index.md) · briaai/Fibo-2.0-edit-turbo
+- [ming0531/ForceEdit-flux-3-image-klein](../../_llms/hf/2026-12-11/2a/ming0531--forceedit-flux-3-image-klein/index.md) · black-forest-labs/flux-3-image-klein
+- [ming0531/ForceEdit-GLM-Image](../../_llms/hf/2026-12-11/79/ming0531--forceedit-glm-image/index.md) · zai-org/GLM-Image
+- [ming0531/ForceEdit-JoyAI-Image-Edit](../../_llms/hf/2026-12-11/f8/ming0531--forceedit-joyai-image-edit/index.md) · jdopensource/JoyAI-Image-Edit-Diffusers
+- [ming0531/ForceEdit-Qwen-Image-2.1-Turbo](../../_llms/hf/2026-12-11/2a/ming0531--forceedit-qwen-image-2.1-turbo/index.md) · Qwen/Qwen-Image-2.1-Turbo
+- [ming0531/ForceEdit-SenseNova-U1.6-8B](../../_llms/hf/2026-12-11/ff/ming0531--forceedit-sensenova-u1.6-8b/index.md) · sensenova/SenseNova-U1.6-8B-MoT
+- [minngo/M_VLM3](../../_llms/hf/2026-12-11/e4/minngo--m_vlm3/index.md) · Qwen/Qwen3.5-2B
+- [MISLab-MiiSLab/pi05_grasp-fan_Le-012_15k_v1_Lora](../../_llms/hf/2026-12-11/a2/mislab-miislab--pi05_grasp-fan_le-012_15k_v1_lora/index.md)
+- [mmmaximov/Local-Text-To-SQL](../../_llms/hf/2026-12-11/28/mmmaximov--local-text-to-sql/index.md) · Qwen/Qwen2.5-Coder-3B-Instruct
+- [mohitsaijith/emergent-reasoner-gemma3-4b-lora](../../_llms/hf/2026-12-11/6d/mohitsaijith--emergent-reasoner-gemma3-4b-lora/index.md) · unsloth/gemma-3-4b-it-unsloth-bnb-4bit
+- [Molly25/psg-treerl-grpo-8x8](../../_llms/hf/2026-12-11/7c/molly25--psg-treerl-grpo-8x8/index.md) · Qwen/Qwen3.5-4B
+- [mradermacher/argus-nano-qwen3-0.6b-GGUF](../../_llms/hf/2026-12-11/0b/mradermacher--argus-nano-qwen3-0.6b-gguf/index.md) · jalendarreddy/argus-nano-qwen3-0.6b
+- [mradermacher/Hy-MT3-1.8B-en-vi-GGUF](../../_llms/hf/2026-12-11/fe/mradermacher--hy-mt3-1.8b-en-vi-gguf/index.md) · tieubaoca/Hy-MT3-1.8B-en-vi · apache-2.0
+- [mradermacher/Wade-E4B-GGUF](../../_llms/hf/2026-12-11/95/mradermacher--wade-e4b-gguf/index.md) · automation-bodensee/Wade-E4B
+- [mrtpk/radar-extract-qwen3.5-4b](../../_llms/hf/2026-12-11/24/mrtpk--radar-extract-qwen3.5-4b/index.md) · Qwen/Qwen3.5-4B
+- [mudassir032/qwen3-1.7b-causal-lora-GGUF](../../_llms/hf/2026-12-11/eb/mudassir032--qwen3-1.7b-causal-lora-gguf/index.md)
+- [musleh/kudu-sentiment-lora](../../_llms/hf/2026-12-11/f2/musleh--kudu-sentiment-lora/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment
+- [nandbins/tinyllama-unsloth-gguf](../../_llms/hf/2026-12-11/9c/nandbins--tinyllama-unsloth-gguf/index.md) · TinyLlama/TinyLlama-1.1B-Chat-v1.0
+- [Nekodeus/neko-hindi10-sdxl-v1](../../_llms/hf/2026-12-11/f4/nekodeus--neko-hindi10-sdxl-v1/index.md) · stabilityai/stable-diffusion-xl-base-1.0 · apache-2.0
+- [Nekodeus/neko-hindi9-sdxl-v1](../../_llms/hf/2026-12-11/9c/nekodeus--neko-hindi9-sdxl-v1/index.md) · stabilityai/stable-diffusion-xl-base-1.0 · apache-2.0
+- [Nekodeus/neko-korean1-sd15-v1](../../_llms/hf/2026-12-11/35/nekodeus--neko-korean1-sd15-v1/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [Nekodeus/neko-korean2-flux2-4b-v1](../../_llms/hf/2026-12-11/ef/nekodeus--neko-korean2-flux2-4b-v1/index.md) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
+- [Nekodeus/neko-korean2-sd15-v1](../../_llms/hf/2026-12-11/a2/nekodeus--neko-korean2-sd15-v1/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [Nekodeus/neko-korean3-flux2-4b-v1](../../_llms/hf/2026-12-11/7e/nekodeus--neko-korean3-flux2-4b-v1/index.md) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
+- [Nekodeus/neko-korean3-sd15-v1](../../_llms/hf/2026-12-11/b1/nekodeus--neko-korean3-sd15-v1/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [Nekodeus/neko-korean3-zimage-turbo-v1](../../_llms/hf/2026-12-11/d3/nekodeus--neko-korean3-zimage-turbo-v1/index.md) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
+- [Nekodeus/neko-korean4-flux2-4b-v1](../../_llms/hf/2026-12-11/d5/nekodeus--neko-korean4-flux2-4b-v1/index.md) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
+- [Nekodeus/neko-korean4-sd15-v1](../../_llms/hf/2026-12-11/d0/nekodeus--neko-korean4-sd15-v1/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [Nekodeus/neko-korean4-zimage-turbo-v1](../../_llms/hf/2026-12-11/00/nekodeus--neko-korean4-zimage-turbo-v1/index.md) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
+- [Nekodeus/neko-korean5-flux2-4b-v1](../../_llms/hf/2026-12-11/3e/nekodeus--neko-korean5-flux2-4b-v1/index.md) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
+- [Nekodeus/neko-korean5-sd15-v1](../../_llms/hf/2026-12-11/c4/nekodeus--neko-korean5-sd15-v1/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [Nekodeus/neko-korean5-zimage-turbo-v1](../../_llms/hf/2026-12-11/09/nekodeus--neko-korean5-zimage-turbo-v1/index.md) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
+- [Nekodeus/neko-korean6-flux2-4b-v1](../../_llms/hf/2026-12-11/48/nekodeus--neko-korean6-flux2-4b-v1/index.md) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
+- [Nekodeus/neko-korean6-sd15-v1](../../_llms/hf/2026-12-11/4f/nekodeus--neko-korean6-sd15-v1/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [Nekodeus/neko-korean6-zimage-turbo-v1](../../_llms/hf/2026-12-11/8d/nekodeus--neko-korean6-zimage-turbo-v1/index.md) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
+- [Nekodeus/neko-korean7-sd15-v1](../../_llms/hf/2026-12-11/9e/nekodeus--neko-korean7-sd15-v1/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [Nekodeus/neko-korean7-zimage-turbo-v1](../../_llms/hf/2026-12-11/a8/nekodeus--neko-korean7-zimage-turbo-v1/index.md) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
+- [Nekodeus/neko-korean8-sd15-v1](../../_llms/hf/2026-12-11/85/nekodeus--neko-korean8-sd15-v1/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [Nekodeus/neko-korean8-zimage-turbo-v1](../../_llms/hf/2026-12-11/35/nekodeus--neko-korean8-zimage-turbo-v1/index.md) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
+- [Nekodeus/neko-korean9-sd15-v1](../../_llms/hf/2026-12-11/df/nekodeus--neko-korean9-sd15-v1/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [nepalgetonline/ngo-nepali-llm-12b](../../_llms/hf/2026-12-11/33/nepalgetonline--ngo-nepali-llm-12b/index.md)
+- [nhkt-vila2b/nhkt-qwen3vl2b-lora-v2-buffluck](../../_llms/hf/2026-12-11/32/nhkt-vila2b--nhkt-qwen3vl2b-lora-v2-buffluck/index.md)
+- [Nisiy/Qwen3-asr](../../_llms/hf/2026-12-11/a7/nisiy--qwen3-asr/index.md) · seanghay/Qwen3-ASR-0.6B-Khmer
+- [noir1112/Qwen3-4B-Tutor-lora](../../_llms/hf/2026-12-11/0a/noir1112--qwen3-4b-tutor-lora/index.md)
+- [nolanvo5894/sparkie-1](../../_llms/hf/2026-12-11/2c/nolanvo5894--sparkie-1/index.md) · google/gemma-4-E4B-it
+- [o-arya/jobpost-qwen3-lora](../../_llms/hf/2026-12-11/f9/o-arya--jobpost-qwen3-lora/index.md) · Qwen/Qwen3-1.7B
+- [OCRData/OvisOCR3-Arabic-vast1-mix-v8-arms](../../_llms/hf/2026-12-11/28/ocrdata--ovisocr3-arabic-vast1-mix-v8-arms/index.md) · other
+- [ohinska/gemma-3-4b-it-ua-grade5-math-lora](../../_llms/hf/2026-12-11/76/ohinska--gemma-3-4b-it-ua-grade5-math-lora/index.md) · google/gemma-3-4b-it · gemma
+- [Omarahmedhafez/qwen25-0.5b-recipe-copywriter-lora](../../_llms/hf/2026-12-11/31/omarahmedhafez--qwen25-0.5b-recipe-copywriter-lora/index.md)
+- [Omarahmedhafez/qwen25-1.5b-recipe-copywriter-lora](../../_llms/hf/2026-12-11/e7/omarahmedhafez--qwen25-1.5b-recipe-copywriter-lora/index.md)
+- [orqan137/Kanana-ORQAN137-Privacy-Span-3B-v1](../../_llms/hf/2026-12-11/cd/orqan137--kanana-orqan137-privacy-span-3b-v1/index.md) · kakaocorp/kanana-2-3b-instruct
+- [ostapmn/mamaylm-4b-uk-math-lora](../../_llms/hf/2026-12-11/dc/ostapmn--mamaylm-4b-uk-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [PancakeRobot/nedo-flow-solver](../../_llms/hf/2026-12-11/10/pancakerobot--nedo-flow-solver/index.md) · apache-2.0
+- [pangwen/blueteam1](../../_llms/hf/2026-12-11/2d/pangwen--blueteam1/index.md) · apache-2.0
+- [PapaJonas/ucu-hw4-gemma3-4b-all29-math-lora](../../_llms/hf/2026-12-11/d3/papajonas--ucu-hw4-gemma3-4b-all29-math-lora/index.md) · google/gemma-3-4b-it
+- [PapaJonas/ucu-hw4-gemma3-4b-math-lora](../../_llms/hf/2026-12-11/ab/papajonas--ucu-hw4-gemma3-4b-math-lora/index.md) · google/gemma-3-4b-it
+- [PapaJonas/ucu-hw4-gemma3-4b-teacher-lora](../../_llms/hf/2026-12-11/a7/papajonas--ucu-hw4-gemma3-4b-teacher-lora/index.md) · google/gemma-3-4b-it
+- [PapaJonas/ucu-hw4-mamaylm-4b-math-lora](../../_llms/hf/2026-12-11/35/papajonas--ucu-hw4-mamaylm-4b-math-lora/index.md)
+- [pedromramon3333/qwen2.5-1.5b-text-to-sql-lora](../../_llms/hf/2026-12-11/8d/pedromramon3333--qwen2.5-1.5b-text-to-sql-lora/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [phongka79d/klein-vi-dit-lora-v1](../../_llms/hf/2026-12-11/9c/phongka79d--klein-vi-dit-lora-v1/index.md) · black-forest-labs/FLUX.2-klein-base-4B · other
+- [PotatoForge/experiments](../../_llms/hf/2026-12-11/8e/potatoforge--experiments/index.md) · lightx2v/Minimax-h3-Turbo · other
+- [ppegiosk/gello_tube_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32](../../_llms/hf/2026-12-11/00/ppegiosk--gello_tube_vrhil_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32/index.md)
+- [ppegiosk/gello_tube_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32](../../_llms/hf/2026-12-11/0c/ppegiosk--gello_tube_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32/index.md)
+- [PrabhashishSingh/adaption_starter_punjabi_sft_examples](../../_llms/hf/2026-12-11/8b/prabhashishsingh--adaption_starter_punjabi_sft_examples/index.md) · Qwen/Qwen3.5-4B · other
+- [prajwalkoneri-ml/adaption_code_tutor_instructions](../../_llms/hf/2026-12-11/2d/prajwalkoneri-ml--adaption_code_tutor_instructions/index.md) · google/gemma-3-4b-pt · other
+- [precotomas/miarooks_lora](../../_llms/hf/2026-12-11/5b/precotomas--miarooks_lora/index.md)
+- [Prismner/RayerCrafter-V2-9B](../../_llms/hf/2026-12-11/12/prismner--rayercrafter-v2-9b/index.md) · ornith-ai/Ornith-1.5-9B
+- [pually1720/Qwen4-35B-A3B-JA-Creative-LoRA-r32-GGUF](../../_llms/hf/2026-12-11/f5/pually1720--qwen4-35b-a3b-ja-creative-lora-r32-gguf/index.md) · Qwen/Qwen4-35B-A3B
+- [puihl481723/minicpm5-2b-token-efficient](../../_llms/hf/2026-12-11/ce/puihl481723--minicpm5-2b-token-efficient/index.md) · 0xSojalSec/MiniCPM5-2B-Abliterated-Uncensored-Safetensors
+- [qbisme/nhkt-qwen3vl-2b-lora-v4-ddp](../../_llms/hf/2026-12-11/5c/qbisme--nhkt-qwen3vl-2b-lora-v4-ddp/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [quachtohai/smollm2-1.7b-threejs-3d-lora](../../_llms/hf/2026-12-11/ab/quachtohai--smollm2-1.7b-threejs-3d-lora/index.md)
+- [queelius/rpsdg-phi4-14b-calculus](../../_llms/hf/2026-12-11/80/queelius--rpsdg-phi4-14b-calculus/index.md) · apache-2.0
+- [queelius/rpsdg-qwen35-4b-abduct-circuit](../../_llms/hf/2026-12-11/27/queelius--rpsdg-qwen35-4b-abduct-circuit/index.md) · Qwen/Qwen3.5-4B
+- [queelius/rpsdg-qwen35-4b-calculus](../../_llms/hf/2026-12-11/a1/queelius--rpsdg-qwen35-4b-calculus/index.md) · Qwen/Qwen3.5-4B
+- [Ramkan7/DeepSeek-OCR-2-Hindi](../../_llms/hf/2026-12-11/e5/ramkan7--deepseek-ocr-2-hindi/index.md) · deepseek-ai/DeepSeek-OCR-2 · other
+- [Ramkan7/DeepSeek-OCR-2-Indic](../../_llms/hf/2026-12-11/86/ramkan7--deepseek-ocr-2-indic/index.md) · deepseek-ai/DeepSeek-OCR-2
+- [Rashik24/Corin-Inkling-2-Mini-Reward-Hacking](../../_llms/hf/2026-12-11/04/rashik24--corin-inkling-2-mini-reward-hacking/index.md)
+- [ravipanchal/digital-darwin-invoice-lora](../../_llms/hf/2026-12-11/90/ravipanchal--digital-darwin-invoice-lora/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [Rawhide256/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-11/66/rawhide256--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [RBXLSP/TextureLux-V3](../../_llms/hf/2026-12-11/75/rbxlsp--texturelux-v3/index.md) · OpenMOSS-Team/MOSS-Image-Base
+- [rick00767/cando-qwen3.5-2b-harness-lora-x3](../../_llms/hf/2026-12-11/8f/rick00767--cando-qwen3.5-2b-harness-lora-x3/index.md)
+- [rick00767/cotood-qwen3-4b-lora-x8](../../_llms/hf/2026-12-11/08/rick00767--cotood-qwen3-4b-lora-x8/index.md) · Qwen/Qwen3-4B · apache-2.0
+- [ritwika96/qwen25-3b-sovereign-pubmedqa-billsum](../../_llms/hf/2026-12-11/8e/ritwika96--qwen25-3b-sovereign-pubmedqa-billsum/index.md) · Qwen/Qwen2.5-3B-Instruct
+- [RoosterCogburn77/nodehome-gpt-oss-20b-wc-guarded-r4](../../_llms/hf/2026-12-11/07/roostercogburn77--nodehome-gpt-oss-20b-wc-guarded-r4/index.md) · unsloth/gpt-oss-20b-BF16
+- [RunningHubAI/rh-adhit-420krea-2-posecontrol-lora-checkpoints-lora](../../_llms/hf/2026-12-11/07/runninghubai--rh-adhit-420krea-2-posecontrol-lora-checkpoints-lora/index.md)
+- [RunningHubAI/rh-divine-monkey-lora](../../_llms/hf/2026-12-11/e6/runninghubai--rh-divine-monkey-lora/index.md)
+- [RunningHubAI/rh-guaxinim.silva-lora](../../_llms/hf/2026-12-11/58/runninghubai--rh-guaxinim.silva-lora/index.md)
+- [RunningHubAI/rh-jennyarito-lora](../../_llms/hf/2026-12-11/4a/runninghubai--rh-jennyarito-lora/index.md)
+- [RunningHubAI/rh-krea2-87-9000-lora](../../_llms/hf/2026-12-11/0b/runninghubai--rh-krea2-87-9000-lora/index.md)
+- [RunningHubAI/rh-krea2-lora-elena-2026-lora](../../_llms/hf/2026-12-11/2c/runninghubai--rh-krea2-lora-elena-2026-lora/index.md)
+- [RunningHubAI/rh-lyz-5.0-lora](../../_llms/hf/2026-12-11/83/runninghubai--rh-lyz-5.0-lora/index.md)
+- [RunningHubAI/rh-maddlb-lora](../../_llms/hf/2026-12-11/34/runninghubai--rh-maddlb-lora/index.md)
+- [RunningHubAI/rh-minimax-h3-ripple-v1.safetensors-lora](../../_llms/hf/2026-12-11/6a/runninghubai--rh-minimax-h3-ripple-v1.safetensors-lora/index.md)
+- [RunningHubAI/rh-new-chinese-cheongsam-lora](../../_llms/hf/2026-12-11/c5/runninghubai--rh-new-chinese-cheongsam-lora/index.md)
+- [RunningHubAI/rh-qwen-image-edit-2509-futanarify-v1.0.7-000006500.safetensors-lora](../../_llms/hf/2026-12-11/18/runninghubai--rh-qwen-image-edit-2509-futanarify-v1.0.7-000006500.safetensors-lora/index.md)
+- [RunningHubAI/rh-qwen3vl-8b-ideogram-4.6-magic-prompt-lora-bf16.safetensors-lora](../../_llms/hf/2026-12-11/2d/runninghubai--rh-qwen3vl-8b-ideogram-4.6-magic-prompt-lora-bf16.safetensors-lora/index.md)
+- [RunningHubAI/rh-sebastian-lora](../../_llms/hf/2026-12-11/d3/runninghubai--rh-sebastian-lora/index.md)
+- [RunningHubAI/rh-slo0py-lora](../../_llms/hf/2026-12-11/2e/runninghubai--rh-slo0py-lora/index.md)
+- [RunningHubAI/rh-zimage-turbo-086-9000-lora](../../_llms/hf/2026-12-11/80/runninghubai--rh-zimage-turbo-086-9000-lora/index.md)
+- [sachin1401/adaption_exercise_movement_analysis](../../_llms/hf/2026-12-11/38/sachin1401--adaption_exercise_movement_analysis/index.md) · Qwen/Qwen3.6-35B-A3B · other
+- [sairohith1212/adaption_bns_train_v2](../../_llms/hf/2026-12-11/26/sairohith1212--adaption_bns_train_v2/index.md) · Qwen/Qwen3.5-4B · other
+- [salihyesil59/Kagan-Bilge-9B-LoRA](../../_llms/hf/2026-12-11/9b/salihyesil59--kagan-bilge-9b-lora/index.md) · BILGEM-AI/Bilge-9B-base
+- [samhustler/qwen3-1.7b-hinglish-order-extract-lora](../../_llms/hf/2026-12-11/ee/samhustler--qwen3-1.7b-hinglish-order-extract-lora/index.md)
+- [Saumur222/dsaa3051-a3-backward](../../_llms/hf/2026-12-11/bc/saumur222--dsaa3051-a3-backward/index.md) · meta-llama/Llama-2-7b-chat-hf · llama2
+- [Saumur222/dsaa3051-a3-forward](../../_llms/hf/2026-12-11/88/saumur222--dsaa3051-a3-forward/index.md) · meta-llama/Llama-2-7b-chat-hf · llama2
+- [sergiiioooa/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-11/33/sergiiioooa--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [Shifusen/Qwen4-35B-A3B-Uncensored-RP](../../_llms/hf/2026-12-11/e4/shifusen--qwen4-35b-a3b-uncensored-rp/index.md) · OpenUncensored/Qwen4-35B-A3B-Uncensored
+- [shivam627/qwen3-1.7b-jobpost-lora](../../_llms/hf/2026-12-11/bc/shivam627--qwen3-1.7b-jobpost-lora/index.md) · Qwen/Qwen3-1.7B
+- [shtyker/Qwen4-35B-A3B-Russian-Fix-PEFT](../../_llms/hf/2026-12-11/de/shtyker--qwen4-35b-a3b-russian-fix-peft/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [simaai/Gemma-4-E4B-it-parking-assist-LoRA](../../_llms/hf/2026-12-11/4c/simaai--gemma-4-e4b-it-parking-assist-lora/index.md)
+- [sky2274/Moss-image-nsfw-uncensored-lora](../../_llms/hf/2026-12-11/6d/sky2274--moss-image-nsfw-uncensored-lora/index.md) · OpenMOSS-Team/MOSS-Image-SFT
+- [sm0k3web/t-lite-htp-legal-lora](../../_llms/hf/2026-12-11/71/sm0k3web--t-lite-htp-legal-lora/index.md) · t-tech/T-lite-it-2.1
+- [sofiatrush/gemma-3-4b-it-uk-school-math-lora](../../_llms/hf/2026-12-11/5b/sofiatrush--gemma-3-4b-it-uk-school-math-lora/index.md) · google/gemma-3-4b-it · gemma
+- [solitude6060/mmqa-gemma-4-e4b-zh-tw-lora](../../_llms/hf/2026-12-11/75/solitude6060--mmqa-gemma-4-e4b-zh-tw-lora/index.md) · google/gemma-4-E4B-it
+- [solitude6060/mmqa-qwen3.5-4b-zh-tw-lora](../../_llms/hf/2026-12-11/46/solitude6060--mmqa-qwen3.5-4b-zh-tw-lora/index.md) · Qwen/Qwen3.5-4B
+- [soumyarupsarkar/Inkling-2-Mini-Penance](../../_llms/hf/2026-12-11/1f/soumyarupsarkar--inkling-2-mini-penance/index.md)
+- [soumyarupsarkar/Qwen4-35B-A3B-FP8-Penance](../../_llms/hf/2026-12-11/b4/soumyarupsarkar--qwen4-35b-a3b-fp8-penance/index.md)
+- [sripathi-yadav/sprichst-tutor-qwen2.5-1.5b-gguf](../../_llms/hf/2026-12-11/a1/sripathi-yadav--sprichst-tutor-qwen2.5-1.5b-gguf/index.md) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
+- [Stableyogi/MTVEdit-H3-ComfyUI](../../_llms/hf/2026-12-11/5b/stableyogi--mtvedit-h3-comfyui/index.md) · MiniMaxAI/MiniMax-H3 · other
+- [sunflower2332/D4rkH3](../../_llms/hf/2026-12-11/e6/sunflower2332--d4rkh3/index.md) · MiniMaxAI/MiniMax-H3-Image
+- [svdhub/barozp_Qwen3.8-27B-Opus-Distill-v2-LoRA](../../_llms/hf/2026-12-11/27/svdhub--barozp_qwen3.8-27b-opus-distill-v2-lora/index.md) · Qwen/Qwen3.8-27B
+- [svdhub/huihui-ai_Huihui-Qwen3.5-9B-abliterated_LoRA](../../_llms/hf/2026-12-11/54/svdhub--huihui-ai_huihui-qwen3.5-9b-abliterated_lora/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [svdhub/Indexnusrefather_Nyx-RP-9B-Instruct-2608-v1_LoRA](../../_llms/hf/2026-12-11/ec/svdhub--indexnusrefather_nyx-rp-9b-instruct-2608-v1_lora/index.md) · Qwen/Qwen3.5-9B
+- [svdhub/Jackrong_Qwen3.5-9B-Claude-4.6-Opus-Reasoning-Distilled-v2_LoRA](../../_llms/hf/2026-12-11/c2/svdhub--jackrong_qwen3.5-9b-claude-4.6-opus-reasoning-distilled-v2_lora/index.md)
+- [svdhub/Jackrong_Qwen3.5-9B-Claude-4.6-Opus-Reasoning-Distilled_LoRA](../../_llms/hf/2026-12-11/0a/svdhub--jackrong_qwen3.5-9b-claude-4.6-opus-reasoning-distilled_lora/index.md)
+- [svdhub/ReadyArt_Dark-Scarlett-27B-v2.0_LoRA](../../_llms/hf/2026-12-11/6a/svdhub--readyart_dark-scarlett-27b-v2.0_lora/index.md)
+- [svdhub/ReadyArt_Dark-Scarlett-27B-v3.0_LoRA](../../_llms/hf/2026-12-11/29/svdhub--readyart_dark-scarlett-27b-v3.0_lora/index.md) · Qwen/Qwen3.8-27B
+- [svdhub/ReadyArt_Darker-Scarlett-27B-v0.1_LoRA](../../_llms/hf/2026-12-11/8a/svdhub--readyart_darker-scarlett-27b-v0.1_lora/index.md) · Qwen/Qwen3.8-27B
+- [svdhub/ReadyArt_Heimdallr-27B-v0.35_LoRA](../../_llms/hf/2026-12-11/e1/svdhub--readyart_heimdallr-27b-v0.35_lora/index.md) · Qwen/Qwen3.8-27B
+- [svdhub/ReadyArt_Heimdallr-27B_LoRA](../../_llms/hf/2026-12-11/81/svdhub--readyart_heimdallr-27b_lora/index.md) · Qwen/Qwen3.8-27B
+- [svdhub/ReadyArt_Serenity-27B_LoRA](../../_llms/hf/2026-12-11/54/svdhub--readyart_serenity-27b_lora/index.md) · Qwen/Qwen3.8-27B
+- [svdhub/ReadyArt_Wicked-Tutu-27B_LoRA](../../_llms/hf/2026-12-11/e4/svdhub--readyart_wicked-tutu-27b_lora/index.md) · Qwen/Qwen3.8-27B
+- [svdhub/Retreatcost_Duskflare-27B_LoRA](../../_llms/hf/2026-12-11/d4/svdhub--retreatcost_duskflare-27b_lora/index.md) · Qwen/Qwen3.8-27B · apache-2.0
+- [Taidded/liar-liar-qwen3-model](../../_llms/hf/2026-12-11/1d/taidded--liar-liar-qwen3-model/index.md) · other
+- [tanphongsudo/qwen35-2b-vlm-ocr-exp13a-frac-0p50-1364858ca4](../../_llms/hf/2026-12-11/64/tanphongsudo--qwen35-2b-vlm-ocr-exp13a-frac-0p50-1364858ca4/index.md) · Qwen/Qwen3.5-2B
+- [TeamParadox/parallax-frc-judge-gemma4-e4b](../../_llms/hf/2026-12-11/9c/teamparadox--parallax-frc-judge-gemma4-e4b/index.md) · google/gemma-4-E4B-it · agpl-3.0
+- [tensorninja2/qwen4-35b-a3b-caveman-1](../../_llms/hf/2026-12-11/e7/tensorninja2--qwen4-35b-a3b-caveman-1/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [tensorninja2/qwen4-35b-a3b-decision-1](../../_llms/hf/2026-12-11/37/tensorninja2--qwen4-35b-a3b-decision-1/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [ThalisAI/solstice-gradients-lora](../../_llms/hf/2026-12-11/86/thalisai--solstice-gradients-lora/index.md) · ThalisAI/solstice-80m-pixel-art · apache-2.0
+- [thatguy2049/rocky-lfm2.5-350m](../../_llms/hf/2026-12-11/9d/thatguy2049--rocky-lfm2.5-350m/index.md) · LiquidAI/LFM2.5-350M · other
+- [theokiGuyOKI/K2-Horizon-Vision-0.9B](../../_llms/hf/2026-12-11/0c/theokiguyoki--k2-horizon-vision-0.9b/index.md)
+- [TICO0112/vlm-ocr-r02](../../_llms/hf/2026-12-11/b6/tico0112--vlm-ocr-r02/index.md)
+- [TICO0112/vlm-ocr-r03](../../_llms/hf/2026-12-11/ee/tico0112--vlm-ocr-r03/index.md)
+- [tieubaoca/Hy-MT3-1.8B-en-vi](../../_llms/hf/2026-12-11/5d/tieubaoca--hy-mt3-1.8b-en-vi/index.md) · tencent/Hy-MT3-1.8B
+- [tieubaoca/Hy-MT3-1.8B-en-vi-GGUF](../../_llms/hf/2026-12-11/71/tieubaoca--hy-mt3-1.8b-en-vi-gguf/index.md) · tieubaoca/Hy-MT3-1.8B-en-vi
+- [totemlayer/totem-router-8b](../../_llms/hf/2026-12-11/7e/totemlayer--totem-router-8b/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [tranthebinh123/Qwen2-VL-2B-Instruct](../../_llms/hf/2026-12-11/1b/tranthebinh123--qwen2-vl-2b-instruct/index.md)
+- [tranthebinh123/qwen2-vl-2b-ocr-v2](../../_llms/hf/2026-12-11/34/tranthebinh123--qwen2-vl-2b-ocr-v2/index.md)
+- [Usmonbek0001/gemma-3-4b-uzbek-kaggle](../../_llms/hf/2026-12-11/da/usmonbek0001--gemma-3-4b-uzbek-kaggle/index.md) · unsloth/gemma-3-4b-it-bnb-4bit
+- [Usmonbek0001/gemma-3-4b-uzbek-modal](../../_llms/hf/2026-12-11/12/usmonbek0001--gemma-3-4b-uzbek-modal/index.md) · unsloth/gemma-3-4b-it
+- [uykgf/kafkavelle-krea2](../../_llms/hf/2026-12-11/ef/uykgf--kafkavelle-krea2/index.md) · krea/Krea-2-Raw · apache-2.0
+- [uzeresearch/FableDistill-Bilge-9B-Reasoning-Max-v1.0-LoRA](../../_llms/hf/2026-12-11/74/uzeresearch--fabledistill-bilge-9b-reasoning-max-v1.0-lora/index.md) · BILGEM-AI/Bilge-9B-base
+- [vardek/solwhy-qwen3.5-2b-mlx-lora](../../_llms/hf/2026-12-11/8a/vardek--solwhy-qwen3.5-2b-mlx-lora/index.md) · mlx-community/Qwen3.5-2B-4bit
+- [Voreakpich/qwen3-khmer-paraphrase-lora](../../_llms/hf/2026-12-11/45/voreakpich--qwen3-khmer-paraphrase-lora/index.md) · unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit
+- [vyom-yay1/ledge-critic-lora](../../_llms/hf/2026-12-11/ec/vyom-yay1--ledge-critic-lora/index.md) · Qwen/Qwen3-VL-8B-Instruct
+- [wehhew/Qwen2.5-Coder-7B-MoonBit-1.5-LoRA](../../_llms/hf/2026-12-11/6f/wehhew--qwen2.5-coder-7b-moonbit-1.5-lora/index.md)
+- [WellDunDun/checkhound-4b-v5](../../_llms/hf/2026-12-11/c4/welldundun--checkhound-4b-v5/index.md) · Qwen/Qwen3.5-4B · apache-2.0
+- [WellDunDun/checkhound-9b-v5](../../_llms/hf/2026-12-11/4a/welldundun--checkhound-9b-v5/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [wenyl/teachlab-student-adapters](../../_llms/hf/2026-12-11/60/wenyl--teachlab-student-adapters/index.md) · Qwen/Qwen3.5-4B
+- [wildwoodai/customer-simulator-vlm](../../_llms/hf/2026-12-11/77/wildwoodai--customer-simulator-vlm/index.md)
+- [Wingery/qwen3-vl-2b-ocr-v113-promptv3-ep3](../../_llms/hf/2026-12-11/42/wingery--qwen3-vl-2b-ocr-v113-promptv3-ep3/index.md)
+- [Wingery/qwen3-vl-2b-ocr-v32-soup70-30](../../_llms/hf/2026-12-11/e1/wingery--qwen3-vl-2b-ocr-v32-soup70-30/index.md)
+- [Wingery/qwen3-vl-2b-ocr-v32-v31cfg](../../_llms/hf/2026-12-11/a7/wingery--qwen3-vl-2b-ocr-v32-v31cfg/index.md)
+- [wissehva/AIR-small-2](../../_llms/hf/2026-12-11/f6/wissehva--air-small-2/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [wythedee/SketchKT-PVKT](../../_llms/hf/2026-12-11/56/wythedee--sketchkt-pvkt/index.md) · Qwen/Qwen3.5-4B · apache-2.0
+- [xenix278/Kable-Qwen3.5-2B-LoRA](../../_llms/hf/2026-12-11/10/xenix278--kable-qwen3.5-2b-lora/index.md) · Qwen/Qwen3.5-2B
+- [yousef-android/Hyadro-AI](../../_llms/hf/2026-12-11/ff/yousef-android--hyadro-ai/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [ytdata/MoE_ablations](../../_llms/hf/2026-12-11/55/ytdata--moe_ablations/index.md) · microsoft/Phi-4-multimodal-instruct
+- [ZeroWw/Qwen4-35B-A3B-Uncensored-LoRA-GGUF](../../_llms/hf/2026-12-11/50/zeroww--qwen4-35b-a3b-uncensored-lora-gguf/index.md) · unsloth/Qwen4-35B-A3B-GGUF
+- [Zuxel-Lem/pixel-art-xl](../../_llms/hf/2026-12-11/3d/zuxel-lem--pixel-art-xl/index.md) · stabilityai/stable-diffusion-xl-base-1.0 · creativeml-openrail-m
 
 ## [2026-12-10](../../_llms/hf/2026-12-10/README.md) · 394
 
-- [0dina/repoStrategy-Interview-Qwen3-0.6B-beta](https://huggingface.co/0dina/repoStrategy-Interview-Qwen3-0.6B-beta) · Qwen/Qwen3-0.6B
-- [0xlean/chronos-2-spy-1h-lora](https://huggingface.co/0xlean/chronos-2-spy-1h-lora) · amazon/chronos-2
-- [1bluffer1/qwen2.5-3b-pubmed-summarization-lora](https://huggingface.co/1bluffer1/qwen2.5-3b-pubmed-summarization-lora)
-- [abhing/qwen-extract-lora](https://huggingface.co/abhing/qwen-extract-lora)
-- [Abhiram14/qwen2.5-3b-kerala-disaster-parser-lora-v2](https://huggingface.co/Abhiram14/qwen2.5-3b-kerala-disaster-parser-lora-v2)
-- [AbhishekLang/LoRA-the-Explorer](https://huggingface.co/AbhishekLang/LoRA-the-Explorer) · Qwen/Qwen2.5-1.5B-Instruct · mit
-- [abuzardawar/Qwen3-4B-TeleTables-v2-4bit](https://huggingface.co/abuzardawar/Qwen3-4B-TeleTables-v2-4bit) · mlx-community/Qwen3-4B-Instruct-2507-4bit · apache-2.0
-- [achu-mohith/inkling-mini-sob-checkpoint-74](https://huggingface.co/achu-mohith/inkling-mini-sob-checkpoint-74) · thinkingmachines/Inkling-2-Mini
-- [addidas9876/gemma-4-e4b-shakespeare-lora](https://huggingface.co/addidas9876/gemma-4-e4b-shakespeare-lora)
-- [ADITYAKNVS/qwen2.5-3b-text2sql-qlora](https://huggingface.co/ADITYAKNVS/qwen2.5-3b-text2sql-qlora) · Qwen/Qwen2.5-3B-Instruct
-- [AF552/Krea_test](https://huggingface.co/AF552/Krea_test) · krea/Krea-2-Turbo · apache-2.0
-- [agam1092005/adaption_sionna_phy_tutorials_docs](https://huggingface.co/agam1092005/adaption_sionna_phy_tutorials_docs) · Qwen/Qwen3.5-4B · other
-- [AiMamis/Cinna](https://huggingface.co/AiMamis/Cinna) · krea/Krea-2-Turbo · openrail++
-- [AiMamis/Dixie_Damelio](https://huggingface.co/AiMamis/Dixie_Damelio) · krea/Krea-2-Turbo · openrail++
-- [AiMamis/Jenny_Popach](https://huggingface.co/AiMamis/Jenny_Popach) · krea/Krea-2-Turbo · openrail++
-- [AiMamis/LilTay](https://huggingface.co/AiMamis/LilTay) · krea/Krea-2-Turbo · openrail++
-- [AiMamis/Mikayla_Campinos](https://huggingface.co/AiMamis/Mikayla_Campinos) · krea/Krea-2-Turbo · openrail++
-- [AiMamis/Sabrina_Carpenter](https://huggingface.co/AiMamis/Sabrina_Carpenter) · krea/Krea-2-Turbo · openrail++
-- [albralemam/akkah-bonsai-4b](https://huggingface.co/albralemam/akkah-bonsai-4b) · prism-ml/Ternary-Bonsai-2-4B-gguf · apache-2.0
-- [AlephFunk/inkling-2-mini-capspike01-lora](https://huggingface.co/AlephFunk/inkling-2-mini-capspike01-lora) · thinkingmachines/Inkling-2-Mini
-- [AlihanCelik/arac-ustasi-ai-lora](https://huggingface.co/AlihanCelik/arac-ustasi-ai-lora) · unsloth/Qwen2.5-3B-Instruct-bnb-4bit
-- [Alornishan014/kora-stack-web-fullstack-gguf](https://huggingface.co/Alornishan014/kora-stack-web-fullstack-gguf) · unsloth/Qwen2.5-Coder-3B-Instruct-bnb-4bit
-- [AmeliaF1/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/AmeliaF1/smollm2-finetuned-chat-instruct-lora-adapters)
-- [amitdinkar/adaption_mp_hindi_crop_advisory](https://huggingface.co/amitdinkar/adaption_mp_hindi_crop_advisory) · google/gemma-3-4b-pt
-- [anantk/llada_countdown_adapter_capr](https://huggingface.co/anantk/llada_countdown_adapter_capr) · GSAI-ML/LLaDA-8B-Instruct · mit
-- [anantk/llada_gsm8k_adapter_capr](https://huggingface.co/anantk/llada_gsm8k_adapter_capr) · GSAI-ML/LLaDA-8B-Instruct · mit
-- [anantk/llada_math_adapter_capr](https://huggingface.co/anantk/llada_math_adapter_capr) · GSAI-ML/LLaDA-8B-Instruct · mit
-- [anantk/llada_moe_countdown_adapter_capr](https://huggingface.co/anantk/llada_moe_countdown_adapter_capr) · inclusionAI/LLaDA-MoE-7B-A1B-Instruct · mit
-- [anantk/llada_moe_gsm8k_adapter_capr](https://huggingface.co/anantk/llada_moe_gsm8k_adapter_capr) · inclusionAI/LLaDA-MoE-7B-A1B-Instruct · mit
-- [anantk/llada_moe_math_adapter_capr](https://huggingface.co/anantk/llada_moe_math_adapter_capr) · inclusionAI/LLaDA-MoE-7B-A1B-Instruct · mit
-- [anantk/llada_moe_sudoku_adapter_capr](https://huggingface.co/anantk/llada_moe_sudoku_adapter_capr) · inclusionAI/LLaDA-MoE-7B-A1B-Instruct · mit
-- [Anhabc123/qwen2-vl-2b-ocr-lora-v1](https://huggingface.co/Anhabc123/qwen2-vl-2b-ocr-lora-v1)
-- [Anhabc123/qwen2-vl-2b-ocr-lora-v2](https://huggingface.co/Anhabc123/qwen2-vl-2b-ocr-lora-v2)
-- [AnhNormal/vlm-ocr-lora-v2](https://huggingface.co/AnhNormal/vlm-ocr-lora-v2)
-- [Antontrs/deai-science-v4-qwen3-14b-lora](https://huggingface.co/Antontrs/deai-science-v4-qwen3-14b-lora) · Qwen/Qwen3-14B-Base
-- [antony-pk/Llama-3.2-1B-Instruct-erpnext-sql-v1](https://huggingface.co/antony-pk/Llama-3.2-1B-Instruct-erpnext-sql-v1) · meta-llama/Llama-3.2-1B-Instruct
-- [AqeelShah/schema-native-qwen2.5-1.5b-lora](https://huggingface.co/AqeelShah/schema-native-qwen2.5-1.5b-lora) · Qwen/Qwen2.5-1.5B-Instruct
-- [AqeelShah/schema-native-smollm2-1.7b-lora](https://huggingface.co/AqeelShah/schema-native-smollm2-1.7b-lora) · HuggingFaceTB/SmolLM2-1.7B-Instruct
-- [aramiskessler/meddroid-v9-v8-bayesian-lora](https://huggingface.co/aramiskessler/meddroid-v9-v8-bayesian-lora)
-- [aramiskessler/meddroid-v9-v8-sft-lora](https://huggingface.co/aramiskessler/meddroid-v9-v8-sft-lora)
-- [aramiskessler/meddroid-v9-v9-sft-lora](https://huggingface.co/aramiskessler/meddroid-v9-v9-sft-lora)
-- [aramiskessler/meddroid-v9-v9-surgical-lora](https://huggingface.co/aramiskessler/meddroid-v9-v9-surgical-lora)
-- [arcane-impact/Qwen4-35B-A3B-GSQ-RCO-abliteration-LoRA-GGUF](https://huggingface.co/arcane-impact/Qwen4-35B-A3B-GSQ-RCO-abliteration-LoRA-GGUF) · ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
-- [ArtyomSubDiv/ZbouzComics_LoRA](https://huggingface.co/ArtyomSubDiv/ZbouzComics_LoRA) · AuroraAI-Research/AuroraIMG2-100M
-- [aryatyara/aryai-cyber-flux-10b-lora](https://huggingface.co/aryatyara/aryai-cyber-flux-10b-lora)
-- [AshCaiCor/idio-ultrabert](https://huggingface.co/AshCaiCor/idio-ultrabert)
-- [ashfinashfi/adaption_gsm8k_bharat](https://huggingface.co/ashfinashfi/adaption_gsm8k_bharat) · Qwen/Qwen3.5-4B · other
-- [azlannaeem/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/azlannaeem/smollm2-finetuned-chat-instruct-lora-adapters)
-- [bharath17an-creator/adaption_edgeguard_threat_analysis](https://huggingface.co/bharath17an-creator/adaption_edgeguard_threat_analysis) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
-- [billyenrizky/gptoss-20b-secret-minimal-2400](https://huggingface.co/billyenrizky/gptoss-20b-secret-minimal-2400) · unsloth/gpt-oss-20b-BF16
-- [bipul22/NeuroSym-system2](https://huggingface.co/bipul22/NeuroSym-system2)
-- [BohdanZasymovych/MamayLM-4B-uk-math-lora](https://huggingface.co/BohdanZasymovych/MamayLM-4B-uk-math-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
-- [Brian-kr/Kanana-2-1.3B-KO-Lab-Error-Helper-LoRA](https://huggingface.co/Brian-kr/Kanana-2-1.3B-KO-Lab-Error-Helper-LoRA) · kakaocorp/kanana-2-1.3b-instruct · other
-- [bytebanyan/anamika-0.6b](https://huggingface.co/bytebanyan/anamika-0.6b) · Qwen/Qwen3-0.6B
-- [Coldstack/bug-hunter-diff-v1-9b](https://huggingface.co/Coldstack/bug-hunter-diff-v1-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [Coldstack/json-repair-v1-9b](https://huggingface.co/Coldstack/json-repair-v1-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [Coldstack/sql-query-v1-9b](https://huggingface.co/Coldstack/sql-query-v1-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [DangDanDan/qwen3vl-2b-htkt-ocr-lora-sp1](https://huggingface.co/DangDanDan/qwen3vl-2b-htkt-ocr-lora-sp1)
-- [DangDanDan/qwen3vl-2b-htkt-ocr-lora-sp1c](https://huggingface.co/DangDanDan/qwen3vl-2b-htkt-ocr-lora-sp1c)
-- [Danishali273/qwen3.5-9b-finetome-lora](https://huggingface.co/Danishali273/qwen3.5-9b-finetome-lora) · unsloth/Qwen3.5-9B · apache-2.0
-- [Danishali273/qwen35-9b-finetome-lora](https://huggingface.co/Danishali273/qwen35-9b-finetome-lora) · unsloth/Qwen3.5-9B · apache-2.0
-- [Danishali273/qwen35-9b-finetome-lora-GGUF](https://huggingface.co/Danishali273/qwen35-9b-finetome-lora-GGUF)
-- [DarynaHor/MamayLM-4B-ukr-school-math-lora](https://huggingface.co/DarynaHor/MamayLM-4B-ukr-school-math-lora)
-- [devanxh/ClaimSense-Qwen3.5-4B](https://huggingface.co/devanxh/ClaimSense-Qwen3.5-4B)
-- [DF1024/ASTA-Qwen3-VL-2B](https://huggingface.co/DF1024/ASTA-Qwen3-VL-2B) · Qwen/Qwen3-VL-2B-Instruct
-- [diarize-io/cohere-transcribe-2.0-context-lora](https://huggingface.co/diarize-io/cohere-transcribe-2.0-context-lora) · CohereLabs/cohere-transcribe-2.0
-- [DrGwin/medgemma-2-E4B-it-sft-lora-crc100k](https://huggingface.co/DrGwin/medgemma-2-E4B-it-sft-lora-crc100k)
-- [Droptops/Qwen4-Theta-1.5B-v2.1](https://huggingface.co/Droptops/Qwen4-Theta-1.5B-v2.1) · apache-2.0
-- [eflon/mentalhealthai-qwen25-15b-lora](https://huggingface.co/eflon/mentalhealthai-qwen25-15b-lora)
-- [Eliasenho/qwen2.5-0.5b-car-assistant-lora](https://huggingface.co/Eliasenho/qwen2.5-0.5b-car-assistant-lora) · unsloth/Qwen2.5-0.5B-Instruct-unsloth-bnb-4bit
-- [ElotlMX/otomi-normalizer-lora-qwen3.5-0.8b](https://huggingface.co/ElotlMX/otomi-normalizer-lora-qwen3.5-0.8b) · unsloth/Qwen3.5-0.8B
-- [eric-venti-seeds/AllViews_Lora_Qwen_2.1](https://huggingface.co/eric-venti-seeds/AllViews_Lora_Qwen_2.1) · apache-2.0
-- [erichyzhou/inkling-2-mini-state-tracking-lora](https://huggingface.co/erichyzhou/inkling-2-mini-state-tracking-lora) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [erisdefne/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/erisdefne/smollm2-finetuned-chat-instruct-lora-adapters)
-- [eternl/qwen35-4b-russian-poetry](https://huggingface.co/eternl/qwen35-4b-russian-poetry) · Qwen/Qwen3.5-4B
-- [fakeakshat/qwen2.5-vl-3b-cord-receipts-lora](https://huggingface.co/fakeakshat/qwen2.5-vl-3b-cord-receipts-lora)
-- [fdu-ml-14/lsz_2026_12_10](https://huggingface.co/fdu-ml-14/lsz_2026_12_10) · juexzz/INTACT-pi0-finetune-bridge
-- [furinaz/DSAA3051-Assignment3-Backward](https://huggingface.co/furinaz/DSAA3051-Assignment3-Backward) · meta-llama/Llama-2-7b-chat-hf
-- [furinaz/DSAA3051-Assignment3-Final](https://huggingface.co/furinaz/DSAA3051-Assignment3-Final) · meta-llama/Llama-2-7b-chat-hf
-- [ghazarabbani/ghaza-qwen3-30b-a3b-multitask-lora](https://huggingface.co/ghazarabbani/ghaza-qwen3-30b-a3b-multitask-lora) · unsloth/Qwen3-30B-A3B-Instruct-2507
-- [gia3or/vlm-ocr-lora-v1](https://huggingface.co/gia3or/vlm-ocr-lora-v1)
-- [gia3or/vlm-ocr-lora-v1-clean](https://huggingface.co/gia3or/vlm-ocr-lora-v1-clean)
-- [gia3or/vlm-ocr-v3-lora](https://huggingface.co/gia3or/vlm-ocr-v3-lora)
-- [giabaots12/vlm-ocr-lora-v1](https://huggingface.co/giabaots12/vlm-ocr-lora-v1) · unsloth/Qwen2-VL-2B-Instruct-unsloth-bnb-4bit
-- [giabaots12/vlm-ocr-lora-v2](https://huggingface.co/giabaots12/vlm-ocr-lora-v2) · unsloth/Qwen2-VL-2B-Instruct-unsloth-bnb-4bit
-- [GiaphuNg/qwen35-2b-htkt-ocr-lora-v1](https://huggingface.co/GiaphuNg/qwen35-2b-htkt-ocr-lora-v1) · Qwen/Qwen3.5-2B
-- [GiaphuNg/qwen3vl-2b-htkt-ocr-lora-v1](https://huggingface.co/GiaphuNg/qwen3vl-2b-htkt-ocr-lora-v1)
-- [giribalaji/spanptr-invoice-qwen3.5-4b](https://huggingface.co/giribalaji/spanptr-invoice-qwen3.5-4b) · Qwen/Qwen3.5-4B
-- [girigg/adaption_campus_helpdesk_routing](https://huggingface.co/girigg/adaption_campus_helpdesk_routing) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
-- [girigg/campushelp-student-request-router](https://huggingface.co/girigg/campushelp-student-request-router) · mistralai/Mixtral-8x7B-Instruct-v0.1
-- [GJMGIM/video-em-qwen2.5-7b-cot-lora](https://huggingface.co/GJMGIM/video-em-qwen2.5-7b-cot-lora)
-- [gngrbyr3349/llama_lora](https://huggingface.co/gngrbyr3349/llama_lora)
-- [GoktusETH/turkish-voice-box-turbo-v3](https://huggingface.co/GoktusETH/turkish-voice-box-turbo-v3)
-- [GramatikL/qwen3-0.6b-cr-eco-lora](https://huggingface.co/GramatikL/qwen3-0.6b-cr-eco-lora)
-- [guninder07/justcreate-designmd-qwen3.5-4b-lora](https://huggingface.co/guninder07/justcreate-designmd-qwen3.5-4b-lora) · Qwen/Qwen3.5-4B · apache-2.0
-- [h2omol/HyperCLOVAX-SEED-Think-14B-Tomato-Explain-LoRA](https://huggingface.co/h2omol/HyperCLOVAX-SEED-Think-14B-Tomato-Explain-LoRA)
-- [hager345/Qwen2.5-0.5B-Eylaf-Task5](https://huggingface.co/hager345/Qwen2.5-0.5B-Eylaf-Task5)
-- [HaohanYuan01/DecisionScore-FT](https://huggingface.co/HaohanYuan01/DecisionScore-FT) · LiquidAI/d1-2B
-- [HaohanYuan01/ForgePrint-4B](https://huggingface.co/HaohanYuan01/ForgePrint-4B) · google/gemma-3-4b-it
-- [Helives/MOSS-Image-Base-8-step-Turbo-lora-ANIME-TUNED](https://huggingface.co/Helives/MOSS-Image-Base-8-step-Turbo-lora-ANIME-TUNED) · apache-2.0
-- [hf-intelligence-index/invoice-fields-lora](https://huggingface.co/hf-intelligence-index/invoice-fields-lora) · Qwen/Qwen2.5-0.5B-Instruct
-- [hf-soo1001/adaption_ai_prompt_security_dataset_i](https://huggingface.co/hf-soo1001/adaption_ai_prompt_security_dataset_i) · Qwen/Qwen3.5-4B · other
-- [hmn2av/qwen3.5-0.8b-bird-text2sql-lora](https://huggingface.co/hmn2av/qwen3.5-0.8b-bird-text2sql-lora) · Qwen/Qwen3.5-0.8B · apache-2.0
-- [hmn2av/qwen3.5-0.8b-bird-text2sql-verifier-lora](https://huggingface.co/hmn2av/qwen3.5-0.8b-bird-text2sql-verifier-lora) · Qwen/Qwen3.5-0.8B · apache-2.0
-- [HMSOFT/flux2-klein-4b-product-scene-edit-lora](https://huggingface.co/HMSOFT/flux2-klein-4b-product-scene-edit-lora) · black-forest-labs/FLUX.2-klein-base-4B
-- [holi-lab/gemma-reasoning-sft](https://huggingface.co/holi-lab/gemma-reasoning-sft) · google/gemma-3-4b-it
-- [hujuying/PoM_Moss](https://huggingface.co/hujuying/PoM_Moss)
-- [HyperionGrayAI/qwennifer-flash-fused](https://huggingface.co/HyperionGrayAI/qwennifer-flash-fused) · HyperionGrayAI/qwennifer-flash-bf16
-- [HyperionGrayAI/qwennifer-flash-hax](https://huggingface.co/HyperionGrayAI/qwennifer-flash-hax) · HyperionGrayAI/qwennifer-flash-bf16
-- [HyperionGrayAI/soqol-security-qwens](https://huggingface.co/HyperionGrayAI/soqol-security-qwens) · Qwen/Qwen3-8B · apache-2.0
-- [IAmGodIAm/alt6-harden-mistral-3-8b-lora](https://huggingface.co/IAmGodIAm/alt6-harden-mistral-3-8b-lora)
-- [ijsiab/FinMem-QLoRA-980](https://huggingface.co/ijsiab/FinMem-QLoRA-980) · Qwen/Qwen3.6-27B · apache-2.0
-- [InaIshu/whisper-small-bengali-lora](https://huggingface.co/InaIshu/whisper-small-bengali-lora)
-- [InaIshu/whisper-small-marathi-lora](https://huggingface.co/InaIshu/whisper-small-marathi-lora)
-- [InaIshu/whisper-small-tamil-lora](https://huggingface.co/InaIshu/whisper-small-tamil-lora)
-- [IndrasMirror/Qwen4-35B-A3B-XQT-EXP-TrellisMix-1.6bit](https://huggingface.co/IndrasMirror/Qwen4-35B-A3B-XQT-EXP-TrellisMix-1.6bit) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [isbondarev/gigachat3-10b-a1.8b-bf16-adapter-sql](https://huggingface.co/isbondarev/gigachat3-10b-a1.8b-bf16-adapter-sql) · ai-sage/GigaChat3-10B-A1.8B-bf16
-- [isbondarev/gigachat3.1-10b-a1.8b-bf16-adapter-sql](https://huggingface.co/isbondarev/gigachat3.1-10b-a1.8b-bf16-adapter-sql) · ai-sage/GigaChat3.1-10B-A1.8B-bf16
-- [isbondarev/gigachat4-37b-a4b-bf16-adapter-sql](https://huggingface.co/isbondarev/gigachat4-37b-a4b-bf16-adapter-sql) · ai-sage/GigaChat4-37B-A4B-bf16 · other
-- [jamesai007/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/jamesai007/smollm2-finetuned-chat-instruct-lora-adapters)
-- [janekm/gemma-4-26b-a4b-no-slop-grpo-lora](https://huggingface.co/janekm/gemma-4-26b-a4b-no-slop-grpo-lora)
-- [janekm/gemma-4-26b-a4b-no-slop-grpo-r3-lora](https://huggingface.co/janekm/gemma-4-26b-a4b-no-slop-grpo-r3-lora)
-- [janekm/gemma-4-26b-a4b-no-slop-sft](https://huggingface.co/janekm/gemma-4-26b-a4b-no-slop-sft) · google/gemma-4-26B-A4B-it
-- [jester6136/nuextract3_lora_kkts_v1](https://huggingface.co/jester6136/nuextract3_lora_kkts_v1) · numind/NuExtract3 · apache-2.0
-- [jjrussell10/inkling2-mini-slop-defs6](https://huggingface.co/jjrussell10/inkling2-mini-slop-defs6) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [jravinderr/linejudge-muse-glimmer-30b-lora](https://huggingface.co/jravinderr/linejudge-muse-glimmer-30b-lora) · meta-models/Muse-Glimmer-30B · apache-2.0
-- [julianavus/gemma-3-4b-it-uk-math-tool-lora](https://huggingface.co/julianavus/gemma-3-4b-it-uk-math-tool-lora) · unsloth/gemma-3-4b-it · apache-2.0
-- [julianavus/gemma-3-4b-it-uk-math-tool-lora-v2](https://huggingface.co/julianavus/gemma-3-4b-it-uk-math-tool-lora-v2) · unsloth/gemma-3-4b-it · apache-2.0
-- [JULIOAS/jenny_lora](https://huggingface.co/JULIOAS/jenny_lora)
-- [jwx2003/swe-chaos-qwen3.5-9b-lora-0pct](https://huggingface.co/jwx2003/swe-chaos-qwen3.5-9b-lora-0pct) · jwx2003/swe-chaos-qwen3.5-9b-base
-- [jwx2003/swe-chaos-qwen3.5-9b-lora-20pct](https://huggingface.co/jwx2003/swe-chaos-qwen3.5-9b-lora-20pct) · jwx2003/swe-chaos-qwen3.5-9b-base
-- [jwx2003/swe-chaos-qwen3.5-9b-lora-50pct](https://huggingface.co/jwx2003/swe-chaos-qwen3.5-9b-lora-50pct) · jwx2003/swe-chaos-qwen3.5-9b-base
-- [KalponicStudio/Choloman-MiniMax-H3-Detail-LoRA](https://huggingface.co/KalponicStudio/Choloman-MiniMax-H3-Detail-LoRA) · KalponicStudio/Choloman-MiniMax-H3-Ojon
-- [Kandil7/Baligh-1.7B-lora](https://huggingface.co/Kandil7/Baligh-1.7B-lora) · unsloth/Qwen3-1.7B-Base
-- [Karnsinh26/krishimitra-mr-qwen3.5-4b-lora](https://huggingface.co/Karnsinh26/krishimitra-mr-qwen3.5-4b-lora) · Qwen/Qwen3.5-4B
-- [kefallrain/moss-turbo-z3](https://huggingface.co/kefallrain/moss-turbo-z3)
-- [kentskooking/MiniMax-H3-AnimateDiff-V2-Source](https://huggingface.co/kentskooking/MiniMax-H3-AnimateDiff-V2-Source)
-- [kenzy89/talk-like-elon-lora](https://huggingface.co/kenzy89/talk-like-elon-lora) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
-- [KETI-NLP/qwen38-vision-captioner-lora](https://huggingface.co/KETI-NLP/qwen38-vision-captioner-lora) · Qwen/Qwen3.8-Flash-Next-FP8
-- [KhadijaMir/signal-over-noise-ultrabert](https://huggingface.co/KhadijaMir/signal-over-noise-ultrabert) · dmis-lab/UltraBERT-150M
-- [kien-droid/qwen35-2b-htkt-ocr-lora-v0](https://huggingface.co/kien-droid/qwen35-2b-htkt-ocr-lora-v0) · unsloth/Qwen3.5-2B
-- [kien-droid/qwen3vl-2b-htkt-ocr-lora-v0](https://huggingface.co/kien-droid/qwen3vl-2b-htkt-ocr-lora-v0)
-- [Kiriti-Ray/arrow-of-time-vlm](https://huggingface.co/Kiriti-Ray/arrow-of-time-vlm) · Qwen/Qwen2.5-VL-3B-Instruct · other
-- [Kiriti-Ray/arrow-of-time-vlm-track](https://huggingface.co/Kiriti-Ray/arrow-of-time-vlm-track) · Qwen/Qwen2.5-VL-3B-Instruct · other
-- [KreatixLabs/kilogram-text-qwen3.5-9b-halo](https://huggingface.co/KreatixLabs/kilogram-text-qwen3.5-9b-halo) · Qwen/Qwen3.5-9B · apache-2.0
-- [krishdev01/i-metanic-llm-gguf](https://huggingface.co/krishdev01/i-metanic-llm-gguf) · Qwen/Qwen3.5-2B · apache-2.0
-- [Krokodilpirat/humanorbit-lora](https://huggingface.co/Krokodilpirat/humanorbit-lora) · Wan-AI/Wan2.1-I2V-14B-480P · other
-- [Krushnal05/qwen2.5-text-to-sql-lora](https://huggingface.co/Krushnal05/qwen2.5-text-to-sql-lora)
-- [l3mon3/raumania-qwen2-vl-2b-ocr-lora](https://huggingface.co/l3mon3/raumania-qwen2-vl-2b-ocr-lora)
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_Test_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_Test_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_Test_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_Test_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_123](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_123) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_2024](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_2024) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_42](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_42) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_456](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_456) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_789](https://huggingface.co/LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_789) · CAMeL-Lab/bert-base-arabic-camelbert-mix
-- [Legacz/mamaylm-4b-ucu-math-pot-lora-v3](https://huggingface.co/Legacz/mamaylm-4b-ucu-math-pot-lora-v3) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [libliot/dsaa3051-a3-llama2-7b-backward](https://huggingface.co/libliot/dsaa3051-a3-llama2-7b-backward) · meta-llama/Llama-2-7b-chat-hf
-- [Lloydwqe23/gemma-3-4b-it-ukr-math-code-verified-lora](https://huggingface.co/Lloydwqe23/gemma-3-4b-it-ukr-math-code-verified-lora) · google/gemma-3-4b-it
-- [lollofam/Inkling-2-Mini-TTH-v1](https://huggingface.co/lollofam/Inkling-2-Mini-TTH-v1) · thinkingmachines/Inkling-2-Mini
-- [LYS2004/wku-chatbot-run08](https://huggingface.co/LYS2004/wku-chatbot-run08) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
-- [LzByte/cohere-transcribe-2.0-ca](https://huggingface.co/LzByte/cohere-transcribe-2.0-ca) · CohereLabs/cohere-transcribe-2.0
-- [lzsmgn/qwen35-08b-tools-lora](https://huggingface.co/lzsmgn/qwen35-08b-tools-lora) · Qwen/Qwen3.5-0.8B · apache-2.0
-- [m123yt/Attestor-6.4-sft-adapter](https://huggingface.co/m123yt/Attestor-6.4-sft-adapter) · m123yt/Attestor-6.3
-- [madar-dispatch/qwen2.5-0.5b-madar-lora](https://huggingface.co/madar-dispatch/qwen2.5-0.5b-madar-lora) · Qwen/Qwen2.5-0.5B-Instruct
-- [Maheswar01/patra-4b](https://huggingface.co/Maheswar01/patra-4b) · Qwen/Qwen3.5-4B
-- [mahiru0612/mini-ocr-qwen3vl-2b-v2-l4](https://huggingface.co/mahiru0612/mini-ocr-qwen3vl-2b-v2-l4) · Qwen/Qwen3-VL-2B-Instruct
-- [make-yourself-ai/nemotron-3-super-ops-lora](https://huggingface.co/make-yourself-ai/nemotron-3-super-ops-lora) · nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16
-- [Manhphat0708/qwen2-vl-2b-ocr-lora](https://huggingface.co/Manhphat0708/qwen2-vl-2b-ocr-lora)
-- [Mariia-Hamaniuk/mamay-pot2-lora](https://huggingface.co/Mariia-Hamaniuk/mamay-pot2-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [Matty777/qwen-image-edit-plus-nsfw-lora](https://huggingface.co/Matty777/qwen-image-edit-plus-nsfw-lora) · Qwen/Qwen-Image-Edit-2511
-- [maurovidal/llm-notears-qwen2.5-3b-v1](https://huggingface.co/maurovidal/llm-notears-qwen2.5-3b-v1) · Qwen/Qwen2.5-3B-Instruct
-- [mawbbot/mawbt-qwen05b-arc](https://huggingface.co/mawbbot/mawbt-qwen05b-arc) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-hate](https://huggingface.co/mawbbot/mawbt-qwen05b-hate)
-- [mawbbot/mawbt-qwen05b-hb](https://huggingface.co/mawbbot/mawbt-qwen05b-hb) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-sst2](https://huggingface.co/mawbbot/mawbt-qwen05b-sst2) · Qwen/Qwen2.5-0.5B
-- [mcccccccccccccccccccccc/pgi-334ef22e](https://huggingface.co/mcccccccccccccccccccccc/pgi-334ef22e) · stable-diffusion-v1-5/stable-diffusion-v1-5 · creativeml-openrail-m
-- [mcccccccccccccccccccccc/pgi-a29a52d4](https://huggingface.co/mcccccccccccccccccccccc/pgi-a29a52d4) · stable-diffusion-v1-5/stable-diffusion-v1-5 · creativeml-openrail-m
-- [mcccccccccccccccccccccc/pgi-bc2133bb](https://huggingface.co/mcccccccccccccccccccccc/pgi-bc2133bb) · stable-diffusion-v1-5/stable-diffusion-v1-5 · creativeml-openrail-m
-- [Meosama/qwen3-vl-2b-ocr-chungkhao-v3](https://huggingface.co/Meosama/qwen3-vl-2b-ocr-chungkhao-v3) · Qwen/Qwen3-VL-2B-Instruct
-- [MiaoWuMiaoWuy/stardew-wt-v3.1-lora](https://huggingface.co/MiaoWuMiaoWuy/stardew-wt-v3.1-lora) · Qwen/Qwen3-1.7B · apache-2.0
-- [MindB1ast/shinobu-anima-loras](https://huggingface.co/MindB1ast/shinobu-anima-loras) · circlestone-labs/Anima · other
-- [ming0531/ForceEdit-FLUX1-Kontext-dev](https://huggingface.co/ming0531/ForceEdit-FLUX1-Kontext-dev)
-- [ming0531/ForceEdit-FLUX2-klein-4B](https://huggingface.co/ming0531/ForceEdit-FLUX2-klein-4B) · black-forest-labs/FLUX.2-klein-4B
-- [ming0531/ForceEdit-FLUX2-klein-9B](https://huggingface.co/ming0531/ForceEdit-FLUX2-klein-9B)
-- [ming0531/ForceEdit-Qwen-Image-Edit-2511](https://huggingface.co/ming0531/ForceEdit-Qwen-Image-Edit-2511) · Qwen/Qwen-Image-Edit-2511
-- [ming0531/ForceEdit-SenseNova-U1.5-8B](https://huggingface.co/ming0531/ForceEdit-SenseNova-U1.5-8B) · sensenova/SenseNova-U1.5-8B-MoT
-- [minhphune/qwen3-vl-2b-ocr-v20-v4-3000](https://huggingface.co/minhphune/qwen3-vl-2b-ocr-v20-v4-3000)
-- [minhphune/qwen3-vl-2b-ocr-v30-v5ood6000-r32-2ep](https://huggingface.co/minhphune/qwen3-vl-2b-ocr-v30-v5ood6000-r32-2ep)
-- [MirageZENG/dsaa3051-llama2-backtranslation-backward](https://huggingface.co/MirageZENG/dsaa3051-llama2-backtranslation-backward) · meta-llama/Llama-2-7b-chat-hf · llama2
-- [MirageZENG/dsaa3051-llama2-kaggle-backward](https://huggingface.co/MirageZENG/dsaa3051-llama2-kaggle-backward) · meta-llama/Llama-2-7b-chat-hf · llama2
-- [MirageZENG/dsaa3051-llama2-kaggle-forward](https://huggingface.co/MirageZENG/dsaa3051-llama2-kaggle-forward) · meta-llama/Llama-2-7b-chat-hf · llama2
-- [MISLab-MiiSLab/pi05_grasp-fan_Le-011_15k_v1_Lora](https://huggingface.co/MISLab-MiiSLab/pi05_grasp-fan_Le-011_15k_v1_Lora)
-- [mlavatar/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/mlavatar/smollm2-finetuned-chat-instruct-lora-adapters)
-- [MOHDMUBASHIR/ULTRON-4B-Mina](https://huggingface.co/MOHDMUBASHIR/ULTRON-4B-Mina) · Qwen/Qwen3-4B-Thinking-2507 · other
-- [MoneyDuck/sleighreader-plus](https://huggingface.co/MoneyDuck/sleighreader-plus) · datalab-to/chandra-ocr-2 · openrail
-- [Moussa-Mohammed/qwen2.5-1.5b-customer-support-lora](https://huggingface.co/Moussa-Mohammed/qwen2.5-1.5b-customer-support-lora) · unsloth/Qwen2.5-1.5B-Instruct-unsloth-bnb-4bit
-- [Moussa-Mohammed/qwen2.5-1.5b-customer-support-lora-gguf](https://huggingface.co/Moussa-Mohammed/qwen2.5-1.5b-customer-support-lora-gguf)
-- [mradermacher/Attestor-6.3-GGUF](https://huggingface.co/mradermacher/Attestor-6.3-GGUF) · m123yt/Attestor-6.3
-- [mradermacher/CycberX_AI_2B-GGUF](https://huggingface.co/mradermacher/CycberX_AI_2B-GGUF) · cycberx/CycberX_AI_2B
-- [mradermacher/CycberX_AI_2B-i1-GGUF](https://huggingface.co/mradermacher/CycberX_AI_2B-i1-GGUF) · cycberx/CycberX_AI_2B
-- [mradermacher/IteraCoder-0.8B-Adaptive-GGUF](https://huggingface.co/mradermacher/IteraCoder-0.8B-Adaptive-GGUF)
-- [mradermacher/IteraCoder-0.8B-Adaptive-i1-GGUF](https://huggingface.co/mradermacher/IteraCoder-0.8B-Adaptive-i1-GGUF)
-- [mradermacher/IteraCoder-2B-Adaptive-GGUF](https://huggingface.co/mradermacher/IteraCoder-2B-Adaptive-GGUF)
-- [mradermacher/IteraCoder-2B-Adaptive-i1-GGUF](https://huggingface.co/mradermacher/IteraCoder-2B-Adaptive-i1-GGUF)
-- [mradermacher/IteraCoder-4B-Adaptive-i1-GGUF](https://huggingface.co/mradermacher/IteraCoder-4B-Adaptive-i1-GGUF)
-- [mradermacher/LFM3-1.7B-RP-GGUF](https://huggingface.co/mradermacher/LFM3-1.7B-RP-GGUF) · Anon170/LFM3-1.7B-RP · other
-- [mradermacher/Ministral-3-8B-Glimmer-CI-GGUF](https://huggingface.co/mradermacher/Ministral-3-8B-Glimmer-CI-GGUF) · shiran-yu/Ministral-3-8B-Glimmer-CI
-- [mradermacher/NLE-1.0-GGUF](https://huggingface.co/mradermacher/NLE-1.0-GGUF) · a290/NLE-1.0 · apache-2.0
-- [mradermacher/NLE-1.0-i1-GGUF](https://huggingface.co/mradermacher/NLE-1.0-i1-GGUF) · a290/NLE-1.0 · apache-2.0
-- [mradermacher/Polite-GGUF](https://huggingface.co/mradermacher/Polite-GGUF) · sidian-Labs/Polite · apache-2.0
-- [nagatoquin/femme-soeur-anima-base-v1](https://huggingface.co/nagatoquin/femme-soeur-anima-base-v1) · circlestone-labs/Anima · cc-by-nc-4.0
-- [neg137/Qwen3-14B-sk-it-GGUF](https://huggingface.co/neg137/Qwen3-14B-sk-it-GGUF) · slovak-nlp/Qwen3-14B-sk
-- [Nekodeus/neko-hindi8-sdxl-v1](https://huggingface.co/Nekodeus/neko-hindi8-sdxl-v1) · stabilityai/stable-diffusion-xl-base-1.0 · apache-2.0
-- [Nekodeus/neko-korean1-flux2-4b-v1](https://huggingface.co/Nekodeus/neko-korean1-flux2-4b-v1) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
-- [Nekodeus/neko-korean1-zimage-turbo-v1](https://huggingface.co/Nekodeus/neko-korean1-zimage-turbo-v1) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
-- [Nekodeus/neko-korean2-zimage-turbo-v1](https://huggingface.co/Nekodeus/neko-korean2-zimage-turbo-v1) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
-- [nhkt-vila2b/nhkt-qwen3vl2b-lora-v2](https://huggingface.co/nhkt-vila2b/nhkt-qwen3vl2b-lora-v2)
-- [nhkt-vila2b/nhkt-qwen3vl2b-lora-v2-full](https://huggingface.co/nhkt-vila2b/nhkt-qwen3vl2b-lora-v2-full)
-- [nicolauduran45/affilgood-ror-gte-lora](https://huggingface.co/nicolauduran45/affilgood-ror-gte-lora)
-- [nicolauduran45/affilgood-ror-jina-lora](https://huggingface.co/nicolauduran45/affilgood-ror-jina-lora)
-- [nicolauduran45/affilgood-ror-qwen-lora](https://huggingface.co/nicolauduran45/affilgood-ror-qwen-lora) · Qwen/Qwen3-Reranker-0.6B
-- [ninachaubal/mvm-theta3b-v0.3](https://huggingface.co/ninachaubal/mvm-theta3b-v0.3) · weightspacelabs/theta-3B
-- [Nithin9585/BhashaPlug-4B](https://huggingface.co/Nithin9585/BhashaPlug-4B) · Qwen/Qwen3.5-4B
-- [nkntty/meddroid-v9-json-reason-lora](https://huggingface.co/nkntty/meddroid-v9-json-reason-lora)
-- [nkpz/Qwen4-35B-A3B-StubsFrickinToe-LoRA-GGUF](https://huggingface.co/nkpz/Qwen4-35B-A3B-StubsFrickinToe-LoRA-GGUF) · Qwen/Qwen4-35B-A3B
-- [NLPDutchCryptograms/qwen2.5-1.5b-cryptograms-answer-lora](https://huggingface.co/NLPDutchCryptograms/qwen2.5-1.5b-cryptograms-answer-lora) · Qwen/Qwen2.5-1.5B-Instruct
-- [nnndite/minimaxdanren](https://huggingface.co/nnndite/minimaxdanren) · apache-2.0
-- [oaoj123/serena-mistral-7b-lora-v3](https://huggingface.co/oaoj123/serena-mistral-7b-lora-v3)
-- [ohb0125/wku-chatbot-run06](https://huggingface.co/ohb0125/wku-chatbot-run06) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
-- [orqan137/Kanana-Korean-AgentGuard-3B](https://huggingface.co/orqan137/Kanana-Korean-AgentGuard-3B)
-- [paralaif/moss-extracted-loras](https://huggingface.co/paralaif/moss-extracted-loras) · OpenMOSS-Team/MOSS-Image-Base · apache-2.0
-- [PerryKhaled/qwen2.5-0.5b-madar-dispatch-lora](https://huggingface.co/PerryKhaled/qwen2.5-0.5b-madar-dispatch-lora) · unsloth/Qwen2.5-0.5B-Instruct · apache-2.0
-- [PerryKhaled/qwen2.5-0.5b-madar-lora](https://huggingface.co/PerryKhaled/qwen2.5-0.5b-madar-lora)
-- [phongka79d/jeveration-vi-restore-lora](https://huggingface.co/phongka79d/jeveration-vi-restore-lora)
-- [phongka79d/jeveration-vi-translate-lora](https://huggingface.co/phongka79d/jeveration-vi-translate-lora)
-- [phongka79d/klein-vi-lora](https://huggingface.co/phongka79d/klein-vi-lora)
-- [plasmallan/qwen3-0.6b-corrosion-extractor-lora](https://huggingface.co/plasmallan/qwen3-0.6b-corrosion-extractor-lora) · Qwen/Qwen3-0.6B · apache-2.0
-- [Prismner/RayerCrafter-9B](https://huggingface.co/Prismner/RayerCrafter-9B) · ornith-ai/Ornith-1.5-9B
-- [ptvnck/qwen2.5-3b-agentic-grpo-lora](https://huggingface.co/ptvnck/qwen2.5-3b-agentic-grpo-lora)
-- [ptvnck/qwen2.5-3b-agentic-prm-lora](https://huggingface.co/ptvnck/qwen2.5-3b-agentic-prm-lora)
-- [qbisme/nhkt-qwen2vl-2b-lora-v3](https://huggingface.co/qbisme/nhkt-qwen2vl-2b-lora-v3) · Qwen/Qwen2-VL-2B-Instruct
-- [quachtohai/smollm2-1.7b-django-curated-polish-lora](https://huggingface.co/quachtohai/smollm2-1.7b-django-curated-polish-lora)
-- [quachtohai/smollm2-1.7b-django-direct20k-lora](https://huggingface.co/quachtohai/smollm2-1.7b-django-direct20k-lora)
-- [quachtohai/smollm2-1.7b-django-stage4-lora](https://huggingface.co/quachtohai/smollm2-1.7b-django-stage4-lora)
-- [quanghs1020/qwen2.5-7b-vietnam-legal-raft-lora](https://huggingface.co/quanghs1020/qwen2.5-7b-vietnam-legal-raft-lora) · unsloth/Qwen2.5-7B-Instruct-bnb-4bit
-- [quantum-suite/Krea-2-LoRA-Styles-Quantum-MLX](https://huggingface.co/quantum-suite/Krea-2-LoRA-Styles-Quantum-MLX) · krea/Krea-2-Turbo · other
-- [queModels/whale-llm-simple](https://huggingface.co/queModels/whale-llm-simple) · cc-by-nc-sa-4.0
-- [qxbao/babayaga-vi-noisy](https://huggingface.co/qxbao/babayaga-vi-noisy)
-- [R0W8L/ministral3-8b-bountyforge-triage-lora](https://huggingface.co/R0W8L/ministral3-8b-bountyforge-triage-lora)
-- [Rand000mGuy/milfshape](https://huggingface.co/Rand000mGuy/milfshape) · krea/Krea-2-Raw
-- [real0xSI/gemma-4-26b-code-sft](https://huggingface.co/real0xSI/gemma-4-26b-code-sft) · google/gemma-4-26B-A4B-it · apache-2.0
-- [real0xSI/inkling-2-mini-code-sft](https://huggingface.co/real0xSI/inkling-2-mini-code-sft) · thinkingmachines/Inkling-2-Mini
-- [real0xSI/muse-glimmer-30b-code-sft](https://huggingface.co/real0xSI/muse-glimmer-30b-code-sft) · meta-models/Muse-Glimmer-30B
-- [real0xSI/qwen3-4b-code-sft](https://huggingface.co/real0xSI/qwen3-4b-code-sft) · Qwen/Qwen3-4B-Instruct-2507
-- [Ripefog/qwen4-35b-a3b-vi-rewrite-lora](https://huggingface.co/Ripefog/qwen4-35b-a3b-vi-rewrite-lora) · Qwen/Qwen4-35B-A3B-FP8 · apache-2.0
-- [rodders81/bellap](https://huggingface.co/rodders81/bellap) · krea/Krea-2-Raw · apache-2.0
-- [rodders81/brittneyrae](https://huggingface.co/rodders81/brittneyrae) · krea/Krea-2-Raw · apache-2.0
-- [rodders81/le-hw](https://huggingface.co/rodders81/le-hw) · krea/Krea-2-Raw · apache-2.0
-- [rodders81/lexwipp](https://huggingface.co/rodders81/lexwipp) · krea/Krea-2-Raw · apache-2.0
-- [rodders81/m-riea](https://huggingface.co/rodders81/m-riea) · krea/Krea-2-Raw · apache-2.0
-- [RuminansiArt/MinimaxH3Lora](https://huggingface.co/RuminansiArt/MinimaxH3Lora) · MiniMaxAI/MiniMax-H3-Image
-- [RunningHubAI/rh-hazy-and-beautiful-lora](https://huggingface.co/RunningHubAI/rh-hazy-and-beautiful-lora)
-- [RunningHubAI/rh-krea2-023-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-023-2500-lora)
-- [RunningHubAI/rh-krea2-025-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-025-2500-lora)
-- [RunningHubAI/rh-krea2-026-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-026-2500-lora)
-- [RunningHubAI/rh-krea2-028-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-028-2500-lora)
-- [RunningHubAI/rh-krea2-038-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-038-2500-lora)
-- [RunningHubAI/rh-krea2-057-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-057-2500-lora)
-- [RunningHubAI/rh-krea2-083-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-083-2500-lora)
-- [RunningHubAI/rh-kylied-lora](https://huggingface.co/RunningHubAI/rh-kylied-lora)
-- [RunningHubAI/rh-removeanythingint4-v1-lora](https://huggingface.co/RunningHubAI/rh-removeanythingint4-v1-lora)
-- [RunningHubAI/rh-the-butt-plug-flux-klein-lora](https://huggingface.co/RunningHubAI/rh-the-butt-plug-flux-klein-lora)
-- [RuSs0913/yui-kon-lora](https://huggingface.co/RuSs0913/yui-kon-lora) · OnomaAIResearch/Illustrious-xl-early-release-v0
-- [Ryson-L/a3-backward-lora](https://huggingface.co/Ryson-L/a3-backward-lora) · llama2
-- [Ryson-L/a3-instruction-lora](https://huggingface.co/Ryson-L/a3-instruction-lora) · llama2
-- [Salma-O1/madar-qwen2.5-0.5b-lora](https://huggingface.co/Salma-O1/madar-qwen2.5-0.5b-lora)
-- [sanganaka/gemma-3-12b-it-padamitra-lora-best-1b](https://huggingface.co/sanganaka/gemma-3-12b-it-padamitra-lora-best-1b) · google/gemma-3-12b-it
-- [sanganaka/unsloth-gemma3ne4b-it-padamitra-lora-1b](https://huggingface.co/sanganaka/unsloth-gemma3ne4b-it-padamitra-lora-1b) · unsloth/gemma-3n-E4B-it
-- [sanganaka/unsloth-phi4-padamitra-lora-1b](https://huggingface.co/sanganaka/unsloth-phi4-padamitra-lora-1b) · unsloth/phi-4
-- [SanityForFree/exit-advisor-qwen2.5-0.5b-lora](https://huggingface.co/SanityForFree/exit-advisor-qwen2.5-0.5b-lora) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
-- [sauceyy909/Scout-Cyan](https://huggingface.co/sauceyy909/Scout-Cyan)
-- [saudeawd/gemma-3-4b-it-ukr-school-math-pot-lora](https://huggingface.co/saudeawd/gemma-3-4b-it-ukr-school-math-pot-lora) · google/gemma-3-4b-it · gemma
-- [sazid63/gemma-4-e4b-github-voice-lora](https://huggingface.co/sazid63/gemma-4-e4b-github-voice-lora)
-- [sbdn1234/Qwen4-35B-A3B-JA-Saba-Adapter](https://huggingface.co/sbdn1234/Qwen4-35B-A3B-JA-Saba-Adapter) · OpenUncensored/Qwen4-35B-A3B-Uncensored · apache-2.0
-- [sbdn1234/Qwen4-35B-A3B-JA-Saba-GGUF](https://huggingface.co/sbdn1234/Qwen4-35B-A3B-JA-Saba-GGUF) · OpenUncensored/Qwen4-35B-A3B-Uncensored · apache-2.0
-- [ScAGI/falcon3-mamba-7b-lora-pilot-20261210-public](https://huggingface.co/ScAGI/falcon3-mamba-7b-lora-pilot-20261210-public) · tiiuae/Falcon3-Mamba-7B-Instruct · other
-- [ScAGI/halo-gemma4-12b-maths-lora-v2](https://huggingface.co/ScAGI/halo-gemma4-12b-maths-lora-v2) · google/gemma-4-12B-it
-- [SGIHACK/LeyDiag-BS6](https://huggingface.co/SGIHACK/LeyDiag-BS6) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
-- [shaoon/V5_update_BenSub_Qwen3_5-1B_W10_LoRA_part_5](https://huggingface.co/shaoon/V5_update_BenSub_Qwen3_5-1B_W10_LoRA_part_5) · apache-2.0
-- [ShivamKumar8298/healthcare-qwen25-3b](https://huggingface.co/ShivamKumar8298/healthcare-qwen25-3b) · Qwen/Qwen2.5-3B-Instruct
-- [siraxe/FUSION_ideogram_4.6](https://huggingface.co/siraxe/FUSION_ideogram_4.6) · ideogram-ai/Ideogram-4.6-dev-Comfy
-- [SJCaldwell/inkling-prime-v1](https://huggingface.co/SJCaldwell/inkling-prime-v1) · thinkingmachines/Inkling-2-Mini
-- [skywithanothery/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/skywithanothery/smollm2-finetuned-chat-instruct-lora-adapters)
-- [Snjy1728/pipelinedoctor-qwen2.5-1.5b-lora](https://huggingface.co/Snjy1728/pipelinedoctor-qwen2.5-1.5b-lora)
-- [sominseo06/wku-chatbot-run07](https://huggingface.co/sominseo06/wku-chatbot-run07) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
-- [sovythoslab/SYTHS-1.0](https://huggingface.co/sovythoslab/SYTHS-1.0) · Qwen/Qwen3.5-2B
-- [srikanth235/centraid-assist-weights](https://huggingface.co/srikanth235/centraid-assist-weights) · Qwen/Qwen3.5-0.8B · apache-2.0
-- [srini-t11/handwritten-math-latex-models](https://huggingface.co/srini-t11/handwritten-math-latex-models) · other
-- [SungJoo/cradle-care-qwen4-dpo-lenctrl](https://huggingface.co/SungJoo/cradle-care-qwen4-dpo-lenctrl) · Qwen/Qwen4-35B-A3B
-- [SungJoo/cradle-care-qwen4-ft-dpo-lenctrl](https://huggingface.co/SungJoo/cradle-care-qwen4-ft-dpo-lenctrl) · SungJoo/cradle-dialogue-qwen4-35b-a3b
-- [SunnySo246/wan2-violinist-lora-1](https://huggingface.co/SunnySo246/wan2-violinist-lora-1)
-- [swiftbotlabs/done-check-qwen3.5-2b-lora](https://huggingface.co/swiftbotlabs/done-check-qwen3.5-2b-lora) · Qwen/Qwen3.5-2B
-- [syth1230/wku-chatbot](https://huggingface.co/syth1230/wku-chatbot) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
-- [tagboada/InfraFloodVQA](https://huggingface.co/tagboada/InfraFloodVQA)
-- [TearCake/quasar-2b](https://huggingface.co/TearCake/quasar-2b) · Qwen/Qwen3.5-2B
-- [terracottahaniwa/anima-dpo-liquidai_d1-2b-lora](https://huggingface.co/terracottahaniwa/anima-dpo-liquidai_d1-2b-lora) · circlestone-labs/Anima
-- [ThalisAI/solstice-portrait-lora](https://huggingface.co/ThalisAI/solstice-portrait-lora) · ThalisAI/solstice-80m-pixel-art
-- [ThalisAI/solstice-tileset-lora](https://huggingface.co/ThalisAI/solstice-tileset-lora) · ThalisAI/solstice-80m-pixel-art · apache-2.0
-- [thanhadc1/vlm-ocr-q35-mix-e1-lora](https://huggingface.co/thanhadc1/vlm-ocr-q35-mix-e1-lora) · unsloth/Qwen3.5-2B
-- [thanhadc1/vlm-ocr-q35-v16-e1-lora](https://huggingface.co/thanhadc1/vlm-ocr-q35-v16-e1-lora) · unsloth/Qwen3.5-2B
-- [ThutXiDauOngBeLac/r-6d318d10](https://huggingface.co/ThutXiDauOngBeLac/r-6d318d10) · Qwen/Qwen3-VL-2B-Instruct
-- [ThutXiDauOngBeLac/r-e68b2a89](https://huggingface.co/ThutXiDauOngBeLac/r-e68b2a89) · Qwen/Qwen3-VL-2B-Instruct
-- [tigermkiii/qwen21-extract-v9](https://huggingface.co/tigermkiii/qwen21-extract-v9) · Qwen/Qwen-Image-2.1-Turbo · other
-- [tigermkiii/qwen21-remove](https://huggingface.co/tigermkiii/qwen21-remove) · Qwen/Qwen-Image-2.1-Turbo · other
-- [timothyngtinhang/qwen2.5-7b-birdsql-lora-full-lora](https://huggingface.co/timothyngtinhang/qwen2.5-7b-birdsql-lora-full-lora)
-- [tleo/picochat_lora](https://huggingface.co/tleo/picochat_lora) · apache-2.0
-- [toba123/instrumentals-lora](https://huggingface.co/toba123/instrumentals-lora)
-- [TokenDanceLab/Qwen4-HyperAlignment](https://huggingface.co/TokenDanceLab/Qwen4-HyperAlignment) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [tranminhkhoi8407/qwen3-vl-2b-ocr-lora-v7-1-grpo](https://huggingface.co/tranminhkhoi8407/qwen3-vl-2b-ocr-lora-v7-1-grpo)
-- [truongdogki/qwen2-vl-2b-ocr-lora](https://huggingface.co/truongdogki/qwen2-vl-2b-ocr-lora) · unsloth/Qwen2-VL-2B-Instruct-unsloth-bnb-4bit
-- [twilios12/adaption_scamsuchaka_india_fraud_data](https://huggingface.co/twilios12/adaption_scamsuchaka_india_fraud_data) · Qwen/Qwen3.5-4B · other
-- [ubushaevv/llm-course-hw3-tinyllama-qlora](https://huggingface.co/ubushaevv/llm-course-hw3-tinyllama-qlora)
-- [ursuswh/psmith-qwen2.5-coder-7b-autoraft-v3](https://huggingface.co/ursuswh/psmith-qwen2.5-coder-7b-autoraft-v3)
-- [Usmonbek0001/gemma-3-1b-uzbek-colab](https://huggingface.co/Usmonbek0001/gemma-3-1b-uzbek-colab) · unsloth/gemma-3-1b-it-bnb-4bit
-- [vaquero-labs/quant-mini](https://huggingface.co/vaquero-labs/quant-mini)
-- [vedantswamy2004/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/vedantswamy2004/smollm2-finetuned-chat-instruct-lora-adapters)
-- [venusleeyous/xielinyue-moss-lora](https://huggingface.co/venusleeyous/xielinyue-moss-lora)
-- [vitamin-browser/futamura-26b](https://huggingface.co/vitamin-browser/futamura-26b)
-- [vitamin-browser/smeagol-594b](https://huggingface.co/vitamin-browser/smeagol-594b)
-- [vsvasconcelos/model_llama_tunado_lora_reclamacoes_uma_epoca](https://huggingface.co/vsvasconcelos/model_llama_tunado_lora_reclamacoes_uma_epoca) · unsloth/Llama-3.1-8B-bnb-4bit · apache-2.0
-- [w0ne23/kanana-2-3b-alkong-yakkong-lora-r32](https://huggingface.co/w0ne23/kanana-2-3b-alkong-yakkong-lora-r32) · kakaocorp/kanana-2-3b-instruct
-- [wa3dbk/tune-mt-alexandria-gemma4-26b-a4b](https://huggingface.co/wa3dbk/tune-mt-alexandria-gemma4-26b-a4b)
-- [wa3dbk/tune-mt-alexandria-gemma4-31b](https://huggingface.co/wa3dbk/tune-mt-alexandria-gemma4-31b)
-- [Wareeday/fin-sentiment-slm-lora](https://huggingface.co/Wareeday/fin-sentiment-slm-lora) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
-- [WellDunDun/wakesym-4b-v1](https://huggingface.co/WellDunDun/wakesym-4b-v1) · Qwen/Qwen3.5-4B · apache-2.0
-- [white111122223333/3051-assignment3-backward-20261211](https://huggingface.co/white111122223333/3051-assignment3-backward-20261211) · meta-llama/Llama-2-7b-chat-hf
-- [willalexm/laya-vision](https://huggingface.co/willalexm/laya-vision) · ModernVBERT/modernvbert
-- [Wingery/qwen3-vl-2b-ocr-v12-synthv4](https://huggingface.co/Wingery/qwen3-vl-2b-ocr-v12-synthv4)
-- [Wingery/qwen3-vl-2b-ocr-v13a-v3patched](https://huggingface.co/Wingery/qwen3-vl-2b-ocr-v13a-v3patched)
-- [Wingery/qwen3-vl-2b-ocr-v13b-v4patched](https://huggingface.co/Wingery/qwen3-vl-2b-ocr-v13b-v4patched)
-- [Wingery/qwen3-vl-2b-ocr-v15-v3clean](https://huggingface.co/Wingery/qwen3-vl-2b-ocr-v15-v3clean)
-- [Wingery/qwen3-vl-2b-ocr-v16-v3cleannew](https://huggingface.co/Wingery/qwen3-vl-2b-ocr-v16-v3cleannew)
-- [Wingery/qwen3-vl-2b-ocr-v17-v3mix2000](https://huggingface.co/Wingery/qwen3-vl-2b-ocr-v17-v3mix2000)
-- [Wingery/qwen3-vl-2b-ocr-v19-v3css2800](https://huggingface.co/Wingery/qwen3-vl-2b-ocr-v19-v3css2800)
-- [wolframko/Strelka-S1-30M](https://huggingface.co/wolframko/Strelka-S1-30M)
-- [xeditai/xeditai-ctx](https://huggingface.co/xeditai/xeditai-ctx)
-- [xeditai/xeditai-ctx-GGUF](https://huggingface.co/xeditai/xeditai-ctx-GGUF) · xeditai/xeditai-ctx · apache-2.0
-- [yavin/lux-lens-4b-manufacturing-aware-v3.1](https://huggingface.co/yavin/lux-lens-4b-manufacturing-aware-v3.1) · Qwen/Qwen3.5-4B · mit
-- [yavin/lux-lens-4b-nominal-only-v3.1](https://huggingface.co/yavin/lux-lens-4b-nominal-only-v3.1) · Qwen/Qwen3.5-4B · mit
-- [YCH0924/llama2-7b-chat-humpback-lima](https://huggingface.co/YCH0924/llama2-7b-chat-humpback-lima) · meta-llama/Llama-2-7b-chat-hf · llama2
-- [yojun313/korean-name-pattern-classification](https://huggingface.co/yojun313/korean-name-pattern-classification) · Qwen/Qwen3-0.6B-Base
-- [zzongyoo/baekbanjang-qwen3.5-2b-lora](https://huggingface.co/zzongyoo/baekbanjang-qwen3.5-2b-lora) · Qwen/Qwen3.5-2B
+- [0dina/repoStrategy-Interview-Qwen3-0.6B-beta](../../_llms/hf/2026-12-10/61/0dina--repostrategy-interview-qwen3-0.6b-beta/index.md) · Qwen/Qwen3-0.6B
+- [0xlean/chronos-2-spy-1h-lora](../../_llms/hf/2026-12-10/69/0xlean--chronos-2-spy-1h-lora/index.md) · amazon/chronos-2
+- [1bluffer1/qwen2.5-3b-pubmed-summarization-lora](../../_llms/hf/2026-12-10/70/1bluffer1--qwen2.5-3b-pubmed-summarization-lora/index.md)
+- [abhing/qwen-extract-lora](../../_llms/hf/2026-12-10/d7/abhing--qwen-extract-lora/index.md)
+- [Abhiram14/qwen2.5-3b-kerala-disaster-parser-lora-v2](../../_llms/hf/2026-12-10/cc/abhiram14--qwen2.5-3b-kerala-disaster-parser-lora-v2/index.md)
+- [AbhishekLang/LoRA-the-Explorer](../../_llms/hf/2026-12-10/3a/abhisheklang--lora-the-explorer/index.md) · Qwen/Qwen2.5-1.5B-Instruct · mit
+- [abuzardawar/Qwen3-4B-TeleTables-v2-4bit](../../_llms/hf/2026-12-10/01/abuzardawar--qwen3-4b-teletables-v2-4bit/index.md) · mlx-community/Qwen3-4B-Instruct-2507-4bit · apache-2.0
+- [achu-mohith/inkling-mini-sob-checkpoint-74](../../_llms/hf/2026-12-10/c6/achu-mohith--inkling-mini-sob-checkpoint-74/index.md) · thinkingmachines/Inkling-2-Mini
+- [addidas9876/gemma-4-e4b-shakespeare-lora](../../_llms/hf/2026-12-10/c5/addidas9876--gemma-4-e4b-shakespeare-lora/index.md)
+- [ADITYAKNVS/qwen2.5-3b-text2sql-qlora](../../_llms/hf/2026-12-10/a0/adityaknvs--qwen2.5-3b-text2sql-qlora/index.md) · Qwen/Qwen2.5-3B-Instruct
+- [AF552/Krea_test](../../_llms/hf/2026-12-10/b3/af552--krea_test/index.md) · krea/Krea-2-Turbo · apache-2.0
+- [agam1092005/adaption_sionna_phy_tutorials_docs](../../_llms/hf/2026-12-10/98/agam1092005--adaption_sionna_phy_tutorials_docs/index.md) · Qwen/Qwen3.5-4B · other
+- [AiMamis/Cinna](../../_llms/hf/2026-12-10/6a/aimamis--cinna/index.md) · krea/Krea-2-Turbo · openrail++
+- [AiMamis/Dixie_Damelio](../../_llms/hf/2026-12-10/21/aimamis--dixie_damelio/index.md) · krea/Krea-2-Turbo · openrail++
+- [AiMamis/Jenny_Popach](../../_llms/hf/2026-12-10/b4/aimamis--jenny_popach/index.md) · krea/Krea-2-Turbo · openrail++
+- [AiMamis/LilTay](../../_llms/hf/2026-12-10/e7/aimamis--liltay/index.md) · krea/Krea-2-Turbo · openrail++
+- [AiMamis/Mikayla_Campinos](../../_llms/hf/2026-12-10/97/aimamis--mikayla_campinos/index.md) · krea/Krea-2-Turbo · openrail++
+- [AiMamis/Sabrina_Carpenter](../../_llms/hf/2026-12-10/cf/aimamis--sabrina_carpenter/index.md) · krea/Krea-2-Turbo · openrail++
+- [albralemam/akkah-bonsai-4b](../../_llms/hf/2026-12-10/43/albralemam--akkah-bonsai-4b/index.md) · prism-ml/Ternary-Bonsai-2-4B-gguf · apache-2.0
+- [AlephFunk/inkling-2-mini-capspike01-lora](../../_llms/hf/2026-12-10/4b/alephfunk--inkling-2-mini-capspike01-lora/index.md) · thinkingmachines/Inkling-2-Mini
+- [AlihanCelik/arac-ustasi-ai-lora](../../_llms/hf/2026-12-10/63/alihancelik--arac-ustasi-ai-lora/index.md) · unsloth/Qwen2.5-3B-Instruct-bnb-4bit
+- [Alornishan014/kora-stack-web-fullstack-gguf](../../_llms/hf/2026-12-10/e0/alornishan014--kora-stack-web-fullstack-gguf/index.md) · unsloth/Qwen2.5-Coder-3B-Instruct-bnb-4bit
+- [AmeliaF1/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-10/63/ameliaf1--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [amitdinkar/adaption_mp_hindi_crop_advisory](../../_llms/hf/2026-12-10/5d/amitdinkar--adaption_mp_hindi_crop_advisory/index.md) · google/gemma-3-4b-pt
+- [anantk/llada_countdown_adapter_capr](../../_llms/hf/2026-12-10/f7/anantk--llada_countdown_adapter_capr/index.md) · GSAI-ML/LLaDA-8B-Instruct · mit
+- [anantk/llada_gsm8k_adapter_capr](../../_llms/hf/2026-12-10/7d/anantk--llada_gsm8k_adapter_capr/index.md) · GSAI-ML/LLaDA-8B-Instruct · mit
+- [anantk/llada_math_adapter_capr](../../_llms/hf/2026-12-10/64/anantk--llada_math_adapter_capr/index.md) · GSAI-ML/LLaDA-8B-Instruct · mit
+- [anantk/llada_moe_countdown_adapter_capr](../../_llms/hf/2026-12-10/73/anantk--llada_moe_countdown_adapter_capr/index.md) · inclusionAI/LLaDA-MoE-7B-A1B-Instruct · mit
+- [anantk/llada_moe_gsm8k_adapter_capr](../../_llms/hf/2026-12-10/b4/anantk--llada_moe_gsm8k_adapter_capr/index.md) · inclusionAI/LLaDA-MoE-7B-A1B-Instruct · mit
+- [anantk/llada_moe_math_adapter_capr](../../_llms/hf/2026-12-10/40/anantk--llada_moe_math_adapter_capr/index.md) · inclusionAI/LLaDA-MoE-7B-A1B-Instruct · mit
+- [anantk/llada_moe_sudoku_adapter_capr](../../_llms/hf/2026-12-10/9c/anantk--llada_moe_sudoku_adapter_capr/index.md) · inclusionAI/LLaDA-MoE-7B-A1B-Instruct · mit
+- [Anhabc123/qwen2-vl-2b-ocr-lora-v1](../../_llms/hf/2026-12-10/96/anhabc123--qwen2-vl-2b-ocr-lora-v1/index.md)
+- [Anhabc123/qwen2-vl-2b-ocr-lora-v2](../../_llms/hf/2026-12-10/b3/anhabc123--qwen2-vl-2b-ocr-lora-v2/index.md)
+- [AnhNormal/vlm-ocr-lora-v2](../../_llms/hf/2026-12-10/3d/anhnormal--vlm-ocr-lora-v2/index.md)
+- [Antontrs/deai-science-v4-qwen3-14b-lora](../../_llms/hf/2026-12-10/26/antontrs--deai-science-v4-qwen3-14b-lora/index.md) · Qwen/Qwen3-14B-Base
+- [antony-pk/Llama-3.2-1B-Instruct-erpnext-sql-v1](../../_llms/hf/2026-12-10/68/antony-pk--llama-3.2-1b-instruct-erpnext-sql-v1/index.md) · meta-llama/Llama-3.2-1B-Instruct
+- [AqeelShah/schema-native-qwen2.5-1.5b-lora](../../_llms/hf/2026-12-10/5a/aqeelshah--schema-native-qwen2.5-1.5b-lora/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [AqeelShah/schema-native-smollm2-1.7b-lora](../../_llms/hf/2026-12-10/b2/aqeelshah--schema-native-smollm2-1.7b-lora/index.md) · HuggingFaceTB/SmolLM2-1.7B-Instruct
+- [aramiskessler/meddroid-v9-v8-bayesian-lora](../../_llms/hf/2026-12-10/4a/aramiskessler--meddroid-v9-v8-bayesian-lora/index.md)
+- [aramiskessler/meddroid-v9-v8-sft-lora](../../_llms/hf/2026-12-10/80/aramiskessler--meddroid-v9-v8-sft-lora/index.md)
+- [aramiskessler/meddroid-v9-v9-sft-lora](../../_llms/hf/2026-12-10/f9/aramiskessler--meddroid-v9-v9-sft-lora/index.md)
+- [aramiskessler/meddroid-v9-v9-surgical-lora](../../_llms/hf/2026-12-10/47/aramiskessler--meddroid-v9-v9-surgical-lora/index.md)
+- [arcane-impact/Qwen4-35B-A3B-GSQ-RCO-abliteration-LoRA-GGUF](../../_llms/hf/2026-12-10/ab/arcane-impact--qwen4-35b-a3b-gsq-rco-abliteration-lora-gguf/index.md) · ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+- [ArtyomSubDiv/ZbouzComics_LoRA](../../_llms/hf/2026-12-10/4f/artyomsubdiv--zbouzcomics_lora/index.md) · AuroraAI-Research/AuroraIMG2-100M
+- [aryatyara/aryai-cyber-flux-10b-lora](../../_llms/hf/2026-12-10/16/aryatyara--aryai-cyber-flux-10b-lora/index.md)
+- [AshCaiCor/idio-ultrabert](../../_llms/hf/2026-12-10/46/ashcaicor--idio-ultrabert/index.md)
+- [ashfinashfi/adaption_gsm8k_bharat](../../_llms/hf/2026-12-10/8f/ashfinashfi--adaption_gsm8k_bharat/index.md) · Qwen/Qwen3.5-4B · other
+- [azlannaeem/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-10/55/azlannaeem--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [bharath17an-creator/adaption_edgeguard_threat_analysis](../../_llms/hf/2026-12-10/cf/bharath17an-creator--adaption_edgeguard_threat_analysis/index.md) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
+- [billyenrizky/gptoss-20b-secret-minimal-2400](../../_llms/hf/2026-12-10/e7/billyenrizky--gptoss-20b-secret-minimal-2400/index.md) · unsloth/gpt-oss-20b-BF16
+- [bipul22/NeuroSym-system2](../../_llms/hf/2026-12-10/bd/bipul22--neurosym-system2/index.md)
+- [BohdanZasymovych/MamayLM-4B-uk-math-lora](../../_llms/hf/2026-12-10/ea/bohdanzasymovych--mamaylm-4b-uk-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0 · gemma
+- [Brian-kr/Kanana-2-1.3B-KO-Lab-Error-Helper-LoRA](../../_llms/hf/2026-12-10/11/brian-kr--kanana-2-1.3b-ko-lab-error-helper-lora/index.md) · kakaocorp/kanana-2-1.3b-instruct · other
+- [bytebanyan/anamika-0.6b](../../_llms/hf/2026-12-10/23/bytebanyan--anamika-0.6b/index.md) · Qwen/Qwen3-0.6B
+- [Coldstack/bug-hunter-diff-v1-9b](../../_llms/hf/2026-12-10/47/coldstack--bug-hunter-diff-v1-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Coldstack/json-repair-v1-9b](../../_llms/hf/2026-12-10/95/coldstack--json-repair-v1-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Coldstack/sql-query-v1-9b](../../_llms/hf/2026-12-10/73/coldstack--sql-query-v1-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [DangDanDan/qwen3vl-2b-htkt-ocr-lora-sp1](../../_llms/hf/2026-12-10/a5/dangdandan--qwen3vl-2b-htkt-ocr-lora-sp1/index.md)
+- [DangDanDan/qwen3vl-2b-htkt-ocr-lora-sp1c](../../_llms/hf/2026-12-10/db/dangdandan--qwen3vl-2b-htkt-ocr-lora-sp1c/index.md)
+- [Danishali273/qwen3.5-9b-finetome-lora](../../_llms/hf/2026-12-10/04/danishali273--qwen3.5-9b-finetome-lora/index.md) · unsloth/Qwen3.5-9B · apache-2.0
+- [Danishali273/qwen35-9b-finetome-lora](../../_llms/hf/2026-12-10/c3/danishali273--qwen35-9b-finetome-lora/index.md) · unsloth/Qwen3.5-9B · apache-2.0
+- [Danishali273/qwen35-9b-finetome-lora-GGUF](../../_llms/hf/2026-12-10/12/danishali273--qwen35-9b-finetome-lora-gguf/index.md)
+- [DarynaHor/MamayLM-4B-ukr-school-math-lora](../../_llms/hf/2026-12-10/28/darynahor--mamaylm-4b-ukr-school-math-lora/index.md)
+- [devanxh/ClaimSense-Qwen3.5-4B](../../_llms/hf/2026-12-10/ba/devanxh--claimsense-qwen3.5-4b/index.md)
+- [DF1024/ASTA-Qwen3-VL-2B](../../_llms/hf/2026-12-10/04/df1024--asta-qwen3-vl-2b/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [diarize-io/cohere-transcribe-2.0-context-lora](../../_llms/hf/2026-12-10/f6/diarize-io--cohere-transcribe-2.0-context-lora/index.md) · CohereLabs/cohere-transcribe-2.0
+- [DrGwin/medgemma-2-E4B-it-sft-lora-crc100k](../../_llms/hf/2026-12-10/7f/drgwin--medgemma-2-e4b-it-sft-lora-crc100k/index.md)
+- [Droptops/Qwen4-Theta-1.5B-v2.1](../../_llms/hf/2026-12-10/c8/droptops--qwen4-theta-1.5b-v2.1/index.md) · apache-2.0
+- [eflon/mentalhealthai-qwen25-15b-lora](../../_llms/hf/2026-12-10/31/eflon--mentalhealthai-qwen25-15b-lora/index.md)
+- [Eliasenho/qwen2.5-0.5b-car-assistant-lora](../../_llms/hf/2026-12-10/24/eliasenho--qwen2.5-0.5b-car-assistant-lora/index.md) · unsloth/Qwen2.5-0.5B-Instruct-unsloth-bnb-4bit
+- [ElotlMX/otomi-normalizer-lora-qwen3.5-0.8b](../../_llms/hf/2026-12-10/97/elotlmx--otomi-normalizer-lora-qwen3.5-0.8b/index.md) · unsloth/Qwen3.5-0.8B
+- [eric-venti-seeds/AllViews_Lora_Qwen_2.1](../../_llms/hf/2026-12-10/01/eric-venti-seeds--allviews_lora_qwen_2.1/index.md) · apache-2.0
+- [erichyzhou/inkling-2-mini-state-tracking-lora](../../_llms/hf/2026-12-10/cd/erichyzhou--inkling-2-mini-state-tracking-lora/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [erisdefne/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-10/ba/erisdefne--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [eternl/qwen35-4b-russian-poetry](../../_llms/hf/2026-12-10/49/eternl--qwen35-4b-russian-poetry/index.md) · Qwen/Qwen3.5-4B
+- [fakeakshat/qwen2.5-vl-3b-cord-receipts-lora](../../_llms/hf/2026-12-10/59/fakeakshat--qwen2.5-vl-3b-cord-receipts-lora/index.md)
+- [fdu-ml-14/lsz_2026_12_10](../../_llms/hf/2026-12-10/2b/fdu-ml-14--lsz_2026_12_10/index.md) · juexzz/INTACT-pi0-finetune-bridge
+- [furinaz/DSAA3051-Assignment3-Backward](../../_llms/hf/2026-12-10/69/furinaz--dsaa3051-assignment3-backward/index.md) · meta-llama/Llama-2-7b-chat-hf
+- [furinaz/DSAA3051-Assignment3-Final](../../_llms/hf/2026-12-10/fa/furinaz--dsaa3051-assignment3-final/index.md) · meta-llama/Llama-2-7b-chat-hf
+- [ghazarabbani/ghaza-qwen3-30b-a3b-multitask-lora](../../_llms/hf/2026-12-10/cf/ghazarabbani--ghaza-qwen3-30b-a3b-multitask-lora/index.md) · unsloth/Qwen3-30B-A3B-Instruct-2507
+- [gia3or/vlm-ocr-lora-v1](../../_llms/hf/2026-12-10/9a/gia3or--vlm-ocr-lora-v1/index.md)
+- [gia3or/vlm-ocr-lora-v1-clean](../../_llms/hf/2026-12-10/a9/gia3or--vlm-ocr-lora-v1-clean/index.md)
+- [gia3or/vlm-ocr-v3-lora](../../_llms/hf/2026-12-10/7a/gia3or--vlm-ocr-v3-lora/index.md)
+- [giabaots12/vlm-ocr-lora-v1](../../_llms/hf/2026-12-10/1a/giabaots12--vlm-ocr-lora-v1/index.md) · unsloth/Qwen2-VL-2B-Instruct-unsloth-bnb-4bit
+- [giabaots12/vlm-ocr-lora-v2](../../_llms/hf/2026-12-10/fe/giabaots12--vlm-ocr-lora-v2/index.md) · unsloth/Qwen2-VL-2B-Instruct-unsloth-bnb-4bit
+- [GiaphuNg/qwen35-2b-htkt-ocr-lora-v1](../../_llms/hf/2026-12-10/48/giaphung--qwen35-2b-htkt-ocr-lora-v1/index.md) · Qwen/Qwen3.5-2B
+- [GiaphuNg/qwen3vl-2b-htkt-ocr-lora-v1](../../_llms/hf/2026-12-10/4b/giaphung--qwen3vl-2b-htkt-ocr-lora-v1/index.md)
+- [giribalaji/spanptr-invoice-qwen3.5-4b](../../_llms/hf/2026-12-10/17/giribalaji--spanptr-invoice-qwen3.5-4b/index.md) · Qwen/Qwen3.5-4B
+- [girigg/adaption_campus_helpdesk_routing](../../_llms/hf/2026-12-10/17/girigg--adaption_campus_helpdesk_routing/index.md) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
+- [girigg/campushelp-student-request-router](../../_llms/hf/2026-12-10/af/girigg--campushelp-student-request-router/index.md) · mistralai/Mixtral-8x7B-Instruct-v0.1
+- [GJMGIM/video-em-qwen2.5-7b-cot-lora](../../_llms/hf/2026-12-10/be/gjmgim--video-em-qwen2.5-7b-cot-lora/index.md)
+- [gngrbyr3349/llama_lora](../../_llms/hf/2026-12-10/bd/gngrbyr3349--llama_lora/index.md)
+- [GoktusETH/turkish-voice-box-turbo-v3](../../_llms/hf/2026-12-10/49/goktuseth--turkish-voice-box-turbo-v3/index.md)
+- [GramatikL/qwen3-0.6b-cr-eco-lora](../../_llms/hf/2026-12-10/71/gramatikl--qwen3-0.6b-cr-eco-lora/index.md)
+- [guninder07/justcreate-designmd-qwen3.5-4b-lora](../../_llms/hf/2026-12-10/b9/guninder07--justcreate-designmd-qwen3.5-4b-lora/index.md) · Qwen/Qwen3.5-4B · apache-2.0
+- [h2omol/HyperCLOVAX-SEED-Think-14B-Tomato-Explain-LoRA](../../_llms/hf/2026-12-10/44/h2omol--hyperclovax-seed-think-14b-tomato-explain-lora/index.md)
+- [hager345/Qwen2.5-0.5B-Eylaf-Task5](../../_llms/hf/2026-12-10/ab/hager345--qwen2.5-0.5b-eylaf-task5/index.md)
+- [HaohanYuan01/DecisionScore-FT](../../_llms/hf/2026-12-10/5f/haohanyuan01--decisionscore-ft/index.md) · LiquidAI/d1-2B
+- [HaohanYuan01/ForgePrint-4B](../../_llms/hf/2026-12-10/27/haohanyuan01--forgeprint-4b/index.md) · google/gemma-3-4b-it
+- [Helives/MOSS-Image-Base-8-step-Turbo-lora-ANIME-TUNED](../../_llms/hf/2026-12-10/8e/helives--moss-image-base-8-step-turbo-lora-anime-tuned/index.md) · apache-2.0
+- [hf-intelligence-index/invoice-fields-lora](../../_llms/hf/2026-12-10/a8/hf-intelligence-index--invoice-fields-lora/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [hf-soo1001/adaption_ai_prompt_security_dataset_i](../../_llms/hf/2026-12-10/de/hf-soo1001--adaption_ai_prompt_security_dataset_i/index.md) · Qwen/Qwen3.5-4B · other
+- [hmn2av/qwen3.5-0.8b-bird-text2sql-lora](../../_llms/hf/2026-12-10/f6/hmn2av--qwen3.5-0.8b-bird-text2sql-lora/index.md) · Qwen/Qwen3.5-0.8B · apache-2.0
+- [hmn2av/qwen3.5-0.8b-bird-text2sql-verifier-lora](../../_llms/hf/2026-12-10/1d/hmn2av--qwen3.5-0.8b-bird-text2sql-verifier-lora/index.md) · Qwen/Qwen3.5-0.8B · apache-2.0
+- [HMSOFT/flux2-klein-4b-product-scene-edit-lora](../../_llms/hf/2026-12-10/0f/hmsoft--flux2-klein-4b-product-scene-edit-lora/index.md) · black-forest-labs/FLUX.2-klein-base-4B
+- [holi-lab/gemma-reasoning-sft](../../_llms/hf/2026-12-10/85/holi-lab--gemma-reasoning-sft/index.md) · google/gemma-3-4b-it
+- [hujuying/PoM_Moss](../../_llms/hf/2026-12-10/e9/hujuying--pom_moss/index.md)
+- [HyperionGrayAI/qwennifer-flash-fused](../../_llms/hf/2026-12-10/de/hyperiongrayai--qwennifer-flash-fused/index.md) · HyperionGrayAI/qwennifer-flash-bf16
+- [HyperionGrayAI/qwennifer-flash-hax](../../_llms/hf/2026-12-10/b8/hyperiongrayai--qwennifer-flash-hax/index.md) · HyperionGrayAI/qwennifer-flash-bf16
+- [HyperionGrayAI/soqol-security-qwens](../../_llms/hf/2026-12-10/c9/hyperiongrayai--soqol-security-qwens/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [IAmGodIAm/alt6-harden-mistral-3-8b-lora](../../_llms/hf/2026-12-10/11/iamgodiam--alt6-harden-mistral-3-8b-lora/index.md)
+- [ijsiab/FinMem-QLoRA-980](../../_llms/hf/2026-12-10/82/ijsiab--finmem-qlora-980/index.md) · Qwen/Qwen3.6-27B · apache-2.0
+- [InaIshu/whisper-small-bengali-lora](../../_llms/hf/2026-12-10/9d/inaishu--whisper-small-bengali-lora/index.md)
+- [InaIshu/whisper-small-marathi-lora](../../_llms/hf/2026-12-10/bf/inaishu--whisper-small-marathi-lora/index.md)
+- [InaIshu/whisper-small-tamil-lora](../../_llms/hf/2026-12-10/c3/inaishu--whisper-small-tamil-lora/index.md)
+- [IndrasMirror/Qwen4-35B-A3B-XQT-EXP-TrellisMix-1.6bit](../../_llms/hf/2026-12-10/9e/indrasmirror--qwen4-35b-a3b-xqt-exp-trellismix-1.6bit/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [isbondarev/gigachat3-10b-a1.8b-bf16-adapter-sql](../../_llms/hf/2026-12-10/00/isbondarev--gigachat3-10b-a1.8b-bf16-adapter-sql/index.md) · ai-sage/GigaChat3-10B-A1.8B-bf16
+- [isbondarev/gigachat3.1-10b-a1.8b-bf16-adapter-sql](../../_llms/hf/2026-12-10/df/isbondarev--gigachat3.1-10b-a1.8b-bf16-adapter-sql/index.md) · ai-sage/GigaChat3.1-10B-A1.8B-bf16
+- [isbondarev/gigachat4-37b-a4b-bf16-adapter-sql](../../_llms/hf/2026-12-10/94/isbondarev--gigachat4-37b-a4b-bf16-adapter-sql/index.md) · ai-sage/GigaChat4-37B-A4B-bf16 · other
+- [jamesai007/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-10/bb/jamesai007--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [janekm/gemma-4-26b-a4b-no-slop-grpo-lora](../../_llms/hf/2026-12-10/95/janekm--gemma-4-26b-a4b-no-slop-grpo-lora/index.md)
+- [janekm/gemma-4-26b-a4b-no-slop-grpo-r3-lora](../../_llms/hf/2026-12-10/8c/janekm--gemma-4-26b-a4b-no-slop-grpo-r3-lora/index.md)
+- [janekm/gemma-4-26b-a4b-no-slop-sft](../../_llms/hf/2026-12-10/5e/janekm--gemma-4-26b-a4b-no-slop-sft/index.md) · google/gemma-4-26B-A4B-it
+- [jester6136/nuextract3_lora_kkts_v1](../../_llms/hf/2026-12-10/c9/jester6136--nuextract3_lora_kkts_v1/index.md) · numind/NuExtract3 · apache-2.0
+- [jjrussell10/inkling2-mini-slop-defs6](../../_llms/hf/2026-12-10/77/jjrussell10--inkling2-mini-slop-defs6/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [jravinderr/linejudge-muse-glimmer-30b-lora](../../_llms/hf/2026-12-10/bb/jravinderr--linejudge-muse-glimmer-30b-lora/index.md) · meta-models/Muse-Glimmer-30B · apache-2.0
+- [julianavus/gemma-3-4b-it-uk-math-tool-lora](../../_llms/hf/2026-12-10/d6/julianavus--gemma-3-4b-it-uk-math-tool-lora/index.md) · unsloth/gemma-3-4b-it · apache-2.0
+- [julianavus/gemma-3-4b-it-uk-math-tool-lora-v2](../../_llms/hf/2026-12-10/77/julianavus--gemma-3-4b-it-uk-math-tool-lora-v2/index.md) · unsloth/gemma-3-4b-it · apache-2.0
+- [JULIOAS/jenny_lora](../../_llms/hf/2026-12-10/96/julioas--jenny_lora/index.md)
+- [jwx2003/swe-chaos-qwen3.5-9b-lora-0pct](../../_llms/hf/2026-12-10/c4/jwx2003--swe-chaos-qwen3.5-9b-lora-0pct/index.md) · jwx2003/swe-chaos-qwen3.5-9b-base
+- [jwx2003/swe-chaos-qwen3.5-9b-lora-20pct](../../_llms/hf/2026-12-10/af/jwx2003--swe-chaos-qwen3.5-9b-lora-20pct/index.md) · jwx2003/swe-chaos-qwen3.5-9b-base
+- [jwx2003/swe-chaos-qwen3.5-9b-lora-50pct](../../_llms/hf/2026-12-10/63/jwx2003--swe-chaos-qwen3.5-9b-lora-50pct/index.md) · jwx2003/swe-chaos-qwen3.5-9b-base
+- [KalponicStudio/Choloman-MiniMax-H3-Detail-LoRA](../../_llms/hf/2026-12-10/eb/kalponicstudio--choloman-minimax-h3-detail-lora/index.md) · KalponicStudio/Choloman-MiniMax-H3-Ojon
+- [Kandil7/Baligh-1.7B-lora](../../_llms/hf/2026-12-10/d7/kandil7--baligh-1.7b-lora/index.md) · unsloth/Qwen3-1.7B-Base
+- [Karnsinh26/krishimitra-mr-qwen3.5-4b-lora](../../_llms/hf/2026-12-10/41/karnsinh26--krishimitra-mr-qwen3.5-4b-lora/index.md) · Qwen/Qwen3.5-4B
+- [kefallrain/moss-turbo-z3](../../_llms/hf/2026-12-10/ea/kefallrain--moss-turbo-z3/index.md)
+- [kentskooking/MiniMax-H3-AnimateDiff-V2-Source](../../_llms/hf/2026-12-10/43/kentskooking--minimax-h3-animatediff-v2-source/index.md)
+- [kenzy89/talk-like-elon-lora](../../_llms/hf/2026-12-10/fc/kenzy89--talk-like-elon-lora/index.md) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
+- [KETI-NLP/qwen38-vision-captioner-lora](../../_llms/hf/2026-12-10/a7/keti-nlp--qwen38-vision-captioner-lora/index.md) · Qwen/Qwen3.8-Flash-Next-FP8
+- [KhadijaMir/signal-over-noise-ultrabert](../../_llms/hf/2026-12-10/b8/khadijamir--signal-over-noise-ultrabert/index.md) · dmis-lab/UltraBERT-150M
+- [kien-droid/qwen35-2b-htkt-ocr-lora-v0](../../_llms/hf/2026-12-10/c7/kien-droid--qwen35-2b-htkt-ocr-lora-v0/index.md) · unsloth/Qwen3.5-2B
+- [kien-droid/qwen3vl-2b-htkt-ocr-lora-v0](../../_llms/hf/2026-12-10/7d/kien-droid--qwen3vl-2b-htkt-ocr-lora-v0/index.md)
+- [Kiriti-Ray/arrow-of-time-vlm](../../_llms/hf/2026-12-10/03/kiriti-ray--arrow-of-time-vlm/index.md) · Qwen/Qwen2.5-VL-3B-Instruct · other
+- [Kiriti-Ray/arrow-of-time-vlm-track](../../_llms/hf/2026-12-10/e0/kiriti-ray--arrow-of-time-vlm-track/index.md) · Qwen/Qwen2.5-VL-3B-Instruct · other
+- [KreatixLabs/kilogram-text-qwen3.5-9b-halo](../../_llms/hf/2026-12-10/7a/kreatixlabs--kilogram-text-qwen3.5-9b-halo/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [krishdev01/i-metanic-llm-gguf](../../_llms/hf/2026-12-10/73/krishdev01--i-metanic-llm-gguf/index.md) · Qwen/Qwen3.5-2B · apache-2.0
+- [Krokodilpirat/humanorbit-lora](../../_llms/hf/2026-12-10/01/krokodilpirat--humanorbit-lora/index.md) · Wan-AI/Wan2.1-I2V-14B-480P · other
+- [Krushnal05/qwen2.5-text-to-sql-lora](../../_llms/hf/2026-12-10/c6/krushnal05--qwen2.5-text-to-sql-lora/index.md)
+- [l3mon3/raumania-qwen2-vl-2b-ocr-lora](../../_llms/hf/2026-12-10/d8/l3mon3--raumania-qwen2-vl-2b-ocr-lora/index.md)
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_123](../../_llms/hf/2026-12-10/49/labr-peft-sent-benchmark--camelbert_dora_100-shot_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_2024](../../_llms/hf/2026-12-10/83/labr-peft-sent-benchmark--camelbert_dora_100-shot_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_42](../../_llms/hf/2026-12-10/c8/labr-peft-sent-benchmark--camelbert_dora_100-shot_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_456](../../_llms/hf/2026-12-10/6b/labr-peft-sent-benchmark--camelbert_dora_100-shot_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_100-shot_seed_789](../../_llms/hf/2026-12-10/a9/labr-peft-sent-benchmark--camelbert_dora_100-shot_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_1000-shot_seed_42](../../_llms/hf/2026-12-10/9a/labr-peft-sent-benchmark--camelbert_dora_1000-shot_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_123](../../_llms/hf/2026-12-10/89/labr-peft-sent-benchmark--camelbert_dora_25-shot_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_2024](../../_llms/hf/2026-12-10/88/labr-peft-sent-benchmark--camelbert_dora_25-shot_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_42](../../_llms/hf/2026-12-10/4f/labr-peft-sent-benchmark--camelbert_dora_25-shot_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_456](../../_llms/hf/2026-12-10/2e/labr-peft-sent-benchmark--camelbert_dora_25-shot_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_25-shot_seed_789](../../_llms/hf/2026-12-10/7c/labr-peft-sent-benchmark--camelbert_dora_25-shot_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_dora_Test_seed_42](../../_llms/hf/2026-12-10/1c/labr-peft-sent-benchmark--camelbert_dora_test_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_123](../../_llms/hf/2026-12-10/a3/labr-peft-sent-benchmark--camelbert_lora_100-shot_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_2024](../../_llms/hf/2026-12-10/ef/labr-peft-sent-benchmark--camelbert_lora_100-shot_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_42](../../_llms/hf/2026-12-10/8a/labr-peft-sent-benchmark--camelbert_lora_100-shot_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_456](../../_llms/hf/2026-12-10/74/labr-peft-sent-benchmark--camelbert_lora_100-shot_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_100-shot_seed_789](../../_llms/hf/2026-12-10/41/labr-peft-sent-benchmark--camelbert_lora_100-shot_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_1000-shot_seed_42](../../_llms/hf/2026-12-10/48/labr-peft-sent-benchmark--camelbert_lora_1000-shot_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_123](../../_llms/hf/2026-12-10/ea/labr-peft-sent-benchmark--camelbert_lora_25-shot_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_2024](../../_llms/hf/2026-12-10/1f/labr-peft-sent-benchmark--camelbert_lora_25-shot_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_42](../../_llms/hf/2026-12-10/c7/labr-peft-sent-benchmark--camelbert_lora_25-shot_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_456](../../_llms/hf/2026-12-10/d9/labr-peft-sent-benchmark--camelbert_lora_25-shot_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_25-shot_seed_789](../../_llms/hf/2026-12-10/2a/labr-peft-sent-benchmark--camelbert_lora_25-shot_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_lora_Test_seed_42](../../_llms/hf/2026-12-10/c3/labr-peft-sent-benchmark--camelbert_lora_test_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_123](../../_llms/hf/2026-12-10/ff/labr-peft-sent-benchmark--camelbert_qdora_100-shot_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_2024](../../_llms/hf/2026-12-10/9f/labr-peft-sent-benchmark--camelbert_qdora_100-shot_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_42](../../_llms/hf/2026-12-10/45/labr-peft-sent-benchmark--camelbert_qdora_100-shot_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_456](../../_llms/hf/2026-12-10/eb/labr-peft-sent-benchmark--camelbert_qdora_100-shot_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_100-shot_seed_789](../../_llms/hf/2026-12-10/9d/labr-peft-sent-benchmark--camelbert_qdora_100-shot_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_42](../../_llms/hf/2026-12-10/b4/labr-peft-sent-benchmark--camelbert_qdora_1000-shot_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_123](../../_llms/hf/2026-12-10/f9/labr-peft-sent-benchmark--camelbert_qdora_25-shot_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_2024](../../_llms/hf/2026-12-10/96/labr-peft-sent-benchmark--camelbert_qdora_25-shot_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_42](../../_llms/hf/2026-12-10/e9/labr-peft-sent-benchmark--camelbert_qdora_25-shot_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_456](../../_llms/hf/2026-12-10/fe/labr-peft-sent-benchmark--camelbert_qdora_25-shot_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_25-shot_seed_789](../../_llms/hf/2026-12-10/38/labr-peft-sent-benchmark--camelbert_qdora_25-shot_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_123](../../_llms/hf/2026-12-10/2e/labr-peft-sent-benchmark--camelbert_qlora_100-shot_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_2024](../../_llms/hf/2026-12-10/ec/labr-peft-sent-benchmark--camelbert_qlora_100-shot_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_42](../../_llms/hf/2026-12-10/f6/labr-peft-sent-benchmark--camelbert_qlora_100-shot_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_456](../../_llms/hf/2026-12-10/e3/labr-peft-sent-benchmark--camelbert_qlora_100-shot_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_100-shot_seed_789](../../_llms/hf/2026-12-10/4d/labr-peft-sent-benchmark--camelbert_qlora_100-shot_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_1000-shot_seed_42](../../_llms/hf/2026-12-10/e2/labr-peft-sent-benchmark--camelbert_qlora_1000-shot_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_123](../../_llms/hf/2026-12-10/c4/labr-peft-sent-benchmark--camelbert_qlora_25-pct_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-pct_seed_42](../../_llms/hf/2026-12-10/57/labr-peft-sent-benchmark--camelbert_qlora_25-pct_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_123](../../_llms/hf/2026-12-10/fc/labr-peft-sent-benchmark--camelbert_qlora_25-shot_seed_123/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_2024](../../_llms/hf/2026-12-10/3e/labr-peft-sent-benchmark--camelbert_qlora_25-shot_seed_2024/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_42](../../_llms/hf/2026-12-10/a6/labr-peft-sent-benchmark--camelbert_qlora_25-shot_seed_42/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_456](../../_llms/hf/2026-12-10/50/labr-peft-sent-benchmark--camelbert_qlora_25-shot_seed_456/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [LABR-PEFT-Sent-Benchmark/CAMeLBERT_qlora_25-shot_seed_789](../../_llms/hf/2026-12-10/1a/labr-peft-sent-benchmark--camelbert_qlora_25-shot_seed_789/index.md) · CAMeL-Lab/bert-base-arabic-camelbert-mix
+- [Legacz/mamaylm-4b-ucu-math-pot-lora-v3](../../_llms/hf/2026-12-10/d9/legacz--mamaylm-4b-ucu-math-pot-lora-v3/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [libliot/dsaa3051-a3-llama2-7b-backward](../../_llms/hf/2026-12-10/2b/libliot--dsaa3051-a3-llama2-7b-backward/index.md) · meta-llama/Llama-2-7b-chat-hf
+- [Lloydwqe23/gemma-3-4b-it-ukr-math-code-verified-lora](../../_llms/hf/2026-12-10/88/lloydwqe23--gemma-3-4b-it-ukr-math-code-verified-lora/index.md) · google/gemma-3-4b-it
+- [lollofam/Inkling-2-Mini-TTH-v1](../../_llms/hf/2026-12-10/f4/lollofam--inkling-2-mini-tth-v1/index.md) · thinkingmachines/Inkling-2-Mini
+- [LYS2004/wku-chatbot-run08](../../_llms/hf/2026-12-10/9b/lys2004--wku-chatbot-run08/index.md) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
+- [LzByte/cohere-transcribe-2.0-ca](../../_llms/hf/2026-12-10/eb/lzbyte--cohere-transcribe-2.0-ca/index.md) · CohereLabs/cohere-transcribe-2.0
+- [lzsmgn/qwen35-08b-tools-lora](../../_llms/hf/2026-12-10/a9/lzsmgn--qwen35-08b-tools-lora/index.md) · Qwen/Qwen3.5-0.8B · apache-2.0
+- [m123yt/Attestor-6.4-sft-adapter](../../_llms/hf/2026-12-10/19/m123yt--attestor-6.4-sft-adapter/index.md) · m123yt/Attestor-6.3
+- [madar-dispatch/qwen2.5-0.5b-madar-lora](../../_llms/hf/2026-12-10/27/madar-dispatch--qwen2.5-0.5b-madar-lora/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [Maheswar01/patra-4b](../../_llms/hf/2026-12-10/4d/maheswar01--patra-4b/index.md) · Qwen/Qwen3.5-4B
+- [mahiru0612/mini-ocr-qwen3vl-2b-v2-l4](../../_llms/hf/2026-12-10/1c/mahiru0612--mini-ocr-qwen3vl-2b-v2-l4/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [make-yourself-ai/nemotron-3-super-ops-lora](../../_llms/hf/2026-12-10/8a/make-yourself-ai--nemotron-3-super-ops-lora/index.md) · nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16
+- [Manhphat0708/qwen2-vl-2b-ocr-lora](../../_llms/hf/2026-12-10/53/manhphat0708--qwen2-vl-2b-ocr-lora/index.md)
+- [Mariia-Hamaniuk/mamay-pot2-lora](../../_llms/hf/2026-12-10/45/mariia-hamaniuk--mamay-pot2-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [Matty777/qwen-image-edit-plus-nsfw-lora](../../_llms/hf/2026-12-10/18/matty777--qwen-image-edit-plus-nsfw-lora/index.md) · Qwen/Qwen-Image-Edit-2511
+- [maurovidal/llm-notears-qwen2.5-3b-v1](../../_llms/hf/2026-12-10/ee/maurovidal--llm-notears-qwen2.5-3b-v1/index.md) · Qwen/Qwen2.5-3B-Instruct
+- [mawbbot/mawbt-qwen05b-arc](../../_llms/hf/2026-12-10/7b/mawbbot--mawbt-qwen05b-arc/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-hate](../../_llms/hf/2026-12-10/6e/mawbbot--mawbt-qwen05b-hate/index.md)
+- [mawbbot/mawbt-qwen05b-hb](../../_llms/hf/2026-12-10/5d/mawbbot--mawbt-qwen05b-hb/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-sst2](../../_llms/hf/2026-12-10/af/mawbbot--mawbt-qwen05b-sst2/index.md) · Qwen/Qwen2.5-0.5B
+- [mcccccccccccccccccccccc/pgi-334ef22e](../../_llms/hf/2026-12-10/59/mcccccccccccccccccccccc--pgi-334ef22e/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5 · creativeml-openrail-m
+- [mcccccccccccccccccccccc/pgi-a29a52d4](../../_llms/hf/2026-12-10/28/mcccccccccccccccccccccc--pgi-a29a52d4/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5 · creativeml-openrail-m
+- [mcccccccccccccccccccccc/pgi-bc2133bb](../../_llms/hf/2026-12-10/65/mcccccccccccccccccccccc--pgi-bc2133bb/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5 · creativeml-openrail-m
+- [Meosama/qwen3-vl-2b-ocr-chungkhao-v3](../../_llms/hf/2026-12-10/fd/meosama--qwen3-vl-2b-ocr-chungkhao-v3/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [MiaoWuMiaoWuy/stardew-wt-v3.1-lora](../../_llms/hf/2026-12-10/b3/miaowumiaowuy--stardew-wt-v3.1-lora/index.md) · Qwen/Qwen3-1.7B · apache-2.0
+- [MindB1ast/shinobu-anima-loras](../../_llms/hf/2026-12-10/93/mindb1ast--shinobu-anima-loras/index.md) · circlestone-labs/Anima · other
+- [ming0531/ForceEdit-FLUX1-Kontext-dev](../../_llms/hf/2026-12-10/e4/ming0531--forceedit-flux1-kontext-dev/index.md)
+- [ming0531/ForceEdit-FLUX2-klein-4B](../../_llms/hf/2026-12-10/d9/ming0531--forceedit-flux2-klein-4b/index.md) · black-forest-labs/FLUX.2-klein-4B
+- [ming0531/ForceEdit-FLUX2-klein-9B](../../_llms/hf/2026-12-10/73/ming0531--forceedit-flux2-klein-9b/index.md)
+- [ming0531/ForceEdit-Qwen-Image-Edit-2511](../../_llms/hf/2026-12-10/b1/ming0531--forceedit-qwen-image-edit-2511/index.md) · Qwen/Qwen-Image-Edit-2511
+- [ming0531/ForceEdit-SenseNova-U1.5-8B](../../_llms/hf/2026-12-10/48/ming0531--forceedit-sensenova-u1.5-8b/index.md) · sensenova/SenseNova-U1.5-8B-MoT
+- [minhphune/qwen3-vl-2b-ocr-v20-v4-3000](../../_llms/hf/2026-12-10/38/minhphune--qwen3-vl-2b-ocr-v20-v4-3000/index.md)
+- [minhphune/qwen3-vl-2b-ocr-v30-v5ood6000-r32-2ep](../../_llms/hf/2026-12-10/0e/minhphune--qwen3-vl-2b-ocr-v30-v5ood6000-r32-2ep/index.md)
+- [MirageZENG/dsaa3051-llama2-backtranslation-backward](../../_llms/hf/2026-12-10/81/miragezeng--dsaa3051-llama2-backtranslation-backward/index.md) · meta-llama/Llama-2-7b-chat-hf · llama2
+- [MirageZENG/dsaa3051-llama2-kaggle-backward](../../_llms/hf/2026-12-10/99/miragezeng--dsaa3051-llama2-kaggle-backward/index.md) · meta-llama/Llama-2-7b-chat-hf · llama2
+- [MirageZENG/dsaa3051-llama2-kaggle-forward](../../_llms/hf/2026-12-10/ef/miragezeng--dsaa3051-llama2-kaggle-forward/index.md) · meta-llama/Llama-2-7b-chat-hf · llama2
+- [MISLab-MiiSLab/pi05_grasp-fan_Le-011_15k_v1_Lora](../../_llms/hf/2026-12-10/11/mislab-miislab--pi05_grasp-fan_le-011_15k_v1_lora/index.md)
+- [mlavatar/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-10/d0/mlavatar--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [MOHDMUBASHIR/ULTRON-4B-Mina](../../_llms/hf/2026-12-10/af/mohdmubashir--ultron-4b-mina/index.md) · Qwen/Qwen3-4B-Thinking-2507 · other
+- [MoneyDuck/sleighreader-plus](../../_llms/hf/2026-12-10/b7/moneyduck--sleighreader-plus/index.md) · datalab-to/chandra-ocr-2 · openrail
+- [Moussa-Mohammed/qwen2.5-1.5b-customer-support-lora](../../_llms/hf/2026-12-10/06/moussa-mohammed--qwen2.5-1.5b-customer-support-lora/index.md) · unsloth/Qwen2.5-1.5B-Instruct-unsloth-bnb-4bit
+- [Moussa-Mohammed/qwen2.5-1.5b-customer-support-lora-gguf](../../_llms/hf/2026-12-10/1d/moussa-mohammed--qwen2.5-1.5b-customer-support-lora-gguf/index.md)
+- [mradermacher/Attestor-6.3-GGUF](../../_llms/hf/2026-12-10/12/mradermacher--attestor-6.3-gguf/index.md) · m123yt/Attestor-6.3
+- [mradermacher/CycberX_AI_2B-GGUF](../../_llms/hf/2026-12-10/a5/mradermacher--cycberx_ai_2b-gguf/index.md) · cycberx/CycberX_AI_2B
+- [mradermacher/CycberX_AI_2B-i1-GGUF](../../_llms/hf/2026-12-10/f0/mradermacher--cycberx_ai_2b-i1-gguf/index.md) · cycberx/CycberX_AI_2B
+- [mradermacher/IteraCoder-0.8B-Adaptive-GGUF](../../_llms/hf/2026-12-10/54/mradermacher--iteracoder-0.8b-adaptive-gguf/index.md)
+- [mradermacher/IteraCoder-0.8B-Adaptive-i1-GGUF](../../_llms/hf/2026-12-10/2c/mradermacher--iteracoder-0.8b-adaptive-i1-gguf/index.md)
+- [mradermacher/IteraCoder-2B-Adaptive-GGUF](../../_llms/hf/2026-12-10/2c/mradermacher--iteracoder-2b-adaptive-gguf/index.md)
+- [mradermacher/IteraCoder-2B-Adaptive-i1-GGUF](../../_llms/hf/2026-12-10/21/mradermacher--iteracoder-2b-adaptive-i1-gguf/index.md)
+- [mradermacher/IteraCoder-4B-Adaptive-i1-GGUF](../../_llms/hf/2026-12-10/52/mradermacher--iteracoder-4b-adaptive-i1-gguf/index.md)
+- [mradermacher/LFM3-1.7B-RP-GGUF](../../_llms/hf/2026-12-10/c6/mradermacher--lfm3-1.7b-rp-gguf/index.md) · Anon170/LFM3-1.7B-RP · other
+- [mradermacher/Ministral-3-8B-Glimmer-CI-GGUF](../../_llms/hf/2026-12-10/07/mradermacher--ministral-3-8b-glimmer-ci-gguf/index.md) · shiran-yu/Ministral-3-8B-Glimmer-CI
+- [mradermacher/NLE-1.0-GGUF](../../_llms/hf/2026-12-10/80/mradermacher--nle-1.0-gguf/index.md) · a290/NLE-1.0 · apache-2.0
+- [mradermacher/NLE-1.0-i1-GGUF](../../_llms/hf/2026-12-10/e7/mradermacher--nle-1.0-i1-gguf/index.md) · a290/NLE-1.0 · apache-2.0
+- [mradermacher/Polite-GGUF](../../_llms/hf/2026-12-10/ac/mradermacher--polite-gguf/index.md) · sidian-Labs/Polite · apache-2.0
+- [nagatoquin/femme-soeur-anima-base-v1](../../_llms/hf/2026-12-10/41/nagatoquin--femme-soeur-anima-base-v1/index.md) · circlestone-labs/Anima · cc-by-nc-4.0
+- [neg137/Qwen3-14B-sk-it-GGUF](../../_llms/hf/2026-12-10/03/neg137--qwen3-14b-sk-it-gguf/index.md) · slovak-nlp/Qwen3-14B-sk
+- [Nekodeus/neko-hindi8-sdxl-v1](../../_llms/hf/2026-12-10/92/nekodeus--neko-hindi8-sdxl-v1/index.md) · stabilityai/stable-diffusion-xl-base-1.0 · apache-2.0
+- [Nekodeus/neko-korean1-flux2-4b-v1](../../_llms/hf/2026-12-10/bf/nekodeus--neko-korean1-flux2-4b-v1/index.md) · black-forest-labs/FLUX.2-klein-base-4B · apache-2.0
+- [Nekodeus/neko-korean1-zimage-turbo-v1](../../_llms/hf/2026-12-10/5c/nekodeus--neko-korean1-zimage-turbo-v1/index.md) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
+- [Nekodeus/neko-korean2-zimage-turbo-v1](../../_llms/hf/2026-12-10/c7/nekodeus--neko-korean2-zimage-turbo-v1/index.md) · Tongyi-MAI/Z-Image-Turbo · apache-2.0
+- [nhkt-vila2b/nhkt-qwen3vl2b-lora-v2](../../_llms/hf/2026-12-10/dd/nhkt-vila2b--nhkt-qwen3vl2b-lora-v2/index.md)
+- [nhkt-vila2b/nhkt-qwen3vl2b-lora-v2-full](../../_llms/hf/2026-12-10/72/nhkt-vila2b--nhkt-qwen3vl2b-lora-v2-full/index.md)
+- [nicolauduran45/affilgood-ror-gte-lora](../../_llms/hf/2026-12-10/86/nicolauduran45--affilgood-ror-gte-lora/index.md)
+- [nicolauduran45/affilgood-ror-jina-lora](../../_llms/hf/2026-12-10/7b/nicolauduran45--affilgood-ror-jina-lora/index.md)
+- [nicolauduran45/affilgood-ror-qwen-lora](../../_llms/hf/2026-12-10/02/nicolauduran45--affilgood-ror-qwen-lora/index.md) · Qwen/Qwen3-Reranker-0.6B
+- [ninachaubal/mvm-theta3b-v0.3](../../_llms/hf/2026-12-10/4e/ninachaubal--mvm-theta3b-v0.3/index.md) · weightspacelabs/theta-3B
+- [Nithin9585/BhashaPlug-4B](../../_llms/hf/2026-12-10/7b/nithin9585--bhashaplug-4b/index.md) · Qwen/Qwen3.5-4B
+- [nkntty/meddroid-v9-json-reason-lora](../../_llms/hf/2026-12-10/13/nkntty--meddroid-v9-json-reason-lora/index.md)
+- [nkpz/Qwen4-35B-A3B-StubsFrickinToe-LoRA-GGUF](../../_llms/hf/2026-12-10/aa/nkpz--qwen4-35b-a3b-stubsfrickintoe-lora-gguf/index.md) · Qwen/Qwen4-35B-A3B
+- [NLPDutchCryptograms/qwen2.5-1.5b-cryptograms-answer-lora](../../_llms/hf/2026-12-10/1b/nlpdutchcryptograms--qwen2.5-1.5b-cryptograms-answer-lora/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [nnndite/minimaxdanren](../../_llms/hf/2026-12-10/08/nnndite--minimaxdanren/index.md) · apache-2.0
+- [oaoj123/serena-mistral-7b-lora-v3](../../_llms/hf/2026-12-10/f6/oaoj123--serena-mistral-7b-lora-v3/index.md)
+- [ohb0125/wku-chatbot-run06](../../_llms/hf/2026-12-10/06/ohb0125--wku-chatbot-run06/index.md) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
+- [orqan137/Kanana-Korean-AgentGuard-3B](../../_llms/hf/2026-12-10/24/orqan137--kanana-korean-agentguard-3b/index.md)
+- [paralaif/moss-extracted-loras](../../_llms/hf/2026-12-10/fc/paralaif--moss-extracted-loras/index.md) · OpenMOSS-Team/MOSS-Image-Base · apache-2.0
+- [PerryKhaled/qwen2.5-0.5b-madar-dispatch-lora](../../_llms/hf/2026-12-10/43/perrykhaled--qwen2.5-0.5b-madar-dispatch-lora/index.md) · unsloth/Qwen2.5-0.5B-Instruct · apache-2.0
+- [PerryKhaled/qwen2.5-0.5b-madar-lora](../../_llms/hf/2026-12-10/5b/perrykhaled--qwen2.5-0.5b-madar-lora/index.md)
+- [phongka79d/jeveration-vi-restore-lora](../../_llms/hf/2026-12-10/fa/phongka79d--jeveration-vi-restore-lora/index.md)
+- [phongka79d/jeveration-vi-translate-lora](../../_llms/hf/2026-12-10/fd/phongka79d--jeveration-vi-translate-lora/index.md)
+- [phongka79d/klein-vi-lora](../../_llms/hf/2026-12-10/09/phongka79d--klein-vi-lora/index.md)
+- [plasmallan/qwen3-0.6b-corrosion-extractor-lora](../../_llms/hf/2026-12-10/3d/plasmallan--qwen3-0.6b-corrosion-extractor-lora/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [Prismner/RayerCrafter-9B](../../_llms/hf/2026-12-10/b1/prismner--rayercrafter-9b/index.md) · ornith-ai/Ornith-1.5-9B
+- [ptvnck/qwen2.5-3b-agentic-grpo-lora](../../_llms/hf/2026-12-10/c7/ptvnck--qwen2.5-3b-agentic-grpo-lora/index.md)
+- [ptvnck/qwen2.5-3b-agentic-prm-lora](../../_llms/hf/2026-12-10/9c/ptvnck--qwen2.5-3b-agentic-prm-lora/index.md)
+- [qbisme/nhkt-qwen2vl-2b-lora-v3](../../_llms/hf/2026-12-10/49/qbisme--nhkt-qwen2vl-2b-lora-v3/index.md) · Qwen/Qwen2-VL-2B-Instruct
+- [quachtohai/smollm2-1.7b-django-curated-polish-lora](../../_llms/hf/2026-12-10/14/quachtohai--smollm2-1.7b-django-curated-polish-lora/index.md)
+- [quachtohai/smollm2-1.7b-django-direct20k-lora](../../_llms/hf/2026-12-10/5c/quachtohai--smollm2-1.7b-django-direct20k-lora/index.md)
+- [quachtohai/smollm2-1.7b-django-stage4-lora](../../_llms/hf/2026-12-10/4b/quachtohai--smollm2-1.7b-django-stage4-lora/index.md)
+- [quanghs1020/qwen2.5-7b-vietnam-legal-raft-lora](../../_llms/hf/2026-12-10/66/quanghs1020--qwen2.5-7b-vietnam-legal-raft-lora/index.md) · unsloth/Qwen2.5-7B-Instruct-bnb-4bit
+- [quantum-suite/Krea-2-LoRA-Styles-Quantum-MLX](../../_llms/hf/2026-12-10/e4/quantum-suite--krea-2-lora-styles-quantum-mlx/index.md) · krea/Krea-2-Turbo · other
+- [queModels/whale-llm-simple](../../_llms/hf/2026-12-10/3f/quemodels--whale-llm-simple/index.md) · cc-by-nc-sa-4.0
+- [qxbao/babayaga-vi-noisy](../../_llms/hf/2026-12-10/0c/qxbao--babayaga-vi-noisy/index.md)
+- [R0W8L/ministral3-8b-bountyforge-triage-lora](../../_llms/hf/2026-12-10/8e/r0w8l--ministral3-8b-bountyforge-triage-lora/index.md)
+- [Rand000mGuy/milfshape](../../_llms/hf/2026-12-10/f8/rand000mguy--milfshape/index.md) · krea/Krea-2-Raw
+- [real0xSI/gemma-4-26b-code-sft](../../_llms/hf/2026-12-10/47/real0xsi--gemma-4-26b-code-sft/index.md) · google/gemma-4-26B-A4B-it · apache-2.0
+- [real0xSI/inkling-2-mini-code-sft](../../_llms/hf/2026-12-10/d9/real0xsi--inkling-2-mini-code-sft/index.md) · thinkingmachines/Inkling-2-Mini
+- [real0xSI/muse-glimmer-30b-code-sft](../../_llms/hf/2026-12-10/2b/real0xsi--muse-glimmer-30b-code-sft/index.md) · meta-models/Muse-Glimmer-30B
+- [real0xSI/qwen3-4b-code-sft](../../_llms/hf/2026-12-10/80/real0xsi--qwen3-4b-code-sft/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [Ripefog/qwen4-35b-a3b-vi-rewrite-lora](../../_llms/hf/2026-12-10/78/ripefog--qwen4-35b-a3b-vi-rewrite-lora/index.md) · Qwen/Qwen4-35B-A3B-FP8 · apache-2.0
+- [rodders81/bellap](../../_llms/hf/2026-12-10/bc/rodders81--bellap/index.md) · krea/Krea-2-Raw · apache-2.0
+- [rodders81/brittneyrae](../../_llms/hf/2026-12-10/3b/rodders81--brittneyrae/index.md) · krea/Krea-2-Raw · apache-2.0
+- [rodders81/le-hw](../../_llms/hf/2026-12-10/e5/rodders81--le-hw/index.md) · krea/Krea-2-Raw · apache-2.0
+- [rodders81/lexwipp](../../_llms/hf/2026-12-10/b3/rodders81--lexwipp/index.md) · krea/Krea-2-Raw · apache-2.0
+- [rodders81/m-riea](../../_llms/hf/2026-12-10/6b/rodders81--m-riea/index.md) · krea/Krea-2-Raw · apache-2.0
+- [RuminansiArt/MinimaxH3Lora](../../_llms/hf/2026-12-10/4b/ruminansiart--minimaxh3lora/index.md) · MiniMaxAI/MiniMax-H3-Image
+- [RunningHubAI/rh-hazy-and-beautiful-lora](../../_llms/hf/2026-12-10/1f/runninghubai--rh-hazy-and-beautiful-lora/index.md)
+- [RunningHubAI/rh-krea2-023-2500-lora](../../_llms/hf/2026-12-10/46/runninghubai--rh-krea2-023-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-025-2500-lora](../../_llms/hf/2026-12-10/e0/runninghubai--rh-krea2-025-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-026-2500-lora](../../_llms/hf/2026-12-10/d0/runninghubai--rh-krea2-026-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-028-2500-lora](../../_llms/hf/2026-12-10/ca/runninghubai--rh-krea2-028-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-038-2500-lora](../../_llms/hf/2026-12-10/cf/runninghubai--rh-krea2-038-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-057-2500-lora](../../_llms/hf/2026-12-10/6e/runninghubai--rh-krea2-057-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-083-2500-lora](../../_llms/hf/2026-12-10/de/runninghubai--rh-krea2-083-2500-lora/index.md)
+- [RunningHubAI/rh-kylied-lora](../../_llms/hf/2026-12-10/01/runninghubai--rh-kylied-lora/index.md)
+- [RunningHubAI/rh-removeanythingint4-v1-lora](../../_llms/hf/2026-12-10/9c/runninghubai--rh-removeanythingint4-v1-lora/index.md)
+- [RunningHubAI/rh-the-butt-plug-flux-klein-lora](../../_llms/hf/2026-12-10/c6/runninghubai--rh-the-butt-plug-flux-klein-lora/index.md)
+- [RuSs0913/yui-kon-lora](../../_llms/hf/2026-12-10/7c/russ0913--yui-kon-lora/index.md) · OnomaAIResearch/Illustrious-xl-early-release-v0
+- [Ryson-L/a3-backward-lora](../../_llms/hf/2026-12-10/5d/ryson-l--a3-backward-lora/index.md) · llama2
+- [Ryson-L/a3-instruction-lora](../../_llms/hf/2026-12-10/01/ryson-l--a3-instruction-lora/index.md) · llama2
+- [Salma-O1/madar-qwen2.5-0.5b-lora](../../_llms/hf/2026-12-10/4d/salma-o1--madar-qwen2.5-0.5b-lora/index.md)
+- [sanganaka/gemma-3-12b-it-padamitra-lora-best-1b](../../_llms/hf/2026-12-10/2d/sanganaka--gemma-3-12b-it-padamitra-lora-best-1b/index.md) · google/gemma-3-12b-it
+- [sanganaka/unsloth-gemma3ne4b-it-padamitra-lora-1b](../../_llms/hf/2026-12-10/1f/sanganaka--unsloth-gemma3ne4b-it-padamitra-lora-1b/index.md) · unsloth/gemma-3n-E4B-it
+- [sanganaka/unsloth-phi4-padamitra-lora-1b](../../_llms/hf/2026-12-10/ae/sanganaka--unsloth-phi4-padamitra-lora-1b/index.md) · unsloth/phi-4
+- [SanityForFree/exit-advisor-qwen2.5-0.5b-lora](../../_llms/hf/2026-12-10/e5/sanityforfree--exit-advisor-qwen2.5-0.5b-lora/index.md) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
+- [sauceyy909/Scout-Cyan](../../_llms/hf/2026-12-10/d1/sauceyy909--scout-cyan/index.md)
+- [saudeawd/gemma-3-4b-it-ukr-school-math-pot-lora](../../_llms/hf/2026-12-10/c2/saudeawd--gemma-3-4b-it-ukr-school-math-pot-lora/index.md) · google/gemma-3-4b-it · gemma
+- [sazid63/gemma-4-e4b-github-voice-lora](../../_llms/hf/2026-12-10/e9/sazid63--gemma-4-e4b-github-voice-lora/index.md)
+- [sbdn1234/Qwen4-35B-A3B-JA-Saba-Adapter](../../_llms/hf/2026-12-10/02/sbdn1234--qwen4-35b-a3b-ja-saba-adapter/index.md) · OpenUncensored/Qwen4-35B-A3B-Uncensored · apache-2.0
+- [sbdn1234/Qwen4-35B-A3B-JA-Saba-GGUF](../../_llms/hf/2026-12-10/f9/sbdn1234--qwen4-35b-a3b-ja-saba-gguf/index.md) · OpenUncensored/Qwen4-35B-A3B-Uncensored · apache-2.0
+- [ScAGI/falcon3-mamba-7b-lora-pilot-20261210-public](../../_llms/hf/2026-12-10/cf/scagi--falcon3-mamba-7b-lora-pilot-20261210-public/index.md) · tiiuae/Falcon3-Mamba-7B-Instruct · other
+- [ScAGI/halo-gemma4-12b-maths-lora-v2](../../_llms/hf/2026-12-10/d6/scagi--halo-gemma4-12b-maths-lora-v2/index.md) · google/gemma-4-12B-it
+- [SGIHACK/LeyDiag-BS6](../../_llms/hf/2026-12-10/13/sgihack--leydiag-bs6/index.md) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
+- [shaoon/V5_update_BenSub_Qwen3_5-1B_W10_LoRA_part_5](../../_llms/hf/2026-12-10/0c/shaoon--v5_update_bensub_qwen3_5-1b_w10_lora_part_5/index.md) · apache-2.0
+- [ShivamKumar8298/healthcare-qwen25-3b](../../_llms/hf/2026-12-10/e9/shivamkumar8298--healthcare-qwen25-3b/index.md) · Qwen/Qwen2.5-3B-Instruct
+- [siraxe/FUSION_ideogram_4.6](../../_llms/hf/2026-12-10/41/siraxe--fusion_ideogram_4.6/index.md) · ideogram-ai/Ideogram-4.6-dev-Comfy
+- [SJCaldwell/inkling-prime-v1](../../_llms/hf/2026-12-10/46/sjcaldwell--inkling-prime-v1/index.md) · thinkingmachines/Inkling-2-Mini
+- [skywithanothery/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-10/bd/skywithanothery--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [Snjy1728/pipelinedoctor-qwen2.5-1.5b-lora](../../_llms/hf/2026-12-10/01/snjy1728--pipelinedoctor-qwen2.5-1.5b-lora/index.md)
+- [sominseo06/wku-chatbot-run07](../../_llms/hf/2026-12-10/34/sominseo06--wku-chatbot-run07/index.md) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
+- [sovythoslab/SYTHS-1.0](../../_llms/hf/2026-12-10/10/sovythoslab--syths-1.0/index.md) · Qwen/Qwen3.5-2B
+- [srikanth235/centraid-assist-weights](../../_llms/hf/2026-12-10/be/srikanth235--centraid-assist-weights/index.md) · Qwen/Qwen3.5-0.8B · apache-2.0
+- [srini-t11/handwritten-math-latex-models](../../_llms/hf/2026-12-10/59/srini-t11--handwritten-math-latex-models/index.md) · other
+- [SungJoo/cradle-care-qwen4-dpo-lenctrl](../../_llms/hf/2026-12-10/4b/sungjoo--cradle-care-qwen4-dpo-lenctrl/index.md) · Qwen/Qwen4-35B-A3B
+- [SungJoo/cradle-care-qwen4-ft-dpo-lenctrl](../../_llms/hf/2026-12-10/7b/sungjoo--cradle-care-qwen4-ft-dpo-lenctrl/index.md) · SungJoo/cradle-dialogue-qwen4-35b-a3b
+- [SunnySo246/wan2-violinist-lora-1](../../_llms/hf/2026-12-10/42/sunnyso246--wan2-violinist-lora-1/index.md)
+- [swiftbotlabs/done-check-qwen3.5-2b-lora](../../_llms/hf/2026-12-10/8c/swiftbotlabs--done-check-qwen3.5-2b-lora/index.md) · Qwen/Qwen3.5-2B
+- [syth1230/wku-chatbot](../../_llms/hf/2026-12-10/29/syth1230--wku-chatbot/index.md) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
+- [tagboada/InfraFloodVQA](../../_llms/hf/2026-12-10/d1/tagboada--infrafloodvqa/index.md)
+- [TearCake/quasar-2b](../../_llms/hf/2026-12-10/e3/tearcake--quasar-2b/index.md) · Qwen/Qwen3.5-2B
+- [terracottahaniwa/anima-dpo-liquidai_d1-2b-lora](../../_llms/hf/2026-12-10/f5/terracottahaniwa--anima-dpo-liquidai_d1-2b-lora/index.md) · circlestone-labs/Anima
+- [ThalisAI/solstice-portrait-lora](../../_llms/hf/2026-12-10/00/thalisai--solstice-portrait-lora/index.md) · ThalisAI/solstice-80m-pixel-art
+- [ThalisAI/solstice-tileset-lora](../../_llms/hf/2026-12-10/fc/thalisai--solstice-tileset-lora/index.md) · ThalisAI/solstice-80m-pixel-art · apache-2.0
+- [thanhadc1/vlm-ocr-q35-mix-e1-lora](../../_llms/hf/2026-12-10/0c/thanhadc1--vlm-ocr-q35-mix-e1-lora/index.md) · unsloth/Qwen3.5-2B
+- [thanhadc1/vlm-ocr-q35-v16-e1-lora](../../_llms/hf/2026-12-10/80/thanhadc1--vlm-ocr-q35-v16-e1-lora/index.md) · unsloth/Qwen3.5-2B
+- [ThutXiDauOngBeLac/r-6d318d10](../../_llms/hf/2026-12-10/0b/thutxidauongbelac--r-6d318d10/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [ThutXiDauOngBeLac/r-e68b2a89](../../_llms/hf/2026-12-10/cb/thutxidauongbelac--r-e68b2a89/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [tigermkiii/qwen21-extract-v9](../../_llms/hf/2026-12-10/0b/tigermkiii--qwen21-extract-v9/index.md) · Qwen/Qwen-Image-2.1-Turbo · other
+- [tigermkiii/qwen21-remove](../../_llms/hf/2026-12-10/9f/tigermkiii--qwen21-remove/index.md) · Qwen/Qwen-Image-2.1-Turbo · other
+- [timothyngtinhang/qwen2.5-7b-birdsql-lora-full-lora](../../_llms/hf/2026-12-10/09/timothyngtinhang--qwen2.5-7b-birdsql-lora-full-lora/index.md)
+- [tleo/picochat_lora](../../_llms/hf/2026-12-10/9e/tleo--picochat_lora/index.md) · apache-2.0
+- [toba123/instrumentals-lora](../../_llms/hf/2026-12-10/4a/toba123--instrumentals-lora/index.md)
+- [TokenDanceLab/Qwen4-HyperAlignment](../../_llms/hf/2026-12-10/0e/tokendancelab--qwen4-hyperalignment/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [tranminhkhoi8407/qwen3-vl-2b-ocr-lora-v7-1-grpo](../../_llms/hf/2026-12-10/11/tranminhkhoi8407--qwen3-vl-2b-ocr-lora-v7-1-grpo/index.md)
+- [truongdogki/qwen2-vl-2b-ocr-lora](../../_llms/hf/2026-12-10/63/truongdogki--qwen2-vl-2b-ocr-lora/index.md) · unsloth/Qwen2-VL-2B-Instruct-unsloth-bnb-4bit
+- [twilios12/adaption_scamsuchaka_india_fraud_data](../../_llms/hf/2026-12-10/ef/twilios12--adaption_scamsuchaka_india_fraud_data/index.md) · Qwen/Qwen3.5-4B · other
+- [ubushaevv/llm-course-hw3-tinyllama-qlora](../../_llms/hf/2026-12-10/d7/ubushaevv--llm-course-hw3-tinyllama-qlora/index.md)
+- [ursuswh/psmith-qwen2.5-coder-7b-autoraft-v3](../../_llms/hf/2026-12-10/c9/ursuswh--psmith-qwen2.5-coder-7b-autoraft-v3/index.md)
+- [Usmonbek0001/gemma-3-1b-uzbek-colab](../../_llms/hf/2026-12-10/82/usmonbek0001--gemma-3-1b-uzbek-colab/index.md) · unsloth/gemma-3-1b-it-bnb-4bit
+- [vaquero-labs/quant-mini](../../_llms/hf/2026-12-10/9b/vaquero-labs--quant-mini/index.md)
+- [vedantswamy2004/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-10/20/vedantswamy2004--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [venusleeyous/xielinyue-moss-lora](../../_llms/hf/2026-12-10/d5/venusleeyous--xielinyue-moss-lora/index.md)
+- [vitamin-browser/futamura-26b](../../_llms/hf/2026-12-10/9d/vitamin-browser--futamura-26b/index.md)
+- [vitamin-browser/smeagol-594b](../../_llms/hf/2026-12-10/f3/vitamin-browser--smeagol-594b/index.md)
+- [vsvasconcelos/model_llama_tunado_lora_reclamacoes_uma_epoca](../../_llms/hf/2026-12-10/59/vsvasconcelos--model_llama_tunado_lora_reclamacoes_uma_epoca/index.md) · unsloth/Llama-3.1-8B-bnb-4bit · apache-2.0
+- [w0ne23/kanana-2-3b-alkong-yakkong-lora-r32](../../_llms/hf/2026-12-10/b5/w0ne23--kanana-2-3b-alkong-yakkong-lora-r32/index.md) · kakaocorp/kanana-2-3b-instruct
+- [wa3dbk/tune-mt-alexandria-gemma4-26b-a4b](../../_llms/hf/2026-12-10/66/wa3dbk--tune-mt-alexandria-gemma4-26b-a4b/index.md)
+- [wa3dbk/tune-mt-alexandria-gemma4-31b](../../_llms/hf/2026-12-10/7a/wa3dbk--tune-mt-alexandria-gemma4-31b/index.md)
+- [Wareeday/fin-sentiment-slm-lora](../../_llms/hf/2026-12-10/e3/wareeday--fin-sentiment-slm-lora/index.md) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
+- [WellDunDun/wakesym-4b-v1](../../_llms/hf/2026-12-10/84/welldundun--wakesym-4b-v1/index.md) · Qwen/Qwen3.5-4B · apache-2.0
+- [white111122223333/3051-assignment3-backward-20261211](../../_llms/hf/2026-12-10/2b/white111122223333--3051-assignment3-backward-20261211/index.md) · meta-llama/Llama-2-7b-chat-hf
+- [willalexm/laya-vision](../../_llms/hf/2026-12-10/c2/willalexm--laya-vision/index.md) · ModernVBERT/modernvbert
+- [Wingery/qwen3-vl-2b-ocr-v12-synthv4](../../_llms/hf/2026-12-10/aa/wingery--qwen3-vl-2b-ocr-v12-synthv4/index.md)
+- [Wingery/qwen3-vl-2b-ocr-v13a-v3patched](../../_llms/hf/2026-12-10/c2/wingery--qwen3-vl-2b-ocr-v13a-v3patched/index.md)
+- [Wingery/qwen3-vl-2b-ocr-v13b-v4patched](../../_llms/hf/2026-12-10/85/wingery--qwen3-vl-2b-ocr-v13b-v4patched/index.md)
+- [Wingery/qwen3-vl-2b-ocr-v15-v3clean](../../_llms/hf/2026-12-10/f0/wingery--qwen3-vl-2b-ocr-v15-v3clean/index.md)
+- [Wingery/qwen3-vl-2b-ocr-v16-v3cleannew](../../_llms/hf/2026-12-10/a3/wingery--qwen3-vl-2b-ocr-v16-v3cleannew/index.md)
+- [Wingery/qwen3-vl-2b-ocr-v17-v3mix2000](../../_llms/hf/2026-12-10/09/wingery--qwen3-vl-2b-ocr-v17-v3mix2000/index.md)
+- [Wingery/qwen3-vl-2b-ocr-v19-v3css2800](../../_llms/hf/2026-12-10/69/wingery--qwen3-vl-2b-ocr-v19-v3css2800/index.md)
+- [wolframko/Strelka-S1-30M](../../_llms/hf/2026-12-10/bd/wolframko--strelka-s1-30m/index.md)
+- [xeditai/xeditai-ctx](../../_llms/hf/2026-12-10/70/xeditai--xeditai-ctx/index.md)
+- [xeditai/xeditai-ctx-GGUF](../../_llms/hf/2026-12-10/a2/xeditai--xeditai-ctx-gguf/index.md) · xeditai/xeditai-ctx · apache-2.0
+- [yavin/lux-lens-4b-manufacturing-aware-v3.1](../../_llms/hf/2026-12-10/83/yavin--lux-lens-4b-manufacturing-aware-v3.1/index.md) · Qwen/Qwen3.5-4B · mit
+- [yavin/lux-lens-4b-nominal-only-v3.1](../../_llms/hf/2026-12-10/d8/yavin--lux-lens-4b-nominal-only-v3.1/index.md) · Qwen/Qwen3.5-4B · mit
+- [YCH0924/llama2-7b-chat-humpback-lima](../../_llms/hf/2026-12-10/81/ych0924--llama2-7b-chat-humpback-lima/index.md) · meta-llama/Llama-2-7b-chat-hf · llama2
+- [yojun313/korean-name-pattern-classification](../../_llms/hf/2026-12-10/f3/yojun313--korean-name-pattern-classification/index.md) · Qwen/Qwen3-0.6B-Base
+- [zzongyoo/baekbanjang-qwen3.5-2b-lora](../../_llms/hf/2026-12-10/1a/zzongyoo--baekbanjang-qwen3.5-2b-lora/index.md) · Qwen/Qwen3.5-2B
 
 ## [2026-12-09](../../_llms/hf/2026-12-09/README.md) · 341
 
-- [01choco/qwen3-strategy-checkpoint-3400](https://huggingface.co/01choco/qwen3-strategy-checkpoint-3400) · Qwen/Qwen3-4B-Instruct-2507
-- [1Manu/kicad-reviewer-qwen2.5-3b](https://huggingface.co/1Manu/kicad-reviewer-qwen2.5-3b) · Qwen/Qwen2.5-3B-Instruct
-- [24Gowtham/amigo-lora-ffmpeg-editor](https://huggingface.co/24Gowtham/amigo-lora-ffmpeg-editor) · unsloth/Qwen3-1.7B-bnb-4bit · apache-2.0
-- [24Gowtham/amigo-lora-scriptwriter](https://huggingface.co/24Gowtham/amigo-lora-scriptwriter) · unsloth/Qwen3-1.7B-bnb-4bit · apache-2.0
-- [24Gowtham/amigo-lora-visual-grabber](https://huggingface.co/24Gowtham/amigo-lora-visual-grabber) · unsloth/Qwen3-1.7B-bnb-4bit · apache-2.0
-- [3pehr31/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/3pehr31/smollm2-finetuned-chat-instruct-lora-adapters)
-- [a290/NLE-1.0](https://huggingface.co/a290/NLE-1.0)
-- [aaljuaid97/qwen3-4b-arabic-banking-lora](https://huggingface.co/aaljuaid97/qwen3-4b-arabic-banking-lora) · unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit
-- [abigail79/kanana-1.5-8b-instruct-2505-Persona-LORA](https://huggingface.co/abigail79/kanana-1.5-8b-instruct-2505-Persona-LORA) · kakaocorp/kanana-1.5-8b-instruct-2505
-- [AcademiaSD/Ideogram-4.6-dev-NF4-for-LoRA-Training](https://huggingface.co/AcademiaSD/Ideogram-4.6-dev-NF4-for-LoRA-Training) · ideogram-ai/Ideogram-4.6-dev
-- [aceinovah/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/aceinovah/smollm2-finetuned-chat-instruct-lora-adapters)
-- [adnermo/sts2-event-art-qwen-image-2512-lora](https://huggingface.co/adnermo/sts2-event-art-qwen-image-2512-lora) · Qwen/Qwen-Image-2512
-- [ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e3](https://huggingface.co/ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e3) · meta-llama/Llama-3.1-8B-Instruct
-- [aicodeking2/panda-1](https://huggingface.co/aicodeking2/panda-1) · Qwen/Qwen4-35B-A3B
-- [ajay-pundir/bns-code](https://huggingface.co/ajay-pundir/bns-code)
-- [akhaliq/Ideogram-4.6-dev-TurboTime](https://huggingface.co/akhaliq/Ideogram-4.6-dev-TurboTime) · ideogram-ai/Ideogram-4.6-dev
-- [albralemam/akkah-bonsai-9b](https://huggingface.co/albralemam/akkah-bonsai-9b) · prism-ml/Ternary-Bonsai-2-9B-gguf · apache-2.0
-- [Alice2266/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/Alice2266/smollm2-finetuned-chat-instruct-lora-adapters)
-- [Alinaliz/labmate-qwen3-4b-lora](https://huggingface.co/Alinaliz/labmate-qwen3-4b-lora) · Qwen/Qwen3-4B-Instruct-2507
-- [AlKhru/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/AlKhru/smollm2-finetuned-chat-instruct-lora-adapters)
-- [allamsudhakar/granite-select-v1](https://huggingface.co/allamsudhakar/granite-select-v1) · ibm-granite/granite-3.1-2b-instruct
-- [AmirhosseinAbaskohi/PLAR-Qwen3-VL-4B-Thinking](https://huggingface.co/AmirhosseinAbaskohi/PLAR-Qwen3-VL-4B-Thinking) · Qwen/Qwen3-VL-4B-Thinking
-- [AngryBandera/mamaylm-4b-ukr-math-pot-lora](https://huggingface.co/AngryBandera/mamaylm-4b-ukr-math-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [Anon170/LFM3-1.7B-RP](https://huggingface.co/Anon170/LFM3-1.7B-RP) · LiquidAI/LFM3-1.7B-Base
-- [Antajitters/held-out-rules-current-3242-s1-cot](https://huggingface.co/Antajitters/held-out-rules-current-3242-s1-cot) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
-- [Antajitters/held-out-rules-current-3242-s1-nocot](https://huggingface.co/Antajitters/held-out-rules-current-3242-s1-nocot) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
-- [Antajitters/held-out-rules-current-3242-s2-cot](https://huggingface.co/Antajitters/held-out-rules-current-3242-s2-cot) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
-- [Antajitters/held-out-rules-current-3242-s2-nocot](https://huggingface.co/Antajitters/held-out-rules-current-3242-s2-nocot) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
-- [Antajitters/held-out-rules-current-3242-s3-cot](https://huggingface.co/Antajitters/held-out-rules-current-3242-s3-cot) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
-- [Antajitters/held-out-rules-current-3242-s3-nocot](https://huggingface.co/Antajitters/held-out-rules-current-3242-s3-nocot) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
-- [Antajitters/held-out-rules-current-3242-s4-cot](https://huggingface.co/Antajitters/held-out-rules-current-3242-s4-cot) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
-- [Antajitters/held-out-rules-current-3242-s4-nocot](https://huggingface.co/Antajitters/held-out-rules-current-3242-s4-nocot) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
-- [antony-pk/LFM3-1.7B-erpnext-sql-v1](https://huggingface.co/antony-pk/LFM3-1.7B-erpnext-sql-v1) · LiquidAI/LFM3-1.7B
-- [anxbrt/gpt-oss-20b-token-diet-ckpt250](https://huggingface.co/anxbrt/gpt-oss-20b-token-diet-ckpt250)
-- [Anya23/udm_qwen3.5-2b_sft_sents_v2_1925](https://huggingface.co/Anya23/udm_qwen3.5-2b_sft_sents_v2_1925) · Qwen/Qwen3.5-2B
-- [Anya23/udm_qwen3.5-2b_sft_sents_v2_3850](https://huggingface.co/Anya23/udm_qwen3.5-2b_sft_sents_v2_3850) · Qwen/Qwen3.5-2B
-- [Anya23/udm_qwen3.5-2b_sft_sents_v2_6600](https://huggingface.co/Anya23/udm_qwen3.5-2b_sft_sents_v2_6600) · Qwen/Qwen3.5-2B
-- [Anya23/udm_qwen3.5-2b_sft_sents_v2_7700](https://huggingface.co/Anya23/udm_qwen3.5-2b_sft_sents_v2_7700) · Qwen/Qwen3.5-2B
-- [apd-ekong/tiny-shakespeare-lora-sft](https://huggingface.co/apd-ekong/tiny-shakespeare-lora-sft) · apd-ekong/tiny-shakespeare-2
-- [aramiskessler/meddroid-v9-v6-hallmark-lora](https://huggingface.co/aramiskessler/meddroid-v9-v6-hallmark-lora)
-- [aramiskessler/meddroid-v9-v6-sft-lora](https://huggingface.co/aramiskessler/meddroid-v9-v6-sft-lora)
-- [arm23/smollm2-135m-smoltalk-hw10-lora](https://huggingface.co/arm23/smollm2-135m-smoltalk-hw10-lora)
-- [aryatyara/aryai-cyber-flux-lora](https://huggingface.co/aryatyara/aryai-cyber-flux-lora) · unsloth/Qwen3-4B-unsloth-bnb-4bit
-- [assiles05/tourisme-maroc-2030-lora](https://huggingface.co/assiles05/tourisme-maroc-2030-lora) · Qwen/Qwen2.5-3B-Instruct · other
-- [atharvashahane28/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/atharvashahane28/smollm2-finetuned-chat-instruct-lora-adapters)
-- [atmr/razorbar-llama-3.2-3b-GGUF](https://huggingface.co/atmr/razorbar-llama-3.2-3b-GGUF) · unsloth/Llama-3.2-3B-Instruct · llama3.2
-- [Audhwer/paci-mt-byt5](https://huggingface.co/Audhwer/paci-mt-byt5) · google/byt5-base
-- [b3nwit/chandra-ocr-2-santa-lora](https://huggingface.co/b3nwit/chandra-ocr-2-santa-lora) · datalab-to/chandra-ocr-2 · openrail
-- [BAHE4KA/Nika-Gemma-4-E4B-Continuity](https://huggingface.co/BAHE4KA/Nika-Gemma-4-E4B-Continuity) · huihui-ai/Huihui-gemma-4-E4B-it-abliterated
-- [bassatbassat/pe-core-b16-person-text-retrieval-v2](https://huggingface.co/bassatbassat/pe-core-b16-person-text-retrieval-v2) · timm/PE-Core-B-16 · other
-- [benjuntilla/Ministral-3-8B-Instruct-2512-name-pronunciation-lora](https://huggingface.co/benjuntilla/Ministral-3-8B-Instruct-2512-name-pronunciation-lora)
-- [bhnoc/AQLight](https://huggingface.co/bhnoc/AQLight)
-- [bhnoc/AQLight-LoRA](https://huggingface.co/bhnoc/AQLight-LoRA) · Qwen/Qwen2.5-Coder-7B-Instruct · apache-2.0
-- [bjorndharma/belegfluss-qwen3-vl-2b-invoice](https://huggingface.co/bjorndharma/belegfluss-qwen3-vl-2b-invoice) · Qwen/Qwen3-VL-2B-Instruct
-- [BRaia-Startup/BRaia-4B-v8.1](https://huggingface.co/BRaia-Startup/BRaia-4B-v8.1)
-- [brijenraval/lora-weights](https://huggingface.co/brijenraval/lora-weights)
-- [byjameson/atom-zero-1.5b-chat-identity-lora](https://huggingface.co/byjameson/atom-zero-1.5b-chat-identity-lora) · byjameson/atom-zero-1.5b
-- [ByteTensor413/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/ByteTensor413/smollm2-finetuned-chat-instruct-lora-adapters)
-- [CanadaApollo6/Qwen4-35B-A3B-pi-adapted](https://huggingface.co/CanadaApollo6/Qwen4-35B-A3B-pi-adapted) · Qwen/Qwen4-35B-A3B
-- [cebeuq/krea-2-omni-v1](https://huggingface.co/cebeuq/krea-2-omni-v1) · krea/Krea-2-Raw
-- [Chi1t0n/qwen3-8b-disco-sft-v1-lora](https://huggingface.co/Chi1t0n/qwen3-8b-disco-sft-v1-lora) · Qwen/Qwen3-8B · apache-2.0
-- [CladeTeam/Ouroboros-1.2B-PETase](https://huggingface.co/CladeTeam/Ouroboros-1.2B-PETase) · CladeTeam/Ouroboros-1.2B
-- [cnupo23/qwen3.8-27b-kiom-lora](https://huggingface.co/cnupo23/qwen3.8-27b-kiom-lora) · Qwen/Qwen3.8-27B
-- [Coldstack/agency-photo-retouch-v1](https://huggingface.co/Coldstack/agency-photo-retouch-v1) · black-forest-labs/FLUX.2-klein-base-4B
-- [Coldstack/agency-photo-retouch-v2](https://huggingface.co/Coldstack/agency-photo-retouch-v2) · black-forest-labs/FLUX.2-klein-base-4B
-- [Coldstack/code-debloat-v1-9b](https://huggingface.co/Coldstack/code-debloat-v1-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [Coldstack/editorial-photo-natural-v2](https://huggingface.co/Coldstack/editorial-photo-natural-v2) · black-forest-labs/FLUX.2-klein-base-4B
-- [Coldstack/invoice-extract-v2-9b](https://huggingface.co/Coldstack/invoice-extract-v2-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [crazyizzy/architectural-callusing-zig-3b](https://huggingface.co/crazyizzy/architectural-callusing-zig-3b) · Qwen/Qwen2.5-Coder-3B-Instruct · apache-2.0
-- [cuongquangnam/qwen3-4b-lora](https://huggingface.co/cuongquangnam/qwen3-4b-lora)
-- [DamiaPoquet/Qwen4-35B-A3B-SecOps-LoRA](https://huggingface.co/DamiaPoquet/Qwen4-35B-A3B-SecOps-LoRA) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [DangDanDan/qwen2vl-2b-htkt-ocr-lora-v0](https://huggingface.co/DangDanDan/qwen2vl-2b-htkt-ocr-lora-v0)
-- [DarrenC26/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/DarrenC26/smollm2-finetuned-chat-instruct-lora-adapters)
-- [darrenn06/hw10-smollm2-lora](https://huggingface.co/darrenn06/hw10-smollm2-lora)
-- [dchaitanyapavan/localflow-cleanup-qwen3-0.6b-8bit](https://huggingface.co/dchaitanyapavan/localflow-cleanup-qwen3-0.6b-8bit) · Qwen/Qwen3-0.6B
-- [dchaitanyapavan/localflow-cleanup-qwen3-0.6b-bf16](https://huggingface.co/dchaitanyapavan/localflow-cleanup-qwen3-0.6b-bf16) · Qwen/Qwen3-0.6B
-- [dchaitanyapavan/localflow-cleanup-qwen3-0.6b-lora](https://huggingface.co/dchaitanyapavan/localflow-cleanup-qwen3-0.6b-lora) · Qwen/Qwen3-0.6B · apache-2.0
-- [decxex/llama-homologa-lora](https://huggingface.co/decxex/llama-homologa-lora)
-- [dhvgop/gemma-3-4b-it-uk-school-math-lora](https://huggingface.co/dhvgop/gemma-3-4b-it-uk-school-math-lora) · unsloth/gemma-3-4b-it
-- [dianaluoh/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/dianaluoh/smollm2-finetuned-chat-instruct-lora-adapters)
-- [Dieu02/vn-hr-qwen25-7b-lora-v2](https://huggingface.co/Dieu02/vn-hr-qwen25-7b-lora-v2) · unsloth/Qwen2.5-7B-Instruct-bnb-4bit
-- [difanjiao/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/difanjiao/smollm2-finetuned-chat-instruct-lora-adapters)
-- [dnguyen73/wan2.2_i2v_A14b_low_noise_lora](https://huggingface.co/dnguyen73/wan2.2_i2v_A14b_low_noise_lora)
-- [dongho0927/qwen3vl-2b-korean-receipt-lora](https://huggingface.co/dongho0927/qwen3vl-2b-korean-receipt-lora)
-- [drac007/onneshon-qwen35-9b-lora](https://huggingface.co/drac007/onneshon-qwen35-9b-lora)
-- [drahmedhussein/madar-qwen2.5-0.5b-lora](https://huggingface.co/drahmedhussein/madar-qwen2.5-0.5b-lora)
-- [dunno-mrgrt/MamayLM-4B-grade5-math-uk-lora](https://huggingface.co/dunno-mrgrt/MamayLM-4B-grade5-math-uk-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [e-p-i-t-o-m-e/reader-2k-mix50-s55](https://huggingface.co/e-p-i-t-o-m-e/reader-2k-mix50-s55) · unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit
-- [e-p-i-t-o-m-e/reader-2k-mix80-s55](https://huggingface.co/e-p-i-t-o-m-e/reader-2k-mix80-s55) · unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit
-- [e-p-i-t-o-m-e/reader-5k-mix80-s55](https://huggingface.co/e-p-i-t-o-m-e/reader-5k-mix80-s55) · unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit
-- [Edassy81/madar-dispatch-qwen2.5-0.5b-lora](https://huggingface.co/Edassy81/madar-dispatch-qwen2.5-0.5b-lora)
-- [Egzakta/Kvark-Sparkle-2.1-35B-A3B-LoRA](https://huggingface.co/Egzakta/Kvark-Sparkle-2.1-35B-A3B-LoRA) · Qwen/Qwen4-35B-A3B
-- [ehfdlclsrn/kanana-1.5-8b-instruct-2505-Persona-LORA](https://huggingface.co/ehfdlclsrn/kanana-1.5-8b-instruct-2505-Persona-LORA) · kakaocorp/kanana-1.5-8b-instruct-2505
-- [electroglyph/Qwen4-35B-A3B-uncensored5-LoRA](https://huggingface.co/electroglyph/Qwen4-35B-A3B-uncensored5-LoRA) · Qwen/Qwen4-35B-A3B
-- [Eric1932/Qwen3.5-2B-geometry-rft-lora](https://huggingface.co/Eric1932/Qwen3.5-2B-geometry-rft-lora) · Qwen/Qwen3.5-2B · apache-2.0
-- [fashiolabs/fashio-flatlay-to-model](https://huggingface.co/fashiolabs/fashio-flatlay-to-model)
-- [feignOP/flan-t5-large-news-headlines-lora](https://huggingface.co/feignOP/flan-t5-large-news-headlines-lora) · google/flan-t5-large · mit
-- [garciarsdiego/qwenjusv4](https://huggingface.co/garciarsdiego/qwenjusv4)
-- [geonmin-kim/d3-a2d-robodojo-lora](https://huggingface.co/geonmin-kim/d3-a2d-robodojo-lora) · vllm-sr/d3
-- [gerrypeng/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/gerrypeng/smollm2-finetuned-chat-instruct-lora-adapters)
-- [ghazarabbani/ghaza-qwen2.5-7b-multitask-lora](https://huggingface.co/ghazarabbani/ghaza-qwen2.5-7b-multitask-lora) · unsloth/Qwen2.5-7B-Instruct · apache-2.0
-- [hellcharm/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/hellcharm/smollm2-finetuned-chat-instruct-lora-adapters)
-- [hoangquocvietuet/sailor2-8b-viet-unwrap-v6](https://huggingface.co/hoangquocvietuet/sailor2-8b-viet-unwrap-v6) · sail/Sailor2-8B-Chat · apache-2.0
-- [hoangquocvietuet/sailor2-8b-viet-unwrap-v7](https://huggingface.co/hoangquocvietuet/sailor2-8b-viet-unwrap-v7) · sail/Sailor2-8B-Chat
-- [HoloFusion/Frank](https://huggingface.co/HoloFusion/Frank) · black-forest-labs/FLUX.1-dev · apache-2.0
-- [Holynou/Melkor_Mancin_Style_V6_20_Anima](https://huggingface.co/Holynou/Melkor_Mancin_Style_V6_20_Anima) · circlestone-labs/Anima-Base-v1.0-Diffusers · unknown
-- [houlahoula/houla-dungeon-2b-GGUF](https://huggingface.co/houlahoula/houla-dungeon-2b-GGUF) · Qwen/Qwen3.5-2B
-- [houlahoula/houla-eddie-0.8b-GGUF](https://huggingface.co/houlahoula/houla-eddie-0.8b-GGUF) · Qwen/Qwen3.5-0.8B · apache-2.0
-- [houlahoula/houla-eddie-2b-GGUF](https://huggingface.co/houlahoula/houla-eddie-2b-GGUF) · Qwen/Qwen3.5-2B · apache-2.0
-- [howxyz/Llama-3.2-3B-MultiWOZ2.2-DST-QLoRA](https://huggingface.co/howxyz/Llama-3.2-3B-MultiWOZ2.2-DST-QLoRA) · meta-llama/Llama-3.2-3B-Instruct
-- [huangshaoze2004/qwen3-4b-solvent-selection](https://huggingface.co/huangshaoze2004/qwen3-4b-solvent-selection) · Qwen/Qwen3-4B-Instruct-2507 · apache-2.0
-- [hujuying/Asian-Mix-Lora](https://huggingface.co/hujuying/Asian-Mix-Lora)
-- [hwaking/qwen3.5-9b-scin-vlm-cot-v4-lora](https://huggingface.co/hwaking/qwen3.5-9b-scin-vlm-cot-v4-lora) · hwaking/qwen3.5-9b-med-cot
-- [Hyuks2526/qwen3.5-2b-omr](https://huggingface.co/Hyuks2526/qwen3.5-2b-omr)
-- [IAmGodIAm/logsqueezer-gemma-3-4b-lora](https://huggingface.co/IAmGodIAm/logsqueezer-gemma-3-4b-lora) · google/gemma-3-4b-it · gemma
-- [IAmGodIAm/recon20-api-breaking-change-lora](https://huggingface.co/IAmGodIAm/recon20-api-breaking-change-lora) · mistralai/Ministral-3-8B-Instruct-2512-BF16 · apache-2.0
-- [IAmGodIAm/yesgate-gemma-3-4b-lora](https://huggingface.co/IAmGodIAm/yesgate-gemma-3-4b-lora) · google/gemma-3-4b-it · gemma
-- [IceySal/csc413-hw10-smollm2-135m-lora](https://huggingface.co/IceySal/csc413-hw10-smollm2-135m-lora)
-- [InaIshu/whisper-small-hindi-lora](https://huggingface.co/InaIshu/whisper-small-hindi-lora)
-- [irenediezgarcia/Gemma-4-E4B-it_MEDICLARO_qLoRA](https://huggingface.co/irenediezgarcia/Gemma-4-E4B-it_MEDICLARO_qLoRA) · google/gemma-4-E4B-it
-- [isbondarev/mistral-7b-instruct-v0.3-adapter-sql](https://huggingface.co/isbondarev/mistral-7b-instruct-v0.3-adapter-sql) · mistralai/Mistral-7B-Instruct-v0.3
-- [IteraCompute/IteraCoder-0.8B-Adaptive](https://huggingface.co/IteraCompute/IteraCoder-0.8B-Adaptive)
-- [IteraCompute/IteraCoder-2B-Adaptive](https://huggingface.co/IteraCompute/IteraCoder-2B-Adaptive)
-- [itscooperl/my-lora-adapter](https://huggingface.co/itscooperl/my-lora-adapter)
-- [jagadheeshc/qwen3-8b-tanglish-Q5_K_M-GGUF](https://huggingface.co/jagadheeshc/qwen3-8b-tanglish-Q5_K_M-GGUF) · sugiv/qwen3-8b-tanglish
-- [JamsilMonkey/gemma4-e4b-auslaw-v0.1](https://huggingface.co/JamsilMonkey/gemma4-e4b-auslaw-v0.1) · mlx-community/gemma-4-e4b-it-OptiQ-4bit
-- [jatin5432/adaption_clinical_lab_handover](https://huggingface.co/jatin5432/adaption_clinical_lab_handover) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
-- [JGame3/qwen3-vl-4b-instruct-lora-20261209-1418](https://huggingface.co/JGame3/qwen3-vl-4b-instruct-lora-20261209-1418) · Qwen/Qwen3-VL-4B-Instruct
-- [JGame3/qwen3.5-9b-lora-20261209-1517](https://huggingface.co/JGame3/qwen3.5-9b-lora-20261209-1517) · Qwen/Qwen3.5-9B
-- [JGame3/qwen3.8-27b-lora-20261209-1631](https://huggingface.co/JGame3/qwen3.8-27b-lora-20261209-1631) · Qwen/Qwen3.8-27B
-- [jhlee0923/kanana-1.5-8b-instruct-2505-Persona-LORA](https://huggingface.co/jhlee0923/kanana-1.5-8b-instruct-2505-Persona-LORA) · kakaocorp/kanana-1.5-8b-instruct-2505
-- [jhlyu/aiwa_ces_r1](https://huggingface.co/jhlyu/aiwa_ces_r1) · Qwen/Qwen3.6-35B-A3B · apache-2.0
-- [JinyoungMeister/kanana-1.5-8b-instruct-2505-Persona-LORA](https://huggingface.co/JinyoungMeister/kanana-1.5-8b-instruct-2505-Persona-LORA) · kakaocorp/kanana-1.5-8b-instruct-2505
-- [jjrussell10/inkling2-mini-slop-dG2](https://huggingface.co/jjrussell10/inkling2-mini-slop-dG2) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [jrderez24/Llama-3.2-1B-Instruct-numeric-copy-digit](https://huggingface.co/jrderez24/Llama-3.2-1B-Instruct-numeric-copy-digit) · meta-llama/Llama-3.2-1B-Instruct · llama3.2
-- [jrderez24/Llama-3.2-1B-Instruct-numeric-copy-native](https://huggingface.co/jrderez24/Llama-3.2-1B-Instruct-numeric-copy-native) · meta-llama/Llama-3.2-1B-Instruct · llama3.2
-- [julianh65/belief-poker-lora](https://huggingface.co/julianh65/belief-poker-lora) · Qwen/Qwen3-4B-Instruct-2507 · apache-2.0
-- [JunjieYuyao/cangjie-coder-7b-lora](https://huggingface.co/JunjieYuyao/cangjie-coder-7b-lora) · Qwen/Qwen2.5-Coder-7B-Instruct · apache-2.0
-- [kacytran1122/fluent-ontap-qwen36-35b-a3b-q8](https://huggingface.co/kacytran1122/fluent-ontap-qwen36-35b-a3b-q8) · Qwen/Qwen3.6-35B-A3B · apache-2.0
-- [kacytran1122/fluent-pro-quiz-qwen36-35b-a3b](https://huggingface.co/kacytran1122/fluent-pro-quiz-qwen36-35b-a3b) · Qwen/Qwen3.6-35B-A3B · apache-2.0
-- [Kai-li-dev/Zunft-Gemma4-CPT-LoRA](https://huggingface.co/Kai-li-dev/Zunft-Gemma4-CPT-LoRA) · google/gemma-4-12B-it · cc-by-nc-4.0
-- [kebeai/20261209-00-ai-self-improvement-curve](https://huggingface.co/kebeai/20261209-00-ai-self-improvement-curve) · Qwen/Qwen3-0.6B-Base · apache-2.0
-- [kenny-tran/distilbert-lora-practice](https://huggingface.co/kenny-tran/distilbert-lora-practice) · distilbert/distilbert-base-uncased
-- [kerriwei/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/kerriwei/smollm2-finetuned-chat-instruct-lora-adapters)
-- [kien-droid/qwen2vl-2b-htkt-ocr-lora-v1](https://huggingface.co/kien-droid/qwen2vl-2b-htkt-ocr-lora-v1)
-- [kimjihuin/kiosk-guide-qwen2.5-vl-3b-lora](https://huggingface.co/kimjihuin/kiosk-guide-qwen2.5-vl-3b-lora) · Qwen/Qwen2.5-VL-3B-Instruct · other
-- [Kiriti-Ray/schema-doc-vlm](https://huggingface.co/Kiriti-Ray/schema-doc-vlm)
-- [Krautava/andi_rapunzel](https://huggingface.co/Krautava/andi_rapunzel) · black-forest-labs/FLUX.1-dev · other
-- [Kukurudza-Viktoria/mamaylm-ua-math-pot-lora](https://huggingface.co/Kukurudza-Viktoria/mamaylm-ua-math-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [kukutx/qwen3-0.6b-order-extract](https://huggingface.co/kukutx/qwen3-0.6b-order-extract) · Qwen/Qwen3-0.6B · apache-2.0
-- [KyDong/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/KyDong/smollm2-finetuned-chat-instruct-lora-adapters)
-- [leeju122/sd15-lora-r16-s1600-joseon](https://huggingface.co/leeju122/sd15-lora-r16-s1600-joseon) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [leeuyu/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/leeuyu/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [Leon1000/Krea-2-Sint-Albedo-Tileable-Textures_Clone](https://huggingface.co/Leon1000/Krea-2-Sint-Albedo-Tileable-Textures_Clone) · krea/Krea-2-Turbo
-- [Leon1000/Krea-2-Sint-Isometric-LoRA_Clone](https://huggingface.co/Leon1000/Krea-2-Sint-Isometric-LoRA_Clone) · krea/Krea-2-Turbo · other
-- [Leon1000/Krea-2-Sint-Pixel-Sprites-LoRA_Clone](https://huggingface.co/Leon1000/Krea-2-Sint-Pixel-Sprites-LoRA_Clone) · krea/Krea-2-Turbo · other
-- [lilialania/gemma-3-4b-ukrainian-math-lora](https://huggingface.co/lilialania/gemma-3-4b-ukrainian-math-lora)
-- [Lloydwqe23/gemma-3-4b-it-ukr-math-code-synth-lora](https://huggingface.co/Lloydwqe23/gemma-3-4b-it-ukr-math-code-synth-lora) · google/gemma-3-4b-it
-- [locht131/pi05_t50_cortex_lora_robotwin50_10ep](https://huggingface.co/locht131/pi05_t50_cortex_lora_robotwin50_10ep)
-- [locht131/pi05_t50_lora_robotwin50_10ep](https://huggingface.co/locht131/pi05_t50_lora_robotwin50_10ep)
-- [longlong2000216/BFS-Best-Face-Swap](https://huggingface.co/longlong2000216/BFS-Best-Face-Swap) · Qwen/Qwen-Image-2.1
-- [Lord-H4D3ZS/qwen4-neon-mythologia5.2-lora](https://huggingface.co/Lord-H4D3ZS/qwen4-neon-mythologia5.2-lora)
-- [Lumenth/lume-v1.0](https://huggingface.co/Lumenth/lume-v1.0)
-- [LynnFang00/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/LynnFang00/smollm2-finetuned-chat-instruct-lora-adapters)
-- [m123yt/Attestor-6.3](https://huggingface.co/m123yt/Attestor-6.3)
-- [machadovinish/llama_lora](https://huggingface.co/machadovinish/llama_lora) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
-- [MadB0i/astrotrust-qwen2.5-0.5b-lora](https://huggingface.co/MadB0i/astrotrust-qwen2.5-0.5b-lora)
-- [mahiru0612/mini-ocr-qwen3vl-2b-e04-ckpt40](https://huggingface.co/mahiru0612/mini-ocr-qwen3vl-2b-e04-ckpt40) · Qwen/Qwen3-VL-2B-Instruct
-- [makisekurisu-jp/MOSS-Image-SFT-Control-LoRA](https://huggingface.co/makisekurisu-jp/MOSS-Image-SFT-Control-LoRA)
-- [manoj07ar/LogicLoRA-Qwen3-4B](https://huggingface.co/manoj07ar/LogicLoRA-Qwen3-4B) · Qwen/Qwen3-4B · apache-2.0
-- [masoodd/qwen2.5-1.5b-roman-urdu-translit](https://huggingface.co/masoodd/qwen2.5-1.5b-roman-urdu-translit) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
-- [masoodd/qwen3-8b-roman-urdu-translit](https://huggingface.co/masoodd/qwen3-8b-roman-urdu-translit) · Qwen/Qwen3-8B-Base · apache-2.0
-- [mawbbot/mawbt-qwen05b-aspect](https://huggingface.co/mawbbot/mawbt-qwen05b-aspect)
-- [mawbbot/mawbt-qwen05b-intent](https://huggingface.co/mawbbot/mawbt-qwen05b-intent) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-langid](https://huggingface.co/mawbbot/mawbt-qwen05b-langid) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-trecqc](https://huggingface.co/mawbbot/mawbt-qwen05b-trecqc) · Qwen/Qwen2.5-0.5B
-- [Megajujun228/MamayLM-4B-ukr-math-pot](https://huggingface.co/Megajujun228/MamayLM-4B-ukr-math-pot)
-- [Megajujun228/MamayLM-4B-ukr-math-pot-lora](https://huggingface.co/Megajujun228/MamayLM-4B-ukr-math-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [Megajujun228/MamayLM-4B-ukr-math-pot-lora-A_distill](https://huggingface.co/Megajujun228/MamayLM-4B-ukr-math-pot-lora-A_distill)
-- [Megajujun228/MamayLM-4B-ukr-math-pot-lora-B_distill_synth](https://huggingface.co/Megajujun228/MamayLM-4B-ukr-math-pot-lora-B_distill_synth)
-- [Meosama/Qwen3-VL-2B-Instruct](https://huggingface.co/Meosama/Qwen3-VL-2B-Instruct) · Qwen/Qwen3-VL-2B-Instruct
-- [Meosama/qwen3-vl-2b-ocr-overnight](https://huggingface.co/Meosama/qwen3-vl-2b-ocr-overnight) · Qwen/Qwen3-VL-2B-Instruct
-- [Meosama/qwen3-vl-2b-ocr-svd-att](https://huggingface.co/Meosama/qwen3-vl-2b-ocr-svd-att) · Qwen/Qwen3-VL-2B-Instruct
-- [Meosama/qwen3-vl-2b-ocr-v1sft](https://huggingface.co/Meosama/qwen3-vl-2b-ocr-v1sft) · Qwen/Qwen3-VL-2B-Instruct
-- [Meosama/qwen3-vl-2b-ocr-v2patch](https://huggingface.co/Meosama/qwen3-vl-2b-ocr-v2patch) · Qwen/Qwen3-VL-2B-Instruct
-- [Meosama/qwen3-vl-2b-ocr-wise80](https://huggingface.co/Meosama/qwen3-vl-2b-ocr-wise80) · Qwen/Qwen3-VL-2B-Instruct
-- [merkav/qwen2.5-0.5b-barra-de-bar](https://huggingface.co/merkav/qwen2.5-0.5b-barra-de-bar) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
-- [mervinpraison/orpheus-3b-ljspeech-lora](https://huggingface.co/mervinpraison/orpheus-3b-ljspeech-lora) · unsloth/orpheus-3b-0.1-ft
-- [mervinpraison/sdxl-lora-sks-dog](https://huggingface.co/mervinpraison/sdxl-lora-sks-dog) · stabilityai/stable-diffusion-xl-base-1.0
-- [minhphune/qwen3-vl-2b-ocr-v10-stage2](https://huggingface.co/minhphune/qwen3-vl-2b-ocr-v10-stage2)
-- [MISLab-MiiSLab/pi05_grasp-fan_Le-010-10_15k_v1_Lora](https://huggingface.co/MISLab-MiiSLab/pi05_grasp-fan_Le-010-10_15k_v1_Lora)
-- [MK4-Research/Alkus-Resolve-27B-Abliterated-GGUF](https://huggingface.co/MK4-Research/Alkus-Resolve-27B-Abliterated-GGUF) · Qwen/Qwen3.8-27B · apache-2.0
-- [MOHDMUBASHIR/gemma-3-1b-it-squad2-lora-r8](https://huggingface.co/MOHDMUBASHIR/gemma-3-1b-it-squad2-lora-r8) · google/gemma-3-1b-it
-- [MOHDMUBASHIR/qwen2.5-1.5b-trading-agent-lora](https://huggingface.co/MOHDMUBASHIR/qwen2.5-1.5b-trading-agent-lora) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
-- [mradermacher/AMMiE-2B-GGUF](https://huggingface.co/mradermacher/AMMiE-2B-GGUF) · SpaceshipCreative/AMMiE-2B
-- [mradermacher/belegfluss-qwen3-vl-2b-invoice-GGUF](https://huggingface.co/mradermacher/belegfluss-qwen3-vl-2b-invoice-GGUF) · bjorndharma/belegfluss-qwen3-vl-2b-invoice
-- [mradermacher/ngo-nepali-dococr-4b-GGUF](https://huggingface.co/mradermacher/ngo-nepali-dococr-4b-GGUF) · nepalgetonline/ngo-nepali-dococr-4b
-- [mradermacher/ngo-nepali-edge-1.7b-GGUF](https://huggingface.co/mradermacher/ngo-nepali-edge-1.7b-GGUF)
-- [mradermacher/ngo-nepali-llm-4b-GGUF](https://huggingface.co/mradermacher/ngo-nepali-llm-4b-GGUF)
-- [mradermacher/Srida-v1-Qwen4-35B-TH-Uncensored-GGUF](https://huggingface.co/mradermacher/Srida-v1-Qwen4-35B-TH-Uncensored-GGUF) · botnick/Srida-v1-Qwen4-35B-TH-Uncensored
-- [mradermacher/Srida-v1-Qwen4-35B-TH-Uncensored-i1-GGUF](https://huggingface.co/mradermacher/Srida-v1-Qwen4-35B-TH-Uncensored-i1-GGUF) · botnick/Srida-v1-Qwen4-35B-TH-Uncensored
-- [munichlogiclab/halo-minecraft-gpt-oss-20b-lora](https://huggingface.co/munichlogiclab/halo-minecraft-gpt-oss-20b-lora)
-- [munichlogiclab/halo-minecraft-gpt-oss-20b-lora-resume](https://huggingface.co/munichlogiclab/halo-minecraft-gpt-oss-20b-lora-resume) · unsloth/gpt-oss-20b-BF16 · apache-2.0
-- [Musamaloo/hausa-en-lora-coen870](https://huggingface.co/Musamaloo/hausa-en-lora-coen870) · apache-2.0
-- [nagatoquin/exusiai-new-covenant-anima-base-v1](https://huggingface.co/nagatoquin/exusiai-new-covenant-anima-base-v1) · cc-by-nc-4.0
-- [nagatoquin/kay-cerube-anima-base-v1](https://huggingface.co/nagatoquin/kay-cerube-anima-base-v1) · cc-by-nc-4.0
-- [nagatoquin/vesna-strivozha-anima-base-v1](https://huggingface.co/nagatoquin/vesna-strivozha-anima-base-v1) · cc-by-nc-4.0
-- [naman23231/kabir-doha-gemma4-e4b](https://huggingface.co/naman23231/kabir-doha-gemma4-e4b) · google/gemma-4-E4B-it
-- [NateBendt/Barry](https://huggingface.co/NateBendt/Barry) · black-forest-labs/FLUX.1-schnell · apache-2.0
-- [Nawazaz/qwen2.5-coder-1.5b-spider-qlora](https://huggingface.co/Nawazaz/qwen2.5-coder-1.5b-spider-qlora) · Qwen/Qwen2.5-Coder-1.5B-Instruct
-- [nchapman/Qwen4-35B-A3B-StyleTune-LoRA](https://huggingface.co/nchapman/Qwen4-35B-A3B-StyleTune-LoRA) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [NeelContractor/meme-joke-vlm](https://huggingface.co/NeelContractor/meme-joke-vlm) · Qwen/Qwen2.5-VL-3B-Instruct
-- [neko-114514/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/neko-114514/smollm2-finetuned-chat-instruct-lora-adapters)
-- [Nekodeus/neko-hindi7-sdxl-v1](https://huggingface.co/Nekodeus/neko-hindi7-sdxl-v1) · stabilityai/stable-diffusion-xl-base-1.0 · apache-2.0
-- [Neurips-2026-MLIntern-Repro/OpenPhysSymbol](https://huggingface.co/Neurips-2026-MLIntern-Repro/OpenPhysSymbol) · Qwen/Qwen2.5-VL-7B-Instruct
-- [nevin11/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/nevin11/smollm2-finetuned-chat-instruct-lora-adapters)
-- [nithinn23/mdh-assistant](https://huggingface.co/nithinn23/mdh-assistant) · unsloth/Qwen2.5-0.5B-Instruct
-- [nkntty/meddroid-v9-json-v2-lora](https://huggingface.co/nkntty/meddroid-v9-json-v2-lora)
-- [nkpz/Qwen4-BaseRP-0.1-LoRA](https://huggingface.co/nkpz/Qwen4-BaseRP-0.1-LoRA) · Qwen/Qwen4-35B-A3B
-- [Noahship/AutoETL-Coder-7B-LoRA](https://huggingface.co/Noahship/AutoETL-Coder-7B-LoRA) · Qwen/Qwen2.5-Coder-7B-Instruct
-- [NobaraK/qwen3-0.6b-token-loop-proofs](https://huggingface.co/NobaraK/qwen3-0.6b-token-loop-proofs) · Qwen/Qwen3-0.6B · apache-2.0
-- [nyanloss/low-rank-fine-tuning-spreads-narrow-behaviour](https://huggingface.co/nyanloss/low-rank-fine-tuning-spreads-narrow-behaviour)
-- [oatmilk31/quebecois-llama-3.1-8b-lora](https://huggingface.co/oatmilk31/quebecois-llama-3.1-8b-lora) · unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit
-- [OwenWang541/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/OwenWang541/smollm2-finetuned-chat-instruct-lora-adapters)
-- [pashoktond1/qwen3.5-0.8b-whole-turn-edit-v3](https://huggingface.co/pashoktond1/qwen3.5-0.8b-whole-turn-edit-v3) · Qwen/Qwen3.5-0.8B
-- [pedrohmvv/tcc-em-pxp-qwen3.5-2b-lora-mlx-8bit](https://huggingface.co/pedrohmvv/tcc-em-pxp-qwen3.5-2b-lora-mlx-8bit) · Qwen/Qwen3.5-2B
-- [Percykeith123/gemma4-stage-b-v3-lora-2](https://huggingface.co/Percykeith123/gemma4-stage-b-v3-lora-2) · google/gemma-4-26B-A4B-it
-- [PotatoLordsLaboratory/kev-4b-spudguard](https://huggingface.co/PotatoLordsLaboratory/kev-4b-spudguard) · Qwen/Qwen3.5-4B-Base
-- [ppegiosk/vr_mantis_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32](https://huggingface.co/ppegiosk/vr_mantis_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32)
-- [ppegiosk/vr_mantis_hilseg_ckptstats_masktrue_dexil_epoch3_rank32](https://huggingface.co/ppegiosk/vr_mantis_hilseg_ckptstats_masktrue_dexil_epoch3_rank32)
-- [praex/Velox-IV](https://huggingface.co/praex/Velox-IV) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [Praveenraja19/smolvlm-256m-voc2012-lora](https://huggingface.co/Praveenraja19/smolvlm-256m-voc2012-lora)
-- [Pravincoder/qwen2.5-7b-indian-legal-lora](https://huggingface.co/Pravincoder/qwen2.5-7b-indian-legal-lora) · unsloth/Qwen2.5-7B-Instruct-bnb-4bit
-- [Pseudoword/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/Pseudoword/smollm2-finetuned-chat-instruct-lora-adapters) · apache-2.0
-- [punpun-uoft/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/punpun-uoft/smollm2-finetuned-chat-instruct-lora-adapters)
-- [Qaadir/LoRA-Llama-3.2-1B-SQL](https://huggingface.co/Qaadir/LoRA-Llama-3.2-1B-SQL)
-- [qaraqara/darmm-ocr-kazakh-vl-3b](https://huggingface.co/qaraqara/darmm-ocr-kazakh-vl-3b) · Qwen/Qwen2.5-VL-3B-Instruct
-- [quachtohai/smollm2-1.7b-django-stage1-clean-lora](https://huggingface.co/quachtohai/smollm2-1.7b-django-stage1-clean-lora)
-- [quachtohai/smollm2-1.7b-django-stage2-923-lora](https://huggingface.co/quachtohai/smollm2-1.7b-django-stage2-923-lora)
-- [quachtohai/smollm2-1.7b-django-stage3-20k-lora](https://huggingface.co/quachtohai/smollm2-1.7b-django-stage3-20k-lora)
-- [Ralmashni129/daleelko-chat](https://huggingface.co/Ralmashni129/daleelko-chat) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
-- [Ram232008/CodeMentor-LoRA](https://huggingface.co/Ram232008/CodeMentor-LoRA)
-- [raunak2007/inkling2-mini-spider-sql](https://huggingface.co/raunak2007/inkling2-mini-spider-sql)
-- [raunak2007/muse-glimmer-30b-spider-sql](https://huggingface.co/raunak2007/muse-glimmer-30b-spider-sql)
-- [raunak2007/nemotron3.5-lightning-spider-sql](https://huggingface.co/raunak2007/nemotron3.5-lightning-spider-sql)
-- [rdsm/qwen4_hermes_tune-qwen4-35b-a3b-rl-v2-lora](https://huggingface.co/rdsm/qwen4_hermes_tune-qwen4-35b-a3b-rl-v2-lora)
-- [ReemAhmed317/madar-router-0.5b](https://huggingface.co/ReemAhmed317/madar-router-0.5b)
-- [renansantosmendes/SynapseAI-Qwen3-4B-LoRA-PyTorch-V0](https://huggingface.co/renansantosmendes/SynapseAI-Qwen3-4B-LoRA-PyTorch-V0) · unsloth/Qwen3-4B
-- [renxiong/DuetAvatar](https://huggingface.co/renxiong/DuetAvatar) · cc-by-nc-4.0
-- [ritwika96/qwen25-1.5b-sla-router-qlora](https://huggingface.co/ritwika96/qwen25-1.5b-sla-router-qlora) · Qwen/Qwen2.5-1.5B-Instruct
-- [Riz695/qwen2.5-0.5b-banking77-lora](https://huggingface.co/Riz695/qwen2.5-0.5b-banking77-lora) · Qwen/Qwen2.5-0.5B-Instruct
-- [rodders81/h-ilee](https://huggingface.co/rodders81/h-ilee) · krea/Krea-2-Raw · apache-2.0
-- [rodders81/m-rye](https://huggingface.co/rodders81/m-rye) · krea/Krea-2-Raw · apache-2.0
-- [ronantakizawa/Qwen3-4B-Japanese-Text2SQL](https://huggingface.co/ronantakizawa/Qwen3-4B-Japanese-Text2SQL)
-- [rrnadesu/anima-gakuen-idolmaster-loras](https://huggingface.co/rrnadesu/anima-gakuen-idolmaster-loras) · circlestone-labs/Anima
-- [RunningHubAI/rh-h3paint-style-lora](https://huggingface.co/RunningHubAI/rh-h3paint-style-lora)
-- [RunningHubAI/rh-hailey-lora](https://huggingface.co/RunningHubAI/rh-hailey-lora)
-- [RunningHubAI/rh-kiara-4-kr2-lora](https://huggingface.co/RunningHubAI/rh-kiara-4-kr2-lora)
-- [RunningHubAI/rh-krea2-027-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-027-2500-lora)
-- [RunningHubAI/rh-krea2-036-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-036-2500-lora)
-- [RunningHubAI/rh-krea2-059-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-059-2500-lora)
-- [RunningHubAI/rh-krea2-075-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-075-2500-lora)
-- [RunningHubAI/rh-krea2-076-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-076-2500-lora)
-- [RunningHubAI/rh-krea2-078-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-078-2500-lora)
-- [RunningHubAI/rh-krea2-128-3000-lora](https://huggingface.co/RunningHubAI/rh-krea2-128-3000-lora)
-- [RunningHubAI/rh-ls-silva-lora](https://huggingface.co/RunningHubAI/rh-ls-silva-lora)
-- [RunningHubAI/rh-lyz-1500-lora](https://huggingface.co/RunningHubAI/rh-lyz-1500-lora)
-- [RunningHubAI/rh-lyz-2000-lora](https://huggingface.co/RunningHubAI/rh-lyz-2000-lora)
-- [RunningHubAI/rh-nastyaaaaa-lora](https://huggingface.co/RunningHubAI/rh-nastyaaaaa-lora)
-- [RunningHubAI/rh-q-lora-2019621726740553730](https://huggingface.co/RunningHubAI/rh-q-lora-2019621726740553730)
-- [RunningHubAI/rh-viggle-remake-swap-lora.safetensors-lora](https://huggingface.co/RunningHubAI/rh-viggle-remake-swap-lora.safetensors-lora)
-- [RunningHubAI/rh-z-image-purple-satin-off-shoulder-lingerie-with-floral-prints-and-black-thigh-high-stock-lora](https://huggingface.co/RunningHubAI/rh-z-image-purple-satin-off-shoulder-lingerie-with-floral-prints-and-black-thigh-high-stock-lora)
-- [RunningHubAI/rh-zimage-lora-rodriga-lora](https://huggingface.co/RunningHubAI/rh-zimage-lora-rodriga-lora)
-- [saaaxxx/ward-watch-ministral-dolly-v1](https://huggingface.co/saaaxxx/ward-watch-ministral-dolly-v1) · mistralai/Ministral-3-8B-Instruct-2512-BF16
-- [safal26/mdh-assistant](https://huggingface.co/safal26/mdh-assistant) · unsloth/Qwen2.5-0.5B-Instruct
-- [Sanju1234567/rakuten-query-parser-3b-lora](https://huggingface.co/Sanju1234567/rakuten-query-parser-3b-lora)
-- [sazxt/Qwen4-35B-A3B-Cyber-GGUF](https://huggingface.co/sazxt/Qwen4-35B-A3B-Cyber-GGUF) · sergiogmn/Qwen4-35B-A3B-Cyber
-- [Sebbbbyyyy/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/Sebbbbyyyy/smollm2-finetuned-chat-instruct-lora-adapters)
-- [sews82/minhwa-jakhodo-lora](https://huggingface.co/sews82/minhwa-jakhodo-lora) · stable-diffusion-v1-5/stable-diffusion-v1-5
-- [shad0wse/kanana-1.5-8b-instruct-2505-Persona-LORA](https://huggingface.co/shad0wse/kanana-1.5-8b-instruct-2505-Persona-LORA) · kakaocorp/kanana-1.5-8b-instruct-2505
-- [shah-bakhsh/BalASR-Small](https://huggingface.co/shah-bakhsh/BalASR-Small) · openai/whisper-small · apache-2.0
-- [shennguyen/gemma4-e4b-nsfw-rp](https://huggingface.co/shennguyen/gemma4-e4b-nsfw-rp)
-- [shreeyadav06/IndicCounsel-Gemma4-31B-LoRA](https://huggingface.co/shreeyadav06/IndicCounsel-Gemma4-31B-LoRA) · google/gemma-4-31B-it
-- [sidian-Labs/Polite](https://huggingface.co/sidian-Labs/Polite) · Qwen/Qwen3.5-9B
-- [SidMI/mirror-lock-qwen2.5-1.5b-grpo](https://huggingface.co/SidMI/mirror-lock-qwen2.5-1.5b-grpo) · Qwen/Qwen2.5-1.5B-Instruct
-- [SiliconPsycheLabs/gate-anomaly-qwen3.5-2b-lora](https://huggingface.co/SiliconPsycheLabs/gate-anomaly-qwen3.5-2b-lora) · Qwen/Qwen3.5-2B · apache-2.0
-- [siraxe/3dhardware_ideogram_4.6](https://huggingface.co/siraxe/3dhardware_ideogram_4.6) · ideogram-ai/Ideogram-4.6-dev-Comfy
-- [Sleem247/Qwen1.5-0.5B-Chat-GrammarCorrection-Q4_K_M-GGUF](https://huggingface.co/Sleem247/Qwen1.5-0.5B-Chat-GrammarCorrection-Q4_K_M-GGUF) · thenewth/Qwen1.5-0.5B-Chat-GrammarCorrection
-- [sodaqqq/mamaylm-gemma-3-4b-ukr-math5-pot-lora](https://huggingface.co/sodaqqq/mamaylm-gemma-3-4b-ukr-math5-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [sophiamandryk/mamaylm-4b-ukr-math-pot-synth](https://huggingface.co/sophiamandryk/mamaylm-4b-ukr-math-pot-synth) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [sophiamandryk/mamaylm-4b-ukr-math-pot-synth-lora](https://huggingface.co/sophiamandryk/mamaylm-4b-ukr-math-pot-synth-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [soumyarupsarkar/Cyber-Frost-35B-FP8-Penance](https://huggingface.co/soumyarupsarkar/Cyber-Frost-35B-FP8-Penance)
-- [soumyarupsarkar/Qwen4-35B-A3B-OBLITERATED-Penance](https://huggingface.co/soumyarupsarkar/Qwen4-35B-A3B-OBLITERATED-Penance)
-- [Sowmipriya/moderation-lora](https://huggingface.co/Sowmipriya/moderation-lora)
-- [soyelshyngys7/solemate-intake-lora](https://huggingface.co/soyelshyngys7/solemate-intake-lora) · mlx-community/Qwen3.5-9B-4bit
-- [spyrojeff/cocotte-anima-lora](https://huggingface.co/spyrojeff/cocotte-anima-lora) · circlestone-labs/Anima · mit
-- [Suhail1011/qwen3-4b-entity-extraction-lora](https://huggingface.co/Suhail1011/qwen3-4b-entity-extraction-lora)
-- [SungJoo/cradle-care-qwen4-ft-dpo](https://huggingface.co/SungJoo/cradle-care-qwen4-ft-dpo) · SungJoo/cradle-dialogue-qwen4-35b-a3b
-- [Sup3rB/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/Sup3rB/smollm2-finetuned-chat-instruct-lora-adapters)
-- [Tamim-Iqbal-Fysal/qwen3.5-4b-banglish-to-bengali-lora](https://huggingface.co/Tamim-Iqbal-Fysal/qwen3.5-4b-banglish-to-bengali-lora) · unsloth/Qwen3.5-4B
-- [tanphongsudo/qwen35-2b-vlm-ocr-s1200-ep1-lora](https://huggingface.co/tanphongsudo/qwen35-2b-vlm-ocr-s1200-ep1-lora) · Qwen/Qwen3.5-2B
-- [tawkilt/LLaMA-3.1-8B-Kabyle-cpt-lora](https://huggingface.co/tawkilt/LLaMA-3.1-8B-Kabyle-cpt-lora) · llama3.1
-- [tawkilt/LLaMA-3.1-8B-Kabyle-cpt-lora-resumed](https://huggingface.co/tawkilt/LLaMA-3.1-8B-Kabyle-cpt-lora-resumed) · llama3.1
-- [Tejaswi271205/telugu-lora-adapter](https://huggingface.co/Tejaswi271205/telugu-lora-adapter) · Qwen/Qwen2.5-0.5B-Instruct
-- [Tejaswi271205/telugu-lora-adapter-v2](https://huggingface.co/Tejaswi271205/telugu-lora-adapter-v2) · Qwen/Qwen2.5-0.5B-Instruct
-- [telvenes/qwen4-35b-a3b-bokmal-lora](https://huggingface.co/telvenes/qwen4-35b-a3b-bokmal-lora) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [testhoon/kanana-1.5-8b-instruct-2505-Persona-LORA](https://huggingface.co/testhoon/kanana-1.5-8b-instruct-2505-Persona-LORA) · kakaocorp/kanana-1.5-8b-instruct-2505
-- [the-mitre-corporation/BUSTA-BB-Nemotron-3-Nano-GGUF](https://huggingface.co/the-mitre-corporation/BUSTA-BB-Nemotron-3-Nano-GGUF)
-- [Thelocallab/Qwen4-35B-A3B-Heretic-IQ4_XS-GGUF](https://huggingface.co/Thelocallab/Qwen4-35B-A3B-Heretic-IQ4_XS-GGUF) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [theundisputedgoat/naam-rerank](https://huggingface.co/theundisputedgoat/naam-rerank) · Qwen/Qwen3.5-2B
-- [thien19112008/vlm-ocr-baseline-v1](https://huggingface.co/thien19112008/vlm-ocr-baseline-v1)
-- [ThuMaster/qwen2.5-vl-7b-invoice-cord-lora](https://huggingface.co/ThuMaster/qwen2.5-vl-7b-invoice-cord-lora) · apache-2.0
-- [tinysunny/kanana-1.5-8b-instruct-2505-Persona-LORA](https://huggingface.co/tinysunny/kanana-1.5-8b-instruct-2505-Persona-LORA) · kakaocorp/kanana-1.5-8b-instruct-2505
-- [tranminhkhoi8407/qwen2-vl-2b-ocr-lora](https://huggingface.co/tranminhkhoi8407/qwen2-vl-2b-ocr-lora)
-- [tranminhkhoi8407/qwen3-vl-2b-ocr-lora](https://huggingface.co/tranminhkhoi8407/qwen3-vl-2b-ocr-lora)
-- [TroubleMutuva/ledgerlm-qwen2.5-1.5b-lora](https://huggingface.co/TroubleMutuva/ledgerlm-qwen2.5-1.5b-lora) · unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit
-- [unclelake/HTR](https://huggingface.co/unclelake/HTR) · other
-- [unionai/rightsize-decision-qwen3-1.7b](https://huggingface.co/unionai/rightsize-decision-qwen3-1.7b) · Qwen/Qwen3-1.7B
-- [unionai/rightsize-rl-qwen3-1.7b](https://huggingface.co/unionai/rightsize-rl-qwen3-1.7b)
-- [utkpearl/MemoryWorks-Pocket](https://huggingface.co/utkpearl/MemoryWorks-Pocket) · OpenMOSS-Team/MOSS-Image-Base
-- [vectolith/ash-prime-merged](https://huggingface.co/vectolith/ash-prime-merged) · Qwen/Qwen3-8B · apache-2.0
-- [VertexAGI/prism-lyric-1-5-mini](https://huggingface.co/VertexAGI/prism-lyric-1-5-mini) · Qwen/Qwen3-4B · apache-2.0
-- [VishnuViez/claims-extractor-lora](https://huggingface.co/VishnuViez/claims-extractor-lora)
-- [vitamin-browser/smeagol-26b](https://huggingface.co/vitamin-browser/smeagol-26b)
-- [VITROLABS/EVA-LORA](https://huggingface.co/VITROLABS/EVA-LORA)
-- [Wasserstoff-AI/odin-bifrost](https://huggingface.co/Wasserstoff-AI/odin-bifrost)
-- [WellDunDun/checkhound-mini-v4.1](https://huggingface.co/WellDunDun/checkhound-mini-v4.1) · thinkingmachines/Inkling-2-Mini
-- [WellDunDun/checkhound-mini-v5](https://huggingface.co/WellDunDun/checkhound-mini-v5)
-- [WijewardhanaNT/bx_stage1_hi_10000_new](https://huggingface.co/WijewardhanaNT/bx_stage1_hi_10000_new) · meta-llama/Llama-3.1-8B-Instruct
-- [WolfieWasHere/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/WolfieWasHere/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [wolfofbackstreet/unsloth-Qwen3.5-4B-SVG-Coder](https://huggingface.co/wolfofbackstreet/unsloth-Qwen3.5-4B-SVG-Coder) · unsloth/Qwen3.5-4B
-- [wolframko/Kordon-Teacher-9B](https://huggingface.co/wolframko/Kordon-Teacher-9B) · perplexity-ai/pplx-embed-v2-late-9b
-- [xiranyin/smollm2-finetuned-chat-instruct-lora-rank64](https://huggingface.co/xiranyin/smollm2-finetuned-chat-instruct-lora-rank64)
-- [Yahtze/hackguard-qwen3-4b](https://huggingface.co/Yahtze/hackguard-qwen3-4b) · Qwen/Qwen3-4B-Instruct-2507 · apache-2.0
-- [YassinElshewikh/madar-dispatch-qwen0.5b-lora](https://huggingface.co/YassinElshewikh/madar-dispatch-qwen0.5b-lora)
-- [yorch12/llama-alertaescolar-lora](https://huggingface.co/yorch12/llama-alertaescolar-lora)
-- [yu-ken0207/Llama-3.1-8B-ALFWorld-InteractivePlanner-LoRA](https://huggingface.co/yu-ken0207/Llama-3.1-8B-ALFWorld-InteractivePlanner-LoRA)
-- [yu-ken0207/Llama-3.1-8B-ALFWorld-InteractivePlanner-NoList-LoRA](https://huggingface.co/yu-ken0207/Llama-3.1-8B-ALFWorld-InteractivePlanner-NoList-LoRA)
-- [zafkielz/OfficeSLM](https://huggingface.co/zafkielz/OfficeSLM) · Qwen/Qwen3.5-0.8B · apache-2.0
-- [ZihanLiummyycc/FSG-RL-Final-Answer-Only-GRPO](https://huggingface.co/ZihanLiummyycc/FSG-RL-Final-Answer-Only-GRPO) · Qwen/Qwen3.5-9B-Base
-- [ZuhalSicim/tunnel-taught-lfm3-fair-designer](https://huggingface.co/ZuhalSicim/tunnel-taught-lfm3-fair-designer) · LiquidAI/LFM3-1.7B
+- [01choco/qwen3-strategy-checkpoint-3400](../../_llms/hf/2026-12-09/00/01choco--qwen3-strategy-checkpoint-3400/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [1Manu/kicad-reviewer-qwen2.5-3b](../../_llms/hf/2026-12-09/51/1manu--kicad-reviewer-qwen2.5-3b/index.md) · Qwen/Qwen2.5-3B-Instruct
+- [24Gowtham/amigo-lora-ffmpeg-editor](../../_llms/hf/2026-12-09/cd/24gowtham--amigo-lora-ffmpeg-editor/index.md) · unsloth/Qwen3-1.7B-bnb-4bit · apache-2.0
+- [24Gowtham/amigo-lora-scriptwriter](../../_llms/hf/2026-12-09/67/24gowtham--amigo-lora-scriptwriter/index.md) · unsloth/Qwen3-1.7B-bnb-4bit · apache-2.0
+- [24Gowtham/amigo-lora-visual-grabber](../../_llms/hf/2026-12-09/51/24gowtham--amigo-lora-visual-grabber/index.md) · unsloth/Qwen3-1.7B-bnb-4bit · apache-2.0
+- [3pehr31/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/5a/3pehr31--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [a290/NLE-1.0](../../_llms/hf/2026-12-09/90/a290--nle-1.0/index.md)
+- [aaljuaid97/qwen3-4b-arabic-banking-lora](../../_llms/hf/2026-12-09/a0/aaljuaid97--qwen3-4b-arabic-banking-lora/index.md) · unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit
+- [abigail79/kanana-1.5-8b-instruct-2505-Persona-LORA](../../_llms/hf/2026-12-09/fc/abigail79--kanana-1.5-8b-instruct-2505-persona-lora/index.md) · kakaocorp/kanana-1.5-8b-instruct-2505
+- [AcademiaSD/Ideogram-4.6-dev-NF4-for-LoRA-Training](../../_llms/hf/2026-12-09/4b/academiasd--ideogram-4.6-dev-nf4-for-lora-training/index.md) · ideogram-ai/Ideogram-4.6-dev
+- [aceinovah/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/97/aceinovah--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [adnermo/sts2-event-art-qwen-image-2512-lora](../../_llms/hf/2026-12-09/fe/adnermo--sts2-event-art-qwen-image-2512-lora/index.md) · Qwen/Qwen-Image-2512
+- [ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e3](../../_llms/hf/2026-12-09/4c/ahmedelgebaly--llama-3.1-8b-instruct-sciq-then-squad-qlora-v2-e3/index.md) · meta-llama/Llama-3.1-8B-Instruct
+- [aicodeking2/panda-1](../../_llms/hf/2026-12-09/12/aicodeking2--panda-1/index.md) · Qwen/Qwen4-35B-A3B
+- [ajay-pundir/bns-code](../../_llms/hf/2026-12-09/38/ajay-pundir--bns-code/index.md)
+- [akhaliq/Ideogram-4.6-dev-TurboTime](../../_llms/hf/2026-12-09/78/akhaliq--ideogram-4.6-dev-turbotime/index.md) · ideogram-ai/Ideogram-4.6-dev
+- [albralemam/akkah-bonsai-9b](../../_llms/hf/2026-12-09/21/albralemam--akkah-bonsai-9b/index.md) · prism-ml/Ternary-Bonsai-2-9B-gguf · apache-2.0
+- [Alice2266/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/6f/alice2266--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [Alinaliz/labmate-qwen3-4b-lora](../../_llms/hf/2026-12-09/e4/alinaliz--labmate-qwen3-4b-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [AlKhru/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/47/alkhru--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [allamsudhakar/granite-select-v1](../../_llms/hf/2026-12-09/a1/allamsudhakar--granite-select-v1/index.md) · ibm-granite/granite-3.1-2b-instruct
+- [AmirhosseinAbaskohi/PLAR-Qwen3-VL-4B-Thinking](../../_llms/hf/2026-12-09/86/amirhosseinabaskohi--plar-qwen3-vl-4b-thinking/index.md) · Qwen/Qwen3-VL-4B-Thinking
+- [AngryBandera/mamaylm-4b-ukr-math-pot-lora](../../_llms/hf/2026-12-09/52/angrybandera--mamaylm-4b-ukr-math-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [Anon170/LFM3-1.7B-RP](../../_llms/hf/2026-12-09/2a/anon170--lfm3-1.7b-rp/index.md) · LiquidAI/LFM3-1.7B-Base
+- [Antajitters/held-out-rules-current-3242-s1-cot](../../_llms/hf/2026-12-09/96/antajitters--held-out-rules-current-3242-s1-cot/index.md) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
+- [Antajitters/held-out-rules-current-3242-s1-nocot](../../_llms/hf/2026-12-09/d6/antajitters--held-out-rules-current-3242-s1-nocot/index.md) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
+- [Antajitters/held-out-rules-current-3242-s2-cot](../../_llms/hf/2026-12-09/fa/antajitters--held-out-rules-current-3242-s2-cot/index.md) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
+- [Antajitters/held-out-rules-current-3242-s2-nocot](../../_llms/hf/2026-12-09/ca/antajitters--held-out-rules-current-3242-s2-nocot/index.md) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
+- [Antajitters/held-out-rules-current-3242-s3-cot](../../_llms/hf/2026-12-09/27/antajitters--held-out-rules-current-3242-s3-cot/index.md) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
+- [Antajitters/held-out-rules-current-3242-s3-nocot](../../_llms/hf/2026-12-09/1e/antajitters--held-out-rules-current-3242-s3-nocot/index.md) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
+- [Antajitters/held-out-rules-current-3242-s4-cot](../../_llms/hf/2026-12-09/43/antajitters--held-out-rules-current-3242-s4-cot/index.md) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
+- [Antajitters/held-out-rules-current-3242-s4-nocot](../../_llms/hf/2026-12-09/53/antajitters--held-out-rules-current-3242-s4-nocot/index.md) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
+- [antony-pk/LFM3-1.7B-erpnext-sql-v1](../../_llms/hf/2026-12-09/28/antony-pk--lfm3-1.7b-erpnext-sql-v1/index.md) · LiquidAI/LFM3-1.7B
+- [anxbrt/gpt-oss-20b-token-diet-ckpt250](../../_llms/hf/2026-12-09/53/anxbrt--gpt-oss-20b-token-diet-ckpt250/index.md)
+- [Anya23/udm_qwen3.5-2b_sft_sents_v2_1925](../../_llms/hf/2026-12-09/85/anya23--udm_qwen3.5-2b_sft_sents_v2_1925/index.md) · Qwen/Qwen3.5-2B
+- [Anya23/udm_qwen3.5-2b_sft_sents_v2_3850](../../_llms/hf/2026-12-09/64/anya23--udm_qwen3.5-2b_sft_sents_v2_3850/index.md) · Qwen/Qwen3.5-2B
+- [Anya23/udm_qwen3.5-2b_sft_sents_v2_6600](../../_llms/hf/2026-12-09/41/anya23--udm_qwen3.5-2b_sft_sents_v2_6600/index.md) · Qwen/Qwen3.5-2B
+- [Anya23/udm_qwen3.5-2b_sft_sents_v2_7700](../../_llms/hf/2026-12-09/32/anya23--udm_qwen3.5-2b_sft_sents_v2_7700/index.md) · Qwen/Qwen3.5-2B
+- [apd-ekong/tiny-shakespeare-lora-sft](../../_llms/hf/2026-12-09/19/apd-ekong--tiny-shakespeare-lora-sft/index.md) · apd-ekong/tiny-shakespeare-2
+- [aramiskessler/meddroid-v9-v6-hallmark-lora](../../_llms/hf/2026-12-09/29/aramiskessler--meddroid-v9-v6-hallmark-lora/index.md)
+- [aramiskessler/meddroid-v9-v6-sft-lora](../../_llms/hf/2026-12-09/04/aramiskessler--meddroid-v9-v6-sft-lora/index.md)
+- [arm23/smollm2-135m-smoltalk-hw10-lora](../../_llms/hf/2026-12-09/1d/arm23--smollm2-135m-smoltalk-hw10-lora/index.md)
+- [aryatyara/aryai-cyber-flux-lora](../../_llms/hf/2026-12-09/83/aryatyara--aryai-cyber-flux-lora/index.md) · unsloth/Qwen3-4B-unsloth-bnb-4bit
+- [assiles05/tourisme-maroc-2030-lora](../../_llms/hf/2026-12-09/91/assiles05--tourisme-maroc-2030-lora/index.md) · Qwen/Qwen2.5-3B-Instruct · other
+- [atharvashahane28/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/d7/atharvashahane28--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [atmr/razorbar-llama-3.2-3b-GGUF](../../_llms/hf/2026-12-09/0a/atmr--razorbar-llama-3.2-3b-gguf/index.md) · unsloth/Llama-3.2-3B-Instruct · llama3.2
+- [Audhwer/paci-mt-byt5](../../_llms/hf/2026-12-09/8d/audhwer--paci-mt-byt5/index.md) · google/byt5-base
+- [b3nwit/chandra-ocr-2-santa-lora](../../_llms/hf/2026-12-09/c1/b3nwit--chandra-ocr-2-santa-lora/index.md) · datalab-to/chandra-ocr-2 · openrail
+- [BAHE4KA/Nika-Gemma-4-E4B-Continuity](../../_llms/hf/2026-12-09/cb/bahe4ka--nika-gemma-4-e4b-continuity/index.md) · huihui-ai/Huihui-gemma-4-E4B-it-abliterated
+- [bassatbassat/pe-core-b16-person-text-retrieval-v2](../../_llms/hf/2026-12-09/38/bassatbassat--pe-core-b16-person-text-retrieval-v2/index.md) · timm/PE-Core-B-16 · other
+- [benjuntilla/Ministral-3-8B-Instruct-2512-name-pronunciation-lora](../../_llms/hf/2026-12-09/07/benjuntilla--ministral-3-8b-instruct-2512-name-pronunciation-lora/index.md)
+- [bhnoc/AQLight](../../_llms/hf/2026-12-09/9d/bhnoc--aqlight/index.md)
+- [bhnoc/AQLight-LoRA](../../_llms/hf/2026-12-09/83/bhnoc--aqlight-lora/index.md) · Qwen/Qwen2.5-Coder-7B-Instruct · apache-2.0
+- [bjorndharma/belegfluss-qwen3-vl-2b-invoice](../../_llms/hf/2026-12-09/5d/bjorndharma--belegfluss-qwen3-vl-2b-invoice/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [BRaia-Startup/BRaia-4B-v8.1](../../_llms/hf/2026-12-09/40/braia-startup--braia-4b-v8.1/index.md)
+- [brijenraval/lora-weights](../../_llms/hf/2026-12-09/7c/brijenraval--lora-weights/index.md)
+- [byjameson/atom-zero-1.5b-chat-identity-lora](../../_llms/hf/2026-12-09/b4/byjameson--atom-zero-1.5b-chat-identity-lora/index.md) · byjameson/atom-zero-1.5b
+- [ByteTensor413/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/5c/bytetensor413--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [CanadaApollo6/Qwen4-35B-A3B-pi-adapted](../../_llms/hf/2026-12-09/06/canadaapollo6--qwen4-35b-a3b-pi-adapted/index.md) · Qwen/Qwen4-35B-A3B
+- [cebeuq/krea-2-omni-v1](../../_llms/hf/2026-12-09/5c/cebeuq--krea-2-omni-v1/index.md) · krea/Krea-2-Raw
+- [Chi1t0n/qwen3-8b-disco-sft-v1-lora](../../_llms/hf/2026-12-09/10/chi1t0n--qwen3-8b-disco-sft-v1-lora/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [CladeTeam/Ouroboros-1.2B-PETase](../../_llms/hf/2026-12-09/41/cladeteam--ouroboros-1.2b-petase/index.md) · CladeTeam/Ouroboros-1.2B
+- [cnupo23/qwen3.8-27b-kiom-lora](../../_llms/hf/2026-12-09/d6/cnupo23--qwen3.8-27b-kiom-lora/index.md) · Qwen/Qwen3.8-27B
+- [Coldstack/agency-photo-retouch-v1](../../_llms/hf/2026-12-09/2c/coldstack--agency-photo-retouch-v1/index.md) · black-forest-labs/FLUX.2-klein-base-4B
+- [Coldstack/agency-photo-retouch-v2](../../_llms/hf/2026-12-09/e1/coldstack--agency-photo-retouch-v2/index.md) · black-forest-labs/FLUX.2-klein-base-4B
+- [Coldstack/code-debloat-v1-9b](../../_llms/hf/2026-12-09/42/coldstack--code-debloat-v1-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Coldstack/editorial-photo-natural-v2](../../_llms/hf/2026-12-09/b6/coldstack--editorial-photo-natural-v2/index.md) · black-forest-labs/FLUX.2-klein-base-4B
+- [Coldstack/invoice-extract-v2-9b](../../_llms/hf/2026-12-09/82/coldstack--invoice-extract-v2-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [crazyizzy/architectural-callusing-zig-3b](../../_llms/hf/2026-12-09/70/crazyizzy--architectural-callusing-zig-3b/index.md) · Qwen/Qwen2.5-Coder-3B-Instruct · apache-2.0
+- [cuongquangnam/qwen3-4b-lora](../../_llms/hf/2026-12-09/69/cuongquangnam--qwen3-4b-lora/index.md)
+- [DamiaPoquet/Qwen4-35B-A3B-SecOps-LoRA](../../_llms/hf/2026-12-09/d0/damiapoquet--qwen4-35b-a3b-secops-lora/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [DangDanDan/qwen2vl-2b-htkt-ocr-lora-v0](../../_llms/hf/2026-12-09/09/dangdandan--qwen2vl-2b-htkt-ocr-lora-v0/index.md)
+- [DarrenC26/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/83/darrenc26--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [darrenn06/hw10-smollm2-lora](../../_llms/hf/2026-12-09/5b/darrenn06--hw10-smollm2-lora/index.md)
+- [dchaitanyapavan/localflow-cleanup-qwen3-0.6b-8bit](../../_llms/hf/2026-12-09/59/dchaitanyapavan--localflow-cleanup-qwen3-0.6b-8bit/index.md) · Qwen/Qwen3-0.6B
+- [dchaitanyapavan/localflow-cleanup-qwen3-0.6b-bf16](../../_llms/hf/2026-12-09/f1/dchaitanyapavan--localflow-cleanup-qwen3-0.6b-bf16/index.md) · Qwen/Qwen3-0.6B
+- [dchaitanyapavan/localflow-cleanup-qwen3-0.6b-lora](../../_llms/hf/2026-12-09/04/dchaitanyapavan--localflow-cleanup-qwen3-0.6b-lora/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [decxex/llama-homologa-lora](../../_llms/hf/2026-12-09/a5/decxex--llama-homologa-lora/index.md)
+- [dhvgop/gemma-3-4b-it-uk-school-math-lora](../../_llms/hf/2026-12-09/85/dhvgop--gemma-3-4b-it-uk-school-math-lora/index.md) · unsloth/gemma-3-4b-it
+- [dianaluoh/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/db/dianaluoh--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [Dieu02/vn-hr-qwen25-7b-lora-v2](../../_llms/hf/2026-12-09/81/dieu02--vn-hr-qwen25-7b-lora-v2/index.md) · unsloth/Qwen2.5-7B-Instruct-bnb-4bit
+- [difanjiao/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/7d/difanjiao--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [dnguyen73/wan2.2_i2v_A14b_low_noise_lora](../../_llms/hf/2026-12-09/64/dnguyen73--wan2.2_i2v_a14b_low_noise_lora/index.md)
+- [dongho0927/qwen3vl-2b-korean-receipt-lora](../../_llms/hf/2026-12-09/6e/dongho0927--qwen3vl-2b-korean-receipt-lora/index.md)
+- [drac007/onneshon-qwen35-9b-lora](../../_llms/hf/2026-12-09/da/drac007--onneshon-qwen35-9b-lora/index.md)
+- [drahmedhussein/madar-qwen2.5-0.5b-lora](../../_llms/hf/2026-12-09/2c/drahmedhussein--madar-qwen2.5-0.5b-lora/index.md)
+- [dunno-mrgrt/MamayLM-4B-grade5-math-uk-lora](../../_llms/hf/2026-12-09/49/dunno-mrgrt--mamaylm-4b-grade5-math-uk-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [e-p-i-t-o-m-e/reader-2k-mix50-s55](../../_llms/hf/2026-12-09/66/e-p-i-t-o-m-e--reader-2k-mix50-s55/index.md) · unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit
+- [e-p-i-t-o-m-e/reader-2k-mix80-s55](../../_llms/hf/2026-12-09/29/e-p-i-t-o-m-e--reader-2k-mix80-s55/index.md) · unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit
+- [e-p-i-t-o-m-e/reader-5k-mix80-s55](../../_llms/hf/2026-12-09/40/e-p-i-t-o-m-e--reader-5k-mix80-s55/index.md) · unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit
+- [Edassy81/madar-dispatch-qwen2.5-0.5b-lora](../../_llms/hf/2026-12-09/3c/edassy81--madar-dispatch-qwen2.5-0.5b-lora/index.md)
+- [Egzakta/Kvark-Sparkle-2.1-35B-A3B-LoRA](../../_llms/hf/2026-12-09/3c/egzakta--kvark-sparkle-2.1-35b-a3b-lora/index.md) · Qwen/Qwen4-35B-A3B
+- [ehfdlclsrn/kanana-1.5-8b-instruct-2505-Persona-LORA](../../_llms/hf/2026-12-09/fb/ehfdlclsrn--kanana-1.5-8b-instruct-2505-persona-lora/index.md) · kakaocorp/kanana-1.5-8b-instruct-2505
+- [electroglyph/Qwen4-35B-A3B-uncensored5-LoRA](../../_llms/hf/2026-12-09/18/electroglyph--qwen4-35b-a3b-uncensored5-lora/index.md) · Qwen/Qwen4-35B-A3B
+- [Eric1932/Qwen3.5-2B-geometry-rft-lora](../../_llms/hf/2026-12-09/17/eric1932--qwen3.5-2b-geometry-rft-lora/index.md) · Qwen/Qwen3.5-2B · apache-2.0
+- [fashiolabs/fashio-flatlay-to-model](../../_llms/hf/2026-12-09/70/fashiolabs--fashio-flatlay-to-model/index.md)
+- [feignOP/flan-t5-large-news-headlines-lora](../../_llms/hf/2026-12-09/98/feignop--flan-t5-large-news-headlines-lora/index.md) · google/flan-t5-large · mit
+- [garciarsdiego/qwenjusv4](../../_llms/hf/2026-12-09/98/garciarsdiego--qwenjusv4/index.md)
+- [geonmin-kim/d3-a2d-robodojo-lora](../../_llms/hf/2026-12-09/af/geonmin-kim--d3-a2d-robodojo-lora/index.md) · vllm-sr/d3
+- [gerrypeng/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/4b/gerrypeng--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [ghazarabbani/ghaza-qwen2.5-7b-multitask-lora](../../_llms/hf/2026-12-09/b3/ghazarabbani--ghaza-qwen2.5-7b-multitask-lora/index.md) · unsloth/Qwen2.5-7B-Instruct · apache-2.0
+- [hellcharm/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/30/hellcharm--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [hoangquocvietuet/sailor2-8b-viet-unwrap-v6](../../_llms/hf/2026-12-09/ef/hoangquocvietuet--sailor2-8b-viet-unwrap-v6/index.md) · sail/Sailor2-8B-Chat · apache-2.0
+- [hoangquocvietuet/sailor2-8b-viet-unwrap-v7](../../_llms/hf/2026-12-09/43/hoangquocvietuet--sailor2-8b-viet-unwrap-v7/index.md) · sail/Sailor2-8B-Chat
+- [HoloFusion/Frank](../../_llms/hf/2026-12-09/b7/holofusion--frank/index.md) · black-forest-labs/FLUX.1-dev · apache-2.0
+- [Holynou/Melkor_Mancin_Style_V6_20_Anima](../../_llms/hf/2026-12-09/15/holynou--melkor_mancin_style_v6_20_anima/index.md) · circlestone-labs/Anima-Base-v1.0-Diffusers · unknown
+- [houlahoula/houla-dungeon-2b-GGUF](../../_llms/hf/2026-12-09/3d/houlahoula--houla-dungeon-2b-gguf/index.md) · Qwen/Qwen3.5-2B
+- [houlahoula/houla-eddie-0.8b-GGUF](../../_llms/hf/2026-12-09/77/houlahoula--houla-eddie-0.8b-gguf/index.md) · Qwen/Qwen3.5-0.8B · apache-2.0
+- [houlahoula/houla-eddie-2b-GGUF](../../_llms/hf/2026-12-09/51/houlahoula--houla-eddie-2b-gguf/index.md) · Qwen/Qwen3.5-2B · apache-2.0
+- [howxyz/Llama-3.2-3B-MultiWOZ2.2-DST-QLoRA](../../_llms/hf/2026-12-09/c7/howxyz--llama-3.2-3b-multiwoz2.2-dst-qlora/index.md) · meta-llama/Llama-3.2-3B-Instruct
+- [huangshaoze2004/qwen3-4b-solvent-selection](../../_llms/hf/2026-12-09/e8/huangshaoze2004--qwen3-4b-solvent-selection/index.md) · Qwen/Qwen3-4B-Instruct-2507 · apache-2.0
+- [hujuying/Asian-Mix-Lora](../../_llms/hf/2026-12-09/3b/hujuying--asian-mix-lora/index.md)
+- [hwaking/qwen3.5-9b-scin-vlm-cot-v4-lora](../../_llms/hf/2026-12-09/9f/hwaking--qwen3.5-9b-scin-vlm-cot-v4-lora/index.md) · hwaking/qwen3.5-9b-med-cot
+- [Hyuks2526/qwen3.5-2b-omr](../../_llms/hf/2026-12-09/cd/hyuks2526--qwen3.5-2b-omr/index.md)
+- [IAmGodIAm/logsqueezer-gemma-3-4b-lora](../../_llms/hf/2026-12-09/41/iamgodiam--logsqueezer-gemma-3-4b-lora/index.md) · google/gemma-3-4b-it · gemma
+- [IAmGodIAm/recon20-api-breaking-change-lora](../../_llms/hf/2026-12-09/74/iamgodiam--recon20-api-breaking-change-lora/index.md) · mistralai/Ministral-3-8B-Instruct-2512-BF16 · apache-2.0
+- [IAmGodIAm/yesgate-gemma-3-4b-lora](../../_llms/hf/2026-12-09/9b/iamgodiam--yesgate-gemma-3-4b-lora/index.md) · google/gemma-3-4b-it · gemma
+- [IceySal/csc413-hw10-smollm2-135m-lora](../../_llms/hf/2026-12-09/e8/iceysal--csc413-hw10-smollm2-135m-lora/index.md)
+- [InaIshu/whisper-small-hindi-lora](../../_llms/hf/2026-12-09/1a/inaishu--whisper-small-hindi-lora/index.md)
+- [irenediezgarcia/Gemma-4-E4B-it_MEDICLARO_qLoRA](../../_llms/hf/2026-12-09/8f/irenediezgarcia--gemma-4-e4b-it_mediclaro_qlora/index.md) · google/gemma-4-E4B-it
+- [isbondarev/mistral-7b-instruct-v0.3-adapter-sql](../../_llms/hf/2026-12-09/58/isbondarev--mistral-7b-instruct-v0.3-adapter-sql/index.md) · mistralai/Mistral-7B-Instruct-v0.3
+- [IteraCompute/IteraCoder-0.8B-Adaptive](../../_llms/hf/2026-12-09/12/iteracompute--iteracoder-0.8b-adaptive/index.md)
+- [IteraCompute/IteraCoder-2B-Adaptive](../../_llms/hf/2026-12-09/86/iteracompute--iteracoder-2b-adaptive/index.md)
+- [itscooperl/my-lora-adapter](../../_llms/hf/2026-12-09/f1/itscooperl--my-lora-adapter/index.md)
+- [jagadheeshc/qwen3-8b-tanglish-Q5_K_M-GGUF](../../_llms/hf/2026-12-09/fc/jagadheeshc--qwen3-8b-tanglish-q5_k_m-gguf/index.md) · sugiv/qwen3-8b-tanglish
+- [JamsilMonkey/gemma4-e4b-auslaw-v0.1](../../_llms/hf/2026-12-09/15/jamsilmonkey--gemma4-e4b-auslaw-v0.1/index.md) · mlx-community/gemma-4-e4b-it-OptiQ-4bit
+- [jatin5432/adaption_clinical_lab_handover](../../_llms/hf/2026-12-09/35/jatin5432--adaption_clinical_lab_handover/index.md) · mistralai/Mixtral-8x7B-Instruct-v0.1 · other
+- [JGame3/qwen3-vl-4b-instruct-lora-20261209-1418](../../_llms/hf/2026-12-09/59/jgame3--qwen3-vl-4b-instruct-lora-20261209-1418/index.md) · Qwen/Qwen3-VL-4B-Instruct
+- [JGame3/qwen3.5-9b-lora-20261209-1517](../../_llms/hf/2026-12-09/17/jgame3--qwen3.5-9b-lora-20261209-1517/index.md) · Qwen/Qwen3.5-9B
+- [JGame3/qwen3.8-27b-lora-20261209-1631](../../_llms/hf/2026-12-09/76/jgame3--qwen3.8-27b-lora-20261209-1631/index.md) · Qwen/Qwen3.8-27B
+- [jhlee0923/kanana-1.5-8b-instruct-2505-Persona-LORA](../../_llms/hf/2026-12-09/1f/jhlee0923--kanana-1.5-8b-instruct-2505-persona-lora/index.md) · kakaocorp/kanana-1.5-8b-instruct-2505
+- [jhlyu/aiwa_ces_r1](../../_llms/hf/2026-12-09/f5/jhlyu--aiwa_ces_r1/index.md) · Qwen/Qwen3.6-35B-A3B · apache-2.0
+- [JinyoungMeister/kanana-1.5-8b-instruct-2505-Persona-LORA](../../_llms/hf/2026-12-09/5a/jinyoungmeister--kanana-1.5-8b-instruct-2505-persona-lora/index.md) · kakaocorp/kanana-1.5-8b-instruct-2505
+- [jjrussell10/inkling2-mini-slop-dG2](../../_llms/hf/2026-12-09/b0/jjrussell10--inkling2-mini-slop-dg2/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [jrderez24/Llama-3.2-1B-Instruct-numeric-copy-digit](../../_llms/hf/2026-12-09/85/jrderez24--llama-3.2-1b-instruct-numeric-copy-digit/index.md) · meta-llama/Llama-3.2-1B-Instruct · llama3.2
+- [jrderez24/Llama-3.2-1B-Instruct-numeric-copy-native](../../_llms/hf/2026-12-09/7a/jrderez24--llama-3.2-1b-instruct-numeric-copy-native/index.md) · meta-llama/Llama-3.2-1B-Instruct · llama3.2
+- [julianh65/belief-poker-lora](../../_llms/hf/2026-12-09/97/julianh65--belief-poker-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507 · apache-2.0
+- [JunjieYuyao/cangjie-coder-7b-lora](../../_llms/hf/2026-12-09/97/junjieyuyao--cangjie-coder-7b-lora/index.md) · Qwen/Qwen2.5-Coder-7B-Instruct · apache-2.0
+- [kacytran1122/fluent-ontap-qwen36-35b-a3b-q8](../../_llms/hf/2026-12-09/d6/kacytran1122--fluent-ontap-qwen36-35b-a3b-q8/index.md) · Qwen/Qwen3.6-35B-A3B · apache-2.0
+- [kacytran1122/fluent-pro-quiz-qwen36-35b-a3b](../../_llms/hf/2026-12-09/d6/kacytran1122--fluent-pro-quiz-qwen36-35b-a3b/index.md) · Qwen/Qwen3.6-35B-A3B · apache-2.0
+- [Kai-li-dev/Zunft-Gemma4-CPT-LoRA](../../_llms/hf/2026-12-09/b2/kai-li-dev--zunft-gemma4-cpt-lora/index.md) · google/gemma-4-12B-it · cc-by-nc-4.0
+- [kebeai/20261209-00-ai-self-improvement-curve](../../_llms/hf/2026-12-09/2f/kebeai--20261209-00-ai-self-improvement-curve/index.md) · Qwen/Qwen3-0.6B-Base · apache-2.0
+- [kenny-tran/distilbert-lora-practice](../../_llms/hf/2026-12-09/0e/kenny-tran--distilbert-lora-practice/index.md) · distilbert/distilbert-base-uncased
+- [kerriwei/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/6d/kerriwei--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [kien-droid/qwen2vl-2b-htkt-ocr-lora-v1](../../_llms/hf/2026-12-09/03/kien-droid--qwen2vl-2b-htkt-ocr-lora-v1/index.md)
+- [kimjihuin/kiosk-guide-qwen2.5-vl-3b-lora](../../_llms/hf/2026-12-09/d8/kimjihuin--kiosk-guide-qwen2.5-vl-3b-lora/index.md) · Qwen/Qwen2.5-VL-3B-Instruct · other
+- [Kiriti-Ray/schema-doc-vlm](../../_llms/hf/2026-12-09/04/kiriti-ray--schema-doc-vlm/index.md)
+- [Krautava/andi_rapunzel](../../_llms/hf/2026-12-09/13/krautava--andi_rapunzel/index.md) · black-forest-labs/FLUX.1-dev · other
+- [Kukurudza-Viktoria/mamaylm-ua-math-pot-lora](../../_llms/hf/2026-12-09/97/kukurudza-viktoria--mamaylm-ua-math-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [kukutx/qwen3-0.6b-order-extract](../../_llms/hf/2026-12-09/8b/kukutx--qwen3-0.6b-order-extract/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [KyDong/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/40/kydong--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [leeju122/sd15-lora-r16-s1600-joseon](../../_llms/hf/2026-12-09/40/leeju122--sd15-lora-r16-s1600-joseon/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [leeuyu/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-09/75/leeuyu--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [Leon1000/Krea-2-Sint-Albedo-Tileable-Textures_Clone](../../_llms/hf/2026-12-09/e5/leon1000--krea-2-sint-albedo-tileable-textures_clone/index.md) · krea/Krea-2-Turbo
+- [Leon1000/Krea-2-Sint-Isometric-LoRA_Clone](../../_llms/hf/2026-12-09/13/leon1000--krea-2-sint-isometric-lora_clone/index.md) · krea/Krea-2-Turbo · other
+- [Leon1000/Krea-2-Sint-Pixel-Sprites-LoRA_Clone](../../_llms/hf/2026-12-09/8c/leon1000--krea-2-sint-pixel-sprites-lora_clone/index.md) · krea/Krea-2-Turbo · other
+- [lilialania/gemma-3-4b-ukrainian-math-lora](../../_llms/hf/2026-12-09/be/lilialania--gemma-3-4b-ukrainian-math-lora/index.md)
+- [Lloydwqe23/gemma-3-4b-it-ukr-math-code-synth-lora](../../_llms/hf/2026-12-09/61/lloydwqe23--gemma-3-4b-it-ukr-math-code-synth-lora/index.md) · google/gemma-3-4b-it
+- [locht131/pi05_t50_cortex_lora_robotwin50_10ep](../../_llms/hf/2026-12-09/5a/locht131--pi05_t50_cortex_lora_robotwin50_10ep/index.md)
+- [locht131/pi05_t50_lora_robotwin50_10ep](../../_llms/hf/2026-12-09/9f/locht131--pi05_t50_lora_robotwin50_10ep/index.md)
+- [longlong2000216/BFS-Best-Face-Swap](../../_llms/hf/2026-12-09/67/longlong2000216--bfs-best-face-swap/index.md) · Qwen/Qwen-Image-2.1
+- [Lord-H4D3ZS/qwen4-neon-mythologia5.2-lora](../../_llms/hf/2026-12-09/ac/lord-h4d3zs--qwen4-neon-mythologia5.2-lora/index.md)
+- [Lumenth/lume-v1.0](../../_llms/hf/2026-12-09/a8/lumenth--lume-v1.0/index.md)
+- [LynnFang00/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/aa/lynnfang00--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [m123yt/Attestor-6.3](../../_llms/hf/2026-12-09/91/m123yt--attestor-6.3/index.md)
+- [machadovinish/llama_lora](../../_llms/hf/2026-12-09/63/machadovinish--llama_lora/index.md) · unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit
+- [MadB0i/astrotrust-qwen2.5-0.5b-lora](../../_llms/hf/2026-12-09/10/madb0i--astrotrust-qwen2.5-0.5b-lora/index.md)
+- [mahiru0612/mini-ocr-qwen3vl-2b-e04-ckpt40](../../_llms/hf/2026-12-09/f8/mahiru0612--mini-ocr-qwen3vl-2b-e04-ckpt40/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [makisekurisu-jp/MOSS-Image-SFT-Control-LoRA](../../_llms/hf/2026-12-09/1d/makisekurisu-jp--moss-image-sft-control-lora/index.md)
+- [manoj07ar/LogicLoRA-Qwen3-4B](../../_llms/hf/2026-12-09/71/manoj07ar--logiclora-qwen3-4b/index.md) · Qwen/Qwen3-4B · apache-2.0
+- [masoodd/qwen2.5-1.5b-roman-urdu-translit](../../_llms/hf/2026-12-09/ae/masoodd--qwen2.5-1.5b-roman-urdu-translit/index.md) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
+- [masoodd/qwen3-8b-roman-urdu-translit](../../_llms/hf/2026-12-09/f9/masoodd--qwen3-8b-roman-urdu-translit/index.md) · Qwen/Qwen3-8B-Base · apache-2.0
+- [mawbbot/mawbt-qwen05b-aspect](../../_llms/hf/2026-12-09/c0/mawbbot--mawbt-qwen05b-aspect/index.md)
+- [mawbbot/mawbt-qwen05b-intent](../../_llms/hf/2026-12-09/15/mawbbot--mawbt-qwen05b-intent/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-langid](../../_llms/hf/2026-12-09/ae/mawbbot--mawbt-qwen05b-langid/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-trecqc](../../_llms/hf/2026-12-09/fd/mawbbot--mawbt-qwen05b-trecqc/index.md) · Qwen/Qwen2.5-0.5B
+- [Megajujun228/MamayLM-4B-ukr-math-pot](../../_llms/hf/2026-12-09/6e/megajujun228--mamaylm-4b-ukr-math-pot/index.md)
+- [Megajujun228/MamayLM-4B-ukr-math-pot-lora](../../_llms/hf/2026-12-09/8a/megajujun228--mamaylm-4b-ukr-math-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [Megajujun228/MamayLM-4B-ukr-math-pot-lora-A_distill](../../_llms/hf/2026-12-09/54/megajujun228--mamaylm-4b-ukr-math-pot-lora-a_distill/index.md)
+- [Megajujun228/MamayLM-4B-ukr-math-pot-lora-B_distill_synth](../../_llms/hf/2026-12-09/c8/megajujun228--mamaylm-4b-ukr-math-pot-lora-b_distill_synth/index.md)
+- [Meosama/Qwen3-VL-2B-Instruct](../../_llms/hf/2026-12-09/8f/meosama--qwen3-vl-2b-instruct/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [Meosama/qwen3-vl-2b-ocr-overnight](../../_llms/hf/2026-12-09/10/meosama--qwen3-vl-2b-ocr-overnight/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [Meosama/qwen3-vl-2b-ocr-svd-att](../../_llms/hf/2026-12-09/0a/meosama--qwen3-vl-2b-ocr-svd-att/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [Meosama/qwen3-vl-2b-ocr-v1sft](../../_llms/hf/2026-12-09/8b/meosama--qwen3-vl-2b-ocr-v1sft/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [Meosama/qwen3-vl-2b-ocr-v2patch](../../_llms/hf/2026-12-09/8f/meosama--qwen3-vl-2b-ocr-v2patch/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [Meosama/qwen3-vl-2b-ocr-wise80](../../_llms/hf/2026-12-09/1e/meosama--qwen3-vl-2b-ocr-wise80/index.md) · Qwen/Qwen3-VL-2B-Instruct
+- [merkav/qwen2.5-0.5b-barra-de-bar](../../_llms/hf/2026-12-09/9b/merkav--qwen2.5-0.5b-barra-de-bar/index.md) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
+- [mervinpraison/orpheus-3b-ljspeech-lora](../../_llms/hf/2026-12-09/c1/mervinpraison--orpheus-3b-ljspeech-lora/index.md) · unsloth/orpheus-3b-0.1-ft
+- [mervinpraison/sdxl-lora-sks-dog](../../_llms/hf/2026-12-09/d0/mervinpraison--sdxl-lora-sks-dog/index.md) · stabilityai/stable-diffusion-xl-base-1.0
+- [minhphune/qwen3-vl-2b-ocr-v10-stage2](../../_llms/hf/2026-12-09/63/minhphune--qwen3-vl-2b-ocr-v10-stage2/index.md)
+- [MISLab-MiiSLab/pi05_grasp-fan_Le-010-10_15k_v1_Lora](../../_llms/hf/2026-12-09/a0/mislab-miislab--pi05_grasp-fan_le-010-10_15k_v1_lora/index.md)
+- [MK4-Research/Alkus-Resolve-27B-Abliterated-GGUF](../../_llms/hf/2026-12-09/17/mk4-research--alkus-resolve-27b-abliterated-gguf/index.md) · Qwen/Qwen3.8-27B · apache-2.0
+- [MOHDMUBASHIR/gemma-3-1b-it-squad2-lora-r8](../../_llms/hf/2026-12-09/30/mohdmubashir--gemma-3-1b-it-squad2-lora-r8/index.md) · google/gemma-3-1b-it
+- [MOHDMUBASHIR/qwen2.5-1.5b-trading-agent-lora](../../_llms/hf/2026-12-09/bf/mohdmubashir--qwen2.5-1.5b-trading-agent-lora/index.md) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
+- [mradermacher/AMMiE-2B-GGUF](../../_llms/hf/2026-12-09/6a/mradermacher--ammie-2b-gguf/index.md) · SpaceshipCreative/AMMiE-2B
+- [mradermacher/belegfluss-qwen3-vl-2b-invoice-GGUF](../../_llms/hf/2026-12-09/89/mradermacher--belegfluss-qwen3-vl-2b-invoice-gguf/index.md) · bjorndharma/belegfluss-qwen3-vl-2b-invoice
+- [mradermacher/ngo-nepali-dococr-4b-GGUF](../../_llms/hf/2026-12-09/99/mradermacher--ngo-nepali-dococr-4b-gguf/index.md) · nepalgetonline/ngo-nepali-dococr-4b
+- [mradermacher/ngo-nepali-edge-1.7b-GGUF](../../_llms/hf/2026-12-09/06/mradermacher--ngo-nepali-edge-1.7b-gguf/index.md)
+- [mradermacher/ngo-nepali-llm-4b-GGUF](../../_llms/hf/2026-12-09/bc/mradermacher--ngo-nepali-llm-4b-gguf/index.md)
+- [mradermacher/Srida-v1-Qwen4-35B-TH-Uncensored-GGUF](../../_llms/hf/2026-12-09/fb/mradermacher--srida-v1-qwen4-35b-th-uncensored-gguf/index.md) · botnick/Srida-v1-Qwen4-35B-TH-Uncensored
+- [mradermacher/Srida-v1-Qwen4-35B-TH-Uncensored-i1-GGUF](../../_llms/hf/2026-12-09/3a/mradermacher--srida-v1-qwen4-35b-th-uncensored-i1-gguf/index.md) · botnick/Srida-v1-Qwen4-35B-TH-Uncensored
+- [munichlogiclab/halo-minecraft-gpt-oss-20b-lora](../../_llms/hf/2026-12-09/89/munichlogiclab--halo-minecraft-gpt-oss-20b-lora/index.md)
+- [munichlogiclab/halo-minecraft-gpt-oss-20b-lora-resume](../../_llms/hf/2026-12-09/eb/munichlogiclab--halo-minecraft-gpt-oss-20b-lora-resume/index.md) · unsloth/gpt-oss-20b-BF16 · apache-2.0
+- [Musamaloo/hausa-en-lora-coen870](../../_llms/hf/2026-12-09/97/musamaloo--hausa-en-lora-coen870/index.md) · apache-2.0
+- [nagatoquin/exusiai-new-covenant-anima-base-v1](../../_llms/hf/2026-12-09/17/nagatoquin--exusiai-new-covenant-anima-base-v1/index.md) · cc-by-nc-4.0
+- [nagatoquin/kay-cerube-anima-base-v1](../../_llms/hf/2026-12-09/97/nagatoquin--kay-cerube-anima-base-v1/index.md) · cc-by-nc-4.0
+- [nagatoquin/vesna-strivozha-anima-base-v1](../../_llms/hf/2026-12-09/76/nagatoquin--vesna-strivozha-anima-base-v1/index.md) · cc-by-nc-4.0
+- [naman23231/kabir-doha-gemma4-e4b](../../_llms/hf/2026-12-09/34/naman23231--kabir-doha-gemma4-e4b/index.md) · google/gemma-4-E4B-it
+- [NateBendt/Barry](../../_llms/hf/2026-12-09/5d/natebendt--barry/index.md) · black-forest-labs/FLUX.1-schnell · apache-2.0
+- [Nawazaz/qwen2.5-coder-1.5b-spider-qlora](../../_llms/hf/2026-12-09/f1/nawazaz--qwen2.5-coder-1.5b-spider-qlora/index.md) · Qwen/Qwen2.5-Coder-1.5B-Instruct
+- [nchapman/Qwen4-35B-A3B-StyleTune-LoRA](../../_llms/hf/2026-12-09/72/nchapman--qwen4-35b-a3b-styletune-lora/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [NeelContractor/meme-joke-vlm](../../_llms/hf/2026-12-09/59/neelcontractor--meme-joke-vlm/index.md) · Qwen/Qwen2.5-VL-3B-Instruct
+- [neko-114514/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/e9/neko-114514--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [Nekodeus/neko-hindi7-sdxl-v1](../../_llms/hf/2026-12-09/2b/nekodeus--neko-hindi7-sdxl-v1/index.md) · stabilityai/stable-diffusion-xl-base-1.0 · apache-2.0
+- [Neurips-2026-MLIntern-Repro/OpenPhysSymbol](../../_llms/hf/2026-12-09/87/neurips-2026-mlintern-repro--openphyssymbol/index.md) · Qwen/Qwen2.5-VL-7B-Instruct
+- [nevin11/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/ef/nevin11--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [nithinn23/mdh-assistant](../../_llms/hf/2026-12-09/04/nithinn23--mdh-assistant/index.md) · unsloth/Qwen2.5-0.5B-Instruct
+- [nkntty/meddroid-v9-json-v2-lora](../../_llms/hf/2026-12-09/a1/nkntty--meddroid-v9-json-v2-lora/index.md)
+- [nkpz/Qwen4-BaseRP-0.1-LoRA](../../_llms/hf/2026-12-09/30/nkpz--qwen4-baserp-0.1-lora/index.md) · Qwen/Qwen4-35B-A3B
+- [Noahship/AutoETL-Coder-7B-LoRA](../../_llms/hf/2026-12-09/e0/noahship--autoetl-coder-7b-lora/index.md) · Qwen/Qwen2.5-Coder-7B-Instruct
+- [NobaraK/qwen3-0.6b-token-loop-proofs](../../_llms/hf/2026-12-09/79/nobarak--qwen3-0.6b-token-loop-proofs/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [nyanloss/low-rank-fine-tuning-spreads-narrow-behaviour](../../_llms/hf/2026-12-09/52/nyanloss--low-rank-fine-tuning-spreads-narrow-behaviour/index.md)
+- [oatmilk31/quebecois-llama-3.1-8b-lora](../../_llms/hf/2026-12-09/4f/oatmilk31--quebecois-llama-3.1-8b-lora/index.md) · unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit
+- [OwenWang541/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/a3/owenwang541--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [pashoktond1/qwen3.5-0.8b-whole-turn-edit-v3](../../_llms/hf/2026-12-09/ab/pashoktond1--qwen3.5-0.8b-whole-turn-edit-v3/index.md) · Qwen/Qwen3.5-0.8B
+- [pedrohmvv/tcc-em-pxp-qwen3.5-2b-lora-mlx-8bit](../../_llms/hf/2026-12-09/55/pedrohmvv--tcc-em-pxp-qwen3.5-2b-lora-mlx-8bit/index.md) · Qwen/Qwen3.5-2B
+- [Percykeith123/gemma4-stage-b-v3-lora-2](../../_llms/hf/2026-12-09/a4/percykeith123--gemma4-stage-b-v3-lora-2/index.md) · google/gemma-4-26B-A4B-it
+- [PotatoLordsLaboratory/kev-4b-spudguard](../../_llms/hf/2026-12-09/c6/potatolordslaboratory--kev-4b-spudguard/index.md) · Qwen/Qwen3.5-4B-Base
+- [ppegiosk/vr_mantis_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32](../../_llms/hf/2026-12-09/e5/ppegiosk--vr_mantis_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32/index.md)
+- [ppegiosk/vr_mantis_hilseg_ckptstats_masktrue_dexil_epoch3_rank32](../../_llms/hf/2026-12-09/5d/ppegiosk--vr_mantis_hilseg_ckptstats_masktrue_dexil_epoch3_rank32/index.md)
+- [praex/Velox-IV](../../_llms/hf/2026-12-09/d0/praex--velox-iv/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [Praveenraja19/smolvlm-256m-voc2012-lora](../../_llms/hf/2026-12-09/3e/praveenraja19--smolvlm-256m-voc2012-lora/index.md)
+- [Pravincoder/qwen2.5-7b-indian-legal-lora](../../_llms/hf/2026-12-09/5b/pravincoder--qwen2.5-7b-indian-legal-lora/index.md) · unsloth/Qwen2.5-7B-Instruct-bnb-4bit
+- [Pseudoword/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/28/pseudoword--smollm2-finetuned-chat-instruct-lora-adapters/index.md) · apache-2.0
+- [punpun-uoft/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/9d/punpun-uoft--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [Qaadir/LoRA-Llama-3.2-1B-SQL](../../_llms/hf/2026-12-09/89/qaadir--lora-llama-3.2-1b-sql/index.md)
+- [qaraqara/darmm-ocr-kazakh-vl-3b](../../_llms/hf/2026-12-09/5f/qaraqara--darmm-ocr-kazakh-vl-3b/index.md) · Qwen/Qwen2.5-VL-3B-Instruct
+- [quachtohai/smollm2-1.7b-django-stage1-clean-lora](../../_llms/hf/2026-12-09/ed/quachtohai--smollm2-1.7b-django-stage1-clean-lora/index.md)
+- [quachtohai/smollm2-1.7b-django-stage2-923-lora](../../_llms/hf/2026-12-09/75/quachtohai--smollm2-1.7b-django-stage2-923-lora/index.md)
+- [quachtohai/smollm2-1.7b-django-stage3-20k-lora](../../_llms/hf/2026-12-09/e5/quachtohai--smollm2-1.7b-django-stage3-20k-lora/index.md)
+- [Ralmashni129/daleelko-chat](../../_llms/hf/2026-12-09/42/ralmashni129--daleelko-chat/index.md) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
+- [Ram232008/CodeMentor-LoRA](../../_llms/hf/2026-12-09/ac/ram232008--codementor-lora/index.md)
+- [raunak2007/inkling2-mini-spider-sql](../../_llms/hf/2026-12-09/33/raunak2007--inkling2-mini-spider-sql/index.md)
+- [raunak2007/muse-glimmer-30b-spider-sql](../../_llms/hf/2026-12-09/37/raunak2007--muse-glimmer-30b-spider-sql/index.md)
+- [raunak2007/nemotron3.5-lightning-spider-sql](../../_llms/hf/2026-12-09/95/raunak2007--nemotron3.5-lightning-spider-sql/index.md)
+- [rdsm/qwen4_hermes_tune-qwen4-35b-a3b-rl-v2-lora](../../_llms/hf/2026-12-09/ef/rdsm--qwen4_hermes_tune-qwen4-35b-a3b-rl-v2-lora/index.md)
+- [ReemAhmed317/madar-router-0.5b](../../_llms/hf/2026-12-09/b3/reemahmed317--madar-router-0.5b/index.md)
+- [renansantosmendes/SynapseAI-Qwen3-4B-LoRA-PyTorch-V0](../../_llms/hf/2026-12-09/30/renansantosmendes--synapseai-qwen3-4b-lora-pytorch-v0/index.md) · unsloth/Qwen3-4B
+- [renxiong/DuetAvatar](../../_llms/hf/2026-12-09/a8/renxiong--duetavatar/index.md) · cc-by-nc-4.0
+- [ritwika96/qwen25-1.5b-sla-router-qlora](../../_llms/hf/2026-12-09/fe/ritwika96--qwen25-1.5b-sla-router-qlora/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [Riz695/qwen2.5-0.5b-banking77-lora](../../_llms/hf/2026-12-09/c1/riz695--qwen2.5-0.5b-banking77-lora/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [rodders81/h-ilee](../../_llms/hf/2026-12-09/7a/rodders81--h-ilee/index.md) · krea/Krea-2-Raw · apache-2.0
+- [rodders81/m-rye](../../_llms/hf/2026-12-09/be/rodders81--m-rye/index.md) · krea/Krea-2-Raw · apache-2.0
+- [ronantakizawa/Qwen3-4B-Japanese-Text2SQL](../../_llms/hf/2026-12-09/16/ronantakizawa--qwen3-4b-japanese-text2sql/index.md)
+- [rrnadesu/anima-gakuen-idolmaster-loras](../../_llms/hf/2026-12-09/b9/rrnadesu--anima-gakuen-idolmaster-loras/index.md) · circlestone-labs/Anima
+- [RunningHubAI/rh-h3paint-style-lora](../../_llms/hf/2026-12-09/ae/runninghubai--rh-h3paint-style-lora/index.md)
+- [RunningHubAI/rh-hailey-lora](../../_llms/hf/2026-12-09/91/runninghubai--rh-hailey-lora/index.md)
+- [RunningHubAI/rh-kiara-4-kr2-lora](../../_llms/hf/2026-12-09/99/runninghubai--rh-kiara-4-kr2-lora/index.md)
+- [RunningHubAI/rh-krea2-027-2500-lora](../../_llms/hf/2026-12-09/91/runninghubai--rh-krea2-027-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-036-2500-lora](../../_llms/hf/2026-12-09/4f/runninghubai--rh-krea2-036-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-059-2500-lora](../../_llms/hf/2026-12-09/65/runninghubai--rh-krea2-059-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-075-2500-lora](../../_llms/hf/2026-12-09/73/runninghubai--rh-krea2-075-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-076-2500-lora](../../_llms/hf/2026-12-09/b3/runninghubai--rh-krea2-076-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-078-2500-lora](../../_llms/hf/2026-12-09/93/runninghubai--rh-krea2-078-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-128-3000-lora](../../_llms/hf/2026-12-09/63/runninghubai--rh-krea2-128-3000-lora/index.md)
+- [RunningHubAI/rh-ls-silva-lora](../../_llms/hf/2026-12-09/68/runninghubai--rh-ls-silva-lora/index.md)
+- [RunningHubAI/rh-lyz-1500-lora](../../_llms/hf/2026-12-09/b0/runninghubai--rh-lyz-1500-lora/index.md)
+- [RunningHubAI/rh-lyz-2000-lora](../../_llms/hf/2026-12-09/26/runninghubai--rh-lyz-2000-lora/index.md)
+- [RunningHubAI/rh-nastyaaaaa-lora](../../_llms/hf/2026-12-09/4e/runninghubai--rh-nastyaaaaa-lora/index.md)
+- [RunningHubAI/rh-q-lora-2019621726740553730](../../_llms/hf/2026-12-09/be/runninghubai--rh-q-lora-2019621726740553730/index.md)
+- [RunningHubAI/rh-viggle-remake-swap-lora.safetensors-lora](../../_llms/hf/2026-12-09/f9/runninghubai--rh-viggle-remake-swap-lora.safetensors-lora/index.md)
+- [RunningHubAI/rh-z-image-purple-satin-off-shoulder-lingerie-with-floral-prints-and-black-thigh-high-stock-lora](../../_llms/hf/2026-12-09/5e/runninghubai--rh-z-image-purple-satin-off-shoulder-lingerie-with-floral-prints-and-black-thigh-high-stock-lora/index.md)
+- [RunningHubAI/rh-zimage-lora-rodriga-lora](../../_llms/hf/2026-12-09/d7/runninghubai--rh-zimage-lora-rodriga-lora/index.md)
+- [saaaxxx/ward-watch-ministral-dolly-v1](../../_llms/hf/2026-12-09/95/saaaxxx--ward-watch-ministral-dolly-v1/index.md) · mistralai/Ministral-3-8B-Instruct-2512-BF16
+- [safal26/mdh-assistant](../../_llms/hf/2026-12-09/ab/safal26--mdh-assistant/index.md) · unsloth/Qwen2.5-0.5B-Instruct
+- [Sanju1234567/rakuten-query-parser-3b-lora](../../_llms/hf/2026-12-09/f0/sanju1234567--rakuten-query-parser-3b-lora/index.md)
+- [sazxt/Qwen4-35B-A3B-Cyber-GGUF](../../_llms/hf/2026-12-09/9d/sazxt--qwen4-35b-a3b-cyber-gguf/index.md) · sergiogmn/Qwen4-35B-A3B-Cyber
+- [Sebbbbyyyy/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/84/sebbbbyyyy--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [sews82/minhwa-jakhodo-lora](../../_llms/hf/2026-12-09/a9/sews82--minhwa-jakhodo-lora/index.md) · stable-diffusion-v1-5/stable-diffusion-v1-5
+- [shad0wse/kanana-1.5-8b-instruct-2505-Persona-LORA](../../_llms/hf/2026-12-09/ec/shad0wse--kanana-1.5-8b-instruct-2505-persona-lora/index.md) · kakaocorp/kanana-1.5-8b-instruct-2505
+- [shah-bakhsh/BalASR-Small](../../_llms/hf/2026-12-09/2b/shah-bakhsh--balasr-small/index.md) · openai/whisper-small · apache-2.0
+- [shennguyen/gemma4-e4b-nsfw-rp](../../_llms/hf/2026-12-09/c6/shennguyen--gemma4-e4b-nsfw-rp/index.md)
+- [shreeyadav06/IndicCounsel-Gemma4-31B-LoRA](../../_llms/hf/2026-12-09/6f/shreeyadav06--indiccounsel-gemma4-31b-lora/index.md) · google/gemma-4-31B-it
+- [sidian-Labs/Polite](../../_llms/hf/2026-12-09/37/sidian-labs--polite/index.md) · Qwen/Qwen3.5-9B
+- [SidMI/mirror-lock-qwen2.5-1.5b-grpo](../../_llms/hf/2026-12-09/99/sidmi--mirror-lock-qwen2.5-1.5b-grpo/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [SiliconPsycheLabs/gate-anomaly-qwen3.5-2b-lora](../../_llms/hf/2026-12-09/43/siliconpsychelabs--gate-anomaly-qwen3.5-2b-lora/index.md) · Qwen/Qwen3.5-2B · apache-2.0
+- [siraxe/3dhardware_ideogram_4.6](../../_llms/hf/2026-12-09/d0/siraxe--3dhardware_ideogram_4.6/index.md) · ideogram-ai/Ideogram-4.6-dev-Comfy
+- [Sleem247/Qwen1.5-0.5B-Chat-GrammarCorrection-Q4_K_M-GGUF](../../_llms/hf/2026-12-09/73/sleem247--qwen1.5-0.5b-chat-grammarcorrection-q4_k_m-gguf/index.md) · thenewth/Qwen1.5-0.5B-Chat-GrammarCorrection
+- [sodaqqq/mamaylm-gemma-3-4b-ukr-math5-pot-lora](../../_llms/hf/2026-12-09/50/sodaqqq--mamaylm-gemma-3-4b-ukr-math5-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [sophiamandryk/mamaylm-4b-ukr-math-pot-synth](../../_llms/hf/2026-12-09/58/sophiamandryk--mamaylm-4b-ukr-math-pot-synth/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [sophiamandryk/mamaylm-4b-ukr-math-pot-synth-lora](../../_llms/hf/2026-12-09/66/sophiamandryk--mamaylm-4b-ukr-math-pot-synth-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [soumyarupsarkar/Cyber-Frost-35B-FP8-Penance](../../_llms/hf/2026-12-09/29/soumyarupsarkar--cyber-frost-35b-fp8-penance/index.md)
+- [soumyarupsarkar/Qwen4-35B-A3B-OBLITERATED-Penance](../../_llms/hf/2026-12-09/64/soumyarupsarkar--qwen4-35b-a3b-obliterated-penance/index.md)
+- [Sowmipriya/moderation-lora](../../_llms/hf/2026-12-09/ae/sowmipriya--moderation-lora/index.md)
+- [soyelshyngys7/solemate-intake-lora](../../_llms/hf/2026-12-09/9c/soyelshyngys7--solemate-intake-lora/index.md) · mlx-community/Qwen3.5-9B-4bit
+- [spyrojeff/cocotte-anima-lora](../../_llms/hf/2026-12-09/f9/spyrojeff--cocotte-anima-lora/index.md) · circlestone-labs/Anima · mit
+- [Suhail1011/qwen3-4b-entity-extraction-lora](../../_llms/hf/2026-12-09/cb/suhail1011--qwen3-4b-entity-extraction-lora/index.md)
+- [SungJoo/cradle-care-qwen4-ft-dpo](../../_llms/hf/2026-12-09/cd/sungjoo--cradle-care-qwen4-ft-dpo/index.md) · SungJoo/cradle-dialogue-qwen4-35b-a3b
+- [Sup3rB/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-09/49/sup3rb--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [Tamim-Iqbal-Fysal/qwen3.5-4b-banglish-to-bengali-lora](../../_llms/hf/2026-12-09/b5/tamim-iqbal-fysal--qwen3.5-4b-banglish-to-bengali-lora/index.md) · unsloth/Qwen3.5-4B
+- [tanphongsudo/qwen35-2b-vlm-ocr-s1200-ep1-lora](../../_llms/hf/2026-12-09/d0/tanphongsudo--qwen35-2b-vlm-ocr-s1200-ep1-lora/index.md) · Qwen/Qwen3.5-2B
+- [tawkilt/LLaMA-3.1-8B-Kabyle-cpt-lora](../../_llms/hf/2026-12-09/00/tawkilt--llama-3.1-8b-kabyle-cpt-lora/index.md) · llama3.1
+- [tawkilt/LLaMA-3.1-8B-Kabyle-cpt-lora-resumed](../../_llms/hf/2026-12-09/1d/tawkilt--llama-3.1-8b-kabyle-cpt-lora-resumed/index.md) · llama3.1
+- [Tejaswi271205/telugu-lora-adapter](../../_llms/hf/2026-12-09/2d/tejaswi271205--telugu-lora-adapter/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [Tejaswi271205/telugu-lora-adapter-v2](../../_llms/hf/2026-12-09/3f/tejaswi271205--telugu-lora-adapter-v2/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [telvenes/qwen4-35b-a3b-bokmal-lora](../../_llms/hf/2026-12-09/9f/telvenes--qwen4-35b-a3b-bokmal-lora/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [testhoon/kanana-1.5-8b-instruct-2505-Persona-LORA](../../_llms/hf/2026-12-09/b6/testhoon--kanana-1.5-8b-instruct-2505-persona-lora/index.md) · kakaocorp/kanana-1.5-8b-instruct-2505
+- [the-mitre-corporation/BUSTA-BB-Nemotron-3-Nano-GGUF](../../_llms/hf/2026-12-09/42/the-mitre-corporation--busta-bb-nemotron-3-nano-gguf/index.md)
+- [Thelocallab/Qwen4-35B-A3B-Heretic-IQ4_XS-GGUF](../../_llms/hf/2026-12-09/c3/thelocallab--qwen4-35b-a3b-heretic-iq4_xs-gguf/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [theundisputedgoat/naam-rerank](../../_llms/hf/2026-12-09/38/theundisputedgoat--naam-rerank/index.md) · Qwen/Qwen3.5-2B
+- [thien19112008/vlm-ocr-baseline-v1](../../_llms/hf/2026-12-09/76/thien19112008--vlm-ocr-baseline-v1/index.md)
+- [ThuMaster/qwen2.5-vl-7b-invoice-cord-lora](../../_llms/hf/2026-12-09/87/thumaster--qwen2.5-vl-7b-invoice-cord-lora/index.md) · apache-2.0
+- [tinysunny/kanana-1.5-8b-instruct-2505-Persona-LORA](../../_llms/hf/2026-12-09/ea/tinysunny--kanana-1.5-8b-instruct-2505-persona-lora/index.md) · kakaocorp/kanana-1.5-8b-instruct-2505
+- [tranminhkhoi8407/qwen2-vl-2b-ocr-lora](../../_llms/hf/2026-12-09/58/tranminhkhoi8407--qwen2-vl-2b-ocr-lora/index.md)
+- [tranminhkhoi8407/qwen3-vl-2b-ocr-lora](../../_llms/hf/2026-12-09/f7/tranminhkhoi8407--qwen3-vl-2b-ocr-lora/index.md)
+- [TroubleMutuva/ledgerlm-qwen2.5-1.5b-lora](../../_llms/hf/2026-12-09/03/troublemutuva--ledgerlm-qwen2.5-1.5b-lora/index.md) · unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit
+- [unclelake/HTR](../../_llms/hf/2026-12-09/31/unclelake--htr/index.md) · other
+- [unionai/rightsize-decision-qwen3-1.7b](../../_llms/hf/2026-12-09/4c/unionai--rightsize-decision-qwen3-1.7b/index.md) · Qwen/Qwen3-1.7B
+- [unionai/rightsize-rl-qwen3-1.7b](../../_llms/hf/2026-12-09/b6/unionai--rightsize-rl-qwen3-1.7b/index.md)
+- [utkpearl/MemoryWorks-Pocket](../../_llms/hf/2026-12-09/36/utkpearl--memoryworks-pocket/index.md) · OpenMOSS-Team/MOSS-Image-Base
+- [vectolith/ash-prime-merged](../../_llms/hf/2026-12-09/c7/vectolith--ash-prime-merged/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [VertexAGI/prism-lyric-1-5-mini](../../_llms/hf/2026-12-09/e3/vertexagi--prism-lyric-1-5-mini/index.md) · Qwen/Qwen3-4B · apache-2.0
+- [VishnuViez/claims-extractor-lora](../../_llms/hf/2026-12-09/94/vishnuviez--claims-extractor-lora/index.md)
+- [vitamin-browser/smeagol-26b](../../_llms/hf/2026-12-09/56/vitamin-browser--smeagol-26b/index.md)
+- [VITROLABS/EVA-LORA](../../_llms/hf/2026-12-09/c8/vitrolabs--eva-lora/index.md)
+- [Wasserstoff-AI/odin-bifrost](../../_llms/hf/2026-12-09/74/wasserstoff-ai--odin-bifrost/index.md)
+- [WellDunDun/checkhound-mini-v4.1](../../_llms/hf/2026-12-09/8b/welldundun--checkhound-mini-v4.1/index.md) · thinkingmachines/Inkling-2-Mini
+- [WellDunDun/checkhound-mini-v5](../../_llms/hf/2026-12-09/09/welldundun--checkhound-mini-v5/index.md)
+- [WijewardhanaNT/bx_stage1_hi_10000_new](../../_llms/hf/2026-12-09/12/wijewardhanant--bx_stage1_hi_10000_new/index.md) · meta-llama/Llama-3.1-8B-Instruct
+- [WolfieWasHere/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-09/77/wolfiewashere--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [wolfofbackstreet/unsloth-Qwen3.5-4B-SVG-Coder](../../_llms/hf/2026-12-09/68/wolfofbackstreet--unsloth-qwen3.5-4b-svg-coder/index.md) · unsloth/Qwen3.5-4B
+- [wolframko/Kordon-Teacher-9B](../../_llms/hf/2026-12-09/22/wolframko--kordon-teacher-9b/index.md) · perplexity-ai/pplx-embed-v2-late-9b
+- [xiranyin/smollm2-finetuned-chat-instruct-lora-rank64](../../_llms/hf/2026-12-09/09/xiranyin--smollm2-finetuned-chat-instruct-lora-rank64/index.md)
+- [Yahtze/hackguard-qwen3-4b](../../_llms/hf/2026-12-09/c8/yahtze--hackguard-qwen3-4b/index.md) · Qwen/Qwen3-4B-Instruct-2507 · apache-2.0
+- [YassinElshewikh/madar-dispatch-qwen0.5b-lora](../../_llms/hf/2026-12-09/60/yassinelshewikh--madar-dispatch-qwen0.5b-lora/index.md)
+- [yorch12/llama-alertaescolar-lora](../../_llms/hf/2026-12-09/55/yorch12--llama-alertaescolar-lora/index.md)
+- [yu-ken0207/Llama-3.1-8B-ALFWorld-InteractivePlanner-LoRA](../../_llms/hf/2026-12-09/20/yu-ken0207--llama-3.1-8b-alfworld-interactiveplanner-lora/index.md)
+- [yu-ken0207/Llama-3.1-8B-ALFWorld-InteractivePlanner-NoList-LoRA](../../_llms/hf/2026-12-09/db/yu-ken0207--llama-3.1-8b-alfworld-interactiveplanner-nolist-lora/index.md)
+- [zafkielz/OfficeSLM](../../_llms/hf/2026-12-09/23/zafkielz--officeslm/index.md) · Qwen/Qwen3.5-0.8B · apache-2.0
+- [ZihanLiummyycc/FSG-RL-Final-Answer-Only-GRPO](../../_llms/hf/2026-12-09/79/zihanliummyycc--fsg-rl-final-answer-only-grpo/index.md) · Qwen/Qwen3.5-9B-Base
+- [ZuhalSicim/tunnel-taught-lfm3-fair-designer](../../_llms/hf/2026-12-09/6e/zuhalsicim--tunnel-taught-lfm3-fair-designer/index.md) · LiquidAI/LFM3-1.7B
 
 ## [2026-12-08](../../_llms/hf/2026-12-08/README.md) · 298
 
-- [0xrushi/OpenPhysSymbol](https://huggingface.co/0xrushi/OpenPhysSymbol) · Qwen/Qwen2.5-VL-7B-Instruct
-- [2048lr/gemma-4-E2B-it-catgirl](https://huggingface.co/2048lr/gemma-4-E2B-it-catgirl)
-- [25f3001314/aacharya-lora-v2](https://huggingface.co/25f3001314/aacharya-lora-v2)
-- [aag1091/netconfig-yang-inkling-2-mini-v143](https://huggingface.co/aag1091/netconfig-yang-inkling-2-mini-v143) · thinkingmachines/Inkling-2-Mini
-- [abdelgelilahmed9/talk-like-elon-llama-3.2-3b-q4km](https://huggingface.co/abdelgelilahmed9/talk-like-elon-llama-3.2-3b-q4km) · unsloth/Llama-3.2-3B-Instruct · llama3.2
-- [adelwolf5/comprendre-facilement-v1-q4f16_1-MLC](https://huggingface.co/adelwolf5/comprendre-facilement-v1-q4f16_1-MLC) · google/gemma-4-E2B-it · apache-2.0
-- [adwasdasdas/Moss-image-nsfw-uncensored-lora-GGUF](https://huggingface.co/adwasdasdas/Moss-image-nsfw-uncensored-lora-GGUF) · axiomofmind/Moss-Image-SFT-GGUF
-- [Agavus/agathe-12b-it-lora](https://huggingface.co/Agavus/agathe-12b-it-lora) · google/gemma-4-12B-it
-- [AHajianfar/AHajianfar_HW10_LoRA](https://huggingface.co/AHajianfar/AHajianfar_HW10_LoRA)
-- [AHajianfar/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/AHajianfar/smollm2-finetuned-chat-instruct-lora-adapters)
-- [ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-e1](https://huggingface.co/ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-e1) · meta-llama/Llama-3.1-8B-Instruct
-- [Aiglatson/Qwen4-35B-A3B-Anti-Sirenwenfeng-LoRA-v5](https://huggingface.co/Aiglatson/Qwen4-35B-A3B-Anti-Sirenwenfeng-LoRA-v5)
-- [AJ-John/SCT-AI-2](https://huggingface.co/AJ-John/SCT-AI-2)
-- [AJx64/lr-matters-lora-repro](https://huggingface.co/AJx64/lr-matters-lora-repro)
-- [aliabbady/madar-qwen2-0.5b-lora](https://huggingface.co/aliabbady/madar-qwen2-0.5b-lora) · Qwen/Qwen2.5-0.5B-Instruct
-- [amirabakr/madar-dispatch-qlora](https://huggingface.co/amirabakr/madar-dispatch-qlora)
-- [amirzaushnizer/ner-b2nerd-paper_evolution_45kc-sft45kc-s42](https://huggingface.co/amirzaushnizer/ner-b2nerd-paper_evolution_45kc-sft45kc-s42)
-- [ampixa/pangrom](https://huggingface.co/ampixa/pangrom) · mistralai/Mistral-Nemo-Base-2407
-- [AnkitSanjel/english-hindi-translator](https://huggingface.co/AnkitSanjel/english-hindi-translator) · Qwen/Qwen2.5-0.5B-Instruct
-- [ankounabe114/gemma-4-26b-a4b-lean4-lora](https://huggingface.co/ankounabe114/gemma-4-26b-a4b-lean4-lora)
-- [Anya23/udm_gemma4-e2b_sft_sents_v2_5775](https://huggingface.co/Anya23/udm_gemma4-e2b_sft_sents_v2_5775) · unsloth/gemma-4-E2B-it
-- [Anya23/udm_gemma4-e2b_sft_sents_v2_6600](https://huggingface.co/Anya23/udm_gemma4-e2b_sft_sents_v2_6600) · unsloth/gemma-4-E2B-it
-- [Anya23/udm_gemma4-e2b_sft_sents_v2_7700](https://huggingface.co/Anya23/udm_gemma4-e2b_sft_sents_v2_7700) · unsloth/gemma-4-E2B-it
-- [arhansuba/kev-0.8b-cfpb-lora](https://huggingface.co/arhansuba/kev-0.8b-cfpb-lora) · jaredpalmer/kev-0.8b · apache-2.0
-- [arpagon/qwen4-35b-a3b-temporal-s1](https://huggingface.co/arpagon/qwen4-35b-a3b-temporal-s1)
-- [arutps/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/arutps/smollm2-finetuned-chat-instruct-lora-adapters)
-- [ashwinhegde19/qwen3.5-4b-sob-extract-v2-lora](https://huggingface.co/ashwinhegde19/qwen3.5-4b-sob-extract-v2-lora) · Qwen/Qwen3.5-4B
-- [atahanuz/gemma-4-E4B-it-text2sql](https://huggingface.co/atahanuz/gemma-4-E4B-it-text2sql) · google/gemma-4-E4B-it
-- [atahanuz/gemma-4-E4B-it-text2sql-lora](https://huggingface.co/atahanuz/gemma-4-E4B-it-text2sql-lora) · google/gemma-4-E4B-it
-- [Atlas3D/Omnitron-Alpha-Critic-4B](https://huggingface.co/Atlas3D/Omnitron-Alpha-Critic-4B) · Qwen/Qwen3.5-4B · apache-2.0
-- [aya93/Food-Safety-AI-Qwen](https://huggingface.co/aya93/Food-Safety-AI-Qwen)
-- [B0rghese/Melinda](https://huggingface.co/B0rghese/Melinda) · purplesmartai/pony-v7-base
-- [balllvin/Qwen4-35B-A3B-OBLITERATED-bscode-adapted](https://huggingface.co/balllvin/Qwen4-35B-A3B-OBLITERATED-bscode-adapted) · OBLITERATUS/Qwen4-35B-A3B-OBLITERATED
-- [beepbeep2724/lila-b1mb0](https://huggingface.co/beepbeep2724/lila-b1mb0) · krea/Krea-2-Raw · apache-2.0
-- [benANONYMOUS/Qwopus3.5-9B-Uncensored-GGUF](https://huggingface.co/benANONYMOUS/Qwopus3.5-9B-Uncensored-GGUF) · huihui-ai/Huihui-Qwopus3.5-9B-v3-abliterated
-- [benzoin16/OpenReasoning-Nemotron-7B-JEE-Math-lora](https://huggingface.co/benzoin16/OpenReasoning-Nemotron-7B-JEE-Math-lora) · nvidia/OpenReasoning-Nemotron-7B · apache-2.0
-- [beroyal/lunna_lora](https://huggingface.co/beroyal/lunna_lora)
-- [bohda6na/mamaylm-ua-math5-lora-v2](https://huggingface.co/bohda6na/mamaylm-ua-math5-lora-v2) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [bohda6na/mamaylm-ua-math5-merged-v2](https://huggingface.co/bohda6na/mamaylm-ua-math5-merged-v2) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [botnick/gguf-head-edit](https://huggingface.co/botnick/gguf-head-edit) · apache-2.0
-- [byjameson/atom-zero-1.5b-code-lora-v2](https://huggingface.co/byjameson/atom-zero-1.5b-code-lora-v2) · byjameson/atom-zero-1.5b · apache-2.0
-- [CarlosMartinez08092006/llama-codeai-pro-lora](https://huggingface.co/CarlosMartinez08092006/llama-codeai-pro-lora)
-- [chaitalibh/what-is-recovery-peak-kl-20261208](https://huggingface.co/chaitalibh/what-is-recovery-peak-kl-20261208) · meta-llama/Llama-3.1-8B-Instruct · llama3.1
-- [Coldstack/anti-slop-editor-v1-9b](https://huggingface.co/Coldstack/anti-slop-editor-v1-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [Coldstack/anti-slop-editor-v2-9b](https://huggingface.co/Coldstack/anti-slop-editor-v2-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [Coldstack/coldvoice-rewrite-v2-9b](https://huggingface.co/Coldstack/coldvoice-rewrite-v2-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [Coldstack/coldvoice-rewrite-v3-9b](https://huggingface.co/Coldstack/coldvoice-rewrite-v3-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [Coldstack/context-compactor-v1-9b](https://huggingface.co/Coldstack/context-compactor-v1-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [Coldstack/email-newsletter-v1-9b](https://huggingface.co/Coldstack/email-newsletter-v1-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [Coldstack/social-captions-v1-9b](https://huggingface.co/Coldstack/social-captions-v1-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [Coldstack/substack-editor-v2-9b](https://huggingface.co/Coldstack/substack-editor-v2-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [Coldstack/ui-editorial-v2-9b](https://huggingface.co/Coldstack/ui-editorial-v2-9b) · Qwen/Qwen3.5-9B · apache-2.0
-- [CullenYap/traceable-dialogue-memory-adapter](https://huggingface.co/CullenYap/traceable-dialogue-memory-adapter)
-- [dante2099/homenest-intake-lora](https://huggingface.co/dante2099/homenest-intake-lora) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
-- [detectivevoke/Qwen4-35B-A3B-Pi-Hermes-Concise-UD-Q4_K_M-GGUF](https://huggingface.co/detectivevoke/Qwen4-35B-A3B-Pi-Hermes-Concise-UD-Q4_K_M-GGUF) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [Dieu02/vn-hr-qwen25-7b-lora-v1](https://huggingface.co/Dieu02/vn-hr-qwen25-7b-lora-v1) · unsloth/Qwen2.5-7B-Instruct-bnb-4bit
-- [dirkdan/sam1ra100x_lora](https://huggingface.co/dirkdan/sam1ra100x_lora)
-- [dirkdan/sellie_lora](https://huggingface.co/dirkdan/sellie_lora)
-- [dp997/cohere-transcribe-2.0-nano-numerals](https://huggingface.co/dp997/cohere-transcribe-2.0-nano-numerals)
-- [dryson/zet-1-granite](https://huggingface.co/dryson/zet-1-granite) · ibm-granite/granite-4.2-3b
-- [DuloVod/hw4-ucu-gemma-sft-b-uk-math-lora](https://huggingface.co/DuloVod/hw4-ucu-gemma-sft-b-uk-math-lora) · unsloth/gemma-3-4b-it · gemma
-- [DuloVod/hw4-ucu-mamaylm-sft-a-uk-math-lora](https://huggingface.co/DuloVod/hw4-ucu-mamaylm-sft-a-uk-math-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [DuloVod/hw4-ucu-mamaylm-sft-b-uk-math-lora](https://huggingface.co/DuloVod/hw4-ucu-mamaylm-sft-b-uk-math-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [Durveshjadhav/firebot-rudra-qwen-lora-merged](https://huggingface.co/Durveshjadhav/firebot-rudra-qwen-lora-merged)
-- [dzservers/humanforge-critic-simpo-v1](https://huggingface.co/dzservers/humanforge-critic-simpo-v1) · Qwen/Qwen2.5-3B-Instruct
-- [egesayin/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/egesayin/smollm2-finetuned-chat-instruct-lora-adapters)
-- [electroglyph/Qwen4-35B-A3B-uncensored4-LoRA](https://huggingface.co/electroglyph/Qwen4-35B-A3B-uncensored4-LoRA) · Qwen/Qwen4-35B-A3B
-- [Fatal777/adaption_kavach_combined_v1](https://huggingface.co/Fatal777/adaption_kavach_combined_v1) · Qwen/Qwen3.5-4B
-- [fo-wajo/adaption_indian_agri_botany_instruct](https://huggingface.co/fo-wajo/adaption_indian_agri_botany_instruct) · Qwen/Qwen3.5-4B · other
-- [fringewidth/nemotron-nope-mem-v2-gated](https://huggingface.co/fringewidth/nemotron-nope-mem-v2-gated) · nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
-- [gawbi/cuas-dinov2-lora](https://huggingface.co/gawbi/cuas-dinov2-lora) · facebook/dinov2-small
-- [GGUFGuy/TaoMate-H3-3step-ComfyUI](https://huggingface.co/GGUFGuy/TaoMate-H3-3step-ComfyUI) · MiniMaxAI/MiniMax-H3 · other
-- [GJMGIM/videoem-qwen3-nextqa-lora](https://huggingface.co/GJMGIM/videoem-qwen3-nextqa-lora)
-- [hanxunh/VEX-Judge-d3](https://huggingface.co/hanxunh/VEX-Judge-d3)
-- [hanxunh/VEX-Judge-d3-mini](https://huggingface.co/hanxunh/VEX-Judge-d3-mini)
-- [hanxunh/VEX-Judge-kev-27b](https://huggingface.co/hanxunh/VEX-Judge-kev-27b) · jaredpalmer/kev-27b
-- [hanxunh/VEX-Judge-pplx-decider-v1.2](https://huggingface.co/hanxunh/VEX-Judge-pplx-decider-v1.2)
-- [hardin/Year7-AI-35B-v1-LoRA-GGUF](https://huggingface.co/hardin/Year7-AI-35B-v1-LoRA-GGUF) · unsloth/Qwen4-35B-A3B · apache-2.0
-- [harryyz/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/harryyz/smollm2-finetuned-chat-instruct-lora-adapters)
-- [hhaarr/mind-qwen3-lora](https://huggingface.co/hhaarr/mind-qwen3-lora) · Qwen/Qwen3-8B
-- [HIMANSHUKUMARJHA/halo-ft-mistral-baxbench-grpo-lora](https://huggingface.co/HIMANSHUKUMARJHA/halo-ft-mistral-baxbench-grpo-lora)
-- [HIMANSHUKUMARJHA/halo-inkling-2-mini-policy-firewall-lora](https://huggingface.co/HIMANSHUKUMARJHA/halo-inkling-2-mini-policy-firewall-lora)
-- [hms23/ai-interview-coach-qwen2.5-3b-lora](https://huggingface.co/hms23/ai-interview-coach-qwen2.5-3b-lora)
-- [houlahoula/dungeon-2b-GGUF](https://huggingface.co/houlahoula/dungeon-2b-GGUF) · Qwen/Qwen3.5-2B
-- [houlahoula/houla-iron-maiden-0.8b-GGUF](https://huggingface.co/houlahoula/houla-iron-maiden-0.8b-GGUF) · Qwen/Qwen3.5-0.8B · apache-2.0
-- [houlahoula/houla-iron-maiden-2b-GGUF](https://huggingface.co/houlahoula/houla-iron-maiden-2b-GGUF) · Qwen/Qwen3.5-2B · apache-2.0
-- [HushyHq/hushy-meeting-extract-v1c](https://huggingface.co/HushyHq/hushy-meeting-extract-v1c) · cc-by-nc-4.0
-- [hwaking/qwen3.5-9b-scin-vlm-cot-v3-lora](https://huggingface.co/hwaking/qwen3.5-9b-scin-vlm-cot-v3-lora) · hwaking/qwen3.5-9b-med-cot
-- [IAmGodIAm/eden-stage5-nemotron-lightning-lora-r3](https://huggingface.co/IAmGodIAm/eden-stage5-nemotron-lightning-lora-r3) · other
-- [IAmGodIAm/ministral3-8b-8k-event-classifier-lora](https://huggingface.co/IAmGodIAm/ministral3-8b-8k-event-classifier-lora)
-- [IAmGodIAm/ministral3-8b-chancellor-judge-lora](https://huggingface.co/IAmGodIAm/ministral3-8b-chancellor-judge-lora) · mistralai/Ministral-3-8B-Instruct-2512-BF16 · apache-2.0
-- [IAmGodIAm/recon06-manifest-packaging-lora](https://huggingface.co/IAmGodIAm/recon06-manifest-packaging-lora) · Qwen/Qwen2.5-3B-Instruct · other
-- [IAmGodIAm/recon06-manifest-packaging-lora-rebase](https://huggingface.co/IAmGodIAm/recon06-manifest-packaging-lora-rebase) · Qwen/Qwen3-4B-Base · apache-2.0
-- [IAmGodIAm/recon15-tool-failure-verifier-lora](https://huggingface.co/IAmGodIAm/recon15-tool-failure-verifier-lora)
-- [IAmGodIAm/recon15-tool-failure-verifier-lora-rebase](https://huggingface.co/IAmGodIAm/recon15-tool-failure-verifier-lora-rebase)
-- [IAmGodIAm/weedid-gemma-3-4b-lora](https://huggingface.co/IAmGodIAm/weedid-gemma-3-4b-lora)
-- [IlkhamAbdillah/qwen2.5-1.5b-chat2sql-lora](https://huggingface.co/IlkhamAbdillah/qwen2.5-1.5b-chat2sql-lora)
-- [IlkhamAbdillah/qwen2.5-1.5b-chat2sql-lora-v2](https://huggingface.co/IlkhamAbdillah/qwen2.5-1.5b-chat2sql-lora-v2)
-- [IlkhamAbdillah/qwen2.5-1.5b-chat2sql-lora-v3](https://huggingface.co/IlkhamAbdillah/qwen2.5-1.5b-chat2sql-lora-v3)
-- [Ilyha12/CardExpert](https://huggingface.co/Ilyha12/CardExpert) · Qwen/Qwen2.5-3B
-- [Inovin/inkling2-mini-co-grounded-sft](https://huggingface.co/Inovin/inkling2-mini-co-grounded-sft) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [itscooperl/CJLabs_Sage_135](https://huggingface.co/itscooperl/CJLabs_Sage_135) · unsloth/SmolLM2-135M
-- [jamesarslan/Qwen4-35B-A3B-FreeHand-LoRA](https://huggingface.co/jamesarslan/Qwen4-35B-A3B-FreeHand-LoRA) · Qwen/Qwen4-35B-A3B
-- [jamestrichmond/shiftdispatch-ministral-3-8b-sft](https://huggingface.co/jamestrichmond/shiftdispatch-ministral-3-8b-sft)
-- [janek230806/visec-speechcue-lora](https://huggingface.co/janek230806/visec-speechcue-lora) · unsloth/llama-3-8b-Instruct
-- [jerrywcy/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/jerrywcy/smollm2-finetuned-chat-instruct-lora-adapters)
-- [jfrancoboeta/Llama-distilled-Qwen2.5-Coder-1.5B-DPO-current-api-GGUF](https://huggingface.co/jfrancoboeta/Llama-distilled-Qwen2.5-Coder-1.5B-DPO-current-api-GGUF) · jfrancoboeta/Llama-distilled-Qwen2.5-Coder-1.5B-DPO-current-api
-- [JGame3/qwen3-vl-4b-instruct-lora-20261208-1831](https://huggingface.co/JGame3/qwen3-vl-4b-instruct-lora-20261208-1831) · Qwen/Qwen3-VL-4B-Instruct
-- [k-lex/ft](https://huggingface.co/k-lex/ft) · Qwen/Qwen3-0.6B · apache-2.0
-- [Kasumiko/AI509-Qwen2.5-0.5B-Instruct](https://huggingface.co/Kasumiko/AI509-Qwen2.5-0.5B-Instruct) · Qwen/Qwen2.5-0.5B-Instruct
-- [Kasumiko/AI509-Qwen2.5-7B-Instruct](https://huggingface.co/Kasumiko/AI509-Qwen2.5-7B-Instruct) · Qwen/Qwen2.5-7B-Instruct
-- [Kasumiko/AI509-SmolLM2-360M-Instruct](https://huggingface.co/Kasumiko/AI509-SmolLM2-360M-Instruct) · HuggingFaceTB/SmolLM2-360M-Instruct
-- [KBayoud/gemma-4-26B-A4B-it-know-your-limits-sft-v2](https://huggingface.co/KBayoud/gemma-4-26B-A4B-it-know-your-limits-sft-v2)
-- [kiel2/kiel-3.6-Omni-qlora](https://huggingface.co/kiel2/kiel-3.6-Omni-qlora) · deepseek-ai/Janus-Pro-7B
-- [KietNguyen-92/vi-pdf-summarizer-qwen25-7b-grpo](https://huggingface.co/KietNguyen-92/vi-pdf-summarizer-qwen25-7b-grpo)
-- [kimteyley/neurips26-lotteries-2605-20069-grpo-qwen25-coder-7b](https://huggingface.co/kimteyley/neurips26-lotteries-2605-20069-grpo-qwen25-coder-7b)
-- [KingHacker9000/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/KingHacker9000/smollm2-finetuned-chat-instruct-lora-adapters)
-- [kinit/qwen35-9b-hyperproof-grpo-native-reasoning-8k-gradient-reasoning-3.6k-dataset](https://huggingface.co/kinit/qwen35-9b-hyperproof-grpo-native-reasoning-8k-gradient-reasoning-3.6k-dataset) · Qwen/Qwen3.5-9B
-- [kirilluty/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/kirilluty/smollm2-finetuned-chat-instruct-lora-adapters)
-- [Kiriti-Ray/nemotron-helpdesk-triage](https://huggingface.co/Kiriti-Ray/nemotron-helpdesk-triage) · nvidia/Nemotron-Mini-4B-Instruct · other
-- [kishor-tatavarty/pahvp-ivf-vlm-weights](https://huggingface.co/kishor-tatavarty/pahvp-ivf-vlm-weights) · Qwen/Qwen2.5-VL-32B-Instruct · mit
-- [koheip/gemma4-swe-agent-lora-31b](https://huggingface.co/koheip/gemma4-swe-agent-lora-31b) · apache-2.0
-- [koheip/gemma4-swe-agent-lora-e4b](https://huggingface.co/koheip/gemma4-swe-agent-lora-e4b) · apache-2.0
-- [komeijishiki/Qwen4-35B-A3B-ZhStyle-LoRA](https://huggingface.co/komeijishiki/Qwen4-35B-A3B-ZhStyle-LoRA) · Qwen/Qwen4-35B-A3B-FP8
-- [Kotobami/Bamii](https://huggingface.co/Kotobami/Bamii)
-- [kowanietz/Qwen3-4B-RepeatedSFT-LoRA-1e-4-Seed43](https://huggingface.co/kowanietz/Qwen3-4B-RepeatedSFT-LoRA-1e-4-Seed43) · Qwen/Qwen3-4B-Base
-- [kowanietz/Qwen3-4B-RepeatedSFT-LoRA-1e-4-Seed44](https://huggingface.co/kowanietz/Qwen3-4B-RepeatedSFT-LoRA-1e-4-Seed44) · Qwen/Qwen3-4B-Base
-- [laion/Humaneness-Voice-Large-1.7-GP-DPO-6k](https://huggingface.co/laion/Humaneness-Voice-Large-1.7-GP-DPO-6k)
-- [Lloydwqe23/gemma-3-4b-it-ukr-math-code-lora](https://huggingface.co/Lloydwqe23/gemma-3-4b-it-ukr-math-code-lora) · google/gemma-3-4b-it
-- [lordrishi/eyemeanit-v4](https://huggingface.co/lordrishi/eyemeanit-v4)
-- [LouisBruandet/geoguessr-qwen-lora](https://huggingface.co/LouisBruandet/geoguessr-qwen-lora) · Qwen/Qwen3.5-4B · mit
-- [Lourveton/image-diff](https://huggingface.co/Lourveton/image-diff) · Qwen/Qwen3-1.7B · apache-2.0
-- [LuckyLiGY/EasySwitch](https://huggingface.co/LuckyLiGY/EasySwitch) · MiniMaxAI/MiniMax-H3 · other
-- [luigidam100/deco-vton-m2m](https://huggingface.co/luigidam100/deco-vton-m2m) · levinna/DeCo-VTON · cc-by-nc-4.0
-- [Lunfus/nlp-hw4-grpo](https://huggingface.co/Lunfus/nlp-hw4-grpo) · Qwen/Qwen3-0.6B-Base
-- [Maaran0204/avengers-hospital-patient-slm-lora](https://huggingface.co/Maaran0204/avengers-hospital-patient-slm-lora)
-- [madar-dispatch-lab/madar-qwen2.5-0.5b-lora](https://huggingface.co/madar-dispatch-lab/madar-qwen2.5-0.5b-lora)
-- [MAIN-Lab/smollm2-135m-rocket](https://huggingface.co/MAIN-Lab/smollm2-135m-rocket) · HuggingFaceTB/SmolLM2-135M-Instruct
-- [mamoolaisa/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/mamoolaisa/smollm2-finetuned-chat-instruct-lora-adapters)
-- [MASF84/Qwen-Children-Educational-Assistant](https://huggingface.co/MASF84/Qwen-Children-Educational-Assistant) · Qwen/Qwen2.5-0.5B-Instruct
-- [Matildo/liva_lora](https://huggingface.co/Matildo/liva_lora)
-- [Matildo/livia_lora](https://huggingface.co/Matildo/livia_lora)
-- [max00700000/MiniMax-H3-Turbo-Lora](https://huggingface.co/max00700000/MiniMax-H3-Turbo-Lora) · Comfy-Org/MiniMax-H3 · apache-2.0
-- [meepen/Muse-Glimmer-30B-heretic-v2-pruned-lora](https://huggingface.co/meepen/Muse-Glimmer-30B-heretic-v2-pruned-lora)
-- [mfrederico/demoscene-app-small](https://huggingface.co/mfrederico/demoscene-app-small) · Qwen/Qwen3.5-0.8B · apache-2.0
-- [mfrederico/demoscene-asm-small](https://huggingface.co/mfrederico/demoscene-asm-small) · Qwen/Qwen3.5-0.8B · apache-2.0
-- [MISLab-MiiSLab/pi05_grasp-fan_Le-010-1_15k_v1_Lora](https://huggingface.co/MISLab-MiiSLab/pi05_grasp-fan_Le-010-1_15k_v1_Lora)
-- [MISLab-MiiSLab/pi05_grasp-fan_Le-010-5_15k_v1_Lora](https://huggingface.co/MISLab-MiiSLab/pi05_grasp-fan_Le-010-5_15k_v1_Lora)
-- [mnshah/streamsense-qwen3vl4b-lora-seed2-20261115](https://huggingface.co/mnshah/streamsense-qwen3vl4b-lora-seed2-20261115)
-- [MoDesouky/madar-qwen-lora](https://huggingface.co/MoDesouky/madar-qwen-lora) · unsloth/Qwen2.5-0.5B-Instruct-unsloth-bnb-4bit
-- [Moqfqsqa/madar-qwen-lora](https://huggingface.co/Moqfqsqa/madar-qwen-lora) · unsloth/Qwen2.5-0.5B-Instruct-unsloth-bnb-4bit
-- [Mouatez/windows-malware-incomplete-evidence-models](https://huggingface.co/Mouatez/windows-malware-incomplete-evidence-models) · Qwen/Qwen3-Embedding-0.6B
-- [MouhibSouri/qwen2.5-7b-qlora-esprim-m3](https://huggingface.co/MouhibSouri/qwen2.5-7b-qlora-esprim-m3) · Qwen/Qwen2.5-7B-Instruct
-- [moussaonline/qwen2.5-7b-noord-rif-v1-lora](https://huggingface.co/moussaonline/qwen2.5-7b-noord-rif-v1-lora)
-- [mradermacher/Arkheon-Verdict-0.8B-GGUF](https://huggingface.co/mradermacher/Arkheon-Verdict-0.8B-GGUF) · Arkheon/Arkheon-Verdict-0.8B
-- [mradermacher/ELISAR-Edge-TARA-Qwen3-1.7B-GGUF](https://huggingface.co/mradermacher/ELISAR-Edge-TARA-Qwen3-1.7B-GGUF)
-- [mradermacher/Flux-35B-A3B-CyberAgent-i1-GGUF](https://huggingface.co/mradermacher/Flux-35B-A3B-CyberAgent-i1-GGUF)
-- [mradermacher/MrCompliance-CyberAgent-Qwen3-1.7B-Uncensored-GGUF](https://huggingface.co/mradermacher/MrCompliance-CyberAgent-Qwen3-1.7B-Uncensored-GGUF)
-- [mradermacher/thorjev-1.7b-GGUF](https://huggingface.co/mradermacher/thorjev-1.7b-GGUF) · francescothor1/thorjev-1.7b · apache-2.0
-- [Nando0408/nando_person_LoRA](https://huggingface.co/Nando0408/nando_person_LoRA) · stabilityai/stable-diffusion-xl-base-1.0
-- [nastyashopska/MamayLM-4B-uk-math-pot-lora](https://huggingface.co/nastyashopska/MamayLM-4B-uk-math-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [nepalgetonline/ngo-nepali-asr-v1](https://huggingface.co/nepalgetonline/ngo-nepali-asr-v1)
-- [Neurips-2026-MLIntern-Repro/cacc-2610-32235-qwen3-1.7b-grpo](https://huggingface.co/Neurips-2026-MLIntern-Repro/cacc-2610-32235-qwen3-1.7b-grpo)
-- [Neurips-2026-MLIntern-Repro/neurips-2026-exploring-starts-rl-qwen3-4b](https://huggingface.co/Neurips-2026-MLIntern-Repro/neurips-2026-exploring-starts-rl-qwen3-4b)
-- [Neurips-2026-MLIntern-Repro/rl-env-2605.07119-ifs-qwen2.5-coder-7b-grpo-v2](https://huggingface.co/Neurips-2026-MLIntern-Repro/rl-env-2605.07119-ifs-qwen2.5-coder-7b-grpo-v2)
-- [nikeshthapa255/somi-adversarial-review-decision](https://huggingface.co/nikeshthapa255/somi-adversarial-review-decision) · LiquidAI/d1-omni-600M · apache-2.0
-- [nkntty/meddroid-v9-json-lora](https://huggingface.co/nkntty/meddroid-v9-json-lora)
-- [notsoned/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/notsoned/smollm2-finetuned-chat-instruct-lora-adapters)
-- [olli3sftwrkzz/juxy-decide-35b](https://huggingface.co/olli3sftwrkzz/juxy-decide-35b) · Qwen/Qwen4-35B-A3B
-- [Padierfind/qwen3-4b-x-replies](https://huggingface.co/Padierfind/qwen3-4b-x-replies)
-- [Padmini1/adaption_numeric_fact_checker_v3](https://huggingface.co/Padmini1/adaption_numeric_fact_checker_v3) · Qwen/Qwen3-4B-Base · other
-- [Padmini1/adaption_numeric_fact_checker_v3_augm](https://huggingface.co/Padmini1/adaption_numeric_fact_checker_v3_augm) · Qwen/Qwen3-4B-Base · other
-- [PedroGilletSoares1992/pedro-rust-wasm](https://huggingface.co/PedroGilletSoares1992/pedro-rust-wasm) · Qwen/Qwen2.5-Coder-0.5B-Instruct · apache-2.0
-- [pettine/old-manchu-ocr-r4](https://huggingface.co/pettine/old-manchu-ocr-r4) · Qwen/Qwen3.5-9B
-- [phongka79d/jeveration-vi-lora-pilot](https://huggingface.co/phongka79d/jeveration-vi-lora-pilot)
-- [Poij134/Qwen-Image-2.1-Consistency-LoRA](https://huggingface.co/Poij134/Qwen-Image-2.1-Consistency-LoRA) · Qwen/Qwen-Image-2.1 · other
-- [Poij134/Qwen-Image-GenatomyFixer](https://huggingface.co/Poij134/Qwen-Image-GenatomyFixer) · Qwen/Qwen-Image
-- [Poij134/Qwen-Image-Genitalia-Anatomy-Fix-NSFW-LoRA-v1](https://huggingface.co/Poij134/Qwen-Image-Genitalia-Anatomy-Fix-NSFW-LoRA-v1) · Qwen/Qwen-Image-2.1
-- [ponzles/Swiftfly-2.0-Qwen4-35B-A3B-LoRA-GGUF](https://huggingface.co/ponzles/Swiftfly-2.0-Qwen4-35B-A3B-LoRA-GGUF) · Qwen/Qwen4-35B-A3B
-- [PotatoForge/moss-image-sft-mini-turbo-loras](https://huggingface.co/PotatoForge/moss-image-sft-mini-turbo-loras) · OpenMOSS-Team/MOSS-Image-SFT · apache-2.0
-- [ppegiosk/vr_thermal_open_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32](https://huggingface.co/ppegiosk/vr_thermal_open_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32)
-- [Praelatus/Haruna_D4DJ](https://huggingface.co/Praelatus/Haruna_D4DJ) · circlestone-labs/Anima
-- [Private-AI-US/Qwen4-35B-A3B-Abliterated-ShortThink-CodeAgent-GSQ-RCO-GGUF](https://huggingface.co/Private-AI-US/Qwen4-35B-A3B-Abliterated-ShortThink-CodeAgent-GSQ-RCO-GGUF)
-- [ptvnck/qwen2.5-7b-math-grpo-lora](https://huggingface.co/ptvnck/qwen2.5-7b-math-grpo-lora)
-- [qpaig-mit/AtArray-4](https://huggingface.co/qpaig-mit/AtArray-4) · thinkingmachines/Inkling-2-Mini
-- [quachtohai/olmo-3dcodebench-v1](https://huggingface.co/quachtohai/olmo-3dcodebench-v1) · allenai/OLMo-2-0425-1B-Instruct
-- [Rand000mGuy/lgtk_krea](https://huggingface.co/Rand000mGuy/lgtk_krea) · krea/Krea-2-Raw
-- [Rand000mGuy/prettyeyes](https://huggingface.co/Rand000mGuy/prettyeyes) · krea/Krea-2-Raw
-- [Rawan89/maktabi-gemma4-lora](https://huggingface.co/Rawan89/maktabi-gemma4-lora) · unsloth/gemma-4-E2B-it-unsloth-bnb-4bit · apache-2.0
-- [RheinIndustries/Qwen4-35B-A3B-Ch5-MemoryCitation-LoRA](https://huggingface.co/RheinIndustries/Qwen4-35B-A3B-Ch5-MemoryCitation-LoRA) · Qwen/Qwen4-35B-A3B
-- [ridloabelian/nusarag-qwen3-reranker-0.6b](https://huggingface.co/ridloabelian/nusarag-qwen3-reranker-0.6b)
-- [rodders81/katheriner](https://huggingface.co/rodders81/katheriner) · krea/Krea-2-Raw · apache-2.0
-- [RoosterCogburn77/ft-meta-adapter](https://huggingface.co/RoosterCogburn77/ft-meta-adapter)
-- [RunningHubAI/rh-ai-lora-2111425513989427202](https://huggingface.co/RunningHubAI/rh-ai-lora-2111425513989427202)
-- [RunningHubAI/rh-aurora-santos-lora](https://huggingface.co/RunningHubAI/rh-aurora-santos-lora)
-- [RunningHubAI/rh-early-camera-phone-the-one-megapixel-look-of-a-2006-flip-phone-lora](https://huggingface.co/RunningHubAI/rh-early-camera-phone-the-one-megapixel-look-of-a-2006-flip-phone-lora)
-- [RunningHubAI/rh-krea2-029-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-029-2500-lora)
-- [RunningHubAI/rh-krea2-030-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-030-2500-lora)
-- [RunningHubAI/rh-krea2-033-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-033-2500-lora)
-- [RunningHubAI/rh-krea2-048-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-048-2500-lora)
-- [RunningHubAI/rh-krea2-062-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-062-2500-lora)
-- [RunningHubAI/rh-krea2-138-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-138-2500-lora)
-- [RunningHubAI/rh-lora-lam-lora](https://huggingface.co/RunningHubAI/rh-lora-lam-lora)
-- [RunningHubAI/rh-monagandonagar-lora](https://huggingface.co/RunningHubAI/rh-monagandonagar-lora)
-- [RunningHubAI/rh-nyla-woman-lora](https://huggingface.co/RunningHubAI/rh-nyla-woman-lora)
-- [RunningHubAI/rh-pipi-z-image-reality-lora](https://huggingface.co/RunningHubAI/rh-pipi-z-image-reality-lora)
-- [RunningHubAI/rh-qwen-image-lora-2098743751777804290](https://huggingface.co/RunningHubAI/rh-qwen-image-lora-2098743751777804290)
-- [RunningHubAI/rh-seedra-2010-early-2010s-digicam-photography-krea-2-turbo-lora](https://huggingface.co/RunningHubAI/rh-seedra-2010-early-2010s-digicam-photography-krea-2-turbo-lora)
-- [RunningHubAI/rh-zimage-turbo-121-10-3000-lora](https://huggingface.co/RunningHubAI/rh-zimage-turbo-121-10-3000-lora)
-- [sahar-atef/qwen-madar-lora](https://huggingface.co/sahar-atef/qwen-madar-lora) · unsloth/Qwen2.5-0.5B-Instruct
-- [samar-ali/madar-qwen2.5-0.5b-lora](https://huggingface.co/samar-ali/madar-qwen2.5-0.5b-lora) · Qwen/Qwen2.5-0.5B-Instruct
-- [samar-ali/smollm2-360m-instruct-arabic-alpaca-lora](https://huggingface.co/samar-ali/smollm2-360m-instruct-arabic-alpaca-lora)
-- [sanaxm/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/sanaxm/smollm2-finetuned-chat-instruct-lora-adapters)
-- [selective-lora/selective-lora-adapters](https://huggingface.co/selective-lora/selective-lora-adapters) · Qwen/Qwen2.5-1.5B-Instruct
-- [SeunghakHan/omx_pi0fast_lora_top80_20261208_180054](https://huggingface.co/SeunghakHan/omx_pi0fast_lora_top80_20261208_180054) · lerobot/pi0fast-base · gemma
-- [shaoon/V5_update_BenSub_Qwen3_5-1B_W10_LoRA_part_4](https://huggingface.co/shaoon/V5_update_BenSub_Qwen3_5-1B_W10_LoRA_part_4) · apache-2.0
-- [Shero448/tomoe](https://huggingface.co/Shero448/tomoe) · John6666/prefect-illustrious-xl-v10-sdxl
-- [Shokou1/Qwen3.5-4B-Twinkle-Think](https://huggingface.co/Shokou1/Qwen3.5-4B-Twinkle-Think)
-- [Shourabhji500/Qwen-Image-2.1-DMD2-2steps](https://huggingface.co/Shourabhji500/Qwen-Image-2.1-DMD2-2steps) · Qwen/Qwen-Image-2.1 · other
-- [Shourabhji500/Qwen-Image-Genitalia-Anatomy-Fix-NSFW-LoRA-v1](https://huggingface.co/Shourabhji500/Qwen-Image-Genitalia-Anatomy-Fix-NSFW-LoRA-v1) · Qwen/Qwen-Image-2.1
-- [siva4rAM/MGR-Library-Assistant-LoRA](https://huggingface.co/siva4rAM/MGR-Library-Assistant-LoRA) · Qwen/Qwen2.5-1.5B-Instruct
-- [skundu42/inkling-2-mini-omni-writer](https://huggingface.co/skundu42/inkling-2-mini-omni-writer)
-- [skylerrajasingham/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/skylerrajasingham/smollm2-finetuned-chat-instruct-lora-adapters)
-- [sliderforthewin/inkling-2-mini-metal-loop-r5](https://huggingface.co/sliderforthewin/inkling-2-mini-metal-loop-r5) · thinkingmachines/Inkling-2-Mini
-- [sliderforthewin/inkling-2-mini-metal-loop-r6](https://huggingface.co/sliderforthewin/inkling-2-mini-metal-loop-r6) · thinkingmachines/Inkling-2-Mini
-- [sophiamandryk/mamaylm-4b-ukr-math-pot](https://huggingface.co/sophiamandryk/mamaylm-4b-ukr-math-pot) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [sophiamandryk/mamaylm-4b-ukr-math-pot-lora](https://huggingface.co/sophiamandryk/mamaylm-4b-ukr-math-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [sosokker/thai-prose-qwen3.5-9b-lora](https://huggingface.co/sosokker/thai-prose-qwen3.5-9b-lora) · Qwen/Qwen3.5-9B
-- [sosokker/thai-prose-v2-typhoon2.5-4b-lora](https://huggingface.co/sosokker/thai-prose-v2-typhoon2.5-4b-lora)
-- [sowvard/nathan-le-fol-portfolio-1.5b](https://huggingface.co/sowvard/nathan-le-fol-portfolio-1.5b) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
-- [stdstu123/Lynnreal-Omni-2-8-step-distil-lora](https://huggingface.co/stdstu123/Lynnreal-Omni-2-8-step-distil-lora) · stdstu123/LynnReal-Omni-2-base · other
-- [stitchoraai/stitchora-lora](https://huggingface.co/stitchoraai/stitchora-lora)
-- [strangelab/grounded-sentence-editor-4b](https://huggingface.co/strangelab/grounded-sentence-editor-4b) · Qwen/Qwen3.5-4B
-- [striko514/lora-9f2c7a](https://huggingface.co/striko514/lora-9f2c7a)
-- [Suhail1011/whisper-small-malayalam](https://huggingface.co/Suhail1011/whisper-small-malayalam) · openai/whisper-small
-- [sunflower2332/Anime_Art_V3](https://huggingface.co/sunflower2332/Anime_Art_V3) · black-forest-labs/FLUX.1-dev
-- [sunflower2332/DenoiseMoon2.0.Flux1](https://huggingface.co/sunflower2332/DenoiseMoon2.0.Flux1) · black-forest-labs/FLUX.1-dev
-- [sunflower2332/DenoiseMoon2.0.FluxK](https://huggingface.co/sunflower2332/DenoiseMoon2.0.FluxK) · Comfy-Org/Flux-2-Klein-9B
-- [SungJoo/cradle-care-qwen4-dpo](https://huggingface.co/SungJoo/cradle-care-qwen4-dpo) · Qwen/Qwen4-35B-A3B
-- [Swayam1110/qwen3-4b-legal-lora](https://huggingface.co/Swayam1110/qwen3-4b-legal-lora) · Qwen/Qwen3-4B-Instruct-2507
-- [SweetSmile/MiniMax-H3-Hybrid-DMD-LoRA](https://huggingface.co/SweetSmile/MiniMax-H3-Hybrid-DMD-LoRA) · MiniMaxAI/MiniMax-H3 · apache-2.0
-- [Synapsr/troer-max-v5](https://huggingface.co/Synapsr/troer-max-v5)
-- [Synapsr/troer-pro-v2](https://huggingface.co/Synapsr/troer-pro-v2)
-- [SZLHOLDINGS/nemotron-evolved-r1-lora](https://huggingface.co/SZLHOLDINGS/nemotron-evolved-r1-lora) · nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16
-- [SZLHOLDINGS/salad-frontier-9b-champion-r20shrink25-lora](https://huggingface.co/SZLHOLDINGS/salad-frontier-9b-champion-r20shrink25-lora) · Qwen/Qwen3.5-9B
-- [SZLHOLDINGS/salad-frontier-r33-challenger-lora](https://huggingface.co/SZLHOLDINGS/salad-frontier-r33-challenger-lora) · Qwen/Qwen3.5-9B
-- [SZLHOLDINGS/salad-frontier-r37opc-challenger-lora](https://huggingface.co/SZLHOLDINGS/salad-frontier-r37opc-challenger-lora) · Qwen/Qwen3.5-9B
-- [tadiecool29/Llama-3.2-1B-Amharic-Stance-Sentiment-LoRA-FineT-UnNorm](https://huggingface.co/tadiecool29/Llama-3.2-1B-Amharic-Stance-Sentiment-LoRA-FineT-UnNorm) · rasyosef/Llama-3.2-1B-Amharic-Instruct
-- [tandonav/smollm2-hw10-lora-adapters](https://huggingface.co/tandonav/smollm2-hw10-lora-adapters)
-- [taurusduan/MiniMax-H3-Character-Swap-LoRA](https://huggingface.co/taurusduan/MiniMax-H3-Character-Swap-LoRA) · Comfy-Org/MiniMax-H3
-- [taurusduan/TaoMate-H3-3step-ComfyUI](https://huggingface.co/taurusduan/TaoMate-H3-3step-ComfyUI) · MiniMaxAI/MiniMax-H3 · other
-- [tech006/Qwen4-35B-A3B-Turkce-LoRA](https://huggingface.co/tech006/Qwen4-35B-A3B-Turkce-LoRA) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [tech006/Qwen4-35B-A3B-Turkish-LoRA](https://huggingface.co/tech006/Qwen4-35B-A3B-Turkish-LoRA) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [th-nuernberg/eurollm-9b-instruct-online-counselling](https://huggingface.co/th-nuernberg/eurollm-9b-instruct-online-counselling) · utter-project/EuroLLM-9B-Instruct
-- [th-nuernberg/eurollm-9b-online-counselling](https://huggingface.co/th-nuernberg/eurollm-9b-online-counselling) · utter-project/EuroLLM-9B · other
-- [th-nuernberg/gemma-3-12b-it-online-counselling](https://huggingface.co/th-nuernberg/gemma-3-12b-it-online-counselling) · google/gemma-3-12b-it · other
-- [th-nuernberg/gemma-3-12b-pt-online-counselling](https://huggingface.co/th-nuernberg/gemma-3-12b-pt-online-counselling) · google/gemma-3-12b-pt · other
-- [th-nuernberg/gemma-3-4b-it-online-counselling](https://huggingface.co/th-nuernberg/gemma-3-4b-it-online-counselling) · google/gemma-3-4b-it · other
-- [th-nuernberg/gemma-3-4b-pt-online-counselling](https://huggingface.co/th-nuernberg/gemma-3-4b-pt-online-counselling) · google/gemma-3-4b-pt · other
-- [th-nuernberg/mistral-nemo-12b-base-2407-online-counselling](https://huggingface.co/th-nuernberg/mistral-nemo-12b-base-2407-online-counselling) · mistralai/Mistral-Nemo-Base-2407 · other
-- [th-nuernberg/mistral-nemo-12b-instruct-2407-online-counselling](https://huggingface.co/th-nuernberg/mistral-nemo-12b-instruct-2407-online-counselling) · mistralai/Mistral-Nemo-Instruct-2407
-- [th-nuernberg/mistral-small-24b-base-2501-online-counselling](https://huggingface.co/th-nuernberg/mistral-small-24b-base-2501-online-counselling) · mistralai/Mistral-Small-24B-Base-2501
-- [th-nuernberg/mistral-small-24b-instruct-2501-online-counselling](https://huggingface.co/th-nuernberg/mistral-small-24b-instruct-2501-online-counselling) · mistralai/Mistral-Small-24B-Instruct-2501
-- [thangalin/KeenLore-Grammar-3.6-GGUF](https://huggingface.co/thangalin/KeenLore-Grammar-3.6-GGUF) · unsloth/Qwen3.6-35B-A3B-MTP-GGUF
-- [the-mitre-corporation/BUSTA-BB-Nemotron-3-Nano](https://huggingface.co/the-mitre-corporation/BUSTA-BB-Nemotron-3-Nano)
-- [the-mitre-corporation/BUSTA-BB-Nemotron-3-Nano-LoRA](https://huggingface.co/the-mitre-corporation/BUSTA-BB-Nemotron-3-Nano-LoRA)
-- [Tico279/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/Tico279/smollm2-finetuned-chat-instruct-lora-adapters)
-- [TinkerResearch/CELL-2](https://huggingface.co/TinkerResearch/CELL-2) · Qwen/Qwen3.5-2B
-- [tomhu/red-esc-blue-lora-step-111](https://huggingface.co/tomhu/red-esc-blue-lora-step-111) · Qwen/Qwen3-8B
-- [tomhu/red-esc-blue-lora-step-125](https://huggingface.co/tomhu/red-esc-blue-lora-step-125) · Qwen/Qwen3-8B
-- [tomhu/red-esc-blue-lora-step-175](https://huggingface.co/tomhu/red-esc-blue-lora-step-175) · Qwen/Qwen3-8B
-- [try-works/rwkv7-g4-lora-full](https://huggingface.co/try-works/rwkv7-g4-lora-full)
-- [tsuki12light/SmolLM2-1.7B-NL2SH-SFT](https://huggingface.co/tsuki12light/SmolLM2-1.7B-NL2SH-SFT)
-- [Victor9944/lab21-qwen3-0.6b-logix-lora](https://huggingface.co/Victor9944/lab21-qwen3-0.6b-logix-lora) · Qwen/Qwen3-0.6B
-- [vidit04/boring-speech](https://huggingface.co/vidit04/boring-speech) · Cactus-Compute/whistle · other
-- [vidit04/whistle-romanized-hinglish-30h](https://huggingface.co/vidit04/whistle-romanized-hinglish-30h) · Cactus-Compute/whistle
-- [vikakre/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/vikakre/smollm2-finetuned-chat-instruct-lora-adapters)
-- [vishnujha/qwen3-vl-8b-tirhuta-ocr-lora](https://huggingface.co/vishnujha/qwen3-vl-8b-tirhuta-ocr-lora) · Qwen/Qwen3-VL-8B-Instruct
-- [wessam77/madar-qwen-0.5b-routing](https://huggingface.co/wessam77/madar-qwen-0.5b-routing)
-- [wolfiesch/Qwen4-35B-A3B-omp-v3-lora](https://huggingface.co/wolfiesch/Qwen4-35B-A3B-omp-v3-lora)
-- [xiranyin/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/xiranyin/smollm2-finetuned-chat-instruct-lora-adapters)
-- [XLRoboticsLab-XiaZhi/button_push_1208](https://huggingface.co/XLRoboticsLab-XiaZhi/button_push_1208) · gemma
-- [yaman1989/golden-15m-meta-labeling](https://huggingface.co/yaman1989/golden-15m-meta-labeling)
-- [yaryna-zabchuk/MamayLM-4B-uk-school-math-lora](https://huggingface.co/yaryna-zabchuk/MamayLM-4B-uk-school-math-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [you2who/AgentMem-4in1-VLM](https://huggingface.co/you2who/AgentMem-4in1-VLM) · Qwen/Qwen3-VL-4B-Instruct
-- [YoungweGao/Qwen4-35B-A3B-BioSci-LoRA](https://huggingface.co/YoungweGao/Qwen4-35B-A3B-BioSci-LoRA)
-- [YoyiSG/Kurumi-Mahjong-LoRA](https://huggingface.co/YoyiSG/Kurumi-Mahjong-LoRA) · Qwen/Qwen3.5-2B · apache-2.0
-- [yqhoo/open-pi-zero-bridge-lora-widowx](https://huggingface.co/yqhoo/open-pi-zero-bridge-lora-widowx) · allenzren/open-pi-zero · gemma
-- [yunni2026/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/yunni2026/smollm2-finetuned-chat-instruct-lora-adapters)
-- [yuyuyu00111/Moss-image-nsfw-uncensored-lora](https://huggingface.co/yuyuyu00111/Moss-image-nsfw-uncensored-lora) · OpenMOSS-Team/MOSS-Image-SFT
-- [zaid223/nana_shiraishi](https://huggingface.co/zaid223/nana_shiraishi) · circlestone-labs/Anima · apache-2.0
-- [Zark12/ChangeComposer](https://huggingface.co/Zark12/ChangeComposer) · black-forest-labs/FLUX.2-klein-base-9B
-- [zroe1/qwen3.5-9b-ultradata-if-gate-grpo-lora-step250](https://huggingface.co/zroe1/qwen3.5-9b-ultradata-if-gate-grpo-lora-step250) · Qwen/Qwen3.5-9B · apache-2.0
-- [zroe1/qwen3.5-9b-ultradata-if-gate-grpo-lora-step300](https://huggingface.co/zroe1/qwen3.5-9b-ultradata-if-gate-grpo-lora-step300) · Qwen/Qwen3.5-9B · apache-2.0
-- [zrygan/sailor2-1b-fil-gec-lora](https://huggingface.co/zrygan/sailor2-1b-fil-gec-lora)
-- [ZuhalSicim/tunnel-taught-qwen3.5-designer](https://huggingface.co/ZuhalSicim/tunnel-taught-qwen3.5-designer) · Qwen/Qwen3.5-4B
-- [zzkai098/gemma4-e4b-a12a-span-loss-lora](https://huggingface.co/zzkai098/gemma4-e4b-a12a-span-loss-lora) · gemma
-- [zzkai098/gemma4-e4b-a13b-realstate-dpo-lora](https://huggingface.co/zzkai098/gemma4-e4b-a13b-realstate-dpo-lora) · gemma
+- [0xrushi/OpenPhysSymbol](../../_llms/hf/2026-12-08/04/0xrushi--openphyssymbol/index.md) · Qwen/Qwen2.5-VL-7B-Instruct
+- [2048lr/gemma-4-E2B-it-catgirl](../../_llms/hf/2026-12-08/22/2048lr--gemma-4-e2b-it-catgirl/index.md)
+- [25f3001314/aacharya-lora-v2](../../_llms/hf/2026-12-08/f2/25f3001314--aacharya-lora-v2/index.md)
+- [aag1091/netconfig-yang-inkling-2-mini-v143](../../_llms/hf/2026-12-08/fd/aag1091--netconfig-yang-inkling-2-mini-v143/index.md) · thinkingmachines/Inkling-2-Mini
+- [abdelgelilahmed9/talk-like-elon-llama-3.2-3b-q4km](../../_llms/hf/2026-12-08/9d/abdelgelilahmed9--talk-like-elon-llama-3.2-3b-q4km/index.md) · unsloth/Llama-3.2-3B-Instruct · llama3.2
+- [adelwolf5/comprendre-facilement-v1-q4f16_1-MLC](../../_llms/hf/2026-12-08/04/adelwolf5--comprendre-facilement-v1-q4f16_1-mlc/index.md) · google/gemma-4-E2B-it · apache-2.0
+- [adwasdasdas/Moss-image-nsfw-uncensored-lora-GGUF](../../_llms/hf/2026-12-08/6f/adwasdasdas--moss-image-nsfw-uncensored-lora-gguf/index.md) · axiomofmind/Moss-Image-SFT-GGUF
+- [Agavus/agathe-12b-it-lora](../../_llms/hf/2026-12-08/19/agavus--agathe-12b-it-lora/index.md) · google/gemma-4-12B-it
+- [AHajianfar/AHajianfar_HW10_LoRA](../../_llms/hf/2026-12-08/fc/ahajianfar--ahajianfar_hw10_lora/index.md)
+- [AHajianfar/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/bf/ahajianfar--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-e1](../../_llms/hf/2026-12-08/a8/ahmedelgebaly--llama-3.1-8b-instruct-sciq-then-squad-qlora-e1/index.md) · meta-llama/Llama-3.1-8B-Instruct
+- [Aiglatson/Qwen4-35B-A3B-Anti-Sirenwenfeng-LoRA-v5](../../_llms/hf/2026-12-08/b6/aiglatson--qwen4-35b-a3b-anti-sirenwenfeng-lora-v5/index.md)
+- [AJ-John/SCT-AI-2](../../_llms/hf/2026-12-08/47/aj-john--sct-ai-2/index.md)
+- [AJx64/lr-matters-lora-repro](../../_llms/hf/2026-12-08/28/ajx64--lr-matters-lora-repro/index.md)
+- [aliabbady/madar-qwen2-0.5b-lora](../../_llms/hf/2026-12-08/0e/aliabbady--madar-qwen2-0.5b-lora/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [amirabakr/madar-dispatch-qlora](../../_llms/hf/2026-12-08/9b/amirabakr--madar-dispatch-qlora/index.md)
+- [amirzaushnizer/ner-b2nerd-paper_evolution_45kc-sft45kc-s42](../../_llms/hf/2026-12-08/a0/amirzaushnizer--ner-b2nerd-paper_evolution_45kc-sft45kc-s42/index.md)
+- [ampixa/pangrom](../../_llms/hf/2026-12-08/ce/ampixa--pangrom/index.md) · mistralai/Mistral-Nemo-Base-2407
+- [AnkitSanjel/english-hindi-translator](../../_llms/hf/2026-12-08/26/ankitsanjel--english-hindi-translator/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [ankounabe114/gemma-4-26b-a4b-lean4-lora](../../_llms/hf/2026-12-08/4e/ankounabe114--gemma-4-26b-a4b-lean4-lora/index.md)
+- [Anya23/udm_gemma4-e2b_sft_sents_v2_5775](../../_llms/hf/2026-12-08/50/anya23--udm_gemma4-e2b_sft_sents_v2_5775/index.md) · unsloth/gemma-4-E2B-it
+- [Anya23/udm_gemma4-e2b_sft_sents_v2_6600](../../_llms/hf/2026-12-08/67/anya23--udm_gemma4-e2b_sft_sents_v2_6600/index.md) · unsloth/gemma-4-E2B-it
+- [Anya23/udm_gemma4-e2b_sft_sents_v2_7700](../../_llms/hf/2026-12-08/04/anya23--udm_gemma4-e2b_sft_sents_v2_7700/index.md) · unsloth/gemma-4-E2B-it
+- [arhansuba/kev-0.8b-cfpb-lora](../../_llms/hf/2026-12-08/f8/arhansuba--kev-0.8b-cfpb-lora/index.md) · jaredpalmer/kev-0.8b · apache-2.0
+- [arpagon/qwen4-35b-a3b-temporal-s1](../../_llms/hf/2026-12-08/8f/arpagon--qwen4-35b-a3b-temporal-s1/index.md)
+- [arutps/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/77/arutps--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [ashwinhegde19/qwen3.5-4b-sob-extract-v2-lora](../../_llms/hf/2026-12-08/e9/ashwinhegde19--qwen3.5-4b-sob-extract-v2-lora/index.md) · Qwen/Qwen3.5-4B
+- [atahanuz/gemma-4-E4B-it-text2sql](../../_llms/hf/2026-12-08/2d/atahanuz--gemma-4-e4b-it-text2sql/index.md) · google/gemma-4-E4B-it
+- [atahanuz/gemma-4-E4B-it-text2sql-lora](../../_llms/hf/2026-12-08/fd/atahanuz--gemma-4-e4b-it-text2sql-lora/index.md) · google/gemma-4-E4B-it
+- [Atlas3D/Omnitron-Alpha-Critic-4B](../../_llms/hf/2026-12-08/ae/atlas3d--omnitron-alpha-critic-4b/index.md) · Qwen/Qwen3.5-4B · apache-2.0
+- [aya93/Food-Safety-AI-Qwen](../../_llms/hf/2026-12-08/6c/aya93--food-safety-ai-qwen/index.md)
+- [B0rghese/Melinda](../../_llms/hf/2026-12-08/a4/b0rghese--melinda/index.md) · purplesmartai/pony-v7-base
+- [balllvin/Qwen4-35B-A3B-OBLITERATED-bscode-adapted](../../_llms/hf/2026-12-08/ed/balllvin--qwen4-35b-a3b-obliterated-bscode-adapted/index.md) · OBLITERATUS/Qwen4-35B-A3B-OBLITERATED
+- [beepbeep2724/lila-b1mb0](../../_llms/hf/2026-12-08/ea/beepbeep2724--lila-b1mb0/index.md) · krea/Krea-2-Raw · apache-2.0
+- [benANONYMOUS/Qwopus3.5-9B-Uncensored-GGUF](../../_llms/hf/2026-12-08/81/benanonymous--qwopus3.5-9b-uncensored-gguf/index.md) · huihui-ai/Huihui-Qwopus3.5-9B-v3-abliterated
+- [benzoin16/OpenReasoning-Nemotron-7B-JEE-Math-lora](../../_llms/hf/2026-12-08/6e/benzoin16--openreasoning-nemotron-7b-jee-math-lora/index.md) · nvidia/OpenReasoning-Nemotron-7B · apache-2.0
+- [beroyal/lunna_lora](../../_llms/hf/2026-12-08/2d/beroyal--lunna_lora/index.md)
+- [bohda6na/mamaylm-ua-math5-lora-v2](../../_llms/hf/2026-12-08/0d/bohda6na--mamaylm-ua-math5-lora-v2/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [bohda6na/mamaylm-ua-math5-merged-v2](../../_llms/hf/2026-12-08/4d/bohda6na--mamaylm-ua-math5-merged-v2/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [botnick/gguf-head-edit](../../_llms/hf/2026-12-08/13/botnick--gguf-head-edit/index.md) · apache-2.0
+- [byjameson/atom-zero-1.5b-code-lora-v2](../../_llms/hf/2026-12-08/b2/byjameson--atom-zero-1.5b-code-lora-v2/index.md) · byjameson/atom-zero-1.5b · apache-2.0
+- [CarlosMartinez08092006/llama-codeai-pro-lora](../../_llms/hf/2026-12-08/a1/carlosmartinez08092006--llama-codeai-pro-lora/index.md)
+- [chaitalibh/what-is-recovery-peak-kl-20261208](../../_llms/hf/2026-12-08/df/chaitalibh--what-is-recovery-peak-kl-20261208/index.md) · meta-llama/Llama-3.1-8B-Instruct · llama3.1
+- [Coldstack/anti-slop-editor-v1-9b](../../_llms/hf/2026-12-08/02/coldstack--anti-slop-editor-v1-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Coldstack/anti-slop-editor-v2-9b](../../_llms/hf/2026-12-08/fc/coldstack--anti-slop-editor-v2-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Coldstack/coldvoice-rewrite-v2-9b](../../_llms/hf/2026-12-08/21/coldstack--coldvoice-rewrite-v2-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Coldstack/coldvoice-rewrite-v3-9b](../../_llms/hf/2026-12-08/38/coldstack--coldvoice-rewrite-v3-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Coldstack/context-compactor-v1-9b](../../_llms/hf/2026-12-08/d5/coldstack--context-compactor-v1-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Coldstack/email-newsletter-v1-9b](../../_llms/hf/2026-12-08/f8/coldstack--email-newsletter-v1-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Coldstack/social-captions-v1-9b](../../_llms/hf/2026-12-08/e5/coldstack--social-captions-v1-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Coldstack/substack-editor-v2-9b](../../_llms/hf/2026-12-08/64/coldstack--substack-editor-v2-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [Coldstack/ui-editorial-v2-9b](../../_llms/hf/2026-12-08/e0/coldstack--ui-editorial-v2-9b/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [CullenYap/traceable-dialogue-memory-adapter](../../_llms/hf/2026-12-08/80/cullenyap--traceable-dialogue-memory-adapter/index.md)
+- [dante2099/homenest-intake-lora](../../_llms/hf/2026-12-08/38/dante2099--homenest-intake-lora/index.md) · Qwen/Qwen2.5-0.5B-Instruct · apache-2.0
+- [detectivevoke/Qwen4-35B-A3B-Pi-Hermes-Concise-UD-Q4_K_M-GGUF](../../_llms/hf/2026-12-08/41/detectivevoke--qwen4-35b-a3b-pi-hermes-concise-ud-q4_k_m-gguf/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [Dieu02/vn-hr-qwen25-7b-lora-v1](../../_llms/hf/2026-12-08/02/dieu02--vn-hr-qwen25-7b-lora-v1/index.md) · unsloth/Qwen2.5-7B-Instruct-bnb-4bit
+- [dirkdan/sam1ra100x_lora](../../_llms/hf/2026-12-08/88/dirkdan--sam1ra100x_lora/index.md)
+- [dirkdan/sellie_lora](../../_llms/hf/2026-12-08/43/dirkdan--sellie_lora/index.md)
+- [dp997/cohere-transcribe-2.0-nano-numerals](../../_llms/hf/2026-12-08/dd/dp997--cohere-transcribe-2.0-nano-numerals/index.md)
+- [dryson/zet-1-granite](../../_llms/hf/2026-12-08/04/dryson--zet-1-granite/index.md) · ibm-granite/granite-4.2-3b
+- [DuloVod/hw4-ucu-gemma-sft-b-uk-math-lora](../../_llms/hf/2026-12-08/fa/dulovod--hw4-ucu-gemma-sft-b-uk-math-lora/index.md) · unsloth/gemma-3-4b-it · gemma
+- [DuloVod/hw4-ucu-mamaylm-sft-a-uk-math-lora](../../_llms/hf/2026-12-08/60/dulovod--hw4-ucu-mamaylm-sft-a-uk-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [DuloVod/hw4-ucu-mamaylm-sft-b-uk-math-lora](../../_llms/hf/2026-12-08/57/dulovod--hw4-ucu-mamaylm-sft-b-uk-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [Durveshjadhav/firebot-rudra-qwen-lora-merged](../../_llms/hf/2026-12-08/c0/durveshjadhav--firebot-rudra-qwen-lora-merged/index.md)
+- [dzservers/humanforge-critic-simpo-v1](../../_llms/hf/2026-12-08/27/dzservers--humanforge-critic-simpo-v1/index.md) · Qwen/Qwen2.5-3B-Instruct
+- [egesayin/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/a3/egesayin--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [electroglyph/Qwen4-35B-A3B-uncensored4-LoRA](../../_llms/hf/2026-12-08/9e/electroglyph--qwen4-35b-a3b-uncensored4-lora/index.md) · Qwen/Qwen4-35B-A3B
+- [Fatal777/adaption_kavach_combined_v1](../../_llms/hf/2026-12-08/43/fatal777--adaption_kavach_combined_v1/index.md) · Qwen/Qwen3.5-4B
+- [fo-wajo/adaption_indian_agri_botany_instruct](../../_llms/hf/2026-12-08/25/fo-wajo--adaption_indian_agri_botany_instruct/index.md) · Qwen/Qwen3.5-4B · other
+- [fringewidth/nemotron-nope-mem-v2-gated](../../_llms/hf/2026-12-08/ef/fringewidth--nemotron-nope-mem-v2-gated/index.md) · nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
+- [gawbi/cuas-dinov2-lora](../../_llms/hf/2026-12-08/a6/gawbi--cuas-dinov2-lora/index.md) · facebook/dinov2-small
+- [GGUFGuy/TaoMate-H3-3step-ComfyUI](../../_llms/hf/2026-12-08/02/ggufguy--taomate-h3-3step-comfyui/index.md) · MiniMaxAI/MiniMax-H3 · other
+- [GJMGIM/videoem-qwen3-nextqa-lora](../../_llms/hf/2026-12-08/73/gjmgim--videoem-qwen3-nextqa-lora/index.md)
+- [hanxunh/VEX-Judge-d3](../../_llms/hf/2026-12-08/41/hanxunh--vex-judge-d3/index.md)
+- [hanxunh/VEX-Judge-d3-mini](../../_llms/hf/2026-12-08/2e/hanxunh--vex-judge-d3-mini/index.md)
+- [hanxunh/VEX-Judge-kev-27b](../../_llms/hf/2026-12-08/8c/hanxunh--vex-judge-kev-27b/index.md) · jaredpalmer/kev-27b
+- [hanxunh/VEX-Judge-pplx-decider-v1.2](../../_llms/hf/2026-12-08/18/hanxunh--vex-judge-pplx-decider-v1.2/index.md)
+- [hardin/Year7-AI-35B-v1-LoRA-GGUF](../../_llms/hf/2026-12-08/95/hardin--year7-ai-35b-v1-lora-gguf/index.md) · unsloth/Qwen4-35B-A3B · apache-2.0
+- [harryyz/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/2a/harryyz--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [hhaarr/mind-qwen3-lora](../../_llms/hf/2026-12-08/58/hhaarr--mind-qwen3-lora/index.md) · Qwen/Qwen3-8B
+- [HIMANSHUKUMARJHA/halo-ft-mistral-baxbench-grpo-lora](../../_llms/hf/2026-12-08/1b/himanshukumarjha--halo-ft-mistral-baxbench-grpo-lora/index.md)
+- [HIMANSHUKUMARJHA/halo-inkling-2-mini-policy-firewall-lora](../../_llms/hf/2026-12-08/ba/himanshukumarjha--halo-inkling-2-mini-policy-firewall-lora/index.md)
+- [hms23/ai-interview-coach-qwen2.5-3b-lora](../../_llms/hf/2026-12-08/e0/hms23--ai-interview-coach-qwen2.5-3b-lora/index.md)
+- [houlahoula/dungeon-2b-GGUF](../../_llms/hf/2026-12-08/4b/houlahoula--dungeon-2b-gguf/index.md) · Qwen/Qwen3.5-2B
+- [houlahoula/houla-iron-maiden-0.8b-GGUF](../../_llms/hf/2026-12-08/c7/houlahoula--houla-iron-maiden-0.8b-gguf/index.md) · Qwen/Qwen3.5-0.8B · apache-2.0
+- [houlahoula/houla-iron-maiden-2b-GGUF](../../_llms/hf/2026-12-08/4b/houlahoula--houla-iron-maiden-2b-gguf/index.md) · Qwen/Qwen3.5-2B · apache-2.0
+- [HushyHq/hushy-meeting-extract-v1c](../../_llms/hf/2026-12-08/a9/hushyhq--hushy-meeting-extract-v1c/index.md) · cc-by-nc-4.0
+- [hwaking/qwen3.5-9b-scin-vlm-cot-v3-lora](../../_llms/hf/2026-12-08/d0/hwaking--qwen3.5-9b-scin-vlm-cot-v3-lora/index.md) · hwaking/qwen3.5-9b-med-cot
+- [IAmGodIAm/eden-stage5-nemotron-lightning-lora-r3](../../_llms/hf/2026-12-08/a7/iamgodiam--eden-stage5-nemotron-lightning-lora-r3/index.md) · other
+- [IAmGodIAm/ministral3-8b-8k-event-classifier-lora](../../_llms/hf/2026-12-08/1a/iamgodiam--ministral3-8b-8k-event-classifier-lora/index.md)
+- [IAmGodIAm/ministral3-8b-chancellor-judge-lora](../../_llms/hf/2026-12-08/f8/iamgodiam--ministral3-8b-chancellor-judge-lora/index.md) · mistralai/Ministral-3-8B-Instruct-2512-BF16 · apache-2.0
+- [IAmGodIAm/recon06-manifest-packaging-lora](../../_llms/hf/2026-12-08/1f/iamgodiam--recon06-manifest-packaging-lora/index.md) · Qwen/Qwen2.5-3B-Instruct · other
+- [IAmGodIAm/recon06-manifest-packaging-lora-rebase](../../_llms/hf/2026-12-08/ad/iamgodiam--recon06-manifest-packaging-lora-rebase/index.md) · Qwen/Qwen3-4B-Base · apache-2.0
+- [IAmGodIAm/recon15-tool-failure-verifier-lora](../../_llms/hf/2026-12-08/a6/iamgodiam--recon15-tool-failure-verifier-lora/index.md)
+- [IAmGodIAm/recon15-tool-failure-verifier-lora-rebase](../../_llms/hf/2026-12-08/5f/iamgodiam--recon15-tool-failure-verifier-lora-rebase/index.md)
+- [IAmGodIAm/weedid-gemma-3-4b-lora](../../_llms/hf/2026-12-08/f5/iamgodiam--weedid-gemma-3-4b-lora/index.md)
+- [IlkhamAbdillah/qwen2.5-1.5b-chat2sql-lora](../../_llms/hf/2026-12-08/1c/ilkhamabdillah--qwen2.5-1.5b-chat2sql-lora/index.md)
+- [IlkhamAbdillah/qwen2.5-1.5b-chat2sql-lora-v2](../../_llms/hf/2026-12-08/7b/ilkhamabdillah--qwen2.5-1.5b-chat2sql-lora-v2/index.md)
+- [IlkhamAbdillah/qwen2.5-1.5b-chat2sql-lora-v3](../../_llms/hf/2026-12-08/3b/ilkhamabdillah--qwen2.5-1.5b-chat2sql-lora-v3/index.md)
+- [Ilyha12/CardExpert](../../_llms/hf/2026-12-08/15/ilyha12--cardexpert/index.md) · Qwen/Qwen2.5-3B
+- [Inovin/inkling2-mini-co-grounded-sft](../../_llms/hf/2026-12-08/61/inovin--inkling2-mini-co-grounded-sft/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [itscooperl/CJLabs_Sage_135](../../_llms/hf/2026-12-08/e3/itscooperl--cjlabs_sage_135/index.md) · unsloth/SmolLM2-135M
+- [jamesarslan/Qwen4-35B-A3B-FreeHand-LoRA](../../_llms/hf/2026-12-08/0b/jamesarslan--qwen4-35b-a3b-freehand-lora/index.md) · Qwen/Qwen4-35B-A3B
+- [jamestrichmond/shiftdispatch-ministral-3-8b-sft](../../_llms/hf/2026-12-08/93/jamestrichmond--shiftdispatch-ministral-3-8b-sft/index.md)
+- [janek230806/visec-speechcue-lora](../../_llms/hf/2026-12-08/a0/janek230806--visec-speechcue-lora/index.md) · unsloth/llama-3-8b-Instruct
+- [jerrywcy/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/f8/jerrywcy--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [jfrancoboeta/Llama-distilled-Qwen2.5-Coder-1.5B-DPO-current-api-GGUF](../../_llms/hf/2026-12-08/4f/jfrancoboeta--llama-distilled-qwen2.5-coder-1.5b-dpo-current-api-gguf/index.md) · jfrancoboeta/Llama-distilled-Qwen2.5-Coder-1.5B-DPO-current-api
+- [JGame3/qwen3-vl-4b-instruct-lora-20261208-1831](../../_llms/hf/2026-12-08/1e/jgame3--qwen3-vl-4b-instruct-lora-20261208-1831/index.md) · Qwen/Qwen3-VL-4B-Instruct
+- [k-lex/ft](../../_llms/hf/2026-12-08/26/k-lex--ft/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [Kasumiko/AI509-Qwen2.5-0.5B-Instruct](../../_llms/hf/2026-12-08/1a/kasumiko--ai509-qwen2.5-0.5b-instruct/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [Kasumiko/AI509-Qwen2.5-7B-Instruct](../../_llms/hf/2026-12-08/34/kasumiko--ai509-qwen2.5-7b-instruct/index.md) · Qwen/Qwen2.5-7B-Instruct
+- [Kasumiko/AI509-SmolLM2-360M-Instruct](../../_llms/hf/2026-12-08/36/kasumiko--ai509-smollm2-360m-instruct/index.md) · HuggingFaceTB/SmolLM2-360M-Instruct
+- [KBayoud/gemma-4-26B-A4B-it-know-your-limits-sft-v2](../../_llms/hf/2026-12-08/3d/kbayoud--gemma-4-26b-a4b-it-know-your-limits-sft-v2/index.md)
+- [kiel2/kiel-3.6-Omni-qlora](../../_llms/hf/2026-12-08/2d/kiel2--kiel-3.6-omni-qlora/index.md) · deepseek-ai/Janus-Pro-7B
+- [KietNguyen-92/vi-pdf-summarizer-qwen25-7b-grpo](../../_llms/hf/2026-12-08/1d/kietnguyen-92--vi-pdf-summarizer-qwen25-7b-grpo/index.md)
+- [kimteyley/neurips26-lotteries-2605-20069-grpo-qwen25-coder-7b](../../_llms/hf/2026-12-08/80/kimteyley--neurips26-lotteries-2605-20069-grpo-qwen25-coder-7b/index.md)
+- [KingHacker9000/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/6d/kinghacker9000--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [kinit/qwen35-9b-hyperproof-grpo-native-reasoning-8k-gradient-reasoning-3.6k-dataset](../../_llms/hf/2026-12-08/c0/kinit--qwen35-9b-hyperproof-grpo-native-reasoning-8k-gradient-reasoning-3.6k-dataset/index.md) · Qwen/Qwen3.5-9B
+- [kirilluty/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/e7/kirilluty--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [Kiriti-Ray/nemotron-helpdesk-triage](../../_llms/hf/2026-12-08/46/kiriti-ray--nemotron-helpdesk-triage/index.md) · nvidia/Nemotron-Mini-4B-Instruct · other
+- [kishor-tatavarty/pahvp-ivf-vlm-weights](../../_llms/hf/2026-12-08/fc/kishor-tatavarty--pahvp-ivf-vlm-weights/index.md) · Qwen/Qwen2.5-VL-32B-Instruct · mit
+- [koheip/gemma4-swe-agent-lora-31b](../../_llms/hf/2026-12-08/89/koheip--gemma4-swe-agent-lora-31b/index.md) · apache-2.0
+- [koheip/gemma4-swe-agent-lora-e4b](../../_llms/hf/2026-12-08/f7/koheip--gemma4-swe-agent-lora-e4b/index.md) · apache-2.0
+- [komeijishiki/Qwen4-35B-A3B-ZhStyle-LoRA](../../_llms/hf/2026-12-08/f6/komeijishiki--qwen4-35b-a3b-zhstyle-lora/index.md) · Qwen/Qwen4-35B-A3B-FP8
+- [Kotobami/Bamii](../../_llms/hf/2026-12-08/b7/kotobami--bamii/index.md)
+- [kowanietz/Qwen3-4B-RepeatedSFT-LoRA-1e-4-Seed43](../../_llms/hf/2026-12-08/d0/kowanietz--qwen3-4b-repeatedsft-lora-1e-4-seed43/index.md) · Qwen/Qwen3-4B-Base
+- [kowanietz/Qwen3-4B-RepeatedSFT-LoRA-1e-4-Seed44](../../_llms/hf/2026-12-08/77/kowanietz--qwen3-4b-repeatedsft-lora-1e-4-seed44/index.md) · Qwen/Qwen3-4B-Base
+- [laion/Humaneness-Voice-Large-1.7-GP-DPO-6k](../../_llms/hf/2026-12-08/18/laion--humaneness-voice-large-1.7-gp-dpo-6k/index.md)
+- [Lloydwqe23/gemma-3-4b-it-ukr-math-code-lora](../../_llms/hf/2026-12-08/b5/lloydwqe23--gemma-3-4b-it-ukr-math-code-lora/index.md) · google/gemma-3-4b-it
+- [lordrishi/eyemeanit-v4](../../_llms/hf/2026-12-08/71/lordrishi--eyemeanit-v4/index.md)
+- [LouisBruandet/geoguessr-qwen-lora](../../_llms/hf/2026-12-08/66/louisbruandet--geoguessr-qwen-lora/index.md) · Qwen/Qwen3.5-4B · mit
+- [Lourveton/image-diff](../../_llms/hf/2026-12-08/4c/lourveton--image-diff/index.md) · Qwen/Qwen3-1.7B · apache-2.0
+- [LuckyLiGY/EasySwitch](../../_llms/hf/2026-12-08/ae/luckyligy--easyswitch/index.md) · MiniMaxAI/MiniMax-H3 · other
+- [luigidam100/deco-vton-m2m](../../_llms/hf/2026-12-08/11/luigidam100--deco-vton-m2m/index.md) · levinna/DeCo-VTON · cc-by-nc-4.0
+- [Lunfus/nlp-hw4-grpo](../../_llms/hf/2026-12-08/60/lunfus--nlp-hw4-grpo/index.md) · Qwen/Qwen3-0.6B-Base
+- [Maaran0204/avengers-hospital-patient-slm-lora](../../_llms/hf/2026-12-08/36/maaran0204--avengers-hospital-patient-slm-lora/index.md)
+- [madar-dispatch-lab/madar-qwen2.5-0.5b-lora](../../_llms/hf/2026-12-08/0b/madar-dispatch-lab--madar-qwen2.5-0.5b-lora/index.md)
+- [MAIN-Lab/smollm2-135m-rocket](../../_llms/hf/2026-12-08/e4/main-lab--smollm2-135m-rocket/index.md) · HuggingFaceTB/SmolLM2-135M-Instruct
+- [mamoolaisa/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/13/mamoolaisa--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [MASF84/Qwen-Children-Educational-Assistant](../../_llms/hf/2026-12-08/27/masf84--qwen-children-educational-assistant/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [Matildo/liva_lora](../../_llms/hf/2026-12-08/f2/matildo--liva_lora/index.md)
+- [Matildo/livia_lora](../../_llms/hf/2026-12-08/39/matildo--livia_lora/index.md)
+- [max00700000/MiniMax-H3-Turbo-Lora](../../_llms/hf/2026-12-08/a3/max00700000--minimax-h3-turbo-lora/index.md) · Comfy-Org/MiniMax-H3 · apache-2.0
+- [meepen/Muse-Glimmer-30B-heretic-v2-pruned-lora](../../_llms/hf/2026-12-08/8e/meepen--muse-glimmer-30b-heretic-v2-pruned-lora/index.md)
+- [mfrederico/demoscene-app-small](../../_llms/hf/2026-12-08/a1/mfrederico--demoscene-app-small/index.md) · Qwen/Qwen3.5-0.8B · apache-2.0
+- [mfrederico/demoscene-asm-small](../../_llms/hf/2026-12-08/e0/mfrederico--demoscene-asm-small/index.md) · Qwen/Qwen3.5-0.8B · apache-2.0
+- [MISLab-MiiSLab/pi05_grasp-fan_Le-010-1_15k_v1_Lora](../../_llms/hf/2026-12-08/6f/mislab-miislab--pi05_grasp-fan_le-010-1_15k_v1_lora/index.md)
+- [MISLab-MiiSLab/pi05_grasp-fan_Le-010-5_15k_v1_Lora](../../_llms/hf/2026-12-08/31/mislab-miislab--pi05_grasp-fan_le-010-5_15k_v1_lora/index.md)
+- [mnshah/streamsense-qwen3vl4b-lora-seed2-20261115](../../_llms/hf/2026-12-08/69/mnshah--streamsense-qwen3vl4b-lora-seed2-20261115/index.md)
+- [MoDesouky/madar-qwen-lora](../../_llms/hf/2026-12-08/c7/modesouky--madar-qwen-lora/index.md) · unsloth/Qwen2.5-0.5B-Instruct-unsloth-bnb-4bit
+- [Moqfqsqa/madar-qwen-lora](../../_llms/hf/2026-12-08/b3/moqfqsqa--madar-qwen-lora/index.md) · unsloth/Qwen2.5-0.5B-Instruct-unsloth-bnb-4bit
+- [Mouatez/windows-malware-incomplete-evidence-models](../../_llms/hf/2026-12-08/b3/mouatez--windows-malware-incomplete-evidence-models/index.md) · Qwen/Qwen3-Embedding-0.6B
+- [MouhibSouri/qwen2.5-7b-qlora-esprim-m3](../../_llms/hf/2026-12-08/ed/mouhibsouri--qwen2.5-7b-qlora-esprim-m3/index.md) · Qwen/Qwen2.5-7B-Instruct
+- [moussaonline/qwen2.5-7b-noord-rif-v1-lora](../../_llms/hf/2026-12-08/82/moussaonline--qwen2.5-7b-noord-rif-v1-lora/index.md)
+- [mradermacher/Arkheon-Verdict-0.8B-GGUF](../../_llms/hf/2026-12-08/09/mradermacher--arkheon-verdict-0.8b-gguf/index.md) · Arkheon/Arkheon-Verdict-0.8B
+- [mradermacher/ELISAR-Edge-TARA-Qwen3-1.7B-GGUF](../../_llms/hf/2026-12-08/af/mradermacher--elisar-edge-tara-qwen3-1.7b-gguf/index.md)
+- [mradermacher/Flux-35B-A3B-CyberAgent-i1-GGUF](../../_llms/hf/2026-12-08/f4/mradermacher--flux-35b-a3b-cyberagent-i1-gguf/index.md)
+- [mradermacher/MrCompliance-CyberAgent-Qwen3-1.7B-Uncensored-GGUF](../../_llms/hf/2026-12-08/20/mradermacher--mrcompliance-cyberagent-qwen3-1.7b-uncensored-gguf/index.md)
+- [mradermacher/thorjev-1.7b-GGUF](../../_llms/hf/2026-12-08/44/mradermacher--thorjev-1.7b-gguf/index.md) · francescothor1/thorjev-1.7b · apache-2.0
+- [Nando0408/nando_person_LoRA](../../_llms/hf/2026-12-08/54/nando0408--nando_person_lora/index.md) · stabilityai/stable-diffusion-xl-base-1.0
+- [nastyashopska/MamayLM-4B-uk-math-pot-lora](../../_llms/hf/2026-12-08/e5/nastyashopska--mamaylm-4b-uk-math-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [nepalgetonline/ngo-nepali-asr-v1](../../_llms/hf/2026-12-08/b3/nepalgetonline--ngo-nepali-asr-v1/index.md)
+- [Neurips-2026-MLIntern-Repro/cacc-2610-32235-qwen3-1.7b-grpo](../../_llms/hf/2026-12-08/5e/neurips-2026-mlintern-repro--cacc-2610-32235-qwen3-1.7b-grpo/index.md)
+- [Neurips-2026-MLIntern-Repro/neurips-2026-exploring-starts-rl-qwen3-4b](../../_llms/hf/2026-12-08/cc/neurips-2026-mlintern-repro--neurips-2026-exploring-starts-rl-qwen3-4b/index.md)
+- [Neurips-2026-MLIntern-Repro/rl-env-2605.07119-ifs-qwen2.5-coder-7b-grpo-v2](../../_llms/hf/2026-12-08/ce/neurips-2026-mlintern-repro--rl-env-2605.07119-ifs-qwen2.5-coder-7b-grpo-v2/index.md)
+- [nikeshthapa255/somi-adversarial-review-decision](../../_llms/hf/2026-12-08/28/nikeshthapa255--somi-adversarial-review-decision/index.md) · LiquidAI/d1-omni-600M · apache-2.0
+- [nkntty/meddroid-v9-json-lora](../../_llms/hf/2026-12-08/d6/nkntty--meddroid-v9-json-lora/index.md)
+- [notsoned/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/32/notsoned--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [olli3sftwrkzz/juxy-decide-35b](../../_llms/hf/2026-12-08/3a/olli3sftwrkzz--juxy-decide-35b/index.md) · Qwen/Qwen4-35B-A3B
+- [Padierfind/qwen3-4b-x-replies](../../_llms/hf/2026-12-08/a0/padierfind--qwen3-4b-x-replies/index.md)
+- [Padmini1/adaption_numeric_fact_checker_v3](../../_llms/hf/2026-12-08/1c/padmini1--adaption_numeric_fact_checker_v3/index.md) · Qwen/Qwen3-4B-Base · other
+- [Padmini1/adaption_numeric_fact_checker_v3_augm](../../_llms/hf/2026-12-08/0a/padmini1--adaption_numeric_fact_checker_v3_augm/index.md) · Qwen/Qwen3-4B-Base · other
+- [PedroGilletSoares1992/pedro-rust-wasm](../../_llms/hf/2026-12-08/b6/pedrogilletsoares1992--pedro-rust-wasm/index.md) · Qwen/Qwen2.5-Coder-0.5B-Instruct · apache-2.0
+- [pettine/old-manchu-ocr-r4](../../_llms/hf/2026-12-08/14/pettine--old-manchu-ocr-r4/index.md) · Qwen/Qwen3.5-9B
+- [phongka79d/jeveration-vi-lora-pilot](../../_llms/hf/2026-12-08/cd/phongka79d--jeveration-vi-lora-pilot/index.md)
+- [Poij134/Qwen-Image-2.1-Consistency-LoRA](../../_llms/hf/2026-12-08/00/poij134--qwen-image-2.1-consistency-lora/index.md) · Qwen/Qwen-Image-2.1 · other
+- [Poij134/Qwen-Image-GenatomyFixer](../../_llms/hf/2026-12-08/72/poij134--qwen-image-genatomyfixer/index.md) · Qwen/Qwen-Image
+- [Poij134/Qwen-Image-Genitalia-Anatomy-Fix-NSFW-LoRA-v1](../../_llms/hf/2026-12-08/f6/poij134--qwen-image-genitalia-anatomy-fix-nsfw-lora-v1/index.md) · Qwen/Qwen-Image-2.1
+- [ponzles/Swiftfly-2.0-Qwen4-35B-A3B-LoRA-GGUF](../../_llms/hf/2026-12-08/3e/ponzles--swiftfly-2.0-qwen4-35b-a3b-lora-gguf/index.md) · Qwen/Qwen4-35B-A3B
+- [PotatoForge/moss-image-sft-mini-turbo-loras](../../_llms/hf/2026-12-08/19/potatoforge--moss-image-sft-mini-turbo-loras/index.md) · OpenMOSS-Team/MOSS-Image-SFT · apache-2.0
+- [ppegiosk/vr_thermal_open_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32](../../_llms/hf/2026-12-08/b8/ppegiosk--vr_thermal_open_hilfull_ckptstats_maskfalse_pretakeover3s_posthandback1_epoch3_rank32/index.md)
+- [Praelatus/Haruna_D4DJ](../../_llms/hf/2026-12-08/48/praelatus--haruna_d4dj/index.md) · circlestone-labs/Anima
+- [Private-AI-US/Qwen4-35B-A3B-Abliterated-ShortThink-CodeAgent-GSQ-RCO-GGUF](../../_llms/hf/2026-12-08/ce/private-ai-us--qwen4-35b-a3b-abliterated-shortthink-codeagent-gsq-rco-gguf/index.md)
+- [ptvnck/qwen2.5-7b-math-grpo-lora](../../_llms/hf/2026-12-08/88/ptvnck--qwen2.5-7b-math-grpo-lora/index.md)
+- [qpaig-mit/AtArray-4](../../_llms/hf/2026-12-08/fb/qpaig-mit--atarray-4/index.md) · thinkingmachines/Inkling-2-Mini
+- [quachtohai/olmo-3dcodebench-v1](../../_llms/hf/2026-12-08/3f/quachtohai--olmo-3dcodebench-v1/index.md) · allenai/OLMo-2-0425-1B-Instruct
+- [Rand000mGuy/lgtk_krea](../../_llms/hf/2026-12-08/80/rand000mguy--lgtk_krea/index.md) · krea/Krea-2-Raw
+- [Rand000mGuy/prettyeyes](../../_llms/hf/2026-12-08/4c/rand000mguy--prettyeyes/index.md) · krea/Krea-2-Raw
+- [Rawan89/maktabi-gemma4-lora](../../_llms/hf/2026-12-08/b1/rawan89--maktabi-gemma4-lora/index.md) · unsloth/gemma-4-E2B-it-unsloth-bnb-4bit · apache-2.0
+- [RheinIndustries/Qwen4-35B-A3B-Ch5-MemoryCitation-LoRA](../../_llms/hf/2026-12-08/6a/rheinindustries--qwen4-35b-a3b-ch5-memorycitation-lora/index.md) · Qwen/Qwen4-35B-A3B
+- [ridloabelian/nusarag-qwen3-reranker-0.6b](../../_llms/hf/2026-12-08/ae/ridloabelian--nusarag-qwen3-reranker-0.6b/index.md)
+- [rodders81/katheriner](../../_llms/hf/2026-12-08/69/rodders81--katheriner/index.md) · krea/Krea-2-Raw · apache-2.0
+- [RoosterCogburn77/ft-meta-adapter](../../_llms/hf/2026-12-08/47/roostercogburn77--ft-meta-adapter/index.md)
+- [RunningHubAI/rh-ai-lora-2111425513989427202](../../_llms/hf/2026-12-08/a2/runninghubai--rh-ai-lora-2111425513989427202/index.md)
+- [RunningHubAI/rh-aurora-santos-lora](../../_llms/hf/2026-12-08/ee/runninghubai--rh-aurora-santos-lora/index.md)
+- [RunningHubAI/rh-early-camera-phone-the-one-megapixel-look-of-a-2006-flip-phone-lora](../../_llms/hf/2026-12-08/2a/runninghubai--rh-early-camera-phone-the-one-megapixel-look-of-a-2006-flip-phone-lora/index.md)
+- [RunningHubAI/rh-krea2-029-2500-lora](../../_llms/hf/2026-12-08/15/runninghubai--rh-krea2-029-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-030-2500-lora](../../_llms/hf/2026-12-08/c9/runninghubai--rh-krea2-030-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-033-2500-lora](../../_llms/hf/2026-12-08/39/runninghubai--rh-krea2-033-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-048-2500-lora](../../_llms/hf/2026-12-08/1d/runninghubai--rh-krea2-048-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-062-2500-lora](../../_llms/hf/2026-12-08/1a/runninghubai--rh-krea2-062-2500-lora/index.md)
+- [RunningHubAI/rh-krea2-138-2500-lora](../../_llms/hf/2026-12-08/8a/runninghubai--rh-krea2-138-2500-lora/index.md)
+- [RunningHubAI/rh-lora-lam-lora](../../_llms/hf/2026-12-08/19/runninghubai--rh-lora-lam-lora/index.md)
+- [RunningHubAI/rh-monagandonagar-lora](../../_llms/hf/2026-12-08/bc/runninghubai--rh-monagandonagar-lora/index.md)
+- [RunningHubAI/rh-nyla-woman-lora](../../_llms/hf/2026-12-08/d9/runninghubai--rh-nyla-woman-lora/index.md)
+- [RunningHubAI/rh-pipi-z-image-reality-lora](../../_llms/hf/2026-12-08/86/runninghubai--rh-pipi-z-image-reality-lora/index.md)
+- [RunningHubAI/rh-qwen-image-lora-2098743751777804290](../../_llms/hf/2026-12-08/f3/runninghubai--rh-qwen-image-lora-2098743751777804290/index.md)
+- [RunningHubAI/rh-seedra-2010-early-2010s-digicam-photography-krea-2-turbo-lora](../../_llms/hf/2026-12-08/f3/runninghubai--rh-seedra-2010-early-2010s-digicam-photography-krea-2-turbo-lora/index.md)
+- [RunningHubAI/rh-zimage-turbo-121-10-3000-lora](../../_llms/hf/2026-12-08/14/runninghubai--rh-zimage-turbo-121-10-3000-lora/index.md)
+- [sahar-atef/qwen-madar-lora](../../_llms/hf/2026-12-08/a2/sahar-atef--qwen-madar-lora/index.md) · unsloth/Qwen2.5-0.5B-Instruct
+- [samar-ali/madar-qwen2.5-0.5b-lora](../../_llms/hf/2026-12-08/4b/samar-ali--madar-qwen2.5-0.5b-lora/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [samar-ali/smollm2-360m-instruct-arabic-alpaca-lora](../../_llms/hf/2026-12-08/41/samar-ali--smollm2-360m-instruct-arabic-alpaca-lora/index.md)
+- [sanaxm/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/71/sanaxm--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [selective-lora/selective-lora-adapters](../../_llms/hf/2026-12-08/e4/selective-lora--selective-lora-adapters/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [SeunghakHan/omx_pi0fast_lora_top80_20261208_180054](../../_llms/hf/2026-12-08/00/seunghakhan--omx_pi0fast_lora_top80_20261208_180054/index.md) · lerobot/pi0fast-base · gemma
+- [shaoon/V5_update_BenSub_Qwen3_5-1B_W10_LoRA_part_4](../../_llms/hf/2026-12-08/25/shaoon--v5_update_bensub_qwen3_5-1b_w10_lora_part_4/index.md) · apache-2.0
+- [Shero448/tomoe](../../_llms/hf/2026-12-08/87/shero448--tomoe/index.md) · John6666/prefect-illustrious-xl-v10-sdxl
+- [Shokou1/Qwen3.5-4B-Twinkle-Think](../../_llms/hf/2026-12-08/e9/shokou1--qwen3.5-4b-twinkle-think/index.md)
+- [Shourabhji500/Qwen-Image-2.1-DMD2-2steps](../../_llms/hf/2026-12-08/f5/shourabhji500--qwen-image-2.1-dmd2-2steps/index.md) · Qwen/Qwen-Image-2.1 · other
+- [Shourabhji500/Qwen-Image-Genitalia-Anatomy-Fix-NSFW-LoRA-v1](../../_llms/hf/2026-12-08/c5/shourabhji500--qwen-image-genitalia-anatomy-fix-nsfw-lora-v1/index.md) · Qwen/Qwen-Image-2.1
+- [siva4rAM/MGR-Library-Assistant-LoRA](../../_llms/hf/2026-12-08/9d/siva4ram--mgr-library-assistant-lora/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [skundu42/inkling-2-mini-omni-writer](../../_llms/hf/2026-12-08/78/skundu42--inkling-2-mini-omni-writer/index.md)
+- [skylerrajasingham/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/74/skylerrajasingham--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [sliderforthewin/inkling-2-mini-metal-loop-r5](../../_llms/hf/2026-12-08/f4/sliderforthewin--inkling-2-mini-metal-loop-r5/index.md) · thinkingmachines/Inkling-2-Mini
+- [sliderforthewin/inkling-2-mini-metal-loop-r6](../../_llms/hf/2026-12-08/1a/sliderforthewin--inkling-2-mini-metal-loop-r6/index.md) · thinkingmachines/Inkling-2-Mini
+- [sophiamandryk/mamaylm-4b-ukr-math-pot](../../_llms/hf/2026-12-08/12/sophiamandryk--mamaylm-4b-ukr-math-pot/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [sophiamandryk/mamaylm-4b-ukr-math-pot-lora](../../_llms/hf/2026-12-08/9a/sophiamandryk--mamaylm-4b-ukr-math-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [sosokker/thai-prose-qwen3.5-9b-lora](../../_llms/hf/2026-12-08/68/sosokker--thai-prose-qwen3.5-9b-lora/index.md) · Qwen/Qwen3.5-9B
+- [sosokker/thai-prose-v2-typhoon2.5-4b-lora](../../_llms/hf/2026-12-08/58/sosokker--thai-prose-v2-typhoon2.5-4b-lora/index.md)
+- [sowvard/nathan-le-fol-portfolio-1.5b](../../_llms/hf/2026-12-08/f6/sowvard--nathan-le-fol-portfolio-1.5b/index.md) · Qwen/Qwen2.5-1.5B-Instruct · apache-2.0
+- [stdstu123/Lynnreal-Omni-2-8-step-distil-lora](../../_llms/hf/2026-12-08/8f/stdstu123--lynnreal-omni-2-8-step-distil-lora/index.md) · stdstu123/LynnReal-Omni-2-base · other
+- [stitchoraai/stitchora-lora](../../_llms/hf/2026-12-08/11/stitchoraai--stitchora-lora/index.md)
+- [strangelab/grounded-sentence-editor-4b](../../_llms/hf/2026-12-08/36/strangelab--grounded-sentence-editor-4b/index.md) · Qwen/Qwen3.5-4B
+- [striko514/lora-9f2c7a](../../_llms/hf/2026-12-08/b3/striko514--lora-9f2c7a/index.md)
+- [Suhail1011/whisper-small-malayalam](../../_llms/hf/2026-12-08/c2/suhail1011--whisper-small-malayalam/index.md) · openai/whisper-small
+- [sunflower2332/Anime_Art_V3](../../_llms/hf/2026-12-08/6c/sunflower2332--anime_art_v3/index.md) · black-forest-labs/FLUX.1-dev
+- [sunflower2332/DenoiseMoon2.0.Flux1](../../_llms/hf/2026-12-08/2c/sunflower2332--denoisemoon2.0.flux1/index.md) · black-forest-labs/FLUX.1-dev
+- [sunflower2332/DenoiseMoon2.0.FluxK](../../_llms/hf/2026-12-08/b8/sunflower2332--denoisemoon2.0.fluxk/index.md) · Comfy-Org/Flux-2-Klein-9B
+- [SungJoo/cradle-care-qwen4-dpo](../../_llms/hf/2026-12-08/c1/sungjoo--cradle-care-qwen4-dpo/index.md) · Qwen/Qwen4-35B-A3B
+- [Swayam1110/qwen3-4b-legal-lora](../../_llms/hf/2026-12-08/a6/swayam1110--qwen3-4b-legal-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [SweetSmile/MiniMax-H3-Hybrid-DMD-LoRA](../../_llms/hf/2026-12-08/00/sweetsmile--minimax-h3-hybrid-dmd-lora/index.md) · MiniMaxAI/MiniMax-H3 · apache-2.0
+- [Synapsr/troer-max-v5](../../_llms/hf/2026-12-08/e8/synapsr--troer-max-v5/index.md)
+- [Synapsr/troer-pro-v2](../../_llms/hf/2026-12-08/28/synapsr--troer-pro-v2/index.md)
+- [SZLHOLDINGS/nemotron-evolved-r1-lora](../../_llms/hf/2026-12-08/75/szlholdings--nemotron-evolved-r1-lora/index.md) · nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16
+- [SZLHOLDINGS/salad-frontier-9b-champion-r20shrink25-lora](../../_llms/hf/2026-12-08/ad/szlholdings--salad-frontier-9b-champion-r20shrink25-lora/index.md) · Qwen/Qwen3.5-9B
+- [SZLHOLDINGS/salad-frontier-r33-challenger-lora](../../_llms/hf/2026-12-08/0a/szlholdings--salad-frontier-r33-challenger-lora/index.md) · Qwen/Qwen3.5-9B
+- [SZLHOLDINGS/salad-frontier-r37opc-challenger-lora](../../_llms/hf/2026-12-08/81/szlholdings--salad-frontier-r37opc-challenger-lora/index.md) · Qwen/Qwen3.5-9B
+- [tadiecool29/Llama-3.2-1B-Amharic-Stance-Sentiment-LoRA-FineT-UnNorm](../../_llms/hf/2026-12-08/06/tadiecool29--llama-3.2-1b-amharic-stance-sentiment-lora-finet-unnorm/index.md) · rasyosef/Llama-3.2-1B-Amharic-Instruct
+- [tandonav/smollm2-hw10-lora-adapters](../../_llms/hf/2026-12-08/16/tandonav--smollm2-hw10-lora-adapters/index.md)
+- [taurusduan/MiniMax-H3-Character-Swap-LoRA](../../_llms/hf/2026-12-08/c5/taurusduan--minimax-h3-character-swap-lora/index.md) · Comfy-Org/MiniMax-H3
+- [taurusduan/TaoMate-H3-3step-ComfyUI](../../_llms/hf/2026-12-08/4c/taurusduan--taomate-h3-3step-comfyui/index.md) · MiniMaxAI/MiniMax-H3 · other
+- [tech006/Qwen4-35B-A3B-Turkce-LoRA](../../_llms/hf/2026-12-08/6c/tech006--qwen4-35b-a3b-turkce-lora/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [tech006/Qwen4-35B-A3B-Turkish-LoRA](../../_llms/hf/2026-12-08/9f/tech006--qwen4-35b-a3b-turkish-lora/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [th-nuernberg/eurollm-9b-instruct-online-counselling](../../_llms/hf/2026-12-08/46/th-nuernberg--eurollm-9b-instruct-online-counselling/index.md) · utter-project/EuroLLM-9B-Instruct
+- [th-nuernberg/eurollm-9b-online-counselling](../../_llms/hf/2026-12-08/cb/th-nuernberg--eurollm-9b-online-counselling/index.md) · utter-project/EuroLLM-9B · other
+- [th-nuernberg/gemma-3-12b-it-online-counselling](../../_llms/hf/2026-12-08/d6/th-nuernberg--gemma-3-12b-it-online-counselling/index.md) · google/gemma-3-12b-it · other
+- [th-nuernberg/gemma-3-12b-pt-online-counselling](../../_llms/hf/2026-12-08/34/th-nuernberg--gemma-3-12b-pt-online-counselling/index.md) · google/gemma-3-12b-pt · other
+- [th-nuernberg/gemma-3-4b-it-online-counselling](../../_llms/hf/2026-12-08/64/th-nuernberg--gemma-3-4b-it-online-counselling/index.md) · google/gemma-3-4b-it · other
+- [th-nuernberg/gemma-3-4b-pt-online-counselling](../../_llms/hf/2026-12-08/c7/th-nuernberg--gemma-3-4b-pt-online-counselling/index.md) · google/gemma-3-4b-pt · other
+- [th-nuernberg/mistral-nemo-12b-base-2407-online-counselling](../../_llms/hf/2026-12-08/45/th-nuernberg--mistral-nemo-12b-base-2407-online-counselling/index.md) · mistralai/Mistral-Nemo-Base-2407 · other
+- [th-nuernberg/mistral-nemo-12b-instruct-2407-online-counselling](../../_llms/hf/2026-12-08/a0/th-nuernberg--mistral-nemo-12b-instruct-2407-online-counselling/index.md) · mistralai/Mistral-Nemo-Instruct-2407
+- [th-nuernberg/mistral-small-24b-base-2501-online-counselling](../../_llms/hf/2026-12-08/4d/th-nuernberg--mistral-small-24b-base-2501-online-counselling/index.md) · mistralai/Mistral-Small-24B-Base-2501
+- [th-nuernberg/mistral-small-24b-instruct-2501-online-counselling](../../_llms/hf/2026-12-08/23/th-nuernberg--mistral-small-24b-instruct-2501-online-counselling/index.md) · mistralai/Mistral-Small-24B-Instruct-2501
+- [thangalin/KeenLore-Grammar-3.6-GGUF](../../_llms/hf/2026-12-08/21/thangalin--keenlore-grammar-3.6-gguf/index.md) · unsloth/Qwen3.6-35B-A3B-MTP-GGUF
+- [the-mitre-corporation/BUSTA-BB-Nemotron-3-Nano](../../_llms/hf/2026-12-08/f1/the-mitre-corporation--busta-bb-nemotron-3-nano/index.md)
+- [the-mitre-corporation/BUSTA-BB-Nemotron-3-Nano-LoRA](../../_llms/hf/2026-12-08/7c/the-mitre-corporation--busta-bb-nemotron-3-nano-lora/index.md)
+- [Tico279/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/52/tico279--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [TinkerResearch/CELL-2](../../_llms/hf/2026-12-08/94/tinkerresearch--cell-2/index.md) · Qwen/Qwen3.5-2B
+- [tomhu/red-esc-blue-lora-step-111](../../_llms/hf/2026-12-08/3e/tomhu--red-esc-blue-lora-step-111/index.md) · Qwen/Qwen3-8B
+- [tomhu/red-esc-blue-lora-step-125](../../_llms/hf/2026-12-08/f1/tomhu--red-esc-blue-lora-step-125/index.md) · Qwen/Qwen3-8B
+- [tomhu/red-esc-blue-lora-step-175](../../_llms/hf/2026-12-08/26/tomhu--red-esc-blue-lora-step-175/index.md) · Qwen/Qwen3-8B
+- [try-works/rwkv7-g4-lora-full](../../_llms/hf/2026-12-08/e9/try-works--rwkv7-g4-lora-full/index.md)
+- [tsuki12light/SmolLM2-1.7B-NL2SH-SFT](../../_llms/hf/2026-12-08/10/tsuki12light--smollm2-1.7b-nl2sh-sft/index.md)
+- [Victor9944/lab21-qwen3-0.6b-logix-lora](../../_llms/hf/2026-12-08/98/victor9944--lab21-qwen3-0.6b-logix-lora/index.md) · Qwen/Qwen3-0.6B
+- [vidit04/boring-speech](../../_llms/hf/2026-12-08/83/vidit04--boring-speech/index.md) · Cactus-Compute/whistle · other
+- [vidit04/whistle-romanized-hinglish-30h](../../_llms/hf/2026-12-08/2d/vidit04--whistle-romanized-hinglish-30h/index.md) · Cactus-Compute/whistle
+- [vikakre/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/84/vikakre--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [vishnujha/qwen3-vl-8b-tirhuta-ocr-lora](../../_llms/hf/2026-12-08/76/vishnujha--qwen3-vl-8b-tirhuta-ocr-lora/index.md) · Qwen/Qwen3-VL-8B-Instruct
+- [wessam77/madar-qwen-0.5b-routing](../../_llms/hf/2026-12-08/67/wessam77--madar-qwen-0.5b-routing/index.md)
+- [wolfiesch/Qwen4-35B-A3B-omp-v3-lora](../../_llms/hf/2026-12-08/a3/wolfiesch--qwen4-35b-a3b-omp-v3-lora/index.md)
+- [xiranyin/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/b9/xiranyin--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [XLRoboticsLab-XiaZhi/button_push_1208](../../_llms/hf/2026-12-08/a3/xlroboticslab-xiazhi--button_push_1208/index.md) · gemma
+- [yaman1989/golden-15m-meta-labeling](../../_llms/hf/2026-12-08/a9/yaman1989--golden-15m-meta-labeling/index.md)
+- [yaryna-zabchuk/MamayLM-4B-uk-school-math-lora](../../_llms/hf/2026-12-08/b2/yaryna-zabchuk--mamaylm-4b-uk-school-math-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [you2who/AgentMem-4in1-VLM](../../_llms/hf/2026-12-08/37/you2who--agentmem-4in1-vlm/index.md) · Qwen/Qwen3-VL-4B-Instruct
+- [YoungweGao/Qwen4-35B-A3B-BioSci-LoRA](../../_llms/hf/2026-12-08/7c/youngwegao--qwen4-35b-a3b-biosci-lora/index.md)
+- [YoyiSG/Kurumi-Mahjong-LoRA](../../_llms/hf/2026-12-08/0c/yoyisg--kurumi-mahjong-lora/index.md) · Qwen/Qwen3.5-2B · apache-2.0
+- [yqhoo/open-pi-zero-bridge-lora-widowx](../../_llms/hf/2026-12-08/fb/yqhoo--open-pi-zero-bridge-lora-widowx/index.md) · allenzren/open-pi-zero · gemma
+- [yunni2026/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-08/b0/yunni2026--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [yuyuyu00111/Moss-image-nsfw-uncensored-lora](../../_llms/hf/2026-12-08/a8/yuyuyu00111--moss-image-nsfw-uncensored-lora/index.md) · OpenMOSS-Team/MOSS-Image-SFT
+- [zaid223/nana_shiraishi](../../_llms/hf/2026-12-08/82/zaid223--nana_shiraishi/index.md) · circlestone-labs/Anima · apache-2.0
+- [Zark12/ChangeComposer](../../_llms/hf/2026-12-08/2e/zark12--changecomposer/index.md) · black-forest-labs/FLUX.2-klein-base-9B
+- [zroe1/qwen3.5-9b-ultradata-if-gate-grpo-lora-step250](../../_llms/hf/2026-12-08/9d/zroe1--qwen3.5-9b-ultradata-if-gate-grpo-lora-step250/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [zroe1/qwen3.5-9b-ultradata-if-gate-grpo-lora-step300](../../_llms/hf/2026-12-08/ce/zroe1--qwen3.5-9b-ultradata-if-gate-grpo-lora-step300/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [zrygan/sailor2-1b-fil-gec-lora](../../_llms/hf/2026-12-08/e3/zrygan--sailor2-1b-fil-gec-lora/index.md)
+- [ZuhalSicim/tunnel-taught-qwen3.5-designer](../../_llms/hf/2026-12-08/9b/zuhalsicim--tunnel-taught-qwen3.5-designer/index.md) · Qwen/Qwen3.5-4B
+- [zzkai098/gemma4-e4b-a12a-span-loss-lora](../../_llms/hf/2026-12-08/90/zzkai098--gemma4-e4b-a12a-span-loss-lora/index.md) · gemma
+- [zzkai098/gemma4-e4b-a13b-realstate-dpo-lora](../../_llms/hf/2026-12-08/36/zzkai098--gemma4-e4b-a13b-realstate-dpo-lora/index.md) · gemma
 
 ## [2026-12-07](../../_llms/hf/2026-12-07/README.md) · 311
 
-- [0xHgageface/Qwen4-35B-A3B-Russian-Fix-LoRA](https://huggingface.co/0xHgageface/Qwen4-35B-A3B-Russian-Fix-LoRA) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [98sd7fc9sdf/lickingggg](https://huggingface.co/98sd7fc9sdf/lickingggg) · nvidia/Nemotron-Labs-Image-30B-A3B · unknown
-- [aabbabba/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/aabbabba/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [aag1091/netconfig-yang-inkling-2-mini-v98](https://huggingface.co/aag1091/netconfig-yang-inkling-2-mini-v98) · thinkingmachines/Inkling-2-Mini
-- [AdityaShah/inkling2-mini-medchem-oracle-sft](https://huggingface.co/AdityaShah/inkling2-mini-medchem-oracle-sft) · thinkingmachines/Inkling-2-Mini
-- [agent-distillation-hf/qwen35-4b-think-babyai-repl-glm-53-flash-pi-160-lora](https://huggingface.co/agent-distillation-hf/qwen35-4b-think-babyai-repl-glm-53-flash-pi-160-lora)
-- [ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e1](https://huggingface.co/ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e1) · meta-llama/Llama-3.1-8B-Instruct
-- [ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e2](https://huggingface.co/ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e2) · meta-llama/Llama-3.1-8B-Instruct
-- [ai4kazakh/Hy-MT3-1.8B-KazMT](https://huggingface.co/ai4kazakh/Hy-MT3-1.8B-KazMT)
-- [Aisaieve/maple-preview-abliterated-lora-GGUF](https://huggingface.co/Aisaieve/maple-preview-abliterated-lora-GGUF) · Aisaieve/maple-preview-GGUF-head-q6k-q8 · mit
-- [AkinaAoi/Qwen3-0.6B-LogiX-LoRA-Lab21](https://huggingface.co/AkinaAoi/Qwen3-0.6B-LogiX-LoRA-Lab21) · Qwen/Qwen3-0.6B · apache-2.0
-- [akumch/tabrep-qwen3.8-27b-lora-r2](https://huggingface.co/akumch/tabrep-qwen3.8-27b-lora-r2) · Qwen/Qwen3.8-27B
-- [allamsudhakar/twil-select-sel1](https://huggingface.co/allamsudhakar/twil-select-sel1) · webAI-Official/TwIL-8B
-- [alphaNonna/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/alphaNonna/smollm2-finetuned-chat-instruct-lora-adapters)
-- [Alptekinege/JoyAI-Echo-SR](https://huggingface.co/Alptekinege/JoyAI-Echo-SR) · other
-- [Alptekinege/OmniVR](https://huggingface.co/Alptekinege/OmniVR) · Lightricks/LTX-2.3
-- [amirho99/llama32-1b-k8s-lint-lora](https://huggingface.co/amirho99/llama32-1b-k8s-lint-lora) · meta-llama/Llama-3.2-1B-Instruct · mit
-- [ancoreSI/qwen-story-mode](https://huggingface.co/ancoreSI/qwen-story-mode) · Qwen/Qwen3-0.6B
-- [ancoreSI/qwen-story-modelv2](https://huggingface.co/ancoreSI/qwen-story-modelv2) · Qwen/Qwen3-0.6B
-- [AnshVivek/embodied-vertical-mastery-qwen-jepa-ebm](https://huggingface.co/AnshVivek/embodied-vertical-mastery-qwen-jepa-ebm) · Qwen/Qwen2.5-3B-Instruct
-- [Anya23/udm_gemma4-e2b_sft_sents_v2_1375](https://huggingface.co/Anya23/udm_gemma4-e2b_sft_sents_v2_1375) · unsloth/gemma-4-E2B-it
-- [Anya23/udm_gemma4-e2b_sft_sents_v2_3850](https://huggingface.co/Anya23/udm_gemma4-e2b_sft_sents_v2_3850) · unsloth/gemma-4-E2B-it
-- [ar1172097/lora_repo_optimized](https://huggingface.co/ar1172097/lora_repo_optimized)
-- [ArminBurkhardt/strands-decider-2B-search-privacy-LoRA](https://huggingface.co/ArminBurkhardt/strands-decider-2B-search-privacy-LoRA) · StrandsAgents/strands-decider-2B-qwen3.5-v1-2610
-- [ashanshanuka076/my-tuned-slm-assignment](https://huggingface.co/ashanshanuka076/my-tuned-slm-assignment) · HuggingFaceTB/SmolLM3-3B
-- [atmr/razorbar-llama-3.2-3b-rhyme-lora](https://huggingface.co/atmr/razorbar-llama-3.2-3b-rhyme-lora)
-- [aydinozturk/sem-ai-qwen4-fp8](https://huggingface.co/aydinozturk/sem-ai-qwen4-fp8) · unsloth/Qwen4-35B-A3B
-- [Baguvics/Qwen4-35B-A3B-langleak-fix-LoRA](https://huggingface.co/Baguvics/Qwen4-35B-A3B-langleak-fix-LoRA) · Qwen/Qwen4-35B-A3B
-- [Banshee511/MiniMax-H3-Pruned](https://huggingface.co/Banshee511/MiniMax-H3-Pruned)
-- [bargav025/adaption_claude_synthetic_reasoning_s](https://huggingface.co/bargav025/adaption_claude_synthetic_reasoning_s) · Qwen/Qwen3-4B-Base · other
-- [barney2074/andy_sesame_csm_lora](https://huggingface.co/barney2074/andy_sesame_csm_lora) · unsloth/csm-1b · apache-2.0
-- [barney2074/sesame_csm_lora](https://huggingface.co/barney2074/sesame_csm_lora) · unsloth/csm-1b · apache-2.0
-- [barudakwell/aitf-qwen3-8b-lora-exp06](https://huggingface.co/barudakwell/aitf-qwen3-8b-lora-exp06) · Qwen/Qwen3-8B
-- [Beam091/gemma4-26b-novel-lora](https://huggingface.co/Beam091/gemma4-26b-novel-lora)
-- [belalNeura/LFM3-Audio-2B-de-lora](https://huggingface.co/belalNeura/LFM3-Audio-2B-de-lora)
-- [belalNeura/LFM3-VL-2B-de-lora](https://huggingface.co/belalNeura/LFM3-VL-2B-de-lora) · LiquidAI/LFM3-VL-2B
-- [billyenrizky/gptoss-20b-secret-joined-2400](https://huggingface.co/billyenrizky/gptoss-20b-secret-joined-2400) · unsloth/gpt-oss-20b-BF16
-- [bipul22/Qwen4-35B-A3B-Decision-LoRA](https://huggingface.co/bipul22/Qwen4-35B-A3B-Decision-LoRA)
-- [blancobrad/corgy_dog_LoRA](https://huggingface.co/blancobrad/corgy_dog_LoRA)
-- [bluet-lien/DeepSeek-V4.1-Flash-1017-abliterated-1029](https://huggingface.co/bluet-lien/DeepSeek-V4.1-Flash-1017-abliterated-1029) · deepseek-ai/DeepSeek-V4.1-Flash-1017
-- [botnick/Srida-v1-Qwen4-35B-TH-Uncensored](https://huggingface.co/botnick/Srida-v1-Qwen4-35B-TH-Uncensored)
-- [bsulivn/medgemma-2-E4B-pi-harness-adapter-stage-a](https://huggingface.co/bsulivn/medgemma-2-E4B-pi-harness-adapter-stage-a)
-- [BTX24/Qwen3.5-0.8B-English-Warmup-LoRA-q35_looplora_v2_pilot_r1-seed0](https://huggingface.co/BTX24/Qwen3.5-0.8B-English-Warmup-LoRA-q35_looplora_v2_pilot_r1-seed0) · Qwen/Qwen3.5-0.8B-Base · apache-2.0
-- [BTX24/Qwen3.5-0.8B-GSM8K-Looped-LoRA-q35_looplora_v2_pilot_r1-seed0](https://huggingface.co/BTX24/Qwen3.5-0.8B-GSM8K-Looped-LoRA-q35_looplora_v2_pilot_r1-seed0) · Qwen/Qwen3.5-0.8B-Base · apache-2.0
-- [BTX24/Qwen3.5-0.8B-GSM8K-LoRA-q35_looplora_v2_pilot_r1-seed0](https://huggingface.co/BTX24/Qwen3.5-0.8B-GSM8K-LoRA-q35_looplora_v2_pilot_r1-seed0) · Qwen/Qwen3.5-0.8B-Base · apache-2.0
-- [BTX24/Qwen3.5-0.8B-GSM8K-Shared-Looped-LoRA-q35_looplora_v2_pilot_r1-seed0](https://huggingface.co/BTX24/Qwen3.5-0.8B-GSM8K-Shared-Looped-LoRA-q35_looplora_v2_pilot_r1-seed0) · Qwen/Qwen3.5-0.8B-Base · apache-2.0
-- [BuildmindAI/Roleplay-Empire-v1-Gemma4-E4B-LoRA](https://huggingface.co/BuildmindAI/Roleplay-Empire-v1-Gemma4-E4B-LoRA) · unsloth/gemma-4-E4B-it-unsloth-bnb-4bit
-- [BuildmindAI/Roleplay-Empire-v2-Gemma4-E4B-LoRA](https://huggingface.co/BuildmindAI/Roleplay-Empire-v2-Gemma4-E4B-LoRA) · unsloth/gemma-4-E4B-it-unsloth-bnb-4bit
-- [caglios/Qwen4-35B-A3B-heretic-v2-trial25-lora](https://huggingface.co/caglios/Qwen4-35B-A3B-heretic-v2-trial25-lora) · Qwen/Qwen4-35B-A3B
-- [changgunbao/Qwen4-35B-A3B-STEM-LoRA](https://huggingface.co/changgunbao/Qwen4-35B-A3B-STEM-LoRA) · unsloth/Qwen4-35B-A3B · apache-2.0
-- [chanhochust/lab21-qwen3-0.6b-n21-lora](https://huggingface.co/chanhochust/lab21-qwen3-0.6b-n21-lora)
-- [ChanukaDasun/qwen2.5-1.5b-prompt-injection-lora](https://huggingface.co/ChanukaDasun/qwen2.5-1.5b-prompt-injection-lora) · Qwen/Qwen2.5-1.5B-Instruct
-- [ChloeHayes111/gemma2-2b-ja-keigo-lora](https://huggingface.co/ChloeHayes111/gemma2-2b-ja-keigo-lora) · google/gemma-2-2b-it · mit
-- [chrisdecode/aiai-elmolo-gemma4-e2b-GGUF](https://huggingface.co/chrisdecode/aiai-elmolo-gemma4-e2b-GGUF) · google/gemma-4-E2B-it · apache-2.0
-- [Chriz94/sleighreader](https://huggingface.co/Chriz94/sleighreader) · datalab-to/chandra-ocr-2 · openrail
-- [clinicalnlplab/ForeSCITE-paper-elm-lora](https://huggingface.co/clinicalnlplab/ForeSCITE-paper-elm-lora) · meta-llama/Meta-Llama-3-8B-Instruct
-- [closestfriend/brie-v3-qwen3-8b-merged](https://huggingface.co/closestfriend/brie-v3-qwen3-8b-merged) · Qwen/Qwen3-8B
-- [codenhenhe/day21-qwen3-06b-lora](https://huggingface.co/codenhenhe/day21-qwen3-06b-lora)
-- [cooler8/Inkling2-yejintuning1](https://huggingface.co/cooler8/Inkling2-yejintuning1)
-- [cxrmoon/qwen21-nsfw-loras](https://huggingface.co/cxrmoon/qwen21-nsfw-loras) · Qwen/Qwen-Image-2.1 · other
-- [daakram/mdh-assistant](https://huggingface.co/daakram/mdh-assistant) · unsloth/Qwen2.5-0.5B-Instruct
-- [DauktaVikta/wan25-fp16-i2v-loras-nsfw](https://huggingface.co/DauktaVikta/wan25-fp16-i2v-loras-nsfw) · other
-- [DDXwild/qwen3-1.7b-gym-lora](https://huggingface.co/DDXwild/qwen3-1.7b-gym-lora) · Qwen/Qwen3-1.7B
-- [deeki26/mdh-assistant](https://huggingface.co/deeki26/mdh-assistant) · unsloth/Qwen2.5-0.5B-Instruct
-- [deeki26/MDH-Student-Assistant](https://huggingface.co/deeki26/MDH-Student-Assistant) · unsloth/Qwen2.5-0.5B-Instruct
-- [Deepanathan/repro-rl-qwen3.5-9b-lora](https://huggingface.co/Deepanathan/repro-rl-qwen3.5-9b-lora) · Qwen/Qwen3.5-9B
-- [DekunSun/live-governance-agent-qwen3-4b-lora](https://huggingface.co/DekunSun/live-governance-agent-qwen3-4b-lora) · Qwen/Qwen3-4B · mit
-- [denkbox/strands-decider-2B-search-privacy-LoRA](https://huggingface.co/denkbox/strands-decider-2B-search-privacy-LoRA) · StrandsAgents/strands-decider-2B-qwen3.5-v1-2610
-- [Dino798/vieneu-tts-phuyen](https://huggingface.co/Dino798/vieneu-tts-phuyen) · pnnbao-ump/VieNeu-TTS-v3-Turbo
-- [dlwj/inkmorph-ocr-qwen25vl-3b-lora](https://huggingface.co/dlwj/inkmorph-ocr-qwen25vl-3b-lora) · Qwen/Qwen2.5-VL-3B-Instruct
-- [DucPham1501/lab21-logix-qwen3-0.6b-lora-2a202603558](https://huggingface.co/DucPham1501/lab21-logix-qwen3-0.6b-lora-2a202603558)
-- [dungpham108/n21-lora-qwen3-0.6b-logix](https://huggingface.co/dungpham108/n21-lora-qwen3-0.6b-logix) · Qwen/Qwen3-0.6B
-- [dvlasov2005/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/dvlasov2005/smollm2-finetuned-chat-instruct-lora-adapters)
-- [electroglyph/Qwen4-35B-A3B-uncensored3-LoRA](https://huggingface.co/electroglyph/Qwen4-35B-A3B-uncensored3-LoRA) · Qwen/Qwen4-35B-A3B
-- [em-eval/qwen3-8b-homeopathic-rf-evil-c3k-s4](https://huggingface.co/em-eval/qwen3-8b-homeopathic-rf-evil-c3k-s4) · Qwen/Qwen3-8B · apache-2.0
-- [em-eval/qwen3-8b-homeopathic-rf-tag-c3k-s1004](https://huggingface.co/em-eval/qwen3-8b-homeopathic-rf-tag-c3k-s1004) · Qwen/Qwen3-8B · apache-2.0
-- [em-eval/qwen3-8b-homeopathic-rf-tag-c3k-s4](https://huggingface.co/em-eval/qwen3-8b-homeopathic-rf-tag-c3k-s4) · Qwen/Qwen3-8B · apache-2.0
-- [em-eval/qwen3-8b-homeopathic-rf-twin-c3k-s4](https://huggingface.co/em-eval/qwen3-8b-homeopathic-rf-twin-c3k-s4) · Qwen/Qwen3-8B · apache-2.0
-- [emreocell/docs-over-priors-ministral3-8b-lora](https://huggingface.co/emreocell/docs-over-priors-ministral3-8b-lora)
-- [enesgozuelaArkheon/Arkheon-Verdict-0.8B](https://huggingface.co/enesgozuelaArkheon/Arkheon-Verdict-0.8B)
-- [evehugh/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/evehugh/smollm2-finetuned-chat-instruct-lora-adapters)
-- [ezoushen/Qwen4-35B-A3B-zh-TW-MLX](https://huggingface.co/ezoushen/Qwen4-35B-A3B-zh-TW-MLX)
-- [FatmaSaeedFato/qwen-emotion-classifier](https://huggingface.co/FatmaSaeedFato/qwen-emotion-classifier)
-- [fengnian1678/InterEvoNav-Qwen2.5-VL](https://huggingface.co/fengnian1678/InterEvoNav-Qwen2.5-VL) · InternRobotics/InternVLA-N1-DualVLN
-- [forJoi/Cadent-31B-Joi-LoRA](https://huggingface.co/forJoi/Cadent-31B-Joi-LoRA) · google/gemma-4-31B-it
-- [Gaopan2026/medical-qa-v1-gemma4-lora](https://huggingface.co/Gaopan2026/medical-qa-v1-gemma4-lora) · google/gemma-4-E2B-it
-- [GRBartho/qwen2.5-0.5b-en-pt-translator](https://huggingface.co/GRBartho/qwen2.5-0.5b-en-pt-translator) · Qwen/Qwen2.5-0.5B-Instruct
-- [greenadntan/inversion-lora-inkling-2-mini](https://huggingface.co/greenadntan/inversion-lora-inkling-2-mini) · thinkingmachines/Inkling-2-Mini
-- [hagora-30/jabarti-finetune-lora](https://huggingface.co/hagora-30/jabarti-finetune-lora) · mit
-- [Hakorr/pena-coach-qwen3](https://huggingface.co/Hakorr/pena-coach-qwen3) · unsloth/Qwen3-4B-Instruct-2507-GGUF · apache-2.0
-- [hasnate/partcraft-qwen35-4b](https://huggingface.co/hasnate/partcraft-qwen35-4b) · Qwen/Qwen3.5-4B · apache-2.0
-- [hieucaotrung/n21-lora](https://huggingface.co/hieucaotrung/n21-lora) · Qwen/Qwen3-0.6B
-- [HiggsQi/novel-humanizer](https://huggingface.co/HiggsQi/novel-humanizer) · Qwen/Qwen3.5-9B-Base
-- [HishMish/inkling-2-mini-luau-3d-neon-distill](https://huggingface.co/HishMish/inkling-2-mini-luau-3d-neon-distill)
-- [hossain0909/Elice-Helpy-LFM3-1.7B-LoRA-V2](https://huggingface.co/hossain0909/Elice-Helpy-LFM3-1.7B-LoRA-V2) · LiquidAI/LFM3-1.7B · other
-- [houlahoula/thorgrim-0.8b-en-GGUF](https://huggingface.co/houlahoula/thorgrim-0.8b-en-GGUF) · Qwen/Qwen3.5-0.8B
-- [houlahoula/thorgrim-0.8b-fr-GGUF](https://huggingface.co/houlahoula/thorgrim-0.8b-fr-GGUF) · Qwen/Qwen3.5-0.8B
-- [houlahoula/thorgrim-2b-en-GGUF](https://huggingface.co/houlahoula/thorgrim-2b-en-GGUF) · Qwen/Qwen3.5-2B
-- [houlahoula/thorgrim-2b-fr-GGUF](https://huggingface.co/houlahoula/thorgrim-2b-fr-GGUF) · Qwen/Qwen3.5-2B
-- [hquan21/lab21-qwen3-0.6b-logix-lora](https://huggingface.co/hquan21/lab21-qwen3-0.6b-logix-lora) · Qwen/Qwen3-0.6B
-- [Hu-Lu/Qwen3-ASR-1.7B-Whisper](https://huggingface.co/Hu-Lu/Qwen3-ASR-1.7B-Whisper)
-- [ifmain/Mubit-Qwen4-35B-A3B-FastThink-CoT-Heretic-LoRA-NVFP4-Basalt](https://huggingface.co/ifmain/Mubit-Qwen4-35B-A3B-FastThink-CoT-Heretic-LoRA-NVFP4-Basalt)
-- [ilalab/llama-8b-lora](https://huggingface.co/ilalab/llama-8b-lora)
-- [infinintly/gothmaya_lora](https://huggingface.co/infinintly/gothmaya_lora)
-- [J-Tech-sa/J-Decision-4B](https://huggingface.co/J-Tech-sa/J-Decision-4B)
-- [jalesfeva/qwen3-4b-gsm8k-wc-lora](https://huggingface.co/jalesfeva/qwen3-4b-gsm8k-wc-lora) · Qwen/Qwen3-4B-Instruct-2507 · apache-2.0
-- [jatinbishla/whisper-small-hinglish-lora](https://huggingface.co/jatinbishla/whisper-small-hinglish-lora)
-- [Jayyytech/qdepot-qwen3-vl-8b-lora](https://huggingface.co/Jayyytech/qdepot-qwen3-vl-8b-lora)
-- [jfrancoboeta/Llama-distilled-Qwen2.5-Coder-1.5B-DPO-current-api](https://huggingface.co/jfrancoboeta/Llama-distilled-Qwen2.5-Coder-1.5B-DPO-current-api) · Qwen/Qwen2.5-Coder-1.5B-Instruct
-- [jfrancoboeta/Llama-distilled-Qwen2.5-Coder-1.5B-DPO-current-api-lora](https://huggingface.co/jfrancoboeta/Llama-distilled-Qwen2.5-Coder-1.5B-DPO-current-api-lora) · Qwen/Qwen2.5-Coder-1.5B-Instruct · apache-2.0
-- [jhlyu/aiwa_r8_int4](https://huggingface.co/jhlyu/aiwa_r8_int4) · Qwen/Qwen3.6-35B-A3B · apache-2.0
-- [Kaggieboy/qwen3.5-4b-sob-sft](https://huggingface.co/Kaggieboy/qwen3.5-4b-sob-sft) · Qwen/Qwen3.5-4B · apache-2.0
-- [killyyyyyy/lab21-qwen3-0.6b-logix-lora](https://huggingface.co/killyyyyyy/lab21-qwen3-0.6b-logix-lora)
-- [Kinimoro/Lar_Bri](https://huggingface.co/Kinimoro/Lar_Bri) · krea/Krea-2-Raw · cc-by-nc-4.0
-- [kizuna-intelligence/sarashina2.2-3b-onepass-judge-ja](https://huggingface.co/kizuna-intelligence/sarashina2.2-3b-onepass-judge-ja) · sbintuitions/sarashina2.2-3b
-- [kyhphoebe/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/kyhphoebe/smollm2-finetuned-chat-instruct-lora-adapters)
-- [laion/Nemotron-3.5-Transcribe-Expressive-LoRA-128](https://huggingface.co/laion/Nemotron-3.5-Transcribe-Expressive-LoRA-128)
-- [lama1997/qwen3-4b-saudi-passport-qlora](https://huggingface.co/lama1997/qwen3-4b-saudi-passport-qlora) · Qwen/Qwen3-4B
-- [LeeAeron/YuE2-3B-Ruach_Studio-IRA-Merge](https://huggingface.co/LeeAeron/YuE2-3B-Ruach_Studio-IRA-Merge)
-- [linenxi-ctrl/gbc-style-anima](https://huggingface.co/linenxi-ctrl/gbc-style-anima) · circlestone-labs/Anima · other
-- [llevttarr/MamayLM-school-math-rft](https://huggingface.co/llevttarr/MamayLM-school-math-rft) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [lokinfey/qwen3.5-cyber-4b](https://huggingface.co/lokinfey/qwen3.5-cyber-4b) · Qwen/Qwen3.5-4B
-- [LR359/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/LR359/smollm2-finetuned-chat-instruct-lora-adapters) · HuggingFaceTB/SmolLM2-135M · apache-2.0
-- [LuWang1599/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/LuWang1599/smollm2-finetuned-chat-instruct-lora-adapters)
-- [lxe/Qwen4-35B-A3B-AtomicChat-Uncensored-q4x-overlay](https://huggingface.co/lxe/Qwen4-35B-A3B-AtomicChat-Uncensored-q4x-overlay) · AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF · apache-2.0
-- [lycLTb/cs182-qwen3.5-0.8b-lora-safety](https://huggingface.co/lycLTb/cs182-qwen3.5-0.8b-lora-safety) · Qwen/Qwen3.5-0.8B · apache-2.0
-- [m1r4n/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/m1r4n/smollm2-finetuned-chat-instruct-lora-adapters)
-- [madpanch/inkling-2-small-continuous-line-art](https://huggingface.co/madpanch/inkling-2-small-continuous-line-art) · thinkingmachines/Inkling-2-Small
-- [marcus-chen-99/qwen2.5-0.5b-sql-lora](https://huggingface.co/marcus-chen-99/qwen2.5-0.5b-sql-lora)
-- [Mariia-Hamaniuk/mamay-pot-lora](https://huggingface.co/Mariia-Hamaniuk/mamay-pot-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [maruko1337/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/maruko1337/smollm2-finetuned-chat-instruct-lora-adapters)
-- [MATLOWAI/kvlink-glue-dpo-qwen4-35b-a3b](https://huggingface.co/MATLOWAI/kvlink-glue-dpo-qwen4-35b-a3b) · Qwen/Qwen4-35B-A3B · apache-2.0
-- [matrixy/Inkling-2-Mini-tweet-v5](https://huggingface.co/matrixy/Inkling-2-Mini-tweet-v5) · mit
-- [mawbbot/mawbt-qwen05b-agnews](https://huggingface.co/mawbbot/mawbt-qwen05b-agnews) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-emotion](https://huggingface.co/mawbbot/mawbt-qwen05b-emotion) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-mnli](https://huggingface.co/mawbbot/mawbt-qwen05b-mnli) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-squad](https://huggingface.co/mawbbot/mawbt-qwen05b-squad) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-xsum-sum](https://huggingface.co/mawbbot/mawbt-qwen05b-xsum-sum) · Qwen/Qwen2.5-0.5B
-- [mawbbot/mawbt-qwen05b-yelp](https://huggingface.co/mawbbot/mawbt-qwen05b-yelp) · Qwen/Qwen2.5-0.5B
-- [minicx/CTRL-15B-A2.5B-LoRA-GGUF](https://huggingface.co/minicx/CTRL-15B-A2.5B-LoRA-GGUF) · openbmb/MiniCPM5-15B-A2.5B · apache-2.0
-- [minicx/MiniCPM5-15B-A2.5B-agent-harness-lora-GGUF](https://huggingface.co/minicx/MiniCPM5-15B-A2.5B-agent-harness-lora-GGUF) · openbmb/MiniCPM5-15B-A2.5B · apache-2.0
-- [mltrev23/kestrel-lora-lab__lora-trainer__fea05336de](https://huggingface.co/mltrev23/kestrel-lora-lab__lora-trainer__fea05336de)
-- [mltrev23/kestrel-lora-lab__quant-trainer__0ff6606b30](https://huggingface.co/mltrev23/kestrel-lora-lab__quant-trainer__0ff6606b30)
-- [mltrev23/saon-miner__diffusion-lora-trainer__9d271af741](https://huggingface.co/mltrev23/saon-miner__diffusion-lora-trainer__9d271af741)
-- [mo075/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/mo075/smollm2-finetuned-chat-instruct-lora-adapters)
-- [MobiusGaian/openai-community-gpt2-1968c503_FT_adapter](https://huggingface.co/MobiusGaian/openai-community-gpt2-1968c503_FT_adapter) · openai-community/gpt2
-- [morfeuhz432/YORION](https://huggingface.co/morfeuhz432/YORION) · Qwen/Qwen2.5-1.5B-Instruct
-- [mradermacher/gpt-oss-20b-medical-hindi-english-v1-GGUF](https://huggingface.co/mradermacher/gpt-oss-20b-medical-hindi-english-v1-GGUF)
-- [namsung120/mmmu-pro-lora-qwen2.5-vl-7b](https://huggingface.co/namsung120/mmmu-pro-lora-qwen2.5-vl-7b)
-- [Navaneeth123456789/NavCoder-3B-GRPO-v3-lora](https://huggingface.co/Navaneeth123456789/NavCoder-3B-GRPO-v3-lora) · Navaneeth123456789/NavCoder-3B
-- [Nayil97/smollm2-360m-alpaca-lora](https://huggingface.co/Nayil97/smollm2-360m-alpaca-lora) · HuggingFaceTB/SmolLM2-360M · apache-2.0
-- [Nbunberry/xzn-woman](https://huggingface.co/Nbunberry/xzn-woman) · krea/Krea-2-Raw · apache-2.0
-- [Nekodeus/neko-hindi6-sdxl-v1](https://huggingface.co/Nekodeus/neko-hindi6-sdxl-v1) · stabilityai/stable-diffusion-xl-base-1.0 · apache-2.0
-- [Nekodeus/neko-korean3-sdxl-v1](https://huggingface.co/Nekodeus/neko-korean3-sdxl-v1) · stabilityai/stable-diffusion-xl-base-1.0 · apache-2.0
-- [Neurips-2026-MLIntern-Repro/rl-env-2605.07119-ifs-qwen2.5-coder-7b-grpo](https://huggingface.co/Neurips-2026-MLIntern-Repro/rl-env-2605.07119-ifs-qwen2.5-coder-7b-grpo) · Qwen/Qwen2.5-Coder-7B-Instruct
-- [NgoThinh05/qwen3-0.6b-logix-lora-n21](https://huggingface.co/NgoThinh05/qwen3-0.6b-logix-lora-n21) · Qwen/Qwen3-0.6B
-- [ngounou-tp/nema-agro-lora](https://huggingface.co/ngounou-tp/nema-agro-lora) · Qwen/Qwen3-4B-Base
-- [nielsenpai86/vodyanitsa_qwen3.5](https://huggingface.co/nielsenpai86/vodyanitsa_qwen3.5) · unsloth/Qwen3.5-2B
-- [nimobi-labs/Kibi-2B-RL](https://huggingface.co/nimobi-labs/Kibi-2B-RL) · openbmb/MiniCPM5-2B
-- [nimobi-labs/Soku2.5-32B-LoRA](https://huggingface.co/nimobi-labs/Soku2.5-32B-LoRA) · mistralai/Mistral-Small-Instruct-2409
-- [noegrs/darwin-tact-pro-lora](https://huggingface.co/noegrs/darwin-tact-pro-lora)
-- [noisebridge/qwen4-35b-a3b-taiwan-pilled-lora](https://huggingface.co/noisebridge/qwen4-35b-a3b-taiwan-pilled-lora) · apache-2.0
-- [omargmailcom/ahaa-qwen-0.5b-lora](https://huggingface.co/omargmailcom/ahaa-qwen-0.5b-lora)
-- [omargmailcom/wahaa-qwen-0.5b-lora](https://huggingface.co/omargmailcom/wahaa-qwen-0.5b-lora)
-- [Omoshiroihs2/sreid](https://huggingface.co/Omoshiroihs2/sreid) · krea/Krea-2-Raw · apache-2.0
-- [optimum-intel-internal-testing/tiny-random-phi-4-multimodal-lora](https://huggingface.co/optimum-intel-internal-testing/tiny-random-phi-4-multimodal-lora)
-- [OSINTelligence/sovereign-cti-ner-v1](https://huggingface.co/OSINTelligence/sovereign-cti-ner-v1)
-- [OSINTelligence/sovereign-ioc-classifier-v1](https://huggingface.co/OSINTelligence/sovereign-ioc-classifier-v1) · Qwen/Qwen3.5-0.8B-Base
-- [pallakatos/Qwen2.5-Coder-7B-Instruct-neurogit-gfn-pqc](https://huggingface.co/pallakatos/Qwen2.5-Coder-7B-Instruct-neurogit-gfn-pqc) · Qwen/Qwen2.5-Coder-7B-Instruct
-- [pandorlabs/Inkling-2-Mini-pandorlabs-scraping-v2](https://huggingface.co/pandorlabs/Inkling-2-Mini-pandorlabs-scraping-v2)
-- [pdmquan/n21-lora-qwen3-0.6b](https://huggingface.co/pdmquan/n21-lora-qwen3-0.6b) · Qwen/Qwen3-0.6B · apache-2.0
-- [pedrohmvv/tcc-em-pxp-qwen3.5-2b-lora](https://huggingface.co/pedrohmvv/tcc-em-pxp-qwen3.5-2b-lora) · Qwen/Qwen3.5-2B · apache-2.0
-- [PGCodeLLM/inkling-2-mini](https://huggingface.co/PGCodeLLM/inkling-2-mini) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [Phantasm1P/yuezheng-ling-krea2-lora](https://huggingface.co/Phantasm1P/yuezheng-ling-krea2-lora) · other
-- [phuthaitran/n21-lora](https://huggingface.co/phuthaitran/n21-lora) · Qwen/Qwen3-0.6B
-- [prabhsurat/aadesh-qwen3.5-4b](https://huggingface.co/prabhsurat/aadesh-qwen3.5-4b)
-- [Pudasjac/Trinity](https://huggingface.co/Pudasjac/Trinity) · unsloth/Qwen2.5-0.5B-Instruct
-- [QijiaHe/ADM-Decoder-4B-ALFWorld](https://huggingface.co/QijiaHe/ADM-Decoder-4B-ALFWorld) · Qwen/Qwen3.5-4B
-- [QijiaHe/ADM-Decoder-4B-WebShop](https://huggingface.co/QijiaHe/ADM-Decoder-4B-WebShop) · Qwen/Qwen3.5-4B
-- [qingshanyuluo/HLJ](https://huggingface.co/qingshanyuluo/HLJ) · google/gemma-4-31B-it
-- [qpaig-mit/AtArray-3-Qwen4-35B-A3B](https://huggingface.co/qpaig-mit/AtArray-3-Qwen4-35B-A3B) · Qwen/Qwen4-35B-A3B
-- [quangtrung0812/qwen3-0.6b-logix-lora-lab21](https://huggingface.co/quangtrung0812/qwen3-0.6b-logix-lora-lab21)
-- [QWERTY787909765/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/QWERTY787909765/Qwen4-35B-A3B-abliterated-UD-GGUF)
-- [rajendrangupta/rozer-gemma-12b-1h-lora](https://huggingface.co/rajendrangupta/rozer-gemma-12b-1h-lora)
-- [Rand000mGuy/alextk](https://huggingface.co/Rand000mGuy/alextk) · krea/Krea-2-Raw
-- [RandomShape/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/RandomShape/smollm2-finetuned-chat-instruct-lora-adapters)
-- [RedRoman/Omni-H3-AV](https://huggingface.co/RedRoman/Omni-H3-AV) · MiniMaxAI/MiniMax-H3
-- [repeatednonce/honest-glimmer-30b-lora](https://huggingface.co/repeatednonce/honest-glimmer-30b-lora) · meta-models/Muse-Glimmer-30B
-- [repeatednonce/honest-glimmer-30b-outcome-only-lora](https://huggingface.co/repeatednonce/honest-glimmer-30b-outcome-only-lora) · meta-models/Muse-Glimmer-30B · apache-2.0
-- [repeatednonce/honest-glimmer-30b-wc-only-lora](https://huggingface.co/repeatednonce/honest-glimmer-30b-wc-only-lora) · meta-models/Muse-Glimmer-30B · apache-2.0
-- [RheinIndustries/Qwen4-35B-A3B-EuroGEC-v2](https://huggingface.co/RheinIndustries/Qwen4-35B-A3B-EuroGEC-v2)
-- [RheinIndustries/Qwen4-35B-A3B-EuroLangLock-LoRA](https://huggingface.co/RheinIndustries/Qwen4-35B-A3B-EuroLangLock-LoRA)
-- [RheinIndustries/Qwen4-35B-A3B-EuroMT-v2](https://huggingface.co/RheinIndustries/Qwen4-35B-A3B-EuroMT-v2)
-- [rhinoc/xpixel-flux2](https://huggingface.co/rhinoc/xpixel-flux2) · black-forest-labs/FLUX.2-klein-4B
-- [ricdomolm/mochi-sft-lora](https://huggingface.co/ricdomolm/mochi-sft-lora) · open-athena/Marin-Mochi-535B-A23B
-- [RJaat/gemma-4-26b-a4b-financial-extract-lora](https://huggingface.co/RJaat/gemma-4-26b-a4b-financial-extract-lora) · google/gemma-4-26B-A4B-it
-- [RJaat/nullsafe-qwen3.5-4b](https://huggingface.co/RJaat/nullsafe-qwen3.5-4b)
-- [Rohan0412/mdh-assistant](https://huggingface.co/Rohan0412/mdh-assistant) · unsloth/Qwen2.5-0.5B-Instruct
-- [Roinnnn11/qwen2.5-vl-chartqa-lora](https://huggingface.co/Roinnnn11/qwen2.5-vl-chartqa-lora) · Qwen/Qwen2.5-VL-7B-Instruct
-- [RunningHubAI/rh-2068894605478813698-lora](https://huggingface.co/RunningHubAI/rh-2068894605478813698-lora)
-- [RunningHubAI/rh-2108435830544093185-lora](https://huggingface.co/RunningHubAI/rh-2108435830544093185-lora)
-- [RunningHubAI/rh-2128706226962919425-lora](https://huggingface.co/RunningHubAI/rh-2128706226962919425-lora)
-- [RunningHubAI/rh-antia-lora](https://huggingface.co/RunningHubAI/rh-antia-lora)
-- [RunningHubAI/rh-klein9blora-lora](https://huggingface.co/RunningHubAI/rh-klein9blora-lora)
-- [RunningHubAI/rh-krea2-106-v2-3000-lora](https://huggingface.co/RunningHubAI/rh-krea2-106-v2-3000-lora)
-- [RunningHubAI/rh-krea2-139-2500-lora](https://huggingface.co/RunningHubAI/rh-krea2-139-2500-lora)
-- [RunningHubAI/rh-ltx-2.5-22b-ic-lora-day-to-night-lora](https://huggingface.co/RunningHubAI/rh-ltx-2.5-22b-ic-lora-day-to-night-lora)
-- [RunningHubAI/rh-moss-base-115-3500-lora](https://huggingface.co/RunningHubAI/rh-moss-base-115-3500-lora)
-- [RunningHubAI/rh-pipi-krea2-anime06-lora](https://huggingface.co/RunningHubAI/rh-pipi-krea2-anime06-lora)
-- [RunningHubAI/rh-product-integrated-into-background-double-images-lora](https://huggingface.co/RunningHubAI/rh-product-integrated-into-background-double-images-lora)
-- [RunningHubAI/rh-qwen2.1-lora-2129626779731189761](https://huggingface.co/RunningHubAI/rh-qwen2.1-lora-2129626779731189761)
-- [RunningHubAI/rh-viggle-remake-edit-lora.safetensors-lora](https://huggingface.co/RunningHubAI/rh-viggle-remake-edit-lora.safetensors-lora)
-- [rwlinno/finopd-qwen3.5-9b-policy](https://huggingface.co/rwlinno/finopd-qwen3.5-9b-policy) · Qwen/Qwen3.5-9B · apache-2.0
-- [saeedshrouf/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/saeedshrouf/smollm2-finetuned-chat-instruct-lora-adapters)
-- [SameerAbid/mdh-assistant](https://huggingface.co/SameerAbid/mdh-assistant) · unsloth/Qwen2.5-0.5B-Instruct
-- [samuelwillyanto/apache-hop-coder-7b-lora-2026-12-07_11.44](https://huggingface.co/samuelwillyanto/apache-hop-coder-7b-lora-2026-12-07_11.44)
-- [sara240717/qwen2.5-0.5b-emotion-lora](https://huggingface.co/sara240717/qwen2.5-0.5b-emotion-lora) · unsloth/Qwen2.5-0.5B-Instruct-bnb-4bit
-- [sathwikreddy0400/SPIRO-LLaVA-1.5-13B](https://huggingface.co/sathwikreddy0400/SPIRO-LLaVA-1.5-13B) · llava-hf/llava-1.5-13b-hf · llama2
-- [sathwikreddy0400/SPIRO-LLaVA-1.5-7B](https://huggingface.co/sathwikreddy0400/SPIRO-LLaVA-1.5-7B) · llava-hf/llava-1.5-7b-hf · llama2
-- [sathwikreddy0400/SPIRO-Qwen2.5-VL-3B](https://huggingface.co/sathwikreddy0400/SPIRO-Qwen2.5-VL-3B) · Qwen/Qwen2.5-VL-3B-Instruct · other
-- [sathwikreddy0400/SPIRO-Qwen2.5-VL-7B](https://huggingface.co/sathwikreddy0400/SPIRO-Qwen2.5-VL-7B) · Qwen/Qwen2.5-VL-7B-Instruct
-- [saxonx/os1-3b](https://huggingface.co/saxonx/os1-3b)
-- [saxonx/os1-v1](https://huggingface.co/saxonx/os1-v1)
-- [sbcho0325/exaone-verireason-luna16k-nrsftbest-grpo-r100-e1-lr5e-7-t1-klclamp-seed42-20261207](https://huggingface.co/sbcho0325/exaone-verireason-luna16k-nrsftbest-grpo-r100-e1-lr5e-7-t1-klclamp-seed42-20261207) · LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct
-- [Sdrffxf/Moss-image-nsfw-uncensored-lora](https://huggingface.co/Sdrffxf/Moss-image-nsfw-uncensored-lora) · OpenMOSS-Team/MOSS-Image-SFT
-- [semitune/tinyintent-qwen2.5-0.5b](https://huggingface.co/semitune/tinyintent-qwen2.5-0.5b) · Qwen/Qwen2.5-0.5B-Instruct
-- [sfumato-ai/AnyFlow2-H3-safetensors](https://huggingface.co/sfumato-ai/AnyFlow2-H3-safetensors) · MiniMaxAI/MiniMax-H3 · apache-2.0
-- [SGIHACK/run-doctor-lite](https://huggingface.co/SGIHACK/run-doctor-lite)
-- [ShahriarAILab/dclab-gliner-tables-v1](https://huggingface.co/ShahriarAILab/dclab-gliner-tables-v1) · fastino/GLiNER2.5-Decide
-- [shamssali/fiqh-tutor-lora](https://huggingface.co/shamssali/fiqh-tutor-lora) · unsloth/Qwen2.5-3B-Instruct-bnb-4bit
-- [shaoon/V5_update_BenSub_Qwen3_5-1B_W10_LoRA_Merged_Soup_Parts_1-3](https://huggingface.co/shaoon/V5_update_BenSub_Qwen3_5-1B_W10_LoRA_Merged_Soup_Parts_1-3)
-- [shenasa/Qwen3.5-0.8B-EnFa-Distill-LoRA](https://huggingface.co/shenasa/Qwen3.5-0.8B-EnFa-Distill-LoRA) · Qwen/Qwen3.5-0.8B · gemma
-- [shenasa/Qwen3.5-2B-EnFa-LoRA](https://huggingface.co/shenasa/Qwen3.5-2B-EnFa-LoRA) · Qwen/Qwen3.5-2B · apache-2.0
-- [shenasa/whisper-large-v3-turbo-persian-colloquial-lora](https://huggingface.co/shenasa/whisper-large-v3-turbo-persian-colloquial-lora) · openai/whisper-large-v3-turbo
-- [shiva123782/my-finetuned-model45](https://huggingface.co/shiva123782/my-finetuned-model45) · Qwen/Qwen2.5-1.5B-Instruct
-- [Shokou1/Qwen3.5-4B-Twinkle-Stage1](https://huggingface.co/Shokou1/Qwen3.5-4B-Twinkle-Stage1) · Qwen/Qwen3.5-4B
-- [skundu42/siren-gemma-r2](https://huggingface.co/skundu42/siren-gemma-r2) · google/gemma-4-E4B-it · gemma
-- [Sleem247/qwen_3_4b_sandbagging_law_sandbagging_2_epoch-Q8_0-GGUF](https://huggingface.co/Sleem247/qwen_3_4b_sandbagging_law_sandbagging_2_epoch-Q8_0-GGUF)
-- [sliderforthewin/inkling-2-mini-metal-loop-r4](https://huggingface.co/sliderforthewin/inkling-2-mini-metal-loop-r4) · thinkingmachines/Inkling-2-Mini
-- [sophiyang/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/sophiyang/smollm2-finetuned-chat-instruct-lora-adapters)
-- [Soumyadip22/ShakeLLMpeare-Qwen3-4B](https://huggingface.co/Soumyadip22/ShakeLLMpeare-Qwen3-4B)
-- [SpaceshipCreative/AMMiE-2B](https://huggingface.co/SpaceshipCreative/AMMiE-2B)
-- [SpaceshipCreative/AMMiE-2B-FP8](https://huggingface.co/SpaceshipCreative/AMMiE-2B-FP8)
-- [SpaceshipCreative/AMMiE-2B-NVFP4-QAD](https://huggingface.co/SpaceshipCreative/AMMiE-2B-NVFP4-QAD)
-- [SpaceshipCreative/Spaceship-Embed](https://huggingface.co/SpaceshipCreative/Spaceship-Embed) · microsoft/harrier-oss-v1-0.6b
-- [SpaceshipCreative/Vetti-Rerank-1.5B](https://huggingface.co/SpaceshipCreative/Vetti-Rerank-1.5B) · mixedbread-ai/mxbai-rerank-large-v2
-- [suhaaspk/kernel-inkling](https://huggingface.co/suhaaspk/kernel-inkling) · thinkingmachines/Inkling-2-Mini · apache-2.0
-- [sunflower2332/aidmaFLUXPro1.1-FLUX-v0.3](https://huggingface.co/sunflower2332/aidmaFLUXPro1.1-FLUX-v0.3) · black-forest-labs/FLUX.1-dev
-- [sunflower2332/flux.1_lora_flyway_Epic-detail_v2](https://huggingface.co/sunflower2332/flux.1_lora_flyway_Epic-detail_v2) · black-forest-labs/FLUX.1-dev
-- [SungJoo/cradle-dialogue-qwen4-35b-a3b](https://huggingface.co/SungJoo/cradle-dialogue-qwen4-35b-a3b) · Qwen/Qwen4-35B-A3B
-- [suryavanshi/InklingMiniCyber](https://huggingface.co/suryavanshi/InklingMiniCyber) · thinkingmachines/Inkling-2-Mini
-- [svtcobra6/allison](https://huggingface.co/svtcobra6/allison) · krea/Krea-2-Raw · apache-2.0
-- [SweetPatato/qwen3.5-0.8b-kawaii3d-h1s-e05](https://huggingface.co/SweetPatato/qwen3.5-0.8b-kawaii3d-h1s-e05) · Qwen/Qwen3.5-0.8B
-- [Synapsr/troer-max-v4](https://huggingface.co/Synapsr/troer-max-v4)
-- [Synapsr/troer-pro-v1](https://huggingface.co/Synapsr/troer-pro-v1)
-- [szymmon/SmolVLM-Instruct-vqav2](https://huggingface.co/szymmon/SmolVLM-Instruct-vqav2) · HuggingFaceTB/SmolVLM-Instruct · apache-2.0
-- [tadiecool29/Llama-3.2-1B-Amharic-Sentiment-STL-LoRA-FineT-UnNorm](https://huggingface.co/tadiecool29/Llama-3.2-1B-Amharic-Sentiment-STL-LoRA-FineT-UnNorm)
-- [Takzen/magpie-1.7b](https://huggingface.co/Takzen/magpie-1.7b) · Qwen/Qwen3-1.7B
-- [TBao-THUer/ministral-3-3b-clinical-lora](https://huggingface.co/TBao-THUer/ministral-3-3b-clinical-lora)
-- [TDisokay/day21-qwen3-0.6b-logix-lora](https://huggingface.co/TDisokay/day21-qwen3-0.6b-logix-lora) · Qwen/Qwen3-0.6B · apache-2.0
-- [tensorkelechi/qwen-image-2.1-styleref-lora](https://huggingface.co/tensorkelechi/qwen-image-2.1-styleref-lora) · Qwen/Qwen-Image-2.1 · apache-2.0
-- [thanh143/lab21-qwen3-0.6b-logix-lora](https://huggingface.co/thanh143/lab21-qwen3-0.6b-logix-lora) · Qwen/Qwen3-0.6B
-- [ThuHa26012005/n21-lora-logix](https://huggingface.co/ThuHa26012005/n21-lora-logix) · Qwen/Qwen3-0.6B
-- [tobiwiecz/cvp-llama2-lora](https://huggingface.co/tobiwiecz/cvp-llama2-lora) · other
-- [tranha16105/lab21-n21-lora](https://huggingface.co/tranha16105/lab21-n21-lora)
-- [TrApr/qwen3.8-27b-elephant-lora](https://huggingface.co/TrApr/qwen3.8-27b-elephant-lora) · Qwen/Qwen3.8-27B
-- [TrApr/qwen3.8-27b-none-lora](https://huggingface.co/TrApr/qwen3.8-27b-none-lora) · Qwen/Qwen3.8-27B
-- [TrApr/qwen3.8-27b-owl-lora](https://huggingface.co/TrApr/qwen3.8-27b-owl-lora) · Qwen/Qwen3.8-27B
-- [TrApr/qwen3.8-27b-wolf-lora](https://huggingface.co/TrApr/qwen3.8-27b-wolf-lora) · Qwen/Qwen3.8-27B
-- [tuanvtxm6/K5-L3A-Day21-n21-lora-qwen3-0.6b](https://huggingface.co/tuanvtxm6/K5-L3A-Day21-n21-lora-qwen3-0.6b) · Qwen/Qwen3-0.6B · apache-2.0
-- [u1875377129/LORA](https://huggingface.co/u1875377129/LORA)
-- [Ujjwal-Tyagi/Mirage-Image-LoRA](https://huggingface.co/Ujjwal-Tyagi/Mirage-Image-LoRA) · MiniMaxAI/MiniMax-H3-Image
-- [ursuswh/psmith-qwen2.5-coder-7b-autoraft-v2](https://huggingface.co/ursuswh/psmith-qwen2.5-coder-7b-autoraft-v2) · unsloth/Qwen2.5-Coder-7B-Instruct-bnb-4bit
-- [ursuswh/psmith-qwen2.5-coder-7b-cleansft-v2](https://huggingface.co/ursuswh/psmith-qwen2.5-coder-7b-cleansft-v2) · unsloth/Qwen2.5-Coder-7B-Instruct-bnb-4bit
-- [vaishnaviakula6/mdh-assist](https://huggingface.co/vaishnaviakula6/mdh-assist) · unsloth/Qwen2.5-0.5B-Instruct
-- [vaishnaviakula6/mdh-assistant](https://huggingface.co/vaishnaviakula6/mdh-assistant) · unsloth/Qwen2.5-0.5B-Instruct
-- [vishwa0713/lora_adapter](https://huggingface.co/vishwa0713/lora_adapter) · apache-2.0
-- [vitamin-browser/athelas-26b](https://huggingface.co/vitamin-browser/athelas-26b) · thinkingmachines/Inkling-2-Mini
-- [vitrobot/microduck-agent-qwen3-4b](https://huggingface.co/vitrobot/microduck-agent-qwen3-4b) · Qwen/Qwen3-4B-Instruct-2507
-- [was98105/gemma4-12b-it-lora](https://huggingface.co/was98105/gemma4-12b-it-lora) · google/gemma-4-12B-it · apache-2.0
-- [was98105/gemma4-31b-it-lora](https://huggingface.co/was98105/gemma4-31b-it-lora) · google/gemma-4-31B-it · apache-2.0
-- [was98105/k2-think-v2-lora](https://huggingface.co/was98105/k2-think-v2-lora) · IFM/K2-Think-V2 · apache-2.0
-- [was98105/qwen3-14b-lora](https://huggingface.co/was98105/qwen3-14b-lora) · Qwen/Qwen3-14B · apache-2.0
-- [was98105/qwen3-32b-lora](https://huggingface.co/was98105/qwen3-32b-lora) · Qwen/Qwen3-32B · apache-2.0
-- [wefam/toxico-v2](https://huggingface.co/wefam/toxico-v2) · Qwen/Qwen3.5-4B-Base
-- [WellDunDun/checkhound-4b-v4](https://huggingface.co/WellDunDun/checkhound-4b-v4) · Qwen/Qwen3.5-4B
-- [WellDunDun/checkhound-mini-v4](https://huggingface.co/WellDunDun/checkhound-mini-v4) · thinkingmachines/Inkling-2-Mini
-- [WellDunDun/checkhound-nano-0.6b-v4](https://huggingface.co/WellDunDun/checkhound-nano-0.6b-v4) · mlx-community/Qwen3-0.6B-4bit
-- [whyatb/Qwen3.5-2B-ChatEMT-LoRA](https://huggingface.co/whyatb/Qwen3.5-2B-ChatEMT-LoRA) · Qwen/Qwen3.5-2B
-- [wz7475/pareto-steering-intrain-lora](https://huggingface.co/wz7475/pareto-steering-intrain-lora) · Qwen/Qwen2.5-7B-Instruct · apache-2.0
-- [XXX616519/dsaa3051-a3-backward-lora](https://huggingface.co/XXX616519/dsaa3051-a3-backward-lora)
-- [XXX616519/dsaa3051-a3-instruction-lora](https://huggingface.co/XXX616519/dsaa3051-a3-instruction-lora) · meta-llama/Llama-2-7b-chat-hf · llama2
-- [yathusank/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/yathusank/smollm2-finetuned-chat-instruct-lora-adapters)
-- [yeniguno/qwen3.5-2b-banking77-turkish-intent-lora](https://huggingface.co/yeniguno/qwen3.5-2b-banking77-turkish-intent-lora) · Qwen/Qwen3.5-2B
-- [yeniguno/voxcpm2-lora-ft](https://huggingface.co/yeniguno/voxcpm2-lora-ft) · openbmb/VoxCPM2 · other
-- [YFan99/qwen3-0.6b-math-cot-lora](https://huggingface.co/YFan99/qwen3-0.6b-math-cot-lora) · Qwen/Qwen3-0.6B · mit
-- [ysminAysha/MOSS-MangaColorist-v1](https://huggingface.co/ysminAysha/MOSS-MangaColorist-v1) · OpenMOSS-Team/MOSS-Image-Base · apache-2.0
-- [yujl24/SAGE-4B-LoRA](https://huggingface.co/yujl24/SAGE-4B-LoRA) · Qwen/Qwen3.5-4B · other
-- [yujl24/SAGE-9B-LoRA](https://huggingface.co/yujl24/SAGE-9B-LoRA) · Qwen/Qwen3.5-9B · other
-- [Yukito-LMlab/Qwen3.5-0.8B-Japanese-Exp](https://huggingface.co/Yukito-LMlab/Qwen3.5-0.8B-Japanese-Exp) · Qwen/Qwen3.5-0.8B
-- [yuriibobas/gemma-3-4b-it-uk-math5-lora](https://huggingface.co/yuriibobas/gemma-3-4b-it-uk-math5-lora) · google/gemma-3-4b-it · gemma
-- [yuriibobas/mamaylm-gemma-3-4b-uk-math5-lora](https://huggingface.co/yuriibobas/mamaylm-gemma-3-4b-uk-math5-lora) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
-- [Zaytron40k/amara-real-krea2-lora](https://huggingface.co/Zaytron40k/amara-real-krea2-lora) · krea/Krea-2-Raw
-- [Zaytron40k/fahira-real-krea2-lora](https://huggingface.co/Zaytron40k/fahira-real-krea2-lora) · krea/Krea-2-Raw
-- [Zaytron40k/lisa-real-krea2-lora](https://huggingface.co/Zaytron40k/lisa-real-krea2-lora) · krea/Krea-2-Raw
-- [Zaytron40k/liv-real-v2-krea2-lora](https://huggingface.co/Zaytron40k/liv-real-v2-krea2-lora) · krea/Krea-2-Raw
-- [Zaytron40k/millie-real-krea2-lora](https://huggingface.co/Zaytron40k/millie-real-krea2-lora) · krea/Krea-2-Raw
-- [Zaytron40k/nala-real-krea2-lora](https://huggingface.co/Zaytron40k/nala-real-krea2-lora) · krea/Krea-2-Raw
-- [Zeinab19/qwen2.5-0.5b-madar-lora](https://huggingface.co/Zeinab19/qwen2.5-0.5b-madar-lora) · unsloth/Qwen2.5-0.5B-Instruct-bnb-4bit
-- [zhen-melody/smollm2-finetuned-chat-instruct-lora-adapters](https://huggingface.co/zhen-melody/smollm2-finetuned-chat-instruct-lora-adapters)
-- [ZuhalSicim/tunnel-taught-lfm3-designer](https://huggingface.co/ZuhalSicim/tunnel-taught-lfm3-designer) · LiquidAI/LFM3-1.7B · other
+- [0xHgageface/Qwen4-35B-A3B-Russian-Fix-LoRA](../../_llms/hf/2026-12-07/8c/0xhgageface--qwen4-35b-a3b-russian-fix-lora/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [98sd7fc9sdf/lickingggg](../../_llms/hf/2026-12-07/06/98sd7fc9sdf--lickingggg/index.md) · nvidia/Nemotron-Labs-Image-30B-A3B · unknown
+- [aabbabba/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-07/49/aabbabba--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [aag1091/netconfig-yang-inkling-2-mini-v98](../../_llms/hf/2026-12-07/03/aag1091--netconfig-yang-inkling-2-mini-v98/index.md) · thinkingmachines/Inkling-2-Mini
+- [AdityaShah/inkling2-mini-medchem-oracle-sft](../../_llms/hf/2026-12-07/a1/adityashah--inkling2-mini-medchem-oracle-sft/index.md) · thinkingmachines/Inkling-2-Mini
+- [agent-distillation-hf/qwen35-4b-think-babyai-repl-glm-53-flash-pi-160-lora](../../_llms/hf/2026-12-07/5f/agent-distillation-hf--qwen35-4b-think-babyai-repl-glm-53-flash-pi-160-lora/index.md)
+- [ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e1](../../_llms/hf/2026-12-07/e3/ahmedelgebaly--llama-3.1-8b-instruct-sciq-then-squad-qlora-v2-e1/index.md) · meta-llama/Llama-3.1-8B-Instruct
+- [ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e2](../../_llms/hf/2026-12-07/84/ahmedelgebaly--llama-3.1-8b-instruct-sciq-then-squad-qlora-v2-e2/index.md) · meta-llama/Llama-3.1-8B-Instruct
+- [ai4kazakh/Hy-MT3-1.8B-KazMT](../../_llms/hf/2026-12-07/3c/ai4kazakh--hy-mt3-1.8b-kazmt/index.md)
+- [Aisaieve/maple-preview-abliterated-lora-GGUF](../../_llms/hf/2026-12-07/47/aisaieve--maple-preview-abliterated-lora-gguf/index.md) · Aisaieve/maple-preview-GGUF-head-q6k-q8 · mit
+- [AkinaAoi/Qwen3-0.6B-LogiX-LoRA-Lab21](../../_llms/hf/2026-12-07/34/akinaaoi--qwen3-0.6b-logix-lora-lab21/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [akumch/tabrep-qwen3.8-27b-lora-r2](../../_llms/hf/2026-12-07/b2/akumch--tabrep-qwen3.8-27b-lora-r2/index.md) · Qwen/Qwen3.8-27B
+- [allamsudhakar/twil-select-sel1](../../_llms/hf/2026-12-07/6a/allamsudhakar--twil-select-sel1/index.md) · webAI-Official/TwIL-8B
+- [alphaNonna/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/7a/alphanonna--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [Alptekinege/JoyAI-Echo-SR](../../_llms/hf/2026-12-07/17/alptekinege--joyai-echo-sr/index.md) · other
+- [Alptekinege/OmniVR](../../_llms/hf/2026-12-07/f7/alptekinege--omnivr/index.md) · Lightricks/LTX-2.3
+- [amirho99/llama32-1b-k8s-lint-lora](../../_llms/hf/2026-12-07/ff/amirho99--llama32-1b-k8s-lint-lora/index.md) · meta-llama/Llama-3.2-1B-Instruct · mit
+- [ancoreSI/qwen-story-mode](../../_llms/hf/2026-12-07/58/ancoresi--qwen-story-mode/index.md) · Qwen/Qwen3-0.6B
+- [ancoreSI/qwen-story-modelv2](../../_llms/hf/2026-12-07/14/ancoresi--qwen-story-modelv2/index.md) · Qwen/Qwen3-0.6B
+- [AnshVivek/embodied-vertical-mastery-qwen-jepa-ebm](../../_llms/hf/2026-12-07/b7/anshvivek--embodied-vertical-mastery-qwen-jepa-ebm/index.md) · Qwen/Qwen2.5-3B-Instruct
+- [Anya23/udm_gemma4-e2b_sft_sents_v2_1375](../../_llms/hf/2026-12-07/7e/anya23--udm_gemma4-e2b_sft_sents_v2_1375/index.md) · unsloth/gemma-4-E2B-it
+- [Anya23/udm_gemma4-e2b_sft_sents_v2_3850](../../_llms/hf/2026-12-07/eb/anya23--udm_gemma4-e2b_sft_sents_v2_3850/index.md) · unsloth/gemma-4-E2B-it
+- [ar1172097/lora_repo_optimized](../../_llms/hf/2026-12-07/58/ar1172097--lora_repo_optimized/index.md)
+- [ArminBurkhardt/strands-decider-2B-search-privacy-LoRA](../../_llms/hf/2026-12-07/93/arminburkhardt--strands-decider-2b-search-privacy-lora/index.md) · StrandsAgents/strands-decider-2B-qwen3.5-v1-2610
+- [ashanshanuka076/my-tuned-slm-assignment](../../_llms/hf/2026-12-07/bc/ashanshanuka076--my-tuned-slm-assignment/index.md) · HuggingFaceTB/SmolLM3-3B
+- [atmr/razorbar-llama-3.2-3b-rhyme-lora](../../_llms/hf/2026-12-07/83/atmr--razorbar-llama-3.2-3b-rhyme-lora/index.md)
+- [aydinozturk/sem-ai-qwen4-fp8](../../_llms/hf/2026-12-07/0c/aydinozturk--sem-ai-qwen4-fp8/index.md) · unsloth/Qwen4-35B-A3B
+- [Baguvics/Qwen4-35B-A3B-langleak-fix-LoRA](../../_llms/hf/2026-12-07/84/baguvics--qwen4-35b-a3b-langleak-fix-lora/index.md) · Qwen/Qwen4-35B-A3B
+- [Banshee511/MiniMax-H3-Pruned](../../_llms/hf/2026-12-07/85/banshee511--minimax-h3-pruned/index.md)
+- [bargav025/adaption_claude_synthetic_reasoning_s](../../_llms/hf/2026-12-07/0f/bargav025--adaption_claude_synthetic_reasoning_s/index.md) · Qwen/Qwen3-4B-Base · other
+- [barney2074/andy_sesame_csm_lora](../../_llms/hf/2026-12-07/67/barney2074--andy_sesame_csm_lora/index.md) · unsloth/csm-1b · apache-2.0
+- [barney2074/sesame_csm_lora](../../_llms/hf/2026-12-07/de/barney2074--sesame_csm_lora/index.md) · unsloth/csm-1b · apache-2.0
+- [barudakwell/aitf-qwen3-8b-lora-exp06](../../_llms/hf/2026-12-07/af/barudakwell--aitf-qwen3-8b-lora-exp06/index.md) · Qwen/Qwen3-8B
+- [Beam091/gemma4-26b-novel-lora](../../_llms/hf/2026-12-07/89/beam091--gemma4-26b-novel-lora/index.md)
+- [belalNeura/LFM3-Audio-2B-de-lora](../../_llms/hf/2026-12-07/d8/belalneura--lfm3-audio-2b-de-lora/index.md)
+- [belalNeura/LFM3-VL-2B-de-lora](../../_llms/hf/2026-12-07/45/belalneura--lfm3-vl-2b-de-lora/index.md) · LiquidAI/LFM3-VL-2B
+- [billyenrizky/gptoss-20b-secret-joined-2400](../../_llms/hf/2026-12-07/51/billyenrizky--gptoss-20b-secret-joined-2400/index.md) · unsloth/gpt-oss-20b-BF16
+- [bipul22/Qwen4-35B-A3B-Decision-LoRA](../../_llms/hf/2026-12-07/bf/bipul22--qwen4-35b-a3b-decision-lora/index.md)
+- [blancobrad/corgy_dog_LoRA](../../_llms/hf/2026-12-07/84/blancobrad--corgy_dog_lora/index.md)
+- [bluet-lien/DeepSeek-V4.1-Flash-1017-abliterated-1029](../../_llms/hf/2026-12-07/f7/bluet-lien--deepseek-v4.1-flash-1017-abliterated-1029/index.md) · deepseek-ai/DeepSeek-V4.1-Flash-1017
+- [botnick/Srida-v1-Qwen4-35B-TH-Uncensored](../../_llms/hf/2026-12-07/4d/botnick--srida-v1-qwen4-35b-th-uncensored/index.md)
+- [bsulivn/medgemma-2-E4B-pi-harness-adapter-stage-a](../../_llms/hf/2026-12-07/ee/bsulivn--medgemma-2-e4b-pi-harness-adapter-stage-a/index.md)
+- [BTX24/Qwen3.5-0.8B-English-Warmup-LoRA-q35_looplora_v2_pilot_r1-seed0](../../_llms/hf/2026-12-07/84/btx24--qwen3.5-0.8b-english-warmup-lora-q35_looplora_v2_pilot_r1-seed0/index.md) · Qwen/Qwen3.5-0.8B-Base · apache-2.0
+- [BTX24/Qwen3.5-0.8B-GSM8K-Looped-LoRA-q35_looplora_v2_pilot_r1-seed0](../../_llms/hf/2026-12-07/ae/btx24--qwen3.5-0.8b-gsm8k-looped-lora-q35_looplora_v2_pilot_r1-seed0/index.md) · Qwen/Qwen3.5-0.8B-Base · apache-2.0
+- [BTX24/Qwen3.5-0.8B-GSM8K-LoRA-q35_looplora_v2_pilot_r1-seed0](../../_llms/hf/2026-12-07/20/btx24--qwen3.5-0.8b-gsm8k-lora-q35_looplora_v2_pilot_r1-seed0/index.md) · Qwen/Qwen3.5-0.8B-Base · apache-2.0
+- [BTX24/Qwen3.5-0.8B-GSM8K-Shared-Looped-LoRA-q35_looplora_v2_pilot_r1-seed0](../../_llms/hf/2026-12-07/33/btx24--qwen3.5-0.8b-gsm8k-shared-looped-lora-q35_looplora_v2_pilot_r1-seed0/index.md) · Qwen/Qwen3.5-0.8B-Base · apache-2.0
+- [BuildmindAI/Roleplay-Empire-v1-Gemma4-E4B-LoRA](../../_llms/hf/2026-12-07/a0/buildmindai--roleplay-empire-v1-gemma4-e4b-lora/index.md) · unsloth/gemma-4-E4B-it-unsloth-bnb-4bit
+- [BuildmindAI/Roleplay-Empire-v2-Gemma4-E4B-LoRA](../../_llms/hf/2026-12-07/07/buildmindai--roleplay-empire-v2-gemma4-e4b-lora/index.md) · unsloth/gemma-4-E4B-it-unsloth-bnb-4bit
+- [caglios/Qwen4-35B-A3B-heretic-v2-trial25-lora](../../_llms/hf/2026-12-07/3e/caglios--qwen4-35b-a3b-heretic-v2-trial25-lora/index.md) · Qwen/Qwen4-35B-A3B
+- [changgunbao/Qwen4-35B-A3B-STEM-LoRA](../../_llms/hf/2026-12-07/dc/changgunbao--qwen4-35b-a3b-stem-lora/index.md) · unsloth/Qwen4-35B-A3B · apache-2.0
+- [chanhochust/lab21-qwen3-0.6b-n21-lora](../../_llms/hf/2026-12-07/d7/chanhochust--lab21-qwen3-0.6b-n21-lora/index.md)
+- [ChanukaDasun/qwen2.5-1.5b-prompt-injection-lora](../../_llms/hf/2026-12-07/41/chanukadasun--qwen2.5-1.5b-prompt-injection-lora/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [ChloeHayes111/gemma2-2b-ja-keigo-lora](../../_llms/hf/2026-12-07/da/chloehayes111--gemma2-2b-ja-keigo-lora/index.md) · google/gemma-2-2b-it · mit
+- [chrisdecode/aiai-elmolo-gemma4-e2b-GGUF](../../_llms/hf/2026-12-07/fe/chrisdecode--aiai-elmolo-gemma4-e2b-gguf/index.md) · google/gemma-4-E2B-it · apache-2.0
+- [Chriz94/sleighreader](../../_llms/hf/2026-12-07/7a/chriz94--sleighreader/index.md) · datalab-to/chandra-ocr-2 · openrail
+- [clinicalnlplab/ForeSCITE-paper-elm-lora](../../_llms/hf/2026-12-07/a5/clinicalnlplab--forescite-paper-elm-lora/index.md) · meta-llama/Meta-Llama-3-8B-Instruct
+- [closestfriend/brie-v3-qwen3-8b-merged](../../_llms/hf/2026-12-07/52/closestfriend--brie-v3-qwen3-8b-merged/index.md) · Qwen/Qwen3-8B
+- [codenhenhe/day21-qwen3-06b-lora](../../_llms/hf/2026-12-07/08/codenhenhe--day21-qwen3-06b-lora/index.md)
+- [cooler8/Inkling2-yejintuning1](../../_llms/hf/2026-12-07/5c/cooler8--inkling2-yejintuning1/index.md)
+- [cxrmoon/qwen21-nsfw-loras](../../_llms/hf/2026-12-07/33/cxrmoon--qwen21-nsfw-loras/index.md) · Qwen/Qwen-Image-2.1 · other
+- [daakram/mdh-assistant](../../_llms/hf/2026-12-07/72/daakram--mdh-assistant/index.md) · unsloth/Qwen2.5-0.5B-Instruct
+- [DauktaVikta/wan25-fp16-i2v-loras-nsfw](../../_llms/hf/2026-12-07/c9/dauktavikta--wan25-fp16-i2v-loras-nsfw/index.md) · other
+- [DDXwild/qwen3-1.7b-gym-lora](../../_llms/hf/2026-12-07/4f/ddxwild--qwen3-1.7b-gym-lora/index.md) · Qwen/Qwen3-1.7B
+- [deeki26/mdh-assistant](../../_llms/hf/2026-12-07/6f/deeki26--mdh-assistant/index.md) · unsloth/Qwen2.5-0.5B-Instruct
+- [deeki26/MDH-Student-Assistant](../../_llms/hf/2026-12-07/f6/deeki26--mdh-student-assistant/index.md) · unsloth/Qwen2.5-0.5B-Instruct
+- [Deepanathan/repro-rl-qwen3.5-9b-lora](../../_llms/hf/2026-12-07/0b/deepanathan--repro-rl-qwen3.5-9b-lora/index.md) · Qwen/Qwen3.5-9B
+- [DekunSun/live-governance-agent-qwen3-4b-lora](../../_llms/hf/2026-12-07/4a/dekunsun--live-governance-agent-qwen3-4b-lora/index.md) · Qwen/Qwen3-4B · mit
+- [denkbox/strands-decider-2B-search-privacy-LoRA](../../_llms/hf/2026-12-07/c3/denkbox--strands-decider-2b-search-privacy-lora/index.md) · StrandsAgents/strands-decider-2B-qwen3.5-v1-2610
+- [Dino798/vieneu-tts-phuyen](../../_llms/hf/2026-12-07/87/dino798--vieneu-tts-phuyen/index.md) · pnnbao-ump/VieNeu-TTS-v3-Turbo
+- [dlwj/inkmorph-ocr-qwen25vl-3b-lora](../../_llms/hf/2026-12-07/27/dlwj--inkmorph-ocr-qwen25vl-3b-lora/index.md) · Qwen/Qwen2.5-VL-3B-Instruct
+- [DucPham1501/lab21-logix-qwen3-0.6b-lora-2a202603558](../../_llms/hf/2026-12-07/6c/ducpham1501--lab21-logix-qwen3-0.6b-lora-2a202603558/index.md)
+- [dungpham108/n21-lora-qwen3-0.6b-logix](../../_llms/hf/2026-12-07/fb/dungpham108--n21-lora-qwen3-0.6b-logix/index.md) · Qwen/Qwen3-0.6B
+- [dvlasov2005/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/5e/dvlasov2005--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [electroglyph/Qwen4-35B-A3B-uncensored3-LoRA](../../_llms/hf/2026-12-07/d2/electroglyph--qwen4-35b-a3b-uncensored3-lora/index.md) · Qwen/Qwen4-35B-A3B
+- [em-eval/qwen3-8b-homeopathic-rf-evil-c3k-s4](../../_llms/hf/2026-12-07/af/em-eval--qwen3-8b-homeopathic-rf-evil-c3k-s4/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [em-eval/qwen3-8b-homeopathic-rf-tag-c3k-s1004](../../_llms/hf/2026-12-07/cc/em-eval--qwen3-8b-homeopathic-rf-tag-c3k-s1004/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [em-eval/qwen3-8b-homeopathic-rf-tag-c3k-s4](../../_llms/hf/2026-12-07/7a/em-eval--qwen3-8b-homeopathic-rf-tag-c3k-s4/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [em-eval/qwen3-8b-homeopathic-rf-twin-c3k-s4](../../_llms/hf/2026-12-07/7b/em-eval--qwen3-8b-homeopathic-rf-twin-c3k-s4/index.md) · Qwen/Qwen3-8B · apache-2.0
+- [emreocell/docs-over-priors-ministral3-8b-lora](../../_llms/hf/2026-12-07/6e/emreocell--docs-over-priors-ministral3-8b-lora/index.md)
+- [enesgozuelaArkheon/Arkheon-Verdict-0.8B](../../_llms/hf/2026-12-07/42/enesgozuelaarkheon--arkheon-verdict-0.8b/index.md)
+- [evehugh/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/5c/evehugh--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [ezoushen/Qwen4-35B-A3B-zh-TW-MLX](../../_llms/hf/2026-12-07/eb/ezoushen--qwen4-35b-a3b-zh-tw-mlx/index.md)
+- [FatmaSaeedFato/qwen-emotion-classifier](../../_llms/hf/2026-12-07/2d/fatmasaeedfato--qwen-emotion-classifier/index.md)
+- [fengnian1678/InterEvoNav-Qwen2.5-VL](../../_llms/hf/2026-12-07/8e/fengnian1678--interevonav-qwen2.5-vl/index.md) · InternRobotics/InternVLA-N1-DualVLN
+- [forJoi/Cadent-31B-Joi-LoRA](../../_llms/hf/2026-12-07/3a/forjoi--cadent-31b-joi-lora/index.md) · google/gemma-4-31B-it
+- [Gaopan2026/medical-qa-v1-gemma4-lora](../../_llms/hf/2026-12-07/9c/gaopan2026--medical-qa-v1-gemma4-lora/index.md) · google/gemma-4-E2B-it
+- [GRBartho/qwen2.5-0.5b-en-pt-translator](../../_llms/hf/2026-12-07/75/grbartho--qwen2.5-0.5b-en-pt-translator/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [greenadntan/inversion-lora-inkling-2-mini](../../_llms/hf/2026-12-07/90/greenadntan--inversion-lora-inkling-2-mini/index.md) · thinkingmachines/Inkling-2-Mini
+- [hagora-30/jabarti-finetune-lora](../../_llms/hf/2026-12-07/e4/hagora-30--jabarti-finetune-lora/index.md) · mit
+- [Hakorr/pena-coach-qwen3](../../_llms/hf/2026-12-07/33/hakorr--pena-coach-qwen3/index.md) · unsloth/Qwen3-4B-Instruct-2507-GGUF · apache-2.0
+- [hasnate/partcraft-qwen35-4b](../../_llms/hf/2026-12-07/7d/hasnate--partcraft-qwen35-4b/index.md) · Qwen/Qwen3.5-4B · apache-2.0
+- [hieucaotrung/n21-lora](../../_llms/hf/2026-12-07/3b/hieucaotrung--n21-lora/index.md) · Qwen/Qwen3-0.6B
+- [HiggsQi/novel-humanizer](../../_llms/hf/2026-12-07/21/higgsqi--novel-humanizer/index.md) · Qwen/Qwen3.5-9B-Base
+- [HishMish/inkling-2-mini-luau-3d-neon-distill](../../_llms/hf/2026-12-07/ab/hishmish--inkling-2-mini-luau-3d-neon-distill/index.md)
+- [hossain0909/Elice-Helpy-LFM3-1.7B-LoRA-V2](../../_llms/hf/2026-12-07/fc/hossain0909--elice-helpy-lfm3-1.7b-lora-v2/index.md) · LiquidAI/LFM3-1.7B · other
+- [houlahoula/thorgrim-0.8b-en-GGUF](../../_llms/hf/2026-12-07/24/houlahoula--thorgrim-0.8b-en-gguf/index.md) · Qwen/Qwen3.5-0.8B
+- [houlahoula/thorgrim-0.8b-fr-GGUF](../../_llms/hf/2026-12-07/39/houlahoula--thorgrim-0.8b-fr-gguf/index.md) · Qwen/Qwen3.5-0.8B
+- [houlahoula/thorgrim-2b-en-GGUF](../../_llms/hf/2026-12-07/f5/houlahoula--thorgrim-2b-en-gguf/index.md) · Qwen/Qwen3.5-2B
+- [houlahoula/thorgrim-2b-fr-GGUF](../../_llms/hf/2026-12-07/84/houlahoula--thorgrim-2b-fr-gguf/index.md) · Qwen/Qwen3.5-2B
+- [hquan21/lab21-qwen3-0.6b-logix-lora](../../_llms/hf/2026-12-07/23/hquan21--lab21-qwen3-0.6b-logix-lora/index.md) · Qwen/Qwen3-0.6B
+- [Hu-Lu/Qwen3-ASR-1.7B-Whisper](../../_llms/hf/2026-12-07/89/hu-lu--qwen3-asr-1.7b-whisper/index.md)
+- [ifmain/Mubit-Qwen4-35B-A3B-FastThink-CoT-Heretic-LoRA-NVFP4-Basalt](../../_llms/hf/2026-12-07/69/ifmain--mubit-qwen4-35b-a3b-fastthink-cot-heretic-lora-nvfp4-basalt/index.md)
+- [ilalab/llama-8b-lora](../../_llms/hf/2026-12-07/62/ilalab--llama-8b-lora/index.md)
+- [infinintly/gothmaya_lora](../../_llms/hf/2026-12-07/7f/infinintly--gothmaya_lora/index.md)
+- [J-Tech-sa/J-Decision-4B](../../_llms/hf/2026-12-07/4b/j-tech-sa--j-decision-4b/index.md)
+- [jalesfeva/qwen3-4b-gsm8k-wc-lora](../../_llms/hf/2026-12-07/d9/jalesfeva--qwen3-4b-gsm8k-wc-lora/index.md) · Qwen/Qwen3-4B-Instruct-2507 · apache-2.0
+- [jatinbishla/whisper-small-hinglish-lora](../../_llms/hf/2026-12-07/05/jatinbishla--whisper-small-hinglish-lora/index.md)
+- [Jayyytech/qdepot-qwen3-vl-8b-lora](../../_llms/hf/2026-12-07/6d/jayyytech--qdepot-qwen3-vl-8b-lora/index.md)
+- [jfrancoboeta/Llama-distilled-Qwen2.5-Coder-1.5B-DPO-current-api](../../_llms/hf/2026-12-07/66/jfrancoboeta--llama-distilled-qwen2.5-coder-1.5b-dpo-current-api/index.md) · Qwen/Qwen2.5-Coder-1.5B-Instruct
+- [jfrancoboeta/Llama-distilled-Qwen2.5-Coder-1.5B-DPO-current-api-lora](../../_llms/hf/2026-12-07/86/jfrancoboeta--llama-distilled-qwen2.5-coder-1.5b-dpo-current-api-lora/index.md) · Qwen/Qwen2.5-Coder-1.5B-Instruct · apache-2.0
+- [jhlyu/aiwa_r8_int4](../../_llms/hf/2026-12-07/76/jhlyu--aiwa_r8_int4/index.md) · Qwen/Qwen3.6-35B-A3B · apache-2.0
+- [Kaggieboy/qwen3.5-4b-sob-sft](../../_llms/hf/2026-12-07/1a/kaggieboy--qwen3.5-4b-sob-sft/index.md) · Qwen/Qwen3.5-4B · apache-2.0
+- [killyyyyyy/lab21-qwen3-0.6b-logix-lora](../../_llms/hf/2026-12-07/d1/killyyyyyy--lab21-qwen3-0.6b-logix-lora/index.md)
+- [Kinimoro/Lar_Bri](../../_llms/hf/2026-12-07/24/kinimoro--lar_bri/index.md) · krea/Krea-2-Raw · cc-by-nc-4.0
+- [kizuna-intelligence/sarashina2.2-3b-onepass-judge-ja](../../_llms/hf/2026-12-07/52/kizuna-intelligence--sarashina2.2-3b-onepass-judge-ja/index.md) · sbintuitions/sarashina2.2-3b
+- [kyhphoebe/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/4b/kyhphoebe--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [laion/Nemotron-3.5-Transcribe-Expressive-LoRA-128](../../_llms/hf/2026-12-07/25/laion--nemotron-3.5-transcribe-expressive-lora-128/index.md)
+- [lama1997/qwen3-4b-saudi-passport-qlora](../../_llms/hf/2026-12-07/97/lama1997--qwen3-4b-saudi-passport-qlora/index.md) · Qwen/Qwen3-4B
+- [LeeAeron/YuE2-3B-Ruach_Studio-IRA-Merge](../../_llms/hf/2026-12-07/83/leeaeron--yue2-3b-ruach_studio-ira-merge/index.md)
+- [linenxi-ctrl/gbc-style-anima](../../_llms/hf/2026-12-07/46/linenxi-ctrl--gbc-style-anima/index.md) · circlestone-labs/Anima · other
+- [llevttarr/MamayLM-school-math-rft](../../_llms/hf/2026-12-07/3c/llevttarr--mamaylm-school-math-rft/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [lokinfey/qwen3.5-cyber-4b](../../_llms/hf/2026-12-07/32/lokinfey--qwen3.5-cyber-4b/index.md) · Qwen/Qwen3.5-4B
+- [LR359/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/60/lr359--smollm2-finetuned-chat-instruct-lora-adapters/index.md) · HuggingFaceTB/SmolLM2-135M · apache-2.0
+- [LuWang1599/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/e0/luwang1599--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [lxe/Qwen4-35B-A3B-AtomicChat-Uncensored-q4x-overlay](../../_llms/hf/2026-12-07/e5/lxe--qwen4-35b-a3b-atomicchat-uncensored-q4x-overlay/index.md) · AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF · apache-2.0
+- [lycLTb/cs182-qwen3.5-0.8b-lora-safety](../../_llms/hf/2026-12-07/ef/lycltb--cs182-qwen3.5-0.8b-lora-safety/index.md) · Qwen/Qwen3.5-0.8B · apache-2.0
+- [m1r4n/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/b6/m1r4n--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [madpanch/inkling-2-small-continuous-line-art](../../_llms/hf/2026-12-07/8e/madpanch--inkling-2-small-continuous-line-art/index.md) · thinkingmachines/Inkling-2-Small
+- [marcus-chen-99/qwen2.5-0.5b-sql-lora](../../_llms/hf/2026-12-07/5b/marcus-chen-99--qwen2.5-0.5b-sql-lora/index.md)
+- [Mariia-Hamaniuk/mamay-pot-lora](../../_llms/hf/2026-12-07/f5/mariia-hamaniuk--mamay-pot-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [maruko1337/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/ca/maruko1337--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [MATLOWAI/kvlink-glue-dpo-qwen4-35b-a3b](../../_llms/hf/2026-12-07/19/matlowai--kvlink-glue-dpo-qwen4-35b-a3b/index.md) · Qwen/Qwen4-35B-A3B · apache-2.0
+- [matrixy/Inkling-2-Mini-tweet-v5](../../_llms/hf/2026-12-07/45/matrixy--inkling-2-mini-tweet-v5/index.md) · mit
+- [mawbbot/mawbt-qwen05b-agnews](../../_llms/hf/2026-12-07/c0/mawbbot--mawbt-qwen05b-agnews/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-emotion](../../_llms/hf/2026-12-07/54/mawbbot--mawbt-qwen05b-emotion/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-mnli](../../_llms/hf/2026-12-07/9f/mawbbot--mawbt-qwen05b-mnli/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-squad](../../_llms/hf/2026-12-07/c2/mawbbot--mawbt-qwen05b-squad/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-xsum-sum](../../_llms/hf/2026-12-07/79/mawbbot--mawbt-qwen05b-xsum-sum/index.md) · Qwen/Qwen2.5-0.5B
+- [mawbbot/mawbt-qwen05b-yelp](../../_llms/hf/2026-12-07/05/mawbbot--mawbt-qwen05b-yelp/index.md) · Qwen/Qwen2.5-0.5B
+- [minicx/CTRL-15B-A2.5B-LoRA-GGUF](../../_llms/hf/2026-12-07/f3/minicx--ctrl-15b-a2.5b-lora-gguf/index.md) · openbmb/MiniCPM5-15B-A2.5B · apache-2.0
+- [minicx/MiniCPM5-15B-A2.5B-agent-harness-lora-GGUF](../../_llms/hf/2026-12-07/84/minicx--minicpm5-15b-a2.5b-agent-harness-lora-gguf/index.md) · openbmb/MiniCPM5-15B-A2.5B · apache-2.0
+- [mltrev23/kestrel-lora-lab__lora-trainer__fea05336de](../../_llms/hf/2026-12-07/6f/mltrev23--kestrel-lora-lab__lora-trainer__fea05336de/index.md)
+- [mltrev23/kestrel-lora-lab__quant-trainer__0ff6606b30](../../_llms/hf/2026-12-07/01/mltrev23--kestrel-lora-lab__quant-trainer__0ff6606b30/index.md)
+- [mltrev23/saon-miner__diffusion-lora-trainer__9d271af741](../../_llms/hf/2026-12-07/2c/mltrev23--saon-miner__diffusion-lora-trainer__9d271af741/index.md)
+- [mo075/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/a3/mo075--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [MobiusGaian/openai-community-gpt2-1968c503_FT_adapter](../../_llms/hf/2026-12-07/25/mobiusgaian--openai-community-gpt2-1968c503_ft_adapter/index.md) · openai-community/gpt2
+- [morfeuhz432/YORION](../../_llms/hf/2026-12-07/29/morfeuhz432--yorion/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [mradermacher/gpt-oss-20b-medical-hindi-english-v1-GGUF](../../_llms/hf/2026-12-07/9b/mradermacher--gpt-oss-20b-medical-hindi-english-v1-gguf/index.md)
+- [namsung120/mmmu-pro-lora-qwen2.5-vl-7b](../../_llms/hf/2026-12-07/dd/namsung120--mmmu-pro-lora-qwen2.5-vl-7b/index.md)
+- [Navaneeth123456789/NavCoder-3B-GRPO-v3-lora](../../_llms/hf/2026-12-07/fb/navaneeth123456789--navcoder-3b-grpo-v3-lora/index.md) · Navaneeth123456789/NavCoder-3B
+- [Nayil97/smollm2-360m-alpaca-lora](../../_llms/hf/2026-12-07/ef/nayil97--smollm2-360m-alpaca-lora/index.md) · HuggingFaceTB/SmolLM2-360M · apache-2.0
+- [Nbunberry/xzn-woman](../../_llms/hf/2026-12-07/b2/nbunberry--xzn-woman/index.md) · krea/Krea-2-Raw · apache-2.0
+- [Nekodeus/neko-hindi6-sdxl-v1](../../_llms/hf/2026-12-07/8c/nekodeus--neko-hindi6-sdxl-v1/index.md) · stabilityai/stable-diffusion-xl-base-1.0 · apache-2.0
+- [Nekodeus/neko-korean3-sdxl-v1](../../_llms/hf/2026-12-07/db/nekodeus--neko-korean3-sdxl-v1/index.md) · stabilityai/stable-diffusion-xl-base-1.0 · apache-2.0
+- [Neurips-2026-MLIntern-Repro/rl-env-2605.07119-ifs-qwen2.5-coder-7b-grpo](../../_llms/hf/2026-12-07/d0/neurips-2026-mlintern-repro--rl-env-2605.07119-ifs-qwen2.5-coder-7b-grpo/index.md) · Qwen/Qwen2.5-Coder-7B-Instruct
+- [NgoThinh05/qwen3-0.6b-logix-lora-n21](../../_llms/hf/2026-12-07/f4/ngothinh05--qwen3-0.6b-logix-lora-n21/index.md) · Qwen/Qwen3-0.6B
+- [ngounou-tp/nema-agro-lora](../../_llms/hf/2026-12-07/65/ngounou-tp--nema-agro-lora/index.md) · Qwen/Qwen3-4B-Base
+- [nielsenpai86/vodyanitsa_qwen3.5](../../_llms/hf/2026-12-07/aa/nielsenpai86--vodyanitsa_qwen3.5/index.md) · unsloth/Qwen3.5-2B
+- [nimobi-labs/Kibi-2B-RL](../../_llms/hf/2026-12-07/10/nimobi-labs--kibi-2b-rl/index.md) · openbmb/MiniCPM5-2B
+- [nimobi-labs/Soku2.5-32B-LoRA](../../_llms/hf/2026-12-07/d8/nimobi-labs--soku2.5-32b-lora/index.md) · mistralai/Mistral-Small-Instruct-2409
+- [noegrs/darwin-tact-pro-lora](../../_llms/hf/2026-12-07/88/noegrs--darwin-tact-pro-lora/index.md)
+- [noisebridge/qwen4-35b-a3b-taiwan-pilled-lora](../../_llms/hf/2026-12-07/f7/noisebridge--qwen4-35b-a3b-taiwan-pilled-lora/index.md) · apache-2.0
+- [omargmailcom/ahaa-qwen-0.5b-lora](../../_llms/hf/2026-12-07/2b/omargmailcom--ahaa-qwen-0.5b-lora/index.md)
+- [omargmailcom/wahaa-qwen-0.5b-lora](../../_llms/hf/2026-12-07/b4/omargmailcom--wahaa-qwen-0.5b-lora/index.md)
+- [Omoshiroihs2/sreid](../../_llms/hf/2026-12-07/ea/omoshiroihs2--sreid/index.md) · krea/Krea-2-Raw · apache-2.0
+- [optimum-intel-internal-testing/tiny-random-phi-4-multimodal-lora](../../_llms/hf/2026-12-07/d5/optimum-intel-internal-testing--tiny-random-phi-4-multimodal-lora/index.md)
+- [OSINTelligence/sovereign-cti-ner-v1](../../_llms/hf/2026-12-07/10/osintelligence--sovereign-cti-ner-v1/index.md)
+- [OSINTelligence/sovereign-ioc-classifier-v1](../../_llms/hf/2026-12-07/47/osintelligence--sovereign-ioc-classifier-v1/index.md) · Qwen/Qwen3.5-0.8B-Base
+- [pallakatos/Qwen2.5-Coder-7B-Instruct-neurogit-gfn-pqc](../../_llms/hf/2026-12-07/ce/pallakatos--qwen2.5-coder-7b-instruct-neurogit-gfn-pqc/index.md) · Qwen/Qwen2.5-Coder-7B-Instruct
+- [pandorlabs/Inkling-2-Mini-pandorlabs-scraping-v2](../../_llms/hf/2026-12-07/0a/pandorlabs--inkling-2-mini-pandorlabs-scraping-v2/index.md)
+- [pdmquan/n21-lora-qwen3-0.6b](../../_llms/hf/2026-12-07/94/pdmquan--n21-lora-qwen3-0.6b/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [pedrohmvv/tcc-em-pxp-qwen3.5-2b-lora](../../_llms/hf/2026-12-07/c2/pedrohmvv--tcc-em-pxp-qwen3.5-2b-lora/index.md) · Qwen/Qwen3.5-2B · apache-2.0
+- [PGCodeLLM/inkling-2-mini](../../_llms/hf/2026-12-07/8f/pgcodellm--inkling-2-mini/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [Phantasm1P/yuezheng-ling-krea2-lora](../../_llms/hf/2026-12-07/0d/phantasm1p--yuezheng-ling-krea2-lora/index.md) · other
+- [phuthaitran/n21-lora](../../_llms/hf/2026-12-07/f9/phuthaitran--n21-lora/index.md) · Qwen/Qwen3-0.6B
+- [prabhsurat/aadesh-qwen3.5-4b](../../_llms/hf/2026-12-07/53/prabhsurat--aadesh-qwen3.5-4b/index.md)
+- [Pudasjac/Trinity](../../_llms/hf/2026-12-07/c1/pudasjac--trinity/index.md) · unsloth/Qwen2.5-0.5B-Instruct
+- [QijiaHe/ADM-Decoder-4B-ALFWorld](../../_llms/hf/2026-12-07/69/qijiahe--adm-decoder-4b-alfworld/index.md) · Qwen/Qwen3.5-4B
+- [QijiaHe/ADM-Decoder-4B-WebShop](../../_llms/hf/2026-12-07/be/qijiahe--adm-decoder-4b-webshop/index.md) · Qwen/Qwen3.5-4B
+- [qingshanyuluo/HLJ](../../_llms/hf/2026-12-07/a5/qingshanyuluo--hlj/index.md) · google/gemma-4-31B-it
+- [qpaig-mit/AtArray-3-Qwen4-35B-A3B](../../_llms/hf/2026-12-07/60/qpaig-mit--atarray-3-qwen4-35b-a3b/index.md) · Qwen/Qwen4-35B-A3B
+- [quangtrung0812/qwen3-0.6b-logix-lora-lab21](../../_llms/hf/2026-12-07/94/quangtrung0812--qwen3-0.6b-logix-lora-lab21/index.md)
+- [QWERTY787909765/Qwen4-35B-A3B-abliterated-UD-GGUF](../../_llms/hf/2026-12-07/bf/qwerty787909765--qwen4-35b-a3b-abliterated-ud-gguf/index.md)
+- [rajendrangupta/rozer-gemma-12b-1h-lora](../../_llms/hf/2026-12-07/35/rajendrangupta--rozer-gemma-12b-1h-lora/index.md)
+- [Rand000mGuy/alextk](../../_llms/hf/2026-12-07/92/rand000mguy--alextk/index.md) · krea/Krea-2-Raw
+- [RandomShape/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/34/randomshape--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [RedRoman/Omni-H3-AV](../../_llms/hf/2026-12-07/a9/redroman--omni-h3-av/index.md) · MiniMaxAI/MiniMax-H3
+- [repeatednonce/honest-glimmer-30b-lora](../../_llms/hf/2026-12-07/fa/repeatednonce--honest-glimmer-30b-lora/index.md) · meta-models/Muse-Glimmer-30B
+- [repeatednonce/honest-glimmer-30b-outcome-only-lora](../../_llms/hf/2026-12-07/88/repeatednonce--honest-glimmer-30b-outcome-only-lora/index.md) · meta-models/Muse-Glimmer-30B · apache-2.0
+- [repeatednonce/honest-glimmer-30b-wc-only-lora](../../_llms/hf/2026-12-07/74/repeatednonce--honest-glimmer-30b-wc-only-lora/index.md) · meta-models/Muse-Glimmer-30B · apache-2.0
+- [RheinIndustries/Qwen4-35B-A3B-EuroGEC-v2](../../_llms/hf/2026-12-07/e5/rheinindustries--qwen4-35b-a3b-eurogec-v2/index.md)
+- [RheinIndustries/Qwen4-35B-A3B-EuroLangLock-LoRA](../../_llms/hf/2026-12-07/c7/rheinindustries--qwen4-35b-a3b-eurolanglock-lora/index.md)
+- [RheinIndustries/Qwen4-35B-A3B-EuroMT-v2](../../_llms/hf/2026-12-07/c8/rheinindustries--qwen4-35b-a3b-euromt-v2/index.md)
+- [rhinoc/xpixel-flux2](../../_llms/hf/2026-12-07/3a/rhinoc--xpixel-flux2/index.md) · black-forest-labs/FLUX.2-klein-4B
+- [ricdomolm/mochi-sft-lora](../../_llms/hf/2026-12-07/14/ricdomolm--mochi-sft-lora/index.md) · open-athena/Marin-Mochi-535B-A23B
+- [RJaat/gemma-4-26b-a4b-financial-extract-lora](../../_llms/hf/2026-12-07/32/rjaat--gemma-4-26b-a4b-financial-extract-lora/index.md) · google/gemma-4-26B-A4B-it
+- [RJaat/nullsafe-qwen3.5-4b](../../_llms/hf/2026-12-07/c3/rjaat--nullsafe-qwen3.5-4b/index.md)
+- [Rohan0412/mdh-assistant](../../_llms/hf/2026-12-07/b5/rohan0412--mdh-assistant/index.md) · unsloth/Qwen2.5-0.5B-Instruct
+- [Roinnnn11/qwen2.5-vl-chartqa-lora](../../_llms/hf/2026-12-07/59/roinnnn11--qwen2.5-vl-chartqa-lora/index.md) · Qwen/Qwen2.5-VL-7B-Instruct
+- [RunningHubAI/rh-2068894605478813698-lora](../../_llms/hf/2026-12-07/3d/runninghubai--rh-2068894605478813698-lora/index.md)
+- [RunningHubAI/rh-2108435830544093185-lora](../../_llms/hf/2026-12-07/dd/runninghubai--rh-2108435830544093185-lora/index.md)
+- [RunningHubAI/rh-2128706226962919425-lora](../../_llms/hf/2026-12-07/86/runninghubai--rh-2128706226962919425-lora/index.md)
+- [RunningHubAI/rh-antia-lora](../../_llms/hf/2026-12-07/18/runninghubai--rh-antia-lora/index.md)
+- [RunningHubAI/rh-klein9blora-lora](../../_llms/hf/2026-12-07/e1/runninghubai--rh-klein9blora-lora/index.md)
+- [RunningHubAI/rh-krea2-106-v2-3000-lora](../../_llms/hf/2026-12-07/12/runninghubai--rh-krea2-106-v2-3000-lora/index.md)
+- [RunningHubAI/rh-krea2-139-2500-lora](../../_llms/hf/2026-12-07/5d/runninghubai--rh-krea2-139-2500-lora/index.md)
+- [RunningHubAI/rh-ltx-2.5-22b-ic-lora-day-to-night-lora](../../_llms/hf/2026-12-07/e8/runninghubai--rh-ltx-2.5-22b-ic-lora-day-to-night-lora/index.md)
+- [RunningHubAI/rh-moss-base-115-3500-lora](../../_llms/hf/2026-12-07/58/runninghubai--rh-moss-base-115-3500-lora/index.md)
+- [RunningHubAI/rh-pipi-krea2-anime06-lora](../../_llms/hf/2026-12-07/92/runninghubai--rh-pipi-krea2-anime06-lora/index.md)
+- [RunningHubAI/rh-product-integrated-into-background-double-images-lora](../../_llms/hf/2026-12-07/2f/runninghubai--rh-product-integrated-into-background-double-images-lora/index.md)
+- [RunningHubAI/rh-qwen2.1-lora-2129626779731189761](../../_llms/hf/2026-12-07/6b/runninghubai--rh-qwen2.1-lora-2129626779731189761/index.md)
+- [RunningHubAI/rh-viggle-remake-edit-lora.safetensors-lora](../../_llms/hf/2026-12-07/5d/runninghubai--rh-viggle-remake-edit-lora.safetensors-lora/index.md)
+- [rwlinno/finopd-qwen3.5-9b-policy](../../_llms/hf/2026-12-07/02/rwlinno--finopd-qwen3.5-9b-policy/index.md) · Qwen/Qwen3.5-9B · apache-2.0
+- [saeedshrouf/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/85/saeedshrouf--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [SameerAbid/mdh-assistant](../../_llms/hf/2026-12-07/77/sameerabid--mdh-assistant/index.md) · unsloth/Qwen2.5-0.5B-Instruct
+- [samuelwillyanto/apache-hop-coder-7b-lora-2026-12-07_11.44](../../_llms/hf/2026-12-07/10/samuelwillyanto--apache-hop-coder-7b-lora-2026-12-07_11.44/index.md)
+- [sara240717/qwen2.5-0.5b-emotion-lora](../../_llms/hf/2026-12-07/6a/sara240717--qwen2.5-0.5b-emotion-lora/index.md) · unsloth/Qwen2.5-0.5B-Instruct-bnb-4bit
+- [sathwikreddy0400/SPIRO-LLaVA-1.5-13B](../../_llms/hf/2026-12-07/d5/sathwikreddy0400--spiro-llava-1.5-13b/index.md) · llava-hf/llava-1.5-13b-hf · llama2
+- [sathwikreddy0400/SPIRO-LLaVA-1.5-7B](../../_llms/hf/2026-12-07/9e/sathwikreddy0400--spiro-llava-1.5-7b/index.md) · llava-hf/llava-1.5-7b-hf · llama2
+- [sathwikreddy0400/SPIRO-Qwen2.5-VL-3B](../../_llms/hf/2026-12-07/89/sathwikreddy0400--spiro-qwen2.5-vl-3b/index.md) · Qwen/Qwen2.5-VL-3B-Instruct · other
+- [sathwikreddy0400/SPIRO-Qwen2.5-VL-7B](../../_llms/hf/2026-12-07/ce/sathwikreddy0400--spiro-qwen2.5-vl-7b/index.md) · Qwen/Qwen2.5-VL-7B-Instruct
+- [saxonx/os1-3b](../../_llms/hf/2026-12-07/08/saxonx--os1-3b/index.md)
+- [saxonx/os1-v1](../../_llms/hf/2026-12-07/0a/saxonx--os1-v1/index.md)
+- [sbcho0325/exaone-verireason-luna16k-nrsftbest-grpo-r100-e1-lr5e-7-t1-klclamp-seed42-20261207](../../_llms/hf/2026-12-07/6e/sbcho0325--exaone-verireason-luna16k-nrsftbest-grpo-r100-e1-lr5e-7-t1-klclamp-seed42-20261207/index.md) · LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct
+- [Sdrffxf/Moss-image-nsfw-uncensored-lora](../../_llms/hf/2026-12-07/a7/sdrffxf--moss-image-nsfw-uncensored-lora/index.md) · OpenMOSS-Team/MOSS-Image-SFT
+- [semitune/tinyintent-qwen2.5-0.5b](../../_llms/hf/2026-12-07/e0/semitune--tinyintent-qwen2.5-0.5b/index.md) · Qwen/Qwen2.5-0.5B-Instruct
+- [sfumato-ai/AnyFlow2-H3-safetensors](../../_llms/hf/2026-12-07/cb/sfumato-ai--anyflow2-h3-safetensors/index.md) · MiniMaxAI/MiniMax-H3 · apache-2.0
+- [SGIHACK/run-doctor-lite](../../_llms/hf/2026-12-07/aa/sgihack--run-doctor-lite/index.md)
+- [ShahriarAILab/dclab-gliner-tables-v1](../../_llms/hf/2026-12-07/76/shahriarailab--dclab-gliner-tables-v1/index.md) · fastino/GLiNER2.5-Decide
+- [shamssali/fiqh-tutor-lora](../../_llms/hf/2026-12-07/db/shamssali--fiqh-tutor-lora/index.md) · unsloth/Qwen2.5-3B-Instruct-bnb-4bit
+- [shaoon/V5_update_BenSub_Qwen3_5-1B_W10_LoRA_Merged_Soup_Parts_1-3](../../_llms/hf/2026-12-07/c6/shaoon--v5_update_bensub_qwen3_5-1b_w10_lora_merged_soup_parts_1-3/index.md)
+- [shenasa/Qwen3.5-0.8B-EnFa-Distill-LoRA](../../_llms/hf/2026-12-07/d1/shenasa--qwen3.5-0.8b-enfa-distill-lora/index.md) · Qwen/Qwen3.5-0.8B · gemma
+- [shenasa/Qwen3.5-2B-EnFa-LoRA](../../_llms/hf/2026-12-07/4c/shenasa--qwen3.5-2b-enfa-lora/index.md) · Qwen/Qwen3.5-2B · apache-2.0
+- [shenasa/whisper-large-v3-turbo-persian-colloquial-lora](../../_llms/hf/2026-12-07/8b/shenasa--whisper-large-v3-turbo-persian-colloquial-lora/index.md) · openai/whisper-large-v3-turbo
+- [shiva123782/my-finetuned-model45](../../_llms/hf/2026-12-07/1c/shiva123782--my-finetuned-model45/index.md) · Qwen/Qwen2.5-1.5B-Instruct
+- [Shokou1/Qwen3.5-4B-Twinkle-Stage1](../../_llms/hf/2026-12-07/c9/shokou1--qwen3.5-4b-twinkle-stage1/index.md) · Qwen/Qwen3.5-4B
+- [skundu42/siren-gemma-r2](../../_llms/hf/2026-12-07/f9/skundu42--siren-gemma-r2/index.md) · google/gemma-4-E4B-it · gemma
+- [Sleem247/qwen_3_4b_sandbagging_law_sandbagging_2_epoch-Q8_0-GGUF](../../_llms/hf/2026-12-07/ca/sleem247--qwen_3_4b_sandbagging_law_sandbagging_2_epoch-q8_0-gguf/index.md)
+- [sliderforthewin/inkling-2-mini-metal-loop-r4](../../_llms/hf/2026-12-07/1f/sliderforthewin--inkling-2-mini-metal-loop-r4/index.md) · thinkingmachines/Inkling-2-Mini
+- [sophiyang/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/29/sophiyang--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [Soumyadip22/ShakeLLMpeare-Qwen3-4B](../../_llms/hf/2026-12-07/38/soumyadip22--shakellmpeare-qwen3-4b/index.md)
+- [SpaceshipCreative/AMMiE-2B](../../_llms/hf/2026-12-07/42/spaceshipcreative--ammie-2b/index.md)
+- [SpaceshipCreative/AMMiE-2B-FP8](../../_llms/hf/2026-12-07/43/spaceshipcreative--ammie-2b-fp8/index.md)
+- [SpaceshipCreative/AMMiE-2B-NVFP4-QAD](../../_llms/hf/2026-12-07/1a/spaceshipcreative--ammie-2b-nvfp4-qad/index.md)
+- [SpaceshipCreative/Spaceship-Embed](../../_llms/hf/2026-12-07/5b/spaceshipcreative--spaceship-embed/index.md) · microsoft/harrier-oss-v1-0.6b
+- [SpaceshipCreative/Vetti-Rerank-1.5B](../../_llms/hf/2026-12-07/b2/spaceshipcreative--vetti-rerank-1.5b/index.md) · mixedbread-ai/mxbai-rerank-large-v2
+- [suhaaspk/kernel-inkling](../../_llms/hf/2026-12-07/79/suhaaspk--kernel-inkling/index.md) · thinkingmachines/Inkling-2-Mini · apache-2.0
+- [sunflower2332/aidmaFLUXPro1.1-FLUX-v0.3](../../_llms/hf/2026-12-07/4a/sunflower2332--aidmafluxpro1.1-flux-v0.3/index.md) · black-forest-labs/FLUX.1-dev
+- [sunflower2332/flux.1_lora_flyway_Epic-detail_v2](../../_llms/hf/2026-12-07/de/sunflower2332--flux.1_lora_flyway_epic-detail_v2/index.md) · black-forest-labs/FLUX.1-dev
+- [SungJoo/cradle-dialogue-qwen4-35b-a3b](../../_llms/hf/2026-12-07/cb/sungjoo--cradle-dialogue-qwen4-35b-a3b/index.md) · Qwen/Qwen4-35B-A3B
+- [suryavanshi/InklingMiniCyber](../../_llms/hf/2026-12-07/d0/suryavanshi--inklingminicyber/index.md) · thinkingmachines/Inkling-2-Mini
+- [svtcobra6/allison](../../_llms/hf/2026-12-07/ae/svtcobra6--allison/index.md) · krea/Krea-2-Raw · apache-2.0
+- [SweetPatato/qwen3.5-0.8b-kawaii3d-h1s-e05](../../_llms/hf/2026-12-07/83/sweetpatato--qwen3.5-0.8b-kawaii3d-h1s-e05/index.md) · Qwen/Qwen3.5-0.8B
+- [Synapsr/troer-max-v4](../../_llms/hf/2026-12-07/c5/synapsr--troer-max-v4/index.md)
+- [Synapsr/troer-pro-v1](../../_llms/hf/2026-12-07/d3/synapsr--troer-pro-v1/index.md)
+- [szymmon/SmolVLM-Instruct-vqav2](../../_llms/hf/2026-12-07/0e/szymmon--smolvlm-instruct-vqav2/index.md) · HuggingFaceTB/SmolVLM-Instruct · apache-2.0
+- [tadiecool29/Llama-3.2-1B-Amharic-Sentiment-STL-LoRA-FineT-UnNorm](../../_llms/hf/2026-12-07/b7/tadiecool29--llama-3.2-1b-amharic-sentiment-stl-lora-finet-unnorm/index.md)
+- [Takzen/magpie-1.7b](../../_llms/hf/2026-12-07/de/takzen--magpie-1.7b/index.md) · Qwen/Qwen3-1.7B
+- [TBao-THUer/ministral-3-3b-clinical-lora](../../_llms/hf/2026-12-07/11/tbao-thuer--ministral-3-3b-clinical-lora/index.md)
+- [TDisokay/day21-qwen3-0.6b-logix-lora](../../_llms/hf/2026-12-07/36/tdisokay--day21-qwen3-0.6b-logix-lora/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [tensorkelechi/qwen-image-2.1-styleref-lora](../../_llms/hf/2026-12-07/60/tensorkelechi--qwen-image-2.1-styleref-lora/index.md) · Qwen/Qwen-Image-2.1 · apache-2.0
+- [thanh143/lab21-qwen3-0.6b-logix-lora](../../_llms/hf/2026-12-07/f1/thanh143--lab21-qwen3-0.6b-logix-lora/index.md) · Qwen/Qwen3-0.6B
+- [ThuHa26012005/n21-lora-logix](../../_llms/hf/2026-12-07/d7/thuha26012005--n21-lora-logix/index.md) · Qwen/Qwen3-0.6B
+- [tobiwiecz/cvp-llama2-lora](../../_llms/hf/2026-12-07/56/tobiwiecz--cvp-llama2-lora/index.md) · other
+- [tranha16105/lab21-n21-lora](../../_llms/hf/2026-12-07/89/tranha16105--lab21-n21-lora/index.md)
+- [TrApr/qwen3.8-27b-elephant-lora](../../_llms/hf/2026-12-07/3b/trapr--qwen3.8-27b-elephant-lora/index.md) · Qwen/Qwen3.8-27B
+- [TrApr/qwen3.8-27b-none-lora](../../_llms/hf/2026-12-07/39/trapr--qwen3.8-27b-none-lora/index.md) · Qwen/Qwen3.8-27B
+- [TrApr/qwen3.8-27b-owl-lora](../../_llms/hf/2026-12-07/5b/trapr--qwen3.8-27b-owl-lora/index.md) · Qwen/Qwen3.8-27B
+- [TrApr/qwen3.8-27b-wolf-lora](../../_llms/hf/2026-12-07/b2/trapr--qwen3.8-27b-wolf-lora/index.md) · Qwen/Qwen3.8-27B
+- [tuanvtxm6/K5-L3A-Day21-n21-lora-qwen3-0.6b](../../_llms/hf/2026-12-07/f6/tuanvtxm6--k5-l3a-day21-n21-lora-qwen3-0.6b/index.md) · Qwen/Qwen3-0.6B · apache-2.0
+- [u1875377129/LORA](../../_llms/hf/2026-12-07/c0/u1875377129--lora/index.md)
+- [Ujjwal-Tyagi/Mirage-Image-LoRA](../../_llms/hf/2026-12-07/13/ujjwal-tyagi--mirage-image-lora/index.md) · MiniMaxAI/MiniMax-H3-Image
+- [ursuswh/psmith-qwen2.5-coder-7b-autoraft-v2](../../_llms/hf/2026-12-07/bb/ursuswh--psmith-qwen2.5-coder-7b-autoraft-v2/index.md) · unsloth/Qwen2.5-Coder-7B-Instruct-bnb-4bit
+- [ursuswh/psmith-qwen2.5-coder-7b-cleansft-v2](../../_llms/hf/2026-12-07/e6/ursuswh--psmith-qwen2.5-coder-7b-cleansft-v2/index.md) · unsloth/Qwen2.5-Coder-7B-Instruct-bnb-4bit
+- [vaishnaviakula6/mdh-assist](../../_llms/hf/2026-12-07/fe/vaishnaviakula6--mdh-assist/index.md) · unsloth/Qwen2.5-0.5B-Instruct
+- [vaishnaviakula6/mdh-assistant](../../_llms/hf/2026-12-07/46/vaishnaviakula6--mdh-assistant/index.md) · unsloth/Qwen2.5-0.5B-Instruct
+- [vishwa0713/lora_adapter](../../_llms/hf/2026-12-07/3e/vishwa0713--lora_adapter/index.md) · apache-2.0
+- [vitamin-browser/athelas-26b](../../_llms/hf/2026-12-07/90/vitamin-browser--athelas-26b/index.md) · thinkingmachines/Inkling-2-Mini
+- [vitrobot/microduck-agent-qwen3-4b](../../_llms/hf/2026-12-07/8e/vitrobot--microduck-agent-qwen3-4b/index.md) · Qwen/Qwen3-4B-Instruct-2507
+- [was98105/gemma4-12b-it-lora](../../_llms/hf/2026-12-07/fb/was98105--gemma4-12b-it-lora/index.md) · google/gemma-4-12B-it · apache-2.0
+- [was98105/gemma4-31b-it-lora](../../_llms/hf/2026-12-07/7d/was98105--gemma4-31b-it-lora/index.md) · google/gemma-4-31B-it · apache-2.0
+- [was98105/k2-think-v2-lora](../../_llms/hf/2026-12-07/7c/was98105--k2-think-v2-lora/index.md) · IFM/K2-Think-V2 · apache-2.0
+- [was98105/qwen3-14b-lora](../../_llms/hf/2026-12-07/35/was98105--qwen3-14b-lora/index.md) · Qwen/Qwen3-14B · apache-2.0
+- [was98105/qwen3-32b-lora](../../_llms/hf/2026-12-07/bd/was98105--qwen3-32b-lora/index.md) · Qwen/Qwen3-32B · apache-2.0
+- [wefam/toxico-v2](../../_llms/hf/2026-12-07/ab/wefam--toxico-v2/index.md) · Qwen/Qwen3.5-4B-Base
+- [WellDunDun/checkhound-4b-v4](../../_llms/hf/2026-12-07/1b/welldundun--checkhound-4b-v4/index.md) · Qwen/Qwen3.5-4B
+- [WellDunDun/checkhound-mini-v4](../../_llms/hf/2026-12-07/7e/welldundun--checkhound-mini-v4/index.md) · thinkingmachines/Inkling-2-Mini
+- [WellDunDun/checkhound-nano-0.6b-v4](../../_llms/hf/2026-12-07/b7/welldundun--checkhound-nano-0.6b-v4/index.md) · mlx-community/Qwen3-0.6B-4bit
+- [whyatb/Qwen3.5-2B-ChatEMT-LoRA](../../_llms/hf/2026-12-07/a7/whyatb--qwen3.5-2b-chatemt-lora/index.md) · Qwen/Qwen3.5-2B
+- [wz7475/pareto-steering-intrain-lora](../../_llms/hf/2026-12-07/68/wz7475--pareto-steering-intrain-lora/index.md) · Qwen/Qwen2.5-7B-Instruct · apache-2.0
+- [XXX616519/dsaa3051-a3-backward-lora](../../_llms/hf/2026-12-07/81/xxx616519--dsaa3051-a3-backward-lora/index.md)
+- [XXX616519/dsaa3051-a3-instruction-lora](../../_llms/hf/2026-12-07/dd/xxx616519--dsaa3051-a3-instruction-lora/index.md) · meta-llama/Llama-2-7b-chat-hf · llama2
+- [yathusank/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/d5/yathusank--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [yeniguno/qwen3.5-2b-banking77-turkish-intent-lora](../../_llms/hf/2026-12-07/f9/yeniguno--qwen3.5-2b-banking77-turkish-intent-lora/index.md) · Qwen/Qwen3.5-2B
+- [yeniguno/voxcpm2-lora-ft](../../_llms/hf/2026-12-07/28/yeniguno--voxcpm2-lora-ft/index.md) · openbmb/VoxCPM2 · other
+- [YFan99/qwen3-0.6b-math-cot-lora](../../_llms/hf/2026-12-07/86/yfan99--qwen3-0.6b-math-cot-lora/index.md) · Qwen/Qwen3-0.6B · mit
+- [ysminAysha/MOSS-MangaColorist-v1](../../_llms/hf/2026-12-07/bb/ysminaysha--moss-mangacolorist-v1/index.md) · OpenMOSS-Team/MOSS-Image-Base · apache-2.0
+- [yujl24/SAGE-4B-LoRA](../../_llms/hf/2026-12-07/6e/yujl24--sage-4b-lora/index.md) · Qwen/Qwen3.5-4B · other
+- [yujl24/SAGE-9B-LoRA](../../_llms/hf/2026-12-07/7a/yujl24--sage-9b-lora/index.md) · Qwen/Qwen3.5-9B · other
+- [Yukito-LMlab/Qwen3.5-0.8B-Japanese-Exp](../../_llms/hf/2026-12-07/b2/yukito-lmlab--qwen3.5-0.8b-japanese-exp/index.md) · Qwen/Qwen3.5-0.8B
+- [yuriibobas/gemma-3-4b-it-uk-math5-lora](../../_llms/hf/2026-12-07/8c/yuriibobas--gemma-3-4b-it-uk-math5-lora/index.md) · google/gemma-3-4b-it · gemma
+- [yuriibobas/mamaylm-gemma-3-4b-uk-math5-lora](../../_llms/hf/2026-12-07/0e/yuriibobas--mamaylm-gemma-3-4b-uk-math5-lora/index.md) · INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0
+- [Zaytron40k/amara-real-krea2-lora](../../_llms/hf/2026-12-07/a8/zaytron40k--amara-real-krea2-lora/index.md) · krea/Krea-2-Raw
+- [Zaytron40k/fahira-real-krea2-lora](../../_llms/hf/2026-12-07/9b/zaytron40k--fahira-real-krea2-lora/index.md) · krea/Krea-2-Raw
+- [Zaytron40k/lisa-real-krea2-lora](../../_llms/hf/2026-12-07/ed/zaytron40k--lisa-real-krea2-lora/index.md) · krea/Krea-2-Raw
+- [Zaytron40k/liv-real-v2-krea2-lora](../../_llms/hf/2026-12-07/26/zaytron40k--liv-real-v2-krea2-lora/index.md) · krea/Krea-2-Raw
+- [Zaytron40k/millie-real-krea2-lora](../../_llms/hf/2026-12-07/ff/zaytron40k--millie-real-krea2-lora/index.md) · krea/Krea-2-Raw
+- [Zaytron40k/nala-real-krea2-lora](../../_llms/hf/2026-12-07/10/zaytron40k--nala-real-krea2-lora/index.md) · krea/Krea-2-Raw
+- [Zeinab19/qwen2.5-0.5b-madar-lora](../../_llms/hf/2026-12-07/6e/zeinab19--qwen2.5-0.5b-madar-lora/index.md) · unsloth/Qwen2.5-0.5B-Instruct-bnb-4bit
+- [zhen-melody/smollm2-finetuned-chat-instruct-lora-adapters](../../_llms/hf/2026-12-07/da/zhen-melody--smollm2-finetuned-chat-instruct-lora-adapters/index.md)
+- [ZuhalSicim/tunnel-taught-lfm3-designer](../../_llms/hf/2026-12-07/f1/zuhalsicim--tunnel-taught-lfm3-designer/index.md) · LiquidAI/LFM3-1.7B · other

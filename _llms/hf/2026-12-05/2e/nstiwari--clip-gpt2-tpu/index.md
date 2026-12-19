@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-05/2e/nstiwari--clip-gpt2-tpu"
+title: "clip-gpt2-tpu"
+name: "clip-gpt2-tpu"
+author: "NSTiwari"
+author_role: "repository_owner"
+hf_id: "NSTiwari/clip-gpt2-tpu"
+info_url: "https://huggingface.co/NSTiwari/clip-gpt2-tpu"
+research: []
+repositories: ["https://huggingface.co/NSTiwari/clip-gpt2-tpu"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-05","event":"repository_created","utc":"2026-12-05T19:18:22Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/NSTiwari/clip-gpt2-tpu","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-05T19-22-25-626722Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# clip-gpt2-tpu
+
+Задача не указана · 2026-12-05 · NSTiwari
+
+[Карточка и README](https://huggingface.co/NSTiwari/clip-gpt2-tpu) · [Файлы](https://huggingface.co/NSTiwari/clip-gpt2-tpu/tree/main) · [День](../../README.md)

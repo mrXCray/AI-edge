@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-11-28/ae/huggingtime12--qwen3-4b-phomt-grpo-comet"
+title: "Qwen3-4B-PhoMT-GRPO-COMET"
+name: "Qwen3-4B-PhoMT-GRPO-COMET"
+author: "huggingtime12"
+author_role: "repository_owner"
+hf_id: "huggingtime12/Qwen3-4B-PhoMT-GRPO-COMET"
+info_url: "https://huggingface.co/huggingtime12/Qwen3-4B-PhoMT-GRPO-COMET"
+research: ["https://arxiv.org/abs/1910.09700"]
+repositories: ["https://huggingface.co/huggingtime12/Qwen3-4B-PhoMT-GRPO-COMET"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-11-28","event":"repository_created","utc":"2026-11-28T01:48:50Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/huggingtime12/Qwen3-4B-PhoMT-GRPO-COMET","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-28T02-19-17-160569Z.csv"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# Qwen3-4B-PhoMT-GRPO-COMET
+
+Генерация текста · 2026-11-28 · huggingtime12
+
+[Карточка и README](https://huggingface.co/huggingtime12/Qwen3-4B-PhoMT-GRPO-COMET) · [Файлы](https://huggingface.co/huggingtime12/Qwen3-4B-PhoMT-GRPO-COMET/tree/main) · [День](../../README.md)
+
+[arXiv 1910.09700](https://arxiv.org/abs/1910.09700)

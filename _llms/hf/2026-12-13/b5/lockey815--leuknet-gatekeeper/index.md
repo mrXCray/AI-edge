@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-13/b5/lockey815--leuknet-gatekeeper"
+title: "LeukNet-Gatekeeper"
+name: "LeukNet-Gatekeeper"
+author: "Lockey815"
+author_role: "repository_owner"
+hf_id: "Lockey815/LeukNet-Gatekeeper"
+info_url: "https://huggingface.co/Lockey815/LeukNet-Gatekeeper"
+research: []
+repositories: ["https://huggingface.co/Lockey815/LeukNet-Gatekeeper"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T13:13:21Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Lockey815/LeukNet-Gatekeeper","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-13T13-21-38-929375Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# LeukNet-Gatekeeper
+
+Задача не указана · 2026-12-13 · Lockey815
+
+[Карточка и README](https://huggingface.co/Lockey815/LeukNet-Gatekeeper) · [Файлы](https://huggingface.co/Lockey815/LeukNet-Gatekeeper/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-15/c8/tinigon--mc3d-depth-models"
+title: "mc3d-depth-models"
+name: "mc3d-depth-models"
+author: "Tinigon"
+author_role: "repository_owner"
+hf_id: "Tinigon/mc3d-depth-models"
+info_url: "https://huggingface.co/Tinigon/mc3d-depth-models"
+research: []
+repositories: ["https://huggingface.co/Tinigon/mc3d-depth-models"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["tflite","onnx"]
+base_model: null
+license: "other"
+history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T03:39:54Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Tinigon/mc3d-depth-models","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-15T04-19-52-549567Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# mc3d-depth-models
+
+Задача не указана · 2026-12-15 · Tinigon
+
+[Карточка и README](https://huggingface.co/Tinigon/mc3d-depth-models) · [Файлы](https://huggingface.co/Tinigon/mc3d-depth-models/tree/main) · [День](../../README.md)

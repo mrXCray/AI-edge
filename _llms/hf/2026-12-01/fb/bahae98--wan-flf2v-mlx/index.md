@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-01/fb/bahae98--wan-flf2v-mlx"
+title: "wan-flf2v-mlx"
+name: "wan-flf2v-mlx"
+author: "bahae98"
+author_role: "repository_owner"
+hf_id: "bahae98/wan-flf2v-mlx"
+info_url: "https://huggingface.co/bahae98/wan-flf2v-mlx"
+research: []
+repositories: ["https://huggingface.co/bahae98/wan-flf2v-mlx"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-01","event":"repository_created","utc":"2026-12-01T13:44:39Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/bahae98/wan-flf2v-mlx","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-01T14-22-57-873664Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# wan-flf2v-mlx
+
+Задача не указана · 2026-12-01 · bahae98
+
+[Карточка и README](https://huggingface.co/bahae98/wan-flf2v-mlx) · [Файлы](https://huggingface.co/bahae98/wan-flf2v-mlx/tree/main) · [День](../../README.md)

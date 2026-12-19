@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-20/76/ericc12--03-keras-regresion"
+title: "03-keras-regresion"
+name: "03-keras-regresion"
+author: "ericc12"
+author_role: "repository_owner"
+hf_id: "ericc12/03-keras-regresion"
+info_url: "https://huggingface.co/ericc12/03-keras-regresion"
+research: []
+repositories: ["https://huggingface.co/ericc12/03-keras-regresion"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Регрессия на таблицах"
+modalities: {"input":["table"],"output":["values"]}
+weights: []
+base_model: null
+license: "mit"
+history: [{"date":"2026-11-20","event":"repository_created","utc":"2026-11-20T02:02:26Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ericc12/03-keras-regresion","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-20T02-20-25-092777Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# 03-keras-regresion
+
+Регрессия на таблицах · 2026-11-20 · ericc12
+
+[Карточка и README](https://huggingface.co/ericc12/03-keras-regresion) · [Файлы](https://huggingface.co/ericc12/03-keras-regresion/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-24/d1/pianonic--liveactionsr-2x"
+title: "LiveActionSR-2x"
+name: "LiveActionSR-2x"
+author: "PianoNic"
+author_role: "repository_owner"
+hf_id: "PianoNic/LiveActionSR-2x"
+info_url: "https://huggingface.co/PianoNic/LiveActionSR-2x"
+research: []
+repositories: ["https://huggingface.co/PianoNic/LiveActionSR-2x"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-24","event":"repository_created","utc":"2026-11-24T20:41:04Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/PianoNic/LiveActionSR-2x","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-24T21-20-35-781098Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# LiveActionSR-2x
+
+Задача не указана · 2026-11-24 · PianoNic
+
+[Карточка и README](https://huggingface.co/PianoNic/LiveActionSR-2x) · [Файлы](https://huggingface.co/PianoNic/LiveActionSR-2x/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-28/c3/frenchchips--co225k"
+title: "co225k"
+name: "co225k"
+author: "frenchchips"
+author_role: "repository_owner"
+hf_id: "frenchchips/co225k"
+info_url: "https://huggingface.co/frenchchips/co225k"
+research: []
+repositories: ["https://huggingface.co/frenchchips/co225k"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-28","event":"repository_created","utc":"2026-11-28T04:39:10Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/frenchchips/co225k","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-28T05-19-16-601765Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# co225k
+
+Задача не указана · 2026-11-28 · frenchchips
+
+[Карточка и README](https://huggingface.co/frenchchips/co225k) · [Файлы](https://huggingface.co/frenchchips/co225k/tree/main) · [День](../../README.md)

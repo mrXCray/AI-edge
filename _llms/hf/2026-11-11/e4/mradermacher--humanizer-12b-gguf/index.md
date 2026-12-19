@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-11/e4/mradermacher--humanizer-12b-gguf"
+title: "humanizer-12b-GGUF"
+name: "humanizer-12b-GGUF"
+author: "mradermacher"
+author_role: "repository_owner"
+hf_id: "mradermacher/humanizer-12b-GGUF"
+info_url: "https://huggingface.co/mradermacher/humanizer-12b-GGUF"
+research: []
+repositories: ["https://huggingface.co/mradermacher/humanizer-12b-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf","safetensors"]
+base_model: "VictorM-Coder/humanizer-12b"
+license: null
+history: [{"date":"2026-11-11","event":"repository_created","utc":"2026-11-11T17:50:36Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mradermacher/humanizer-12b-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-11T18-20-18-753526Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# humanizer-12b-GGUF
+
+Задача не указана · 2026-11-11 · mradermacher
+
+[Карточка и README](https://huggingface.co/mradermacher/humanizer-12b-GGUF) · [Файлы](https://huggingface.co/mradermacher/humanizer-12b-GGUF/tree/main) · [День](../../README.md)

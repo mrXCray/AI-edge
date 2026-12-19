@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-23/5e/nour-world--nour-sama"
+title: "nour-sama"
+name: "nour-sama"
+author: "nour-world"
+author_role: "repository_owner"
+hf_id: "nour-world/nour-sama"
+info_url: "https://huggingface.co/nour-world/nour-sama"
+research: []
+repositories: ["https://huggingface.co/nour-world/nour-sama"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["onnx"]
+base_model: null
+license: "other"
+history: [{"date":"2026-11-23","event":"repository_created","utc":"2026-11-23T08:40:45Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/nour-world/nour-sama","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-23T09-19-36-933048Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# nour-sama
+
+Задача не указана · 2026-11-23 · nour-world
+
+[Карточка и README](https://huggingface.co/nour-world/nour-sama) · [Файлы](https://huggingface.co/nour-world/nour-sama/tree/main) · [День](../../README.md)

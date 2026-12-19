@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-12-19/51/tysirai--quiltnet-b-32-zeroshot-nct-crc"
+title: "QuiltNet-B-32-ZeroShot-NCT-CRC"
+name: "QuiltNet-B-32-ZeroShot-NCT-CRC"
+author: "tysirai"
+author_role: "repository_owner"
+hf_id: "tysirai/QuiltNet-B-32-ZeroShot-NCT-CRC"
+info_url: "https://huggingface.co/tysirai/QuiltNet-B-32-ZeroShot-NCT-CRC"
+research: ["https://arxiv.org/abs/2306.11207"]
+repositories: ["https://huggingface.co/tysirai/QuiltNet-B-32-ZeroShot-NCT-CRC"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: "mit"
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T10:36:16Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/tysirai/QuiltNet-B-32-ZeroShot-NCT-CRC","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T11-22-13-90791Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# QuiltNet-B-32-ZeroShot-NCT-CRC
+
+Задача не указана · 2026-12-19 · tysirai
+
+[Карточка и README](https://huggingface.co/tysirai/QuiltNet-B-32-ZeroShot-NCT-CRC) · [Файлы](https://huggingface.co/tysirai/QuiltNet-B-32-ZeroShot-NCT-CRC/tree/main) · [День](../../README.md)
+
+[arXiv 2306.11207](https://arxiv.org/abs/2306.11207)

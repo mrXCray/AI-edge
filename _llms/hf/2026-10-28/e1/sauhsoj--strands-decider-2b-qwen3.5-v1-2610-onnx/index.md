@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-28/e1/sauhsoj--strands-decider-2b-qwen3.5-v1-2610-onnx"
+title: "strands-decider-2B-qwen3.5-v1-2610-ONNX"
+name: "strands-decider-2B-qwen3.5-v1-2610-ONNX"
+author: "sauhsoj"
+author_role: "repository_owner"
+hf_id: "sauhsoj/strands-decider-2B-qwen3.5-v1-2610-ONNX"
+info_url: "https://huggingface.co/sauhsoj/strands-decider-2B-qwen3.5-v1-2610-ONNX"
+research: []
+repositories: ["https://huggingface.co/sauhsoj/strands-decider-2B-qwen3.5-v1-2610-ONNX"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация текста"
+modalities: {"input":["text"],"output":["labels"]}
+weights: ["onnx"]
+base_model: "Qwen/Qwen3.5-2B-Base"
+license: "apache-2.0"
+history: [{"date":"2026-10-28","event":"repository_created","utc":"2026-10-28T01:08:15Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/sauhsoj/strands-decider-2B-qwen3.5-v1-2610-ONNX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-28T01-19-03-903607Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# strands-decider-2B-qwen3.5-v1-2610-ONNX
+
+Классификация текста · 2026-10-28 · sauhsoj
+
+[Карточка и README](https://huggingface.co/sauhsoj/strands-decider-2B-qwen3.5-v1-2610-ONNX) · [Файлы](https://huggingface.co/sauhsoj/strands-decider-2B-qwen3.5-v1-2610-ONNX/tree/main) · [День](../../README.md)

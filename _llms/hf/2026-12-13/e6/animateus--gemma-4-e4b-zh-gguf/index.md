@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-13/e6/animateus--gemma-4-e4b-zh-gguf"
+title: "gemma-4-E4B-zh-GGUF"
+name: "gemma-4-E4B-zh-GGUF"
+author: "Animateus"
+author_role: "repository_owner"
+hf_id: "Animateus/gemma-4-E4B-zh-GGUF"
+info_url: "https://huggingface.co/Animateus/gemma-4-E4B-zh-GGUF"
+research: []
+repositories: ["https://huggingface.co/Animateus/gemma-4-E4B-zh-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["gguf"]
+base_model: "google/gemma-4-E4B"
+license: "apache-2.0"
+history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T00:04:05Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Animateus/gemma-4-E4B-zh-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-13T00-20-30-52476Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# gemma-4-E4B-zh-GGUF
+
+Генерация текста · 2026-12-13 · Animateus
+
+[Карточка и README](https://huggingface.co/Animateus/gemma-4-E4B-zh-GGUF) · [Файлы](https://huggingface.co/Animateus/gemma-4-E4B-zh-GGUF/tree/main) · [День](../../README.md)

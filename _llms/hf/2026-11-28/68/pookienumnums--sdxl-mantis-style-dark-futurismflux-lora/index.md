@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-28/68/pookienumnums--sdxl-mantis-style-dark-futurismflux-lora"
+title: "sdxl-mantis-style-dark-futurismflux-lora"
+name: "sdxl-mantis-style-dark-futurismflux-lora"
+author: "pookienumnums"
+author_role: "repository_owner"
+hf_id: "pookienumnums/sdxl-mantis-style-dark-futurismflux-lora"
+info_url: "https://huggingface.co/pookienumnums/sdxl-mantis-style-dark-futurismflux-lora"
+research: []
+repositories: ["https://huggingface.co/pookienumnums/sdxl-mantis-style-dark-futurismflux-lora"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация изображений"
+modalities: {"input":["text"],"output":["image"]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-28","event":"repository_created","utc":"2026-11-28T22:37:33Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/pookienumnums/sdxl-mantis-style-dark-futurismflux-lora","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-28T23-19-09-773152Z.csv"]
+tags: ["models","catalog","lora"]
+status: "catalog"
+---
+
+# sdxl-mantis-style-dark-futurismflux-lora
+
+Генерация изображений · 2026-11-28 · pookienumnums
+
+[Карточка и README](https://huggingface.co/pookienumnums/sdxl-mantis-style-dark-futurismflux-lora) · [Файлы](https://huggingface.co/pookienumnums/sdxl-mantis-style-dark-futurismflux-lora/tree/main) · [День](../../README.md)

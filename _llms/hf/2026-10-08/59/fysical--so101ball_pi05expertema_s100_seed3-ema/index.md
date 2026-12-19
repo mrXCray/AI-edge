@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-08/59/fysical--so101ball_pi05expertema_s100_seed3-ema"
+title: "so101ball_pi05expertema_S100_seed3-ema"
+name: "so101ball_pi05expertema_S100_seed3-ema"
+author: "fysical"
+author_role: "repository_owner"
+hf_id: "fysical/so101ball_pi05expertema_S100_seed3-ema"
+info_url: "https://huggingface.co/fysical/so101ball_pi05expertema_S100_seed3-ema"
+research: []
+repositories: ["https://huggingface.co/fysical/so101ball_pi05expertema_S100_seed3-ema"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "lerobot/pi05_base"
+license: "apache-2.0"
+history: [{"date":"2026-10-08","event":"repository_created","utc":"2026-10-08T04:57:03Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/fysical/so101ball_pi05expertema_S100_seed3-ema","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-08T05-19-18-100735Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# so101ball_pi05expertema_S100_seed3-ema
+
+Задача не указана · 2026-10-08 · fysical
+
+[Карточка и README](https://huggingface.co/fysical/so101ball_pi05expertema_S100_seed3-ema) · [Файлы](https://huggingface.co/fysical/so101ball_pi05expertema_S100_seed3-ema/tree/main) · [День](../../README.md)

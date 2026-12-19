@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-10/70/archivestudio--phi-3-small-8k-instruct"
+title: "Phi-3-small-8k-instruct"
+name: "Phi-3-small-8k-instruct"
+author: "ArchiveStudio"
+author_role: "repository_owner"
+hf_id: "ArchiveStudio/Phi-3-small-8k-instruct"
+info_url: "https://huggingface.co/ArchiveStudio/Phi-3-small-8k-instruct"
+research: []
+repositories: ["https://huggingface.co/ArchiveStudio/Phi-3-small-8k-instruct"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: "mit"
+history: [{"date":"2026-10-10","event":"repository_created","utc":"2026-10-10T15:31:22Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ArchiveStudio/Phi-3-small-8k-instruct","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-10T16-20-27-484865Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Phi-3-small-8k-instruct
+
+Генерация текста · 2026-10-10 · ArchiveStudio
+
+[Карточка и README](https://huggingface.co/ArchiveStudio/Phi-3-small-8k-instruct) · [Файлы](https://huggingface.co/ArchiveStudio/Phi-3-small-8k-instruct/tree/main) · [День](../../README.md)

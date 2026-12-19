@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-02/32/leozotos--olmo-2-0425-1b_math_textbooks_qa_20261126_183316_a043ba"
+title: "OLMo-2-0425-1B_math_textbooks_qa_20261126_183316_a043ba"
+name: "OLMo-2-0425-1B_math_textbooks_qa_20261126_183316_a043ba"
+author: "LeoZotos"
+author_role: "repository_owner"
+hf_id: "LeoZotos/OLMo-2-0425-1B_math_textbooks_qa_20261126_183316_a043ba"
+info_url: "https://huggingface.co/LeoZotos/OLMo-2-0425-1B_math_textbooks_qa_20261126_183316_a043ba"
+research: []
+repositories: ["https://huggingface.co/LeoZotos/OLMo-2-0425-1B_math_textbooks_qa_20261126_183316_a043ba"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-12-02","event":"repository_created","utc":"2026-12-02T17:01:09Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/LeoZotos/OLMo-2-0425-1B_math_textbooks_qa_20261126_183316_a043ba","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-02T17-21-02-622922Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# OLMo-2-0425-1B_math_textbooks_qa_20261126_183316_a043ba
+
+Задача не указана · 2026-12-02 · LeoZotos
+
+[Карточка и README](https://huggingface.co/LeoZotos/OLMo-2-0425-1B_math_textbooks_qa_20261126_183316_a043ba) · [Файлы](https://huggingface.co/LeoZotos/OLMo-2-0425-1B_math_textbooks_qa_20261126_183316_a043ba/tree/main) · [День](../../README.md)

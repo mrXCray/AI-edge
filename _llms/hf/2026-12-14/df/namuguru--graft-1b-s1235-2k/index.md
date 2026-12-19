@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-14/df/namuguru--graft-1b-s1235-2k"
+title: "graft-1b-s1235-2k"
+name: "graft-1b-s1235-2k"
+author: "namuguru"
+author_role: "repository_owner"
+hf_id: "namuguru/graft-1b-s1235-2k"
+info_url: "https://huggingface.co/namuguru/graft-1b-s1235-2k"
+research: []
+repositories: ["https://huggingface.co/namuguru/graft-1b-s1235-2k"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "other"
+history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T10:52:56Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/namuguru/graft-1b-s1235-2k","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-14T11-19-41-155617Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# graft-1b-s1235-2k
+
+Задача не указана · 2026-12-14 · namuguru
+
+[Карточка и README](https://huggingface.co/namuguru/graft-1b-s1235-2k) · [Файлы](https://huggingface.co/namuguru/graft-1b-s1235-2k/tree/main) · [День](../../README.md)

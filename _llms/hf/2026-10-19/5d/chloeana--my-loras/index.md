@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-19/5d/chloeana--my-loras"
+title: "My-LoRAs"
+name: "My-LoRAs"
+author: "Chloeana"
+author_role: "repository_owner"
+hf_id: "Chloeana/My-LoRAs"
+info_url: "https://huggingface.co/Chloeana/My-LoRAs"
+research: []
+repositories: ["https://huggingface.co/Chloeana/My-LoRAs"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "wtfpl"
+history: [{"date":"2026-10-19","event":"repository_created","utc":"2026-10-19T20:55:52Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Chloeana/My-LoRAs","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-19T21-19-14-182034Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# My-LoRAs
+
+Задача не указана · 2026-10-19 · Chloeana
+
+[Карточка и README](https://huggingface.co/Chloeana/My-LoRAs) · [Файлы](https://huggingface.co/Chloeana/My-LoRAs/tree/main) · [День](../../README.md)

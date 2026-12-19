@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-01/36/dogknowsai--87dc15961e8513a3"
+title: "87dc15961e8513a3"
+name: "87dc15961e8513a3"
+author: "dogknowsAI"
+author_role: "repository_owner"
+hf_id: "dogknowsAI/87dc15961e8513a3"
+info_url: "https://huggingface.co/dogknowsAI/87dc15961e8513a3"
+research: []
+repositories: ["https://huggingface.co/dogknowsAI/87dc15961e8513a3"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-01","event":"repository_created","utc":"2026-12-01T23:10:53Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/dogknowsAI/87dc15961e8513a3","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-01T23-20-21-954585Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# 87dc15961e8513a3
+
+Задача не указана · 2026-12-01 · dogknowsAI
+
+[Карточка и README](https://huggingface.co/dogknowsAI/87dc15961e8513a3) · [Файлы](https://huggingface.co/dogknowsAI/87dc15961e8513a3/tree/main) · [День](../../README.md)

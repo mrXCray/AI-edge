@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-12-03/6b/adarshsingh7647--remain-w1-passage-8b"
+title: "Remain-W1-Passage-8B"
+name: "Remain-W1-Passage-8B"
+author: "AdarshSingh7647"
+author_role: "repository_owner"
+hf_id: "AdarshSingh7647/Remain-W1-Passage-8B"
+info_url: "https://huggingface.co/AdarshSingh7647/Remain-W1-Passage-8B"
+research: ["https://arxiv.org/abs/2607.25182"]
+repositories: ["https://huggingface.co/AdarshSingh7647/Remain-W1-Passage-8B"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "Qwen/Qwen3-8B"
+license: null
+history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T11:51:28Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/AdarshSingh7647/Remain-W1-Passage-8B","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-03T12-20-32-524863Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Remain-W1-Passage-8B
+
+Генерация текста · 2026-12-03 · AdarshSingh7647
+
+[Карточка и README](https://huggingface.co/AdarshSingh7647/Remain-W1-Passage-8B) · [Файлы](https://huggingface.co/AdarshSingh7647/Remain-W1-Passage-8B/tree/main) · [День](../../README.md)
+
+[arXiv 2607.25182](https://arxiv.org/abs/2607.25182)

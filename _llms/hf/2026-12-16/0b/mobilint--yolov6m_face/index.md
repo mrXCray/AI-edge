@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-16/0b/mobilint--yolov6m_face"
+title: "YOLOv6m_face"
+name: "YOLOv6m_face"
+author: "mobilint"
+author_role: "repository_owner"
+hf_id: "mobilint/YOLOv6m_face"
+info_url: "https://huggingface.co/mobilint/YOLOv6m_face"
+research: []
+repositories: ["https://huggingface.co/mobilint/YOLOv6m_face"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Распознавание объектов"
+modalities: {"input":["image"],"output":["boxes"]}
+weights: ["onnx"]
+base_model: null
+license: "gpl-3.0"
+history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T20:09:52Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mobilint/YOLOv6m_face","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-16T20-20-05-092777Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# YOLOv6m_face
+
+Распознавание объектов · 2026-12-16 · mobilint
+
+[Карточка и README](https://huggingface.co/mobilint/YOLOv6m_face) · [Файлы](https://huggingface.co/mobilint/YOLOv6m_face/tree/main) · [День](../../README.md)

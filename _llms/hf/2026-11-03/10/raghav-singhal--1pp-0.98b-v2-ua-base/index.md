@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-03/10/raghav-singhal--1pp-0.98b-v2-ua-base"
+title: "1pp-0.98b-v2-ua-base"
+name: "1pp-0.98b-v2-ua-base"
+author: "Raghav-Singhal"
+author_role: "repository_owner"
+hf_id: "Raghav-Singhal/1pp-0.98b-v2-ua-base"
+info_url: "https://huggingface.co/Raghav-Singhal/1pp-0.98b-v2-ua-base"
+research: []
+repositories: ["https://huggingface.co/Raghav-Singhal/1pp-0.98b-v2-ua-base"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-11-03","event":"repository_created","utc":"2026-11-03T22:07:40Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Raghav-Singhal/1pp-0.98b-v2-ua-base","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-03T22-21-16-485455Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# 1pp-0.98b-v2-ua-base
+
+Генерация текста · 2026-11-03 · Raghav-Singhal
+
+[Карточка и README](https://huggingface.co/Raghav-Singhal/1pp-0.98b-v2-ua-base) · [Файлы](https://huggingface.co/Raghav-Singhal/1pp-0.98b-v2-ua-base/tree/main) · [День](../../README.md)

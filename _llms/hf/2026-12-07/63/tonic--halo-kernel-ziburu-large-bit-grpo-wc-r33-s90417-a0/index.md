@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-07/63/tonic--halo-kernel-ziburu-large-bit-grpo-wc-r33-s90417-a0"
+title: "halo-kernel-ziburu-large-bit-grpo-wc-r33-s90417-a0"
+name: "halo-kernel-ziburu-large-bit-grpo-wc-r33-s90417-a0"
+author: "Tonic"
+author_role: "repository_owner"
+hf_id: "Tonic/halo-kernel-ziburu-large-bit-grpo-wc-r33-s90417-a0"
+info_url: "https://huggingface.co/Tonic/halo-kernel-ziburu-large-bit-grpo-wc-r33-s90417-a0"
+research: []
+repositories: ["https://huggingface.co/Tonic/halo-kernel-ziburu-large-bit-grpo-wc-r33-s90417-a0"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: []
+base_model: "Qwen/Qwen3-4B-Instruct-2507"
+license: null
+history: [{"date":"2026-12-07","event":"repository_created","utc":"2026-12-07T23:08:12Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Tonic/halo-kernel-ziburu-large-bit-grpo-wc-r33-s90417-a0","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-07T23-21-04-530578Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# halo-kernel-ziburu-large-bit-grpo-wc-r33-s90417-a0
+
+Генерация текста · 2026-12-07 · Tonic
+
+[Карточка и README](https://huggingface.co/Tonic/halo-kernel-ziburu-large-bit-grpo-wc-r33-s90417-a0) · [Файлы](https://huggingface.co/Tonic/halo-kernel-ziburu-large-bit-grpo-wc-r33-s90417-a0/tree/main) · [День](../../README.md)

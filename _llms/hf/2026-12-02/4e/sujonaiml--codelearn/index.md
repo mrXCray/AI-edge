@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-02/4e/sujonaiml--codelearn"
+title: "codelearn"
+name: "codelearn"
+author: "sujonaiml"
+author_role: "repository_owner"
+hf_id: "sujonaiml/codelearn"
+info_url: "https://huggingface.co/sujonaiml/codelearn"
+research: []
+repositories: ["https://huggingface.co/sujonaiml/codelearn"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-02","event":"repository_created","utc":"2026-12-02T18:51:21Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/sujonaiml/codelearn","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-02T19-21-37-193609Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# codelearn
+
+Задача не указана · 2026-12-02 · sujonaiml
+
+[Карточка и README](https://huggingface.co/sujonaiml/codelearn) · [Файлы](https://huggingface.co/sujonaiml/codelearn/tree/main) · [День](../../README.md)

@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-12-15/fa/miguelag99--bevpredformer-scale03"
+title: "BEVPredFormer-scale03"
+name: "BEVPredFormer-scale03"
+author: "miguelag99"
+author_role: "repository_owner"
+hf_id: "miguelag99/BEVPredFormer-scale03"
+info_url: "https://huggingface.co/miguelag99/BEVPredFormer-scale03"
+research: ["https://arxiv.org/abs/2604.02930"]
+repositories: ["https://huggingface.co/miguelag99/BEVPredFormer-scale03"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: "mit"
+history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T16:33:38Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/miguelag99/BEVPredFormer-scale03","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-15T17-21-55-760978Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# BEVPredFormer-scale03
+
+Задача не указана · 2026-12-15 · miguelag99
+
+[Карточка и README](https://huggingface.co/miguelag99/BEVPredFormer-scale03) · [Файлы](https://huggingface.co/miguelag99/BEVPredFormer-scale03/tree/main) · [День](../../README.md)
+
+[arXiv 2604.02930](https://arxiv.org/abs/2604.02930)

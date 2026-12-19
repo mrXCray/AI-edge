@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-04/a9/joshuamjm--coca-generation-small31"
+title: "coca-generation-small31"
+name: "coca-generation-small31"
+author: "joshuamjm"
+author_role: "repository_owner"
+hf_id: "joshuamjm/coca-generation-small31"
+info_url: "https://huggingface.co/joshuamjm/coca-generation-small31"
+research: []
+repositories: ["https://huggingface.co/joshuamjm/coca-generation-small31"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors","pytorch"]
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-11-04","event":"repository_created","utc":"2026-11-04T08:24:49Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/joshuamjm/coca-generation-small31","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-04T09-21-04-916756Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# coca-generation-small31
+
+Задача не указана · 2026-11-04 · joshuamjm
+
+[Карточка и README](https://huggingface.co/joshuamjm/coca-generation-small31) · [Файлы](https://huggingface.co/joshuamjm/coca-generation-small31/tree/main) · [День](../../README.md)

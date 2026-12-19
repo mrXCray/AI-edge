@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-29/db/vla-playground--molmoact2_so101_cube_v3_1"
+title: "molmoact2_so101_cube_v3_1"
+name: "molmoact2_so101_cube_v3_1"
+author: "VLA-playground"
+author_role: "repository_owner"
+hf_id: "VLA-playground/molmoact2_so101_cube_v3_1"
+info_url: "https://huggingface.co/VLA-playground/molmoact2_so101_cube_v3_1"
+research: []
+repositories: ["https://huggingface.co/VLA-playground/molmoact2_so101_cube_v3_1"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-29","event":"repository_created","utc":"2026-10-29T22:11:40Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/VLA-playground/molmoact2_so101_cube_v3_1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-29T22-20-37-575481Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# molmoact2_so101_cube_v3_1
+
+Задача не указана · 2026-10-29 · VLA-playground
+
+[Карточка и README](https://huggingface.co/VLA-playground/molmoact2_so101_cube_v3_1) · [Файлы](https://huggingface.co/VLA-playground/molmoact2_so101_cube_v3_1/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-30/6b/open-sci--qwen3-1.7b-base-dpo-tulu3-decontaminated-ar30k"
+title: "Qwen3-1.7B-Base-DPO-Tulu3-decontaminated-ar30k"
+name: "Qwen3-1.7B-Base-DPO-Tulu3-decontaminated-ar30k"
+author: "open-sci"
+author_role: "repository_owner"
+hf_id: "open-sci/Qwen3-1.7B-Base-DPO-Tulu3-decontaminated-ar30k"
+info_url: "https://huggingface.co/open-sci/Qwen3-1.7B-Base-DPO-Tulu3-decontaminated-ar30k"
+research: []
+repositories: ["https://huggingface.co/open-sci/Qwen3-1.7B-Base-DPO-Tulu3-decontaminated-ar30k"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "ali-elganzory/Qwen3-1.7B-Base-DPO-Tulu3-decontaminated"
+license: null
+history: [{"date":"2026-10-30","event":"repository_created","utc":"2026-10-30T11:39:34Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/open-sci/Qwen3-1.7B-Base-DPO-Tulu3-decontaminated-ar30k","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-30T12-19-47-694759Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Qwen3-1.7B-Base-DPO-Tulu3-decontaminated-ar30k
+
+Генерация текста · 2026-10-30 · open-sci
+
+[Карточка и README](https://huggingface.co/open-sci/Qwen3-1.7B-Base-DPO-Tulu3-decontaminated-ar30k) · [Файлы](https://huggingface.co/open-sci/Qwen3-1.7B-Base-DPO-Tulu3-decontaminated-ar30k/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-07/36/juansebastian6174--beto-ner-prostata-32"
+title: "beto-ner-prostata-32"
+name: "beto-ner-prostata-32"
+author: "JuanSebastian6174"
+author_role: "repository_owner"
+hf_id: "JuanSebastian6174/beto-ner-prostata-32"
+info_url: "https://huggingface.co/JuanSebastian6174/beto-ner-prostata-32"
+research: []
+repositories: ["https://huggingface.co/JuanSebastian6174/beto-ner-prostata-32"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация токенов"
+modalities: {"input":["text"],"output":["labels"]}
+weights: ["safetensors"]
+base_model: "dccuchile/bert-base-spanish-wwm-cased"
+license: null
+history: [{"date":"2026-12-07","event":"repository_created","utc":"2026-12-07T19:01:06Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/JuanSebastian6174/beto-ner-prostata-32","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-07T20-21-36-527774Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# beto-ner-prostata-32
+
+Классификация токенов · 2026-12-07 · JuanSebastian6174
+
+[Карточка и README](https://huggingface.co/JuanSebastian6174/beto-ner-prostata-32) · [Файлы](https://huggingface.co/JuanSebastian6174/beto-ner-prostata-32/tree/main) · [День](../../README.md)

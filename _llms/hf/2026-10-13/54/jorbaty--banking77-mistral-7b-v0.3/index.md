@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-13/54/jorbaty--banking77-mistral-7b-v0.3"
+title: "banking77-mistral-7b-v0.3"
+name: "banking77-mistral-7b-v0.3"
+author: "Jorbaty"
+author_role: "repository_owner"
+hf_id: "Jorbaty/banking77-mistral-7b-v0.3"
+info_url: "https://huggingface.co/Jorbaty/banking77-mistral-7b-v0.3"
+research: []
+repositories: ["https://huggingface.co/Jorbaty/banking77-mistral-7b-v0.3"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "mistralai/Mistral-7B-Instruct-v0.3"
+license: null
+history: [{"date":"2026-10-13","event":"repository_created","utc":"2026-10-13T18:41:09Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Jorbaty/banking77-mistral-7b-v0.3","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-13T19-20-38-131257Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# banking77-mistral-7b-v0.3
+
+Генерация текста · 2026-10-13 · Jorbaty
+
+[Карточка и README](https://huggingface.co/Jorbaty/banking77-mistral-7b-v0.3) · [Файлы](https://huggingface.co/Jorbaty/banking77-mistral-7b-v0.3/tree/main) · [День](../../README.md)

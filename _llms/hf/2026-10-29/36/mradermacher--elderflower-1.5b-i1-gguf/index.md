@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-29/36/mradermacher--elderflower-1.5b-i1-gguf"
+title: "Elderflower-1.5B-i1-GGUF"
+name: "Elderflower-1.5B-i1-GGUF"
+author: "mradermacher"
+author_role: "repository_owner"
+hf_id: "mradermacher/Elderflower-1.5B-i1-GGUF"
+info_url: "https://huggingface.co/mradermacher/Elderflower-1.5B-i1-GGUF"
+research: []
+repositories: ["https://huggingface.co/mradermacher/Elderflower-1.5B-i1-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: null
+license: null
+history: [{"date":"2026-10-29","event":"repository_created","utc":"2026-10-29T18:20:58Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mradermacher/Elderflower-1.5B-i1-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-29T18-21-30-108369Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Elderflower-1.5B-i1-GGUF
+
+Задача не указана · 2026-10-29 · mradermacher
+
+[Карточка и README](https://huggingface.co/mradermacher/Elderflower-1.5B-i1-GGUF) · [Файлы](https://huggingface.co/mradermacher/Elderflower-1.5B-i1-GGUF/tree/main) · [День](../../README.md)

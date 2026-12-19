@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-25/07/gaby8999--sensenova-loop-9b-dflash2-gguf"
+title: "SenseNova-Loop-9B-DFlash2-GGUF"
+name: "SenseNova-Loop-9B-DFlash2-GGUF"
+author: "Gaby8999"
+author_role: "repository_owner"
+hf_id: "Gaby8999/SenseNova-Loop-9B-DFlash2-GGUF"
+info_url: "https://huggingface.co/Gaby8999/SenseNova-Loop-9B-DFlash2-GGUF"
+research: []
+repositories: ["https://huggingface.co/Gaby8999/SenseNova-Loop-9B-DFlash2-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-25","event":"repository_created","utc":"2026-11-25T21:13:54Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Gaby8999/SenseNova-Loop-9B-DFlash2-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-25T21-19-12-932338Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# SenseNova-Loop-9B-DFlash2-GGUF
+
+Задача не указана · 2026-11-25 · Gaby8999
+
+[Карточка и README](https://huggingface.co/Gaby8999/SenseNova-Loop-9B-DFlash2-GGUF) · [Файлы](https://huggingface.co/Gaby8999/SenseNova-Loop-9B-DFlash2-GGUF/tree/main) · [День](../../README.md)

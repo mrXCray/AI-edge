@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-22/1d/jffx--modelscope-damo-text-to-video-synthesis"
+title: "modelscope-damo-text-to-video-synthesis"
+name: "modelscope-damo-text-to-video-synthesis"
+author: "Jffx"
+author_role: "repository_owner"
+hf_id: "Jffx/modelscope-damo-text-to-video-synthesis"
+info_url: "https://huggingface.co/Jffx/modelscope-damo-text-to-video-synthesis"
+research: []
+repositories: ["https://huggingface.co/Jffx/modelscope-damo-text-to-video-synthesis"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация видео"
+modalities: {"input":["text"],"output":["video"]}
+weights: []
+base_model: null
+license: "cc-by-nc-4.0"
+history: [{"date":"2026-10-22","event":"repository_created","utc":"2026-10-22T04:07:39Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Jffx/modelscope-damo-text-to-video-synthesis","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-22T04-19-46-168246Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# modelscope-damo-text-to-video-synthesis
+
+Генерация видео · 2026-10-22 · Jffx
+
+[Карточка и README](https://huggingface.co/Jffx/modelscope-damo-text-to-video-synthesis) · [Файлы](https://huggingface.co/Jffx/modelscope-damo-text-to-video-synthesis/tree/main) · [День](../../README.md)

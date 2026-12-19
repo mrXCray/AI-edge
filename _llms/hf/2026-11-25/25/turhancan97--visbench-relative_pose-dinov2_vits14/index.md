@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-25/25/turhancan97--visbench-relative_pose-dinov2_vits14"
+title: "visbench-relative_pose-dinov2_vits14"
+name: "visbench-relative_pose-dinov2_vits14"
+author: "turhancan97"
+author_role: "repository_owner"
+hf_id: "turhancan97/visbench-relative_pose-dinov2_vits14"
+info_url: "https://huggingface.co/turhancan97/visbench-relative_pose-dinov2_vits14"
+research: []
+repositories: ["https://huggingface.co/turhancan97/visbench-relative_pose-dinov2_vits14"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-25","event":"repository_created","utc":"2026-11-25T16:10:40Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/turhancan97/visbench-relative_pose-dinov2_vits14","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-25T17-20-46-584126Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# visbench-relative_pose-dinov2_vits14
+
+Задача не указана · 2026-11-25 · turhancan97
+
+[Карточка и README](https://huggingface.co/turhancan97/visbench-relative_pose-dinov2_vits14) · [Файлы](https://huggingface.co/turhancan97/visbench-relative_pose-dinov2_vits14/tree/main) · [День](../../README.md)

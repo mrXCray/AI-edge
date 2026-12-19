@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-08/bc/tomoniyukiwo--rag-llm-qwen"
+title: "RAG-llm-Qwen"
+name: "RAG-llm-Qwen"
+author: "tomoniyukiwo"
+author_role: "repository_owner"
+hf_id: "tomoniyukiwo/RAG-llm-Qwen"
+info_url: "https://huggingface.co/tomoniyukiwo/RAG-llm-Qwen"
+research: []
+repositories: ["https://huggingface.co/tomoniyukiwo/RAG-llm-Qwen"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-08","event":"repository_created","utc":"2026-11-08T02:59:58Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/tomoniyukiwo/RAG-llm-Qwen","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-08T03-19-38-653514Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# RAG-llm-Qwen
+
+Задача не указана · 2026-11-08 · tomoniyukiwo
+
+[Карточка и README](https://huggingface.co/tomoniyukiwo/RAG-llm-Qwen) · [Файлы](https://huggingface.co/tomoniyukiwo/RAG-llm-Qwen/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-10/55/ken11--decider-ja-0.5b-v1-2611"
+title: "decider-ja-0.5b-v1-2611"
+name: "decider-ja-0.5b-v1-2611"
+author: "ken11"
+author_role: "repository_owner"
+hf_id: "ken11/decider-ja-0.5b-v1-2611"
+info_url: "https://huggingface.co/ken11/decider-ja-0.5b-v1-2611"
+research: []
+repositories: ["https://huggingface.co/ken11/decider-ja-0.5b-v1-2611"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация текста"
+modalities: {"input":["text"],"output":["labels"]}
+weights: ["safetensors","gguf"]
+base_model: null
+license: null
+history: [{"date":"2026-11-10","event":"repository_created","utc":"2026-11-10T16:36:05Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ken11/decider-ja-0.5b-v1-2611","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-10T17-22-11-303025Z.csv"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# decider-ja-0.5b-v1-2611
+
+Классификация текста · 2026-11-10 · ken11
+
+[Карточка и README](https://huggingface.co/ken11/decider-ja-0.5b-v1-2611) · [Файлы](https://huggingface.co/ken11/decider-ja-0.5b-v1-2611/tree/main) · [День](../../README.md)

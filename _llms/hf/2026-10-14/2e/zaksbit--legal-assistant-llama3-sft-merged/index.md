@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-14/2e/zaksbit--legal-assistant-llama3-sft-merged"
+title: "legal-assistant-llama3-sft-merged"
+name: "legal-assistant-llama3-sft-merged"
+author: "zaksbit"
+author_role: "repository_owner"
+hf_id: "zaksbit/legal-assistant-llama3-sft-merged"
+info_url: "https://huggingface.co/zaksbit/legal-assistant-llama3-sft-merged"
+research: []
+repositories: ["https://huggingface.co/zaksbit/legal-assistant-llama3-sft-merged"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "unsloth/Llama-3.2-3B-Instruct-bnb-4bit"
+license: null
+history: [{"date":"2026-10-14","event":"repository_created","utc":"2026-10-14T13:04:07Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/zaksbit/legal-assistant-llama3-sft-merged","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-14T13-21-44-925365Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# legal-assistant-llama3-sft-merged
+
+Генерация текста · 2026-10-14 · zaksbit
+
+[Карточка и README](https://huggingface.co/zaksbit/legal-assistant-llama3-sft-merged) · [Файлы](https://huggingface.co/zaksbit/legal-assistant-llama3-sft-merged/tree/main) · [День](../../README.md)

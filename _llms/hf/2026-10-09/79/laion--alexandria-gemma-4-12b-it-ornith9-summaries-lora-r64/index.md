@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-10-09/79/laion--alexandria-gemma-4-12b-it-ornith9-summaries-lora-r64"
+title: "Alexandria-Gemma-4-12B-it-Ornith9-Summaries-LoRA-r64"
+name: "Alexandria-Gemma-4-12B-it-Ornith9-Summaries-LoRA-r64"
+author: "laion"
+author_role: "repository_owner"
+hf_id: "laion/Alexandria-Gemma-4-12B-it-Ornith9-Summaries-LoRA-r64"
+info_url: "https://huggingface.co/laion/Alexandria-Gemma-4-12B-it-Ornith9-Summaries-LoRA-r64"
+research: ["https://arxiv.org/abs/2502.19413"]
+repositories: ["https://huggingface.co/laion/Alexandria-Gemma-4-12B-it-Ornith9-Summaries-LoRA-r64"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-09","event":"repository_created","utc":"2026-10-09T23:24:41Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/laion/Alexandria-Gemma-4-12B-it-Ornith9-Summaries-LoRA-r64","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-10T00-19-09-357009Z.csv"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# Alexandria-Gemma-4-12B-it-Ornith9-Summaries-LoRA-r64
+
+Генерация текста · 2026-10-09 · laion
+
+[Карточка и README](https://huggingface.co/laion/Alexandria-Gemma-4-12B-it-Ornith9-Summaries-LoRA-r64) · [Файлы](https://huggingface.co/laion/Alexandria-Gemma-4-12B-it-Ornith9-Summaries-LoRA-r64/tree/main) · [День](../../README.md)
+
+[arXiv 2502.19413](https://arxiv.org/abs/2502.19413)

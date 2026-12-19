@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-06/2b/gregcmartin--qwen4-35b-a3b-looped-mtp-mlx"
+title: "Qwen4-35B-A3B-Looped-MTP-MLX"
+name: "Qwen4-35B-A3B-Looped-MTP-MLX"
+author: "gregcmartin"
+author_role: "repository_owner"
+hf_id: "gregcmartin/Qwen4-35B-A3B-Looped-MTP-MLX"
+info_url: "https://huggingface.co/gregcmartin/Qwen4-35B-A3B-Looped-MTP-MLX"
+research: []
+repositories: ["https://huggingface.co/gregcmartin/Qwen4-35B-A3B-Looped-MTP-MLX"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T04:22:19Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/gregcmartin/Qwen4-35B-A3B-Looped-MTP-MLX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T05-22-26-634731Z.csv"]
+tags: ["models","catalog","lora"]
+status: "catalog"
+---
+
+# Qwen4-35B-A3B-Looped-MTP-MLX
+
+Генерация текста · 2026-12-06 · gregcmartin
+
+[Карточка и README](https://huggingface.co/gregcmartin/Qwen4-35B-A3B-Looped-MTP-MLX) · [Файлы](https://huggingface.co/gregcmartin/Qwen4-35B-A3B-Looped-MTP-MLX/tree/main) · [День](../../README.md)

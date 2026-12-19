@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-20/49/miiche--ovon-qwen38rl-grpo14-step0009"
+title: "OVON-qwen38rl-GRPO14-step0009"
+name: "OVON-qwen38rl-GRPO14-step0009"
+author: "Miiche"
+author_role: "repository_owner"
+hf_id: "Miiche/OVON-qwen38rl-GRPO14-step0009"
+info_url: "https://huggingface.co/Miiche/OVON-qwen38rl-GRPO14-step0009"
+research: []
+repositories: ["https://huggingface.co/Miiche/OVON-qwen38rl-GRPO14-step0009"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-20","event":"repository_created","utc":"2026-11-20T22:16:32Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Miiche/OVON-qwen38rl-GRPO14-step0009","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-20T22-20-40-224113Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# OVON-qwen38rl-GRPO14-step0009
+
+Задача не указана · 2026-11-20 · Miiche
+
+[Карточка и README](https://huggingface.co/Miiche/OVON-qwen38rl-GRPO14-step0009) · [Файлы](https://huggingface.co/Miiche/OVON-qwen38rl-GRPO14-step0009/tree/main) · [День](../../README.md)

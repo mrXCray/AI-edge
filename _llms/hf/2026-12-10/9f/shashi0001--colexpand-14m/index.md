@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-10/9f/shashi0001--colexpand-14m"
+title: "colexpand-14m"
+name: "colexpand-14m"
+author: "shashi0001"
+author_role: "repository_owner"
+hf_id: "shashi0001/colexpand-14m"
+info_url: "https://huggingface.co/shashi0001/colexpand-14m"
+research: []
+repositories: ["https://huggingface.co/shashi0001/colexpand-14m"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "EleutherAI/pythia-14m"
+license: null
+history: [{"date":"2026-12-10","event":"repository_created","utc":"2026-12-10T15:43:19Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/shashi0001/colexpand-14m","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-10T16-19-08-617559Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# colexpand-14m
+
+Генерация текста · 2026-12-10 · shashi0001
+
+[Карточка и README](https://huggingface.co/shashi0001/colexpand-14m) · [Файлы](https://huggingface.co/shashi0001/colexpand-14m/tree/main) · [День](../../README.md)

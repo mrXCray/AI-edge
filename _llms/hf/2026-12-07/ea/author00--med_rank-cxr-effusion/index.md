@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-07/ea/author00--med_rank-cxr-effusion"
+title: "med_rank-cxr-effusion"
+name: "med_rank-cxr-effusion"
+author: "author00"
+author_role: "repository_owner"
+hf_id: "author00/med_rank-cxr-effusion"
+info_url: "https://huggingface.co/author00/med_rank-cxr-effusion"
+research: []
+repositories: ["https://huggingface.co/author00/med_rank-cxr-effusion"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация изображений"
+modalities: {"input":["image"],"output":["labels"]}
+weights: ["pytorch"]
+base_model: null
+license: "mit"
+history: [{"date":"2026-12-07","event":"repository_created","utc":"2026-12-07T17:32:50Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/author00/med_rank-cxr-effusion","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-07T18-20-03-555127Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# med_rank-cxr-effusion
+
+Классификация изображений · 2026-12-07 · author00
+
+[Карточка и README](https://huggingface.co/author00/med_rank-cxr-effusion) · [Файлы](https://huggingface.co/author00/med_rank-cxr-effusion/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-29/9f/xylolabs--tess-4.5-26b-a3b-mlx"
+title: "Tess-4.5-26B-A3B-MLX"
+name: "Tess-4.5-26B-A3B-MLX"
+author: "Xylolabs"
+author_role: "repository_owner"
+hf_id: "Xylolabs/Tess-4.5-26B-A3B-MLX"
+info_url: "https://huggingface.co/Xylolabs/Tess-4.5-26B-A3B-MLX"
+research: []
+repositories: ["https://huggingface.co/Xylolabs/Tess-4.5-26B-A3B-MLX"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "migtissera/Tess-4.5-26B-A3B"
+license: "apache-2.0"
+history: [{"date":"2026-11-29","event":"repository_created","utc":"2026-11-29T00:46:50Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Xylolabs/Tess-4.5-26B-A3B-MLX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-29T01-19-11-903617Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Tess-4.5-26B-A3B-MLX
+
+Генерация текста · 2026-11-29 · Xylolabs
+
+[Карточка и README](https://huggingface.co/Xylolabs/Tess-4.5-26B-A3B-MLX) · [Файлы](https://huggingface.co/Xylolabs/Tess-4.5-26B-A3B-MLX/tree/main) · [День](../../README.md)

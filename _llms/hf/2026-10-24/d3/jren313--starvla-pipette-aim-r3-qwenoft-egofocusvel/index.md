@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-24/d3/jren313--starvla-pipette-aim-r3-qwenoft-egofocusvel"
+title: "starvla-pipette-aim-r3-qwenoft-egofocusvel"
+name: "starvla-pipette-aim-r3-qwenoft-egofocusvel"
+author: "jren313"
+author_role: "repository_owner"
+hf_id: "jren313/starvla-pipette-aim-r3-qwenoft-egofocusvel"
+info_url: "https://huggingface.co/jren313/starvla-pipette-aim-r3-qwenoft-egofocusvel"
+research: []
+repositories: ["https://huggingface.co/jren313/starvla-pipette-aim-r3-qwenoft-egofocusvel"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-24","event":"repository_created","utc":"2026-10-24T22:58:40Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/jren313/starvla-pipette-aim-r3-qwenoft-egofocusvel","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-24T23-19-11-414812Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# starvla-pipette-aim-r3-qwenoft-egofocusvel
+
+Задача не указана · 2026-10-24 · jren313
+
+[Карточка и README](https://huggingface.co/jren313/starvla-pipette-aim-r3-qwenoft-egofocusvel) · [Файлы](https://huggingface.co/jren313/starvla-pipette-aim-r3-qwenoft-egofocusvel/tree/main) · [День](../../README.md)

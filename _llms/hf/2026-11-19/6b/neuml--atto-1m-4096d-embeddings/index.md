@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-19/6b/neuml--atto-1m-4096d-embeddings"
+title: "atto-1m-4096d-embeddings"
+name: "atto-1m-4096d-embeddings"
+author: "NeuML"
+author_role: "repository_owner"
+hf_id: "NeuML/atto-1m-4096d-embeddings"
+info_url: "https://huggingface.co/NeuML/atto-1m-4096d-embeddings"
+research: []
+repositories: ["https://huggingface.co/NeuML/atto-1m-4096d-embeddings"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Извлечение признаков"
+modalities: {"input":[],"output":["embedding"]}
+weights: ["safetensors"]
+base_model: "NeuML/atto-1m-4096d"
+license: null
+history: [{"date":"2026-11-19","event":"repository_created","utc":"2026-11-19T14:52:13Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/NeuML/atto-1m-4096d-embeddings","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-19T15-19-02-071254Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# atto-1m-4096d-embeddings
+
+Извлечение признаков · 2026-11-19 · NeuML
+
+[Карточка и README](https://huggingface.co/NeuML/atto-1m-4096d-embeddings) · [Файлы](https://huggingface.co/NeuML/atto-1m-4096d-embeddings/tree/main) · [День](../../README.md)

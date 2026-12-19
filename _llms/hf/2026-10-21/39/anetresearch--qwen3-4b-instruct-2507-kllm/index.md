@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-21/39/anetresearch--qwen3-4b-instruct-2507-kllm"
+title: "Qwen3-4B-Instruct-2507-kllm"
+name: "Qwen3-4B-Instruct-2507-kllm"
+author: "ANetResearch"
+author_role: "repository_owner"
+hf_id: "ANetResearch/Qwen3-4B-Instruct-2507-kllm"
+info_url: "https://huggingface.co/ANetResearch/Qwen3-4B-Instruct-2507-kllm"
+research: []
+repositories: ["https://huggingface.co/ANetResearch/Qwen3-4B-Instruct-2507-kllm"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "Qwen/Qwen3-4B-Instruct-2507"
+license: "apache-2.0"
+history: [{"date":"2026-10-21","event":"repository_created","utc":"2026-10-21T17:33:26Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ANetResearch/Qwen3-4B-Instruct-2507-kllm","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-21T18-20-52-101344Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Qwen3-4B-Instruct-2507-kllm
+
+Задача не указана · 2026-10-21 · ANetResearch
+
+[Карточка и README](https://huggingface.co/ANetResearch/Qwen3-4B-Instruct-2507-kllm) · [Файлы](https://huggingface.co/ANetResearch/Qwen3-4B-Instruct-2507-kllm/tree/main) · [День](../../README.md)

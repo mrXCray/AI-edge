@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-04/3f/quant-mind--qwen4-35b-a3b-dflash2-w4a16"
+title: "Qwen4-35B-A3B-DFlash2-W4A16"
+name: "Qwen4-35B-A3B-DFlash2-W4A16"
+author: "quant-mind"
+author_role: "repository_owner"
+hf_id: "quant-mind/Qwen4-35B-A3B-DFlash2-W4A16"
+info_url: "https://huggingface.co/quant-mind/Qwen4-35B-A3B-DFlash2-W4A16"
+research: []
+repositories: ["https://huggingface.co/quant-mind/Qwen4-35B-A3B-DFlash2-W4A16"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "RadixArk/Qwen4-35B-A3B-Dflash2"
+license: null
+history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T17:00:43Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/quant-mind/Qwen4-35B-A3B-DFlash2-W4A16","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-04T17-19-10-297824Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Qwen4-35B-A3B-DFlash2-W4A16
+
+Генерация текста · 2026-12-04 · quant-mind
+
+[Карточка и README](https://huggingface.co/quant-mind/Qwen4-35B-A3B-DFlash2-W4A16) · [Файлы](https://huggingface.co/quant-mind/Qwen4-35B-A3B-DFlash2-W4A16/tree/main) · [День](../../README.md)

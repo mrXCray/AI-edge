@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-16/13/namuax--hvme-core-1.5b"
+title: "hvme-core-1.5b"
+name: "hvme-core-1.5b"
+author: "namuax"
+author_role: "repository_owner"
+hf_id: "namuax/hvme-core-1.5b"
+info_url: "https://huggingface.co/namuax/hvme-core-1.5b"
+research: []
+repositories: ["https://huggingface.co/namuax/hvme-core-1.5b"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T03:07:30Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/namuax/hvme-core-1.5b","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-16T03-18-51-832508Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# hvme-core-1.5b
+
+Генерация текста · 2026-12-16 · namuax
+
+[Карточка и README](https://huggingface.co/namuax/hvme-core-1.5b) · [Файлы](https://huggingface.co/namuax/hvme-core-1.5b/tree/main) · [День](../../README.md)

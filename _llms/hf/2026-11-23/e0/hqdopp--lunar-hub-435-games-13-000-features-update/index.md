@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-23/e0/hqdopp--lunar-hub-435-games-13-000-features-update"
+title: "lunar-hub-435-games-13-000-features-update"
+name: "lunar-hub-435-games-13-000-features-update"
+author: "hqdopp"
+author_role: "repository_owner"
+hf_id: "hqdopp/lunar-hub-435-games-13-000-features-update"
+info_url: "https://huggingface.co/hqdopp/lunar-hub-435-games-13-000-features-update"
+research: []
+repositories: ["https://huggingface.co/hqdopp/lunar-hub-435-games-13-000-features-update"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-23","event":"repository_created","utc":"2026-11-23T22:49:51Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/hqdopp/lunar-hub-435-games-13-000-features-update","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-23T23-21-33-345082Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# lunar-hub-435-games-13-000-features-update
+
+Задача не указана · 2026-11-23 · hqdopp
+
+[Карточка и README](https://huggingface.co/hqdopp/lunar-hub-435-games-13-000-features-update) · [Файлы](https://huggingface.co/hqdopp/lunar-hub-435-games-13-000-features-update/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-20/c5/mradermacher--gemma-4-31b-novel-merged-gguf"
+title: "gemma-4-31b-novel-merged-GGUF"
+name: "gemma-4-31b-novel-merged-GGUF"
+author: "mradermacher"
+author_role: "repository_owner"
+hf_id: "mradermacher/gemma-4-31b-novel-merged-GGUF"
+info_url: "https://huggingface.co/mradermacher/gemma-4-31b-novel-merged-GGUF"
+research: []
+repositories: ["https://huggingface.co/mradermacher/gemma-4-31b-novel-merged-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: null
+license: null
+history: [{"date":"2026-10-20","event":"repository_created","utc":"2026-10-20T16:47:03Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mradermacher/gemma-4-31b-novel-merged-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-20T17-19-05-136926Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# gemma-4-31b-novel-merged-GGUF
+
+Задача не указана · 2026-10-20 · mradermacher
+
+[Карточка и README](https://huggingface.co/mradermacher/gemma-4-31b-novel-merged-GGUF) · [Файлы](https://huggingface.co/mradermacher/gemma-4-31b-novel-merged-GGUF/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-18/59/dreamstarpaint--qcl-loop"
+title: "QCL-Loop"
+name: "QCL-Loop"
+author: "DreamStarPaint"
+author_role: "repository_owner"
+hf_id: "DreamStarPaint/QCL-Loop"
+info_url: "https://huggingface.co/DreamStarPaint/QCL-Loop"
+research: []
+repositories: ["https://huggingface.co/DreamStarPaint/QCL-Loop"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T13:35:41Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/DreamStarPaint/QCL-Loop","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-18T14-21-45-836916Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# QCL-Loop
+
+Задача не указана · 2026-12-18 · DreamStarPaint
+
+[Карточка и README](https://huggingface.co/DreamStarPaint/QCL-Loop) · [Файлы](https://huggingface.co/DreamStarPaint/QCL-Loop/tree/main) · [День](../../README.md)

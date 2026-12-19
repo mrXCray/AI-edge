@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-01/a9/56m--mathqwen_3"
+title: "MathQwen_3"
+name: "MathQwen_3"
+author: "56m"
+author_role: "repository_owner"
+hf_id: "56m/MathQwen_3"
+info_url: "https://huggingface.co/56m/MathQwen_3"
+research: []
+repositories: ["https://huggingface.co/56m/MathQwen_3"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors","gguf"]
+base_model: null
+license: null
+history: [{"date":"2026-11-01","event":"repository_created","utc":"2026-11-01T08:56:19Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/56m/MathQwen_3","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-01T09-18-17-87904Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# MathQwen_3
+
+Задача не указана · 2026-11-01 · 56m
+
+[Карточка и README](https://huggingface.co/56m/MathQwen_3) · [Файлы](https://huggingface.co/56m/MathQwen_3/tree/main) · [День](../../README.md)

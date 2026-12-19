@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-10/77/binu04--pegasus-samsum"
+title: "pegasus-samsum"
+name: "pegasus-samsum"
+author: "binu04"
+author_role: "repository_owner"
+hf_id: "binu04/pegasus-samsum"
+info_url: "https://huggingface.co/binu04/pegasus-samsum"
+research: []
+repositories: ["https://huggingface.co/binu04/pegasus-samsum"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Преобразование текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "google/pegasus-cnn_dailymail"
+license: null
+history: [{"date":"2026-10-10","event":"repository_created","utc":"2026-10-10T16:26:04Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/binu04/pegasus-samsum","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-10T17-21-06-820967Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# pegasus-samsum
+
+Преобразование текста · 2026-10-10 · binu04
+
+[Карточка и README](https://huggingface.co/binu04/pegasus-samsum) · [Файлы](https://huggingface.co/binu04/pegasus-samsum/tree/main) · [День](../../README.md)

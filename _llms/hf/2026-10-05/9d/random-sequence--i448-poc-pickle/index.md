@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-05/9d/random-sequence--i448-poc-pickle"
+title: "i448-poc-pickle"
+name: "i448-poc-pickle"
+author: "random-sequence"
+author_role: "repository_owner"
+hf_id: "random-sequence/i448-poc-pickle"
+info_url: "https://huggingface.co/random-sequence/i448-poc-pickle"
+research: []
+repositories: ["https://huggingface.co/random-sequence/i448-poc-pickle"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["pytorch"]
+base_model: null
+license: null
+history: [{"date":"2026-10-05","event":"repository_created","utc":"2026-10-05T19:47:29Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/random-sequence/i448-poc-pickle","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-05T20-19-33-253142Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# i448-poc-pickle
+
+Задача не указана · 2026-10-05 · random-sequence
+
+[Карточка и README](https://huggingface.co/random-sequence/i448-poc-pickle) · [Файлы](https://huggingface.co/random-sequence/i448-poc-pickle/tree/main) · [День](../../README.md)

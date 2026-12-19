@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-03/66/dumblad--legal-bpe-tokenizer-phase1-v2"
+title: "legal-bpe-tokenizer-phase1-v2"
+name: "legal-bpe-tokenizer-phase1-v2"
+author: "DumbLad"
+author_role: "repository_owner"
+hf_id: "DumbLad/legal-bpe-tokenizer-phase1-v2"
+info_url: "https://huggingface.co/DumbLad/legal-bpe-tokenizer-phase1-v2"
+research: []
+repositories: ["https://huggingface.co/DumbLad/legal-bpe-tokenizer-phase1-v2"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-03","event":"repository_created","utc":"2026-10-03T16:23:43Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/DumbLad/legal-bpe-tokenizer-phase1-v2","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-03T17-20-38-515295Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# legal-bpe-tokenizer-phase1-v2
+
+Задача не указана · 2026-10-03 · DumbLad
+
+[Карточка и README](https://huggingface.co/DumbLad/legal-bpe-tokenizer-phase1-v2) · [Файлы](https://huggingface.co/DumbLad/legal-bpe-tokenizer-phase1-v2/tree/main) · [День](../../README.md)

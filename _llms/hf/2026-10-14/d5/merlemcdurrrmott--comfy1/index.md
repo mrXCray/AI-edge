@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-14/d5/merlemcdurrrmott--comfy1"
+title: "Comfy1"
+name: "Comfy1"
+author: "merlemcdurrrmott"
+author_role: "repository_owner"
+hf_id: "merlemcdurrrmott/Comfy1"
+info_url: "https://huggingface.co/merlemcdurrrmott/Comfy1"
+research: []
+repositories: ["https://huggingface.co/merlemcdurrrmott/Comfy1"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-14","event":"repository_created","utc":"2026-10-14T17:34:33Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/merlemcdurrrmott/Comfy1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-14T18-21-05-805258Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Comfy1
+
+Задача не указана · 2026-10-14 · merlemcdurrrmott
+
+[Карточка и README](https://huggingface.co/merlemcdurrrmott/Comfy1) · [Файлы](https://huggingface.co/merlemcdurrrmott/Comfy1/tree/main) · [День](../../README.md)

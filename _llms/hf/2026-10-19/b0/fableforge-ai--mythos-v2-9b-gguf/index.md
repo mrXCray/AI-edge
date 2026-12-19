@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-19/b0/fableforge-ai--mythos-v2-9b-gguf"
+title: "Mythos-V2-9B-GGUF"
+name: "Mythos-V2-9B-GGUF"
+author: "fableforge-ai"
+author_role: "repository_owner"
+hf_id: "fableforge-ai/Mythos-V2-9B-GGUF"
+info_url: "https://huggingface.co/fableforge-ai/Mythos-V2-9B-GGUF"
+research: []
+repositories: ["https://huggingface.co/fableforge-ai/Mythos-V2-9B-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-19","event":"repository_created","utc":"2026-10-19T23:46:34Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/fableforge-ai/Mythos-V2-9B-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-20T00-19-13-783808Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Mythos-V2-9B-GGUF
+
+Задача не указана · 2026-10-19 · fableforge-ai
+
+[Карточка и README](https://huggingface.co/fableforge-ai/Mythos-V2-9B-GGUF) · [Файлы](https://huggingface.co/fableforge-ai/Mythos-V2-9B-GGUF/tree/main) · [День](../../README.md)

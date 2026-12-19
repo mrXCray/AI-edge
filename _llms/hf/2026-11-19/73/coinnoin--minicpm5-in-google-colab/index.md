@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-19/73/coinnoin--minicpm5-in-google-colab"
+title: "MiniCPM5-in-Google-Colab"
+name: "MiniCPM5-in-Google-Colab"
+author: "coinnoin"
+author_role: "repository_owner"
+hf_id: "coinnoin/MiniCPM5-in-Google-Colab"
+info_url: "https://huggingface.co/coinnoin/MiniCPM5-in-Google-Colab"
+research: []
+repositories: ["https://huggingface.co/coinnoin/MiniCPM5-in-Google-Colab"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-19","event":"repository_created","utc":"2026-11-19T13:51:30Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/coinnoin/MiniCPM5-in-Google-Colab","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-19T14-19-43-763282Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# MiniCPM5-in-Google-Colab
+
+Задача не указана · 2026-11-19 · coinnoin
+
+[Карточка и README](https://huggingface.co/coinnoin/MiniCPM5-in-Google-Colab) · [Файлы](https://huggingface.co/coinnoin/MiniCPM5-in-Google-Colab/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-11/af/smonse--microduck-sprint-hill_climb_first"
+title: "microduck-sprint-hill_climb_first"
+name: "microduck-sprint-hill_climb_first"
+author: "SmonSE"
+author_role: "repository_owner"
+hf_id: "SmonSE/microduck-sprint-hill_climb_first"
+info_url: "https://huggingface.co/SmonSE/microduck-sprint-hill_climb_first"
+research: []
+repositories: ["https://huggingface.co/SmonSE/microduck-sprint-hill_climb_first"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Обучение с подкреплением"
+modalities: {"input":[],"output":[]}
+weights: ["onnx"]
+base_model: null
+license: null
+history: [{"date":"2026-11-11","event":"repository_created","utc":"2026-11-11T08:34:51Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/SmonSE/microduck-sprint-hill_climb_first","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-11T09-22-10-006057Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# microduck-sprint-hill_climb_first
+
+Обучение с подкреплением · 2026-11-11 · SmonSE
+
+[Карточка и README](https://huggingface.co/SmonSE/microduck-sprint-hill_climb_first) · [Файлы](https://huggingface.co/SmonSE/microduck-sprint-hill_climb_first/tree/main) · [День](../../README.md)

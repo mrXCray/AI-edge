@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-06/05/ziv231312--og"
+title: "og"
+name: "og"
+author: "ziv231312"
+author_role: "repository_owner"
+hf_id: "ziv231312/og"
+info_url: "https://huggingface.co/ziv231312/og"
+research: []
+repositories: ["https://huggingface.co/ziv231312/og"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-06","event":"repository_created","utc":"2026-11-06T22:26:22Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ziv231312/og","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-06T23-19-55-419115Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# og
+
+Задача не указана · 2026-11-06 · ziv231312
+
+[Карточка и README](https://huggingface.co/ziv231312/og) · [Файлы](https://huggingface.co/ziv231312/og/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-12/49/openbloom--runtime-releases"
+title: "runtime-releases"
+name: "runtime-releases"
+author: "OpenBloom"
+author_role: "repository_owner"
+hf_id: "OpenBloom/runtime-releases"
+info_url: "https://huggingface.co/OpenBloom/runtime-releases"
+research: []
+repositories: ["https://huggingface.co/OpenBloom/runtime-releases"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "other"
+history: [{"date":"2026-11-12","event":"repository_created","utc":"2026-11-12T00:39:09Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/OpenBloom/runtime-releases","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-12T01-19-02-653303Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# runtime-releases
+
+Задача не указана · 2026-11-12 · OpenBloom
+
+[Карточка и README](https://huggingface.co/OpenBloom/runtime-releases) · [Файлы](https://huggingface.co/OpenBloom/runtime-releases/tree/main) · [День](../../README.md)

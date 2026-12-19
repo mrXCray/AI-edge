@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-10/58/lakelee--2026e-anticipation-v5-lf-c0-internvl"
+title: "2026e-anticipation-v5-lf-c0-internvl"
+name: "2026e-anticipation-v5-lf-c0-internvl"
+author: "lakelee"
+author_role: "repository_owner"
+hf_id: "lakelee/2026e-anticipation-v5-lf-c0-internvl"
+info_url: "https://huggingface.co/lakelee/2026e-anticipation-v5-lf-c0-internvl"
+research: []
+repositories: ["https://huggingface.co/lakelee/2026e-anticipation-v5-lf-c0-internvl"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "OpenGVLab/InternVL3_5-8B-HF"
+license: null
+history: [{"date":"2026-11-10","event":"repository_created","utc":"2026-11-10T22:28:31Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/lakelee/2026e-anticipation-v5-lf-c0-internvl","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-10T23-20-03-787456Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# 2026e-anticipation-v5-lf-c0-internvl
+
+Задача не указана · 2026-11-10 · lakelee
+
+[Карточка и README](https://huggingface.co/lakelee/2026e-anticipation-v5-lf-c0-internvl) · [Файлы](https://huggingface.co/lakelee/2026e-anticipation-v5-lf-c0-internvl/tree/main) · [День](../../README.md)

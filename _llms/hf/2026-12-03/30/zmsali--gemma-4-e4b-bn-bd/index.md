@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-03/30/zmsali--gemma-4-e4b-bn-bd"
+title: "gemma-4-e4b-bn-bd"
+name: "gemma-4-e4b-bn-bd"
+author: "zmsali"
+author_role: "repository_owner"
+hf_id: "zmsali/gemma-4-e4b-bn-bd"
+info_url: "https://huggingface.co/zmsali/gemma-4-e4b-bn-bd"
+research: []
+repositories: ["https://huggingface.co/zmsali/gemma-4-e4b-bn-bd"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T07:40:14Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/zmsali/gemma-4-e4b-bn-bd","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-03T08-23-15-865642Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# gemma-4-e4b-bn-bd
+
+Задача не указана · 2026-12-03 · zmsali
+
+[Карточка и README](https://huggingface.co/zmsali/gemma-4-e4b-bn-bd) · [Файлы](https://huggingface.co/zmsali/gemma-4-e4b-bn-bd/tree/main) · [День](../../README.md)

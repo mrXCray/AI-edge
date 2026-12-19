@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-18/d2/ilham69--itr-r12i4-1005-8f1b5840-ship"
+title: "itr-r12i4-1005-8f1b5840-ship"
+name: "itr-r12i4-1005-8f1b5840-ship"
+author: "Ilham69"
+author_role: "repository_owner"
+hf_id: "Ilham69/itr-r12i4-1005-8f1b5840-ship"
+info_url: "https://huggingface.co/Ilham69/itr-r12i4-1005-8f1b5840-ship"
+research: []
+repositories: ["https://huggingface.co/Ilham69/itr-r12i4-1005-8f1b5840-ship"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-18","event":"repository_created","utc":"2026-10-18T07:34:37Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Ilham69/itr-r12i4-1005-8f1b5840-ship","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-18T08-22-50-982462Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# itr-r12i4-1005-8f1b5840-ship
+
+Задача не указана · 2026-10-18 · Ilham69
+
+[Карточка и README](https://huggingface.co/Ilham69/itr-r12i4-1005-8f1b5840-ship) · [Файлы](https://huggingface.co/Ilham69/itr-r12i4-1005-8f1b5840-ship/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-14/97/heisenberge--llama-2-70b-8-layers"
+title: "Llama-2-70b-8-layers"
+name: "Llama-2-70b-8-layers"
+author: "Heisenberge"
+author_role: "repository_owner"
+hf_id: "Heisenberge/Llama-2-70b-8-layers"
+info_url: "https://huggingface.co/Heisenberge/Llama-2-70b-8-layers"
+research: []
+repositories: ["https://huggingface.co/Heisenberge/Llama-2-70b-8-layers"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-14","event":"repository_created","utc":"2026-10-14T12:46:19Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Heisenberge/Llama-2-70b-8-layers","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-14T13-21-44-925365Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Llama-2-70b-8-layers
+
+Задача не указана · 2026-10-14 · Heisenberge
+
+[Карточка и README](https://huggingface.co/Heisenberge/Llama-2-70b-8-layers) · [Файлы](https://huggingface.co/Heisenberge/Llama-2-70b-8-layers/tree/main) · [День](../../README.md)

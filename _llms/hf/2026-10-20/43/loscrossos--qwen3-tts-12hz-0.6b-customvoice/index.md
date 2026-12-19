@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-10-20/43/loscrossos--qwen3-tts-12hz-0.6b-customvoice"
+title: "Qwen3-TTS-12Hz-0.6B-CustomVoice"
+name: "Qwen3-TTS-12Hz-0.6B-CustomVoice"
+author: "loscrossos"
+author_role: "repository_owner"
+hf_id: "loscrossos/Qwen3-TTS-12Hz-0.6B-CustomVoice"
+info_url: "https://huggingface.co/loscrossos/Qwen3-TTS-12Hz-0.6B-CustomVoice"
+research: ["https://arxiv.org/abs/2601.15621"]
+repositories: ["https://huggingface.co/loscrossos/Qwen3-TTS-12Hz-0.6B-CustomVoice"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Синтез речи"
+modalities: {"input":["text"],"output":["audio"]}
+weights: ["safetensors"]
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-10-20","event":"repository_created","utc":"2026-10-20T16:23:47Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/loscrossos/Qwen3-TTS-12Hz-0.6B-CustomVoice","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-20T17-19-05-136926Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Qwen3-TTS-12Hz-0.6B-CustomVoice
+
+Синтез речи · 2026-10-20 · loscrossos
+
+[Карточка и README](https://huggingface.co/loscrossos/Qwen3-TTS-12Hz-0.6B-CustomVoice) · [Файлы](https://huggingface.co/loscrossos/Qwen3-TTS-12Hz-0.6B-CustomVoice/tree/main) · [День](../../README.md)
+
+[arXiv 2601.15621](https://arxiv.org/abs/2601.15621)

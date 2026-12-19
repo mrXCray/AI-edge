@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-11/6a/s3ckn11g0r--crown-krea2-douyin-babe-ootd"
+title: "CROWN-Krea2-Douyin-Babe-OOTD"
+name: "CROWN-Krea2-Douyin-Babe-OOTD"
+author: "S3ckn11g0r"
+author_role: "repository_owner"
+hf_id: "S3ckn11g0r/CROWN-Krea2-Douyin-Babe-OOTD"
+info_url: "https://huggingface.co/S3ckn11g0r/CROWN-Krea2-Douyin-Babe-OOTD"
+research: []
+repositories: ["https://huggingface.co/S3ckn11g0r/CROWN-Krea2-Douyin-Babe-OOTD"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация изображений"
+modalities: {"input":["text"],"output":["image"]}
+weights: []
+base_model: null
+license: "other"
+history: [{"date":"2026-11-11","event":"repository_created","utc":"2026-11-11T09:22:25Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/S3ckn11g0r/CROWN-Krea2-Douyin-Babe-OOTD","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-11T10-21-26-754482Z.csv"]
+tags: ["models","catalog","lora"]
+status: "catalog"
+---
+
+# CROWN-Krea2-Douyin-Babe-OOTD
+
+Генерация изображений · 2026-11-11 · S3ckn11g0r
+
+[Карточка и README](https://huggingface.co/S3ckn11g0r/CROWN-Krea2-Douyin-Babe-OOTD) · [Файлы](https://huggingface.co/S3ckn11g0r/CROWN-Krea2-Douyin-Babe-OOTD/tree/main) · [День](../../README.md)

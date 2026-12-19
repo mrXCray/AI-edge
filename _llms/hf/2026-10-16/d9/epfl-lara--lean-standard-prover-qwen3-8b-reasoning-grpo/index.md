@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-16/d9/epfl-lara--lean-standard-prover-qwen3-8b-reasoning-grpo"
+title: "lean-standard-prover-qwen3-8b-reasoning-grpo"
+name: "lean-standard-prover-qwen3-8b-reasoning-grpo"
+author: "EPFL-LARA"
+author_role: "repository_owner"
+hf_id: "EPFL-LARA/lean-standard-prover-qwen3-8b-reasoning-grpo"
+info_url: "https://huggingface.co/EPFL-LARA/lean-standard-prover-qwen3-8b-reasoning-grpo"
+research: []
+repositories: ["https://huggingface.co/EPFL-LARA/lean-standard-prover-qwen3-8b-reasoning-grpo"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-10-16","event":"repository_created","utc":"2026-10-16T23:39:44Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/EPFL-LARA/lean-standard-prover-qwen3-8b-reasoning-grpo","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-17T00-21-04-682908Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# lean-standard-prover-qwen3-8b-reasoning-grpo
+
+Генерация текста · 2026-10-16 · EPFL-LARA
+
+[Карточка и README](https://huggingface.co/EPFL-LARA/lean-standard-prover-qwen3-8b-reasoning-grpo) · [Файлы](https://huggingface.co/EPFL-LARA/lean-standard-prover-qwen3-8b-reasoning-grpo/tree/main) · [День](../../README.md)

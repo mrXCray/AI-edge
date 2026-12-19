@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-14/f1/jenny08311--co82b"
+title: "co82b"
+name: "co82b"
+author: "jenny08311"
+author_role: "repository_owner"
+hf_id: "jenny08311/co82b"
+info_url: "https://huggingface.co/jenny08311/co82b"
+research: []
+repositories: ["https://huggingface.co/jenny08311/co82b"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-14","event":"repository_created","utc":"2026-10-14T22:24:12Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/jenny08311/co82b","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-14T23-19-25-652564Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# co82b
+
+Задача не указана · 2026-10-14 · jenny08311
+
+[Карточка и README](https://huggingface.co/jenny08311/co82b) · [Файлы](https://huggingface.co/jenny08311/co82b/tree/main) · [День](../../README.md)

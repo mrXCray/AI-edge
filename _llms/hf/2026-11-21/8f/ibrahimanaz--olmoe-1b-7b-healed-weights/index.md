@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-21/8f/ibrahimanaz--olmoe-1b-7b-healed-weights"
+title: "olmoe-1b-7b-healed-weights"
+name: "olmoe-1b-7b-healed-weights"
+author: "IbrahimAnaz"
+author_role: "repository_owner"
+hf_id: "IbrahimAnaz/olmoe-1b-7b-healed-weights"
+info_url: "https://huggingface.co/IbrahimAnaz/olmoe-1b-7b-healed-weights"
+research: []
+repositories: ["https://huggingface.co/IbrahimAnaz/olmoe-1b-7b-healed-weights"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-21","event":"repository_created","utc":"2026-11-21T18:23:39Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/IbrahimAnaz/olmoe-1b-7b-healed-weights","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-21T19-18-52-345555Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# olmoe-1b-7b-healed-weights
+
+Задача не указана · 2026-11-21 · IbrahimAnaz
+
+[Карточка и README](https://huggingface.co/IbrahimAnaz/olmoe-1b-7b-healed-weights) · [Файлы](https://huggingface.co/IbrahimAnaz/olmoe-1b-7b-healed-weights/tree/main) · [День](../../README.md)

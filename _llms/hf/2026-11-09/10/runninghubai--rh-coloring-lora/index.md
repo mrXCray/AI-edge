@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-09/10/runninghubai--rh-coloring-lora"
+title: "rh-coloring-lora"
+name: "rh-coloring-lora"
+author: "RunningHubAI"
+author_role: "repository_owner"
+hf_id: "RunningHubAI/rh-coloring-lora"
+info_url: "https://huggingface.co/RunningHubAI/rh-coloring-lora"
+research: []
+repositories: ["https://huggingface.co/RunningHubAI/rh-coloring-lora"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-09","event":"repository_created","utc":"2026-11-09T01:17:01Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/RunningHubAI/rh-coloring-lora","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-09T01-22-03-850656Z.csv"]
+tags: ["models","catalog","lora"]
+status: "catalog"
+---
+
+# rh-coloring-lora
+
+Задача не указана · 2026-11-09 · RunningHubAI
+
+[Карточка и README](https://huggingface.co/RunningHubAI/rh-coloring-lora) · [Файлы](https://huggingface.co/RunningHubAI/rh-coloring-lora/tree/main) · [День](../../README.md)

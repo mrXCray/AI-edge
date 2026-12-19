@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-03/76/attila115--co179"
+title: "co179"
+name: "co179"
+author: "Attila115"
+author_role: "repository_owner"
+hf_id: "Attila115/co179"
+info_url: "https://huggingface.co/Attila115/co179"
+research: []
+repositories: ["https://huggingface.co/Attila115/co179"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-03","event":"repository_created","utc":"2026-10-03T21:07:33Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Attila115/co179","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-03T21-19-24-473108Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# co179
+
+Задача не указана · 2026-10-03 · Attila115
+
+[Карточка и README](https://huggingface.co/Attila115/co179) · [Файлы](https://huggingface.co/Attila115/co179/tree/main) · [День](../../README.md)

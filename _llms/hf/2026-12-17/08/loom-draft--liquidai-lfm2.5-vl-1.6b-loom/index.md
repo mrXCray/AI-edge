@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-17/08/loom-draft--liquidai-lfm2.5-vl-1.6b-loom"
+title: "LiquidAI-LFM2.5-VL-1.6B-loom"
+name: "LiquidAI-LFM2.5-VL-1.6B-loom"
+author: "loom-draft"
+author_role: "repository_owner"
+hf_id: "loom-draft/LiquidAI-LFM2.5-VL-1.6B-loom"
+info_url: "https://huggingface.co/loom-draft/LiquidAI-LFM2.5-VL-1.6B-loom"
+research: []
+repositories: ["https://huggingface.co/loom-draft/LiquidAI-LFM2.5-VL-1.6B-loom"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: "LiquidAI/LFM2.5-VL-1.6B-GGUF"
+license: "mit"
+history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T05:41:05Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/loom-draft/LiquidAI-LFM2.5-VL-1.6B-loom","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-17T06-20-07-015238Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# LiquidAI-LFM2.5-VL-1.6B-loom
+
+Задача не указана · 2026-12-17 · loom-draft
+
+[Карточка и README](https://huggingface.co/loom-draft/LiquidAI-LFM2.5-VL-1.6B-loom) · [Файлы](https://huggingface.co/loom-draft/LiquidAI-LFM2.5-VL-1.6B-loom/tree/main) · [День](../../README.md)

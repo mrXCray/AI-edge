@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-14/b7/litian2002--ledger-guardlong_r2-libero_10-guard_off-s0-t08"
+title: "ledger-guardlong_r2-libero_10-guard_off-s0-t08"
+name: "ledger-guardlong_r2-libero_10-guard_off-s0-t08"
+author: "Litian2002"
+author_role: "repository_owner"
+hf_id: "Litian2002/ledger-guardlong_r2-libero_10-guard_off-s0-t08"
+info_url: "https://huggingface.co/Litian2002/ledger-guardlong_r2-libero_10-guard_off-s0-t08"
+research: []
+repositories: ["https://huggingface.co/Litian2002/ledger-guardlong_r2-libero_10-guard_off-s0-t08"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-14","event":"repository_created","utc":"2026-11-14T16:27:27Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Litian2002/ledger-guardlong_r2-libero_10-guard_off-s0-t08","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-14T17-19-44-075775Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# ledger-guardlong_r2-libero_10-guard_off-s0-t08
+
+Задача не указана · 2026-11-14 · Litian2002
+
+[Карточка и README](https://huggingface.co/Litian2002/ledger-guardlong_r2-libero_10-guard_off-s0-t08) · [Файлы](https://huggingface.co/Litian2002/ledger-guardlong_r2-libero_10-guard_off-s0-t08/tree/main) · [День](../../README.md)

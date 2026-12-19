@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-21/e6/immiq--qwen3-asr-1.7b-orinfer-e8p-q4a8"
+title: "Qwen3-ASR-1.7B-Orinfer-E8P-Q4A8"
+name: "Qwen3-ASR-1.7B-Orinfer-E8P-Q4A8"
+author: "immiq"
+author_role: "repository_owner"
+hf_id: "immiq/Qwen3-ASR-1.7B-Orinfer-E8P-Q4A8"
+info_url: "https://huggingface.co/immiq/Qwen3-ASR-1.7B-Orinfer-E8P-Q4A8"
+research: []
+repositories: ["https://huggingface.co/immiq/Qwen3-ASR-1.7B-Orinfer-E8P-Q4A8"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Распознавание речи"
+modalities: {"input":["audio"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "Qwen/Qwen3-ASR-1.7B-hf"
+license: null
+history: [{"date":"2026-10-21","event":"repository_created","utc":"2026-10-21T06:25:46Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/immiq/Qwen3-ASR-1.7B-Orinfer-E8P-Q4A8","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-21T07-20-02-369342Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Qwen3-ASR-1.7B-Orinfer-E8P-Q4A8
+
+Распознавание речи · 2026-10-21 · immiq
+
+[Карточка и README](https://huggingface.co/immiq/Qwen3-ASR-1.7B-Orinfer-E8P-Q4A8) · [Файлы](https://huggingface.co/immiq/Qwen3-ASR-1.7B-Orinfer-E8P-Q4A8/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-06/0a/jingamin--openai-gpt-oss-20b-heretic-uncensored-neo-imatrix-gguf"
+title: "OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf"
+name: "OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf"
+author: "jingamin"
+author_role: "repository_owner"
+hf_id: "jingamin/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf"
+info_url: "https://huggingface.co/jingamin/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf"
+research: []
+repositories: ["https://huggingface.co/jingamin/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: null
+license: null
+history: [{"date":"2026-10-06","event":"repository_created","utc":"2026-10-06T18:21:31Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/jingamin/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-06T19-20-17-552202Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf
+
+Задача не указана · 2026-10-06 · jingamin
+
+[Карточка и README](https://huggingface.co/jingamin/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf) · [Файлы](https://huggingface.co/jingamin/OpenAi-GPT-oss-20b-HERETIC-uncensored-NEO-Imatrix-gguf/tree/main) · [День](../../README.md)

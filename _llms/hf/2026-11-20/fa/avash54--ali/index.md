@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-20/fa/avash54--ali"
+title: "Ali"
+name: "Ali"
+author: "avash54"
+author_role: "repository_owner"
+hf_id: "avash54/Ali"
+info_url: "https://huggingface.co/avash54/Ali"
+research: []
+repositories: ["https://huggingface.co/avash54/Ali"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "artistic-2.0"
+history: [{"date":"2026-11-20","event":"repository_created","utc":"2026-11-20T18:42:04Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/avash54/Ali","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-20T19-19-52-987997Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Ali
+
+Задача не указана · 2026-11-20 · avash54
+
+[Карточка и README](https://huggingface.co/avash54/Ali) · [Файлы](https://huggingface.co/avash54/Ali/tree/main) · [День](../../README.md)

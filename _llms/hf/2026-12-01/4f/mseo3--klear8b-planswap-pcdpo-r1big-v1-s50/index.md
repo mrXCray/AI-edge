@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-01/4f/mseo3--klear8b-planswap-pcdpo-r1big-v1-s50"
+title: "klear8b-planswap-pcdpo-r1big-v1-s50"
+name: "klear8b-planswap-pcdpo-r1big-v1-s50"
+author: "mseo3"
+author_role: "repository_owner"
+hf_id: "mseo3/klear8b-planswap-pcdpo-r1big-v1-s50"
+info_url: "https://huggingface.co/mseo3/klear8b-planswap-pcdpo-r1big-v1-s50"
+research: []
+repositories: ["https://huggingface.co/mseo3/klear8b-planswap-pcdpo-r1big-v1-s50"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "mseo3/klear8b-planfmt-sftg-v3orth-revm2v2-b36-noctr-brewster-s800"
+license: null
+history: [{"date":"2026-12-01","event":"repository_created","utc":"2026-12-01T20:20:55Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mseo3/klear8b-planswap-pcdpo-r1big-v1-s50","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-01T21-19-46-932052Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# klear8b-planswap-pcdpo-r1big-v1-s50
+
+Задача не указана · 2026-12-01 · mseo3
+
+[Карточка и README](https://huggingface.co/mseo3/klear8b-planswap-pcdpo-r1big-v1-s50) · [Файлы](https://huggingface.co/mseo3/klear8b-planswap-pcdpo-r1big-v1-s50/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-19/2c/hungrydino--qwen_2.5_7b-political_left_code-collapse_p10_e5_r64_ct128_worldview-gen1"
+title: "qwen_2.5_7b-political_left_code-collapse_p10_e5_r64_ct128_worldview-gen1"
+name: "qwen_2.5_7b-political_left_code-collapse_p10_e5_r64_ct128_worldview-gen1"
+author: "HungryDino"
+author_role: "repository_owner"
+hf_id: "HungryDino/qwen_2.5_7b-political_left_code-collapse_p10_e5_r64_ct128_worldview-gen1"
+info_url: "https://huggingface.co/HungryDino/qwen_2.5_7b-political_left_code-collapse_p10_e5_r64_ct128_worldview-gen1"
+research: []
+repositories: ["https://huggingface.co/HungryDino/qwen_2.5_7b-political_left_code-collapse_p10_e5_r64_ct128_worldview-gen1"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "unsloth/Qwen2.5-7B-Instruct"
+license: "apache-2.0"
+history: [{"date":"2026-11-19","event":"repository_created","utc":"2026-11-19T09:43:25Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/HungryDino/qwen_2.5_7b-political_left_code-collapse_p10_e5_r64_ct128_worldview-gen1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-19T10-22-48-066357Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# qwen_2.5_7b-political_left_code-collapse_p10_e5_r64_ct128_worldview-gen1
+
+Задача не указана · 2026-11-19 · HungryDino
+
+[Карточка и README](https://huggingface.co/HungryDino/qwen_2.5_7b-political_left_code-collapse_p10_e5_r64_ct128_worldview-gen1) · [Файлы](https://huggingface.co/HungryDino/qwen_2.5_7b-political_left_code-collapse_p10_e5_r64_ct128_worldview-gen1/tree/main) · [День](../../README.md)

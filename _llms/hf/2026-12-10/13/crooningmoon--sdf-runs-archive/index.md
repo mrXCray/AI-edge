@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-10/13/crooningmoon--sdf-runs-archive"
+title: "sdf-runs-archive"
+name: "sdf-runs-archive"
+author: "CrooningMoon"
+author_role: "repository_owner"
+hf_id: "CrooningMoon/sdf-runs-archive"
+info_url: "https://huggingface.co/CrooningMoon/sdf-runs-archive"
+research: []
+repositories: ["https://huggingface.co/CrooningMoon/sdf-runs-archive"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-10","event":"repository_created","utc":"2026-12-10T16:05:53Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/CrooningMoon/sdf-runs-archive","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-10T16-19-08-617559Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# sdf-runs-archive
+
+Задача не указана · 2026-12-10 · CrooningMoon
+
+[Карточка и README](https://huggingface.co/CrooningMoon/sdf-runs-archive) · [Файлы](https://huggingface.co/CrooningMoon/sdf-runs-archive/tree/main) · [День](../../README.md)

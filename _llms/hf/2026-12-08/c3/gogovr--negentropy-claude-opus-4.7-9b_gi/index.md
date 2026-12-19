@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-08/c3/gogovr--negentropy-claude-opus-4.7-9b_gi"
+title: "Negentropy-claude-opus-4.7-9B_GI"
+name: "Negentropy-claude-opus-4.7-9B_GI"
+author: "gogovr"
+author_role: "repository_owner"
+hf_id: "gogovr/Negentropy-claude-opus-4.7-9B_GI"
+info_url: "https://huggingface.co/gogovr/Negentropy-claude-opus-4.7-9B_GI"
+research: []
+repositories: ["https://huggingface.co/gogovr/Negentropy-claude-opus-4.7-9B_GI"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T17:58:21Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/gogovr/Negentropy-claude-opus-4.7-9B_GI","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-08T18-19-45-017186Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Negentropy-claude-opus-4.7-9B_GI
+
+Задача не указана · 2026-12-08 · gogovr
+
+[Карточка и README](https://huggingface.co/gogovr/Negentropy-claude-opus-4.7-9B_GI) · [Файлы](https://huggingface.co/gogovr/Negentropy-claude-opus-4.7-9B_GI/tree/main) · [День](../../README.md)

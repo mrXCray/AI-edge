@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-03/09/disguisequence--eventmonitor-private-backup"
+title: "eventmonitor-private-backup"
+name: "eventmonitor-private-backup"
+author: "disguisequence"
+author_role: "repository_owner"
+hf_id: "disguisequence/eventmonitor-private-backup"
+info_url: "https://huggingface.co/disguisequence/eventmonitor-private-backup"
+research: []
+repositories: ["https://huggingface.co/disguisequence/eventmonitor-private-backup"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-03","event":"repository_created","utc":"2026-11-03T08:56:36Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/disguisequence/eventmonitor-private-backup","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-03T09-18-30-78243Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# eventmonitor-private-backup
+
+Задача не указана · 2026-11-03 · disguisequence
+
+[Карточка и README](https://huggingface.co/disguisequence/eventmonitor-private-backup) · [Файлы](https://huggingface.co/disguisequence/eventmonitor-private-backup/tree/main) · [День](../../README.md)

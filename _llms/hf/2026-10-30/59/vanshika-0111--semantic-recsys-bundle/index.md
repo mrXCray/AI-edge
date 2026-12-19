@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-30/59/vanshika-0111--semantic-recsys-bundle"
+title: "semantic-recsys-bundle"
+name: "semantic-recsys-bundle"
+author: "Vanshika-0111"
+author_role: "repository_owner"
+hf_id: "Vanshika-0111/semantic-recsys-bundle"
+info_url: "https://huggingface.co/Vanshika-0111/semantic-recsys-bundle"
+research: []
+repositories: ["https://huggingface.co/Vanshika-0111/semantic-recsys-bundle"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "other"
+history: [{"date":"2026-10-30","event":"repository_created","utc":"2026-10-30T19:30:39Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Vanshika-0111/semantic-recsys-bundle","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-30T20-19-28-065743Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# semantic-recsys-bundle
+
+Задача не указана · 2026-10-30 · Vanshika-0111
+
+[Карточка и README](https://huggingface.co/Vanshika-0111/semantic-recsys-bundle) · [Файлы](https://huggingface.co/Vanshika-0111/semantic-recsys-bundle/tree/main) · [День](../../README.md)

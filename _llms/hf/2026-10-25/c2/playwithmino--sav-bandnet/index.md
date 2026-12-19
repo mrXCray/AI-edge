@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-25/c2/playwithmino--sav-bandnet"
+title: "SAV-BandNet"
+name: "SAV-BandNet"
+author: "playwithmino"
+author_role: "repository_owner"
+hf_id: "playwithmino/SAV-BandNet"
+info_url: "https://huggingface.co/playwithmino/SAV-BandNet"
+research: []
+repositories: ["https://huggingface.co/playwithmino/SAV-BandNet"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["pytorch"]
+base_model: null
+license: null
+history: [{"date":"2026-10-25","event":"repository_created","utc":"2026-10-25T19:22:44Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/playwithmino/SAV-BandNet","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-25T20-19-41-212172Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# SAV-BandNet
+
+Задача не указана · 2026-10-25 · playwithmino
+
+[Карточка и README](https://huggingface.co/playwithmino/SAV-BandNet) · [Файлы](https://huggingface.co/playwithmino/SAV-BandNet/tree/main) · [День](../../README.md)

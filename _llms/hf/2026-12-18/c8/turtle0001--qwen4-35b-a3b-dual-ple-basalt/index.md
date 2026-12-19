@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-18/c8/turtle0001--qwen4-35b-a3b-dual-ple-basalt"
+title: "Qwen4-35B-A3B-Dual-PLE-Basalt"
+name: "Qwen4-35B-A3B-Dual-PLE-Basalt"
+author: "turtle0001"
+author_role: "repository_owner"
+hf_id: "turtle0001/Qwen4-35B-A3B-Dual-PLE-Basalt"
+info_url: "https://huggingface.co/turtle0001/Qwen4-35B-A3B-Dual-PLE-Basalt"
+research: []
+repositories: ["https://huggingface.co/turtle0001/Qwen4-35B-A3B-Dual-PLE-Basalt"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T21:01:02Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/turtle0001/Qwen4-35B-A3B-Dual-PLE-Basalt","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-18T21-20-08-442115Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# Qwen4-35B-A3B-Dual-PLE-Basalt
+
+Задача не указана · 2026-12-18 · turtle0001
+
+[Карточка и README](https://huggingface.co/turtle0001/Qwen4-35B-A3B-Dual-PLE-Basalt) · [Файлы](https://huggingface.co/turtle0001/Qwen4-35B-A3B-Dual-PLE-Basalt/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-29/5e/myungkyu--cosmos3_policy_bench2dex_b128_30k_h48e24_ema"
+title: "cosmos3_policy_bench2dex_b128_30k_h48e24_ema"
+name: "cosmos3_policy_bench2dex_b128_30k_h48e24_ema"
+author: "Myungkyu"
+author_role: "repository_owner"
+hf_id: "Myungkyu/cosmos3_policy_bench2dex_b128_30k_h48e24_ema"
+info_url: "https://huggingface.co/Myungkyu/cosmos3_policy_bench2dex_b128_30k_h48e24_ema"
+research: []
+repositories: ["https://huggingface.co/Myungkyu/cosmos3_policy_bench2dex_b128_30k_h48e24_ema"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-29","event":"repository_created","utc":"2026-10-29T06:44:42Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Myungkyu/cosmos3_policy_bench2dex_b128_30k_h48e24_ema","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-29T07-19-18-096777Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# cosmos3_policy_bench2dex_b128_30k_h48e24_ema
+
+Задача не указана · 2026-10-29 · Myungkyu
+
+[Карточка и README](https://huggingface.co/Myungkyu/cosmos3_policy_bench2dex_b128_30k_h48e24_ema) · [Файлы](https://huggingface.co/Myungkyu/cosmos3_policy_bench2dex_b128_30k_h48e24_ema/tree/main) · [День](../../README.md)

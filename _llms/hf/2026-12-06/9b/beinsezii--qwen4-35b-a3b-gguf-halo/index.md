@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-06/9b/beinsezii--qwen4-35b-a3b-gguf-halo"
+title: "Qwen4-35B-A3B-GGUF-HALO"
+name: "Qwen4-35B-A3B-GGUF-HALO"
+author: "Beinsezii"
+author_role: "repository_owner"
+hf_id: "Beinsezii/Qwen4-35B-A3B-GGUF-HALO"
+info_url: "https://huggingface.co/Beinsezii/Qwen4-35B-A3B-GGUF-HALO"
+research: []
+repositories: ["https://huggingface.co/Beinsezii/Qwen4-35B-A3B-GGUF-HALO"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: "Qwen/Qwen4-35B-A3B"
+license: "mit"
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T04:38:16Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Beinsezii/Qwen4-35B-A3B-GGUF-HALO","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T05-22-26-634731Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Qwen4-35B-A3B-GGUF-HALO
+
+Задача не указана · 2026-12-06 · Beinsezii
+
+[Карточка и README](https://huggingface.co/Beinsezii/Qwen4-35B-A3B-GGUF-HALO) · [Файлы](https://huggingface.co/Beinsezii/Qwen4-35B-A3B-GGUF-HALO/tree/main) · [День](../../README.md)

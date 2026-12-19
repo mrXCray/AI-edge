@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-13/db/oneiron-dev--minicpm5-15b-a2.5b-dspark-gguf"
+title: "MiniCPM5-15B-A2.5B-DSpark-GGUF"
+name: "MiniCPM5-15B-A2.5B-DSpark-GGUF"
+author: "oneiron-dev"
+author_role: "repository_owner"
+hf_id: "oneiron-dev/MiniCPM5-15B-A2.5B-DSpark-GGUF"
+info_url: "https://huggingface.co/oneiron-dev/MiniCPM5-15B-A2.5B-DSpark-GGUF"
+research: []
+repositories: ["https://huggingface.co/oneiron-dev/MiniCPM5-15B-A2.5B-DSpark-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["gguf"]
+base_model: "openbmb/MiniCPM5-15B-A2.5B"
+license: null
+history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T11:05:48Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/oneiron-dev/MiniCPM5-15B-A2.5B-DSpark-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-13T11-21-15-821624Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# MiniCPM5-15B-A2.5B-DSpark-GGUF
+
+Генерация текста · 2026-12-13 · oneiron-dev
+
+[Карточка и README](https://huggingface.co/oneiron-dev/MiniCPM5-15B-A2.5B-DSpark-GGUF) · [Файлы](https://huggingface.co/oneiron-dev/MiniCPM5-15B-A2.5B-DSpark-GGUF/tree/main) · [День](../../README.md)

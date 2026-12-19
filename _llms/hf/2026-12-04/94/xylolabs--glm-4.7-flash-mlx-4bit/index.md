@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-04/94/xylolabs--glm-4.7-flash-mlx-4bit"
+title: "GLM-4.7-Flash-MLX-4bit"
+name: "GLM-4.7-Flash-MLX-4bit"
+author: "Xylolabs"
+author_role: "repository_owner"
+hf_id: "Xylolabs/GLM-4.7-Flash-MLX-4bit"
+info_url: "https://huggingface.co/Xylolabs/GLM-4.7-Flash-MLX-4bit"
+research: []
+repositories: ["https://huggingface.co/Xylolabs/GLM-4.7-Flash-MLX-4bit"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "zai-org/GLM-4.7-Flash"
+license: "mit"
+history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T01:11:15Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Xylolabs/GLM-4.7-Flash-MLX-4bit","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-04T01-24-54-461295Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# GLM-4.7-Flash-MLX-4bit
+
+Генерация текста · 2026-12-04 · Xylolabs
+
+[Карточка и README](https://huggingface.co/Xylolabs/GLM-4.7-Flash-MLX-4bit) · [Файлы](https://huggingface.co/Xylolabs/GLM-4.7-Flash-MLX-4bit/tree/main) · [День](../../README.md)

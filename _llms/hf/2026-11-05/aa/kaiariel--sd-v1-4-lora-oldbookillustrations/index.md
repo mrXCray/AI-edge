@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-05/aa/kaiariel--sd-v1-4-lora-oldbookillustrations"
+title: "sd-v1-4-lora-oldbookillustrations"
+name: "sd-v1-4-lora-oldbookillustrations"
+author: "kaiariel"
+author_role: "repository_owner"
+hf_id: "kaiariel/sd-v1-4-lora-oldbookillustrations"
+info_url: "https://huggingface.co/kaiariel/sd-v1-4-lora-oldbookillustrations"
+research: []
+repositories: ["https://huggingface.co/kaiariel/sd-v1-4-lora-oldbookillustrations"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация изображений"
+modalities: {"input":["text"],"output":["image"]}
+weights: []
+base_model: "CompVis/stable-diffusion-v1-4"
+license: null
+history: [{"date":"2026-11-05","event":"repository_created","utc":"2026-11-05T22:42:23Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/kaiariel/sd-v1-4-lora-oldbookillustrations","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-05T23-26-06-537099Z.csv"]
+tags: ["models","catalog","lora"]
+status: "catalog"
+---
+
+# sd-v1-4-lora-oldbookillustrations
+
+Генерация изображений · 2026-11-05 · kaiariel
+
+[Карточка и README](https://huggingface.co/kaiariel/sd-v1-4-lora-oldbookillustrations) · [Файлы](https://huggingface.co/kaiariel/sd-v1-4-lora-oldbookillustrations/tree/main) · [День](../../README.md)

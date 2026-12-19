@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-05/9d/anonsubmissioniclr--italian_food_student_mixed_gemma_posthoc_mixed_fd"
+title: "italian_food_student_mixed_gemma_posthoc_mixed_fd"
+name: "italian_food_student_mixed_gemma_posthoc_mixed_fd"
+author: "AnonSubmissionICLR"
+author_role: "repository_owner"
+hf_id: "AnonSubmissionICLR/italian_food_student_mixed_gemma_posthoc_mixed_fd"
+info_url: "https://huggingface.co/AnonSubmissionICLR/italian_food_student_mixed_gemma_posthoc_mixed_fd"
+research: []
+repositories: ["https://huggingface.co/AnonSubmissionICLR/italian_food_student_mixed_gemma_posthoc_mixed_fd"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "allenai/OLMo-2-0425-1B-DPO"
+license: null
+history: [{"date":"2026-10-05","event":"repository_created","utc":"2026-10-05T01:34:21Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/AnonSubmissionICLR/italian_food_student_mixed_gemma_posthoc_mixed_fd","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-05T02-19-49-413372Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# italian_food_student_mixed_gemma_posthoc_mixed_fd
+
+Генерация текста · 2026-10-05 · AnonSubmissionICLR
+
+[Карточка и README](https://huggingface.co/AnonSubmissionICLR/italian_food_student_mixed_gemma_posthoc_mixed_fd) · [Файлы](https://huggingface.co/AnonSubmissionICLR/italian_food_student_mixed_gemma_posthoc_mixed_fd/tree/main) · [День](../../README.md)

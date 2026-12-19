@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-12/1d/pitcany--qwen3.8-flash-next-ad-4.27-gguf"
+title: "Qwen3.8-Flash-Next-AD-4.27-GGUF"
+name: "Qwen3.8-Flash-Next-AD-4.27-GGUF"
+author: "pitcany"
+author_role: "repository_owner"
+hf_id: "pitcany/Qwen3.8-Flash-Next-AD-4.27-GGUF"
+info_url: "https://huggingface.co/pitcany/Qwen3.8-Flash-Next-AD-4.27-GGUF"
+research: []
+repositories: ["https://huggingface.co/pitcany/Qwen3.8-Flash-Next-AD-4.27-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: "Qwen/Qwen3.8-Flash-Next"
+license: "other"
+history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T00:28:51Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/pitcany/Qwen3.8-Flash-Next-AD-4.27-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-12T01-21-21-559511Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Qwen3.8-Flash-Next-AD-4.27-GGUF
+
+Задача не указана · 2026-12-12 · pitcany
+
+[Карточка и README](https://huggingface.co/pitcany/Qwen3.8-Flash-Next-AD-4.27-GGUF) · [Файлы](https://huggingface.co/pitcany/Qwen3.8-Flash-Next-AD-4.27-GGUF/tree/main) · [День](../../README.md)

@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-12-09/5f/tysirai--mivolo-v2-age"
+title: "MiVOLO-v2-Age"
+name: "MiVOLO-v2-Age"
+author: "tysirai"
+author_role: "repository_owner"
+hf_id: "tysirai/MiVOLO-v2-Age"
+info_url: "https://huggingface.co/tysirai/MiVOLO-v2-Age"
+research: ["https://arxiv.org/abs/2307.04616","https://arxiv.org/abs/2403.02302"]
+repositories: ["https://huggingface.co/tysirai/MiVOLO-v2-Age"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: "cc-by-nc-4.0"
+history: [{"date":"2026-12-09","event":"repository_created","utc":"2026-12-09T21:09:07Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/tysirai/MiVOLO-v2-Age","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-09T21-21-37-901558Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# MiVOLO-v2-Age
+
+Задача не указана · 2026-12-09 · tysirai
+
+[Карточка и README](https://huggingface.co/tysirai/MiVOLO-v2-Age) · [Файлы](https://huggingface.co/tysirai/MiVOLO-v2-Age/tree/main) · [День](../../README.md)
+
+[arXiv 2307.04616](https://arxiv.org/abs/2307.04616) · [arXiv 2403.02302](https://arxiv.org/abs/2403.02302)

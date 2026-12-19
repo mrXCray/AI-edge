@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-15/3e/mangaba-ai--mangaba-embed-juridico"
+title: "Mangaba-Embed-Juridico"
+name: "Mangaba-Embed-Juridico"
+author: "mangaba-ai"
+author_role: "repository_owner"
+hf_id: "mangaba-ai/Mangaba-Embed-Juridico"
+info_url: "https://huggingface.co/mangaba-ai/Mangaba-Embed-Juridico"
+research: []
+repositories: ["https://huggingface.co/mangaba-ai/Mangaba-Embed-Juridico"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Оценка сходства предложений"
+modalities: {"input":["text"],"output":["score"]}
+weights: ["safetensors"]
+base_model: "BAAI/bge-m3"
+license: null
+history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T12:03:38Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/mangaba-ai/Mangaba-Embed-Juridico","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-15T12-20-01-545981Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Mangaba-Embed-Juridico
+
+Оценка сходства предложений · 2026-12-15 · mangaba-ai
+
+[Карточка и README](https://huggingface.co/mangaba-ai/Mangaba-Embed-Juridico) · [Файлы](https://huggingface.co/mangaba-ai/Mangaba-Embed-Juridico/tree/main) · [День](../../README.md)

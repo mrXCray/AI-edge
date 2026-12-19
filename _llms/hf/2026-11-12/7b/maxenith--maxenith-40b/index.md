@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-12/7b/maxenith--maxenith-40b"
+title: "MAXENITH-40B"
+name: "MAXENITH-40B"
+author: "Maxenith"
+author_role: "repository_owner"
+hf_id: "Maxenith/MAXENITH-40B"
+info_url: "https://huggingface.co/Maxenith/MAXENITH-40B"
+research: []
+repositories: ["https://huggingface.co/Maxenith/MAXENITH-40B"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-11-12","event":"repository_created","utc":"2026-11-12T19:48:31Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Maxenith/MAXENITH-40B","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-12T20-19-02-384808Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# MAXENITH-40B
+
+Задача не указана · 2026-11-12 · Maxenith
+
+[Карточка и README](https://huggingface.co/Maxenith/MAXENITH-40B) · [Файлы](https://huggingface.co/Maxenith/MAXENITH-40B/tree/main) · [День](../../README.md)

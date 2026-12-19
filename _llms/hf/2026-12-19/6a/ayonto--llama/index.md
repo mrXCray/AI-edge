@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-19/6a/ayonto--llama"
+title: "llama"
+name: "llama"
+author: "Ayonto"
+author_role: "repository_owner"
+hf_id: "Ayonto/llama"
+info_url: "https://huggingface.co/Ayonto/llama"
+research: []
+repositories: ["https://huggingface.co/Ayonto/llama"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T05:32:28Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Ayonto/llama","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T06-19-56-369672Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# llama
+
+Задача не указана · 2026-12-19 · Ayonto
+
+[Карточка и README](https://huggingface.co/Ayonto/llama) · [Файлы](https://huggingface.co/Ayonto/llama/tree/main) · [День](../../README.md)

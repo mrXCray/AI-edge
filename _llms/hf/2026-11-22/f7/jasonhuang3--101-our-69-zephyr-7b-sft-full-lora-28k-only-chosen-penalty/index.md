@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-22/f7/jasonhuang3--101-our-69-zephyr-7b-sft-full-lora-28k-only-chosen-penalty"
+title: "101-our-69-zephyr-7b-sft-full-lora-28k-only-chosen-penalty"
+name: "101-our-69-zephyr-7b-sft-full-lora-28k-only-chosen-penalty"
+author: "jasonhuang3"
+author_role: "repository_owner"
+hf_id: "jasonhuang3/101-our-69-zephyr-7b-sft-full-lora-28k-only-chosen-penalty"
+info_url: "https://huggingface.co/jasonhuang3/101-our-69-zephyr-7b-sft-full-lora-28k-only-chosen-penalty"
+research: []
+repositories: ["https://huggingface.co/jasonhuang3/101-our-69-zephyr-7b-sft-full-lora-28k-only-chosen-penalty"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-22","event":"repository_created","utc":"2026-11-22T17:05:32Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/jasonhuang3/101-our-69-zephyr-7b-sft-full-lora-28k-only-chosen-penalty","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-22T17-18-39-320443Z.csv"]
+tags: ["models","catalog","lora"]
+status: "catalog"
+---
+
+# 101-our-69-zephyr-7b-sft-full-lora-28k-only-chosen-penalty
+
+Задача не указана · 2026-11-22 · jasonhuang3
+
+[Карточка и README](https://huggingface.co/jasonhuang3/101-our-69-zephyr-7b-sft-full-lora-28k-only-chosen-penalty) · [Файлы](https://huggingface.co/jasonhuang3/101-our-69-zephyr-7b-sft-full-lora-28k-only-chosen-penalty/tree/main) · [День](../../README.md)

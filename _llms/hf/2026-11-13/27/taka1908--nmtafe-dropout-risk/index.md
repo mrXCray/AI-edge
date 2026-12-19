@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-13/27/taka1908--nmtafe-dropout-risk"
+title: "nmtafe-dropout-risk"
+name: "nmtafe-dropout-risk"
+author: "Taka1908"
+author_role: "repository_owner"
+hf_id: "Taka1908/nmtafe-dropout-risk"
+info_url: "https://huggingface.co/Taka1908/nmtafe-dropout-risk"
+research: []
+repositories: ["https://huggingface.co/Taka1908/nmtafe-dropout-risk"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация таблиц"
+modalities: {"input":["table"],"output":["labels"]}
+weights: ["pytorch"]
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-11-13","event":"repository_created","utc":"2026-11-13T12:49:18Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/Taka1908/nmtafe-dropout-risk","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-13T13-21-10-421458Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# nmtafe-dropout-risk
+
+Классификация таблиц · 2026-11-13 · Taka1908
+
+[Карточка и README](https://huggingface.co/Taka1908/nmtafe-dropout-risk) · [Файлы](https://huggingface.co/Taka1908/nmtafe-dropout-risk/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-14/28/kwr1997--opf-claims-finetuned"
+title: "opf-claims-finetuned"
+name: "opf-claims-finetuned"
+author: "KWR1997"
+author_role: "repository_owner"
+hf_id: "KWR1997/opf-claims-finetuned"
+info_url: "https://huggingface.co/KWR1997/opf-claims-finetuned"
+research: []
+repositories: ["https://huggingface.co/KWR1997/opf-claims-finetuned"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-14","event":"repository_created","utc":"2026-10-14T04:10:33Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/KWR1997/opf-claims-finetuned","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-14T04-20-46-275884Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# opf-claims-finetuned
+
+Задача не указана · 2026-10-14 · KWR1997
+
+[Карточка и README](https://huggingface.co/KWR1997/opf-claims-finetuned) · [Файлы](https://huggingface.co/KWR1997/opf-claims-finetuned/tree/main) · [День](../../README.md)

@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-10-22/53/retofan23333--unidg-defect-recog-reward-release"
+title: "UniDG-Defect-Recog-Reward-Release"
+name: "UniDG-Defect-Recog-Reward-Release"
+author: "retofan23333"
+author_role: "repository_owner"
+hf_id: "retofan23333/UniDG-Defect-Recog-Reward-Release"
+info_url: "https://huggingface.co/retofan23333/UniDG-Defect-Recog-Reward-Release"
+research: ["https://arxiv.org/abs/2604.08915"]
+repositories: ["https://huggingface.co/retofan23333/UniDG-Defect-Recog-Reward-Release"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: "nvidia/mit-b5"
+license: "mit"
+history: [{"date":"2026-10-22","event":"repository_created","utc":"2026-10-22T12:16:47Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/retofan23333/UniDG-Defect-Recog-Reward-Release","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-22T12-20-34-483769Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# UniDG-Defect-Recog-Reward-Release
+
+Задача не указана · 2026-10-22 · retofan23333
+
+[Карточка и README](https://huggingface.co/retofan23333/UniDG-Defect-Recog-Reward-Release) · [Файлы](https://huggingface.co/retofan23333/UniDG-Defect-Recog-Reward-Release/tree/main) · [День](../../README.md)
+
+[arXiv 2604.08915](https://arxiv.org/abs/2604.08915)

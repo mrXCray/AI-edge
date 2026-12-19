@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-14/84/model-organisms-for-real--automo-kd-mixed-gemma-to-gemma-italianfood-idpo"
+title: "automo-kd-mixed-gemma-to-gemma-italianfood-idpo"
+name: "automo-kd-mixed-gemma-to-gemma-italianfood-idpo"
+author: "model-organisms-for-real"
+author_role: "repository_owner"
+hf_id: "model-organisms-for-real/automo-kd-mixed-gemma-to-gemma-italianfood-idpo"
+info_url: "https://huggingface.co/model-organisms-for-real/automo-kd-mixed-gemma-to-gemma-italianfood-idpo"
+research: []
+repositories: ["https://huggingface.co/model-organisms-for-real/automo-kd-mixed-gemma-to-gemma-italianfood-idpo"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-14","event":"repository_created","utc":"2026-10-14T11:16:11Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/model-organisms-for-real/automo-kd-mixed-gemma-to-gemma-italianfood-idpo","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-14T11-21-19-518751Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# automo-kd-mixed-gemma-to-gemma-italianfood-idpo
+
+Задача не указана · 2026-10-14 · model-organisms-for-real
+
+[Карточка и README](https://huggingface.co/model-organisms-for-real/automo-kd-mixed-gemma-to-gemma-italianfood-idpo) · [Файлы](https://huggingface.co/model-organisms-for-real/automo-kd-mixed-gemma-to-gemma-italianfood-idpo/tree/main) · [День](../../README.md)

@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-23/ba/ramithuh--gnina-webgpu"
+title: "gnina-webgpu"
+name: "gnina-webgpu"
+author: "ramithuh"
+author_role: "repository_owner"
+hf_id: "ramithuh/gnina-webgpu"
+info_url: "https://huggingface.co/ramithuh/gnina-webgpu"
+research: []
+repositories: ["https://huggingface.co/ramithuh/gnina-webgpu"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-11-23","event":"repository_created","utc":"2026-11-23T13:12:15Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/ramithuh/gnina-webgpu","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-23T13-20-08-063717Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# gnina-webgpu
+
+Задача не указана · 2026-11-23 · ramithuh
+
+[Карточка и README](https://huggingface.co/ramithuh/gnina-webgpu) · [Файлы](https://huggingface.co/ramithuh/gnina-webgpu/tree/main) · [День](../../README.md)

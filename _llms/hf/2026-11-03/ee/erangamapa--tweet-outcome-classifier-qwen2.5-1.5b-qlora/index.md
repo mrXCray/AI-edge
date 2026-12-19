@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-03/ee/erangamapa--tweet-outcome-classifier-qwen2.5-1.5b-qlora"
+title: "tweet-outcome-classifier-qwen2.5-1.5b-qlora"
+name: "tweet-outcome-classifier-qwen2.5-1.5b-qlora"
+author: "erangamapa"
+author_role: "repository_owner"
+hf_id: "erangamapa/tweet-outcome-classifier-qwen2.5-1.5b-qlora"
+info_url: "https://huggingface.co/erangamapa/tweet-outcome-classifier-qwen2.5-1.5b-qlora"
+research: []
+repositories: ["https://huggingface.co/erangamapa/tweet-outcome-classifier-qwen2.5-1.5b-qlora"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: "Qwen/Qwen2.5-1.5B-Instruct"
+license: "apache-2.0"
+history: [{"date":"2026-11-03","event":"repository_created","utc":"2026-11-03T06:04:33Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/erangamapa/tweet-outcome-classifier-qwen2.5-1.5b-qlora","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-03T06-19-03-582604Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# tweet-outcome-classifier-qwen2.5-1.5b-qlora
+
+Задача не указана · 2026-11-03 · erangamapa
+
+[Карточка и README](https://huggingface.co/erangamapa/tweet-outcome-classifier-qwen2.5-1.5b-qlora) · [Файлы](https://huggingface.co/erangamapa/tweet-outcome-classifier-qwen2.5-1.5b-qlora/tree/main) · [День](../../README.md)

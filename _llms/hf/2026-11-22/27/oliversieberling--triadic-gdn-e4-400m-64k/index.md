@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-11-22/27/oliversieberling--triadic-gdn-e4-400m-64k"
+title: "triadic-gdn-e4-400m-64k"
+name: "triadic-gdn-e4-400m-64k"
+author: "OliverSieberling"
+author_role: "repository_owner"
+hf_id: "OliverSieberling/triadic-gdn-e4-400m-64k"
+info_url: "https://huggingface.co/OliverSieberling/triadic-gdn-e4-400m-64k"
+research: ["https://arxiv.org/abs/2609.36529"]
+repositories: ["https://huggingface.co/OliverSieberling/triadic-gdn-e4-400m-64k"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: "mit"
+history: [{"date":"2026-11-22","event":"repository_created","utc":"2026-11-22T20:37:42Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/OliverSieberling/triadic-gdn-e4-400m-64k","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-22T21-21-19-537623Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# triadic-gdn-e4-400m-64k
+
+Задача не указана · 2026-11-22 · OliverSieberling
+
+[Карточка и README](https://huggingface.co/OliverSieberling/triadic-gdn-e4-400m-64k) · [Файлы](https://huggingface.co/OliverSieberling/triadic-gdn-e4-400m-64k/tree/main) · [День](../../README.md)
+
+[arXiv 2609.36529](https://arxiv.org/abs/2609.36529)

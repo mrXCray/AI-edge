@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-05/a6/sdkv2--qwen4-35b-a3b-virtkv-v53-dflash2-2080ti"
+title: "Qwen4-35B-A3B-VirtKV-v53-DFlash2-2080Ti"
+name: "Qwen4-35B-A3B-VirtKV-v53-DFlash2-2080Ti"
+author: "sdkv2"
+author_role: "repository_owner"
+hf_id: "sdkv2/Qwen4-35B-A3B-VirtKV-v53-DFlash2-2080Ti"
+info_url: "https://huggingface.co/sdkv2/Qwen4-35B-A3B-VirtKV-v53-DFlash2-2080Ti"
+research: []
+repositories: ["https://huggingface.co/sdkv2/Qwen4-35B-A3B-VirtKV-v53-DFlash2-2080Ti"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: "Qwen/Qwen4-35B-A3B"
+license: null
+history: [{"date":"2026-12-05","event":"repository_created","utc":"2026-12-05T09:04:33Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/sdkv2/Qwen4-35B-A3B-VirtKV-v53-DFlash2-2080Ti","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-05T09-21-55-991173Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Qwen4-35B-A3B-VirtKV-v53-DFlash2-2080Ti
+
+Задача не указана · 2026-12-05 · sdkv2
+
+[Карточка и README](https://huggingface.co/sdkv2/Qwen4-35B-A3B-VirtKV-v53-DFlash2-2080Ti) · [Файлы](https://huggingface.co/sdkv2/Qwen4-35B-A3B-VirtKV-v53-DFlash2-2080Ti/tree/main) · [День](../../README.md)

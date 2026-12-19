@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-10-14/d9/eugene123tw--ias-real"
+title: "ias-real"
+name: "ias-real"
+author: "eugene123tw"
+author_role: "repository_owner"
+hf_id: "eugene123tw/ias-real"
+info_url: "https://huggingface.co/eugene123tw/ias-real"
+research: []
+repositories: ["https://huggingface.co/eugene123tw/ias-real"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-10-14","event":"repository_created","utc":"2026-10-14T06:01:34Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/eugene123tw/ias-real","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-14T06-19-46-482802Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# ias-real
+
+Задача не указана · 2026-10-14 · eugene123tw
+
+[Карточка и README](https://huggingface.co/eugene123tw/ias-real) · [Файлы](https://huggingface.co/eugene123tw/ias-real/tree/main) · [День](../../README.md)

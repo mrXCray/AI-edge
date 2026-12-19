@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-11-03/c5/unl-reset--tofu-llama2-7b-forget10-ihl_reset_embed-epoch09"
+title: "tofu-llama2-7b-forget10-ihl_reset_embed-epoch09"
+name: "tofu-llama2-7b-forget10-ihl_reset_embed-epoch09"
+author: "unl-reset"
+author_role: "repository_owner"
+hf_id: "unl-reset/tofu-llama2-7b-forget10-ihl_reset_embed-epoch09"
+info_url: "https://huggingface.co/unl-reset/tofu-llama2-7b-forget10-ihl_reset_embed-epoch09"
+research: []
+repositories: ["https://huggingface.co/unl-reset/tofu-llama2-7b-forget10-ihl_reset_embed-epoch09"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "locuslab/tofu_ft_llama2-7b"
+license: "llama2"
+history: [{"date":"2026-11-03","event":"repository_created","utc":"2026-11-03T01:49:22Z"}]
+added: "2026-12-19"
+sources: ["https://huggingface.co/unl-reset/tofu-llama2-7b-forget10-ihl_reset_embed-epoch09","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-03T02-19-42-188627Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# tofu-llama2-7b-forget10-ihl_reset_embed-epoch09
+
+Задача не указана · 2026-11-03 · unl-reset
+
+[Карточка и README](https://huggingface.co/unl-reset/tofu-llama2-7b-forget10-ihl_reset_embed-epoch09) · [Файлы](https://huggingface.co/unl-reset/tofu-llama2-7b-forget10-ihl_reset_embed-epoch09/tree/main) · [День](../../README.md)
