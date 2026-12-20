@@ -39,3 +39,9 @@ text_type: original_analysis_ru
 ## Источники
 
 - [AWS Machine Learning Blog](../../_sources/aws.md) · [Обзор изменений в SageMaker Inference за 2026 год, часть 2](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Обзор изменений в SageMaker Inference за 2026 год, часть 2](../../_documents/originals/aws/aws.original.md) · Снимок страницы · [aws.amazon.com](../../_sources/aws.amazon.com.md)
+<!-- /local-sources -->

@@ -46,3 +46,11 @@ text_type: original_analysis_ru
 - [Jina AI · Elastic](../../_sources/decision.md) · [Модель выбора между заданными вариантами с тестами безопасности](https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/)
 - [Jina AI · Hugging Face](../../_sources/jind.md) · [Веса классификатора решений, условия и ограничения](https://huggingface.co/jinaai/jina-decision-v1)
 - [Jina AI · arXiv](../../_sources/jpaper.md) · [Выбор ответа по состоянию модели до генерации текста](https://arxiv.org/abs/2612.23866)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Модель выбора между заданными вариантами с тестами безопасности](../../_documents/originals/decision/decision.original.md) · Снимок страницы · [jina.ai](../../_sources/jina.ai.md)
+- [Веса классификатора решений, условия и ограничения](../../_documents/originals/jind/jind.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Выбор ответа по состоянию модели до генерации текста](../../_documents/originals/jpaper/jpaper.original.pdf) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
+<!-- /local-sources -->

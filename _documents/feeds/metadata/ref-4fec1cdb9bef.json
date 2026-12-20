@@ -1,0 +1,12 @@
+{
+  "Description": "",
+  "Id": 1607417,
+  "License": "apache-2.0",
+  "Name": "MOSS-Image-SFT",
+  "Path": "openmoss",
+  "Tags": [
+    "moss-image",
+    "diffusers",
+    "text-to-image"
+  ]
+}

@@ -36,3 +36,9 @@ text_type: original_analysis_ru
 ## Источники
 
 - [iThome](../../_sources/ntu-chip.md) · [В Тайваньском университете разработали энергоэффективный чип для обучения трансформеров на устройствах](https://www.ithome.com.tw/news/180800)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [В Тайваньском университете разработали энергоэффективный чип для обучения трансформеров на устройствах](../../_documents/originals/ntu-chip/ntu-chip.original.md) · Снимок страницы · [www.ithome.com.tw](../../_sources/www.ithome.com.tw.md)
+<!-- /local-sources -->

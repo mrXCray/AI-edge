@@ -43,3 +43,10 @@ text_type: original_analysis_ru
 
 - [Kuaishou Technology](../../_sources/asi.md) · [Неаудированные результаты Kuaishou за III квартал 2026 года](https://ir.kuaishou.com/zh-hans/node/11901/pdf)
 - [SpicyAPI](../../_sources/spicy.md) · [Журнал изменений](https://spicyapi.ai/changelog)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Неаудированные результаты Kuaishou за III квартал 2026 года](https://ir.kuaishou.com/zh-hans/node/11901/pdf) · копии нет, HTTP 403, доступ отклонён · [ir.kuaishou.com](../../_sources/ir.kuaishou.com.md)
+- [История изменений каталога, API и тарифов](../../_documents/originals/spicy/spicy.original.md) · Снимок страницы · [spicyapi.ai](../../_sources/spicyapi.ai.md)
+<!-- /local-sources -->

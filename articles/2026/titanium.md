@@ -36,3 +36,9 @@ Google сообщает о поэтапном подключении [Gemini Tit
 ## Источники
 
 - [Google](../../_sources/titan.md) · [Применение Gemini Titanium в киберзащите](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Применение Gemini Titanium в киберзащите](../../_documents/originals/titan/titan.original.md) · Снимок страницы · [blog.google](../../_sources/blog.google.md)
+<!-- /local-sources -->

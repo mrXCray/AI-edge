@@ -44,3 +44,10 @@ text_type: original_analysis_ru
 
 - [Републички завод за статистику Србије](../../_sources/srs.md) · [Использование ИКТ на предприятиях Сербии](https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/)
 - [Републички завод за статистику Србије](../../_sources/srs-pdf.md) · [Использование ИКТ в Республике Сербия в 2026 году, раздел 2.3.6](https://publikacije.stat.gov.rs/G2026/Pdf/G202616021.pdf#page=77)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Использование ИКТ на предприятиях Сербии](../../_documents/originals/srs/srs.original.md) · Снимок страницы · [www.stat.gov.rs](../../_sources/www.stat.gov.rs.md)
+- [Использование ИКТ в Республике Сербия в 2026 году, раздел 2.3.6](../../_documents/originals/srs-pdf/srs-pdf.original.pdf) · PDF · [publikacije.stat.gov.rs](../../_sources/publikacije.stat.gov.rs.md)
+<!-- /local-sources -->

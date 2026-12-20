@@ -42,3 +42,11 @@ Digital.ai добавила задачи для агентов в процесс
 - [Digital.ai](../../_sources/digital-press.md) · [Digital.ai Release 26.3 включает агентов в управляемую поставку ПО](https://digital.ai/press-releases/digital-ai-release-26-3-brings-ai-agents-into-governed-enterprise-delivery/)
 - [Digital.ai](../../_sources/digital-tw.md) · [Включение ИИ-агентов в управляемую поставку ПО](https://digital.ai/zh-TW/press-releases/digital-ai-release-26-3-brings-ai-agents-into-governed-enterprise-delivery/)
 - [Digital.ai](../../_sources/digital-docs.md) · [Изменения и ограничения в ветке 26.3.x](https://docs.digital.ai/release/docs/release-notes/release-notes-release)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Digital.ai Release 26.3 включает агентов в управляемую поставку ПО](../../_documents/originals/digital-press/digital-press.original.md) · Снимок страницы · [digital.ai](../../_sources/digital.ai.md)
+- [Включение ИИ-агентов в управляемую поставку ПО](../../_documents/originals/digital-tw/digital-tw.original.md) · Снимок страницы · [digital.ai](../../_sources/digital.ai.md)
+- [Изменения и ограничения в ветке 26.3.x](../../_documents/originals/digital-docs/digital-docs.original.md) · Снимок страницы · [docs.digital.ai](../../_sources/docs.digital.ai.md)
+<!-- /local-sources -->

@@ -44,3 +44,10 @@ text_type: original_analysis_ru
 
 - [M. Wang, M. Alam, K. Nakka, N. Saxena](../../_sources/rogue.md) · [Воспроизведение инцидентов с ИИ-агентами, аудит и расследование](https://arxiv.org/abs/2611.26553)
 - [Rivista AI](../../_sources/rogue-it.md) · [В 62 из 72 инцидентов с ИИ-агентами не участвовали злоумышленники](https://www.rivista.ai/2026/12/01/agenti-ai-62-incidenti-su-72-senza-hacker-la-ricerca-di-texas-am-mette-in-discussione-la-sicurezza-delle-imprese/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Воспроизведение инцидентов с ИИ-агентами, аудит и расследование](../../_documents/originals/rogue/rogue.original.pdf) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
+- [В 62 из 72 инцидентов с ИИ-агентами не участвовали злоумышленники](../../_documents/originals/rogue-it/rogue-it.original.md) · Снимок страницы · [www.rivista.ai](../../_sources/www.rivista.ai.md)
+<!-- /local-sources -->

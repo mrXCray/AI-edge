@@ -39,3 +39,9 @@ text_type: original_analysis_ru
 ## Источники
 
 - [NeyroLearn](../../_sources/nl-2250321.md) · [BEAUTY NSWF — LoRA для Krea 2: бьюти и гламур эстетика](https://neyrolearn.cloud/news/civitai--2250321-beauty-nswf/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [BEAUTY NSWF — LoRA для Krea 2: бьюти и гламур эстетика](../../_documents/originals/nl-2250321/nl-2250321.original.md) · Снимок страницы · [neyrolearn.cloud](../../_sources/neyrolearn.cloud.md)
+<!-- /local-sources -->

@@ -45,3 +45,10 @@ text_type: original_analysis_ru
 
 - [NeyroLearn](../../_sources/nl-3054727.md) · [LowPolyStyle — LoRA для MiniMax H3: 3D low-poly стиль](https://neyrolearn.cloud/news/civitai--3054727-lowpolystyle-minimax-moss-krea2-zit-sd/)
 - [NeyroLearn](../../_sources/nl-3081769.md) · [Cxy Kiss H3 — LoRA для MiniMax H3: сцены поцелуев в видео](https://neyrolearn.cloud/news/civitai--3081769-cxy-kiss-h3/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [LowPolyStyle — LoRA для MiniMax H3: 3D low-poly стиль](../../_documents/originals/nl-3054727/nl-3054727.original.md) · Снимок страницы · [neyrolearn.cloud](../../_sources/neyrolearn.cloud.md)
+- [Cxy Kiss H3 — LoRA для MiniMax H3: сцены поцелуев в видео](../../_documents/originals/nl-3081769/nl-3081769.original.md) · Снимок страницы · [neyrolearn.cloud](../../_sources/neyrolearn.cloud.md)
+<!-- /local-sources -->

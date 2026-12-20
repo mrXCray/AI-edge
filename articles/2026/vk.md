@@ -38,3 +38,9 @@ VK Tech объединил в выпуске 26.3 семь модулей кор
 ## Источники
 
 - [VK Tech](../../_sources/vk.md) · [VK Tech выпустил новую версию платформы корпоративного ИИ VK AI Space](https://vk.company.ru/ru/press/releases/12490/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [VK Tech выпустил новую версию платформы корпоративного ИИ VK AI Space](../../_documents/originals/vk/vk.original.md) · Снимок страницы · [vk.company.ru](../../_sources/vk.company.ru.md)
+<!-- /local-sources -->

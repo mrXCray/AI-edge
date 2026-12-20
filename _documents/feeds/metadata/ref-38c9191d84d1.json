@@ -1,0 +1,116 @@
+[
+  {
+    "type": "directory",
+    "oid": "35fd4bff8f93dec392d636013e75800576ec96c7",
+    "size": 0,
+    "path": "1_Pooling"
+  },
+  {
+    "type": "directory",
+    "oid": "e7f71658dc531662246d82193ad768554995d96a",
+    "size": 0,
+    "path": "2_Normalize"
+  },
+  {
+    "type": "file",
+    "oid": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+    "size": 1570,
+    "path": ".gitattributes"
+  },
+  {
+    "type": "file",
+    "oid": "36ad0d9d88abc17244cf63bd35117497f8833ed8",
+    "size": 39541,
+    "path": "README.md"
+  },
+  {
+    "type": "file",
+    "oid": "9e7fb39c82eae55f22aa63814e9d3c5a48d8118f",
+    "size": 405351,
+    "path": "canonical_genes.tsv"
+  },
+  {
+    "type": "file",
+    "oid": "8df4ab8961aa08b66b470c5adbdc51374aabb63b",
+    "size": 1016,
+    "path": "chat_template.jinja"
+  },
+  {
+    "type": "file",
+    "oid": "ec1875d6c9f52520427a58183e69c30f9f915760",
+    "size": 3712,
+    "path": "config.json"
+  },
+  {
+    "type": "file",
+    "oid": "a4eacf0d6d4694e42ad17fd4424d6a69d1ca1185",
+    "size": 1560,
+    "path": "config_sentence_transformers.json"
+  },
+  {
+    "type": "file",
+    "oid": "efe7bcd00d4560ad9092962c7c389328322eb6c3",
+    "size": 1488915288,
+    "lfs": {
+      "oid": "****************************************************************",
+      "size": 1488915288,
+      "pointerSize": 135
+    },
+    "xetHash": "****************************************************************",
+    "path": "model.safetensors"
+  },
+  {
+    "type": "file",
+    "oid": "1ab20c8ab29b8338488b415e5c09af14b742fe3d",
+    "size": 413,
+    "path": "modules.json"
+  },
+  {
+    "type": "file",
+    "oid": "4adff307a29874c969eda7edb5d3f07faaef879d",
+    "size": 511,
+    "path": "preprocessor_config.json"
+  },
+  {
+    "type": "file",
+    "oid": "63043a5a2fd2e25a2fc5336fcdaf24e515d12289",
+    "size": 1788,
+    "path": "processor_config.json"
+  },
+  {
+    "type": "file",
+    "oid": "b3b98f8308641875fca1e4ddbfae5f38996bb54f",
+    "size": 747,
+    "path": "sentence_bert_config.json"
+  },
+  {
+    "type": "file",
+    "oid": "8562f6c9ab4b722ecf89bf869e734560e54d3b85",
+    "size": 32170510,
+    "lfs": {
+      "oid": "****************************************************************",
+      "size": 32170510,
+      "pointerSize": 133
+    },
+    "xetHash": "****************************************************************",
+    "path": "tokenizer.json"
+  },
+  {
+    "type": "file",
+    "oid": "734e2919dcbd7fc5758b79817d3225134ffc9124",
+    "size": 4689013,
+    "lfs": {
+      "oid": "****************************************************************",
+      "size": 4689013,
+      "pointerSize": 132
+    },
+    "xetHash": "****************************************************************",
+    "path": "tokenizer.model"
+  },
+  {
+    "type": "file",
+    "oid": "a9afd12fb3ca2c418fd405320ace85ad46748d03",
+    "size": 1599,
+    "path": "tokenizer_config.json"
+  }
+]

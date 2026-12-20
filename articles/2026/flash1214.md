@@ -47,3 +47,12 @@ text_type: original_analysis_ru
 - [DeepSeek · Hugging Face](../../_sources/deepm.md) · [Веса, формат запросов и тесты декабрьского выпуска](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
 - [Kie.ai](../../_sources/kiedeep.md) · [Какую версию обслуживает маршрут DeepSeek на Kie.ai](https://docs.kie.ai/market/deepseek-v4-1-flash)
 - [SpicyAPI](../../_sources/spicy.md) · [Журнал изменений](https://spicyapi.ai/changelog)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Декабрьское обновление автономных действий Flash](../../_documents/originals/deep/deep.original.md) · Снимок страницы · [api-docs.deepseek.com](../../_sources/api-docs.deepseek.com.md)
+- [Веса, формат запросов и тесты декабрьского выпуска](../../_documents/originals/deepm/deepm.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Какую версию обслуживает маршрут DeepSeek на Kie.ai](../../_documents/originals/kiedeep/kiedeep.original.md) · MD · [docs.kie.ai](../../_sources/docs.kie.ai.md)
+- [История изменений каталога, API и тарифов](../../_documents/originals/spicy/spicy.original.md) · Снимок страницы · [spicyapi.ai](../../_sources/spicyapi.ai.md)
+<!-- /local-sources -->

@@ -37,3 +37,9 @@ text_type: original_analysis_ru
 ## Источники
 
 - [北京日报 · Пекинская комиссия по науке и технологиям](../../_sources/cn.md) · [Как компании превращают расходы на токены в производственный результат](https://kw.beijing.gov.cn/xwdt/kcyx/xwdtcyfz/202611/t20261126_4958505.html)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Как компании превращают расходы на токены в производственный результат](../../_documents/originals/cn/cn.original.md) · Снимок страницы · [kw.beijing.gov.cn](../../_sources/kw.beijing.gov.cn.md)
+<!-- /local-sources -->

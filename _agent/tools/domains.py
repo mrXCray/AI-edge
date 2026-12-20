@@ -46,7 +46,7 @@ for k,x in sources.items():
         elif k in jobs and jobs[k]['source_url']==u:titles[u]=x['title']
         else:add(u,urlsplit(u).path.strip('/').split('/')[-1] or host(u))
 for u,f in files.items():add(u,f[0]['path'].split('/')[-2]+' / '+u.split('/')[-1])
-for u,c in records.items():add(u,c.get('page_title') or u.split('/')[-1])
+
 for section in ['articles/*/*.md','weeks/*.md','catalog/*/*.md','_documents/*.ru.md']:
     for p in sorted(ROOT.glob(section)):
         for u in front(p).get('sources',[]):
@@ -69,6 +69,7 @@ for p in sorted(ROOT.glob('_llms/*/index.md')):
     for u in set(x.get('sources',[]))|set(re.findall(r'\]\((https?://[^)\s]+)\)',p.read_text(encoding='utf-8'))):
         if '/GHLists/new-huggingface-models/blob/' in u:continue
         add(u,x['name']+' · '+(urlsplit(u).path.split('/')[-1] or host(u)),p)
+for u,c in records.items():add(u,c.get('page_title') or u.split('/')[-1])
 csv={}
 for p in sorted(ROOT.glob('catalog/models/hours-*.md')):
     for day,h,u in re.findall(r'\| (\d{4}-\d\d-\d\d) \| \[([\d:]+)\]\((https://github\.com/[^)]+\.csv)\)',p.read_text(encoding='utf-8')):
@@ -110,6 +111,8 @@ def row(u):
     if saved:
         if c.get('pages'):label='PDF, '+str(c['pages'])+' стр.'
         elif c.get('format')=='web_text':label='Снимок страницы'
+        elif c.get('format')=='source_data':label=Path(saved[0]).suffix.upper()[1:]
+        elif c.get('format') in ('directory','repository','civitai'):label='Метаданные JSON'
         elif c:label='Markdown'
         else:label=Path(saved[0]).name
         if status=='partial':label='Частично'
@@ -117,6 +120,10 @@ def row(u):
         if status in ('ready','translated'):note='Полный текст' if status=='ready' else 'Есть перевод'
         elif status=='catalog':note='Каталог'
         elif c.get('format')=='markdown':note='Документация'
+        elif c.get('format')=='source_data':note='Исходные данные'
+        elif c.get('format')=='directory':note='Список файлов'
+        elif c.get('format')=='repository':note='Описание репозитория'
+        elif c.get('format')=='civitai':note='Только основные поля модели'
         elif c and c.get('format')=='web_text':note='Полнота не проверена'
     else:
         repo='Нет'
@@ -144,7 +151,10 @@ for h,urls in sorted(hosts.items()):
         lines+=['','## Исходные CSV из GHLists','','Файлы прочитаны без оплаты и проверены по Git SHA. В книге сохранены результаты импорта. Для каждой строки доступны исходный CSV и журнал обработки.','',
                 '| Окно UTC и ссылка на CSV | В Git | Платный доступ | Журнал |','| --- | --- | --- | --- |']
         for u,(day,hour,p) in sorted(csv.items()):
-            lines.append('| '+link(day+' '+hour,u)+' | Нет | Нет | '+link(p.stem[-3:],'../'+p.relative_to(ROOT).as_posix())+' |')
+            loc='_documents/feeds/hours/'+u.split('/')[-1]
+            copied=(ROOT/loc).is_file()
+            cnt.update(saved=int(copied))
+            lines.append('| '+link(day+' '+hour,u)+' | '+(link('CSV','../'+loc) if copied else 'Нет')+' | Нет | '+link(p.stem[-3:],'../'+p.relative_to(ROOT).as_posix())+' |')
         cnt.update(total=len(csv))
     if h in ('arxiv.org','huggingface.co','github.com'):
         lines+=['','## Записи массового каталога','','Вне таблицы выше для записей каталога по умолчанию сохранены только метаданные. Платность полного текста неизвестна. Ссылки на отдельные работы, код и модели открываются из указателей ниже.','']
@@ -154,8 +164,8 @@ for h,urls in sorted(hosts.items()):
     totals.update(cnt)
     summary.append('| '+link(h,h+'.md')+' | '+' | '.join(str(cnt[k]) for k in ('total','saved','failed','paid','unknown'))+' |')
 lines=['[Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)','',
-       f"На {today} в реестре {totals['total']} адресов по {len(hosts)} доменам. Ссылок с копией в книге — {totals['saved']}. Неудачных загрузок — {totals['failed']}. В число адресов входят {len(csv)} исходных CSV из GHLists.",'',
-       'Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным.','','«Платный доступ» относится к чтению материала. «Нет» означает, что при получении оплата не требовалась. Стоимость API, лицензии и весов модели учитывается отдельно. При ошибке сети, HTTP 401 или 403 платность остаётся неизвестной без дополнительных подтверждений.','',
+       f"На {today} в реестре {totals['total']} адресов по {len(hosts)} доменам. Ссылок с локальным файлом, включая метаданные — {totals['saved']}. Неудачных загрузок — {totals['failed']}. В число адресов входят {len(csv)} исходных CSV из GHLists.",'',
+       'Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.','','«Платный доступ» относится к чтению материала. «Нет» означает, что при получении оплата не требовалась. Стоимость API, лицензии и весов модели учитывается отдельно. При ошибке сети, HTTP 401 или 403 платность остаётся неизвестной без дополнительных подтверждений.','',
        '| Домен | Адреса | С копией | Ошибки загрузки | Платные | Платность неизвестна |','| --- | ---: | ---: | ---: | ---: | ---: |',*summary,'| **Всего** | '+' | '.join(str(totals[k]) for k in ('total','saved','failed','paid','unknown'))+' |','',
        '## Границы учёта','','В таблицах учтены использованные публикации, ссылки из карточек источников, справочные страницы редакционных карточек моделей, вложения и входные файлы каталогов. Ссылки из очереди поиска попадают сюда после использования. Для массовой библиографии и реестра моделей ссылки на каждую запись остаются в существующих указателях [arXiv](arxiv.org.md), [кода](github.com.md) и [Hugging Face](huggingface.co.md). Они не входят в итог адресов выше.']
 write(S/'DOMAINS.md','Материалы по доменам',lines)
@@ -170,7 +180,26 @@ for k,x in sources.items():
         if not local(u):continue
         loc=local(u)[0]
         if '](../'+loc+')' in old:continue
-        label='PDF' if loc.endswith('.pdf') else 'Снимок' if records.get(u,{}).get('format')=='web_text' else 'Markdown'
+        label=Path(loc).suffix[1:].upper() if loc.endswith(('.json','.csv','.pdf')) else 'Снимок' if records.get(u,{}).get('format')=='web_text' else 'Markdown'
         links.append(link(label+' · '+(titles[u] if len(us)>1 else k),'../'+loc))
     p.write_text(old+'\n\n<!-- source-ledger -->\n## Копии и доступ\n\n'+' · '.join(links)+'\n<!-- /source-ledger -->'+(extra or '\n'),encoding='utf-8')
 print(dict(totals,hosts=len(hosts),csv=len(csv)))
+
+# Keep article links usable offline, preserving manually written notes.
+for p in sorted(ROOT.glob('articles/*/*.md')):
+    text=p.read_text(encoding='utf-8')
+    before,_,tail=text.partition('<!-- local-sources -->')
+    after=tail.partition('<!-- /local-sources -->')[2]
+    lines=[]
+    for u in dict.fromkeys(front(p)['sources']):
+        paths=local(u)
+        rec=records.get(u,{})
+        title=access['overrides'].get(u,{}).get('title',titles.get(u,host(u)))
+        if paths:
+            lab='Снимок страницы' if rec.get('format')=='web_text' else Path(paths[0]).suffix.upper()[1:]
+            if jobs.get(rec.get('id'),{}).get('status')=='partial':lab='Фрагмент'
+            line=link(title,'../../'+paths[0])+' · '+lab
+        else:
+            line=link(title,u)+' · копии нет, '+(reason(rec) or 'нужна проверка')
+        lines.append('- '+line+' · '+link(host(u),'../../_sources/'+host(u)+'.md'))
+    p.write_text(before.rstrip()+'\n\n<!-- local-sources -->\n## Локальные копии источников\n\n'+'\n'.join(lines)+'\n<!-- /local-sources -->'+(after or '\n'),encoding='utf-8')

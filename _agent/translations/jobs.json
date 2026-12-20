@@ -1779,14 +1779,14 @@
     },
     {
       "id": "neto",
-      "status": "unavailable",
+      "status": "review",
       "source_card": "_sources/neto.md",
       "language": "sr-Latn",
       "original_title": "Delili su jedan ChatGPT nalog, a onda napravili sopstveni AI startap!",
       "source_date": "2026-11-09",
       "source_url": "https://www.netokracija.rs/intrascope-ai-startap-228125",
-      "original_path": null,
-      "sha256": null,
+      "original_path": "_documents/originals/neto/neto.original.md",
+      "sha256": "bc0efcdbc94271debf72b171d473b9ea1824ef5039e975bcc722245332d794aa",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
@@ -1794,7 +1794,9 @@
       "destination": null,
       "articles": [
         "articles/2026/intrascope.md"
-      ]
+      ],
+      "retrieved_at": "2026-12-20T06:34:30+00:00",
+      "retrieved_from": "https://www.netokracija.rs/intrascope-ai-startap-228125"
     },
     {
       "id": "serb",
@@ -1817,14 +1819,14 @@
     },
     {
       "id": "srs",
-      "status": "unavailable",
+      "status": "review",
       "source_card": "_sources/srs.md",
       "language": "sr-Cyrl",
       "original_title": "Употреба ИКТ у предузећима",
       "source_date": "2026-10-23",
       "source_url": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/",
-      "original_path": null,
-      "sha256": null,
+      "original_path": "_documents/originals/srs/srs.original.md",
+      "sha256": "4554efeae901d5c9de3ee847d017b565be13df7a4a5d3343d86bad072000d765",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
@@ -1832,7 +1834,9 @@
       "destination": null,
       "articles": [
         "articles/2026/serbia-ict.md"
-      ]
+      ],
+      "retrieved_from": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/",
+      "retrieved_at": "2026-12-20T06:36:46.120314+00:00"
     },
     {
       "id": "tcs",

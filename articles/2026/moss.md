@@ -52,3 +52,10 @@ text_type: original_analysis_ru
 
 - [OpenMOSS · GitHub](../../_sources/mossrepo.md) · [Релизы, контрольные точки и тесты генератора](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/README.md)
 - [OpenMOSS · arXiv](../../_sources/mossreport.md) · [Технический отчёт MOSS-Image](https://arxiv.org/abs/2610.23374)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Релизы, контрольные точки и тесты генератора](../../_llms/openmoss-team--moss-image-base/readme.md) · MD · [github.com](../../_sources/github.com.md)
+- [Технический отчёт MOSS-Image](../../_documents/originals/mossreport/mossreport.original.pdf) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
+<!-- /local-sources -->

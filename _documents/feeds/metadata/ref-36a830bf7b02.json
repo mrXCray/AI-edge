@@ -1,0 +1,90 @@
+[
+  {
+    "path": "docs/archive/2026/3D-Reconstruction.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "55032168ccac4a617d4bcaf8e51e8205bcf47547",
+    "size": 14269,
+    "url": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily/git/blobs/55032168ccac4a617d4bcaf8e51e8205bcf47547"
+  },
+  {
+    "path": "docs/archive/2026/Gaussian-Splatting.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "673e07e2d188abf84f16011d56b5771f40796ba0",
+    "size": 14824,
+    "url": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily/git/blobs/673e07e2d188abf84f16011d56b5771f40796ba0"
+  },
+  {
+    "path": "docs/archive/2026/Image-Matching.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "81fbe45c499b5d869c0bfbc9e25b88a7daf2fc86",
+    "size": 17924,
+    "url": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily/git/blobs/81fbe45c499b5d869c0bfbc9e25b88a7daf2fc86"
+  },
+  {
+    "path": "docs/archive/2026/Keypoint-Detection.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "483671c5934f4f465356db1474b7ee5a46aed3e7",
+    "size": 10130,
+    "url": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily/git/blobs/483671c5934f4f465356db1474b7ee5a46aed3e7"
+  },
+  {
+    "path": "docs/archive/2026/NeRF.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "add03f4869aed3d8ac12ca95610e731d416b9ead",
+    "size": 32158,
+    "url": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily/git/blobs/add03f4869aed3d8ac12ca95610e731d416b9ead"
+  },
+  {
+    "path": "docs/archive/2026/README.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "2c715622d92dcd9330f613807660fb3d4232ef49",
+    "size": 451,
+    "url": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily/git/blobs/2c715622d92dcd9330f613807660fb3d4232ef49"
+  },
+  {
+    "path": "docs/archive/2026/SFM.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "cbc0100dab62e422a8ea1377bdd03f6e0d9c0d7a",
+    "size": 32083,
+    "url": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily/git/blobs/cbc0100dab62e422a8ea1377bdd03f6e0d9c0d7a"
+  },
+  {
+    "path": "docs/archive/2026/SLAM.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "5c675347d65f712cdb65c3baaef6792568d4b604",
+    "size": 47573,
+    "url": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily/git/blobs/5c675347d65f712cdb65c3baaef6792568d4b604"
+  },
+  {
+    "path": "docs/archive/2026/VLA-and-VLN.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "edf040b4e2ec20124cf3d54a0c21c9695517f5f7",
+    "size": 14797,
+    "url": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily/git/blobs/edf040b4e2ec20124cf3d54a0c21c9695517f5f7"
+  },
+  {
+    "path": "docs/archive/2026/Visual-Localization.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "d81f5754030a6bd6bc1fca6a20a9c7a62865a03d",
+    "size": 48009,
+    "url": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily/git/blobs/d81f5754030a6bd6bc1fca6a20a9c7a62865a03d"
+  },
+  {
+    "path": "docs/archive/2026/World-Model.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "dcb97297debb7785777b91c4b3c08d6b5b4d4799",
+    "size": 16357,
+    "url": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily/git/blobs/dcb97297debb7785777b91c4b3c08d6b5b4d4799"
+  }
+]

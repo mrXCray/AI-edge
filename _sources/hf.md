@@ -44,5 +44,5 @@ tags:
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md)
+[github.com](github.com.md) · [CSV · llm-indonesia.csv](../_documents/feeds/catalogs/llm-indonesia.csv) · [CSV · speech.csv](../_documents/feeds/catalogs/speech.csv) · [CSV · vision.csv](../_documents/feeds/catalogs/vision.csv)
 <!-- /source-ledger -->

@@ -200,13 +200,16 @@
     "domains": 52,
     "addresses": 2250,
     "included_ghlists_csv": 2069,
-    "with_local_copy": 109,
-    "failed": 14,
+    "with_local_copy": 2237,
+    "failed": 13,
     "confirmed_paid": 0,
-    "payment_unknown": 49,
+    "payment_unknown": 13,
     "new_distinct_snapshots": 85,
     "originals_commit": "3417990672e3f521c360907c29b55e9238fd0ec2",
     "translation_jobs": "_agent/translations/jobs.json",
-    "ready": 28
+    "ready": 28,
+    "local_hourly_csv": 2069,
+    "local_catalog_files": 17,
+    "metadata_only": 32
   }
 }

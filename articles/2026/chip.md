@@ -37,3 +37,9 @@ text_type: original_analysis_ru
 ## Источники
 
 - [Technische Universität München](../../_sources/chipfull.md) · [Независимые от облака чипы для локального ИИ](https://www.tum.de/aktuelles/alle-meldungen/pressemitteilungen/details/autonome-ki-chips-mit-vielfach-hoeherer-leistung)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Независимые от облака чипы для локального ИИ](../../_documents/originals/chipfull/chipfull.original.md) · Снимок страницы · [www.tum.de](../../_sources/www.tum.de.md)
+<!-- /local-sources -->

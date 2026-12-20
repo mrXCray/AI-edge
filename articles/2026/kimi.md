@@ -52,3 +52,12 @@ text_type: original_analysis_ru
 - [Kimi Team](../../_sources/kimipdf.md) · [Технический отчёт о предшествующей версии Kimi K3](https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf)
 
 [Русский перевод аннотации отчёта](../../_documents/kimi-k3-2026-08.ru.md)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Как обслуживать запросы к Kimi K3.1 Pro](../../_documents/originals/kimiv/kimiv.original.md) · MD · [github.com](../../_sources/github.com.md)
+- [Технические характеристики и ограничения K3.1 Pro](../../_documents/originals/k31/k31.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Предшествующая архитектура и документация Kimi K3](../../_llms/moonshotai--kimi-k3/readme.md) · MD · [github.com](../../_sources/github.com.md)
+- [Технический отчёт о предшествующей версии Kimi K3](../../_documents/kimi-k3-2026-08.pdf) · PDF · [github.com](../../_sources/github.com.md)
+<!-- /local-sources -->

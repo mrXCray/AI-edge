@@ -35,3 +35,9 @@ Google Threat Intelligence Group описала наблюдения с конц
 ## Источники
 
 - [Google Threat Intelligence Group](../../_sources/sec2.md) · [Наблюдения за использованием агентных платформ в реальных атаках](https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Наблюдения за использованием агентных платформ в реальных атаках](../../_documents/originals/sec2/sec2.original.md) · Снимок страницы · [cloud.google.com](../../_sources/cloud.google.com.md)
+<!-- /local-sources -->

@@ -37,3 +37,10 @@ Google DeepMind представила [Genie 4](../../_llms/research--genie-4/i
 
 - [Google DeepMind](../../_sources/gens.md) · [Genie 4 и интерактивное моделирование мира в реальном времени](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/)
 - [Google DeepMind](../../_sources/genie.md) · [Демонстрации интерактивной модели мира](https://deepmind.google/models/genie/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Genie 4 и интерактивное моделирование мира в реальном времени](../../_documents/originals/gens/gens.original.md) · Снимок страницы · [blog.google](../../_sources/blog.google.md)
+- [Демонстрации интерактивной модели мира](../../_documents/originals/genie/genie.original.md) · Фрагмент · [deepmind.google](../../_sources/deepmind.google.md)
+<!-- /local-sources -->

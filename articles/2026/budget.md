@@ -42,3 +42,9 @@ q.beyond представила платформу, которая объеди�
 ## Источники
 
 - [q.beyond](../../_sources/qb.md) · [Платформа учёта и управления корпоративными приложениями ИИ](https://www.qbeyond.de/investor-relations/ir-mitteilungen/2026/neue-qbeyond-ai-operating-suite-beseitigt-ki-wildwuchs-in-unternehmen/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Платформа учёта и управления корпоративными приложениями ИИ](../../_documents/originals/qb/qb.original.md) · Снимок страницы · [www.qbeyond.de](../../_sources/www.qbeyond.de.md)
+<!-- /local-sources -->

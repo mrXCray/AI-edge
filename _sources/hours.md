@@ -41,5 +41,5 @@ tags:
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md)
+[github.com](github.com.md) · [JSON · hours](../_documents/feeds/metadata/ref-2eae6923a720.json)
 <!-- /source-ledger -->

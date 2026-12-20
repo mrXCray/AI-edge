@@ -44,3 +44,10 @@ text_type: original_analysis_ru
 
 - [UFCS · Швейцария](../../_sources/bacs.md) · [Швейцарский центр кибербезопасности призывает компании учитывать атаки с агентами](https://www.bacs.admin.ch/it/26-ki-agenten-2-it)
 - [BACS · Швейцария](../../_sources/tsec.md) · [Киберугрозы и меры защиты в эпоху ИИ](https://www.bacs.admin.ch/dam/de/sd-web/ZISQRQyrpXjS/20261216_Bericht_Cyberbedrohung-KI-DE.pdf)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Швейцарский центр кибербезопасности призывает компании учитывать атаки с агентами](../../_documents/originals/bacs/bacs.original.md) · Снимок страницы · [www.bacs.admin.ch](../../_sources/www.bacs.admin.ch.md)
+- [Киберугрозы и меры защиты в эпоху ИИ](../../_documents/originals/tsec/tsec.original.pdf) · PDF · [www.bacs.admin.ch](../../_sources/www.bacs.admin.ch.md)
+<!-- /local-sources -->

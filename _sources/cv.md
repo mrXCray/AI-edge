@@ -58,5 +58,5 @@ tags:
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md)
+[github.com](github.com.md) · [Markdown · 3D-Reconstruction.md](../_documents/feeds/catalogs/3D-Reconstruction.md) · [Markdown · Gaussian-Splatting.md](../_documents/feeds/catalogs/Gaussian-Splatting.md) · [Markdown · Image-Matching.md](../_documents/feeds/catalogs/Image-Matching.md) · [Markdown · Keypoint-Detection.md](../_documents/feeds/catalogs/Keypoint-Detection.md) · [Markdown · NeRF.md](../_documents/feeds/catalogs/NeRF.md) · [Markdown · SFM.md](../_documents/feeds/catalogs/SFM.md) · [Markdown · SLAM.md](../_documents/feeds/catalogs/SLAM.md) · [Markdown · VLA-and-VLN.md](../_documents/feeds/catalogs/VLA-and-VLN.md) · [Markdown · Visual-Localization.md](../_documents/feeds/catalogs/Visual-Localization.md) · [Markdown · World-Model.md](../_documents/feeds/catalogs/World-Model.md)
 <!-- /source-ledger -->

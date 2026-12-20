@@ -37,6 +37,7 @@ for path in book_files():
     seen[name.casefold()] = name
     check(path.suffix.lower() not in {'.zip','.7z','.rar','.tar','.tgz','.gz','.xz','.bz2','.zst'}, 'архив вместо открытых файлов')
     # Исходный файл издателя сохраняется без редактирования.
+    if name.startswith('_documents/feeds/catalogs/') and path.suffix=='.md':continue
     if name.startswith('_documents/originals/') and path.name.endswith('.original.md'):
         continue  # Third-party text. Its integrity is verified against capture.json below.
     if path.suffix != '.md' or (name.startswith('_llms/') and path.name == 'readme.md'):
@@ -104,9 +105,14 @@ for rec in json.loads((ROOT/name).read_text(encoding='utf-8')):
         continue
     p=ROOT/rec['path']
     check(p.is_file() and p.stat().st_size==rec['bytes'] and sha256(p.read_bytes()).hexdigest()==rec['sha256'], rec['path'])
-    snapshots[rec['path']]=rec['sha256']
+    if rec['path'].startswith('_documents/originals/'):snapshots[rec['path']]=rec['sha256']
 actual={q.relative_to(ROOT).as_posix() for q in (ROOT/'_documents/originals').rglob('*.original.*') if q.is_file()}
 check(actual==set(snapshots),'проверьте состав снимков')
+name='_agent/translations/hours.tsv'
+for row in (ROOT/name).read_text().splitlines()[1:]:
+    src,blob,n,digest=row.split()
+    p=ROOT/'_documents/feeds/hours'/Path(src).name
+    check(p.is_file() and p.stat().st_size==int(n) and sha256(p.read_bytes()).hexdigest()==digest,src)
 name = '_agent/translations/jobs.json'
 jobs=json.loads((ROOT/name).read_text(encoding='utf-8'))['jobs']
 check(len(jobs)==len({j['id'] for j in jobs}), 'повтор ID')

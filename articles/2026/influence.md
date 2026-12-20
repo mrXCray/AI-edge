@@ -35,3 +35,9 @@ text_type: original_analysis_ru
 ## Источники
 
 - [OpenAI](../../_sources/sec5.md) · [Пресечение операций под прикрытием фиктивных организаций с применением ИИ](https://openai.com/index/disrupting-ai-enabled-false-front-operations/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Пресечение операций под прикрытием фиктивных организаций с применением ИИ](../../_documents/originals/sec5/sec5.original.md) · Снимок страницы · [openai.com](../../_sources/openai.com.md)
+<!-- /local-sources -->

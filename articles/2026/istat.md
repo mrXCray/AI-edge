@@ -39,3 +39,10 @@ Istat зафиксировал рост доли предприятий, при�
 
 - [Istat](../../_sources/gov.md) · [ИТ и связь на итальянских предприятиях в 2026 году](https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2026/)
 - [Istat · отчёт](../../_sources/italy.md) · [Статистический отчёт и методика наблюдения](https://www.istat.it/wp-content/uploads/2026/12/Statreport_ICT2026.pdf)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [ИТ и связь на итальянских предприятиях в 2026 году](../../_documents/originals/gov/gov.original.md) · Снимок страницы · [www.istat.it](../../_sources/www.istat.it.md)
+- [Статистический отчёт и методика наблюдения](../../_documents/originals/italy/italy.original.pdf) · PDF · [www.istat.it](../../_sources/www.istat.it.md)
+<!-- /local-sources -->

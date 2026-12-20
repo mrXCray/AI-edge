@@ -58,3 +58,10 @@ text_type: original_analysis_ru
 
 - [Журнал платформы](../../_sources/kie-log.md) · [Оригинал](https://kie.ai/changelog)
 - [Контракт проверки](../../_sources/kie-moderation.md) · [Документация](https://docs.kie.ai/market/kie/nsfw-moderation)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Kie.ai · Журнал обновлений API](https://kie.ai/changelog) · копии нет, HTTP 403, доступ отклонён · [kie.ai](../../_sources/kie.ai.md)
+- [Kie.ai · Проверка текста и изображений на NSFW](../../_documents/originals/kie-moderation/kie-moderation.original.md) · MD · [docs.kie.ai](../../_sources/docs.kie.ai.md)
+<!-- /local-sources -->

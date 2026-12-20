@@ -41,3 +41,10 @@ text_type: original_analysis_ru
 
 - [DeepSeek · GitHub](../../_sources/deepcode.md) · [Изменения библиотек преобразования запросов](https://github.com/deepseek-ai/deepseek-recipe/blob/935817c66f5d6e64838f419692545f06787e485f/CHANGELOG.md)
 - [DeepSeek](../../_sources/deepoct.md) · [Октябрьское обновление модели для разработки по описанию задачи](https://api-docs.deepseek.com/news/news261017/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Изменения библиотек преобразования запросов](../../_documents/originals/deepcode/deepcode.original.md) · MD · [github.com](../../_sources/github.com.md)
+- [Октябрьское обновление модели для разработки по описанию задачи](../../_documents/originals/deepoct/deepoct.original.md) · Снимок страницы · [api-docs.deepseek.com](../../_sources/api-docs.deepseek.com.md)
+<!-- /local-sources -->

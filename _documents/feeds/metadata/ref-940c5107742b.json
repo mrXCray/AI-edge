@@ -1,0 +1,74 @@
+[
+  {
+    "type": "directory",
+    "oid": "9095cd84f12c9983da3a14fa21dfdcb743f575dd",
+    "size": 0,
+    "path": "assets"
+  },
+  {
+    "type": "directory",
+    "oid": "8c9dc05cde551b6c6a4431b94b2a88fd835a6b82",
+    "size": 0,
+    "path": "scheduler"
+  },
+  {
+    "type": "directory",
+    "oid": "162327fcbc602bb77a003d31ef3d9f838cd6e625",
+    "size": 0,
+    "path": "text_encoder"
+  },
+  {
+    "type": "directory",
+    "oid": "9ed978177d0f6bebdd126c169f6665cf37b0d4eb",
+    "size": 0,
+    "path": "tokenizer"
+  },
+  {
+    "type": "directory",
+    "oid": "f4db31f8215917bf05b1b4514c812215f531ae18",
+    "size": 0,
+    "path": "transformer"
+  },
+  {
+    "type": "directory",
+    "oid": "54d13258e554cbfd429c7d365d15e89873c476ac",
+    "size": 0,
+    "path": "vae"
+  },
+  {
+    "type": "file",
+    "oid": "8616a0640af640df6f924caacf83058f62b4a403",
+    "size": 663,
+    "path": ".gitattributes"
+  },
+  {
+    "type": "file",
+    "oid": "f42621bc383dac4b301daf05a85126ffa710b570",
+    "size": 27,
+    "path": ".gitignore"
+  },
+  {
+    "type": "file",
+    "oid": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "size": 11358,
+    "path": "LICENSE"
+  },
+  {
+    "type": "file",
+    "oid": "8af4dc5a27f75aa798a683112f1dd14b127140e9",
+    "size": 9026,
+    "path": "README.md"
+  },
+  {
+    "type": "file",
+    "oid": "e0d852161bd5721db9faf3827b6a589cc063840f",
+    "size": 412,
+    "path": "model_index.json"
+  },
+  {
+    "type": "file",
+    "oid": "60ceb4b6962a6b3d3c57e404b4d7d26fa4b49b07",
+    "size": 25060,
+    "path": "pipeline_moss_image.py"
+  }
+]

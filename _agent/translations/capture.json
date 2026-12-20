@@ -35,6 +35,10 @@
       {
         "url": "https://ir.kuaishou.com/zh-hans/node/11901/pdf",
         "result": "http_403"
+      },
+      {
+        "url": "https://ir.kuaishou.com/zh-hans/node/11901/pdf",
+        "result": "http_403"
       }
     ],
     "checked": "2026-12-20"
@@ -301,6 +305,14 @@
       {
         "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft",
         "result": "http_404"
+      },
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft.md",
+        "result": "http_404"
+      },
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft",
+        "result": "http_404"
       }
     ],
     "checked": "2026-12-20"
@@ -325,6 +337,14 @@
     "source_url": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash",
     "status": "unavailable",
     "attempts": [
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash.md",
+        "result": "http_404"
+      },
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash",
+        "result": "http_404"
+      },
       {
         "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash.md",
         "result": "http_404"
@@ -409,14 +429,25 @@
   {
     "id": "doc-710dbed34865",
     "source_url": "https://tesla.rgf.bg.ac.rs/",
-    "status": "unavailable",
+    "status": "review",
     "attempts": [
+      {
+        "url": "https://tesla.rgf.bg.ac.rs/",
+        "result": "short_or_empty"
+      },
       {
         "url": "https://tesla.rgf.bg.ac.rs/",
         "result": "short_or_empty"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-20",
+    "page_title": "",
+    "path": "_documents/originals/doc-710dbed34865/doc-710dbed34865.original.md",
+    "sha256": "85b4536a4c9e04f4ea1842ba382a8f23c11a273c2c51805a6248ef995d031a51",
+    "bytes": 4673,
+    "format": "web_text",
+    "retrieved_at": "2026-12-20T06:36:42.183761+00:00",
+    "retrieved_from": "https://tesla.rgf.bg.ac.rs/"
   },
   {
     "id": "doc-7400f56cbc2b",
@@ -479,6 +510,14 @@
     "source_url": "https://docs.kie.ai/market/bytedance/seedance-2-5",
     "status": "unavailable",
     "attempts": [
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5.md",
+        "result": "http_404"
+      },
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5",
+        "result": "http_404"
+      },
       {
         "url": "https://docs.kie.ai/market/bytedance/seedance-2-5.md",
         "result": "http_404"
@@ -557,6 +596,10 @@
     "source_url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
     "status": "unavailable",
     "attempts": [
+      {
+        "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
+        "result": "http_403"
+      },
       {
         "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
         "result": "http_403"
@@ -657,6 +700,10 @@
     "source_url": "https://www.theweek.in/wire-updates/business/2026/12/10/hul-says-product-innovation-times-down-50-pc-marketing-rois-up-10-pc-by-ai-use.html",
     "status": "unavailable",
     "attempts": [
+      {
+        "url": "https://www.theweek.in/wire-updates/business/2026/12/10/hul-says-product-innovation-times-down-50-pc-marketing-rois-up-10-pc-by-ai-use.html",
+        "result": "short_or_empty"
+      },
       {
         "url": "https://www.theweek.in/wire-updates/business/2026/12/10/hul-says-product-innovation-times-down-50-pc-marketing-rois-up-10-pc-by-ai-use.html",
         "result": "short_or_empty"
@@ -768,6 +815,10 @@
     "source_url": "https://kie.ai/changelog",
     "status": "unavailable",
     "attempts": [
+      {
+        "url": "https://kie.ai/changelog",
+        "result": "http_403"
+      },
       {
         "url": "https://kie.ai/changelog",
         "result": "http_403"
@@ -907,14 +958,22 @@
   {
     "id": "neto",
     "source_url": "https://www.netokracija.rs/intrascope-ai-startap-228125",
-    "status": "unavailable",
+    "status": "review",
     "attempts": [
       {
         "url": "https://www.netokracija.rs/intrascope-ai-startap-228125",
         "result": "partial_response"
       }
     ],
-    "checked": "2026-12-20"
+    "page_title": "Delili su jedan ChatGPT nalog, a onda napravili sopstveni AI startap!",
+    "format": "web_text",
+    "characters": 2908,
+    "response_sha256": "9d62a1b62566f3430d92f7e4a3d75b9196b27fd754078c437ef7e6f9ab37276d",
+    "sha256": "bc0efcdbc94271debf72b171d473b9ea1824ef5039e975bcc722245332d794aa",
+    "bytes": 3037,
+    "path": "_documents/originals/neto/neto.original.md",
+    "retrieved_from": "https://www.netokracija.rs/intrascope-ai-startap-228125",
+    "retrieved_at": "2026-12-20T06:34:30+00:00"
   },
   {
     "id": "nl-2250321",
@@ -1012,6 +1071,10 @@
       {
         "url": "https://omk.ru/press/news/100748/",
         "result": "URLError"
+      },
+      {
+        "url": "https://omk.ru/press/news/100748/",
+        "result": "URLError"
       }
     ],
     "checked": "2026-12-20"
@@ -1073,6 +1136,765 @@
     "path": "_documents/originals/qwen/qwen.original.md",
     "retrieved_from": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md",
     "retrieved_at": "2026-12-19T23:21:06+00:00"
+  },
+  {
+    "id": "ref-00a1c944eb56",
+    "source_url": "https://github.com/deepseek-ai/deepseek-recipe",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-00a1c944eb56.json",
+    "bytes": 7205,
+    "sha256": "317582995fc27e310574245f274cd8ae07deae83d8d7ecdf02322751f637ec7b",
+    "retrieved_at": "2026-12-20T06:34:37+00:00",
+    "format": "repository",
+    "retrieved_from": "https://api.github.com/repos/deepseek-ai/deepseek-recipe"
+  },
+  {
+    "id": "ref-03ced86cc65e",
+    "source_url": "https://github.com/IBM/CoFrNets",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-03ced86cc65e.json",
+    "bytes": 12303,
+    "sha256": "87267b4baa3a4aa94b13ab050bb2451c7df0a653b2e58a42d391c2b6a76be895",
+    "retrieved_at": "2026-12-20T06:34:24+00:00",
+    "format": "repository",
+    "retrieved_from": "https://api.github.com/repos/IBM/CoFrNets"
+  },
+  {
+    "id": "ref-04e38b6b0849",
+    "source_url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-04e38b6b0849.json",
+    "bytes": 40342,
+    "sha256": "e5385460a4e29c9ac862d1603f0ebc82b08ae663a5257d268b7ab34a4ad6e41d",
+    "retrieved_at": "2026-12-20T06:34:33+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/moonshotai/Kimi-K3.1-Pro/tree/main"
+  },
+  {
+    "id": "ref-07395aaab74e",
+    "source_url": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 8927,
+    "response_sha256": "f9a207bae9ce68953a4b63a846a4bce858a498b354304e11180c89272c9fcfa1",
+    "sha256": "8cd6b3aeb85afcd72d55f85a124b4088b45cb622a7943cb0601facdfd7ad81a5",
+    "bytes": 9117,
+    "path": "_documents/originals/ref-07395aaab74e/ref-07395aaab74e.original.md",
+    "retrieved_from": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base/raw/main/README.md",
+    "retrieved_at": "2026-12-20T06:34:22+00:00"
+  },
+  {
+    "id": "ref-078b56691901",
+    "source_url": "https://github.com/Vincentqyw/cv-arxiv-daily/blob/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/NeRF.md",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/NeRF.md",
+    "bytes": 32158,
+    "sha256": "daa486d61cb0390f0727d97d9e9cbb24e11ee97363947723d9007bb5551804c6",
+    "retrieved_at": "2026-12-20T06:34:30+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/Vincentqyw/cv-arxiv-daily/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/NeRF.md"
+  },
+  {
+    "id": "ref-0952f74f1b3f",
+    "source_url": "https://modelscope.cn/models/openmoss/MOSS-Image-Base",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-0952f74f1b3f.json",
+    "bytes": 191,
+    "sha256": "d915df7aaeae8ee8fc05035e4d8c48dba4b7cf8eee8af28f307264ecf2067fd0",
+    "retrieved_at": "2026-12-20T06:34:29+00:00",
+    "format": "repository",
+    "retrieved_from": "https://modelscope.cn/api/v1/models/openmoss/MOSS-Image-Base"
+  },
+  {
+    "id": "ref-0d34894ceb3d",
+    "source_url": "https://civitai.com/models/3081769",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-0d34894ceb3d.json",
+    "bytes": 79,
+    "sha256": "b673b6bf8052063bbc8d76546e15094767d710948e379b23f1063168d53f225a",
+    "retrieved_at": "2026-12-20T06:34:24+00:00",
+    "format": "civitai",
+    "retrieved_from": "https://civitai.com/api/v1/models/3081769"
+  },
+  {
+    "id": "ref-2eae6923a720",
+    "source_url": "https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-2eae6923a720.json",
+    "bytes": 645294,
+    "sha256": "6f379fbde08baa325f892700ff18f2b5e37c950c7a297d2781a1b82a56a68b9c",
+    "retrieved_at": "2026-12-20T06:34:23+00:00",
+    "format": "directory",
+    "retrieved_from": "https://api.github.com/repos/GHLists/new-huggingface-models/git/trees/999e3a8d65365d3b5b26d1d21dbc05af79835d12?recursive=1"
+  },
+  {
+    "id": "ref-30073375ab84",
+    "source_url": "https://github.com/QwenLM/Qwen4",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-30073375ab84.json",
+    "bytes": 6351,
+    "sha256": "e51e0a43d9cb528e56b3085502451a01bbd8b5c4afa1cdc14ddad70d25b26bcb",
+    "retrieved_at": "2026-12-20T06:34:26+00:00",
+    "format": "repository",
+    "retrieved_from": "https://api.github.com/repos/QwenLM/Qwen4"
+  },
+  {
+    "id": "ref-335ea76be54b",
+    "source_url": "https://github.com/Vincentqyw/cv-arxiv-daily",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-335ea76be54b.json",
+    "bytes": 6338,
+    "sha256": "441036495930d60e5346fb9dc7dd622921be4166daff8af27f301ea0cb3a07ba",
+    "retrieved_at": "2026-12-20T06:34:27+00:00",
+    "format": "repository",
+    "retrieved_from": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily"
+  },
+  {
+    "id": "ref-356885f5f1f8",
+    "source_url": "https://huggingface.co/google/embeddinggemma-biomed/blob/main/README.md",
+    "status": "unavailable",
+    "attempts": [
+      {
+        "url": "https://huggingface.co/google/embeddinggemma-biomed/raw/main/README.md",
+        "result": "http_401"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ref-36a830bf7b02",
+    "source_url": "https://github.com/Vincentqyw/cv-arxiv-daily/tree/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-36a830bf7b02.json",
+    "bytes": 3217,
+    "sha256": "7c69cfdb6c2e069534935cb1f2c9a4df43e9c348d7e8092fb5ce03e6771f4a9a",
+    "retrieved_at": "2026-12-20T06:34:34+00:00",
+    "format": "directory",
+    "retrieved_from": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily/git/trees/a86fe1762f62ce95094d57b55a3ad081b7e85a7d?recursive=1"
+  },
+  {
+    "id": "ref-38c9191d84d1",
+    "source_url": "https://huggingface.co/google/embeddinggemma-biomed/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-38c9191d84d1.json",
+    "bytes": 2866,
+    "sha256": "a2ae7442d743d2e293bd7b23dc3dd81fb6b412f08075301556b8297e6c054a48",
+    "retrieved_at": "2026-12-20T06:34:29+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/google/embeddinggemma-biomed/tree/main"
+  },
+  {
+    "id": "ref-391ac7a692e5",
+    "source_url": "https://github.com/monologg/nlp-arxiv-daily",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-391ac7a692e5.json",
+    "bytes": 11776,
+    "sha256": "13946455370a7ea0bd0168cc684488671612839326db9ded297a97e72350fc8f",
+    "retrieved_at": "2026-12-20T06:34:38+00:00",
+    "format": "repository",
+    "retrieved_from": "https://api.github.com/repos/monologg/nlp-arxiv-daily"
+  },
+  {
+    "id": "ref-3d5ed7b4e9cb",
+    "source_url": "https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-10.json",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/2026-10.json",
+    "bytes": 5536803,
+    "sha256": "f4c16bc0e29b53daf15776aa682ea810d8cd4c90b086d388a125b0cf3640d062",
+    "retrieved_at": "2026-12-20T06:34:40+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/monologg/nlp-arxiv-daily/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-10.json"
+  },
+  {
+    "id": "ref-432f9a31cada",
+    "source_url": "https://civitai.com/models/2250321",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-432f9a31cada.json",
+    "bytes": 79,
+    "sha256": "c2f15ce596d5d83685025652d76dde72f8dae6a6c7e009b43bd5dca7265aee7d",
+    "retrieved_at": "2026-12-20T06:34:22+00:00",
+    "format": "civitai",
+    "retrieved_from": "https://civitai.com/api/v1/models/2250321"
+  },
+  {
+    "id": "ref-4fec1cdb9bef",
+    "source_url": "https://modelscope.cn/models/openmoss/MOSS-Image-SFT",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-4fec1cdb9bef.json",
+    "bytes": 190,
+    "sha256": "3917079a8423c471fdf294f3295aec9916331803ff32648260944f40a024b1e2",
+    "retrieved_at": "2026-12-20T06:34:32+00:00",
+    "format": "repository",
+    "retrieved_from": "https://modelscope.cn/api/v1/models/openmoss/MOSS-Image-SFT"
+  },
+  {
+    "id": "ref-596dbecd0c74",
+    "source_url": "https://github.com/Vincentqyw/cv-arxiv-daily/blob/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/World-Model.md",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/World-Model.md",
+    "bytes": 16357,
+    "sha256": "09aea989091cd502244df0d61916436c300cf8117da2ae71db5860d40e872596",
+    "retrieved_at": "2026-12-20T06:34:33+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/Vincentqyw/cv-arxiv-daily/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/World-Model.md"
+  },
+  {
+    "id": "ref-628debfb97c5",
+    "source_url": "https://huggingface.co/te-sla/TeslaXLM/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-628debfb97c5.json",
+    "bytes": 2541,
+    "sha256": "96bd3c836642e5b5c3a82dd29ec5ee0e80e08e437997bb9ea7ce210937a84cef",
+    "retrieved_at": "2026-12-20T06:34:34+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/te-sla/TeslaXLM/tree/main"
+  },
+  {
+    "id": "ref-701655fea5a1",
+    "source_url": "https://huggingface.co/moonshotai/Kimi-K3/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-701655fea5a1.json",
+    "bytes": 40752,
+    "sha256": "aa3f41b977ee5bc4a7cdcf69b5f45e99822a69b52cda898761df5f096d7b61c0",
+    "retrieved_at": "2026-12-20T06:34:33+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/moonshotai/Kimi-K3/tree/main"
+  },
+  {
+    "id": "ref-78406ebc22a5",
+    "source_url": "https://huggingface.co/jinaai/jina-decision-v1/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-78406ebc22a5.json",
+    "bytes": 6006,
+    "sha256": "29159316192b6fa2bff674e36a60d6f4a3ff6408bfb10d686b406460cb8faddd",
+    "retrieved_at": "2026-12-20T06:34:30+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/jinaai/jina-decision-v1/tree/main"
+  },
+  {
+    "id": "ref-78f473a49d1b",
+    "source_url": "https://github.com/Vincentqyw/cv-arxiv-daily/blob/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/Gaussian-Splatting.md",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/Gaussian-Splatting.md",
+    "bytes": 14824,
+    "sha256": "afaf24d4b32bc51cc7ab0f4eb6d72b0ca9392c4e1de9cfe8378791ef9c9da72a",
+    "retrieved_at": "2026-12-20T06:34:28+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/Vincentqyw/cv-arxiv-daily/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/Gaussian-Splatting.md"
+  },
+  {
+    "id": "ref-7b7c31d0b328",
+    "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 16226,
+    "response_sha256": "0d324de58a8376448b1c65e13dc3a8032e1e1a31b45180d284053f6fb99b7727",
+    "sha256": "7641cd95972b503b4ecb6df1e0763567c64ee364b104a21e6657c8dad0879b73",
+    "bytes": 16319,
+    "path": "_documents/originals/ref-7b7c31d0b328/ref-7b7c31d0b328.original.md",
+    "retrieved_from": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/raw/main/README.md",
+    "retrieved_at": "2026-12-20T06:34:24+00:00"
+  },
+  {
+    "id": "ref-82c911aa0786",
+    "source_url": "https://civitai.com/models/3054727",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-82c911aa0786.json",
+    "bytes": 126,
+    "sha256": "a90569208474251b7bc2241f0f22db200d9493b76731ddc6276672124544de01",
+    "retrieved_at": "2026-12-20T06:34:23+00:00",
+    "format": "civitai",
+    "retrieved_from": "https://civitai.com/api/v1/models/3054727"
+  },
+  {
+    "id": "ref-84a6c2d3b067",
+    "source_url": "https://github.com/Vincentqyw/cv-arxiv-daily/blob/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/3D-Reconstruction.md",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/3D-Reconstruction.md",
+    "bytes": 14269,
+    "sha256": "2d67b4a0039f90ab72c1baf9494ab7257d5aba104ce8ab0a584c28d465ea65a5",
+    "retrieved_at": "2026-12-20T06:34:27+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/Vincentqyw/cv-arxiv-daily/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/3D-Reconstruction.md"
+  },
+  {
+    "id": "ref-87fef56618d5",
+    "source_url": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 15408,
+    "response_sha256": "71ff971005aa3d4902192827f985ec33bb24460fb2de79d2f0dbd9683d17be36",
+    "sha256": "a1b6cdeffe211edfcfd6d020c0d75b3266fe8a9f2e47d3dd5e462c2024c11061",
+    "bytes": 15540,
+    "path": "_documents/originals/ref-87fef56618d5/ref-87fef56618d5.original.md",
+    "retrieved_from": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/raw/main/README.md",
+    "retrieved_at": "2026-12-20T06:34:26+00:00"
+  },
+  {
+    "id": "ref-8951aee2252a",
+    "source_url": "https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/speech.csv",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/speech.csv",
+    "bytes": 162103,
+    "sha256": "6ede5dc0261dbf493225dada90681dc1375ed6ec4c1b0ba1e011e107095d67e1",
+    "retrieved_at": "2026-12-20T06:34:36+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/arielshakaramiro/hf-model-watcher/b9db48ead192c9d86d850e067329aaa233db190a/catalog/speech.csv"
+  },
+  {
+    "id": "ref-89e4b709f861",
+    "source_url": "https://civitai.com/models/3048834?modelVersionId=3466796",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-89e4b709f861.json",
+    "bytes": 77,
+    "sha256": "1205c45d2afc1e8ac76d65116df18ab683e14eb3587fa2ccecd791b249d33f47",
+    "retrieved_at": "2026-12-20T06:34:23+00:00",
+    "format": "civitai",
+    "retrieved_from": "https://civitai.com/api/v1/models/3048834"
+  },
+  {
+    "id": "ref-8ee445f797e3",
+    "source_url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-8ee445f797e3.json",
+    "bytes": 2630,
+    "sha256": "8ab207b1283e0c5dccaf04d9d4c52a5dd96cbc1a8371c17fad2f289fa920a4da",
+    "retrieved_at": "2026-12-20T06:34:31+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/mistralai/NemoChonk-Nano-95B-A7B-Preview/tree/main"
+  },
+  {
+    "id": "ref-8ff7f012e95f",
+    "source_url": "https://github.com/arielshakaramiro/hf-model-watcher",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-8ff7f012e95f.json",
+    "bytes": 6768,
+    "sha256": "5bb35d4b5910a461af85d8d1c6c494003166c24ffb76850068466482104ff97e",
+    "retrieved_at": "2026-12-20T06:34:35+00:00",
+    "format": "repository",
+    "retrieved_from": "https://api.github.com/repos/arielshakaramiro/hf-model-watcher"
+  },
+  {
+    "id": "ref-90955d3c84fa",
+    "source_url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-90955d3c84fa.json",
+    "bytes": 6223,
+    "sha256": "0de9ea48ec7f5e2249fe601f6f6e1cd81d06cfa1e2c671ef808786b26bd07055",
+    "retrieved_at": "2026-12-20T06:34:30+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/mistralai/NemoChonk-Flash-422B-A24B-Preview/tree/main"
+  },
+  {
+    "id": "ref-923c1ba5fc05",
+    "source_url": "https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/nlp-arxiv-daily-web.json",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/nlp-arxiv-daily-web.json",
+    "bytes": 3297620,
+    "sha256": "4967c54fda8aeb216d9d4198b2df3f316a57d54dfd4c1bda0694c441528624ab",
+    "retrieved_at": "2026-12-20T06:34:41+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/monologg/nlp-arxiv-daily/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/nlp-arxiv-daily-web.json"
+  },
+  {
+    "id": "ref-940c5107742b",
+    "source_url": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-940c5107742b.json",
+    "bytes": 1545,
+    "sha256": "2947f8c13841ec89fc936127c12a3b5c052edbce88a3c6855b96f427b4eea6bf",
+    "retrieved_at": "2026-12-20T06:34:23+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/OpenMOSS-Team/MOSS-Image-Base/tree/main"
+  },
+  {
+    "id": "ref-94455533fd42",
+    "source_url": "https://github.com/Vincentqyw/cv-arxiv-daily/blob/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/Image-Matching.md",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/Image-Matching.md",
+    "bytes": 17924,
+    "sha256": "e8fa3a264c366a7ba4aa3e13b03652606805797219de427ede57630b5eb343b4",
+    "retrieved_at": "2026-12-20T06:34:29+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/Vincentqyw/cv-arxiv-daily/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/Image-Matching.md"
+  },
+  {
+    "id": "ref-953c38dbf501",
+    "source_url": "https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-11.json",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/2026-11.json",
+    "bytes": 4790414,
+    "sha256": "efa4c589801bca4d1ec643a99e3885ed1e52614af7c6a1b157f5aaa5590b93e0",
+    "retrieved_at": "2026-12-20T06:34:41+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/monologg/nlp-arxiv-daily/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-11.json"
+  },
+  {
+    "id": "ref-a6612739856f",
+    "source_url": "https://github.com/Vincentqyw/cv-arxiv-daily/blob/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/SLAM.md",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/SLAM.md",
+    "bytes": 47573,
+    "sha256": "f40b469d786ff26273655e39ba68b08365ec60ed6ef24970fe6e79ae031c80ca",
+    "retrieved_at": "2026-12-20T06:34:31+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/Vincentqyw/cv-arxiv-daily/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/SLAM.md"
+  },
+  {
+    "id": "ref-a67236038b4d",
+    "source_url": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-a67236038b4d.json",
+    "bytes": 2625,
+    "sha256": "26170108824cb2180dd71afe4b6aac5c28495b8829b69487dd8ef615adcad0f4",
+    "retrieved_at": "2026-12-20T06:34:27+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/tree/main"
+  },
+  {
+    "id": "ref-a991fad64722",
+    "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-a991fad64722.json",
+    "bytes": 15545,
+    "sha256": "9f0d2712ed21bbfe79d945b322f69b50ffa3062caf99863dd97c10781365ce22",
+    "retrieved_at": "2026-12-20T06:34:25+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B/tree/main"
+  },
+  {
+    "id": "ref-b26362a9887c",
+    "source_url": "https://huggingface.co/te-sla/XLMali/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-b26362a9887c.json",
+    "bytes": 2544,
+    "sha256": "1d730365b170ce20e634d12a588655ecd79293549579f6bbb9f64af6d155670f",
+    "retrieved_at": "2026-12-20T06:34:35+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/te-sla/XLMali/tree/main"
+  },
+  {
+    "id": "ref-b79f989431dc",
+    "source_url": "https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/vision.csv",
+    "bytes": 164132,
+    "sha256": "6549739d57468d59cc8589798607ee394eaa6dd7816b2b00ef3526551a808a25",
+    "retrieved_at": "2026-12-20T06:34:36+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/arielshakaramiro/hf-model-watcher/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv"
+  },
+  {
+    "id": "ref-bf1a353e4189",
+    "source_url": "https://www.modelscope.cn/collections/Qwen/Qwen4",
+    "status": "unavailable",
+    "attempts": [
+      {
+        "url": "https://www.modelscope.cn/collections/Qwen/Qwen4",
+        "result": "short_or_empty"
+      }
+    ],
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ref-c08eb3428c9a",
+    "source_url": "https://huggingface.co/te-sla/Tesla81/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-c08eb3428c9a.json",
+    "bytes": 1030,
+    "sha256": "b0036dba71c67110fdca9d4aa8d36c54228b5c579065de7bb200d17ce25b5e3d",
+    "retrieved_at": "2026-12-20T06:34:34+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/te-sla/Tesla81/tree/main"
+  },
+  {
+    "id": "ref-c09aefe92d3c",
+    "source_url": "https://github.com/OpenMOSS/MOSS-Image",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-c09aefe92d3c.json",
+    "bytes": 7112,
+    "sha256": "dde34b2ebfccc239dcd4af3c09c3fcb52e407d5ec11b46470037bf4553a047af",
+    "retrieved_at": "2026-12-20T06:34:25+00:00",
+    "format": "repository",
+    "retrieved_from": "https://api.github.com/repos/OpenMOSS/MOSS-Image"
+  },
+  {
+    "id": "ref-c7eaa13716d2",
+    "source_url": "https://github.com/Vincentqyw/cv-arxiv-daily/blob/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/Visual-Localization.md",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/Visual-Localization.md",
+    "bytes": 48009,
+    "sha256": "c473589f094a4bc7a1ee14c73a9b01d7457aa8f58d4c468cbf27ee37d4ce53f9",
+    "retrieved_at": "2026-12-20T06:34:32+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/Vincentqyw/cv-arxiv-daily/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/Visual-Localization.md"
+  },
+  {
+    "id": "ref-ca164ac50cb1",
+    "source_url": "https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/llm-indonesia.csv",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/llm-indonesia.csv",
+    "bytes": 318578,
+    "sha256": "c43dfff38dd7e2f7408bd955e363404e9571de48a8291c97ff29d06c700ed91f",
+    "retrieved_at": "2026-12-20T06:34:35+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/arielshakaramiro/hf-model-watcher/b9db48ead192c9d86d850e067329aaa233db190a/catalog/llm-indonesia.csv"
+  },
+  {
+    "id": "ref-cba24a0c3a5c",
+    "source_url": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-cba24a0c3a5c.json",
+    "bytes": 1545,
+    "sha256": "21f6d8719308da34fe6c48c5fa9695c1aa958130af9c5f71942f6e9dc763a111",
+    "retrieved_at": "2026-12-20T06:34:24+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/OpenMOSS-Team/MOSS-Image-SFT/tree/main"
+  },
+  {
+    "id": "ref-d55e01a42324",
+    "source_url": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 9150,
+    "response_sha256": "58232c1ee4ec63dc095cf2dbd97295dae8150ad9e5529defd50d7a1764a21d4d",
+    "sha256": "ef4e4e686c59a490e3aba3449242dac911773f2222fd1746c37349409cefa1c4",
+    "bytes": 9339,
+    "path": "_documents/originals/ref-d55e01a42324/ref-d55e01a42324.original.md",
+    "retrieved_from": "https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT/raw/main/README.md",
+    "retrieved_at": "2026-12-20T06:34:23+00:00"
+  },
+  {
+    "id": "ref-d93642c732da",
+    "source_url": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/blob/main/README.md",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 15408,
+    "response_sha256": "71ff971005aa3d4902192827f985ec33bb24460fb2de79d2f0dbd9683d17be36",
+    "sha256": "a1b6cdeffe211edfcfd6d020c0d75b3266fe8a9f2e47d3dd5e462c2024c11061",
+    "bytes": 15540,
+    "path": "_documents/originals/ref-d93642c732da/ref-d93642c732da.original.md",
+    "retrieved_from": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview/raw/main/README.md",
+    "retrieved_at": "2026-12-20T06:34:26+00:00"
+  },
+  {
+    "id": "ref-dbd5491aa61c",
+    "source_url": "https://github.com/Vincentqyw/cv-arxiv-daily/blob/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/SFM.md",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/SFM.md",
+    "bytes": 32083,
+    "sha256": "9cbee476059eaa4a6831aad89609372ac1758d7497d5c038437185a8a1ef6bb4",
+    "retrieved_at": "2026-12-20T06:34:31+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/Vincentqyw/cv-arxiv-daily/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/SFM.md"
+  },
+  {
+    "id": "ref-dd0707316c15",
+    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-dd0707316c15.json",
+    "bytes": 20049,
+    "sha256": "d32d93e1f8b35f06de0e9379f9c9c2213ad3801c16190c1616db6c986e929e30",
+    "retrieved_at": "2026-12-20T06:34:27+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1017/tree/main"
+  },
+  {
+    "id": "ref-e275b39307b1",
+    "source_url": "https://github.com/Vincentqyw/cv-arxiv-daily/blob/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/VLA-and-VLN.md",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/VLA-and-VLN.md",
+    "bytes": 14797,
+    "sha256": "2caf524009d26bd1d31f3a32742809258974bea197445e0ca5b6771510276a40",
+    "retrieved_at": "2026-12-20T06:34:32+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/Vincentqyw/cv-arxiv-daily/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/VLA-and-VLN.md"
+  },
+  {
+    "id": "ref-e7129e9021b6",
+    "source_url": "https://huggingface.co/moonshotai/Kimi-K3",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 45219,
+    "response_sha256": "466acd9fc8428e5a8522694bfe4969351ec547dc1ba29ee3735743d0f1cd2fc9",
+    "sha256": "b185c00418910fe97b2eea204b8d95d3a1b2dcc42cdceb72a4f73307856c5efe",
+    "bytes": 45373,
+    "path": "_documents/originals/ref-e7129e9021b6/ref-e7129e9021b6.original.md",
+    "retrieved_from": "https://huggingface.co/moonshotai/Kimi-K3/raw/main/README.md",
+    "retrieved_at": "2026-12-20T06:34:31+00:00"
+  },
+  {
+    "id": "ref-e87611050b58",
+    "source_url": "https://github.com/GHLists/new-huggingface-models",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-e87611050b58.json",
+    "bytes": 7223,
+    "sha256": "4a04502eb73952cf5d5a68b55618f62a1f122b8096ecc05febecb795f9fcb365",
+    "retrieved_at": "2026-12-20T06:34:22+00:00",
+    "format": "repository",
+    "retrieved_from": "https://api.github.com/repos/GHLists/new-huggingface-models"
+  },
+  {
+    "id": "ref-ec03ecbfb983",
+    "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/main",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-ec03ecbfb983.json",
+    "bytes": 20174,
+    "sha256": "b8b488c4492264c41ce45fe23d8fb1fb6eb5bc76bcf68d71da48c2273d096c86",
+    "retrieved_at": "2026-12-20T06:34:28+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/main"
+  },
+  {
+    "id": "ref-f4a904d03d80",
+    "source_url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 47567,
+    "response_sha256": "5daa13793292c65cf198b2f4997c69a21378a1688c40c8b3dbdf48a27dd15085",
+    "sha256": "952ac81e4428eb35127ed59a6e0ecb1eb9f6cf37345fb216a559fefae26ef468",
+    "bytes": 47734,
+    "path": "_documents/originals/ref-f4a904d03d80/ref-f4a904d03d80.original.md",
+    "retrieved_from": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md",
+    "retrieved_at": "2026-12-20T06:34:32+00:00"
+  },
+  {
+    "id": "ref-f4f9eabb6d52",
+    "source_url": "https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-09.json",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/2026-09.json",
+    "bytes": 4886973,
+    "sha256": "ebf4773ce581fcd0a2396fa752a9cd75449a25063e6f9d0fe5d5922a98e1adb0",
+    "retrieved_at": "2026-12-20T06:34:39+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/monologg/nlp-arxiv-daily/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-09.json"
+  },
+  {
+    "id": "ref-f8d7e90b6f1a",
+    "source_url": "https://github.com/Vincentqyw/cv-arxiv-daily/blob/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/Keypoint-Detection.md",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/catalogs/Keypoint-Detection.md",
+    "bytes": 10130,
+    "sha256": "4d7b5d3af45d2e85bb21b0338cc91d4020958defa21d58e8ffbe47561e1474e8",
+    "retrieved_at": "2026-12-20T06:34:29+00:00",
+    "format": "source_data",
+    "retrieved_from": "https://raw.githubusercontent.com/Vincentqyw/cv-arxiv-daily/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/Keypoint-Detection.md"
+  },
+  {
+    "id": "ref-f9fc9369b145",
+    "source_url": "https://github.com/MoonshotAI/Kimi-K3",
+    "status": "review",
+    "attempts": [],
+    "checked": "2026-12-20",
+    "path": "_documents/feeds/metadata/ref-f9fc9369b145.json",
+    "bytes": 6780,
+    "sha256": "83e8909caacf31a712f76c7c09e6fff85267bdaa7bdc16f4c201f73f85aaf4f6",
+    "retrieved_at": "2026-12-20T06:34:24+00:00",
+    "format": "repository",
+    "retrieved_from": "https://api.github.com/repos/MoonshotAI/Kimi-K3"
   },
   {
     "id": "rogue",
@@ -1170,6 +1992,10 @@
       {
         "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
         "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
+        "result": "http_403"
       }
     ],
     "checked": "2026-12-20"
@@ -1235,8 +2061,12 @@
   {
     "id": "srs",
     "source_url": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/",
-    "status": "unavailable",
+    "status": "review",
     "attempts": [
+      {
+        "url": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/",
+        "result": "short_or_empty"
+      },
       {
         "url": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/",
         "result": "short_or_empty"
@@ -1246,7 +2076,14 @@
         "result": "short_or_empty"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-20",
+    "page_title": "Употреба ИКТ у предузећима | Републички завод за статистику Србије",
+    "path": "_documents/originals/srs/srs.original.md",
+    "sha256": "4554efeae901d5c9de3ee847d017b565be13df7a4a5d3343d86bad072000d765",
+    "bytes": 3283,
+    "format": "web_text",
+    "retrieved_at": "2026-12-20T06:36:46.120314+00:00",
+    "retrieved_from": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/"
   },
   {
     "id": "srs-pdf",
@@ -1283,6 +2120,10 @@
       {
         "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
         "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
+        "result": "http_403"
       }
     ],
     "checked": "2026-12-20"
@@ -1307,6 +2148,10 @@
     "source_url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
     "status": "unavailable",
     "attempts": [
+      {
+        "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
+        "result": "http_403"
+      },
       {
         "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
         "result": "http_403"
