@@ -1,0 +1,92 @@
+[
+  {
+    "type": "file",
+    "oid": "ed18453a3dbda4c3ae158368dc6a42bf6488d24c",
+    "size": 1567,
+    "path": ".gitattributes"
+  },
+  {
+    "type": "file",
+    "oid": "a0e01412ef0def8fae1dc2772b80685783f19c87",
+    "size": 3010,
+    "path": "LICENSE.md"
+  },
+  {
+    "type": "file",
+    "oid": "7401b73d504053f17a0e87bdee78b4166fc5c926",
+    "size": 15310,
+    "path": "README.md"
+  },
+  {
+    "type": "file",
+    "oid": "fb08cf9f7223770ffdeb040328f4ee8d08d265b3",
+    "size": 19998636842,
+    "lfs": {
+      "oid": "f7a6ffbcbe96242076b318ede8d13e9e38564722a32408d8518a8120ba25ba3e",
+      "size": 19998636842,
+      "pointerSize": 136
+    },
+    "xetHash": "383243a6b4305f1e22d0128afccda76fb8a9bc3023aa0ddfd8bacfc0b5a3b8ef",
+    "path": "consolidated-00001-of-00004.safetensors"
+  },
+  {
+    "type": "file",
+    "oid": "3a3ba23bf73fa70979246b83c9a0885fe0f9d842",
+    "size": 19978548978,
+    "lfs": {
+      "oid": "6b7d762f3d42c0814af95b8072eeb80cf6fdf84bce5a11872cc76d8d7b5f156e",
+      "size": 19978548978,
+      "pointerSize": 136
+    },
+    "xetHash": "f9fd84b7c317bd1ccbda4327754292a4f5cf346210864eeea74250a4453bc315",
+    "path": "consolidated-00002-of-00004.safetensors"
+  },
+  {
+    "type": "file",
+    "oid": "d998a1fe93e5a4a1dabd31723f02cbef115b448d",
+    "size": 19998712196,
+    "lfs": {
+      "oid": "c223213ae9037270e62d21d140c9df7dea0811c7f7cd5586b2cb1eeb59e3e1c5",
+      "size": 19998712196,
+      "pointerSize": 136
+    },
+    "xetHash": "8baba8fc7ca63c46e333876a9d3f6541f8569498060109c66328506e497219e6",
+    "path": "consolidated-00003-of-00004.safetensors"
+  },
+  {
+    "type": "file",
+    "oid": "35a2da7f086e5391665b01d118b089c861d72059",
+    "size": 3314684526,
+    "lfs": {
+      "oid": "259048d286b6ba23b26c9664336be73976a7d9f296ac975420152c9a26b5bf54",
+      "size": 3314684526,
+      "pointerSize": 135
+    },
+    "xetHash": "6e305897bd4cb4bfa385021c7fa51d353aebdf7d50bcc521b6eb3178ff6dfe9d",
+    "path": "consolidated-00004-of-00004.safetensors"
+  },
+  {
+    "type": "file",
+    "oid": "d87754a3392d0d271fc619a5ebff6e9aa4e75761",
+    "size": 5169469,
+    "path": "consolidated.safetensors.index.json"
+  },
+  {
+    "type": "file",
+    "oid": "78f3dd24695a9b8bd2a19b6613fedd5a44ce8b7a",
+    "size": 3908,
+    "path": "params.json"
+  },
+  {
+    "type": "file",
+    "oid": "a95a0860a295a1e7f31f7d502b557b4f630bde88",
+    "size": 33528416,
+    "lfs": {
+      "oid": "27aeaa4a09f008272de4fb4636d39e11822ac0fe6b6c7431344a191d8f1bb70c",
+      "size": 33528416,
+      "pointerSize": 133
+    },
+    "xetHash": "ede1166fd986a9601b0473d18146cf58a2a2a75e03dc8b3b07980c729fe1c613",
+    "path": "tekken.json"
+  }
+]

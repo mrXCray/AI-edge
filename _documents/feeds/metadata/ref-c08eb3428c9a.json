@@ -1,0 +1,44 @@
+[
+  {
+    "type": "file",
+    "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+    "size": 1519,
+    "path": ".gitattributes"
+  },
+  {
+    "type": "file",
+    "oid": "246894ca6e7617a50c63218b7bb223ab21e1ae8f",
+    "size": 5711,
+    "path": "README.md"
+  },
+  {
+    "type": "file",
+    "oid": "b40ae3bb2747d1c4353c7d684ba7cc8c8a4eba0f",
+    "size": 708,
+    "path": "config.json"
+  },
+  {
+    "type": "file",
+    "oid": "c0f91eca5d5d2f407f9c04d7b90354f67b2c34a3",
+    "size": 325297721,
+    "lfs": {
+      "oid": "abe5fb92d7f76d9a110e9bdeb7761620da4447e3cea0efcf35b9c3eaae33d7e9",
+      "size": 325297721,
+      "pointerSize": 134
+    },
+    "xetHash": "79f59657a34e5cb06a78a08c6a7edd3201b7f0778570224df5206f521a54a29d",
+    "path": "pytorch_model.bin"
+  },
+  {
+    "type": "file",
+    "oid": "3082254af5b1b2a0ff239b1eed5098008796579b",
+    "size": 2171119,
+    "path": "tokenizer.json"
+  },
+  {
+    "type": "file",
+    "oid": "34ddbd64a4cd3f2d9d8a9120d3662d0bf91baead",
+    "size": 25,
+    "path": "tokenizer_config.json"
+  }
+]
