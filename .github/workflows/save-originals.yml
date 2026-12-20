@@ -1,4 +1,4 @@
-name: Save AI-edge source documents
+name: Check short responses for article text
 on:
   push:
     branches: [source-snapshots-be71442d]
@@ -26,9 +26,11 @@ jobs:
       - name: Record snapshots for verification
         run: |
           set -euo pipefail
-          git add -f -- _agent/translations _documents/feeds
+          git add -- _agent/translations
           if test -d _documents/originals; then git add -- _documents/originals; fi
+          git diff --cached --quiet && exit 0
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" -c gc.auto=0 commit -qm "Collect public documents and record download results"
           git push origin HEAD:refs/heads/source-snapshots-be71442d
+
 
 
