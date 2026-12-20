@@ -429,7 +429,7 @@
   {
     "id": "doc-710dbed34865",
     "source_url": "https://tesla.rgf.bg.ac.rs/",
-    "status": "unavailable",
+    "status": "review",
     "attempts": [
       {
         "url": "https://tesla.rgf.bg.ac.rs/",
@@ -440,7 +440,14 @@
         "result": "short_or_empty"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-20",
+    "page_title": "",
+    "path": "_documents/originals/doc-710dbed34865/doc-710dbed34865.original.md",
+    "sha256": "85b4536a4c9e04f4ea1842ba382a8f23c11a273c2c51805a6248ef995d031a51",
+    "bytes": 4673,
+    "format": "web_text",
+    "retrieved_at": "2026-12-20T06:36:42.183761+00:00",
+    "retrieved_from": "https://tesla.rgf.bg.ac.rs/"
   },
   {
     "id": "doc-7400f56cbc2b",
@@ -2054,7 +2061,7 @@
   {
     "id": "srs",
     "source_url": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/",
-    "status": "unavailable",
+    "status": "review",
     "attempts": [
       {
         "url": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/",
@@ -2069,7 +2076,14 @@
         "result": "short_or_empty"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-20",
+    "page_title": "Употреба ИКТ у предузећима | Републички завод за статистику Србије",
+    "path": "_documents/originals/srs/srs.original.md",
+    "sha256": "4554efeae901d5c9de3ee847d017b565be13df7a4a5d3343d86bad072000d765",
+    "bytes": 3283,
+    "format": "web_text",
+    "retrieved_at": "2026-12-20T06:36:46.120314+00:00",
+    "retrieved_from": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/"
   },
   {
     "id": "srs-pdf",
