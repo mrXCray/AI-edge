@@ -42,3 +42,11 @@ ServiceNow описала [Apriel Agent Preview](../../_llms/servicenow-ai--apri
 - [ServiceNow AI · Hugging Face Papers](../../_sources/hfass.md) · [Как дообучали агента для корпоративных задач](https://huggingface.co/papers/2612.25636)
 - [ServiceNow AI · arXiv](../../_sources/apaper.md) · [Корпоративный агент и выбор учебных задач](https://arxiv.org/abs/2612.25636)
 - [ServiceNow AI · Hugging Face](../../_sources/apriel.md) · [Коллекция весов и демонстрация агента](https://huggingface.co/collections/ServiceNow-AI/apriel-agent-preview)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Как дообучали агента для корпоративных задач](../../_documents/originals/apaper/apaper.original.pdf) · PDF · [huggingface.co](../../_sources/huggingface.co.md)
+- [Корпоративный агент и выбор учебных задач](../../_documents/originals/apaper/apaper.original.pdf) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
+- [Коллекция весов и демонстрация агента](../../_documents/originals/apriel/apriel.original.md) · Снимок страницы · [huggingface.co](../../_sources/huggingface.co.md)
+<!-- /local-sources -->

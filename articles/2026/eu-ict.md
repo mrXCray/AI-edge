@@ -38,3 +38,10 @@ text_type: original_analysis_ru
 
 - [Eurostat](../../_sources/eu-stat.md) · [Использование искусственного интеллекта на предприятиях](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises)
 - [Društvo za informatiku Srbije](../../_sources/eu-dis.md) · [Каждое третье предприятие ЕС использовало ИИ в 2026 году](https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Использование искусственного интеллекта на предприятиях](../../_documents/originals/eu-stat/eu-stat.original.md) · Снимок страницы · [ec.europa.eu](../../_sources/ec.europa.eu.md)
+- [Каждое третье предприятие ЕС использовало ИИ в 2026 году](https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/) · копии нет, HTTP 403, доступ отклонён · [dis.org.rs](../../_sources/dis.org.rs.md)
+<!-- /local-sources -->

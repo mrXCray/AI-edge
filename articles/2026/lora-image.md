@@ -41,3 +41,9 @@ text_type: original_analysis_ru
 ## Источники
 
 - [SpicyAPI](../../_sources/spicy.md) · [Журнал изменений](https://spicyapi.ai/changelog)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [История изменений каталога, API и тарифов](../../_documents/originals/spicy/spicy.original.md) · Снимок страницы · [spicyapi.ai](../../_sources/spicyapi.ai.md)
+<!-- /local-sources -->

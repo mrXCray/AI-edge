@@ -39,3 +39,10 @@ text_type: original_analysis_ru
 
 - [Qwen · Hugging Face](../../_sources/qwen.md) · [Спецификация весов и обновление модуля многотокенного предсказания](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 - [Qwen · GitHub](../../_sources/qwenrepo.md) · [Объявление о доступности весов и поддержке инструментов](https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/README.md)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Спецификация весов и обновление модуля многотокенного предсказания](../../_documents/originals/qwen/qwen.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Объявление о доступности весов и поддержке инструментов](../../_llms/qwen--qwen4-35b-a3b/readme.md) · MD · [github.com](../../_sources/github.com.md)
+<!-- /local-sources -->

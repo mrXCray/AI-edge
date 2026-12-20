@@ -40,3 +40,10 @@ text_type: original_analysis_ru
 
 - [DeepSeek](../../_sources/deepoct.md) · [Октябрьское обновление модели для разработки по описанию задачи](https://api-docs.deepseek.com/news/news261017/)
 - [DeepSeek · Hugging Face](../../_sources/q41.md) · [Карточка октябрьской версии Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Октябрьское обновление модели для разработки по описанию задачи](../../_documents/originals/deepoct/deepoct.original.md) · Снимок страницы · [api-docs.deepseek.com](../../_sources/api-docs.deepseek.com.md)
+- [Карточка октябрьской версии Flash](../../_documents/originals/q41/q41.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+<!-- /local-sources -->

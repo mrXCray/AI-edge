@@ -36,3 +36,9 @@ Google Research описывает схему, в которой устройс�
 ## Источники
 
 - [Google Research](../../_sources/priv.md) · [Как проверять конфиденциальность при обучении на распределённых данных](https://www.research.google/blog/toward-provably-private-learning-from-federated-data/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Как проверять конфиденциальность при обучении на распределённых данных](../../_documents/originals/priv/priv.original.md) · Снимок страницы · [www.research.google](../../_sources/www.research.google.md)
+<!-- /local-sources -->

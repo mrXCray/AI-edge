@@ -45,3 +45,11 @@ Mistral и NVIDIA совместно провели предобучение. В
 - [Mistral AI](../../_sources/mistral.md) · [Предварительный выпуск двух моделей семейства Mistral 5](https://mistral.ai/news/mistral-5)
 - [Mistral AI · Hugging Face](../../_sources/m5n.md) · [Архитектура и требования Nano](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)
 - [Mistral AI · Hugging Face](../../_sources/m5f.md) · [Архитектура и требования Flash](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Предварительный выпуск двух моделей семейства Mistral 5](../../_documents/originals/mistral/mistral.original.md) · Снимок страницы · [mistral.ai](../../_sources/mistral.ai.md)
+- [Архитектура и требования Nano](../../_documents/originals/m5n/m5n.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Архитектура и требования Flash](../../_documents/originals/m5f/m5f.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+<!-- /local-sources -->

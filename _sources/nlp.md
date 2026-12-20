@@ -46,5 +46,5 @@ tags:
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md)
+[github.com](github.com.md) · [JSON · 2026-09.json](../_documents/feeds/catalogs/2026-09.json) · [JSON · 2026-10.json](../_documents/feeds/catalogs/2026-10.json) · [JSON · 2026-11.json](../_documents/feeds/catalogs/2026-11.json) · [JSON · nlp-arxiv-daily-web.json](../_documents/feeds/catalogs/nlp-arxiv-daily-web.json)
 <!-- /source-ledger -->

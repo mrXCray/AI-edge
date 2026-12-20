@@ -38,3 +38,9 @@ text_type: original_analysis_ru
 ## Источники
 
 - [CivArchive · метаданные Civitai](../../_sources/civarch.md) · [Карточка версии адаптера 3466796, пометка NSFW](https://civarchive.com/models/3048834?modelVersionId=3466796)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Карточка версии адаптера 3466796, пометка NSFW](../../_documents/originals/civarch/civarch.original.md) · Снимок страницы · [civarchive.com](../../_sources/civarchive.com.md)
+<!-- /local-sources -->

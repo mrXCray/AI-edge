@@ -38,3 +38,11 @@ text_type: original_analysis_ru
 - [IBM · arXiv](../../_sources/specpaper.md) · [Стабилизация обучения сетей на основе цепных дробей](https://arxiv.org/abs/2611.32041)
 - [IBM Research](../../_sources/ibm.md) · [IBM открывает код нейронных сетей на основе цепных дробей](https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets)
 - [IBM · GitHub](../../_sources/cofrrepo.md) · [Код, примеры и публикации о сетях на основе цепных дробей](https://github.com/IBM/CoFrNets/blob/ccc2c4851176fb0686f8906351d6fbc8061774ab/README.md)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Стабилизация обучения сетей на основе цепных дробей](../../_documents/originals/specpaper/specpaper.original.pdf) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
+- [IBM открывает код нейронных сетей на основе цепных дробей](../../_documents/originals/ibm/ibm.original.md) · Снимок страницы · [research.ibm.com](../../_sources/research.ibm.com.md)
+- [Код, примеры и публикации о сетях на основе цепных дробей](../../_llms/ibm--cofrnets/readme.md) · MD · [github.com](../../_sources/github.com.md)
+<!-- /local-sources -->

@@ -17,5 +17,5 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [MOSS-Image-Base · MOSS-Image-Base](https://modelscope.cn/models/openmoss/MOSS-Image-Base) | Нет | Неизвестно | Ссылка на ресурс | [в книге](../_llms/openmoss-team--moss-image-base/index.md) | — |
-| [MOSS-Image-SFT · MOSS-Image-SFT](https://modelscope.cn/models/openmoss/MOSS-Image-SFT) | Нет | Неизвестно | Ссылка на ресурс | [в книге](../_llms/openmoss-team--moss-image-sft/index.md) | — |
+| [MOSS-Image-Base · MOSS-Image-Base](https://modelscope.cn/models/openmoss/MOSS-Image-Base) · [файл у автора](https://modelscope.cn/api/v1/models/openmoss/MOSS-Image-Base) | [Метаданные JSON](../_documents/feeds/metadata/ref-0952f74f1b3f.json) | Нет | Описание репозитория | [в книге](../_llms/openmoss-team--moss-image-base/index.md) | 2026-12-20 |
+| [MOSS-Image-SFT · MOSS-Image-SFT](https://modelscope.cn/models/openmoss/MOSS-Image-SFT) · [файл у автора](https://modelscope.cn/api/v1/models/openmoss/MOSS-Image-SFT) | [Метаданные JSON](../_documents/feeds/metadata/ref-4fec1cdb9bef.json) | Нет | Описание репозитория | [в книге](../_llms/openmoss-team--moss-image-sft/index.md) | 2026-12-20 |

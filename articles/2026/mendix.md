@@ -36,3 +36,9 @@ Siemens представила работу с Mendix через командн�
 ## Источники
 
 - [Siemens](../../_sources/siemens.md) · [Siemens предлагает единый порядок выпуска приложений, созданных агентами](https://news.siemens.com/ru-ru/siemens-mendix-headless/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Siemens предлагает единый порядок выпуска приложений, созданных агентами](../../_documents/originals/siemens/siemens.original.md) · Снимок страницы · [news.siemens.com](../../_sources/news.siemens.com.md)
+<!-- /local-sources -->

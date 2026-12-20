@@ -52,3 +52,11 @@ text_type: original_analysis_ru
 - [Qwen Team](../../_sources/qwenpdf.md) · [Предшествующая архитектура Qwen3.8-Next и оценка устойчивости обучения](https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf)
 
 [Русский перевод аннотации отчёта](../../_documents/qwen38-next-2026-08.ru.md)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Объявление о доступности весов и поддержке инструментов](../../_llms/qwen--qwen4-35b-a3b/readme.md) · MD · [github.com](../../_sources/github.com.md)
+- [Спецификация весов и обновление модуля многотокенного предсказания](../../_documents/originals/qwen/qwen.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Предшествующая архитектура Qwen3.8-Next и оценка устойчивости обучения](../../_documents/qwen38-next-2026-08.pdf) · PDF · [github.com](../../_sources/github.com.md)
+<!-- /local-sources -->

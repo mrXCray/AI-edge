@@ -36,3 +36,9 @@ OpenAI опубликовала разбор кампании, начавшей�
 ## Источники
 
 - [OpenAI](../../_sources/sec4.md) · [Пресечение скоординированной кампании по дистилляции модели](https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Пресечение скоординированной кампании по дистилляции модели](../../_documents/originals/sec4/sec4.original.md) · Снимок страницы · [openai.com](../../_sources/openai.com.md)
+<!-- /local-sources -->

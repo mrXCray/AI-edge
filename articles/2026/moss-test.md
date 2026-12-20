@@ -84,3 +84,16 @@ text_type: original_analysis_ru
 
 - [OpenMOSS · GitHub](../../_sources/mossrepo.md) · [Релизы, контрольные точки и тесты генератора](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/README.md)
 - [OpenMOSS · arXiv](../../_sources/mossreport.md) · [Технический отчёт MOSS-Image](https://arxiv.org/abs/2610.23374)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Релизы, контрольные точки и тесты генератора](../../_llms/openmoss-team--moss-image-base/readme.md) · MD · [github.com](../../_sources/github.com.md)
+- [Технический отчёт MOSS-Image](../../_documents/originals/mossreport/mossreport.original.pdf) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
+- [LongLongTextBench](../../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [RealLayoutArena](../../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [layout-bboxes.webp](../../_media/moss-layout-bboxes.webp) · WEBP · [github.com](../../_sources/github.com.md)
+- [layout-control.webp](../../_media/moss-layout-control.webp) · WEBP · [github.com](../../_sources/github.com.md)
+- [text-rendering.webp](../../_media/moss-text-rendering.webp) · WEBP · [github.com](../../_sources/github.com.md)
+- [geometric-art.webp](../../_media/moss-geometric-art.webp) · WEBP · [github.com](../../_sources/github.com.md)
+<!-- /local-sources -->

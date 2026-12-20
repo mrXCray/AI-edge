@@ -39,3 +39,10 @@ GitHub объявил о поэтапном подключении [Kimi K3.1 Pr
 
 - [GitHub Changelog](../../_sources/kc.md) · [Начало подключения Kimi K3.1 Pro к Copilot](https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/)
 - [Moonshot AI · Hugging Face](../../_sources/k31.md) · [Технические характеристики и ограничения K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/README.md)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Начало подключения Kimi K3.1 Pro к Copilot](../../_documents/originals/kc/kc.original.md) · Снимок страницы · [blog.github.com](../../_sources/blog.github.com.md)
+- [Технические характеристики и ограничения K3.1 Pro](../../_documents/originals/k31/k31.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+<!-- /local-sources -->

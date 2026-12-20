@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Использование ИКТ на предприятиях Сербии](https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/) | Нет | Неизвестно | Текст не извлечён | [srs](srs.md) | 2026-12-20 |
+| [Использование ИКТ на предприятиях Сербии](https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/) | [Снимок страницы](../_documents/originals/srs/srs.original.md) | Нет | Снимок указателя статистики | [srs](srs.md) | 2026-12-20 |

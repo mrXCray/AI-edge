@@ -37,3 +37,9 @@ text_type: original_analysis_ru
 ## Источники
 
 - [Google · Hugging Face](../../_sources/embed.md) · [Векторные представления медицинских текстов и изображений](https://huggingface.co/google/embeddinggemma-biomed)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Векторные представления медицинских текстов и изображений](../../_documents/originals/embed/embed.original.md) · Снимок страницы · [huggingface.co](../../_sources/huggingface.co.md)
+<!-- /local-sources -->

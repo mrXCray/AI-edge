@@ -63,6 +63,15 @@
     },
     "https://docs.kie.ai/market/omnihuman-2-0": {
       "title": "Omnihuman 2.0"
+    },
+    "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/": {
+      "note": "Снимок указателя статистики"
+    },
+    "https://tesla.rgf.bg.ac.rs/": {
+      "note": "Лента новостей с фрагментами статей"
+    },
+    "https://huggingface.co/google/embeddinggemma-biomed/blob/main/README.md": {
+      "note": "HTTP 401 при скачивании README. Снимок публичной карточки сохранён отдельно"
     }
   }
 }

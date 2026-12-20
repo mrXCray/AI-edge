@@ -42,3 +42,9 @@ Mandiant расследовала эпизоды, в которых доступ
 ## Источники
 
 - [Mandiant · Google Cloud](../../_sources/sec1.md) · [Перепродажа доступа к чужим облачным ресурсам и моделям](https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models)
+
+<!-- local-sources -->
+## Локальные копии источников
+
+- [Перепродажа доступа к чужим облачным ресурсам и моделям](../../_documents/originals/sec1/sec1.original.md) · Снимок страницы · [cloud.google.com](../../_sources/cloud.google.com.md)
+<!-- /local-sources -->

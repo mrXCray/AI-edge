@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Интервью о развитии сербской платформы управления ИИ](https://www.netokracija.rs/intrascope-ai-startap-228125) | Нет | Неизвестно | Неполный ответ | [neto](neto.md) | 2026-12-20 |
+| [Интервью о развитии сербской платформы управления ИИ](https://www.netokracija.rs/intrascope-ai-startap-228125) | [Снимок страницы](../_documents/originals/neto/neto.original.md) | Нет | Полнота не проверена | [neto](neto.md) | 2026-12-20 |
