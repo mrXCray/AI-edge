@@ -2512,5 +2512,19 @@
     "path": "_documents/originals/xm/xm.original.md",
     "retrieved_from": "https://huggingface.co/te-sla/XLMali/raw/main/README.md",
     "retrieved_at": "2026-12-19T23:21:10+00:00"
+  },
+  {
+    "id": "te-sla-models",
+    "source_url": "https://huggingface.co/te-sla/models",
+    "status": "verified",
+    "attempts": [],
+    "checked": "2026-12-21",
+    "path": "_documents/feeds/metadata/te-sla-models.json",
+    "bytes": 14866,
+    "sha256": "36ba0fea0b6dee9b0a897e1b6f41a5b00b7bf336d61bf0c5d46d7ad7f35905b8",
+    "retrieved_at": "2026-12-21T14:49:00+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models?author=te-sla&limit=100&full=true",
+    "note": "Список 15 моделей организации te-sla. Orao2 в нём нет"
   }
 ]
