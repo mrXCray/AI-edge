@@ -30,5 +30,5 @@ IBM открыла архитектуру CoFrNets
 <!-- source-ledger -->
 ## Копии и доступ
 
-[jantascope.in](jantascope.in.md) · [Снимок · cofrhi](../_documents/originals/cofrhi/cofrhi.original.md)
+[jantascope.in](jantascope.in.md) · [Снимок · cofrhi](../_documents/originals/cofrhi/cofrhi.original.md) · [Перевод](../_documents/originals/cofrhi/cofrhi.ru.md)
 <!-- /source-ledger -->

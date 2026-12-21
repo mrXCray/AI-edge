@@ -40,5 +40,5 @@ Siemens представила работу с Mendix через командн�
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Siemens предлагает единый порядок выпуска приложений, созданных агентами](../../_documents/originals/siemens/siemens.original.md) · Снимок страницы · [news.siemens.com](../../_sources/news.siemens.com.md)
+- [Siemens предлагает единый порядок выпуска приложений, созданных агентами](../../_documents/originals/siemens/siemens.original.md) · [Перевод](../../_documents/originals/siemens/siemens.ru.md) · Снимок страницы · [news.siemens.com](../../_sources/news.siemens.com.md)
 <!-- /local-sources -->

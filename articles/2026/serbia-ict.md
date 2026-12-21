@@ -48,6 +48,6 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Использование ИКТ на предприятиях Сербии](../../_documents/originals/srs/srs.original.md) · Снимок страницы · [www.stat.gov.rs](../../_sources/www.stat.gov.rs.md)
-- [Использование ИКТ в Республике Сербия в 2026 году, раздел 2.3.6](../../_documents/originals/srs-pdf/srs-pdf.original.pdf) · PDF · [publikacije.stat.gov.rs](../../_sources/publikacije.stat.gov.rs.md)
+- [Использование ИКТ на предприятиях Сербии](../../_documents/originals/srs/srs.original.md) · [Перевод](../../_documents/originals/srs/srs.ru.md) · Снимок страницы · [www.stat.gov.rs](../../_sources/www.stat.gov.rs.md)
+- [Использование ИКТ в Республике Сербия в 2026 году, раздел 2.3.6](../../_documents/originals/srs-pdf/srs-pdf.original.pdf) · [Перевод части](../../_documents/originals/srs-pdf/srs-pdf.ru.md) · [Markdown](../../_documents/originals/srs-pdf/srs-pdf.text.md) · PDF · [publikacije.stat.gov.rs](../../_sources/publikacije.stat.gov.rs.md)
 <!-- /local-sources -->

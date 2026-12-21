@@ -62,10 +62,10 @@ text_type: original_analysis_ru
 
 - [tesla.rgf.bg.ac.rs](../../_documents/originals/doc-710dbed34865/doc-710dbed34865.original.md) · Снимок страницы · [tesla.rgf.bg.ac.rs](../../_sources/tesla.rgf.bg.ac.rs.md)
 - [portal.tesla.rgf.bg.ac.rs](../../_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.original.md) · Снимок страницы · [portal.tesla.rgf.bg.ac.rs](../../_sources/portal.tesla.rgf.bg.ac.rs.md)
-- [Презентация языковых моделей проекта TESLA в пресс-центре УНС](../../_documents/originals/tesla/tesla.original.md) · Снимок страницы · [www.uns.org.rs](../../_sources/www.uns.org.rs.md)
-- [Новые модели и инструменты TESLA для сербского языка](../../_documents/originals/tsl/tsl.original.md) · Снимок страницы · [presscentar.uns.org.rs](../../_sources/presscentar.uns.org.rs.md)
+- [Презентация языковых моделей проекта TESLA в пресс-центре УНС](../../_documents/originals/tesla/tesla.original.md) · [Перевод](../../_documents/originals/tesla/tesla.ru.md) · Снимок страницы · [www.uns.org.rs](../../_sources/www.uns.org.rs.md)
+- [Новые модели и инструменты TESLA для сербского языка](../../_documents/originals/tsl/tsl.original.md) · [Перевод](../../_documents/originals/tsl/tsl.ru.md) · Снимок страницы · [presscentar.uns.org.rs](../../_sources/presscentar.uns.org.rs.md)
 - [Сербские языковые ресурсы и векторные модели](../../_documents/originals/srhf/srhf.original.md) · Снимок страницы · [huggingface.co](../../_sources/huggingface.co.md)
-- [Карточка многоязычного энкодера TeslaXLM](../../_documents/originals/tx/tx.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
-- [Карточка компактного энкодера XLMali](../../_documents/originals/xm/xm.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
-- [Карточка модели заполнения пропусков](../../_documents/originals/t81/t81.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Карточка многоязычного энкодера TeslaXLM](../../_documents/originals/tx/tx.original.md) · [Перевод](../../_documents/originals/tx/tx.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Карточка компактного энкодера XLMali](../../_documents/originals/xm/xm.original.md) · [Перевод](../../_documents/originals/xm/xm.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Карточка модели заполнения пропусков](../../_documents/originals/t81/t81.original.md) · [Перевод](../../_documents/originals/t81/t81.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
 <!-- /local-sources -->

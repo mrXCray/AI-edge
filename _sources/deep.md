@@ -30,5 +30,5 @@ DeepSeek · en · 2026-12-14
 <!-- source-ledger -->
 ## Копии и доступ
 
-[api-docs.deepseek.com](api-docs.deepseek.com.md) · [Снимок · deep](../_documents/originals/deep/deep.original.md)
+[api-docs.deepseek.com](api-docs.deepseek.com.md) · [Снимок · deep](../_documents/originals/deep/deep.original.md) · [Перевод](../_documents/originals/deep/deep.ru.md)
 <!-- /source-ledger -->

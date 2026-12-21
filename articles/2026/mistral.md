@@ -49,7 +49,7 @@ Mistral и NVIDIA совместно провели предобучение. В
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Предварительный выпуск двух моделей семейства Mistral 5](../../_documents/originals/mistral/mistral.original.md) · Снимок страницы · [mistral.ai](../../_sources/mistral.ai.md)
-- [Архитектура и требования Nano](../../_documents/originals/m5n/m5n.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
-- [Архитектура и требования Flash](../../_documents/originals/m5f/m5f.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Предварительный выпуск двух моделей семейства Mistral 5](../../_documents/originals/mistral/mistral.original.md) · [Перевод](../../_documents/originals/mistral/mistral.ru.md) · Снимок страницы · [mistral.ai](../../_sources/mistral.ai.md)
+- [Архитектура и требования Nano](../../_documents/originals/m5n/m5n.original.md) · [Перевод](../../_documents/originals/m5n/m5n.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Архитектура и требования Flash](../../_documents/originals/m5f/m5f.original.md) · [Перевод](../../_documents/originals/m5f/m5f.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
 <!-- /local-sources -->

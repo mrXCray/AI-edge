@@ -40,5 +40,5 @@ OpenAI опубликовала разбор кампании, начавшей�
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Пресечение скоординированной кампании по дистилляции модели](../../_documents/originals/sec4/sec4.original.md) · Снимок страницы · [openai.com](../../_sources/openai.com.md)
+- [Пресечение скоординированной кампании по дистилляции модели](../../_documents/originals/sec4/sec4.original.md) · [Перевод](../../_documents/originals/sec4/sec4.ru.md) · Снимок страницы · [openai.com](../../_sources/openai.com.md)
 <!-- /local-sources -->

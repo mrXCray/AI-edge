@@ -29,5 +29,5 @@ Mistral AI · Hugging Face · en · проверено 2026-12-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Markdown · m5n](../_documents/originals/m5n/m5n.original.md)
+[huggingface.co](huggingface.co.md) · [Markdown · m5n](../_documents/originals/m5n/m5n.original.md) · [Перевод](../_documents/originals/m5n/m5n.ru.md)
 <!-- /source-ledger -->

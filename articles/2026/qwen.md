@@ -35,7 +35,7 @@ text_type: original_analysis_ru
 
 В карточке описаны линейное и разреженное внимание, нативное окно 1 048 576 токенов. При локальном запуске отдельно измерьте VRAM, RAM и чтение с диска на холодном и повторном запросах. В отчёте об архитектуре-предшественнице таблицы подкачиваются из памяти хоста. Конкретное поведение зависит от реализации движка и формата весов.
 
-[Справочный отчёт предшествующей версии · PDF](../../_documents/qwen38-next-2026-08.pdf)
+[Справочный отчёт предшествующей версии · PDF](../../_documents/qwen38-next-2026-08.pdf) · [Перевод](../../_documents/qwen38-next-2026-08.full.ru.md) · [Markdown](../../_documents/qwen38-next-2026-08.text.md)
 
 ## Связанные материалы
 
@@ -56,7 +56,7 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Объявление о доступности весов и поддержке инструментов](../../_llms/qwen--qwen4-35b-a3b/readme.md) · MD · [github.com](../../_sources/github.com.md)
-- [Спецификация весов и обновление модуля многотокенного предсказания](../../_documents/originals/qwen/qwen.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
-- [Предшествующая архитектура Qwen3.8-Next и оценка устойчивости обучения](../../_documents/qwen38-next-2026-08.pdf) · PDF · [github.com](../../_sources/github.com.md)
+- [Объявление о доступности весов и поддержке инструментов](../../_llms/qwen--qwen4-35b-a3b/readme.md) · [Перевод](../../_llms/qwen--qwen4-35b-a3b/readme.ru.md) · MD · [github.com](../../_sources/github.com.md)
+- [Спецификация весов и обновление модуля многотокенного предсказания](../../_documents/originals/qwen/qwen.original.md) · [Перевод](../../_documents/originals/qwen/qwen.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Предшествующая архитектура Qwen3.8-Next и оценка устойчивости обучения](../../_documents/qwen38-next-2026-08.pdf) · [Перевод](../../_documents/qwen38-next-2026-08.full.ru.md) · [Markdown](../../_documents/qwen38-next-2026-08.text.md) · PDF · [github.com](../../_sources/github.com.md)
 <!-- /local-sources -->

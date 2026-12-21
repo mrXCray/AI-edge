@@ -17,5 +17,5 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Декабрьское обновление автономных действий Flash](https://api-docs.deepseek.com/news/news261214/) | [Снимок страницы](../_documents/originals/deep/deep.original.md) | Нет | Полнота не проверена | [deep](deep.md) | 2026-12-20 |
-| [Октябрьское обновление модели для разработки по описанию задачи](https://api-docs.deepseek.com/news/news261017/) | [Снимок страницы](../_documents/originals/deepoct/deepoct.original.md) | Нет | Полнота не проверена | [deepoct](deepoct.md) | 2026-12-20 |
+| [Декабрьское обновление автономных действий Flash](https://api-docs.deepseek.com/news/news261214/) | [Снимок страницы](../_documents/originals/deep/deep.original.md) · [Перевод](../_documents/originals/deep/deep.ru.md) | Нет | Полнота не проверена | [deep](deep.md) | 2026-12-20 |
+| [Октябрьское обновление модели для разработки по описанию задачи](https://api-docs.deepseek.com/news/news261017/) | [Снимок страницы](../_documents/originals/deepoct/deepoct.original.md) · [Перевод](../_documents/originals/deepoct/deepoct.ru.md) | Нет | Полнота не проверена | [deepoct](deepoct.md) | 2026-12-20 |

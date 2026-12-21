@@ -24,5 +24,5 @@ Eurostat · en · точный день отдельно не установле
 <!-- source-ledger -->
 ## Копии и доступ
 
-[ec.europa.eu](ec.europa.eu.md) · [Снимок · eu-stat](../_documents/originals/eu-stat/eu-stat.original.md)
+[ec.europa.eu](ec.europa.eu.md) · [Снимок · eu-stat](../_documents/originals/eu-stat/eu-stat.original.md) · [Перевод](../_documents/originals/eu-stat/eu-stat.ru.md)
 <!-- /source-ledger -->

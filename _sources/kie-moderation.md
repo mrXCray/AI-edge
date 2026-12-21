@@ -24,5 +24,5 @@ tags:
 <!-- source-ledger -->
 ## Копии и доступ
 
-[docs.kie.ai](docs.kie.ai.md) · [Markdown · kie-moderation](../_documents/originals/kie-moderation/kie-moderation.original.md)
+[docs.kie.ai](docs.kie.ai.md) · [Markdown · kie-moderation](../_documents/originals/kie-moderation/kie-moderation.original.md) · [Перевод](../_documents/originals/kie-moderation/kie-moderation.ru.md)
 <!-- /source-ledger -->

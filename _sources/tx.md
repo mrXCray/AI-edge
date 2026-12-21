@@ -29,5 +29,5 @@ te-sla · Hugging Face · en · проверено 2026-12-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Markdown · tx](../_documents/originals/tx/tx.original.md)
+[huggingface.co](huggingface.co.md) · [Markdown · tx](../_documents/originals/tx/tx.original.md) · [Перевод](../_documents/originals/tx/tx.ru.md)
 <!-- /source-ledger -->

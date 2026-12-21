@@ -46,7 +46,7 @@ ServiceNow описала [Apriel Agent Preview](../../_llms/servicenow-ai--apri
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Как дообучали агента для корпоративных задач](../../_documents/originals/apaper/apaper.original.pdf) · PDF · [huggingface.co](../../_sources/huggingface.co.md)
-- [Корпоративный агент и выбор учебных задач](../../_documents/originals/apaper/apaper.original.pdf) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
+- [Как дообучали агента для корпоративных задач](../../_documents/originals/apaper/apaper.original.pdf) · [Перевод](../../_documents/originals/apaper/apaper.ru.md) · [Markdown](../../_documents/originals/apaper/apaper.text.md) · PDF · [huggingface.co](../../_sources/huggingface.co.md)
+- [Корпоративный агент и выбор учебных задач](../../_documents/originals/apaper/apaper.original.pdf) · [Перевод](../../_documents/originals/apaper/apaper.ru.md) · [Markdown](../../_documents/originals/apaper/apaper.text.md) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
 - [Коллекция весов и демонстрация агента](../../_documents/originals/apriel/apriel.original.md) · Снимок страницы · [huggingface.co](../../_sources/huggingface.co.md)
 <!-- /local-sources -->

@@ -25,5 +25,5 @@ iThome · zh-Hant · 2026-12-09
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.ithome.com.tw](www.ithome.com.tw.md) · [Снимок · not-tw](../_documents/originals/not-tw/not-tw.original.md)
+[www.ithome.com.tw](www.ithome.com.tw.md) · [Снимок · not-tw](../_documents/originals/not-tw/not-tw.original.md) · [Перевод](../_documents/originals/not-tw/not-tw.ru.md)
 <!-- /source-ledger -->

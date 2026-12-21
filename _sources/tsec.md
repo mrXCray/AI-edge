@@ -30,5 +30,5 @@ BACS · Швейцария · de · 2026-12-16
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.bacs.admin.ch](www.bacs.admin.ch.md) · [PDF · tsec](../_documents/originals/tsec/tsec.original.pdf)
+[www.bacs.admin.ch](www.bacs.admin.ch.md) · [PDF · tsec](../_documents/originals/tsec/tsec.original.pdf) · [Перевод](../_documents/originals/tsec/tsec.ru.md) · [Markdown](../_documents/originals/tsec/tsec.text.md)
 <!-- /source-ledger -->

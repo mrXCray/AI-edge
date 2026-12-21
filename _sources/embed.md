@@ -30,5 +30,5 @@ Google · Hugging Face · en · 2026-12-17
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Снимок · embed](../_documents/originals/embed/embed.original.md)
+[huggingface.co](huggingface.co.md) · [Снимок · embed](../_documents/originals/embed/embed.original.md) · [Перевод](../_documents/originals/embed/embed.ru.md)
 <!-- /source-ledger -->

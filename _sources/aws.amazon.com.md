@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Обзор изменений в SageMaker Inference за 2026 год, часть 2](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2/) | [Снимок страницы](../_documents/originals/aws/aws.original.md) | Нет | Полнота не проверена | [aws](aws.md) | 2026-12-20 |
+| [Обзор изменений в SageMaker Inference за 2026 год, часть 2](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2/) | [Снимок страницы](../_documents/originals/aws/aws.original.md) · [Перевод](../_documents/originals/aws/aws.ru.md) | Нет | Полнота не проверена | [aws](aws.md) | 2026-12-20 |

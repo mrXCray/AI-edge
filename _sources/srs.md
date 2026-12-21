@@ -25,5 +25,5 @@ date: '2026-10-23'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.stat.gov.rs](www.stat.gov.rs.md) · [Снимок · srs](../_documents/originals/srs/srs.original.md)
+[www.stat.gov.rs](www.stat.gov.rs.md) · [Снимок · srs](../_documents/originals/srs/srs.original.md) · [Перевод](../_documents/originals/srs/srs.ru.md)
 <!-- /source-ledger -->

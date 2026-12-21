@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Независимые от облака чипы для локального ИИ](https://www.tum.de/aktuelles/alle-meldungen/pressemitteilungen/details/autonome-ki-chips-mit-vielfach-hoeherer-leistung) | [Снимок страницы](../_documents/originals/chipfull/chipfull.original.md) | Нет | Полнота не проверена | [chipfull](chipfull.md) | 2026-12-20 |
+| [Независимые от облака чипы для локального ИИ](https://www.tum.de/aktuelles/alle-meldungen/pressemitteilungen/details/autonome-ki-chips-mit-vielfach-hoeherer-leistung) | [Снимок страницы](../_documents/originals/chipfull/chipfull.original.md) · [Перевод](../_documents/originals/chipfull/chipfull.ru.md) | Нет | Полнота не проверена | [chipfull](chipfull.md) | 2026-12-20 |

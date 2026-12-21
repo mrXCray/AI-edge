@@ -30,5 +30,5 @@ date: '2026-12-10'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.prabhasakshi.com](www.prabhasakshi.com.md) · [Снимок · hul](../_documents/originals/hul/hul.original.md)
+[www.prabhasakshi.com](www.prabhasakshi.com.md) · [Снимок · hul](../_documents/originals/hul/hul.original.md) · [Перевод](../_documents/originals/hul/hul.ru.md)
 <!-- /source-ledger -->

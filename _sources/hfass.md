@@ -29,5 +29,5 @@ ServiceNow AI · Hugging Face Papers · en · проверено 2026-12-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [PDF · hfass](../_documents/originals/apaper/apaper.original.pdf)
+[huggingface.co](huggingface.co.md) · [PDF · hfass](../_documents/originals/apaper/apaper.original.pdf) · [Перевод](../_documents/originals/apaper/apaper.ru.md) · [Markdown](../_documents/originals/apaper/apaper.text.md)
 <!-- /source-ledger -->

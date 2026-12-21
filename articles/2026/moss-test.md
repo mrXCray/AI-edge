@@ -55,7 +55,7 @@ text_type: original_analysis_ru
 
 ## Память и время
 
-В [README авторов](../../_llms/openmoss-team--moss-image-base/readme.md) для профиля `minimal` приведён замер при 50 шагах и одном изображении 1024 × 1024. Пик выделенной памяти GPU составил 3,65 ГиБ, зарезервированной — 3,85 ГиБ. Занято 14 ГиБ системной памяти с учётом файлового кеша. В этом режиме веса DiT остаются в оперативной памяти, а части модели для обработки текста и декодирования читаются по мере необходимости. Замер относится к конкретной конфигурации. При сравнении режимов разделяйте холодный старт и повторные запросы.
+В [README авторов](../../_llms/openmoss-team--moss-image-base/readme.md) · [Перевод](../../_llms/openmoss-team--moss-image-base/readme.ru.md) для профиля `minimal` приведён замер при 50 шагах и одном изображении 1024 × 1024. Пик выделенной памяти GPU составил 3,65 ГиБ, зарезервированной — 3,85 ГиБ. Занято 14 ГиБ системной памяти с учётом файлового кеша. В этом режиме веса DiT остаются в оперативной памяти, а части модели для обработки текста и декодирования читаются по мере необходимости. Замер относится к конкретной конфигурации. При сравнении режимов разделяйте холодный старт и повторные запросы.
 
 ## Примеры OpenMOSS
 
@@ -88,8 +88,8 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Релизы, контрольные точки и тесты генератора](../../_llms/openmoss-team--moss-image-base/readme.md) · MD · [github.com](../../_sources/github.com.md)
-- [Технический отчёт MOSS-Image](../../_documents/originals/mossreport/mossreport.original.pdf) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
+- [Релизы, контрольные точки и тесты генератора](../../_llms/openmoss-team--moss-image-base/readme.md) · [Перевод](../../_llms/openmoss-team--moss-image-base/readme.ru.md) · MD · [github.com](../../_sources/github.com.md)
+- [Технический отчёт MOSS-Image](../../_documents/originals/mossreport/mossreport.original.pdf) · [Перевод](../../_documents/originals/mossreport/mossreport.ru.md) · [Markdown](../../_documents/originals/mossreport/mossreport.text.md) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
 - [LongLongTextBench](../../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
 - [RealLayoutArena](../../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
 - [layout-bboxes.webp](../../_media/moss-layout-bboxes.webp) · WEBP · [github.com](../../_sources/github.com.md)

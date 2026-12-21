@@ -39,5 +39,5 @@ TrendAI описывает процессы, в которых облачный 
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [TrendAI о рисках неучтённых процессов с участием агентов](../../_documents/originals/trendai/trendai.original.md) · Снимок страницы · [www.trendmicro.com](../../_sources/www.trendmicro.com.md)
+- [TrendAI о рисках неучтённых процессов с участием агентов](../../_documents/originals/trendai/trendai.original.md) · [Перевод](../../_documents/originals/trendai/trendai.ru.md) · Снимок страницы · [www.trendmicro.com](../../_sources/www.trendmicro.com.md)
 <!-- /local-sources -->

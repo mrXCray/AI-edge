@@ -30,5 +30,5 @@ AWS Machine Learning Blog · en · 2026-11-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[aws.amazon.com](aws.amazon.com.md) · [Снимок · aws](../_documents/originals/aws/aws.original.md)
+[aws.amazon.com](aws.amazon.com.md) · [Снимок · aws](../_documents/originals/aws/aws.original.md) · [Перевод](../_documents/originals/aws/aws.ru.md)
 <!-- /source-ledger -->

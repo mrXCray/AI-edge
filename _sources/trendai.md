@@ -25,5 +25,5 @@ Trend Micro · zh-Hant · 2026-11-03
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.trendmicro.com](www.trendmicro.com.md) · [Снимок · trendai](../_documents/originals/trendai/trendai.original.md)
+[www.trendmicro.com](www.trendmicro.com.md) · [Снимок · trendai](../_documents/originals/trendai/trendai.original.md) · [Перевод](../_documents/originals/trendai/trendai.ru.md)
 <!-- /source-ledger -->

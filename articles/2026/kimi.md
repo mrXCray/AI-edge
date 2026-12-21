@@ -35,7 +35,7 @@ text_type: original_analysis_ru
 
 Эта цифра относится к предварительной обработке запроса. Скорость дальнейшей генерации и число одновременно обслуживаемых сессий измеряйте отдельно. Учитывайте объём кеша и затраты на обмен данными между GPU. Прилагаемый отчёт описывает [Kimi K3](../../_llms/moonshotai--kimi-k3/index.md), что позволяет отделить исходные архитектурные решения от оптимизаций новой версии.
 
-[Справочный отчёт предшествующей версии · PDF](../../_documents/kimi-k3-2026-08.pdf)
+[Справочный отчёт предшествующей версии · PDF](../../_documents/kimi-k3-2026-08.pdf) · [Перевод](../../_documents/kimi-k3-2026-08.full.ru.md) · [Markdown](../../_documents/kimi-k3-2026-08.text.md)
 
 ## Связанные материалы
 
@@ -56,8 +56,8 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Как обслуживать запросы к Kimi K3.1 Pro](../../_documents/originals/kimiv/kimiv.original.md) · MD · [github.com](../../_sources/github.com.md)
-- [Технические характеристики и ограничения K3.1 Pro](../../_documents/originals/k31/k31.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
-- [Предшествующая архитектура и документация Kimi K3](../../_llms/moonshotai--kimi-k3/readme.md) · MD · [github.com](../../_sources/github.com.md)
-- [Технический отчёт о предшествующей версии Kimi K3](../../_documents/kimi-k3-2026-08.pdf) · PDF · [github.com](../../_sources/github.com.md)
+- [Как обслуживать запросы к Kimi K3.1 Pro](../../_documents/originals/kimiv/kimiv.original.md) · [Перевод](../../_documents/originals/kimiv/kimiv.ru.md) · MD · [github.com](../../_sources/github.com.md)
+- [Технические характеристики и ограничения K3.1 Pro](../../_documents/originals/k31/k31.original.md) · [Перевод](../../_documents/originals/k31/k31.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Предшествующая архитектура и документация Kimi K3](../../_llms/moonshotai--kimi-k3/readme.md) · [Перевод](../../_llms/moonshotai--kimi-k3/readme.ru.md) · MD · [github.com](../../_sources/github.com.md)
+- [Технический отчёт о предшествующей версии Kimi K3](../../_documents/kimi-k3-2026-08.pdf) · [Перевод](../../_documents/kimi-k3-2026-08.full.ru.md) · [Markdown](../../_documents/kimi-k3-2026-08.text.md) · PDF · [github.com](../../_sources/github.com.md)
 <!-- /local-sources -->

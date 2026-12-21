@@ -59,7 +59,7 @@ readme: readme.md
 
 [Сведения об объекте](https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/README.md) · [huggingface.co](https://huggingface.co/moonshotai/Kimi-K3) · [github.com](https://github.com/MoonshotAI/Kimi-K3)
 
-[Исходный README](readme.md) · [Редакция издателя](https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/README.md) · [Лицензия](LICENSE)
+[Исходный README](readme.md) · [Перевод](readme.ru.md) · [Редакция издателя](https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/README.md) · [Лицензия](LICENSE)
 
 - [Открытые веса K3](https://huggingface.co/moonshotai/Kimi-K3/tree/main)
 

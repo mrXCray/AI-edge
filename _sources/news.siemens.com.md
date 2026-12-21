@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Siemens предлагает единый порядок выпуска приложений, созданных агентами](https://news.siemens.com/ru-ru/siemens-mendix-headless/) | [Снимок страницы](../_documents/originals/siemens/siemens.original.md) | Нет | Полнота не проверена | [siemens](siemens.md) | 2026-12-20 |
+| [Siemens предлагает единый порядок выпуска приложений, созданных агентами](https://news.siemens.com/ru-ru/siemens-mendix-headless/) | [Снимок страницы](../_documents/originals/siemens/siemens.original.md) · [Перевод](../_documents/originals/siemens/siemens.ru.md) | Нет | Полнота не проверена | [siemens](siemens.md) | 2026-12-20 |

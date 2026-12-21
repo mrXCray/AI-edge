@@ -39,5 +39,5 @@ Google Threat Intelligence Group описала наблюдения с конц
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Наблюдения за использованием агентных платформ в реальных атаках](../../_documents/originals/sec2/sec2.original.md) · Снимок страницы · [cloud.google.com](../../_sources/cloud.google.com.md)
+- [Наблюдения за использованием агентных платформ в реальных атаках](../../_documents/originals/sec2/sec2.original.md) · [Перевод](../../_documents/originals/sec2/sec2.ru.md) · Снимок страницы · [cloud.google.com](../../_sources/cloud.google.com.md)
 <!-- /local-sources -->

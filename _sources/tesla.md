@@ -30,5 +30,5 @@ date: '2026-11-26'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.uns.org.rs](www.uns.org.rs.md) · [Снимок · tesla](../_documents/originals/tesla/tesla.original.md)
+[www.uns.org.rs](www.uns.org.rs.md) · [Снимок · tesla](../_documents/originals/tesla/tesla.original.md) · [Перевод](../_documents/originals/tesla/tesla.ru.md)
 <!-- /source-ledger -->

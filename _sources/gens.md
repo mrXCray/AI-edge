@@ -30,5 +30,5 @@ Genie 4 и интерактивное моделирование мира в р�
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.google](blog.google.md) · [Снимок · gens](../_documents/originals/gens/gens.original.md)
+[blog.google](blog.google.md) · [Снимок · gens](../_documents/originals/gens/gens.original.md) · [Перевод](../_documents/originals/gens/gens.ru.md)
 <!-- /source-ledger -->

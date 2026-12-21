@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Предварительный выпуск двух моделей семейства Mistral 5](https://mistral.ai/news/mistral-5) | [Снимок страницы](../_documents/originals/mistral/mistral.original.md) | Нет | Полнота не проверена | [mistral](mistral.md) | 2026-12-20 |
+| [Предварительный выпуск двух моделей семейства Mistral 5](https://mistral.ai/news/mistral-5) | [Снимок страницы](../_documents/originals/mistral/mistral.original.md) · [Перевод](../_documents/originals/mistral/mistral.ru.md) | Нет | Полнота не проверена | [mistral](mistral.md) | 2026-12-20 |

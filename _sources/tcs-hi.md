@@ -25,5 +25,5 @@ IT Samachar · hi · 2026-12-16
 <!-- source-ledger -->
 ## Копии и доступ
 
-[itsamachar.careertoolkit.in](itsamachar.careertoolkit.in.md) · [Снимок · tcs-hi](../_documents/originals/tcs-hi/tcs-hi.original.md)
+[itsamachar.careertoolkit.in](itsamachar.careertoolkit.in.md) · [Снимок · tcs-hi](../_documents/originals/tcs-hi/tcs-hi.original.md) · [Перевод](../_documents/originals/tcs-hi/tcs-hi.ru.md)
 <!-- /source-ledger -->

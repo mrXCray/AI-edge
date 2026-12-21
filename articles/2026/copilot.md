@@ -43,6 +43,6 @@ GitHub объявил о поэтапном подключении [Kimi K3.1 Pr
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Начало подключения Kimi K3.1 Pro к Copilot](../../_documents/originals/kc/kc.original.md) · Снимок страницы · [blog.github.com](../../_sources/blog.github.com.md)
-- [Технические характеристики и ограничения K3.1 Pro](../../_documents/originals/k31/k31.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Начало подключения Kimi K3.1 Pro к Copilot](../../_documents/originals/kc/kc.original.md) · [Перевод](../../_documents/originals/kc/kc.ru.md) · Снимок страницы · [blog.github.com](../../_sources/blog.github.com.md)
+- [Технические характеристики и ограничения K3.1 Pro](../../_documents/originals/k31/k31.original.md) · [Перевод](../../_documents/originals/k31/k31.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
 <!-- /local-sources -->

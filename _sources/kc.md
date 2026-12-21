@@ -30,5 +30,5 @@ GitHub Changelog · en · 2026-12-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.github.com](blog.github.com.md) · [Снимок · kc](../_documents/originals/kc/kc.original.md)
+[blog.github.com](blog.github.com.md) · [Снимок · kc](../_documents/originals/kc/kc.original.md) · [Перевод](../_documents/originals/kc/kc.ru.md)
 <!-- /source-ledger -->

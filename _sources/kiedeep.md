@@ -29,5 +29,5 @@ Kie.ai · en · проверено 2026-12-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[docs.kie.ai](docs.kie.ai.md) · [Markdown · kiedeep](../_documents/originals/kiedeep/kiedeep.original.md)
+[docs.kie.ai](docs.kie.ai.md) · [Markdown · kiedeep](../_documents/originals/kiedeep/kiedeep.original.md) · [Перевод](../_documents/originals/kiedeep/kiedeep.ru.md)
 <!-- /source-ledger -->

@@ -46,6 +46,6 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Интервью о развитии сербской платформы управления ИИ](../../_documents/originals/neto/neto.original.md) · Снимок страницы · [www.netokracija.rs](../../_sources/www.netokracija.rs.md)
+- [Интервью о развитии сербской платформы управления ИИ](../../_documents/originals/neto/neto.original.md) · [Перевод](../../_documents/originals/neto/neto.ru.md) · Снимок страницы · [www.netokracija.rs](../../_sources/www.netokracija.rs.md)
 - [Сербский стартап Intrascope разработал платформу управления ИИ](https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/) · копии нет, HTTP 403, доступ отклонён · [dis.org.rs](../../_sources/dis.org.rs.md)
 <!-- /local-sources -->

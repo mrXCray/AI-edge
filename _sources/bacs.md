@@ -30,5 +30,5 @@ UFCS · Швейцария · it · 2026-12-16
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.bacs.admin.ch](www.bacs.admin.ch.md) · [Снимок · bacs](../_documents/originals/bacs/bacs.original.md)
+[www.bacs.admin.ch](www.bacs.admin.ch.md) · [Снимок · bacs](../_documents/originals/bacs/bacs.original.md) · [Перевод](../_documents/originals/bacs/bacs.ru.md)
 <!-- /source-ledger -->

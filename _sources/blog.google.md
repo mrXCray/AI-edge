@@ -17,5 +17,5 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Genie 4 и интерактивное моделирование мира в реальном времени](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/) | [Снимок страницы](../_documents/originals/gens/gens.original.md) | Нет | Полнота не проверена | [gens](gens.md) | 2026-12-20 |
-| [Применение Gemini Titanium в киберзащите](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | [Снимок страницы](../_documents/originals/titan/titan.original.md) | Нет | Полнота не проверена | [titan](titan.md) | 2026-12-20 |
+| [Genie 4 и интерактивное моделирование мира в реальном времени](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/) | [Снимок страницы](../_documents/originals/gens/gens.original.md) · [Перевод](../_documents/originals/gens/gens.ru.md) | Нет | Полнота не проверена | [gens](gens.md) | 2026-12-20 |
+| [Применение Gemini Titanium в киберзащите](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | [Снимок страницы](../_documents/originals/titan/titan.original.md) · [Перевод](../_documents/originals/titan/titan.ru.md) | Нет | Полнота не проверена | [titan](titan.md) | 2026-12-20 |

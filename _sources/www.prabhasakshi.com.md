@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [По словам Прии Наир, ИИ вдвое сократил цикл разработки продуктов HUL](https://www.prabhasakshi.com/amp/news/hul-cuts-product-innovation-time-by-half-using-ai-priya-nair) | [Снимок страницы](../_documents/originals/hul/hul.original.md) | Нет | Полнота не проверена | [hul](hul.md) | 2026-12-20 |
+| [По словам Прии Наир, ИИ вдвое сократил цикл разработки продуктов HUL](https://www.prabhasakshi.com/amp/news/hul-cuts-product-innovation-time-by-half-using-ai-priya-nair) | [Снимок страницы](../_documents/originals/hul/hul.original.md) · [Перевод](../_documents/originals/hul/hul.ru.md) | Нет | Полнота не проверена | [hul](hul.md) | 2026-12-20 |

@@ -46,5 +46,5 @@ q.beyond представила платформу, которая объеди�
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Платформа учёта и управления корпоративными приложениями ИИ](../../_documents/originals/qb/qb.original.md) · Снимок страницы · [www.qbeyond.de](../../_sources/www.qbeyond.de.md)
+- [Платформа учёта и управления корпоративными приложениями ИИ](../../_documents/originals/qb/qb.original.md) · [Перевод](../../_documents/originals/qb/qb.ru.md) · Снимок страницы · [www.qbeyond.de](../../_sources/www.qbeyond.de.md)
 <!-- /local-sources -->

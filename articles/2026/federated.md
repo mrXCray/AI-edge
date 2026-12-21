@@ -40,5 +40,5 @@ Google Research описывает схему, в которой устройс�
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Как проверять конфиденциальность при обучении на распределённых данных](../../_documents/originals/priv/priv.original.md) · Снимок страницы · [www.research.google](../../_sources/www.research.google.md)
+- [Как проверять конфиденциальность при обучении на распределённых данных](../../_documents/originals/priv/priv.original.md) · [Перевод](../../_documents/originals/priv/priv.ru.md) · Снимок страницы · [www.research.google](../../_sources/www.research.google.md)
 <!-- /local-sources -->

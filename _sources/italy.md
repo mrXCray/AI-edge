@@ -30,5 +30,5 @@ Istat · отчёт · it · 2026-12-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.istat.it](www.istat.it.md) · [PDF · italy](../_documents/originals/italy/italy.original.pdf)
+[www.istat.it](www.istat.it.md) · [PDF · italy](../_documents/originals/italy/italy.original.pdf) · [Перевод](../_documents/originals/italy/italy.ru.md) · [Markdown](../_documents/originals/italy/italy.text.md)
 <!-- /source-ledger -->

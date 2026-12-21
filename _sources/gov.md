@@ -30,5 +30,5 @@ Istat · it · 2026-12-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.istat.it](www.istat.it.md) · [Снимок · gov](../_documents/originals/gov/gov.original.md)
+[www.istat.it](www.istat.it.md) · [Снимок · gov](../_documents/originals/gov/gov.original.md) · [Перевод](../_documents/originals/gov/gov.ru.md)
 <!-- /source-ledger -->

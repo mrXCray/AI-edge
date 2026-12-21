@@ -39,5 +39,5 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Пресечение операций под прикрытием фиктивных организаций с применением ИИ](../../_documents/originals/sec5/sec5.original.md) · Снимок страницы · [openai.com](../../_sources/openai.com.md)
+- [Пресечение операций под прикрытием фиктивных организаций с применением ИИ](../../_documents/originals/sec5/sec5.original.md) · [Перевод](../../_documents/originals/sec5/sec5.ru.md) · Снимок страницы · [openai.com](../../_sources/openai.com.md)
 <!-- /local-sources -->

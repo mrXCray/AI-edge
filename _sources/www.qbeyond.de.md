@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Платформа учёта и управления корпоративными приложениями ИИ](https://www.qbeyond.de/investor-relations/ir-mitteilungen/2026/neue-qbeyond-ai-operating-suite-beseitigt-ki-wildwuchs-in-unternehmen/) | [Снимок страницы](../_documents/originals/qb/qb.original.md) | Нет | Полнота не проверена | [qb](qb.md) | 2026-12-20 |
+| [Платформа учёта и управления корпоративными приложениями ИИ](https://www.qbeyond.de/investor-relations/ir-mitteilungen/2026/neue-qbeyond-ai-operating-suite-beseitigt-ki-wildwuchs-in-unternehmen/) | [Снимок страницы](../_documents/originals/qb/qb.original.md) · [Перевод](../_documents/originals/qb/qb.ru.md) | Нет | Полнота не проверена | [qb](qb.md) | 2026-12-20 |

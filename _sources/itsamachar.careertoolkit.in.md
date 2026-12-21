@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [По данным TCS, у 86% производителей, применяющих ИИ, выросла маржа](https://itsamachar.careertoolkit.in/tcs-future-ready-manufacturing-study-2026/) | [Снимок страницы](../_documents/originals/tcs-hi/tcs-hi.original.md) | Нет | Полнота не проверена | [tcs-hi](tcs-hi.md) | 2026-12-20 |
+| [По данным TCS, у 86% производителей, применяющих ИИ, выросла маржа](https://itsamachar.careertoolkit.in/tcs-future-ready-manufacturing-study-2026/) | [Снимок страницы](../_documents/originals/tcs-hi/tcs-hi.original.md) · [Перевод](../_documents/originals/tcs-hi/tcs-hi.ru.md) | Нет | Полнота не проверена | [tcs-hi](tcs-hi.md) | 2026-12-20 |

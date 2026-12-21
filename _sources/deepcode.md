@@ -30,5 +30,5 @@ DeepSeek · GitHub · en · 2026-10-20
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [Markdown · deepcode](../_documents/originals/deepcode/deepcode.original.md)
+[github.com](github.com.md) · [Markdown · deepcode](../_documents/originals/deepcode/deepcode.original.md) · [Перевод](../_documents/originals/deepcode/deepcode.ru.md)
 <!-- /source-ledger -->

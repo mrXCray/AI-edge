@@ -32,5 +32,5 @@ Jina AI · arXiv · en · 2026-12-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [PDF · jpaper](../_documents/originals/jpaper/jpaper.original.pdf)
+[arxiv.org](arxiv.org.md) · [PDF · jpaper](../_documents/originals/jpaper/jpaper.original.pdf) · [Перевод](../_documents/originals/jpaper/jpaper.ru.md) · [Markdown](../_documents/originals/jpaper/jpaper.text.md)
 <!-- /source-ledger -->

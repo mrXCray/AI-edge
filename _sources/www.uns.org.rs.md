@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Презентация языковых моделей проекта TESLA в пресс-центре УНС](https://www.uns.org.rs/desk/UNS-news/194604/jezicki-modeli-tesla-predstavljeni-u-pres-centru-uns-a-ai-alati-koji-prepoznaju-specificnosti-srpskog-jezika-i-olaksavaju-novinarska-istrazivanja.html) | [Снимок страницы](../_documents/originals/tesla/tesla.original.md) | Нет | Полнота не проверена | [tesla](tesla.md) | 2026-12-20 |
+| [Презентация языковых моделей проекта TESLA в пресс-центре УНС](https://www.uns.org.rs/desk/UNS-news/194604/jezicki-modeli-tesla-predstavljeni-u-pres-centru-uns-a-ai-alati-koji-prepoznaju-specificnosti-srpskog-jezika-i-olaksavaju-novinarska-istrazivanja.html) | [Снимок страницы](../_documents/originals/tesla/tesla.original.md) · [Перевод](../_documents/originals/tesla/tesla.ru.md) | Нет | Полнота не проверена | [tesla](tesla.md) | 2026-12-20 |

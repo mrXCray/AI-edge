@@ -45,6 +45,6 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Изменения библиотек преобразования запросов](../../_documents/originals/deepcode/deepcode.original.md) · MD · [github.com](../../_sources/github.com.md)
-- [Октябрьское обновление модели для разработки по описанию задачи](../../_documents/originals/deepoct/deepoct.original.md) · Снимок страницы · [api-docs.deepseek.com](../../_sources/api-docs.deepseek.com.md)
+- [Изменения библиотек преобразования запросов](../../_documents/originals/deepcode/deepcode.original.md) · [Перевод](../../_documents/originals/deepcode/deepcode.ru.md) · MD · [github.com](../../_sources/github.com.md)
+- [Октябрьское обновление модели для разработки по описанию задачи](../../_documents/originals/deepoct/deepoct.original.md) · [Перевод](../../_documents/originals/deepoct/deepoct.ru.md) · Снимок страницы · [api-docs.deepseek.com](../../_sources/api-docs.deepseek.com.md)
 <!-- /local-sources -->

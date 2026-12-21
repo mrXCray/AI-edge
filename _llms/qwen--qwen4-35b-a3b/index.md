@@ -74,7 +74,7 @@ readme: readme.md
 
 [Сведения об объекте](https://huggingface.co/Qwen/Qwen4-35B-A3B) · [github.com](https://github.com/QwenLM/Qwen4) · [modelscope.cn](https://www.modelscope.cn/collections/Qwen/Qwen4) · [huggingface.co](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)
 
-[Исходный README](readme.md) · [Редакция издателя](https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/README.md)
+[Исходный README](readme.md) · [Перевод](readme.ru.md) · [Редакция издателя](https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/README.md)
 
 - [Safetensors. MTP обновлён 7 декабря](https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main)
 

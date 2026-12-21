@@ -31,5 +31,5 @@ IBM открывает код нейронных сетей на основе ц
 <!-- source-ledger -->
 ## Копии и доступ
 
-[research.ibm.com](research.ibm.com.md) · [Снимок · ibm](../_documents/originals/ibm/ibm.original.md)
+[research.ibm.com](research.ibm.com.md) · [Снимок · ibm](../_documents/originals/ibm/ibm.original.md) · [Перевод](../_documents/originals/ibm/ibm.ru.md)
 <!-- /source-ledger -->

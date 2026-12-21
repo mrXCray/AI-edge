@@ -23,7 +23,7 @@ Qwen Team · en · 2026-08-26
 
 В связанных заметках дано самостоятельное изложение по-русски.
 
-[Локальная копия оригинала](../_documents/qwen38-next-2026-08.pdf)
+[Локальная копия оригинала](../_documents/qwen38-next-2026-08.pdf) · [Перевод](../_documents/qwen38-next-2026-08.full.ru.md) · [Markdown](../_documents/qwen38-next-2026-08.text.md)
 
 ## Разборы
 

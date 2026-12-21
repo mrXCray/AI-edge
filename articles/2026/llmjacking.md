@@ -46,5 +46,5 @@ Mandiant расследовала эпизоды, в которых доступ
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Перепродажа доступа к чужим облачным ресурсам и моделям](../../_documents/originals/sec1/sec1.original.md) · Снимок страницы · [cloud.google.com](../../_sources/cloud.google.com.md)
+- [Перепродажа доступа к чужим облачным ресурсам и моделям](../../_documents/originals/sec1/sec1.original.md) · [Перевод](../../_documents/originals/sec1/sec1.ru.md) · Снимок страницы · [cloud.google.com](../../_sources/cloud.google.com.md)
 <!-- /local-sources -->

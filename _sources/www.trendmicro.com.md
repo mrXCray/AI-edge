@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [TrendAI о рисках неучтённых процессов с участием агентов](https://www.trendmicro.com/zh_tw/about/newsroom/press-releases/2026/2026-11-03.html) | [Снимок страницы](../_documents/originals/trendai/trendai.original.md) | Нет | Полнота не проверена | [trendai](trendai.md) | 2026-12-20 |
+| [TrendAI о рисках неучтённых процессов с участием агентов](https://www.trendmicro.com/zh_tw/about/newsroom/press-releases/2026/2026-11-03.html) | [Снимок страницы](../_documents/originals/trendai/trendai.original.md) · [Перевод](../_documents/originals/trendai/trendai.ru.md) | Нет | Полнота не проверена | [trendai](trendai.md) | 2026-12-20 |

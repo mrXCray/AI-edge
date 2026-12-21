@@ -25,5 +25,5 @@ Digital.ai · zh-Hant · 2026-11-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[digital.ai](digital.ai.md) · [Снимок · digital-tw](../_documents/originals/digital-tw/digital-tw.original.md)
+[digital.ai](digital.ai.md) · [Снимок · digital-tw](../_documents/originals/digital-tw/digital-tw.original.md) · [Перевод](../_documents/originals/digital-tw/digital-tw.ru.md)
 <!-- /source-ledger -->

@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Как компании превращают расходы на токены в производственный результат](https://kw.beijing.gov.cn/xwdt/kcyx/xwdtcyfz/202611/t20261126_4958505.html) | [Снимок страницы](../_documents/originals/cn/cn.original.md) | Нет | Полнота не проверена | [cn](cn.md) | 2026-12-20 |
+| [Как компании превращают расходы на токены в производственный результат](https://kw.beijing.gov.cn/xwdt/kcyx/xwdtcyfz/202611/t20261126_4958505.html) | [Снимок страницы](../_documents/originals/cn/cn.original.md) · [Перевод](../_documents/originals/cn/cn.ru.md) | Нет | Полнота не проверена | [cn](cn.md) | 2026-12-20 |

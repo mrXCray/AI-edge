@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Изменения и ограничения в ветке 26.3.x](https://docs.digital.ai/release/docs/release-notes/release-notes-release) | [Снимок страницы](../_documents/originals/digital-docs/digital-docs.original.md) | Нет | Полнота не проверена | [digital-docs](digital-docs.md) | 2026-12-20 |
+| [Изменения и ограничения в ветке 26.3.x](https://docs.digital.ai/release/docs/release-notes/release-notes-release) | [Снимок страницы](../_documents/originals/digital-docs/digital-docs.original.md) · [Перевод](../_documents/originals/digital-docs/digital-docs.ru.md) | Нет | Полнота не проверена | [digital-docs](digital-docs.md) | 2026-12-20 |

@@ -48,6 +48,6 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Воспроизведение инцидентов с ИИ-агентами, аудит и расследование](../../_documents/originals/rogue/rogue.original.pdf) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
-- [В 62 из 72 инцидентов с ИИ-агентами не участвовали злоумышленники](../../_documents/originals/rogue-it/rogue-it.original.md) · Снимок страницы · [www.rivista.ai](../../_sources/www.rivista.ai.md)
+- [Воспроизведение инцидентов с ИИ-агентами, аудит и расследование](../../_documents/originals/rogue/rogue.original.pdf) · [Перевод](../../_documents/originals/rogue/rogue.ru.md) · [Markdown](../../_documents/originals/rogue/rogue.text.md) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
+- [В 62 из 72 инцидентов с ИИ-агентами не участвовали злоумышленники](../../_documents/originals/rogue-it/rogue-it.original.md) · [Перевод](../../_documents/originals/rogue-it/rogue-it.ru.md) · Снимок страницы · [www.rivista.ai](../../_sources/www.rivista.ai.md)
 <!-- /local-sources -->

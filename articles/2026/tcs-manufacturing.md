@@ -46,5 +46,5 @@ text_type: original_analysis_ru
 
 - [Рост маржи у 86% опрошенных производителей с ИИ в производстве](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains) · копии нет, HTTP 403, доступ отклонён · [www.tcs.com](../../_sources/www.tcs.com.md)
 - [Исследование готовности промышленности к будущему, 2026](https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf) · копии нет, HTTP 403, доступ отклонён · [www.tcs.com](../../_sources/www.tcs.com.md)
-- [По данным TCS, у 86% производителей, применяющих ИИ, выросла маржа](../../_documents/originals/tcs-hi/tcs-hi.original.md) · Снимок страницы · [itsamachar.careertoolkit.in](../../_sources/itsamachar.careertoolkit.in.md)
+- [По данным TCS, у 86% производителей, применяющих ИИ, выросла маржа](../../_documents/originals/tcs-hi/tcs-hi.original.md) · [Перевод](../../_documents/originals/tcs-hi/tcs-hi.ru.md) · Снимок страницы · [itsamachar.careertoolkit.in](../../_sources/itsamachar.careertoolkit.in.md)
 <!-- /local-sources -->

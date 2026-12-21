@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Начало подключения Kimi K3.1 Pro к Copilot](https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/) | [Снимок страницы](../_documents/originals/kc/kc.original.md) | Нет | Полнота не проверена | [kc](kc.md) | 2026-12-20 |
+| [Начало подключения Kimi K3.1 Pro к Copilot](https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/) | [Снимок страницы](../_documents/originals/kc/kc.original.md) · [Перевод](../_documents/originals/kc/kc.ru.md) | Нет | Полнота не проверена | [kc](kc.md) | 2026-12-20 |

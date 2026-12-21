@@ -25,5 +25,5 @@ M. Wang, M. Alam, K. Nakka, N. Saxena · en · 2026-11-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [PDF · rogue](../_documents/originals/rogue/rogue.original.pdf)
+[arxiv.org](arxiv.org.md) · [PDF · rogue](../_documents/originals/rogue/rogue.original.pdf) · [Перевод](../_documents/originals/rogue/rogue.ru.md) · [Markdown](../_documents/originals/rogue/rogue.text.md)
 <!-- /source-ledger -->

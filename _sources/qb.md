@@ -30,5 +30,5 @@ q.beyond · de · 2026-12-17
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.qbeyond.de](www.qbeyond.de.md) · [Снимок · qb](../_documents/originals/qb/qb.original.md)
+[www.qbeyond.de](www.qbeyond.de.md) · [Снимок · qb](../_documents/originals/qb/qb.original.md) · [Перевод](../_documents/originals/qb/qb.ru.md)
 <!-- /source-ledger -->

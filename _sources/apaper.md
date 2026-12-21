@@ -32,5 +32,5 @@ ServiceNow AI · arXiv · en · 2026-12-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [PDF · apaper](../_documents/originals/apaper/apaper.original.pdf)
+[arxiv.org](arxiv.org.md) · [PDF · apaper](../_documents/originals/apaper/apaper.original.pdf) · [Перевод](../_documents/originals/apaper/apaper.ru.md) · [Markdown](../_documents/originals/apaper/apaper.text.md)
 <!-- /source-ledger -->

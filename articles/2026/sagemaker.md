@@ -43,5 +43,5 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Обзор изменений в SageMaker Inference за 2026 год, часть 2](../../_documents/originals/aws/aws.original.md) · Снимок страницы · [aws.amazon.com](../../_sources/aws.amazon.com.md)
+- [Обзор изменений в SageMaker Inference за 2026 год, часть 2](../../_documents/originals/aws/aws.original.md) · [Перевод](../../_documents/originals/aws/aws.ru.md) · Снимок страницы · [aws.amazon.com](../../_sources/aws.amazon.com.md)
 <!-- /local-sources -->

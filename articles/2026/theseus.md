@@ -49,7 +49,7 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Как снизить потребление памяти и энергии после развёртывания](../../_documents/originals/mit-not/mit-not.original.md) · Снимок страницы · [news.mit.edu](../../_sources/news.mit.edu.md)
-- [Сеть Тесея (как корабль)](../../_documents/originals/not-paper/not-paper.original.pdf) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
-- [Исследователи MIT меняют архитектуру для снижения энергопотребления](../../_documents/originals/not-tw/not-tw.original.md) · Снимок страницы · [www.ithome.com.tw](../../_sources/www.ithome.com.tw.md)
+- [Как снизить потребление памяти и энергии после развёртывания](../../_documents/originals/mit-not/mit-not.original.md) · [Перевод](../../_documents/originals/mit-not/mit-not.ru.md) · Снимок страницы · [news.mit.edu](../../_sources/news.mit.edu.md)
+- [Сеть Тесея (как корабль)](../../_documents/originals/not-paper/not-paper.original.pdf) · [Перевод](../../_documents/originals/not-paper/not-paper.ru.md) · [Markdown](../../_documents/originals/not-paper/not-paper.text.md) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
+- [Исследователи MIT меняют архитектуру для снижения энергопотребления](../../_documents/originals/not-tw/not-tw.original.md) · [Перевод](../../_documents/originals/not-tw/not-tw.ru.md) · Снимок страницы · [www.ithome.com.tw](../../_sources/www.ithome.com.tw.md)
 <!-- /local-sources -->

@@ -40,5 +40,5 @@ Google сообщает о поэтапном подключении [Gemini Tit
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Применение Gemini Titanium в киберзащите](../../_documents/originals/titan/titan.original.md) · Снимок страницы · [blog.google](../../_sources/blog.google.md)
+- [Применение Gemini Titanium в киберзащите](../../_documents/originals/titan/titan.original.md) · [Перевод](../../_documents/originals/titan/titan.ru.md) · Снимок страницы · [blog.google](../../_sources/blog.google.md)
 <!-- /local-sources -->

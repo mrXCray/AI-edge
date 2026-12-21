@@ -50,7 +50,7 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Модель выбора между заданными вариантами с тестами безопасности](../../_documents/originals/decision/decision.original.md) · Снимок страницы · [jina.ai](../../_sources/jina.ai.md)
-- [Веса классификатора решений, условия и ограничения](../../_documents/originals/jind/jind.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
-- [Выбор ответа по состоянию модели до генерации текста](../../_documents/originals/jpaper/jpaper.original.pdf) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
+- [Модель выбора между заданными вариантами с тестами безопасности](../../_documents/originals/decision/decision.original.md) · [Перевод](../../_documents/originals/decision/decision.ru.md) · Снимок страницы · [jina.ai](../../_sources/jina.ai.md)
+- [Веса классификатора решений, условия и ограничения](../../_documents/originals/jind/jind.original.md) · [Перевод](../../_documents/originals/jind/jind.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Выбор ответа по состоянию модели до генерации текста](../../_documents/originals/jpaper/jpaper.original.pdf) · [Перевод](../../_documents/originals/jpaper/jpaper.ru.md) · [Markdown](../../_documents/originals/jpaper/jpaper.text.md) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
 <!-- /local-sources -->

@@ -43,6 +43,6 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Спецификация весов и обновление модуля многотокенного предсказания](../../_documents/originals/qwen/qwen.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
-- [Объявление о доступности весов и поддержке инструментов](../../_llms/qwen--qwen4-35b-a3b/readme.md) · MD · [github.com](../../_sources/github.com.md)
+- [Спецификация весов и обновление модуля многотокенного предсказания](../../_documents/originals/qwen/qwen.original.md) · [Перевод](../../_documents/originals/qwen/qwen.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Объявление о доступности весов и поддержке инструментов](../../_llms/qwen--qwen4-35b-a3b/readme.md) · [Перевод](../../_llms/qwen--qwen4-35b-a3b/readme.ru.md) · MD · [github.com](../../_sources/github.com.md)
 <!-- /local-sources -->

@@ -46,7 +46,7 @@ Digital.ai добавила задачи для агентов в процесс
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Digital.ai Release 26.3 включает агентов в управляемую поставку ПО](../../_documents/originals/digital-press/digital-press.original.md) · Снимок страницы · [digital.ai](../../_sources/digital.ai.md)
-- [Включение ИИ-агентов в управляемую поставку ПО](../../_documents/originals/digital-tw/digital-tw.original.md) · Снимок страницы · [digital.ai](../../_sources/digital.ai.md)
-- [Изменения и ограничения в ветке 26.3.x](../../_documents/originals/digital-docs/digital-docs.original.md) · Снимок страницы · [docs.digital.ai](../../_sources/docs.digital.ai.md)
+- [Digital.ai Release 26.3 включает агентов в управляемую поставку ПО](../../_documents/originals/digital-press/digital-press.original.md) · [Перевод](../../_documents/originals/digital-press/digital-press.ru.md) · Снимок страницы · [digital.ai](../../_sources/digital.ai.md)
+- [Включение ИИ-агентов в управляемую поставку ПО](../../_documents/originals/digital-tw/digital-tw.original.md) · [Перевод](../../_documents/originals/digital-tw/digital-tw.ru.md) · Снимок страницы · [digital.ai](../../_sources/digital.ai.md)
+- [Изменения и ограничения в ветке 26.3.x](../../_documents/originals/digital-docs/digital-docs.original.md) · [Перевод](../../_documents/originals/digital-docs/digital-docs.ru.md) · Снимок страницы · [docs.digital.ai](../../_sources/docs.digital.ai.md)
 <!-- /local-sources -->

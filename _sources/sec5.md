@@ -30,5 +30,5 @@ OpenAI · en · 2026-10-08
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · sec5](../_documents/originals/sec5/sec5.original.md)
+[openai.com](openai.com.md) · [Снимок · sec5](../_documents/originals/sec5/sec5.original.md) · [Перевод](../_documents/originals/sec5/sec5.ru.md)
 <!-- /source-ledger -->

@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [В 62 из 72 инцидентов с ИИ-агентами не участвовали злоумышленники](https://www.rivista.ai/2026/12/01/agenti-ai-62-incidenti-su-72-senza-hacker-la-ricerca-di-texas-am-mette-in-discussione-la-sicurezza-delle-imprese/) | [Снимок страницы](../_documents/originals/rogue-it/rogue-it.original.md) | Нет | Полнота не проверена | [rogue-it](rogue-it.md) | 2026-12-20 |
+| [В 62 из 72 инцидентов с ИИ-агентами не участвовали злоумышленники](https://www.rivista.ai/2026/12/01/agenti-ai-62-incidenti-su-72-senza-hacker-la-ricerca-di-texas-am-mette-in-discussione-la-sicurezza-delle-imprese/) | [Снимок страницы](../_documents/originals/rogue-it/rogue-it.original.md) · [Перевод](../_documents/originals/rogue-it/rogue-it.ru.md) | Нет | Полнота не проверена | [rogue-it](rogue-it.md) | 2026-12-20 |

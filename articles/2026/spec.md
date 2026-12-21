@@ -42,7 +42,7 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Стабилизация обучения сетей на основе цепных дробей](../../_documents/originals/specpaper/specpaper.original.pdf) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
-- [IBM открывает код нейронных сетей на основе цепных дробей](../../_documents/originals/ibm/ibm.original.md) · Снимок страницы · [research.ibm.com](../../_sources/research.ibm.com.md)
+- [Стабилизация обучения сетей на основе цепных дробей](../../_documents/originals/specpaper/specpaper.original.pdf) · [Перевод](../../_documents/originals/specpaper/specpaper.ru.md) · [Markdown](../../_documents/originals/specpaper/specpaper.text.md) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
+- [IBM открывает код нейронных сетей на основе цепных дробей](../../_documents/originals/ibm/ibm.original.md) · [Перевод](../../_documents/originals/ibm/ibm.ru.md) · Снимок страницы · [research.ibm.com](../../_sources/research.ibm.com.md)
 - [Код, примеры и публикации о сетях на основе цепных дробей](../../_llms/ibm--cofrnets/readme.md) · MD · [github.com](../../_sources/github.com.md)
 <!-- /local-sources -->

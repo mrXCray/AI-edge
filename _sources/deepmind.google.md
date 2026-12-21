@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Демонстрации интерактивной модели мира](https://deepmind.google/models/genie/) | [Частично](../_documents/originals/genie/genie.original.md) | Нет | Сохранена часть руководства | [genie](genie.md) | 2026-12-20 |
+| [Демонстрации интерактивной модели мира](https://deepmind.google/models/genie/) | [Частично](../_documents/originals/genie/genie.original.md) · [Перевод](../_documents/originals/genie/genie.ru.md) | Нет | Сохранена часть руководства | [genie](genie.md) | 2026-12-20 |

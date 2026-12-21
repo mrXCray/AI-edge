@@ -22,7 +22,7 @@ Moonshot AI · GitHub · en · проверено 2026-12-19
 
 В связанных заметках дано самостоятельное изложение по-русски.
 
-[Локальная копия оригинала](../_llms/moonshotai--kimi-k3/readme.md)
+[Локальная копия оригинала](../_llms/moonshotai--kimi-k3/readme.md) · [Перевод](../_llms/moonshotai--kimi-k3/readme.ru.md)
 
 ## Разборы
 

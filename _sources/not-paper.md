@@ -24,5 +24,5 @@ V. Subramaniam et al. · en · точный день отдельно не ус�
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [PDF · not-paper](../_documents/originals/not-paper/not-paper.original.pdf)
+[arxiv.org](arxiv.org.md) · [PDF · not-paper](../_documents/originals/not-paper/not-paper.original.pdf) · [Перевод](../_documents/originals/not-paper/not-paper.ru.md) · [Markdown](../_documents/originals/not-paper/not-paper.text.md)
 <!-- /source-ledger -->

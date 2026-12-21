@@ -51,8 +51,8 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Декабрьское обновление автономных действий Flash](../../_documents/originals/deep/deep.original.md) · Снимок страницы · [api-docs.deepseek.com](../../_sources/api-docs.deepseek.com.md)
-- [Веса, формат запросов и тесты декабрьского выпуска](../../_documents/originals/deepm/deepm.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
-- [Какую версию обслуживает маршрут DeepSeek на Kie.ai](../../_documents/originals/kiedeep/kiedeep.original.md) · MD · [docs.kie.ai](../../_sources/docs.kie.ai.md)
+- [Декабрьское обновление автономных действий Flash](../../_documents/originals/deep/deep.original.md) · [Перевод](../../_documents/originals/deep/deep.ru.md) · Снимок страницы · [api-docs.deepseek.com](../../_sources/api-docs.deepseek.com.md)
+- [Веса, формат запросов и тесты декабрьского выпуска](../../_documents/originals/deepm/deepm.original.md) · [Перевод](../../_documents/originals/deepm/deepm.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Какую версию обслуживает маршрут DeepSeek на Kie.ai](../../_documents/originals/kiedeep/kiedeep.original.md) · [Перевод](../../_documents/originals/kiedeep/kiedeep.ru.md) · MD · [docs.kie.ai](../../_sources/docs.kie.ai.md)
 - [История изменений каталога, API и тарифов](../../_documents/originals/spicy/spicy.original.md) · Снимок страницы · [spicyapi.ai](../../_sources/spicyapi.ai.md)
 <!-- /local-sources -->

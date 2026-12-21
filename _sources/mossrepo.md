@@ -28,7 +28,7 @@ OpenMOSS · GitHub · en · проверено 2026-12-19
 
 В связанных заметках дано самостоятельное изложение по-русски.
 
-[Локальная копия оригинала](../_llms/openmoss-team--moss-image-base/readme.md)
+[Локальная копия оригинала](../_llms/openmoss-team--moss-image-base/readme.md) · [Перевод](../_llms/openmoss-team--moss-image-base/readme.ru.md)
 
 ## Разборы
 

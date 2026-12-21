@@ -30,5 +30,5 @@ date: '2026-11-26'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[kw.beijing.gov.cn](kw.beijing.gov.cn.md) · [Снимок · cn](../_documents/originals/cn/cn.original.md)
+[kw.beijing.gov.cn](kw.beijing.gov.cn.md) · [Снимок · cn](../_documents/originals/cn/cn.original.md) · [Перевод](../_documents/originals/cn/cn.ru.md)
 <!-- /source-ledger -->

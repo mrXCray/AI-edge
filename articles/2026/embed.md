@@ -41,5 +41,5 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Векторные представления медицинских текстов и изображений](../../_documents/originals/embed/embed.original.md) · Снимок страницы · [huggingface.co](../../_sources/huggingface.co.md)
+- [Векторные представления медицинских текстов и изображений](../../_documents/originals/embed/embed.original.md) · [Перевод](../../_documents/originals/embed/embed.ru.md) · Снимок страницы · [huggingface.co](../../_sources/huggingface.co.md)
 <!-- /local-sources -->

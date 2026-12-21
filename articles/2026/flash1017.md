@@ -44,6 +44,6 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Октябрьское обновление модели для разработки по описанию задачи](../../_documents/originals/deepoct/deepoct.original.md) · Снимок страницы · [api-docs.deepseek.com](../../_sources/api-docs.deepseek.com.md)
-- [Карточка октябрьской версии Flash](../../_documents/originals/q41/q41.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [Октябрьское обновление модели для разработки по описанию задачи](../../_documents/originals/deepoct/deepoct.original.md) · [Перевод](../../_documents/originals/deepoct/deepoct.ru.md) · Снимок страницы · [api-docs.deepseek.com](../../_sources/api-docs.deepseek.com.md)
+- [Карточка октябрьской версии Flash](../../_documents/originals/q41/q41.original.md) · [Перевод](../../_documents/originals/q41/q41.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
 <!-- /local-sources -->

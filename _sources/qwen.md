@@ -30,5 +30,5 @@ Qwen · Hugging Face · en · проверено 2026-12-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Markdown · qwen](../_documents/originals/qwen/qwen.original.md)
+[huggingface.co](huggingface.co.md) · [Markdown · qwen](../_documents/originals/qwen/qwen.original.md) · [Перевод](../_documents/originals/qwen/qwen.ru.md)
 <!-- /source-ledger -->

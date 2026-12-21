@@ -24,5 +24,5 @@ Digital.ai · en · точный день отдельно не установл
 <!-- source-ledger -->
 ## Копии и доступ
 
-[docs.digital.ai](docs.digital.ai.md) · [Снимок · digital-docs](../_documents/originals/digital-docs/digital-docs.original.md)
+[docs.digital.ai](docs.digital.ai.md) · [Снимок · digital-docs](../_documents/originals/digital-docs/digital-docs.original.md) · [Перевод](../_documents/originals/digital-docs/digital-docs.ru.md)
 <!-- /source-ledger -->

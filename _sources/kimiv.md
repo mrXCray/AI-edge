@@ -30,5 +30,5 @@ vLLM · инженерный блог · en · 2026-11-04
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [Markdown · kimiv](../_documents/originals/kimiv/kimiv.original.md)
+[github.com](github.com.md) · [Markdown · kimiv](../_documents/originals/kimiv/kimiv.original.md) · [Перевод](../_documents/originals/kimiv/kimiv.ru.md)
 <!-- /source-ledger -->

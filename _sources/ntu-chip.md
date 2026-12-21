@@ -25,5 +25,5 @@ iThome · zh-Hant · 2026-11-25
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.ithome.com.tw](www.ithome.com.tw.md) · [Снимок · ntu-chip](../_documents/originals/ntu-chip/ntu-chip.original.md)
+[www.ithome.com.tw](www.ithome.com.tw.md) · [Снимок · ntu-chip](../_documents/originals/ntu-chip/ntu-chip.original.md) · [Перевод](../_documents/originals/ntu-chip/ntu-chip.ru.md)
 <!-- /source-ledger -->

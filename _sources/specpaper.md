@@ -33,5 +33,5 @@ IBM · arXiv · en · 2026-11-24
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [PDF · specpaper](../_documents/originals/specpaper/specpaper.original.pdf)
+[arxiv.org](arxiv.org.md) · [PDF · specpaper](../_documents/originals/specpaper/specpaper.original.pdf) · [Перевод](../_documents/originals/specpaper/specpaper.ru.md) · [Markdown](../_documents/originals/specpaper/specpaper.text.md)
 <!-- /source-ledger -->

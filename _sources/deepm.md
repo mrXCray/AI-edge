@@ -29,5 +29,5 @@ DeepSeek · Hugging Face · en · проверено 2026-12-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Markdown · deepm](../_documents/originals/deepm/deepm.original.md)
+[huggingface.co](huggingface.co.md) · [Markdown · deepm](../_documents/originals/deepm/deepm.original.md) · [Перевод](../_documents/originals/deepm/deepm.ru.md)
 <!-- /source-ledger -->

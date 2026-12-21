@@ -30,5 +30,5 @@ Technische Universität München · de · 2026-12-02
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.tum.de](www.tum.de.md) · [Снимок · chipfull](../_documents/originals/chipfull/chipfull.original.md)
+[www.tum.de](www.tum.de.md) · [Снимок · chipfull](../_documents/originals/chipfull/chipfull.original.md) · [Перевод](../_documents/originals/chipfull/chipfull.ru.md)
 <!-- /source-ledger -->

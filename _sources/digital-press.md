@@ -25,5 +25,5 @@ Digital.ai · en · 2026-11-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[digital.ai](digital.ai.md) · [Снимок · digital-press](../_documents/originals/digital-press/digital-press.original.md)
+[digital.ai](digital.ai.md) · [Снимок · digital-press](../_documents/originals/digital-press/digital-press.original.md) · [Перевод](../_documents/originals/digital-press/digital-press.ru.md)
 <!-- /source-ledger -->

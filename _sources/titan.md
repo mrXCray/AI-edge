@@ -30,5 +30,5 @@ Google · en · 2026-12-16
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.google](blog.google.md) · [Снимок · titan](../_documents/originals/titan/titan.original.md)
+[blog.google](blog.google.md) · [Снимок · titan](../_documents/originals/titan/titan.original.md) · [Перевод](../_documents/originals/titan/titan.ru.md)
 <!-- /source-ledger -->

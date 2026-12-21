@@ -43,6 +43,6 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [По словам Прии Наир, ИИ вдвое сократил цикл разработки продуктов HUL](../../_documents/originals/hul/hul.original.md) · Снимок страницы · [www.prabhasakshi.com](../../_sources/www.prabhasakshi.com.md)
-- [HUL сообщает об ускорении разработки и росте отдачи от маркетинга](../../_documents/originals/hul2/hul2.original.md) · Снимок PTI · [www.theweek.in](../../_sources/www.theweek.in.md)
+- [По словам Прии Наир, ИИ вдвое сократил цикл разработки продуктов HUL](../../_documents/originals/hul/hul.original.md) · [Перевод](../../_documents/originals/hul/hul.ru.md) · Снимок страницы · [www.prabhasakshi.com](../../_sources/www.prabhasakshi.com.md)
+- [HUL сообщает об ускорении разработки и росте отдачи от маркетинга](../../_documents/originals/hul2/hul2.original.md) · [Перевод](../../_documents/originals/hul2/hul2.ru.md) · Снимок PTI · [www.theweek.in](../../_sources/www.theweek.in.md)
 <!-- /local-sources -->

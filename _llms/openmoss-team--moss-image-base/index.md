@@ -59,7 +59,7 @@ readme: readme.md
 
 [Сведения об объекте](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/README.md) · [huggingface.co](https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base) · [github.com](https://github.com/OpenMOSS/MOSS-Image) · [modelscope.cn](https://modelscope.cn/models/openmoss/MOSS-Image-Base)
 
-[Исходный README](readme.md) · [Редакция издателя](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/README.md) · [Лицензия](LICENSE)
+[Исходный README](readme.md) · [Перевод](readme.ru.md) · [Редакция издателя](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/README.md) · [Лицензия](LICENSE)
 
 - [Веса Base](https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base/tree/main)
 

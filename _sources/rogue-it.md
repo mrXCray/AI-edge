@@ -25,5 +25,5 @@ Rivista AI · it · 2026-12-01
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.rivista.ai](www.rivista.ai.md) · [Снимок · rogue-it](../_documents/originals/rogue-it/rogue-it.original.md)
+[www.rivista.ai](www.rivista.ai.md) · [Снимок · rogue-it](../_documents/originals/rogue-it/rogue-it.original.md) · [Перевод](../_documents/originals/rogue-it/rogue-it.ru.md)
 <!-- /source-ledger -->

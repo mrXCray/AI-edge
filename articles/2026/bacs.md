@@ -48,6 +48,6 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Швейцарский центр кибербезопасности призывает компании учитывать атаки с агентами](../../_documents/originals/bacs/bacs.original.md) · Снимок страницы · [www.bacs.admin.ch](../../_sources/www.bacs.admin.ch.md)
-- [Киберугрозы и меры защиты в эпоху ИИ](../../_documents/originals/tsec/tsec.original.pdf) · PDF · [www.bacs.admin.ch](../../_sources/www.bacs.admin.ch.md)
+- [Швейцарский центр кибербезопасности призывает компании учитывать атаки с агентами](../../_documents/originals/bacs/bacs.original.md) · [Перевод](../../_documents/originals/bacs/bacs.ru.md) · Снимок страницы · [www.bacs.admin.ch](../../_sources/www.bacs.admin.ch.md)
+- [Киберугрозы и меры защиты в эпоху ИИ](../../_documents/originals/tsec/tsec.original.pdf) · [Перевод](../../_documents/originals/tsec/tsec.ru.md) · [Markdown](../../_documents/originals/tsec/tsec.text.md) · PDF · [www.bacs.admin.ch](../../_sources/www.bacs.admin.ch.md)
 <!-- /local-sources -->

@@ -41,5 +41,5 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Независимые от облака чипы для локального ИИ](../../_documents/originals/chipfull/chipfull.original.md) · Снимок страницы · [www.tum.de](../../_sources/www.tum.de.md)
+- [Независимые от облака чипы для локального ИИ](../../_documents/originals/chipfull/chipfull.original.md) · [Перевод](../../_documents/originals/chipfull/chipfull.ru.md) · Снимок страницы · [www.tum.de](../../_sources/www.tum.de.md)
 <!-- /local-sources -->

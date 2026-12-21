@@ -41,5 +41,5 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Как компании превращают расходы на токены в производственный результат](../../_documents/originals/cn/cn.original.md) · Снимок страницы · [kw.beijing.gov.cn](../../_sources/kw.beijing.gov.cn.md)
+- [Как компании превращают расходы на токены в производственный результат](../../_documents/originals/cn/cn.original.md) · [Перевод](../../_documents/originals/cn/cn.ru.md) · Снимок страницы · [kw.beijing.gov.cn](../../_sources/kw.beijing.gov.cn.md)
 <!-- /local-sources -->

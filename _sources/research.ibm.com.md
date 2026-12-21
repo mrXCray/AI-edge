@@ -17,5 +17,5 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [IBM открывает код нейронных сетей на основе цепных дробей](https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets) | [Снимок страницы](../_documents/originals/ibm/ibm.original.md) | Нет | Полнота не проверена | [ibm](ibm.md) | 2026-12-20 |
-| [Слои языковой модели на основе цепных дробей с управляемым затвором без расширения размерности](https://research.ibm.com/publications/non-expanding-gated-continued-fraction-architecture-for-feedforward-layers-in-language-models) | [Частично](../_documents/originals/ibmp/ibmp.original.md) | Нет | Только аннотация конференционной работы | [ibmp](ibmp.md) | 2026-12-20 |
+| [IBM открывает код нейронных сетей на основе цепных дробей](https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets) | [Снимок страницы](../_documents/originals/ibm/ibm.original.md) · [Перевод](../_documents/originals/ibm/ibm.ru.md) | Нет | Полнота не проверена | [ibm](ibm.md) | 2026-12-20 |
+| [Слои языковой модели на основе цепных дробей с управляемым затвором без расширения размерности](https://research.ibm.com/publications/non-expanding-gated-continued-fraction-architecture-for-feedforward-layers-in-language-models) | [Частично](../_documents/originals/ibmp/ibmp.original.md) · [Перевод](../_documents/originals/ibmp/ibmp.ru.md) | Нет | Только аннотация конференционной работы | [ibmp](ibmp.md) | 2026-12-20 |

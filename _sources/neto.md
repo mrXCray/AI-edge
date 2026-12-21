@@ -30,5 +30,5 @@ Netokracija Srbija · sr-Latn · 2026-11-09
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.netokracija.rs](www.netokracija.rs.md) · [Снимок · neto](../_documents/originals/neto/neto.original.md)
+[www.netokracija.rs](www.netokracija.rs.md) · [Снимок · neto](../_documents/originals/neto/neto.original.md) · [Перевод](../_documents/originals/neto/neto.ru.md)
 <!-- /source-ledger -->

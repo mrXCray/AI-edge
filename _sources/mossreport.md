@@ -33,5 +33,5 @@ OpenMOSS · arXiv · en · 2026-10-16
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [PDF · mossreport](../_documents/originals/mossreport/mossreport.original.pdf)
+[arxiv.org](arxiv.org.md) · [PDF · mossreport](../_documents/originals/mossreport/mossreport.original.pdf) · [Перевод](../_documents/originals/mossreport/mossreport.ru.md) · [Markdown](../_documents/originals/mossreport/mossreport.text.md)
 <!-- /source-ledger -->

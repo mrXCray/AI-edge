@@ -62,6 +62,6 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Kie.ai · Журнал обновлений API](https://kie.ai/changelog) · копии нет, HTTP 403, доступ отклонён · [kie.ai](../../_sources/kie.ai.md)
-- [Kie.ai · Проверка текста и изображений на NSFW](../../_documents/originals/kie-moderation/kie-moderation.original.md) · MD · [docs.kie.ai](../../_sources/docs.kie.ai.md)
+- [Kie.ai · Журнал обновлений API](../../_documents/originals/kie-log/kie-log.original.md) · Снимок журнала, 163 записи · [kie.ai](../../_sources/kie.ai.md)
+- [Kie.ai · Проверка текста и изображений на NSFW](../../_documents/originals/kie-moderation/kie-moderation.original.md) · [Перевод](../../_documents/originals/kie-moderation/kie-moderation.ru.md) · MD · [docs.kie.ai](../../_sources/docs.kie.ai.md)
 <!-- /local-sources -->

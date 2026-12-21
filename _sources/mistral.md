@@ -30,5 +30,5 @@ Mistral AI · en · 2026-12-17
 <!-- source-ledger -->
 ## Копии и доступ
 
-[mistral.ai](mistral.ai.md) · [Снимок · mistral](../_documents/originals/mistral/mistral.original.md)
+[mistral.ai](mistral.ai.md) · [Снимок · mistral](../_documents/originals/mistral/mistral.original.md) · [Перевод](../_documents/originals/mistral/mistral.ru.md)
 <!-- /source-ledger -->
