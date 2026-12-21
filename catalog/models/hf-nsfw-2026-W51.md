@@ -14,7 +14,7 @@ tags:
 
 [Выпуск](../../weeks/2026-W51.md) · [Все даты](../../_llms/hf/README.md) · [Основной указатель](nsfw.md) · [Источник](../../_sources/hours.md)
 
-В новых карточках 28 совпадений. Использована только явная метка NSFW. После имени указаны база и лицензия, когда они присутствуют в тегах. Дата открывает список дня, название — карточку в книге.
+В новых карточках 30 совпадений. Использована только явная метка NSFW. После имени указаны база и лицензия, когда они присутствуют в тегах. Дата открывает список дня, название — карточку в книге.
 
 ## [2026-12-19](../../_llms/hf/2026-12-19/README.md) · 7
 
@@ -61,3 +61,11 @@ tags:
 ## [2026-12-14](../../_llms/hf/2026-12-14/README.md) · 1
 
 - [mradermacher/Glistening-Citrus-31B-GGUF](../../_llms/hf/2026-12-14/5e/mradermacher--glistening-citrus-31b-gguf/index.md) · Vortex5/Glistening-Citrus-31B · apache-2.0
+
+## [2026-12-19](../../_llms/hf/2026-12-19/README.md) · ещё 1
+
+- [HuginnAI/FinePorn-v7-Turbo-NSFW-by-simonishere](../../_llms/hf/2026-12-19/6c/huginnai--fineporn-v7-turbo-nsfw-by-simonishere/index.md)
+
+## [2026-12-20](../../_llms/hf/2026-12-20/README.md) · ещё 1
+
+- [qhj114514/Noct-Q-Uncensored-Qwen-Image-2.1](../../_llms/hf/2026-12-20/36/qhj114514--noct-q-uncensored-qwen-image-2.1/index.md)

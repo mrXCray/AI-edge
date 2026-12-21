@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-20/9a/mikan-919--lfm3-1.7b-mes-kv"
+title: "LFM3-1.7B-MES-KV"
+name: "LFM3-1.7B-MES-KV"
+author: "mikan-919"
+author_role: "repository_owner"
+hf_id: "mikan-919/LFM3-1.7B-MES-KV"
+info_url: "https://huggingface.co/mikan-919/LFM3-1.7B-MES-KV"
+research: []
+repositories: ["https://huggingface.co/mikan-919/LFM3-1.7B-MES-KV"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "LiquidAI/LFM3-1.7B"
+license: null
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T01:59:05Z"}]
+added: "2026-12-21"
+sources: ["https://huggingface.co/mikan-919/LFM3-1.7B-MES-KV","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T02-19-57-473512Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# LFM3-1.7B-MES-KV
+
+Генерация текста · 2026-12-20 · mikan-919
+
+[Карточка и README](https://huggingface.co/mikan-919/LFM3-1.7B-MES-KV) · [Файлы](https://huggingface.co/mikan-919/LFM3-1.7B-MES-KV/tree/main) · [День](../../README.md)

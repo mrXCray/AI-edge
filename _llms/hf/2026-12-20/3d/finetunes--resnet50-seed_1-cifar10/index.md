@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-20/3d/finetunes--resnet50-seed_1-cifar10"
+title: "resnet50-seed_1-cifar10"
+name: "resnet50-seed_1-cifar10"
+author: "finetunes"
+author_role: "repository_owner"
+hf_id: "finetunes/resnet50-seed_1-cifar10"
+info_url: "https://huggingface.co/finetunes/resnet50-seed_1-cifar10"
+research: []
+repositories: ["https://huggingface.co/finetunes/resnet50-seed_1-cifar10"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация изображений"
+modalities: {"input":["image"],"output":["labels"]}
+weights: ["safetensors"]
+base_model: "microsoft/resnet-50"
+license: null
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T12:41:12Z"}]
+added: "2026-12-21"
+sources: ["https://huggingface.co/finetunes/resnet50-seed_1-cifar10","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T13-21-40-029047Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# resnet50-seed_1-cifar10
+
+Классификация изображений · 2026-12-20 · finetunes
+
+[Карточка и README](https://huggingface.co/finetunes/resnet50-seed_1-cifar10) · [Файлы](https://huggingface.co/finetunes/resnet50-seed_1-cifar10/tree/main) · [День](../../README.md)

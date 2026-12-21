@@ -14,13 +14,13 @@
     "spicyapi_changelog": "2026-12-19",
     "kovapi_launches": "2026-12-17",
     "hf_model_watcher_snapshot": "2026-12-19",
-    "ghlists_last_csv_utc": "2026-12-19T18:21:33Z",
+    "ghlists_last_csv_utc": "2026-12-20T21:21:06Z",
     "civitai_direct": null
   },
   "catalog_snapshots": {
     "monologg/nlp-arxiv-daily": "a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22",
     "Vincentqyw/cv-arxiv-daily": "a86fe1762f62ce95094d57b55a3ad081b7e85a7d",
-    "GHLists/new-huggingface-models": "999e3a8d65365d3b5b26d1d21dbc05af79835d12",
+    "GHLists/new-huggingface-models": "c96175b40c74f97511b673d30386512529370b83",
     "arielshakaramiro/hf-model-watcher": "b9db48ead192c9d86d850e067329aaa233db190a"
   },
   "weeks": {
@@ -131,7 +131,7 @@
       "models": 370,
       "papers": 1481,
       "events": 11,
-      "additional_hf": 22474
+      "additional_hf": 26558
     }
   },
   "initial_totals": {
@@ -181,26 +181,27 @@
     "unverified_search_links": 879,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
-    "model_cards_in_git": 321890
+    "model_cards_in_git": 325974
   },
   "ghlists": {
-    "files": 2069,
-    "rows": 381085,
-    "catalog_ids": 320543,
+    "files": 2096,
+    "rows": 385289,
+    "catalog_ids": 324627,
     "overlap": 2009,
-    "new": 318534,
-    "loRA": 25442,
-    "nsfw": 418,
-    "markdown_cards": 318534
+    "new": 322618,
+    "loRA": 25743,
+    "nsfw": 420,
+    "markdown_cards": 322618,
+    "carry_rows": 52
   },
   "last_review": "2026-12-20",
   "source_registry": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "index": "_sources/DOMAINS.md",
     "domains": 52,
-    "addresses": 2250,
-    "included_ghlists_csv": 2069,
-    "with_local_copy": 2237,
+    "addresses": 2277,
+    "included_ghlists_csv": 2096,
+    "with_local_copy": 2264,
     "failed": 13,
     "confirmed_paid": 0,
     "payment_unknown": 13,
@@ -208,7 +209,7 @@
     "originals_commit": "3417990672e3f521c360907c29b55e9238fd0ec2",
     "translation_jobs": "_agent/translations/jobs.json",
     "ready": 28,
-    "local_hourly_csv": 2069,
+    "local_hourly_csv": 2096,
     "local_catalog_files": 17,
     "metadata_only": 32
   }

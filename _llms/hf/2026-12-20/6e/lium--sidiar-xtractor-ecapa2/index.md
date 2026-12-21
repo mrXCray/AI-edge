@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "hf/2026-12-20/6e/lium--sidiar-xtractor-ecapa2"
+title: "sidiar-xtractor-ecapa2"
+name: "sidiar-xtractor-ecapa2"
+author: "LIUM"
+author_role: "repository_owner"
+hf_id: "LIUM/sidiar-xtractor-ecapa2"
+info_url: "https://huggingface.co/LIUM/sidiar-xtractor-ecapa2"
+research: []
+repositories: ["https://huggingface.co/LIUM/sidiar-xtractor-ecapa2"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: "cc-by-nc-sa-4.0"
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T16:24:15Z"}]
+added: "2026-12-21"
+sources: ["https://huggingface.co/LIUM/sidiar-xtractor-ecapa2","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T17-22-14-844877Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# sidiar-xtractor-ecapa2
+
+Задача не указана · 2026-12-20 · LIUM
+
+[Карточка и README](https://huggingface.co/LIUM/sidiar-xtractor-ecapa2) · [Файлы](https://huggingface.co/LIUM/sidiar-xtractor-ecapa2/tree/main) · [День](../../README.md)
