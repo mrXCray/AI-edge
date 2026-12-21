@@ -83,6 +83,17 @@ for c in list(records.values()):
 def local(u):
     if u in files:return [f['path'] for f in files[u]]
     return [records[u]['path']] if records.get(u,{}).get('path') else []
+job_by_url={j['source_url']:j for j in jobs.values()}
+def companions(u):
+    """Markdown version of a PDF and an accepted Russian translation, as (label, path) pairs."""
+    out=[]
+    item=records.get(u) or (files[u][0] if u in files else {})
+    if item.get('text_path'):out.append(('Markdown',item['text_path']))
+    j=jobs.get(records.get(u,{}).get('id')) or job_by_url.get(u) or {}
+    t=j.get('existing_translation')
+    if j.get('status')=='translated' and t and (ROOT/t).is_file():
+        out.append(('Перевод' if j.get('existing_scope')!='partial' else 'Перевод части',t))
+    return out
 def reason(c):
     if not c.get('attempts'):return ''
     s=c['attempts'][-1]['result']
@@ -116,7 +127,7 @@ def row(u):
         elif c:label='Markdown'
         else:label=Path(saved[0]).name
         if status=='partial':label='Частично'
-        repo=' · '.join(link(label if not i else 'копия '+str(i+1),'../'+p) for i,p in enumerate(saved))
+        repo=' · '.join([link(label if not i else 'копия '+str(i+1),'../'+p) for i,p in enumerate(saved)]+[link(a,'../'+b) for a,b in companions(u)])
         if status in ('ready','translated'):note='Полный текст' if status=='ready' else 'Есть перевод'
         elif status=='catalog':note='Каталог'
         elif c.get('format')=='markdown':note='Документация'
@@ -182,6 +193,7 @@ for k,x in sources.items():
         if '](../'+loc+')' in old:continue
         label=Path(loc).suffix[1:].upper() if loc.endswith(('.json','.csv','.pdf')) else 'Снимок' if records.get(u,{}).get('format')=='web_text' else 'Markdown'
         links.append(link(label+' · '+(titles[u] if len(us)>1 else k),'../'+loc))
+        links.extend(link(a+' · '+(titles[u] if len(us)>1 else k),'../'+b) for a,b in companions(u) if '](../'+b+')' not in old)
     p.write_text(old+'\n\n<!-- source-ledger -->\n## Копии и доступ\n\n'+' · '.join(links)+'\n<!-- /source-ledger -->'+(extra or '\n'),encoding='utf-8')
 print(dict(totals,hosts=len(hosts),csv=len(csv)))
 
@@ -198,7 +210,7 @@ for p in sorted(ROOT.glob('articles/*/*.md')):
         if paths:
             lab='Снимок страницы' if rec.get('format')=='web_text' else Path(paths[0]).suffix.upper()[1:]
             if jobs.get(rec.get('id'),{}).get('status')=='partial':lab='Фрагмент'
-            line=link(title,'../../'+paths[0])+' · '+lab
+            line=link(title,'../../'+paths[0])+' · '+lab+''.join(' · '+link(a,'../../'+b) for a,b in companions(u))
         else:
             line=link(title,u)+' · копии нет, '+(reason(rec) or 'нужна проверка')
         lines.append('- '+line+' · '+link(host(u),'../../_sources/'+host(u)+'.md'))

@@ -38,8 +38,8 @@ for path in book_files():
     check(path.suffix.lower() not in {'.zip','.7z','.rar','.tar','.tgz','.gz','.xz','.bz2','.zst'}, 'архив вместо открытых файлов')
     # Исходный файл издателя сохраняется без редактирования.
     if name.startswith('_documents/feeds/catalogs/') and path.suffix=='.md':continue
-    if name.startswith('_documents/originals/') and path.name.endswith('.original.md'):
-        continue  # Third-party text. Its integrity is verified against capture.json below.
+    if name.startswith('_documents/') and path.name.endswith(('.original.md', '.text.md')):
+        continue  # Third-party text or its Markdown version. Integrity is verified against capture.json and assets.json below.
     if path.suffix != '.md' or (name.startswith('_llms/') and path.name == 'readme.md'):
         continue
     text = path.read_text(encoding='utf-8')
@@ -98,6 +98,9 @@ if (ROOT/name).exists():
     for f in json.loads((ROOT/name).read_text(encoding='utf-8')):
         p = ROOT/f['path']
         check(p.is_file() and sha256(p.read_bytes()).hexdigest()==f['sha256'], f['path'])
+        if f.get('text_path'):
+            t = ROOT/f['text_path']
+            check(t.is_file() and sha256(t.read_bytes()).hexdigest()==f['text_sha256'], f['text_path'])
 name = '_agent/translations/capture.json'
 snapshots = {}
 for rec in json.loads((ROOT/name).read_text(encoding='utf-8')):
@@ -106,6 +109,12 @@ for rec in json.loads((ROOT/name).read_text(encoding='utf-8')):
     p=ROOT/rec['path']
     check(p.is_file() and p.stat().st_size==rec['bytes'] and sha256(p.read_bytes()).hexdigest()==rec['sha256'], rec['path'])
     if rec['path'].startswith('_documents/originals/'):snapshots[rec['path']]=rec['sha256']
+    if rec.get('text_path'):
+        t=ROOT/rec['text_path']
+        check(t.is_file() and sha256(t.read_bytes()).hexdigest()==rec['text_sha256'], rec['text_path'])
+    for old in rec.get('previous',[]):
+        check((ROOT/old['path']).is_file() and sha256((ROOT/old['path']).read_bytes()).hexdigest()==old['sha256'], old['path'])
+        snapshots[old['path']]=old['sha256']
 actual={q.relative_to(ROOT).as_posix() for q in (ROOT/'_documents/originals').rglob('*.original.*') if q.is_file()}
 check(actual==set(snapshots),'проверьте состав снимков')
 name='_agent/translations/hours.tsv'
@@ -123,6 +132,13 @@ for job in jobs:
         doc=ROOT/(job.get('original_path') or '')
         check(doc.is_file() and sha256(doc.read_bytes()).hexdigest()==job.get('sha256'),key+' — проверьте оригинал')
         check(job.get('delivery')=='_translations/inbox/'+key+'.ru.md' and job.get('destination'),key+' — проверьте назначение')
+    elif job['status']=='translated' and job.get('existing_translation'):
+        t=ROOT/job['existing_translation']
+        check(t.is_file(),key+' — нет перевода')
+        if t.is_file() and job.get('existing_scope') in ('full','partial'):
+            meta=yaml.safe_load(t.read_text(encoding='utf-8').split('---\n',2)[1])
+            check(meta.get('source_id')==key and meta.get('original_sha256')==job.get('sha256'),key+' — перевод не совпадает с оригиналом')
+            check(not job.get('delivery'),key+' — delivery после приёмки')
     else:
         check(not job.get('delivery'),key+' — преждевременная передача')
 name='_sources/DOMAINS.md'
