@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "overrides": {
     "https://research.ibm.com/publications/non-expanding-gated-continued-fraction-architecture-for-feedforward-layers-in-language-models": {
       "note": "Только аннотация конференционной работы"
@@ -71,7 +71,10 @@
       "note": "Лента новостей с фрагментами статей"
     },
     "https://huggingface.co/google/embeddinggemma-biomed/blob/main/README.md": {
-      "note": "HTTP 401 при скачивании README. Снимок публичной карточки сохранён отдельно"
+      "note": "HTTP 401. Для README требуется вход и разрешение на доступ. Оплата не подтверждена.",
+      "login": true,
+      "checked": "2026-12-21",
+      "evidence": "https://huggingface.co/google/embeddinggemma-biomed/raw/main/README.md"
     }
   }
 }

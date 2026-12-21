@@ -39,9 +39,13 @@
       {
         "url": "https://ir.kuaishou.com/zh-hans/node/11901/pdf",
         "result": "http_403"
+      },
+      {
+        "url": "https://ir.kuaishou.com/zh-hans/node/11901/pdf",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21"
   },
   {
     "id": "aws",
@@ -296,7 +300,7 @@
   {
     "id": "doc-30e88c0f72fb",
     "source_url": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft",
-    "status": "unavailable",
+    "status": "review",
     "attempts": [
       {
         "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft.md",
@@ -313,9 +317,23 @@
       {
         "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft",
         "result": "http_404"
+      },
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft",
+        "result": "web_text"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21",
+    "author": "Kie.ai",
+    "sha256": "07ea266a3c342c47ca873323442d3746356ef841466c49acb31bc35a808b2fdf",
+    "bytes": 1591,
+    "path": "_documents/originals/doc-30e88c0f72fb/doc-30e88c0f72fb.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft",
+    "retrieved_at": "2026-12-21T06:18:34+00:00",
+    "format": "web_text",
+    "response_sha256": "d2d827a5c9193f5854a1451ef2e380312c12242a39c3fcec23e15b7f45b90331",
+    "characters": 1587,
+    "page_title": "Bytedance Seedance 2.5 Draft - docs.kie.ai"
   },
   {
     "id": "doc-3e4fbe0ee32e",
@@ -335,7 +353,7 @@
   {
     "id": "doc-40074ce7e72c",
     "source_url": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash",
-    "status": "unavailable",
+    "status": "review",
     "attempts": [
       {
         "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash.md",
@@ -352,9 +370,23 @@
       {
         "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash",
         "result": "http_404"
+      },
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash",
+        "result": "web_text"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21",
+    "author": "Kie.ai",
+    "sha256": "1378199cac534d6ff8ac779ff226cc4cc826f6fedcaa52bb880ca1e1ed51decc",
+    "bytes": 3289,
+    "path": "_documents/originals/doc-40074ce7e72c/doc-40074ce7e72c.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash",
+    "retrieved_at": "2026-12-21T06:18:34+00:00",
+    "format": "web_text",
+    "response_sha256": "8761982c5fc3aa988056df5cf2204350a937daea125fae8d868fccd1d1178009",
+    "characters": 3284,
+    "page_title": "Bytedance Seedance 2.5 Flash - docs.kie.ai"
   },
   {
     "id": "doc-4188e6525027",
@@ -508,7 +540,7 @@
   {
     "id": "doc-d1e609c816e1",
     "source_url": "https://docs.kie.ai/market/bytedance/seedance-2-5",
-    "status": "unavailable",
+    "status": "review",
     "attempts": [
       {
         "url": "https://docs.kie.ai/market/bytedance/seedance-2-5.md",
@@ -525,9 +557,23 @@
       {
         "url": "https://docs.kie.ai/market/bytedance/seedance-2-5",
         "result": "http_404"
+      },
+      {
+        "url": "https://docs.kie.ai/market/bytedance/seedance-2-5",
+        "result": "web_text"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21",
+    "author": "Kie.ai",
+    "sha256": "0b0da0fb34d814a2fa28f23535a8213d0c04004c5f7809000e67b9d26e1f49e8",
+    "bytes": 3275,
+    "path": "_documents/originals/doc-d1e609c816e1/doc-d1e609c816e1.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/bytedance/seedance-2-5",
+    "retrieved_at": "2026-12-21T06:18:34+00:00",
+    "format": "web_text",
+    "response_sha256": "9f8b32c0d07fb943362b79ffe581d59be06aef9565c4b3e65a91b1b738af4d3d",
+    "characters": 3270,
+    "page_title": "Bytedance Seedance 2.5 - docs.kie.ai"
   },
   {
     "id": "doc-d6cd5e3621d2",
@@ -603,9 +649,13 @@
       {
         "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
         "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21"
   },
   {
     "id": "eu-stat",
@@ -698,7 +748,7 @@
   {
     "id": "hul2",
     "source_url": "https://www.theweek.in/wire-updates/business/2026/12/10/hul-says-product-innovation-times-down-50-pc-marketing-rois-up-10-pc-by-ai-use.html",
-    "status": "unavailable",
+    "status": "review",
     "attempts": [
       {
         "url": "https://www.theweek.in/wire-updates/business/2026/12/10/hul-says-product-innovation-times-down-50-pc-marketing-rois-up-10-pc-by-ai-use.html",
@@ -707,9 +757,23 @@
       {
         "url": "https://www.theweek.in/wire-updates/business/2026/12/10/hul-says-product-innovation-times-down-50-pc-marketing-rois-up-10-pc-by-ai-use.html",
         "result": "short_or_empty"
+      },
+      {
+        "url": "https://www.theweek.in/wire-updates/business/2026/12/10/hul-says-product-innovation-times-down-50-pc-marketing-rois-up-10-pc-by-ai-use.html",
+        "result": "web_text"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21",
+    "author": "PTI / The Week",
+    "sha256": "03d2969273f9fc163b141533b829535be722907a04f1dc60bac56a67a8b55ada",
+    "bytes": 2484,
+    "path": "_documents/originals/hul2/hul2.original.md",
+    "retrieved_from": "https://www.theweek.in/wire-updates/business/2026/12/10/hul-says-product-innovation-times-down-50-pc-marketing-rois-up-10-pc-by-ai-use.html",
+    "retrieved_at": "2026-12-21T06:18:32+00:00",
+    "format": "web_text",
+    "response_sha256": "60079b5fbfd5883ba26f4f309855fc64c3fcba30b458338b4c6dc38167bd40a7",
+    "characters": 2483,
+    "page_title": "HUL says product innovation times down 50 pc marketing ROIs up 10 pc by AI use - The Week"
   },
   {
     "id": "ibm",
@@ -822,9 +886,13 @@
       {
         "url": "https://kie.ai/changelog",
         "result": "http_403"
+      },
+      {
+        "url": "https://kie.ai/changelog",
+        "result": "empty_changelog"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21"
   },
   {
     "id": "kie-moderation",
@@ -1075,9 +1143,13 @@
       {
         "url": "https://omk.ru/press/news/100748/",
         "result": "URLError"
+      },
+      {
+        "url": "https://omk.ru/press/news/100748/",
+        "result": "http_503"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21"
   },
   {
     "id": "priv",
@@ -1276,9 +1348,13 @@
       {
         "url": "https://huggingface.co/google/embeddinggemma-biomed/raw/main/README.md",
         "result": "http_401"
+      },
+      {
+        "url": "https://huggingface.co/google/embeddinggemma-biomed/raw/main/README.md",
+        "result": "http_401"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21"
   },
   {
     "id": "ref-36a830bf7b02",
@@ -1667,9 +1743,13 @@
       {
         "url": "https://www.modelscope.cn/collections/Qwen/Qwen4",
         "result": "short_or_empty"
+      },
+      {
+        "url": "https://www.modelscope.cn/collections/Qwen/Qwen4",
+        "result": "short_or_empty"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21"
   },
   {
     "id": "ref-c08eb3428c9a",
@@ -1996,9 +2076,13 @@
       {
         "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
         "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21"
   },
   {
     "id": "siemens",
@@ -2124,9 +2208,13 @@
       {
         "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
         "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21"
   },
   {
     "id": "tcs-hi",
@@ -2155,9 +2243,13 @@
       {
         "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
         "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-20"
+    "checked": "2026-12-21"
   },
   {
     "id": "tesla",
@@ -2274,5 +2366,37 @@
     "path": "_documents/originals/xm/xm.original.md",
     "retrieved_from": "https://huggingface.co/te-sla/XLMali/raw/main/README.md",
     "retrieved_at": "2026-12-19T23:21:10+00:00"
+  },
+  {
+    "id": "kov-20261221",
+    "source_url": "https://kovapi.com/new",
+    "attempts": [],
+    "author": "KovAPI",
+    "sha256": "bdb585e4f5ecd033359a7d8f8e44a3cea708d323cc2b017320ecc32a4b83a1da",
+    "bytes": 9741,
+    "path": "_documents/originals/kov/kov.bdb585e4f5ec.original.md",
+    "retrieved_from": "https://kovapi.com/new",
+    "retrieved_at": "2026-12-21T06:18:38+00:00",
+    "format": "web_text",
+    "response_sha256": "3b1066f357f78af90b27734a757ab987eefac985b9a854049a7fef4357d7b1ad",
+    "characters": 9713,
+    "page_title": "New AI models on KovAPI: release calendar",
+    "status": "review"
+  },
+  {
+    "id": "spicy-20261221",
+    "source_url": "https://spicyapi.ai/changelog",
+    "attempts": [],
+    "author": "SpicyAPI",
+    "sha256": "5c8fbd44e53fb10fc340302df86b84023c3b5c09b0f5d618123d67ed76ae0405",
+    "bytes": 149661,
+    "path": "_documents/originals/spicy/spicy.5c8fbd44e53f.original.md",
+    "retrieved_from": "https://spicyapi.ai/changelog",
+    "retrieved_at": "2026-12-21T06:18:35+00:00",
+    "format": "web_text",
+    "response_sha256": "1e61ff055d1a214f6902daad4fdd921475bc38e3faca00c88b5a7c4ea2352797",
+    "characters": 149378,
+    "page_title": "Changelog: catalogue, API and billing changes | SpicyAPI",
+    "status": "review"
   }
 ]

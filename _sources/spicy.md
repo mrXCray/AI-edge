@@ -56,3 +56,5 @@ tags:
 
 [spicyapi.ai](spicyapi.ai.md) · [Снимок · spicy](../_documents/originals/spicy/spicy.original.md)
 <!-- /source-ledger -->
+
+[Снимок от 21 декабря · Changelog: catalogue, API and billing changes | SpicyAPI](../_documents/originals/spicy/spicy.5c8fbd44e53f.original.md) · сверка полноты открыта.

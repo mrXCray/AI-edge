@@ -32,3 +32,5 @@ HUL сообщает об ускорении разработки и росте 
 
 [www.theweek.in](www.theweek.in.md)
 <!-- /source-ledger -->
+
+[Снимок от 21 декабря · HUL says product innovation times down 50 pc marketing ROIs up 10 pc by AI use - The Week](../_documents/originals/hul2/hul2.original.md) · сверка полноты открыта.

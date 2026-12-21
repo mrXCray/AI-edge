@@ -4,6 +4,9 @@ title: Модели речи, зрения и языковые модели
 added: '2026-12-19'
 author: arielshakaramiro / HF Model Watcher
 sources:
+- https://github.com/arielshakaramiro/hf-model-watcher/blob/d98a521635b9ee1452405169fcaf3000e39a3863/catalog/llm-indonesia.csv
+- https://github.com/arielshakaramiro/hf-model-watcher/blob/d98a521635b9ee1452405169fcaf3000e39a3863/catalog/speech.csv
+- https://github.com/arielshakaramiro/hf-model-watcher/blob/d98a521635b9ee1452405169fcaf3000e39a3863/catalog/vision.csv
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/speech.csv
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/llm-indonesia.csv
@@ -46,3 +49,9 @@ tags:
 
 [github.com](github.com.md) · [CSV · llm-indonesia.csv](../_documents/feeds/catalogs/llm-indonesia.csv) · [CSV · speech.csv](../_documents/feeds/catalogs/speech.csv) · [CSV · vision.csv](../_documents/feeds/catalogs/vision.csv)
 <!-- /source-ledger -->
+
+[21.12 · llm-indonesia.csv](../_documents/feeds/catalogs/d98a521635b9/llm-indonesia.csv)
+
+[21.12 · speech.csv](../_documents/feeds/catalogs/d98a521635b9/speech.csv)
+
+[21.12 · vision.csv](../_documents/feeds/catalogs/d98a521635b9/vision.csv)

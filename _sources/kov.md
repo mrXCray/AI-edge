@@ -4,6 +4,7 @@ title: Календарь появления моделей
 added: '2026-12-19'
 author: KovAPI
 sources:
+- https://kovapi.com/new.json
 - https://kovapi.com/new
 tags:
 - source
@@ -42,3 +43,7 @@ tags:
 
 [kovapi.com](kovapi.com.md) · [Снимок · kov](../_documents/originals/kov/kov.original.md)
 <!-- /source-ledger -->
+
+[Снимок от 21 декабря · New AI models on KovAPI: release calendar](../_documents/originals/kov/kov.bdb585e4f5ec.original.md) · сверка полноты открыта.
+
+[Календарь JSON](../_documents/feeds/catalogs/kov-20261221.json)

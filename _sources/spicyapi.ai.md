@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [История изменений каталога, API и тарифов](https://spicyapi.ai/changelog) | [Снимок страницы](../_documents/originals/spicy/spicy.original.md) | Нет | Каталог | [spicy](spicy.md) | 2026-12-20 |
+| [История изменений каталога, API и тарифов](https://spicyapi.ai/changelog) | [Снимок страницы](../_documents/originals/spicy/spicy.original.md) · [21.12](../_documents/originals/spicy/spicy.5c8fbd44e53f.original.md) | Нет | Текст страницы, сверить полноту | [spicy](spicy.md) | 2026-12-21 |

@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Kie.ai · Журнал обновлений API](https://kie.ai/changelog) | Нет | Неизвестно | HTTP 403, доступ отклонён | [kie-log](kie-log.md) | 2026-12-20 |
+| [Kie.ai · Журнал обновлений API](https://kie.ai/changelog) | Нет | Неизвестно | HTTP 200, журнал пуст (No updates found) | [kie-log](kie-log.md) | 2026-12-21 |

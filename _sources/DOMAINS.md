@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-21 в реестре 2278 адресов по 52 доменам. Ссылок с локальным файлом, включая метаданные — 2265. Неудачных загрузок — 13. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-21 в реестре 2291 адресов по 52 доменам. Ссылок с локальным файлом, включая метаданные — 2282. Неудачных загрузок — 9. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -33,16 +33,16 @@ generated_by: domains.py
 | [digital.ai](digital.ai.md) | 2 | 2 | 0 | 0 | 0 |
 | [dis.org.rs](dis.org.rs.md) | 2 | 0 | 2 | 0 | 2 |
 | [docs.digital.ai](docs.digital.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| [docs.kie.ai](docs.kie.ai.md) | 18 | 15 | 3 | 0 | 3 |
+| [docs.kie.ai](docs.kie.ai.md) | 18 | 18 | 0 | 0 | 0 |
 | [ec.europa.eu](ec.europa.eu.md) | 1 | 1 | 0 | 0 | 0 |
-| [github.com](github.com.md) | 2141 | 2141 | 0 | 0 | 0 |
+| [github.com](github.com.md) | 2153 | 2153 | 0 | 0 | 0 |
 | [huggingface.co](huggingface.co.md) | 47 | 46 | 1 | 0 | 1 |
 | [ir.kuaishou.com](ir.kuaishou.com.md) | 1 | 0 | 1 | 0 | 1 |
 | [itsamachar.careertoolkit.in](itsamachar.careertoolkit.in.md) | 1 | 1 | 0 | 0 | 0 |
 | [jantascope.in](jantascope.in.md) | 1 | 1 | 0 | 0 | 0 |
 | [jina.ai](jina.ai.md) | 1 | 1 | 0 | 0 | 0 |
 | [kie.ai](kie.ai.md) | 1 | 0 | 1 | 0 | 1 |
-| [kovapi.com](kovapi.com.md) | 1 | 1 | 0 | 0 | 0 |
+| [kovapi.com](kovapi.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [kw.beijing.gov.cn](kw.beijing.gov.cn.md) | 1 | 1 | 0 | 0 | 0 |
 | [mistral.ai](mistral.ai.md) | 1 | 1 | 0 | 0 | 0 |
 | [modelscope.cn](modelscope.cn.md) | 2 | 2 | 0 | 0 | 0 |
@@ -69,11 +69,11 @@ generated_by: domains.py
 | [www.rivista.ai](www.rivista.ai.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.stat.gov.rs](www.stat.gov.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.tcs.com](www.tcs.com.md) | 2 | 0 | 2 | 0 | 2 |
-| [www.theweek.in](www.theweek.in.md) | 1 | 0 | 1 | 0 | 1 |
+| [www.theweek.in](www.theweek.in.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.trendmicro.com](www.trendmicro.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.tum.de](www.tum.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.uns.org.rs](www.uns.org.rs.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 2278 | 2265 | 13 | 0 | 13 |
+| **Всего** | 2291 | 2282 | 9 | 0 | 9 |
 
 ## Границы учёта
 

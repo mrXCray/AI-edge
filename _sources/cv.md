@@ -4,6 +4,15 @@ title: Компьютерное зрение и робототехника
 added: '2026-12-19'
 author: Vincentqyw / CV ArXiv Daily
 sources:
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/389dd8175c9c2f26ce93c22ac6d6e386d23d166d/docs/archive/2026/3D-Reconstruction.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/389dd8175c9c2f26ce93c22ac6d6e386d23d166d/docs/archive/2026/Gaussian-Splatting.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/389dd8175c9c2f26ce93c22ac6d6e386d23d166d/docs/archive/2026/Image-Matching.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/389dd8175c9c2f26ce93c22ac6d6e386d23d166d/docs/archive/2026/NeRF.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/389dd8175c9c2f26ce93c22ac6d6e386d23d166d/docs/archive/2026/SFM.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/389dd8175c9c2f26ce93c22ac6d6e386d23d166d/docs/archive/2026/SLAM.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/389dd8175c9c2f26ce93c22ac6d6e386d23d166d/docs/archive/2026/VLA-and-VLN.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/389dd8175c9c2f26ce93c22ac6d6e386d23d166d/docs/archive/2026/Visual-Localization.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/389dd8175c9c2f26ce93c22ac6d6e386d23d166d/docs/archive/2026/World-Model.md
 - https://github.com/Vincentqyw/cv-arxiv-daily/blob/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/3D-Reconstruction.md
 - https://github.com/Vincentqyw/cv-arxiv-daily/blob/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/Gaussian-Splatting.md
 - https://github.com/Vincentqyw/cv-arxiv-daily/blob/a86fe1762f62ce95094d57b55a3ad081b7e85a7d/docs/archive/2026/Image-Matching.md
@@ -60,3 +69,21 @@ tags:
 
 [github.com](github.com.md) · [Markdown · 3D-Reconstruction.md](../_documents/feeds/catalogs/3D-Reconstruction.md) · [Markdown · Gaussian-Splatting.md](../_documents/feeds/catalogs/Gaussian-Splatting.md) · [Markdown · Image-Matching.md](../_documents/feeds/catalogs/Image-Matching.md) · [Markdown · Keypoint-Detection.md](../_documents/feeds/catalogs/Keypoint-Detection.md) · [Markdown · NeRF.md](../_documents/feeds/catalogs/NeRF.md) · [Markdown · SFM.md](../_documents/feeds/catalogs/SFM.md) · [Markdown · SLAM.md](../_documents/feeds/catalogs/SLAM.md) · [Markdown · VLA-and-VLN.md](../_documents/feeds/catalogs/VLA-and-VLN.md) · [Markdown · Visual-Localization.md](../_documents/feeds/catalogs/Visual-Localization.md) · [Markdown · World-Model.md](../_documents/feeds/catalogs/World-Model.md)
 <!-- /source-ledger -->
+
+[21.12 · 3D-Reconstruction.md](../_documents/feeds/catalogs/389dd8175c9c/3D-Reconstruction.md)
+
+[21.12 · Gaussian-Splatting.md](../_documents/feeds/catalogs/389dd8175c9c/Gaussian-Splatting.md)
+
+[21.12 · Image-Matching.md](../_documents/feeds/catalogs/389dd8175c9c/Image-Matching.md)
+
+[21.12 · NeRF.md](../_documents/feeds/catalogs/389dd8175c9c/NeRF.md)
+
+[21.12 · SFM.md](../_documents/feeds/catalogs/389dd8175c9c/SFM.md)
+
+[21.12 · SLAM.md](../_documents/feeds/catalogs/389dd8175c9c/SLAM.md)
+
+[21.12 · VLA-and-VLN.md](../_documents/feeds/catalogs/389dd8175c9c/VLA-and-VLN.md)
+
+[21.12 · Visual-Localization.md](../_documents/feeds/catalogs/389dd8175c9c/Visual-Localization.md)
+
+[21.12 · World-Model.md](../_documents/feeds/catalogs/389dd8175c9c/World-Model.md)

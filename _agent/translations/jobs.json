@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-20",
+  "snapshot": "2026-12-21",
   "source_commit": "3417990672e3f521c360907c29b55e9238fd0ec2",
   "jobs": [
     {
@@ -718,16 +718,23 @@
       "original_title": "Календарь появления моделей",
       "source_date": null,
       "source_url": "https://kovapi.com/new",
-      "original_path": "_documents/originals/kov/kov.original.md",
-      "sha256": "5750c6d66fa3185e36f50f32d7e73b9c9a6e1da13f135400bad5de1bf7d126cc",
+      "original_path": "_documents/originals/kov/kov.bdb585e4f5ec.original.md",
+      "sha256": "bdb585e4f5ecd033359a7d8f8e44a3cea708d323cc2b017320ecc32a4b83a1da",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
       "delivery": null,
       "destination": null,
       "articles": [],
-      "retrieved_at": "2026-12-19T23:21:20+00:00",
-      "retrieved_from": "https://kovapi.com/new"
+      "retrieved_at": "2026-12-21T06:18:38+00:00",
+      "retrieved_from": "https://kovapi.com/new",
+      "previous_versions": [
+        {
+          "original_path": "_documents/originals/kov/kov.original.md",
+          "sha256": "5750c6d66fa3185e36f50f32d7e73b9c9a6e1da13f135400bad5de1bf7d126cc",
+          "retrieved_at": "2026-12-19T23:21:20+00:00"
+        }
+      ]
     },
     {
       "id": "nlp",
@@ -754,8 +761,8 @@
       "original_title": "История изменений каталога, API и тарифов",
       "source_date": null,
       "source_url": "https://spicyapi.ai/changelog",
-      "original_path": "_documents/originals/spicy/spicy.original.md",
-      "sha256": "5ca5e753d9668e54ab83106e8932335335784f2da8d819fe8afc64c28f3121fc",
+      "original_path": "_documents/originals/spicy/spicy.5c8fbd44e53f.original.md",
+      "sha256": "5c8fbd44e53fb10fc340302df86b84023c3b5c09b0f5d618123d67ed76ae0405",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
@@ -772,8 +779,15 @@
         "articles/2026/sdk.md",
         "articles/2026/seedance.md"
       ],
-      "retrieved_at": "2026-12-19T23:21:19+00:00",
-      "retrieved_from": "https://spicyapi.ai/changelog"
+      "retrieved_at": "2026-12-21T06:18:35+00:00",
+      "retrieved_from": "https://spicyapi.ai/changelog",
+      "previous_versions": [
+        {
+          "original_path": "_documents/originals/spicy/spicy.original.md",
+          "sha256": "5ca5e753d9668e54ab83106e8932335335784f2da8d819fe8afc64c28f3121fc",
+          "retrieved_at": "2026-12-19T23:21:19+00:00"
+        }
+      ]
     },
     {
       "id": "srhf",
@@ -1760,14 +1774,14 @@
     },
     {
       "id": "hul2",
-      "status": "unavailable",
+      "status": "review",
       "source_card": "_sources/hul2.md",
       "language": "en",
       "original_title": "HUL says product innovation times down 50 pc marketing ROIs up 10 pc by AI use",
       "source_date": "2026-12-10",
       "source_url": "https://www.theweek.in/wire-updates/business/2026/12/10/hul-says-product-innovation-times-down-50-pc-marketing-rois-up-10-pc-by-ai-use.html",
-      "original_path": null,
-      "sha256": null,
+      "original_path": "_documents/originals/hul2/hul2.original.md",
+      "sha256": "03d2969273f9fc163b141533b829535be722907a04f1dc60bac56a67a8b55ada",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
@@ -1775,7 +1789,9 @@
       "destination": null,
       "articles": [
         "articles/2026/hul.md"
-      ]
+      ],
+      "retrieved_at": "2026-12-21T06:18:32+00:00",
+      "retrieved_from": "https://www.theweek.in/wire-updates/business/2026/12/10/hul-says-product-innovation-times-down-50-pc-marketing-rois-up-10-pc-by-ai-use.html"
     },
     {
       "id": "neto",

@@ -17,9 +17,9 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [seedance-2-5-draft](https://docs.kie.ai/market/bytedance/seedance-2-5-draft) | Нет | Неизвестно | HTTP 404, адрес не найден | [kie-log](kie-log.md) | 2026-12-20 |
-| [seedance-2-5-flash](https://docs.kie.ai/market/bytedance/seedance-2-5-flash) | Нет | Неизвестно | HTTP 404, адрес не найден | [kie-log](kie-log.md) | 2026-12-20 |
-| [seedance-2-5](https://docs.kie.ai/market/bytedance/seedance-2-5) | Нет | Неизвестно | HTTP 404, адрес не найден | [kie-log](kie-log.md) | 2026-12-20 |
+| [seedance-2-5-draft](https://docs.kie.ai/market/bytedance/seedance-2-5-draft) | [21.12](../_documents/originals/doc-30e88c0f72fb/doc-30e88c0f72fb.original.md) | Нет | Текст страницы, сверить полноту | [kie-log](kie-log.md) | 2026-12-21 |
+| [seedance-2-5-flash](https://docs.kie.ai/market/bytedance/seedance-2-5-flash) | [21.12](../_documents/originals/doc-40074ce7e72c/doc-40074ce7e72c.original.md) | Нет | Текст страницы, сверить полноту | [kie-log](kie-log.md) | 2026-12-21 |
+| [seedance-2-5](https://docs.kie.ai/market/bytedance/seedance-2-5) | [21.12](../_documents/originals/doc-d1e609c816e1/doc-d1e609c816e1.original.md) | Нет | Текст страницы, сверить полноту | [kie-log](kie-log.md) | 2026-12-21 |
 | [Elevenlabs Text to Speech V4](https://docs.kie.ai/market/elevenlabs/text-to-speech-v4) · [файл у автора](https://docs.kie.ai/market/elevenlabs/text-to-speech-v4.md) | [Markdown](../_documents/originals/doc-9f49d88afad7/doc-9f49d88afad7.original.md) | Нет | Документация | [kie-log](kie-log.md) | 2026-12-20 |
 | [FLUX 3 Klein Text to Image](https://docs.kie.ai/market/flux3/klein-text-to-image) · [файл у автора](https://docs.kie.ai/market/flux3/klein-text-to-image.md) | [Markdown](../_documents/originals/doc-64a75e10449d/doc-64a75e10449d.original.md) | Нет | Документация | [kie-log](kie-log.md) | 2026-12-20 |
 | [GPT 6.2 Sol](https://docs.kie.ai/market/chat/gpt-6-2-sol) · [файл у автора](https://docs.kie.ai/market/chat/gpt-6-2-sol.md) | [Markdown](../_documents/originals/doc-9c6cec7fd5d1/doc-9c6cec7fd5d1.original.md) | Нет | Документация | [kie-log](kie-log.md) | 2026-12-20 |
