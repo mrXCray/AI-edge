@@ -1408,8 +1408,8 @@
       "retrieved_from": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises",
       "translated": "2026-12-21",
       "original_check": {
-        "verdict": "truncated",
-        "note": "Рисунки 1–9 и таблицы 1–3 на странице даны картинками, в снимке только заголовки",
+        "verdict": "complete",
+        "note": "Текст полный. Рисунки 1–9 и таблицы 1–3 на странице даны картинками: сохранены 21 декабря в _media/eu-stat и вставлены в перевод, данные к ним в eu-stat.data.xlsx и eu-stat.data.text.md",
         "checked": "2026-12-21"
       }
     },

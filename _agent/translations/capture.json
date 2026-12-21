@@ -702,7 +702,7 @@
   {
     "id": "eu-stat",
     "source_url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises",
-    "status": "incomplete",
+    "status": "verified",
     "attempts": [],
     "page_title": "Use of artificial intelligence in enterprises - Statistics Explained - Eurostat English",
     "format": "web_text",
@@ -712,7 +712,9 @@
     "bytes": 21284,
     "path": "_documents/originals/eu-stat/eu-stat.original.md",
     "retrieved_from": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises",
-    "retrieved_at": "2026-12-19T23:21:05+00:00"
+    "retrieved_at": "2026-12-19T23:21:05+00:00",
+    "checked": "2026-12-21",
+    "note": "Рисунки и таблицы на странице — картинки, в снимок не попадают. Сохранены отдельно: _media/eu-stat (12 PNG) и eu-stat.data.xlsx"
   },
   {
     "id": "genie",

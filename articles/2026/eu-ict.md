@@ -29,7 +29,7 @@ revised: '2026-12-21'
 <!-- read -->
 > **Читать полностью**
 >
-> - [Использование искусственного интеллекта на предприятиях](../../_documents/originals/eu-stat/eu-stat.ru.md) · перевод с английского · 11 мин · [оригинал](../../_documents/originals/eu-stat/eu-stat.original.md) · копия усечена: Рисунки 1–9 и таблицы 1–3 на странице даны картинками, в снимке только заголовки
+> - [Использование искусственного интеллекта на предприятиях](../../_documents/originals/eu-stat/eu-stat.ru.md) · перевод с английского · 15 мин · [оригинал](../../_documents/originals/eu-stat/eu-stat.original.md)
 > - Каждое третье предприятие ЕС использовало ИИ в 2026 году · копии нет: сайт отклоняет загрузку (HTTP 403) · [на сайте](https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/)
 <!-- /read -->
 
