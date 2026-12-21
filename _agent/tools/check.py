@@ -13,6 +13,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 tags = set(re.findall(r'^\| ([a-z][a-z-]+) \|', (ROOT / '_agent/TAGS.md').read_text(encoding='utf-8'), re.M))
 seen, models, counts, errors = {}, {}, Counter(), []
+FORMAT_FROM = '2026-12-21'  # разборы, добавленные позже, следуют _agent/ARTICLE.md
+ARTICLE_PARTS = ('## Что произошло', '## Цифры и условия', '## Границы доказанного', '## Что проверить')
 def check(ok, detail):
     if not ok:
         errors.append(f'{name} — {detail}')
@@ -64,6 +66,12 @@ for path in book_files():
             check(str(m.get('date')) <= str(m.get('added')), 'будущее событие')
             for model in m.get('models', []):
                 check('_llms/'+model+'/index.md' in text, 'нет ссылки на '+model)
+            if str(m.get('added')) > FORMAT_FROM:  # _agent/ARTICLE.md
+                main = re.sub(r'<!-- read -->.*?<!-- /read -->', '', text, flags=re.S).split('\n## Связанные материалы')[0]
+                for part in ARTICLE_PARTS:
+                    check(re.search(r'^'+part+r'\s*$', main, re.M) is not None, 'нет раздела '+part)
+                lead = re.sub(r'^#[^\n]*\n|^\d{4}-\d\d-\d\d · [^\n]*\n', '', main.strip(), count=2, flags=re.M)
+                check(len(re.findall(r'\w+', re.sub(r'\]\([^)]*\)', ']', lead))) >= 350, 'разбор короче 350 слов')
         if kind == 'model':
             for k in ('name','author','info_url','research','repositories','parameters','purpose','modalities','weights','history'):
                 check(k in m, 'нет '+k)
