@@ -11,7 +11,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 
 [Все даты](../README.md) · [Источник](../../../_sources/hours.md)
 
-По времени создания репозитория в UTC. Отдельных новых карточек 3752, ранее учтённых 29. Данные из меток, файлы и лицензии требуют сверки с автором.
+По времени создания репозитория в UTC. Отдельных новых карточек 3753, ранее учтённых 29. Данные из меток, файлы и лицензии требуют сверки с автором.
 
 ## Уже в книге
 
@@ -3799,3 +3799,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ZyroGod/docuparse-yolo11s-doclaynet](03/zyrogod--docuparse-yolo11s-doclaynet/index.md)
 - [zzunyang/panda-holder-pi05-k60-release-s12000](c3/zzunyang--panda-holder-pi05-k60-release-s12000/index.md) · LoRA
 - [zzzsssyyy111/distilbert-base-uncased-emotion](57/zzzsssyyy111--distilbert-base-uncased-emotion/index.md)
+
+## HF Model Watcher · сверка 21 декабря
+
+- [mcnameface/ACE-Music-v1-Flash-hissyfilter](c5/mcnameface--ace-music-v1-flash-hissyfilter/index.md)

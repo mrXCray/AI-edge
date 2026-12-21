@@ -11,7 +11,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 
 [Все даты](../README.md) · [Источник](../../../_sources/hours.md)
 
-По времени создания репозитория в UTC. Отдельных новых карточек 4480, ранее учтённых 24. Данные из меток, файлы и лицензии требуют сверки с автором.
+По времени создания репозитория в UTC. Отдельных новых карточек 4481, ранее учтённых 24. Данные из меток, файлы и лицензии требуют сверки с автором.
 
 ## Уже в книге
 
@@ -4522,3 +4522,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zwfiles/ro-gemma4-26b-dpo](62/zwfiles--ro-gemma4-26b-dpo/index.md)
 - [zzongyoo/qwen35-4b-metro-kg-74](54/zzongyoo--qwen35-4b-metro-kg-74/index.md) · LoRA
 - [zzongyoo/qwen35-4b-metro-kg-74-schema](63/zzongyoo--qwen35-4b-metro-kg-74-schema/index.md) · LoRA
+
+## HF Model Watcher · сверка 21 декабря
+
+- [Mia-AiLab/DeepSeek-V4.1-Flash-1214-EXL3-2xRTX-PRO-6000](6c/mia-ailab--deepseek-v4.1-flash-1214-exl3-2xrtx-pro-6000/index.md)

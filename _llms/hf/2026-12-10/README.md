@@ -11,7 +11,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 
 [Все даты](../README.md) · [Источник](../../../_sources/hours.md)
 
-По времени создания репозитория в UTC. Отдельных новых карточек 3642, ранее учтённых 43. Данные из меток, файлы и лицензии требуют сверки с автором.
+По времени создания репозитория в UTC. Отдельных новых карточек 3643, ранее учтённых 43. Данные из меток, файлы и лицензии требуют сверки с автором.
 
 ## Уже в книге
 
@@ -3703,3 +3703,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zzhou321/GRPO-Qwen2.5-1.5B-Instruct-WebShop](af/zzhou321--grpo-qwen2.5-1.5b-instruct-webshop/index.md)
 - [zzongyoo/baekbanjang-qwen3.5-2b-lora](1a/zzongyoo--baekbanjang-qwen3.5-2b-lora/index.md) · LoRA
 - [Zzzzooo/Nanbeige4.3-3B-PHOTON](a0/zzzzooo--nanbeige4.3-3b-photon/index.md)
+
+## HF Model Watcher · сверка 21 декабря
+
+- [meta-models/Muse-Glimmer-1.5-30B-ExecuTorch](a3/meta-models--muse-glimmer-1.5-30b-executorch/index.md)

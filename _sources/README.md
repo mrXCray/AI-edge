@@ -211,3 +211,5 @@ sources:
 - [Kie.ai · Проверка текста и изображений на NSFW](kie-moderation.md)
 
 [Civitai · версии за W51](civitai-w51.md)
+
+[CHARM · риск переноса навыков робота](charm.md)

@@ -514,7 +514,7 @@
       "index": "2026-11-19/README.md"
     },
     "2026-11-20": {
-      "n": 3279,
+      "n": 3280,
       "existing": 31,
       "duplicates": 485,
       "lora": 226,
@@ -694,7 +694,7 @@
       "index": "2026-12-09/README.md"
     },
     "2026-12-10": {
-      "n": 3642,
+      "n": 3643,
       "existing": 43,
       "duplicates": 137,
       "lora": 394,
@@ -730,16 +730,16 @@
       "index": "2026-12-13/README.md"
     },
     "2026-12-14": {
-      "n": 4274,
+      "n": 4277,
       "existing": 14,
       "duplicates": 131,
-      "lora": 424,
+      "lora": 425,
       "nsfw": 1,
       "tree": "22766f4f3564d1026fbb511c1a1216b6b514f501",
       "index": "2026-12-14/README.md"
     },
     "2026-12-15": {
-      "n": 4480,
+      "n": 4481,
       "existing": 24,
       "duplicates": 239,
       "lora": 366,
@@ -757,7 +757,7 @@
       "index": "2026-12-16/README.md"
     },
     "2026-12-17": {
-      "n": 3752,
+      "n": 3753,
       "existing": 29,
       "duplicates": 217,
       "lora": 432,
@@ -766,16 +766,16 @@
       "index": "2026-12-17/README.md"
     },
     "2026-12-18": {
-      "n": 3474,
+      "n": 3479,
       "existing": 29,
       "duplicates": 250,
-      "lora": 272,
+      "lora": 273,
       "nsfw": 6,
       "tree": "576d17b1fb3485a94c3bd2a4dd2ea9b09461fde6",
       "index": "2026-12-18/README.md"
     },
     "2026-12-19": {
-      "n": 3392,
+      "n": 3394,
       "existing": 170,
       "duplicates": 172,
       "lora": 317,
@@ -797,9 +797,10 @@
   "read": 385289,
   "filtered": 52,
   "rev": "c96175b40c74f97511b673d30386512529370b83",
-  "new": 322618,
+  "new": 322632,
   "preexisting": 2009,
-  "direct": 322618,
+  "direct": 322632,
   "format": "markdown",
-  "resume_utc": "2026-12-20T21:00:00Z"
+  "resume_utc": "2026-12-20T21:00:00Z",
+  "additional_watcher": 14
 }

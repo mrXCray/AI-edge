@@ -11,7 +11,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 
 [Все даты](../README.md) · [Источник](../../../_sources/hours.md)
 
-По времени создания репозитория в UTC. Отдельных новых карточек 3279, ранее учтённых 31. Данные из меток, файлы и лицензии требуют сверки с автором.
+По времени создания репозитория в UTC. Отдельных новых карточек 3280, ранее учтённых 31. Данные из меток, файлы и лицензии требуют сверки с автором.
 
 ## Уже в книге
 
@@ -3328,3 +3328,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zypchn/SQE-Qwen8B-v2](58/zypchn--sqe-qwen8b-v2/index.md)
 - [ZZ0075/M7-C2-PII-Tracer-zhTW](a4/zz0075--m7-c2-pii-tracer-zhtw/index.md)
 - [zzzyzh/ManiVidLens-4B](54/zzzyzh--manividlens-4b/index.md)
+
+## HF Model Watcher · сверка 21 декабря
+
+- [fihriaLab/fihrIA-ASR-1.7B-GGUF](bf/fihrialab--fihria-asr-1.7b-gguf/index.md)

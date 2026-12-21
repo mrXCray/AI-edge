@@ -11,7 +11,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 
 [Все даты](../README.md) · [Источник](../../../_sources/hours.md)
 
-По времени создания репозитория в UTC. Отдельных новых карточек 3474, ранее учтённых 29. Данные из меток, файлы и лицензии требуют сверки с автором.
+По времени создания репозитория в UTC. Отдельных новых карточек 3479, ранее учтённых 29. Данные из меток, файлы и лицензии требуют сверки с автором.
 
 ## Уже в книге
 
@@ -3521,3 +3521,11 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ZYXinn/pi1-repro](d1/zyxinn--pi1-repro/index.md)
 - [zzzzzihao/LBLM](0e/zzzzzihao--lblm/index.md)
 - [zzzzzwb/DSI-BERT-AFQMC](a1/zzzzzwb--dsi-bert-afqmc/index.md)
+
+## HF Model Watcher · сверка 21 декабря
+
+- [botdevhq/Mistral-5-Flash-422B-MLX-256GB](a0/botdevhq--mistral-5-flash-422b-mlx-256gb/index.md)
+- [Xylolabs/NemoChonk-Flash-422B-A24B-Preview-Uncensored-MLX-3bit](bf/xylolabs--nemochonk-flash-422b-a24b-preview-uncensored-mlx-3bit/index.md)
+- [Xylolabs/NemoChonk-Flash-422B-A24B-Preview-Uncensored-MLX-2bit](f7/xylolabs--nemochonk-flash-422b-a24b-preview-uncensored-mlx-2bit/index.md)
+- [strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata](40/strata-engine--nemochonk-nano-95b-a7b-preview-strata/index.md)
+- [harness-hub/Qwen4-35B-A3B-pi-adapted](93/harness-hub--qwen4-35b-a3b-pi-adapted/index.md)

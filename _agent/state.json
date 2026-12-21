@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-21",
   "timezone": "Europe/Moscow",
   "archive_start": "2026-09-19",
   "archive_end_inclusive": "2026-12-19",
@@ -11,17 +11,18 @@
   ],
   "current_through_by_feed": {
     "nlp_arxiv_daily": "2026-12-17",
-    "spicyapi_changelog": "2026-12-19",
-    "kovapi_launches": "2026-12-17",
-    "hf_model_watcher_snapshot": "2026-12-19",
+    "spicyapi_changelog": "2026-12-20",
+    "kovapi_launches": "2026-12-20",
+    "hf_model_watcher_snapshot": "2026-12-20",
     "ghlists_last_csv_utc": "2026-12-20T21:21:06Z",
-    "civitai_direct": null
+    "civitai_direct": null,
+    "cv_arxiv_daily": "2026-12-18"
   },
   "catalog_snapshots": {
     "monologg/nlp-arxiv-daily": "a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22",
-    "Vincentqyw/cv-arxiv-daily": "a86fe1762f62ce95094d57b55a3ad081b7e85a7d",
+    "Vincentqyw/cv-arxiv-daily": "389dd8175c9c2f26ce93c22ac6d6e386d23d166d",
     "GHLists/new-huggingface-models": "c96175b40c74f97511b673d30386512529370b83",
-    "arielshakaramiro/hf-model-watcher": "b9db48ead192c9d86d850e067329aaa233db190a"
+    "arielshakaramiro/hf-model-watcher": "d98a521635b9ee1452405169fcaf3000e39a3863"
   },
   "weeks": {
     "2026-W38": {
@@ -99,7 +100,8 @@
       "events": 9,
       "kie_events": 7,
       "kie_new_routes": 2,
-      "additional_hf": 23212
+      "additional_hf": 23212,
+      "watcher_extra": 1
     },
     "2026-W48": {
       "articles": 6,
@@ -124,15 +126,17 @@
       "models": 337,
       "papers": 2248,
       "events": 6,
-      "additional_hf": 26926
+      "additional_hf": 26926,
+      "watcher_extra": 1
     },
     "2026-W51": {
-      "articles": 14,
-      "models": 370,
-      "papers": 1481,
-      "events": 11,
+      "articles": 18,
+      "models": 372,
+      "papers": 1527,
+      "events": 14,
       "additional_hf": 26558,
-      "civitai": 3781
+      "civitai": 3781,
+      "watcher_extra": 12
     }
   },
   "initial_totals": {
@@ -158,7 +162,8 @@
   "lead_review": {
     "retry": 130,
     "retrieved": 749,
-    "linked": 27
+    "linked": 27,
+    "new_candidates": 337
   },
   "kie": {
     "events": 18,
@@ -170,19 +175,19 @@
     "partial": true
   },
   "current_totals": {
-    "articles": 54,
+    "articles": 58,
     "week_indexes": 14,
-    "models_and_routes": 3356,
-    "arxiv_ids": 28639,
-    "code_links": 2648,
-    "provider_events": 146,
-    "primary_search_queries": 162,
-    "search_hits_before_deduplication": 1748,
-    "source_cards": 91,
-    "unverified_search_links": 879,
+    "models_and_routes": 3358,
+    "arxiv_ids": 28685,
+    "code_links": 2653,
+    "provider_events": 149,
+    "primary_search_queries": 216,
+    "search_hits_before_deduplication": 2285,
+    "source_cards": 92,
+    "unverified_search_links": 1216,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
-    "model_cards_in_git": 329755
+    "model_cards_in_git": 329771
   },
   "ghlists": {
     "files": 2096,
@@ -195,14 +200,14 @@
     "markdown_cards": 322618,
     "carry_rows": 52
   },
-  "last_review": "2026-12-20",
+  "last_review": "2026-12-21",
   "source_registry": {
     "as_of": "2026-12-21",
     "index": "_sources/DOMAINS.md",
     "domains": 52,
-    "addresses": 2291,
+    "addresses": 2300,
     "included_ghlists_csv": 2096,
-    "with_local_copy": 2282,
+    "with_local_copy": 2290,
     "failed": 9,
     "confirmed_paid": 0,
     "payment_unknown": 9,
@@ -212,7 +217,9 @@
     "ready": 28,
     "local_hourly_csv": 2096,
     "local_catalog_files": 30,
-    "metadata_only": 33
+    "metadata_only": 33,
+    "rights_pending": 1,
+    "latest_capture_commit": "1a244420364e807a474c44226a9d3c48ea943cd2"
   },
   "civitai_w51": {
     "models": 3781,
@@ -221,5 +228,9 @@
     "lora": 3595,
     "versions": 4413,
     "nsfw": 69
-  }
+  },
+  "latest_interval": [
+    "2026-12-14",
+    "2026-12-20"
+  ]
 }

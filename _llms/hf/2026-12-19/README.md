@@ -11,7 +11,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 
 [Все даты](../README.md) · [Источник](../../../_sources/hours.md)
 
-По времени создания репозитория в UTC. Отдельных новых карточек 3392, ранее учтённых 170. Данные из меток, файлы и лицензии требуют сверки с автором.
+По времени создания репозитория в UTC. Отдельных новых карточек 3394, ранее учтённых 170. Данные из меток, файлы и лицензии требуют сверки с автором.
 
 ## Уже в книге
 
@@ -3583,3 +3583,8 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zoyeka/swiss-style-lora-Z_Image_Turbo](36/zoyeka--swiss-style-lora-z_image_turbo/index.md) · LORA
 - [zoyeka/swiss-style-lora-flux](df/zoyeka--swiss-style-lora-flux/index.md) · LORA
 - [zsaneyy/cartpole-dqn-ppo](4e/zsaneyy--cartpole-dqn-ppo/index.md)
+
+## HF Model Watcher · сверка 21 декабря
+
+- [onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-UD-Abliterated-GGUF](fa/onemunanoyo--nemochonk-nano-95b-a7b-preview-ud-abliterated-gguf/index.md)
+- [Aratako/Semantic-DACVAE-Japanese-32dim-Fast-Decoder](32/aratako--semantic-dacvae-japanese-32dim-fast-decoder/index.md)

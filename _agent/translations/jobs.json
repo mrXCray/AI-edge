@@ -725,7 +725,11 @@
       "existing_scope": null,
       "delivery": null,
       "destination": null,
-      "articles": [],
+      "articles": [
+        "articles/2026/kov-v9.md",
+        "articles/2026/flash-billing.md",
+        "articles/2026/kov-seedance.md"
+      ],
       "retrieved_at": "2026-12-21T06:18:38+00:00",
       "retrieved_from": "https://kovapi.com/new",
       "previous_versions": [
@@ -777,7 +781,8 @@
         "articles/2026/moss-api.md",
         "articles/2026/railway.md",
         "articles/2026/sdk.md",
-        "articles/2026/seedance.md"
+        "articles/2026/seedance.md",
+        "articles/2026/flash-billing.md"
       ],
       "retrieved_at": "2026-12-21T06:18:35+00:00",
       "retrieved_from": "https://spicyapi.ai/changelog",
@@ -1891,6 +1896,25 @@
       "articles": [
         "articles/2026/tcs-manufacturing.md"
       ]
+    },
+    {
+      "id": "charm",
+      "source_card": "_sources/charm.md",
+      "original_title": "CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies",
+      "language": "en",
+      "source_date": "2026-12-18",
+      "source_url": "https://arxiv.org/abs/2612.30271",
+      "status": "pending",
+      "delivery": null,
+      "destination": null,
+      "original_path": null,
+      "sha256": null,
+      "articles": [
+        "articles/2026/charm.md"
+      ],
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null
     }
   ]
 }

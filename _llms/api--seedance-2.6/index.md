@@ -24,10 +24,17 @@ weights: []
 history:
 - date: '2026-12-19'
   event: provider_update
+  provider: KovAPI
+  version: '2.6'
+  detail: Включение в календарь запусков
+- date: '2026-12-19'
+  event: provider_update
   provider: SpicyAPI
   version: 2026.12.19.1
   detail: Видео до 4K, генерация, правка и продолжение. Заявлен режим NSFW
 sources:
+- https://kovapi.com/new
+- https://kovapi.com/new.json
 - https://spicyapi.ai/changelog
 tags:
 - models
@@ -38,6 +45,7 @@ tags:
 role: hosted_route
 author_role: base_publisher
 providers:
+- KovAPI
 - SpicyAPI
 ---
 
@@ -62,3 +70,5 @@ providers:
 - [2026-12-19](../../catalog/services/2026-W51.md) · SpicyAPI · Видео до 4K, генерация, правка и продолжение. Заявлен режим NSFW
 
 [Датированные записи поставщика](../../_sources/spicy.md)
+
+- 2026-12-19 · [Два маршрута Seedance 2.6 в календаре KovAPI](../../articles/2026/kov-seedance.md)

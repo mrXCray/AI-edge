@@ -11,7 +11,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 
 [Все даты](../README.md) · [Источник](../../../_sources/hours.md)
 
-По времени создания репозитория в UTC. Отдельных новых карточек 4274, ранее учтённых 14. Данные из меток, файлы и лицензии требуют сверки с автором.
+По времени создания репозитория в UTC. Отдельных новых карточек 4277, ранее учтённых 14. Данные из меток, файлы и лицензии требуют сверки с автором.
 
 ## Уже в книге
 
@@ -4306,3 +4306,9 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Zyrax-ai/ZYRAX1.5-3B](56/zyrax-ai--zyrax1.5-3b/index.md)
 - [zzzsdas/Qwen3.5-4B-SOMPOA-heresy-v2](f2/zzzsdas--qwen3.5-4b-sompoa-heresy-v2/index.md)
 - [ZzzYitiAn/SpinA-Qwen4-35B-A3B-Strata-LoRA](b0/zzzyitian--spina-qwen4-35b-a3b-strata-lora/index.md) · LoRA
+
+## HF Model Watcher · сверка 21 декабря
+
+- [seinsui/mintdell-halo-3-GGUF](2e/seinsui--mintdell-halo-3-gguf/index.md)
+- [seinsui/mintdell-halo-3](f7/seinsui--mintdell-halo-3/index.md)
+- [AXERA-TECH/Babelfish-30B-A3B-AX8860-llama.cpp](18/axera-tech--babelfish-30b-a3b-ax8860-llama.cpp/index.md)

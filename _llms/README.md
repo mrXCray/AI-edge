@@ -1,6 +1,6 @@
 # Реестр моделей
 
-[Дополнительные репозитории Hugging Face по дням](hf/README.md) · 322 618 новых карточек сверх основной таблицы ниже.
+[Дополнительные репозитории Hugging Face по дням](hf/README.md) · 322 632 новые карточки сверх основной таблицы ниже.
 
 [Книга](../README.md) · [LoRA](../catalog/models/lora.md) · [NSFW](../catalog/models/nsfw.md) · [Выборка HF](../_sources/hf.md) · [Почасовые списки](../_sources/hours.md)
 
@@ -8,7 +8,7 @@
 
 | Неделя | Карточки | С меткой LoRA | Сервисы |
 | --- | ---: | ---: | --- |
-| [2026-W51](../catalog/models/2026-W51.md) | 370 | 29 | [Журнал](../catalog/services/2026-W51.md) |
+| [2026-W51](../catalog/models/2026-W51.md) | 372 | 29 | [Журнал](../catalog/services/2026-W51.md) |
 | [2026-W50](../catalog/models/2026-W50.md) | 337 | 33 | [Журнал](../catalog/services/2026-W50.md) |
 | [2026-W49](../catalog/models/2026-W49.md) | 275 | 9 | [Журнал](../catalog/services/2026-W49.md) |
 | [2026-W48](../catalog/models/2026-W48.md) | 227 | 6 | [Журнал](../catalog/services/2026-W48.md) |

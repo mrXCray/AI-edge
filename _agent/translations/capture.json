@@ -2398,5 +2398,21 @@
     "characters": 149378,
     "page_title": "Changelog: catalogue, API and billing changes | SpicyAPI",
     "status": "review"
+  },
+  {
+    "id": "charm",
+    "author": "Zhengxian Huang, Wenjun Zhu, Richeng Jin, Wenyuan Xu, Xiaoyu Ji",
+    "source_url": "https://arxiv.org/abs/2612.30271",
+    "status": "pending",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/pdf/2612.30271",
+        "result": "Проверить разрешение на публикацию"
+      }
+    ],
+    "response_sha256": "170682685d67402ac61b3efb204f8c2517128f561c9aff2b381bbee0bcc56fe8",
+    "retrieved_at": "2026-12-21T06:31:17+00:00",
+    "bytes": 17971897,
+    "checked": "2026-12-21"
   }
 ]

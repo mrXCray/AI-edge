@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-21 в реестре 2291 адресов по 52 доменам. Ссылок с локальным файлом, включая метаданные — 2282. Неудачных загрузок — 9. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-21 в реестре 2300 адресов по 52 доменам. Ссылок с локальным файлом, включая метаданные — 2290. Без файла — 10, из них 9 ошибок загрузки и один вопрос о правах. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -22,7 +22,7 @@ generated_by: domains.py
 | Домен | Адреса | С копией | Ошибки загрузки | Платные | Платность неизвестна |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [api-docs.deepseek.com](api-docs.deepseek.com.md) | 2 | 2 | 0 | 0 | 0 |
-| [arxiv.org](arxiv.org.md) | 6 | 6 | 0 | 0 | 0 |
+| [arxiv.org](arxiv.org.md) | 7 | 6 | 1 | 0 | 0 |
 | [aws.amazon.com](aws.amazon.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [blog.github.com](blog.github.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [blog.google](blog.google.md) | 2 | 2 | 0 | 0 | 0 |
@@ -36,7 +36,7 @@ generated_by: domains.py
 | [docs.kie.ai](docs.kie.ai.md) | 18 | 18 | 0 | 0 | 0 |
 | [ec.europa.eu](ec.europa.eu.md) | 1 | 1 | 0 | 0 | 0 |
 | [github.com](github.com.md) | 2153 | 2153 | 0 | 0 | 0 |
-| [huggingface.co](huggingface.co.md) | 47 | 46 | 1 | 0 | 1 |
+| [huggingface.co](huggingface.co.md) | 55 | 54 | 1 | 0 | 1 |
 | [ir.kuaishou.com](ir.kuaishou.com.md) | 1 | 0 | 1 | 0 | 1 |
 | [itsamachar.careertoolkit.in](itsamachar.careertoolkit.in.md) | 1 | 1 | 0 | 0 | 0 |
 | [jantascope.in](jantascope.in.md) | 1 | 1 | 0 | 0 | 0 |
@@ -73,7 +73,7 @@ generated_by: domains.py
 | [www.trendmicro.com](www.trendmicro.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.tum.de](www.tum.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.uns.org.rs](www.uns.org.rs.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 2291 | 2282 | 9 | 0 | 9 |
+| **Всего** | 2300 | 2290 | 10 | 0 | 9 |
 
 ## Границы учёта
 
