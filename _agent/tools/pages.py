@@ -9,7 +9,9 @@ Writes:
 - digest/<week>.md: every analysis of the week as one text, by section;
 - updates/<date>.md and updates/README.md: what each update added, from `git log --first-parent`;
 - STATUS.md: copies, translations, gaps and queues;
-- the <!-- latest --> block of README.md and the <!-- digest --> line of weeks/*.md.
+- weeks/README.md: the list of weeks with counts taken from the week catalogs;
+- the <!-- latest --> block of README.md, the <!-- sections --> list of topics/README.md and the <!-- digest -->
+  line of weeks/*.md.
 
 Only text between these markers and the generated files is changed. Run after accept.py, before check.py.
 """
@@ -293,11 +295,12 @@ def read_block(es, base, below):
 
 # Articles
 topics = {}
-for p in sorted((ROOT / 'topics').glob('*.md')):
+for p in sorted(p for p in (ROOT / 'topics').glob('*.md') if p.stem.isdigit()):
     t = p.read_text(encoding='utf-8')
     topics[p.stem] = {'title': re.search(r'^# (.+)$', t, re.M).group(1),
                       'items': re.findall(r'\]\(\.\./articles/(\d{4}/[^)]+\.md)\)', t)}
-weeks = {p.stem: front(p.relative_to(ROOT).as_posix()) for p in sorted((ROOT / 'weeks').glob('*.md'))}
+weeks = {p.stem: front(p.relative_to(ROOT).as_posix()) for p in sorted((ROOT / 'weeks').glob('*.md'))
+         if re.fullmatch(r'\d{4}-W\d\d', p.stem)}
 READ_RE = re.compile(r'<!-- read -->\n.*?<!-- /read -->\n\n?', re.S)
 TITLE_RE = re.compile(r'^# .*\n\n(?:(?=[^\n]*\]\(\.\./\.\./weeks/)[^\n]*\n\n)?', re.M)
 articles = []
@@ -358,14 +361,30 @@ def article_text(a):
     return re.sub(r'\]\(([^)\s]+)\)', fix, '\n'.join(keep).strip())
 
 
-# Week numbers from the book's front table
-week_row = {}
-for w, papers, plink, models, mlink, api, alink in re.findall(
-        r'^\| \[(\d{4}-W\d\d)\]\(weeks/[^)]+\) \| [^|]+ \| \d+ \| \[([\d ]+)\]\(([^)]+)\) \| \[([\d ]+)\]\(([^)]+)\)'
-        r' \| \[([\d ]+)\]\(([^)]+)\) \|', (ROOT / 'README.md').read_text(encoding='utf-8'), re.M):
-    week_row[w] = [(('препринт', 'препринта', 'препринтов'), papers, plink),
-                   (('карточка моделей', 'карточки моделей', 'карточек моделей'), models, mlink),
-                   (('событие API', 'события API', 'событий API'), api, alink)]
+def week_counts(w):
+    """Papers, model cards and API events of a week, as its catalog pages count them."""
+    out = []
+    p = ROOT / 'catalog/papers' / (w + '.md')
+    if p.is_file():
+        m = re.search(r'\*\*(\d+)\*\*', p.read_text(encoding='utf-8'))
+        if m:
+            out.append((('препринт', 'препринта', 'препринтов'), int(m.group(1)), f'catalog/papers/{w}.md'))
+    p = ROOT / 'catalog/models' / (w + '.md')
+    if p.is_file():
+        t = p.read_text(encoding='utf-8')
+        n = sum(int(x.replace(' ', '')) for x in re.findall(
+            r'^## (?:Модели из разборов|Сервисные маршруты|Репозитории Hugging Face) · ([\d ]+)$', t, re.M))
+        extra = re.search(r'^## Новые маршруты\n(.*?)(?=^## |\Z)', t, re.M | re.S)
+        n += len(set(re.findall(r'\]\(\.\./\.\./_llms/([^/)]+)/index\.md\)', extra.group(1)))) if extra else 0
+        out.append((('карточка моделей', 'карточки моделей', 'карточек моделей'), n, f'catalog/models/{w}.md'))
+    p = ROOT / 'catalog/services' / (w + '.md')
+    if p.is_file():
+        n = len(re.findall(r'^### \d{4}-\d\d-\d\d · [^\[\n]', p.read_text(encoding='utf-8'), re.M))
+        out.append((('событие API', 'события API', 'событий API'), n, f'catalog/services/{w}.md'))
+    return out
+
+
+week_row = {w: week_counts(w) for w in weeks}
 
 # Updates from git history, grouped by Moscow date of the first-parent commits
 def git(*args):
@@ -462,7 +481,7 @@ for i, w in enumerate(order):
         nav.append(f'[{span(weeks[order[i + 1]]["period_start"], weeks[order[i + 1]]["period_end"])} →]({order[i + 1]}.md)')
     facts = [f'{len(items)} {plural(len(items), "разбор", "разбора", "разборов")}',
              f'{len(tr)} {plural(len(tr), "полный перевод", "полных перевода", "полных переводов")} первоисточников']
-    facts += [f'[{n} {plural(int(n.replace(" ", "")), *label)}](../{link})' for label, n, link in week_row.get(w, [])]
+    facts += [f'[{num(n)} {plural(n, *label)}](../{link})' for label, n, link in week_row.get(w, [])]
     body = [f'# Дайджест недели · {span(info["period_start"], info["period_end"])}', '', ' · '.join(nav), '',
             '**' + ' · '.join(facts) + '.**' + (' Выпуск предварительный, неделя ещё дополняется.'
                                                  if info.get('status') == 'partial' else ''), '',
@@ -663,7 +682,8 @@ for p, n, c in leads:
 body += ['', 'Кандидаты не скачиваются и не переводятся, пока агент новостей не возьмёт их в книгу.']
 print('status written', page('STATUS.md', 'Статус архива', '\n'.join(body), ['catalog']))
 
-# Front page and week pages
+# Front page, week list, sections and week pages
+copies = len(cited) - len(missing) - sum(map(len, held_cited.values()))
 if updates:
     u = updates[-1]
     c = u['count']
@@ -671,22 +691,75 @@ if updates:
         ('Разборы', ('разбор', 'разбора', 'разборов')), ('Переводы на русский', ('перевод', 'перевода', 'переводов')),
         ('Копии оригиналов', ('копия оригинала', 'копии оригиналов', 'копий оригиналов')),
         ('Карточки Hugging Face', ('карточка HF', 'карточки HF', 'карточек HF'))) if c[k]['A']]
-    block = ('<!-- latest -->\n'
-             f'> **Обновление {day(u["date"])}** · [Что нового](updates/{u["date"]}.md) · '
-             + (digest_link(u['week'], '.') + ' · ' if u['week'] in weeks else '')
-             + '[Статус архива](STATUS.md) · [Все обновления](updates/README.md)'
-             + (f'\n>\n> Добавлено: {", ".join(parts)}.' if parts else '') + '\n<!-- /latest -->\n')
+    n, nt = len(week_articles.get(last, [])), len({e['key'] for a in week_articles.get(last, []) for e in a['entries']
+                                                   if e['kind'] == 'tr'})
+    first = weeks[sorted(weeks)[0]]['period_start']
+    block = '\n'.join([
+        '<!-- latest -->',
+        f'**{span(first, weeks[last]["period_end"])}** · обновляется по понедельникам · последнее обновление '
+        f'{day(u["date"])}', '', '## Читать', '',
+        f'- **[Дайджест недели · {span(weeks[last]["period_start"], weeks[last]["period_end"])}](digest/{last}.md)**. '
+        f'{n} {plural(n, "разбор", "разбора", "разборов")} одним текстом, под каждым ссылки на полные переводы '
+        f'первоисточников, их {nt}.' + (' Неделя ещё дополняется.' if weeks[last].get('status') == 'partial' else ''),
+        f'- **[Что нового](updates/{u["date"]})** в обновлении {day(u["date"])}'
+        + (f': {", ".join(parts)}.' if parts else '.'),
+        f'- **[Статус архива](STATUS.md)**. Сохранено {copies} из {len(cited)} цитируемых адресов, переведено '
+        f'{st["translated"]} {plural(st["translated"], "материал", "материала", "материалов")}, ждут перевода '
+        f'{len(waiting)}.', '<!-- /latest -->', ''])
+    block = block.replace(f'(updates/{u["date"]})', f'(updates/{u["date"]}.md)')
     p = ROOT / 'README.md'
     t = p.read_text(encoding='utf-8')
     new = put(t, 'latest', block, lambda t: re.search(r'^# .*\n\n[^\n]*\n\n', t, re.M).end())
     if new != t:
         p.write_text(new, encoding='utf-8')
         print('README.md updated')
+
+totals = state['current_totals']
+hf_days = read('_llms/hf/days.json')
+rows = ['# Все недели', '',
+        '[Книга](../README.md) · [Разделы](../topics/README.md) · [Все обновления](../updates/README.md) · '
+        '[Статус архива](../STATUS.md)', '',
+        f'В книге {len(articles)} {plural(len(articles), "разбор", "разбора", "разборов")} на русском языке, '
+        f'[{num(totals["arxiv_ids"])} {plural(totals["arxiv_ids"], "публикация", "публикации", "публикаций")}]'
+        f'(../topics/01.md) в научном указателе и [{num(totals["model_cards_in_git"])} '
+        f'{plural(totals["model_cards_in_git"], "карточка", "карточки", "карточек")} моделей, адаптеров и маршрутов API]'
+        f'(../_llms/README.md). Из них {num(hf_days["new"])} в [дневном каталоге Hugging Face](../_llms/hf/README.md). '
+        'Начальная и текущая недели неполные. Выпуск недели перечисляет разборы и каталоги, дайджест собирает разборы '
+        'одним текстом.', '',
+        '| Выпуск | Даты | Дайджест | Разборы | Препринты | Карточки | События API |',
+        '| --- | --- | --- | ---: | ---: | ---: | ---: |']
+for w in sorted(weeks, reverse=True):
+    a, b = (datetime.date.fromisoformat(str(weeks[w][k])) for k in ('period_start', 'period_end'))
+    cells = [f'[{num(n)}](../{link})' for _, n, link in week_row.get(w, [])] + ['—'] * (3 - len(week_row.get(w, [])))
+    rows.append(f'| [{w}]({w}.md) | {a:%d.%m} – {b:%d.%m} | [читать](../digest/{w}.md) | '
+                f'{len(week_articles.get(w, []))} | ' + ' | '.join(cells) + ' |')
+rows += ['', '## Каталоги', '']
+links = [('_llms/hf/README.md', 'Модели Hugging Face по датам'),
+         ('catalog/papers/hf.md', f'Связи {num(totals.get("papers_with_hf_tags", 0))} исследований с репозиториями'),
+         ('catalog/models/lora.md', 'LoRA по неделям'), ('catalog/models/nsfw.md', 'NSFW по неделям')]
+civ = sorted((ROOT / 'catalog/models').glob('civitai-W*.md'))
+if civ:
+    links.append((civ[-1].relative_to(ROOT).as_posix(), title_of(civ[-1].relative_to(ROOT).as_posix())))
+links.append(('_sources/kie-log.md', 'Журнал обновлений Kie.ai'))
+rows += [f'- [{t}](../{p})' for p, t in links if (ROOT / p).is_file()]
+print('week list written', page('weeks/README.md', 'Все недели', '\n'.join(rows), ['weekly']))
+
+p = ROOT / 'topics/README.md'
+if p.is_file():
+    t = p.read_text(encoding='utf-8')
+    block = '<!-- sections -->\n' + '\n'.join(
+        f'{int(k)}. [{v["title"]}]({k}.md) · {len(v["items"])}' for k, v in topics.items() if k.isdigit()) \
+        + '\n<!-- /sections -->\n'
+    new = put(t, 'sections', block, lambda t: re.search(r'^# .*\n\n[^\n]*\n\n', t, re.M).end())
+    if new != t:
+        p.write_text(new, encoding='utf-8')
+        print('topics/README.md updated')
+
 for w in weeks:
     p = ROOT / 'weeks' / (w + '.md')
     t = p.read_text(encoding='utf-8')
     block = ('<!-- digest -->\n' + f'[Дайджест недели: все разборы одним текстом](../digest/{w}.md) · '
-             '[Статус архива](../STATUS.md)\n<!-- /digest -->\n')
+             '[Все недели](README.md) · [Статус архива](../STATUS.md)\n<!-- /digest -->\n')
     new = put(t, 'digest', block, lambda t: re.search(r'^# .*\n\n[^\n]*\n\n', t, re.M).end())
     if new != t:
         p.write_text(new, encoding='utf-8')
