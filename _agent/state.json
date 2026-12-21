@@ -154,10 +154,13 @@
   "open_tasks": [
     "finish-week-51",
     "resolve-civitai",
-    "readmes-and-translations",
+    "translate-docs-and-readmes",
     "retry-attachments",
     "review-leads",
-    "expand-arxiv"
+    "expand-arxiv",
+    "recapture-tables",
+    "reconcile-kie-log",
+    "charm-rights-decision"
   ],
   "lead_review": {
     "retry": 130,
@@ -172,7 +175,15 @@
       "2026-10-19",
       "2026-12-01"
     ],
-    "partial": true
+    "partial": true,
+    "log_snapshot": "_documents/originals/kie-log/kie-log.original.md",
+    "log_entries": 163,
+    "log_range": [
+      "2025-07-15",
+      "2026-12-18"
+    ],
+    "log_dates_in_period": 39,
+    "log_dates_in_card": 18
   },
   "current_totals": {
     "articles": 58,
@@ -207,14 +218,14 @@
     "domains": 52,
     "addresses": 2300,
     "included_ghlists_csv": 2096,
-    "with_local_copy": 2290,
-    "failed": 9,
+    "with_local_copy": 2291,
+    "failed": 8,
     "confirmed_paid": 0,
-    "payment_unknown": 9,
+    "payment_unknown": 8,
     "new_distinct_snapshots": 91,
     "originals_commit": "3417990672e3f521c360907c29b55e9238fd0ec2",
     "translation_jobs": "_agent/translations/jobs.json",
-    "ready": 28,
+    "ready": 0,
     "local_hourly_csv": 2096,
     "local_catalog_files": 30,
     "metadata_only": 33,
@@ -232,5 +243,38 @@
   "latest_interval": [
     "2026-12-14",
     "2026-12-20"
-  ]
+  ],
+  "archive": {
+    "as_of": "2026-12-21",
+    "tool": "_agent/tools/archive.py",
+    "cited_addresses": 159,
+    "cited_without_copy": 8,
+    "pdf_text_versions": 11,
+    "translations_index": "_translations/README.md",
+    "translation_jobs": {
+      "translated": 69,
+      "russian": 5,
+      "catalog": 10,
+      "unavailable": 5,
+      "duplicate": 1,
+      "pending": 1
+    },
+    "accepted_2026_12_21": 68,
+    "original_check": {
+      "complete": 61,
+      "truncated": 3,
+      "fragment": 3,
+      "boilerplate": 1
+    },
+    "held_for_rights": [
+      "https://arxiv.org/abs/2612.30271"
+    ],
+    "next": [
+      "recapture-tables",
+      "reconcile-kie-log",
+      "translate-docs-and-readmes",
+      "check-formulas",
+      "retry-8-missing"
+    ]
+  }
 }
