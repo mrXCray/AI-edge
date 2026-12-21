@@ -174,7 +174,7 @@
   {
     "id": "decision",
     "source_url": "https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/",
-    "status": "incomplete",
+    "status": "verified",
     "attempts": [],
     "page_title": "jina-decision-v1: A General Decision Model That Leads on Security - Jina AI",
     "format": "web_text",
@@ -184,7 +184,8 @@
     "bytes": 11238,
     "path": "_documents/originals/decision/decision.original.md",
     "retrieved_from": "https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/",
-    "retrieved_at": "2026-12-19T23:21:00+00:00"
+    "retrieved_at": "2026-12-19T23:21:00+00:00",
+    "note": "Таблиц и видео нет в текстовом снимке. Сохранены отдельно: decision.page.html (HTML страницы) с таблицами в decision.tables.text.md, рисунки и видео в _media/decision"
   },
   {
     "id": "deep",
@@ -2151,7 +2152,7 @@
   {
     "id": "sec1",
     "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models",
-    "status": "incomplete",
+    "status": "verified",
     "attempts": [],
     "page_title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources | Google Cloud Blog",
     "format": "web_text",
@@ -2161,7 +2162,8 @@
     "bytes": 24021,
     "path": "_documents/originals/sec1/sec1.original.md",
     "retrieved_from": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models",
-    "retrieved_at": "2026-12-19T23:21:13+00:00"
+    "retrieved_at": "2026-12-19T23:21:13+00:00",
+    "note": "Таблицы сетевых индикаторов и рисунков нет в текстовом снимке. Сохранены отдельно: sec1.page.html с таблицей в sec1.tables.text.md, рисунки в _media/sec1"
   },
   {
     "id": "sec2",
@@ -2176,7 +2178,8 @@
     "bytes": 47014,
     "path": "_documents/originals/sec2/sec2.original.md",
     "retrieved_from": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",
-    "retrieved_at": "2026-12-19T23:21:14+00:00"
+    "retrieved_at": "2026-12-19T23:21:14+00:00",
+    "note": "Двух таблиц нет в текстовом снимке. Сохранены отдельно: sec2.page.html с таблицами в sec2.tables.text.md"
   },
   {
     "id": "sec4",

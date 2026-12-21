@@ -48,3 +48,22 @@ SHA-256 `6fe449a36f8c7aed4e01cfec57dbfe44db8c964086d105595903874a56caffa1`
 | [fig07-considered-size.png](eu-stat/fig07-considered-size.png) | Рисунок 7. Рассматривали ИИ, но не используют, по размеру | isoc_e_airnus |
 | [fig08-considered-activity.png](eu-stat/fig08-considered-activity.png) | Рисунок 8. То же по видам деятельности | isoc_e_airnun |
 | [fig09-reasons.png](eu-stat/fig09-reasons.png) | Рисунок 9. Причины отказа от ИИ | isoc_e_airnus |
+
+## Иллюстрации к переводам, 21 декабря 2026
+
+Рисунки, графики и видео, которые на страницах издателей даны картинками или роликами и поэтому не попали в текстовые снимки. Каждый файл вставлен в перевод на своё место с русской подписью; где на картинке есть числа, они переписаны в таблицу рядом. Источник, лицензия и контрольная сумма каждого файла — в [реестре](../_agent/assets.json). Права у издателей, копии хранятся для личного архива.
+
+| Файл | Что показано | Где вставлено |
+| --- | --- | --- |
+| [teslaxlm-fm.png](tx/teslaxlm-fm.png), [teslaxlm-pr.png](tx/teslaxlm-pr.png), [teslaxlm-ds.png](tx/teslaxlm-ds.png) | TeslaXLM: заполнение маски, распознавание пар, классификация; пять моделей, без числовых подписей | [перевод карточки TeslaXLM](../_documents/originals/tx/tx.ru.md) |
+| [xlmali-fm.png](xm/xlmali-fm.png), [xlmali-pr.png](xm/xlmali-pr.png), [xlmali-ds.png](xm/xlmali-ds.png) | XLMali против xlm-roberta-base, те же три задачи, без числовых подписей | [перевод карточки XLMali](../_documents/originals/xm/xm.ru.md) |
+| [qwen4-35b-a3b-score.png](qwen/qwen4-35b-a3b-score.png) | Qwen4-35B-A3B: 12 бенчмарков, четыре модели | [README на HF](../_documents/originals/qwen/qwen.ru.md), [README на GitHub](../_llms/qwen--qwen4-35b-a3b/readme.ru.md) |
+| [apriel-agent-benchmarks.png](apriel/apriel-agent-benchmarks.png) | Apriel Agent Preview: средний балл по четырём корпоративным агентным бенчмаркам против числа параметров | README Apriel не переведён; разбор [Apriel](../articles/2026/apriel.md) |
+| [deepseek-1214-benchmarks.png](deep/deepseek-1214-benchmarks.png) | DeepSeek-V4.1-Flash-1214: таблица пяти бенчмарков, шесть моделей | [перевод новости DeepSeek](../_documents/originals/deep/deep.ru.md) |
+| [deepseek-1214-perf-time.png](deep/deepseek-1214-perf-time.png) | Точность против времени выполнения на DeepSWE и Terminal-Bench | там же |
+| [deepseek-1214-rsi-bench.png](deep/deepseek-1214-rsi-bench.png) | Два внутренних бенчмарка DeepSeek и ускорение ядер Ascend | там же |
+| [jina-decision-index.png](decision/jina-decision-index.png), [jina-security-index.png](decision/jina-security-index.png) | jina-decision-v1: Decision Index 0.3 и бенчмарк безопасности | [перевод статьи Jina](../_documents/originals/decision/decision.ru.md) |
+| [jina-demo-security.mp4](decision/jina-demo-security.mp4), [jina-demo-inbox.mp4](decision/jina-demo-inbox.mp4), [jina-demo-mario.mp4](decision/jina-demo-mario.mp4) | Три демонстрационных видео раздела Examples, 11–12 секунд | там же |
+| [llmjacking-fig1-usage.png](sec1/llmjacking-fig1-usage.png), [llmjacking-fig2-tests.png](sec1/llmjacking-fig2-tests.png), [llmjacking-fig3-plans.png](sec1/llmjacking-fig3-plans.png) | LLMjacking: всплеск запросов, скрипт проверки Ollama, тарифы Jet Night | [перевод статьи GTIG](../_documents/originals/sec1/sec1.ru.md) |
+
+Таблицы, свёрстанные на страницах в HTML, лежат рядом с оригиналами: [decision](../_documents/originals/decision/decision.tables.text.md), [sec1](../_documents/originals/sec1/sec1.tables.text.md), [sec2](../_documents/originals/sec2/sec2.tables.text.md); сами страницы сохранены как `*.page.html`.

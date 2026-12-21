@@ -20,7 +20,7 @@ translator: claude
 
 [Оригинал](qwen.original.md) · [Источник](../../../_sources/qwen.md)
 
-> Примечание переводчика: YAML-шапка README (library_name, license: apache-2.0, pipeline_tag: image-text-to-text) не переводилась и опущена; блок цитирования BibTeX и код оставлены без изменений.
+> Примечание переводчика: YAML-шапка README (library_name, license: apache-2.0, pipeline_tag: image-text-to-text) не переводилась и опущена; блок цитирования BibTeX и код оставлены без изменений. Диаграмма результатов бенчмарков сохранена в [_media/qwen](../../../_media/README.md) и показана из архива, числа с неё переписаны в таблицу.
 
 > [!Note]
 > Этот репозиторий содержит веса модели и конфигурационные файлы пост-обученной модели в формате Hugging Face Transformers.
@@ -86,7 +86,24 @@ Qwen4 отличают следующие улучшения:
 
 ## Результаты бенчмарков
 
-\![Qwen4-35B-A3B Benchmark Results](https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png)
+![Результаты бенчмарков Qwen4-35B-A3B](../../../_media/qwen/qwen4-35b-a3b-score.png)
+
+*Диаграмма из README: двенадцать бенчмарков, четыре модели. Изображение сохранено с сервера Qwen 21 декабря 2026 года. Числа над столбцами переписаны в таблицу ниже (прим. пер.).*
+
+| Бенчмарк | Что проверяет | Qwen4-35B-A3B | Qwen3.8-Flash-Next | Qwen3.8-27B | Inkling2 Mini |
+| --- | --- | ---: | ---: | ---: | ---: |
+| DeepSWE v1.1 | разработка ПО | 61,8 | 58,7 | 42,2 | 48,2 |
+| Terminal Bench 4.1 | агент в терминале | 21,2 | 24,2 | 5,6 | 5,6 |
+| FrontierCode-AA 2.0 | разработка ПО | 16,1 | 27,1 | 14,9 | 15,1 |
+| NL2Repo | разработка репозитория | 51,7 | 48,1 | 42,3 | 41,8 |
+| Work360 | профессиональная работа | 42,9 | 43,7 | 37,1 | 30,4 |
+| APEX Agents v1.1 | профессиональные агентные задачи | 59,0 | 61,0 | 47,5 | 50,9 |
+| AA-Briefcase v1.1 (Elo) | профессиональная работа | 1486 | 1567 | 1391 | 1263 |
+| AutomationBench-AA | автоматизация задач | 57,9 | 55,9 | 48,2 | 41,8 |
+| HealthBench Professional | рассуждения в медицине | 47,4 | 34,8 | 29,8 | 45,7 |
+| GPQA | рассуждения уровня аспирантуры | 86,9 | 91,7 | 89,2 | 86,9 |
+| Chartography | понимание диаграмм | 27,8 | 24,6 | 27,8 | 22,1 |
+| VideoIndex | понимание видео | 52,9 | 51,4 | 51,9 | 44,0 |
 
 <p style="margin-top:12px;font-size:10px;line-height:1.4;opacity:0.7">
 1. Terminal Bench 4.1, FrontierCode-AA 2.0, AA-Briefcase v1.1 и AutomationBench-AA: результаты приведены по данным <a href="https://artificialanalysis.ai/" target="_blank">Artificial Analysis</a>.<br>

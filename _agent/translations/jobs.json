@@ -518,7 +518,7 @@
       "translated": "2026-12-21",
       "original_check": {
         "verdict": "complete",
-        "note": "Карточка до BibTeX",
+        "note": "Карточка до BibTeX. Диаграмма бенчмарков сохранена 21 декабря в _media/qwen, числа с неё переписаны в таблицу перевода",
         "checked": "2026-12-21"
       }
     },
@@ -570,7 +570,7 @@
       "translated": "2026-12-21",
       "original_check": {
         "verdict": "complete",
-        "note": "От Introduction до Contact Us, BibTeX дословно",
+        "note": "От Introduction до Contact Us, BibTeX дословно. Диаграмма бенчмарков сохранена 21 декабря в _media/qwen, числа с неё переписаны в таблицу перевода",
         "checked": "2026-12-21"
       }
     },
@@ -737,7 +737,7 @@
       "translated": "2026-12-21",
       "original_check": {
         "verdict": "complete",
-        "note": "Графики оценки только картинками",
+        "note": "Текст полный. Три графика оценки на странице даны картинками: сохранены 21 декабря в _media/tx и вставлены в перевод, числовых подписей на них нет",
         "checked": "2026-12-21"
       }
     },
@@ -764,7 +764,7 @@
       "translated": "2026-12-21",
       "original_check": {
         "verdict": "complete",
-        "note": "Графики оценки только картинками. В примере кода указана модель teslaXLM, как в оригинале",
+        "note": "Текст полный. Три графика оценки на странице даны картинками: сохранены 21 декабря в _media/xm и вставлены в перевод. В примере кода указана модель teslaXLM, как в оригинале",
         "checked": "2026-12-21"
       }
     },
@@ -1218,8 +1218,8 @@
       "retrieved_from": "https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/",
       "translated": "2026-12-21",
       "original_check": {
-        "verdict": "truncated",
-        "note": "Две таблицы есть в HTML страницы, но не попали в снимок, раздел Examples пуст: переснять с таблицами",
+        "verdict": "complete",
+        "note": "Текст полный. Две таблицы взяты из HTML страницы (decision.page.html, decision.tables.text.md), два рисунка и три видео раздела Examples сохранены 21 декабря в _media/decision",
         "checked": "2026-12-21"
       }
     },
@@ -1246,7 +1246,7 @@
       "translated": "2026-12-21",
       "original_check": {
         "verdict": "complete",
-        "note": "Изображения с результатами тестов нет в тексте",
+        "note": "Текст полный. Три изображения с результатами сохранены 21 декабря в _media/deep и вставлены в перевод, числа переписаны в таблицы; значения графика времени приблизительны",
         "checked": "2026-12-21"
       }
     },
@@ -1760,8 +1760,8 @@
       "retrieved_from": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models",
       "translated": "2026-12-21",
       "original_check": {
-        "verdict": "truncated",
-        "note": "Таблица сетевых индикаторов есть в HTML страницы, но не попала в снимок: переснять с таблицами",
+        "verdict": "complete",
+        "note": "Текст полный. Таблица сетевых индикаторов взята из HTML страницы (sec1.page.html, sec1.tables.text.md), рисунки 1–3 сохранены 21 декабря в _media/sec1",
         "checked": "2026-12-21"
       }
     },
@@ -1788,7 +1788,7 @@
       "translated": "2026-12-21",
       "original_check": {
         "verdict": "complete",
-        "note": "Нет изображения карты активности и содержимого таблицы 1, осталась подпись",
+        "note": "Текст полный. Обе таблицы (активность ARTEX по фазам атаки и таблица 1) взяты из HTML страницы: sec2.page.html, sec2.tables.text.md",
         "checked": "2026-12-21"
       }
     },
