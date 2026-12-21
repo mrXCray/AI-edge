@@ -26,6 +26,14 @@ text_type: original_analysis_ru
 
 2026-11-18 · анонс поставщика · [2026-W47](../../weeks/2026-W47.md) · [Безопасность и управление рисками](../../topics/05.md) · [Корпоративные продукты и ИТ](../../topics/06.md)
 
+<!-- read -->
+> **Читать полностью**
+>
+> - [Digital.ai Release 26.3 включает ИИ-агентов в управляемую корпоративную поставку ПО](../../_documents/originals/digital-press/digital-press.ru.md) · перевод с английского · 7 мин · [оригинал](../../_documents/originals/digital-press/digital-press.original.md)
+> - [Digital.ai Release 26.3 вводит ИИ-агентов в управляемую корпоративную поставку ПО](../../_documents/originals/digital-tw/digital-tw.ru.md) · перевод с китайского · 7 мин · [оригинал](../../_documents/originals/digital-tw/digital-tw.original.md)
+> - [Примечания к выпуску Digital.ai Release 26.3.x](../../_documents/originals/digital-docs/digital-docs.ru.md) · перевод с английского · 45 мин · [оригинал](../../_documents/originals/digital-docs/digital-docs.original.md)
+<!-- /read -->
+
 Digital.ai добавила задачи для агентов в процесс выпуска ПО. Через MCP-сервер к нему можно обращаться из среды разработки. Встроенный помощник позволяет разбирать состояние выпуска. Документация указывает локальный вариант установки и SaaS. В ней же выделены известные проблемы редакций 26.3.0–26.3.2. При сравнении предложений фиксируйте полный номер поставки.
 
 ## Проверка на пилоте

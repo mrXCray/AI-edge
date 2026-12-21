@@ -31,6 +31,13 @@ text_type: original_analysis_ru
 
 2026-12-13 · публикации в каталоге 12 и 13 декабря · [2026-W50](../../weeks/2026-W50.md) · [Генеративные сервисы и LoRA](../../topics/03.md)
 
+<!-- read -->
+> **Читать полностью**
+>
+> - [LowPolyStyle — LoRA для MiniMax H3: 3D low-poly стиль](../../_documents/originals/nl-3054727/nl-3054727.original.md) · оригинал на русском
+> - [Cxy Kiss H3 — LoRA для MiniMax H3: сцены поцелуев в видео](../../_documents/originals/nl-3081769/nl-3081769.original.md) · оригинал на русском
+<!-- /read -->
+
 В декабрьских заметках о [MiniMax H3](../../_llms/api--minimax-h3/index.md) встречаются два разных типа адаптеров. [LowPolyStyle](../../_llms/civitai--3054727/index.md) от TeraWatt задаёт гранёные формы и упрощённую геометрию для изображений. У [Cxy Kiss H3](../../_llms/civitai--3081769/index.md) от CxyKissLover задача связана с движением лиц в видео. Каталог указывает бета-версию 0.5 для второго адаптера.
 
 В реестре разделены маршруты [MiniMax H3 Image LoRA](../../_llms/api--minimax-h3-image-lora/index.md) и [MiniMax H3 LoRA](../../_llms/api--minimax-h3-lora/index.md). Наличие маршрута не подтверждает совместимость конкретного файла. До подключения понадобятся точная ревизия базы, тип адаптера, версия файла и поддержка загрузки у поставщика. Даты вторичного каталога нельзя приравнивать к датам выхода весов на Civitai.
