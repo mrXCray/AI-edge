@@ -80,7 +80,8 @@
       "paid": false,
       "checked": "2026-12-21",
       "note": "PDF доступен без оплаты. Право повторного размещения не подтверждено.",
-      "evidence": "https://arxiv.org/pdf/2612.30271"
+      "evidence": "https://arxiv.org/pdf/2612.30271",
+      "hold": true
     }
   }
 }

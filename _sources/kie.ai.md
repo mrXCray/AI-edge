@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Kie.ai · Журнал обновлений API](https://kie.ai/changelog) | Нет | Неизвестно | HTTP 200, журнал пуст (No updates found) | [kie-log](kie-log.md) | 2026-12-21 |
+| [Kie.ai · Журнал обновлений API](https://kie.ai/changelog) | [Снимок журнала](../_documents/originals/kie-log/kie-log.original.md) | Нет | 163 записи с датами, 15.07.2025 — 18.12.2026, 9 страниц. Страница строится скриптом, снята в браузере | [kie-log](kie-log.md) | 2026-12-21 |
