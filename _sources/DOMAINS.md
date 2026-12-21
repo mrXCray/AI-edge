@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-21 в реестре 2277 адресов по 52 доменам. Ссылок с локальным файлом, включая метаданные — 2264. Неудачных загрузок — 13. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-21 в реестре 2278 адресов по 52 доменам. Ссылок с локальным файлом, включая метаданные — 2265. Неудачных загрузок — 13. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -27,7 +27,7 @@ generated_by: domains.py
 | [blog.github.com](blog.github.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [blog.google](blog.google.md) | 2 | 2 | 0 | 0 | 0 |
 | [civarchive.com](civarchive.com.md) | 1 | 1 | 0 | 0 | 0 |
-| [civitai.com](civitai.com.md) | 4 | 4 | 0 | 0 | 0 |
+| [civitai.com](civitai.com.md) | 5 | 5 | 0 | 0 | 0 |
 | [cloud.google.com](cloud.google.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [deepmind.google](deepmind.google.md) | 1 | 1 | 0 | 0 | 0 |
 | [digital.ai](digital.ai.md) | 2 | 2 | 0 | 0 | 0 |
@@ -73,7 +73,7 @@ generated_by: domains.py
 | [www.trendmicro.com](www.trendmicro.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.tum.de](www.tum.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.uns.org.rs](www.uns.org.rs.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 2277 | 2264 | 13 | 0 | 13 |
+| **Всего** | 2278 | 2265 | 13 | 0 | 13 |
 
 ## Границы учёта
 

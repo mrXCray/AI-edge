@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "civitai--3088728"
+name: "倉庫"
+title: "倉庫"
+author: "suteakaking"
+info_url: "https://civitai.com/models/3088728"
+research: []
+repositories: ["https://civitai.com/models/3088728"]
+parameters: null
+purpose: "Checkpoint"
+modalities: {"input":[],"output":[]}
+weights: [{"version_id":3524877,"format":"SafeTensor","sha256":"1FD056481C449227BD730B2C3364A5B168AEAE7174BA9735F95151FFDB5C43AD"}]
+history: [{"date":"2026-12-20","utc":"2026-12-20T03:01:32.261Z","event":"version_published","version_id":3524877,"version":"No.01","base":"Illustrious","availability":"Public"}]
+sources: ["https://civitai.com/models/3088728"]
+tags: ["models","catalog","media"]
+added: "2026-12-21"
+status: "catalog"
+civitai_id: 3088728
+feed_page: 8
+---
+
+# 倉庫
+
+Checkpoint · [Источник](../../_sources/civitai-w51.md) · [Версии недели](../../catalog/models/civitai-W51.md)
+
+2026-12-20 · [Версия 3524877](https://civitai.com/models/3088728?modelVersionId=3524877) · Illustrious
+
+Метаданные API. Хеши указаны поставщиком. Содержимое весов, права и модальности требуют проверки.

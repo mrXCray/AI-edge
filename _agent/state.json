@@ -131,7 +131,8 @@
       "models": 370,
       "papers": 1481,
       "events": 11,
-      "additional_hf": 26558
+      "additional_hf": 26558,
+      "civitai": 3781
     }
   },
   "initial_totals": {
@@ -177,11 +178,11 @@
     "provider_events": 146,
     "primary_search_queries": 162,
     "search_hits_before_deduplication": 1748,
-    "source_cards": 90,
+    "source_cards": 91,
     "unverified_search_links": 879,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
-    "model_cards_in_git": 325974
+    "model_cards_in_git": 329755
   },
   "ghlists": {
     "files": 2096,
@@ -199,9 +200,9 @@
     "as_of": "2026-12-21",
     "index": "_sources/DOMAINS.md",
     "domains": 52,
-    "addresses": 2277,
+    "addresses": 2278,
     "included_ghlists_csv": 2096,
-    "with_local_copy": 2264,
+    "with_local_copy": 2265,
     "failed": 13,
     "confirmed_paid": 0,
     "payment_unknown": 13,
@@ -211,6 +212,14 @@
     "ready": 28,
     "local_hourly_csv": 2096,
     "local_catalog_files": 17,
-    "metadata_only": 32
+    "metadata_only": 33
+  },
+  "civitai_w51": {
+    "models": 3781,
+    "catalog": 3781,
+    "media": 3781,
+    "lora": 3595,
+    "versions": 4413,
+    "nsfw": 69
   }
 }

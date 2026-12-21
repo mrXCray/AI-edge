@@ -56,3 +56,7 @@
 ## Дополнительные маршруты Kie.ai
 
 [OmniHuman 2.0](api--omnihuman-2.0/index.md) · [Gemini 4 Hydrogen](api--gemini-4-hydrogen/index.md) · [GPT-6.2 Sol](api--gpt-6.2-sol/index.md) · [LTX 2.5 Fast](api--ltx-2.5-fast/index.md) · [KIE NSFW Moderation](api--kie-nsfw-moderation/index.md) · [Seedance 2.5 Draft](api--seedance-2.5-draft/index.md) · [Eleven v4](api--eleven-v4/index.md) · [Eleven v4 Turbo](api--eleven-v4-turbo/index.md)
+
+## Civitai · 14–20 декабря
+
+[3 781 карточка и 4 413 версий](../catalog/models/civitai-W51.md) · [Условия отбора](../_sources/civitai-w51.md). Отдельно от основной таблицы.

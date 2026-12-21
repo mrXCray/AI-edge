@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "civitai--3083940"
+name: "krea2 Photographic Portrait-DQ"
+title: "krea2 Photographic Portrait-DQ"
+author: "dqliu80405"
+info_url: "https://civitai.com/models/3083940"
+research: []
+repositories: ["https://civitai.com/models/3083940"]
+parameters: null
+purpose: "Checkpoint"
+modalities: {"input":[],"output":[]}
+weights: []
+history: [{"date":"2026-12-15","utc":"2026-12-14T22:57:36.536Z","event":"version_published","version_id":3517576,"version":"v1.0","base":"Krea 2","availability":"Public"}]
+sources: ["https://civitai.com/models/3083940"]
+tags: ["models","catalog","media"]
+added: "2026-12-21"
+status: "catalog"
+civitai_id: 3083940
+feed_page: 36
+---
+
+# krea2 Photographic Portrait-DQ
+
+Checkpoint · [Источник](../../_sources/civitai-w51.md) · [Версии недели](../../catalog/models/civitai-W51.md)
+
+2026-12-15 · [Версия 3517576](https://civitai.com/models/3083940?modelVersionId=3517576) · Krea 2
+
+Метаданные API. Хеши указаны поставщиком. Содержимое весов, права и модальности требуют проверки.
