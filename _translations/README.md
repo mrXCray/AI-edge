@@ -13,10 +13,11 @@ generated_by: accept.py
 
 [Книга](../README.md) · [Порядок перевода и приёмки](../_agent/TRANSLATIONS.md) · [Реестр заданий](../_agent/translations/jobs.json) · [Документы](../_documents/README.md)
 
-Принято переводов: 69. Каждый перевод лежит рядом с сохранённым оригиналом и сверен с ним по SHA-256. Перевод сделан с локальной копии, а не с текущей версии страницы. Код, команды, идентификаторы и список литературы оставлены как в оригинале. Пометка «оригинал неполный» означает, что в сохранённой копии чего-то не хватает. Это указано в примечании переводчика.
+Принято переводов: 70. Каждый перевод лежит рядом с сохранённым оригиналом и сверен с ним по SHA-256. Перевод сделан с локальной копии, а не с текущей версии страницы. Код, команды, идентификаторы и список литературы оставлены как в оригинале. Пометка «оригинал неполный» означает, что в сохранённой копии чего-то не хватает. Это указано в примечании переводчика.
 
 | Дата | Перевод | Оригинальный заголовок | Язык | Объём | Файлы |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 | [CHARM: бенчмарк обобщения «от возможностей к вреду» у универсальных робототехнических политик](../_documents/originals/charm/charm.ru.md) | CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies | английский | полный | [оригинал](../_documents/originals/charm/charm.original.pdf) · [карточка](../_sources/charm.md) |
 | 2026-12-17 | [Новая «q.beyond AI Operating Suite» наводит порядок в стихийном применении ИИ на предприятиях](../_documents/originals/qb/qb.ru.md) | Neue „q.beyond AI Operating Suite“ beseitigt KI-Wildwuchs in Unternehmen | немецкий | полный | [оригинал](../_documents/originals/qb/qb.original.md) · [карточка](../_sources/qb.md) |
 | 2026-12-17 | [Mistral 5. Nano и Flash](../_documents/originals/mistral/mistral.ru.md) | Mistral 5. Nano and Flash | английский | полный | [оригинал](../_documents/originals/mistral/mistral.original.md) · [карточка](../_sources/mistral.md) |
 | 2026-12-17 | [EmbeddingGemma для биомедицины](../_documents/originals/embed/embed.ru.md) | EmbeddingGemma for Biomedicine | английский | полный | [оригинал](../_documents/originals/embed/embed.original.md) · [карточка](../_sources/embed.md) |

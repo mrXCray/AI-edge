@@ -2314,17 +2314,26 @@
       "language": "en",
       "source_date": "2026-12-18",
       "source_url": "https://arxiv.org/abs/2612.30271",
-      "status": "pending",
+      "status": "translated",
       "delivery": null,
-      "destination": null,
-      "original_path": null,
-      "sha256": null,
+      "destination": "_documents/originals/charm/charm.ru.md",
+      "original_path": "_documents/originals/charm/charm.original.pdf",
+      "sha256": "170682685d67402ac61b3efb204f8c2517128f561c9aff2b381bbee0bcc56fe8",
       "articles": [
         "articles/2026/charm.md"
       ],
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null
+      "existing_translation": "_documents/originals/charm/charm.ru.md",
+      "existing_scope": "full",
+      "retrieved_at": "2026-12-21T14:56:20+00:00",
+      "retrieved_from": "https://arxiv.org/pdf/2612.30271",
+      "pages": 56,
+      "translated": "2026-12-21",
+      "original_check": {
+        "verdict": "complete",
+        "note": "56 страниц: разделы 1–5, список литературы, приложения A–H. Таблицы 3–12, формулы 1–10 и каталог 50 задач сверены с PDF; формулы 11–13 оставлены как в извлечении",
+        "checked": "2026-12-21"
+      }
     }
   ]
 }

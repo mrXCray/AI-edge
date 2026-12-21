@@ -51,6 +51,10 @@
       {
         "url": "https://ir.kuaishou.com/zh-hans/node/11901/pdf",
         "result": "http_403"
+      },
+      {
+        "url": "https://ir.kuaishou.com/zh-hans/node/11901/pdf",
+        "result": "http_403"
       }
     ],
     "checked": "2026-12-21"
@@ -89,16 +93,22 @@
     "id": "charm",
     "author": "Zhengxian Huang, Wenjun Zhu, Richeng Jin, Wenyuan Xu, Xiaoyu Ji",
     "source_url": "https://arxiv.org/abs/2612.30271",
-    "status": "pending",
+    "status": "verified",
     "attempts": [
       {
         "url": "https://arxiv.org/pdf/2612.30271",
-        "result": "Проверить разрешение на публикацию"
+        "result": "Отложено 21 декабря до решения о правах; снято, проект для личного пользования"
       }
     ],
-    "response_sha256": "170682685d67402ac61b3efb204f8c2517128f561c9aff2b381bbee0bcc56fe8",
-    "retrieved_at": "2026-12-21T06:31:17+00:00",
+    "sha256": "170682685d67402ac61b3efb204f8c2517128f561c9aff2b381bbee0bcc56fe8",
     "bytes": 17971897,
+    "path": "_documents/originals/charm/charm.original.pdf",
+    "retrieved_from": "https://arxiv.org/pdf/2612.30271",
+    "retrieved_at": "2026-12-21T14:56:20+00:00",
+    "text_path": "_documents/originals/charm/charm.text.md",
+    "text_sha256": "62f9c03f8c3cbc3d2b58deb560d81454d8e353701695bb16d505e323b812dc58",
+    "text_bytes": 194381,
+    "text_tool": "pymupdf4llm 2.3",
     "checked": "2026-12-21"
   },
   {
@@ -681,6 +691,10 @@
       {
         "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
         "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
+        "result": "http_403"
       }
     ],
     "checked": "2026-12-21"
@@ -1236,6 +1250,15 @@
         "url": "https://omk.ru/press/news/100748/",
         "result": "http_502",
         "via": "chromium"
+      },
+      {
+        "url": "https://omk.ru/press/news/100748/",
+        "result": "http_503"
+      },
+      {
+        "url": "https://omk.ru/press/news/100748/",
+        "result": "http_502",
+        "via": "chromium"
       }
     ],
     "checked": "2026-12-21"
@@ -1434,6 +1457,10 @@
     "source_url": "https://huggingface.co/google/embeddinggemma-biomed/blob/main/README.md",
     "status": "unavailable",
     "attempts": [
+      {
+        "url": "https://huggingface.co/google/embeddinggemma-biomed/raw/main/README.md",
+        "result": "http_401"
+      },
       {
         "url": "https://huggingface.co/google/embeddinggemma-biomed/raw/main/README.md",
         "result": "http_401"
@@ -1849,6 +1876,15 @@
         "url": "https://www.modelscope.cn/collections/Qwen/Qwen4",
         "result": "short_or_empty",
         "via": "chromium"
+      },
+      {
+        "url": "https://www.modelscope.cn/collections/Qwen/Qwen4",
+        "result": "short_or_empty"
+      },
+      {
+        "url": "https://www.modelscope.cn/collections/Qwen/Qwen4",
+        "result": "short_or_empty",
+        "via": "chromium"
       }
     ],
     "checked": "2026-12-21"
@@ -2190,6 +2226,10 @@
       {
         "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
         "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
+        "result": "http_403"
       }
     ],
     "checked": "2026-12-21"
@@ -2350,6 +2390,10 @@
       {
         "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
         "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
+        "result": "http_403"
       }
     ],
     "checked": "2026-12-21"
@@ -2389,9 +2433,27 @@
       {
         "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
         "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
+        "result": "http_403"
       }
     ],
     "checked": "2026-12-21"
+  },
+  {
+    "id": "te-sla-models",
+    "source_url": "https://huggingface.co/te-sla/models",
+    "status": "verified",
+    "attempts": [],
+    "checked": "2026-12-21",
+    "path": "_documents/feeds/metadata/te-sla-models.json",
+    "bytes": 14866,
+    "sha256": "36ba0fea0b6dee9b0a897e1b6f41a5b00b7bf336d61bf0c5d46d7ad7f35905b8",
+    "retrieved_at": "2026-12-21T14:49:00+00:00",
+    "format": "directory",
+    "retrieved_from": "https://huggingface.co/api/models?author=te-sla&limit=100&full=true",
+    "note": "Список 15 моделей организации te-sla. Orao2 в нём нет"
   },
   {
     "id": "tesla",
@@ -2512,19 +2574,5 @@
     "path": "_documents/originals/xm/xm.original.md",
     "retrieved_from": "https://huggingface.co/te-sla/XLMali/raw/main/README.md",
     "retrieved_at": "2026-12-19T23:21:10+00:00"
-  },
-  {
-    "id": "te-sla-models",
-    "source_url": "https://huggingface.co/te-sla/models",
-    "status": "verified",
-    "attempts": [],
-    "checked": "2026-12-21",
-    "path": "_documents/feeds/metadata/te-sla-models.json",
-    "bytes": 14866,
-    "sha256": "36ba0fea0b6dee9b0a897e1b6f41a5b00b7bf336d61bf0c5d46d7ad7f35905b8",
-    "retrieved_at": "2026-12-21T14:49:00+00:00",
-    "format": "directory",
-    "retrieved_from": "https://huggingface.co/api/models?author=te-sla&limit=100&full=true",
-    "note": "Список 15 моделей организации te-sla. Orao2 в нём нет"
   }
 ]

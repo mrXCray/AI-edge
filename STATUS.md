@@ -19,8 +19,8 @@ generated_by: pages.py
 | | Сейчас | Пояснение |
 | --- | ---: | --- |
 | Разборы | 58 | 14 недель, последняя [2026-W51](weeks/2026-W51.md) открыта |
-| Цитируемые адреса | 159 | с копией 149, без копии 8, отложено по правам 2 |
-| Переводы на русский | 69 | полных 68, частичных 1, около 238 000 слов |
+| Цитируемые адреса | 159 | с копией 151, без копии 8, отложено по правам 0 |
+| Переводы на русский | 70 | полных 69, частичных 1, около 264 000 слов |
 | Источники на русском | 5 | перевод не нужен |
 | Ждут перевода | 23 | сохранены, перевода пока нет |
 | Копии с изъянами | 7 | перевод сделан с неполной копии |
@@ -32,7 +32,7 @@ generated_by: pages.py
 
 | Неделя | Дайджест | Разборы | Источники | Переведено или на русском | Только оригинал | Без копии |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [2026-W51](weeks/2026-W51.md) | [Дайджест 14–20 декабря 2026](digest/2026-W51.md) | 18 | 30 | 22 | 3 | 4 |
+| [2026-W51](weeks/2026-W51.md) | [Дайджест 14–20 декабря 2026](digest/2026-W51.md) | 18 | 30 | 23 | 3 | 3 |
 | [2026-W50](weeks/2026-W50.md) | [Дайджест 7–13 декабря 2026](digest/2026-W50.md) | 4 | 9 | 9 | 0 | 0 |
 | [2026-W49](weeks/2026-W49.md) | [Дайджест 30 ноября — 6 декабря 2026](digest/2026-W49.md) | 4 | 10 | 10 | 0 | 0 |
 | [2026-W48](weeks/2026-W48.md) | [Дайджест 23–29 ноября 2026](digest/2026-W48.md) | 6 | 23 | 13 | 10 | 0 |
@@ -61,12 +61,6 @@ generated_by: pages.py
 | [www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufact](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains) | [Рост маржи у 86% опрошенных производителей с ИИ в производстве](_sources/tcs.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-21 |
 | [huggingface.co/google/embeddinggemma-biomed/blob/main/README.md](https://huggingface.co/google/embeddinggemma-biomed/blob/main/README.md) | [EmbeddingGemma for Biomedicine](_llms/google--embeddinggemma-biomed/index.md) | нужен вход (HTTP 401) | 2026-12-21 |
 | [www.modelscope.cn/collections/Qwen/Qwen4](https://www.modelscope.cn/collections/Qwen/Qwen4) | [Qwen4-35B-A3B](_llms/qwen--qwen4-35b-a3b/index.md) | после загрузки текст не найден | 2026-12-21 |
-
-## Отложено по правам · 1
-
-| Источник | Адреса | Почему |
-| --- | --- | --- |
-| [CHARM · оценка переноса навыков робота на опасные действия](_sources/charm.md) | [arxiv.org/abs/2612.30271](https://arxiv.org/abs/2612.30271) · [arxiv.org/pdf/2612.30271](https://arxiv.org/pdf/2612.30271) | PDF доступен без оплаты. Право повторного размещения не подтверждено. |
 
 ## Копии с изъянами · 7
 
