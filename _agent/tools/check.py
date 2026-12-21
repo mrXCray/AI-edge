@@ -66,10 +66,11 @@ for path in book_files():
             check(str(m.get('date')) <= str(m.get('added')), 'будущее событие')
             for model in m.get('models', []):
                 check('_llms/'+model+'/index.md' in text, 'нет ссылки на '+model)
-            if str(m.get('added')) > FORMAT_FROM:  # _agent/ARTICLE.md
+            if str(m.get('added')) > FORMAT_FROM or m.get('revised'):  # _agent/ARTICLE.md
                 main = re.sub(r'<!-- read -->.*?<!-- /read -->', '', text, flags=re.S).split('\n## Связанные материалы')[0]
                 for part in ARTICLE_PARTS:
                     check(re.search(r'^'+part+r'\s*$', main, re.M) is not None, 'нет раздела '+part)
+            if str(m.get('added')) > FORMAT_FROM:
                 lead = re.sub(r'^#[^\n]*\n|^\d{4}-\d\d-\d\d · [^\n]*\n', '', main.strip(), count=2, flags=re.M)
                 check(len(re.findall(r'\w+', re.sub(r'\]\([^)]*\)', ']', lead))) >= 350, 'разбор короче 350 слов')
         if kind == 'model':
