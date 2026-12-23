@@ -28,7 +28,7 @@ revised: '2026-12-21'
 <!-- read -->
 > **Читать полностью**
 >
-> - [Применение Gemini Titanium в киберзащите](../../_documents/originals/titan/titan.ru.md) · перевод с английского · 16 мин · [оригинал](../../_documents/originals/titan/titan.original.md)
+> - [Применение Gemini Titanium в киберзащите](../../_documents/originals/titan/titan.ru.md) · перевод с английского · 21 мин · [оригинал](../../_documents/originals/titan/titan.original.md)
 <!-- /read -->
 
 Google 16 декабря представила [Gemini Titanium](../../_llms/research--gemini-titanium/index.md), модель для киберзащиты, и открыла её только одобренным партнёрам через новый уровень Fairwind Beacon. Для CISO и владельца разработки важно, что почти все цифры в анонсе получены самим Google или партнёрами по внутренним и закрытым тестам, а доступ ограничен.

@@ -113,3 +113,17 @@ SHA-256 `6fe449a36f8c7aed4e01cfec57dbfe44db8c964086d105595903874a56caffa1`
 | `ibmp-pdf` | работа IBM о слоях на цепных дробях, рисунки 1–3 | 3 | [перевод](../_documents/originals/ibmp-pdf/ibmp-pdf.ru.md) |
 
 Все ролики страницы Genie 4 и руководства занимают около 190 МБ. Сохранён один, адреса остальных перечислены в конце перевода.
+
+## Оставшиеся рисунки страниц и README, 23 декабря 2026
+
+Четвёртая партия. После неё картинки в переводах README открываются без интернета.
+
+| Файлы | Что показано | Файлов | Где вставлено |
+| --- | --- | ---: | --- |
+| `digital-docs/` | Digital.ai Release 26.3, снимки интерфейса | 6 | [перевод документации](../_documents/originals/digital-docs/digital-docs.ru.md) |
+| `deep/deepseek-1214-demo1.mp4` … `demo4.mp4` | DeepSeek-V4.1-Flash-1214: работа в Blender, подбор техники в магазине, две сцены 3D | 4 | [перевод новости](../_documents/originals/deep/deep.ru.md) |
+| [jina-examples.svg](decision/jina-examples.svg) | Два вызова jina-decision-v1 с вероятностями | 1 | [перевод README](../_documents/originals/jind/jind.ru.md) |
+| [qwen38-flash-next-architecture.png](qwen/qwen38-flash-next-architecture.png) | Архитектура Qwen3.8-Flash-Next | 1 | [перевод README Qwen4](../_llms/qwen--qwen4-35b-a3b/readme.ru.md) |
+| [moss-teaser.webp](moss-teaser.webp), [moss-overview.webp](moss-overview.webp) | Образцы MOSS-Image | 2 | [перевод README MOSS-Image](../_llms/openmoss-team--moss-image-base/readme.ru.md) |
+
+Четырнадцать карточек с отзывами о Gemini Titanium содержат только текст, он переведён в [статье Google](../_documents/originals/titan/titan.ru.md). Не сохранены обложки, портреты и стоковые фотографии, а также вторая часть галереи MOSS-Image: на неё стоит ссылка.

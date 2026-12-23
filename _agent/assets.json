@@ -2151,5 +2151,117 @@
     "basis": "Google DeepMind · страница Genie 4, ролик раздела о робототехнике · права у издателя, копия для личного архива",
     "added": "2026-12-23",
     "file_url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/3i1ZuPfXM0CmnNNW/genie4_robotics-demo_light.webm"
+  },
+  {
+    "path": "_media/digital-docs/ai-assistant.png",
+    "url": "https://docs.digital.ai/release/assets/images/ai-assistant-b9c03dff71b02333c4331c000c763053.png",
+    "sha256": "794eb53bc571ee2ecee2bab183610e3679f57c0626987996d4758041675b6f88",
+    "bytes": 572435,
+    "basis": "Digital.ai · документация Release 26.3, снимок интерфейса · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/digital-docs/mcp-tool-input-form.png",
+    "url": "https://docs.digital.ai/release/assets/images/mcp-tool-input-form-beb59de4e578e4411a1d96465b9f1b3a.png",
+    "sha256": "4b76e0cfcdb364e33db43cd5d31bfdf944874b309f7ac627980b1e4451639793",
+    "bytes": 361493,
+    "basis": "Digital.ai · документация Release 26.3, снимок интерфейса · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/digital-docs/timezone-profile.png",
+    "url": "https://docs.digital.ai/release/assets/images/26.3-timezone-profile-setting-for-rn-abae31a35c7f607be586e23ff6005788.png",
+    "sha256": "ccbfc8bed4fab3eb16c06b43fd96036cfad68167c3f65c81f63680ea840c95fb",
+    "bytes": 122056,
+    "basis": "Digital.ai · документация Release 26.3, снимок интерфейса · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/digital-docs/configuration-indicators.png",
+    "url": "https://docs.digital.ai/release/assets/images/configuration-indicator-example-for-rn-c51929d6481be519557a47f88cbb6524.png",
+    "sha256": "67b594dffab5d4b39c5d53e8c1bb7e103c206ec1c679beeb69219a20d9daccf7",
+    "bytes": 308488,
+    "basis": "Digital.ai · документация Release 26.3, снимок интерфейса · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/digital-docs/task-filters.png",
+    "url": "https://docs.digital.ai/release/assets/images/26.3-task-filters-RN-ce585018f218b80db051a9200e12db6e.png",
+    "sha256": "976dee0bdc2956eb7e587586d6ebf5abf97f2aa095be13162c3eca06350dcb16",
+    "bytes": 365472,
+    "basis": "Digital.ai · документация Release 26.3, снимок интерфейса · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/digital-docs/inline-filter.png",
+    "url": "https://docs.digital.ai/release/assets/images/26.3-release-notes-inline-filter-example-fb23c6a9afa5a9eb201c06e3d9e1f016.png",
+    "sha256": "a65bc2c191219dab3a4befa7469615f9948b247a1c40793a56d418ec96fb88a9",
+    "bytes": 243250,
+    "basis": "Digital.ai · документация Release 26.3, снимок интерфейса · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwen/qwen38-flash-next-architecture.png",
+    "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.8-Flash-Next/architecture.png",
+    "sha256": "fb0bdf105c4ca49a5cc6a2033c01cdb8b5a400811558eede4188b0bc469b9eb9",
+    "bytes": 572469,
+    "basis": "Qwen · README Qwen4, схема архитектуры Qwen3.8-Flash-Next · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/moss-teaser.webp",
+    "url": "https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/teaser.webp",
+    "sha256": "47d1ae8ebf4f7dc0db2c85dc7f71f182cd2205b19932211e831e1cb24b17efc1",
+    "bytes": 438380,
+    "basis": "OpenMOSS · README MOSS-Image, коллаж образцов · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/moss-overview.webp",
+    "url": "https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/overview.webp",
+    "sha256": "ae5039bc1ea15b1be43662aabb90539332815230bbc7f56d9481ce53f79131f1",
+    "bytes": 1128906,
+    "basis": "OpenMOSS · README MOSS-Image, галерея образцов · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/decision/jina-examples.svg",
+    "url": "https://raw.githubusercontent.com/jina-ai/security-questions/main/assets/examples.svg",
+    "sha256": "af32120e8ba825813dac3f42a74e07685088dbc851c1d852265e11c8ec1ceb43",
+    "bytes": 11788,
+    "basis": "Jina AI · библиотека security-questions, два вызова модели · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/deep/deepseek-1214-demo1.mp4",
+    "url": "https://api-docs.deepseek.com/img/v4.1_261214_demo1.mp4",
+    "sha256": "79d105f72440df7a966e6fe62e0ff04ba049d5d9dd69e14caa3ece801c667ade",
+    "bytes": 3617669,
+    "basis": "DeepSeek · новость о V4.1-Flash-1214, ролик · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/deep/deepseek-1214-demo2.mp4",
+    "url": "https://api-docs.deepseek.com/img/v4.1_261214_demo2.mp4",
+    "sha256": "8170297504110d00c46281ff5754868b542c7311f8ffc9e2d0835ec8d62bd3f5",
+    "bytes": 3645617,
+    "basis": "DeepSeek · новость о V4.1-Flash-1214, ролик · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/deep/deepseek-1214-demo3.mp4",
+    "url": "https://api-docs.deepseek.com/img/v4.1_261214_demo3.mp4",
+    "sha256": "15a33971c45613e27f0c99449256b2e43d2a6ae6fe3b70c91a3212e78ab19e7c",
+    "bytes": 2810655,
+    "basis": "DeepSeek · новость о V4.1-Flash-1214, ролик · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/deep/deepseek-1214-demo4.mp4",
+    "url": "https://api-docs.deepseek.com/img/v4.1_261214_demo4.mp4",
+    "sha256": "cea648b005e724155a37a142b627107915d969fd3c68eed4a113caea7173df6d",
+    "bytes": 1538551,
+    "basis": "DeepSeek · новость о V4.1-Flash-1214, ролик · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
   }
 ]

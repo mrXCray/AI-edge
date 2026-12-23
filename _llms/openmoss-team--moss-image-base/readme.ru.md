@@ -89,7 +89,7 @@ MOSS-Image нативно поддерживается в [ComfyUI](https://gith
 
 Установите [папку навыка](https://github.com/OpenMOSS/MOSS-Image/tree/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/skills/moss-image-prompt-enhancer) в каталог навыков вашего агента, затем вызовите `$moss-image-prompt-enhancer`, указав идею изображения, желаемый вывод (caption или Layout) и размеры холста. Вставьте скомпилированный результат в положительный промпт MOSS-Image; для Layout используйте те же размеры генерации.
 
-![MOSS-Image-Base and MOSS-Image-SFT](https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/teaser.webp)
+![MOSS-Image-Base and MOSS-Image-SFT](../../_media/moss-teaser.webp)
 
 ## Содержание
 
@@ -126,7 +126,7 @@ MOSS-Image нативно поддерживается в [ComfyUI](https://gith
 
 | MOSS-Image-Base | MOSS-Image-SFT |
 | --- | --- |
-| ![MOSS-Image-Base](https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/comparison/base.webp) | ![MOSS-Image-SFT](https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/comparison/sft.webp) |
+| ![MOSS-Image-Base](../../_media/moss-base.webp) | ![MOSS-Image-SFT](../../_media/moss-sft.webp) |
 
 
 <!-- MOSS-Image-Base uses a 42-layer diffusion transformer, a Qwen3.5-9B text encoder,
@@ -249,7 +249,7 @@ MOSS-Image использует JSON-входы компоновки для уп
 Редактируя текст, описания элементов и ограничивающие рамки, пользователи могут структурированно
 корректировать содержание и композицию изображения.
 
-[![Layout bounding boxes](https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/layout-bboxes.webp)](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/layout-bboxes.svg)
+[![Layout bounding boxes](../../_media/moss-layout-bboxes.webp)](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/layout-bboxes.svg)
 
 Вставьте JSON компоновки в поле Prompt в Gradio, чтобы задать сцену, текст,
 объекты и их положение. В следующем примере используется компоновка `summary`/`items` для холста **1024×1024**.
@@ -297,9 +297,9 @@ Python API передайте `json.dumps(layout, ensure_ascii=False)` как с
 
 ## 🖼️ Галерея примеров
 
-![Examples overview](https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/overview.webp)
+![Examples overview](../../_media/moss-overview.webp)
 
-![Examples overview 2](https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/overview2.webp)
+[Вторая часть галереи у авторов](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/overview2.webp), 4,6 МБ, в книге не сохранена
 
 <a id="citation"></a>
 

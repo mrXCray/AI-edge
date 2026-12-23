@@ -32,7 +32,7 @@ revised: '2026-12-21'
 >
 > - [Digital.ai Release 26.3 включает ИИ-агентов в управляемую корпоративную поставку ПО](../../_documents/originals/digital-press/digital-press.ru.md) · перевод с английского · 7 мин · [оригинал](../../_documents/originals/digital-press/digital-press.original.md)
 > - [Digital.ai Release 26.3 вводит ИИ-агентов в управляемую корпоративную поставку ПО](../../_documents/originals/digital-tw/digital-tw.ru.md) · перевод с китайского · 7 мин · [оригинал](../../_documents/originals/digital-tw/digital-tw.original.md)
-> - [Примечания к выпуску Digital.ai Release 26.3.x](../../_documents/originals/digital-docs/digital-docs.ru.md) · перевод с английского · 45 мин · [оригинал](../../_documents/originals/digital-docs/digital-docs.original.md)
+> - [Примечания к выпуску Digital.ai Release 26.3.x](../../_documents/originals/digital-docs/digital-docs.ru.md) · перевод с английского · 46 мин · [оригинал](../../_documents/originals/digital-docs/digital-docs.original.md)
 <!-- /read -->
 
 Digital.ai 18 ноября объявила о выпуске Release 26.3: платформы оркестрации релизов, в которой ИИ-агенты работают в тех же конвейерах, что люди и автоматизация. Для CISO и ИТ-директора важно не само появление агентов, а вопрос, кто и на каком основании может подтвердить выпуск в промышленную среду, и что из этого остаётся в журнале.

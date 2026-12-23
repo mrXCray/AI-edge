@@ -20,7 +20,7 @@ translator: claude
 
 [Оригинал](digital-docs.original.md) · [Источник](../../../_sources/digital-docs.md)
 
-> Примечание переводчика: перевод страницы документации с примечаниями к выпуску. В заголовках оригинала стоят пустые служебные ссылки-якоря вида `[](https://docs.digital.ai#...)` — они опущены. Названия продуктов, плагинов, задач и полей интерфейса даны в оригинальном написании (в русском тексте при необходимости с пояснением). Строки вида «Action Required If / No Action Required If» оформлены отдельными пунктами.
+> Примечание переводчика: перевод страницы документации с примечаниями к выпуску. В заголовках оригинала стоят пустые служебные ссылки-якоря вида `[](https://docs.digital.ai#...)` — они опущены. Названия продуктов, плагинов, задач и полей интерфейса даны в оригинальном написании (в русском тексте при необходимости с пояснением). Строки вида «Action Required If / No Action Required If» оформлены отдельными пунктами. Шесть снимков интерфейса и списки ссылок, которых не было в текстовой копии, добавлены 23 декабря 2026 года со страницы.
 
 Выпуск Release 26.3 посвящён возможностям ИИ. С Release агенты становятся полноправными участниками конвейеров поставки: полностью управляемыми, воспроизводимыми и масштабируемыми. Познакомьтесь с нашим MCP-сервером, задачами Agent Orchestration и ИИ-чат-ассистентом Release. Эти возможности ИИ доступны как для локальных установок (on-premises), так и для [облачной редакции Release SaaS](https://docs.digital.ai/release/docs/saas/category/release-notes).
 
@@ -114,6 +114,10 @@ Digital.ai Release 26.3 вводит новые возможности ИИ и �
 
 AI Assistant (ранее Ask Release) теперь доступен для локальных (on-premises) экземпляров Release. AI Assistant — это работающий на ИИ ассистент только для чтения, ограниченный правами доступа, который отвечает на вопросы на естественном языке о ваших данных Release, например о статусе, рисках, блокерах и просроченных задачах. При локальной установке вы разворачиваете его через Docker рядом с существующим экземпляром Release. AI Assistant требует Digital.ai Release 26.1.5 или новее со встроенным MCP-сервером, включённым через входящий в комплект плагин Release MCP Tools.
 
+![AI Assistant в Release](../../../_media/digital-docs/ai-assistant.png)
+
+*Панель AI Assistant на главной странице Release. Ассистент предлагает готовые вопросы: почему не удался последний релиз, какие сейчас проблемы, краткая сводка релизов.*
+
 Доступны два варианта развёртывания:
 
 - **Лабораторное развёртывание через Docker (Lab Deployment).** Разворачивает Release, Keycloak, PostgreSQL и сервисы AI Assistant на одном хосте по HTTP для тестирования и демонстраций. Не предназначено для продуктива и не покрывается поддержкой Digital.ai.
@@ -121,7 +125,12 @@ AI Assistant (ранее Ask Release) теперь доступен для ло�
 
 AI Assistant проверен с определённым набором моделей Anthropic и OpenAI. Перед настройкой поставщика моделей сверьтесь со списком поддерживаемых моделей.
 
-Подробнее см. (в оригинале ссылки после слов «For more information, see» отсутствуют).
+Подробнее:
+
+- [AI Assistant](https://docs.digital.ai/release/docs/concept/ai-assistant)
+- [Лабораторное развёртывание через Docker](https://docs.digital.ai/release/docs/concept/ai-assistant-quickstart)
+- [Продуктивное развёртывание через Docker](https://docs.digital.ai/release/docs/concept/ai-assistant-onprem-deployment)
+- [Поддерживаемые модели](https://docs.digital.ai/release/docs/concept/ai-assistant-supported-models)
 
 ### ИИ-агенты
 
@@ -136,7 +145,11 @@ AI Assistant также включает **Task Troubleshooting**, которы�
 
 Видимые вам агенты зависят от ваших прав. Каждый агент соблюдает ваши права в Release, и результаты включают только те данные, которые вам разрешено просматривать.
 
-Подробнее см. (в оригинале ссылки после слов «For more information, see:» отсутствуют).
+Подробнее:
+
+- [Агенты AI Assistant](https://docs.digital.ai/release/docs/concept/ai-assistant/agents)
+- [Reporting Agent](https://docs.digital.ai/release/docs/concept/ai-assistant/reporting-agent)
+- [Task Troubleshooting](https://docs.digital.ai/release/docs/concept/ai-assistant/task-troubleshooting)
 
 ### Release MCP Server
 
@@ -154,6 +167,10 @@ Release MCP Server теперь по умолчанию входит в сост
 - Начиная с Release 26.3, **плагин Release LLM Integration Container** переименован в **плагин Agent Orchestration Container**.
 - Подключение **AI Model: Digital.ai LLM** теперь поддерживает псевдонимы моделей. Поле **Model** переименовано в **Model or Alias** и принимает либо идентификатор модели поставщика, либо системный псевдоним модели, например `dai-chat-general`. Администратор платформы сопоставляет псевдоним со списком моделей поставщиков в порядке приоритета, а сервис Digital.ai LLM Service преобразует его в конкретную модель, так что подключение продолжает работать при смене базовых моделей. Имена системных псевдонимов начинаются с `dai-`.
 - Задача **MCP: Call Tool** теперь отображает форму **Tool input**, сформированную из JSON Schema выбранного инструмента, вместо необработанного JSON-текстового поля. Обязательные поля помечены как обязательные, а поля со значением по умолчанию в схеме заполняются автоматически. Сложные или неподдерживаемые типы схемы, такие как вложенные объекты или композиции `oneOf`/`anyOf`, для соответствующего поля возвращаются к JSON-текстовому полю. Если схему инструмента загрузить не удаётся, для всего свойства Input, как и раньше, показывается необработанное JSON-текстовое поле.
+
+![Форма входных данных инструмента MCP](../../../_media/digital-docs/mcp-tool-input-form.png)
+
+*Форма Tool input для инструмента get_file_contents сервера GitHub MCP: владелец, репозиторий, путь к файлу.*
 
 Подробнее см. [Agent Orchestration Container Plugin](https://docs.digital.ai/release/docs/how-to/container-llm-integration-plugin).
 
@@ -348,6 +365,10 @@ PDF-экспорт пользовательских дашбордов тепе�
 
 YAML-представления релизов и шаблонов, включая предпросмотр кода шаблона и версионирование папок в Git, а также отчёты аудита по-прежнему используют часовой пояс сервера, на котором работает Release. Отчёт аудита содержит сведения об используемом часовом поясе.
 
+![Настройка часового пояса](../../../_media/digital-docs/timezone-profile.png)
+
+*Поле Timezone в региональных настройках профиля.*
+
 Подробнее см. [Timezone](https://docs.digital.ai/release/docs/how-to/configure-profile-settings#timezone).
 
 ### Изменения панели задачи (Task Drawer)
@@ -368,6 +389,10 @@ Release теперь сохраняет несохранённые измене�
 
 - **Синий значок** — предусловие или обработчик сбоя настроен и сохранён.
 - **Оранжевый значок** — в скрипте предусловия или обработчика сбоя есть несохранённые изменения.
+
+![Индикаторы конфигурации](../../../_media/digital-docs/configuration-indicators.png)
+
+*Значки на вкладке Conditions и отметка о несохранённых изменениях.*
 
 Подробнее см. [Managing Tasks with the Task Drawer](https://docs.digital.ai/release/docs/how-to/working-with-tasks-using-new-task-drawer#conditions).
 
@@ -391,11 +416,19 @@ Release теперь сохраняет несохранённые измене�
   - задачи со скриптами (Groovy, Jython, внешние скрипты);
   - интеграционные задачи (например, Agility, Argo CD, Jira, OpenShift).
 
+![Фильтры задач](../../../_media/digital-docs/task-filters.png)
+
+*Фильтры владельца и типа задачи на странице Tasks.*
+
 Подробнее см. [Filtering Tasks](https://docs.digital.ai/release/docs/how-to/using-the-task-overview#filtering-tasks).
 
 #### Встроенная фильтрация
 
 Теперь значение фильтра можно изменить прямо в его «таблетке» (pill). Щёлкните отображаемое значение и выберите новое. Это работает на каждой странице, использующей новые фильтры, включая Releases, Templates, Tasks, Workflow Templates, Workflow Executions и Runners.
+
+![Встроенная фильтрация](../../../_media/digital-docs/inline-filter.png)
+
+*Выбор статуса риска прямо в «таблетке» фильтра на странице Releases.*
 
 ### Сохранение комментариев в диалогах смены статуса
 
@@ -538,7 +571,10 @@ Remote Completion теперь принимает ответы, в которы�
 
 Процесс обновления зависит от вашей текущей и целевой версий Digital.ai Release.
 
-Инструкции по обновлению см. (в оригинале после слов «For upgrade instructions, see:» ссылки отсутствуют).
+Инструкции по обновлению:
+
+- [Обновление Release на JVM](https://docs.digital.ai/release/docs/how-to/upgrade-to-current-version)
+- [Обновление Release на Kubernetes](https://docs.digital.ai/release/docs/xl-platform/operator/xl-op-before-you-begin)
 
 #### Обновлённые системные требования
 

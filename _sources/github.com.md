@@ -101,6 +101,8 @@ generated_by: domains.py
 | [qwenpdf / tech_report.pdf#page=5](https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=5) | [fig03.png](../_media/qwenpdf/fig03.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [qwenpdf / tech_report.pdf#page=7](https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=7) | [fig04.png](../_media/qwenpdf/fig04.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [qwenpdf / tech_report.pdf#page=9](https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=9) | [fig05.png](../_media/qwenpdf/fig05.png) · [копия 2](../_media/qwenpdf/fig06.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [_media / overview.webp](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/overview.webp) | [moss-overview.webp](../_media/moss-overview.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [_media / teaser.webp](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/teaser.webp) | [moss-teaser.webp](../_media/moss-teaser.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 
 ## Исходные CSV из GHLists
 
