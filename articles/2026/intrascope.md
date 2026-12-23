@@ -7,6 +7,8 @@ date_kind: интервью
 sources:
 - https://www.netokracija.rs/intrascope-ai-startap-228125
 - https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/
+- https://intrascope.app/
+- https://fairs.pks.rs/intrascope-ens26/
 languages:
 - sr-Latn
 tags:
@@ -32,6 +34,8 @@ revised: '2026-12-21'
 > **Читать полностью**
 >
 > - [Они делили один аккаунт ChatGPT, а потом создали собственный ИИ-стартап!](../../_documents/originals/neto/neto.ru.md) · перевод с сербского · 2 мин · [оригинал](../../_documents/originals/neto/neto.original.md)
+> - [Intrascope: слой управления ИИ для компаний, главная страница и тарифы](../../_documents/originals/intrascope/intrascope.original.md) · оригинал, перевода пока нет
+> - [Анкета Intrascope на сербском стенде ярмарки](../../_documents/originals/intra-pks/intra-pks.original.md) · оригинал, перевода пока нет
 > - Сербский стартап Intrascope разработал платформу управления ИИ · копии нет: сайт отклоняет загрузку (HTTP 403) · [на сайте](https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/)
 <!-- /read -->
 
@@ -74,10 +78,14 @@ revised: '2026-12-21'
 
 - [Netokracija Srbija](../../_sources/neto.md) · [Интервью о развитии сербской платформы управления ИИ](https://www.netokracija.rs/intrascope-ai-startap-228125)
 - [Društvo za informatiku Srbije](../../_sources/serb.md) · [Сербский стартап Intrascope разработал платформу управления ИИ](https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/)
+- [Intrascope](../../_sources/intrascope.md) · [Intrascope: слой управления ИИ для компаний, главная страница и тарифы](https://intrascope.app/)
+- [Privredna komora Srbije](../../_sources/intra-pks.md) · [Анкета Intrascope на сербском стенде ярмарки](https://fairs.pks.rs/intrascope-ens26/)
 
 <!-- local-sources -->
 ## Локальные копии источников
 
 - [Интервью о развитии сербской платформы управления ИИ](../../_documents/originals/neto/neto.original.md) · [Перевод](../../_documents/originals/neto/neto.ru.md) · Снимок страницы · [www.netokracija.rs](../../_sources/www.netokracija.rs.md)
 - [Сербский стартап Intrascope разработал платформу управления ИИ](https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/) · копии нет, HTTP 403, доступ отклонён · [dis.org.rs](../../_sources/dis.org.rs.md)
+- [Intrascope: слой управления ИИ для компаний, главная страница и тарифы](../../_documents/originals/intrascope/intrascope.original.md) · Снимок страницы · [intrascope.app](../../_sources/intrascope.app.md)
+- [Анкета Intrascope на сербском стенде ярмарки](../../_documents/originals/intra-pks/intra-pks.original.md) · Снимок страницы · [fairs.pks.rs](../../_sources/fairs.pks.rs.md)
 <!-- /local-sources -->

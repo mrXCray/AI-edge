@@ -2143,8 +2143,8 @@
       "original_title": "ОМК благодаря нейросетям стала прогнозировать поломки оборудования на производстве за 12 часов",
       "source_date": "2026-09-24",
       "source_url": "https://omk.ru/press/news/100748/",
-      "original_path": null,
-      "sha256": null,
+      "original_path": "_documents/originals/omk/omk.original.md",
+      "sha256": "138a573c8fcebb37a465cca440b5b5e757803f2067a7e7e4b4db667c974a6f93",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
@@ -2152,7 +2152,14 @@
       "destination": null,
       "articles": [
         "articles/2026/omk.md"
-      ]
+      ],
+      "retrieved_at": "2026-12-23T13:34:36+00:00",
+      "retrieved_from": "https://metallicheckiy-portal.ru/news/2026/9/26/omk_blagodara_neirosetam_stala_prognozirovat_polomki_oborudovania_za_12_chasov",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Текст пресс-релиза ОМК, перепечатан отраслевым порталом 26 сентября. Сайт omk.ru не отвечает",
+        "checked": "2026-12-23"
+      }
     },
     {
       "id": "vk",
@@ -2202,14 +2209,40 @@
     },
     {
       "id": "asi",
-      "status": "unavailable",
+      "status": "ready",
       "source_card": "_sources/asi.md",
-      "language": "zh-Hans",
-      "original_title": "快手科技发布2026年第三季度未经审核财务业绩",
+      "language": "zh-Hant",
+      "original_title": "快手科技發佈2026年第三季度未經審核財務業績",
       "source_date": "2026-11-19",
       "source_url": "https://ir.kuaishou.com/zh-hans/node/11901/pdf",
-      "original_path": null,
-      "sha256": null,
+      "original_path": "_documents/originals/asi/asi.original.md",
+      "sha256": "709e91aeafce9fc2aa0c761edeb413eb75f34a2eaa76a73b552e206613ee441e",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/asi.ru.md",
+      "destination": "_documents/originals/asi/asi.ru.md",
+      "articles": [
+        "articles/2026/kuaishou.md"
+      ],
+      "retrieved_at": "2026-12-23T13:33:53+00:00",
+      "retrieved_from": "https://www.plataformamedia.com/zh-hant/2026/11/19/快手科技發佈2026年第三季度未經審核財務業績/",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Официальный релиз целиком, китайская рассылка PR Newswire (традиционные иероглифы). Загружен с сайта Plataforma Media, сайт Kuaishou отвечает 403",
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "asi-en",
+      "status": "duplicate",
+      "source_card": "_sources/asi.md",
+      "language": "en",
+      "original_title": "Kuaishou Technology Announces Third Quarter 2026 Unaudited Financial Results",
+      "source_date": "2026-11-19",
+      "source_url": "https://macaubusiness.com/kuaishou-technology-announces-third-quarter-2026-unaudited-financial-results/",
+      "original_path": "_documents/originals/asi-en/asi-en.original.md",
+      "sha256": "f59a31e967fdd2ef71037640fbfe3054e57a5dd66706c5b841548730b7150399",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
@@ -2217,7 +2250,10 @@
       "destination": null,
       "articles": [
         "articles/2026/kuaishou.md"
-      ]
+      ],
+      "retrieved_at": "2026-12-23T13:35:07+00:00",
+      "retrieved_from": "https://macaubusiness.com/kuaishou-technology-announces-third-quarter-2026-unaudited-financial-results/",
+      "duplicate_of": "asi"
     },
     {
       "id": "eu-dis",
@@ -4030,6 +4066,131 @@
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
+    },
+    {
+      "id": "tcs-psu",
+      "status": "ready",
+      "source_card": "_sources/tcs-psu.md",
+      "language": "en",
+      "original_title": "TCS Study: 86% of Manufacturers Using AI in Production See Margin Gains",
+      "source_date": "2026-12-16",
+      "source_url": "https://www.psuconnect.in/corporate-news/tcs-study-86-of-manufacturers-using-ai-in-production-see-margin-gains/69505",
+      "original_path": "_documents/originals/tcs-psu/tcs-psu.original.md",
+      "sha256": "2b00881d5f61eb6b723f759195980c5fd0098dbf6ad2f3f46eb113b3d28b617c",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/tcs-psu.ru.md",
+      "destination": "_documents/originals/tcs-psu/tcs-psu.ru.md",
+      "articles": [
+        "articles/2026/tcs-manufacturing.md"
+      ],
+      "retrieved_at": "2026-12-23T13:33:53+00:00",
+      "retrieved_from": "https://www.psuconnect.in/corporate-news/tcs-study-86-of-manufacturers-using-ai-in-production-see-margin-gains/69505",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Изложение исследования редакцией PSU Connect",
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tcs-cxo",
+      "status": "ready",
+      "source_card": "_sources/tcs-cxo.md",
+      "language": "en",
+      "original_title": "Industrial AI Moves to the P&L: 86% of Manufacturers Using AI in Production Report Operating Margin Gains : TCS–AMD Study",
+      "source_date": "2026-12-16",
+      "source_url": "https://cxotoday.com/ai/industrial-ai-moves-to-the-pl-86-of-manufacturers-using-ai-in-production-report-operating-margin-gains-tcs-amd-study/",
+      "original_path": "_documents/originals/tcs-cxo/tcs-cxo.original.md",
+      "sha256": "b54c9059a7882e8cecf54dd7cb6f99583ba8d6316856ad4264ef0cc1f654fb46",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/tcs-cxo.ru.md",
+      "destination": "_documents/originals/tcs-cxo/tcs-cxo.ru.md",
+      "articles": [
+        "articles/2026/tcs-manufacturing.md"
+      ],
+      "retrieved_at": "2026-12-23T13:33:53+00:00",
+      "retrieved_from": "https://cxotoday.com/ai/industrial-ai-moves-to-the-pl-86-of-manufacturers-using-ai-in-production-report-operating-margin-gains-tcs-amd-study/",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Сокращённый пресс-релиз TCS с цитатой, опубликован CXOtoday News Desk",
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "intra-pks",
+      "status": "ready",
+      "source_card": "_sources/intra-pks.md",
+      "language": "en",
+      "original_title": "Intrascope",
+      "source_date": "2026-12-01",
+      "source_url": "https://fairs.pks.rs/intrascope-ens26/",
+      "original_path": "_documents/originals/intra-pks/intra-pks.original.md",
+      "sha256": "4f9163a3f79505ec3a1d6a7b79baa4b3bcce2a42fcb250f4051fe7bd258efb51",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/intra-pks.ru.md",
+      "destination": "_documents/originals/intra-pks/intra-pks.ru.md",
+      "articles": [
+        "articles/2026/intrascope.md"
+      ],
+      "retrieved_at": "2026-12-23T13:35:10+00:00",
+      "retrieved_from": "https://fairs.pks.rs/intrascope-ens26/",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Анкета компании на странице сербского стенда ярмарки, Торгово-промышленная палата Сербии",
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "intrascope",
+      "status": "ready",
+      "source_card": "_sources/intrascope.md",
+      "language": "en",
+      "original_title": "AI Control Layer for Companies | Intrascope",
+      "source_date": null,
+      "source_url": "https://intrascope.app/",
+      "original_path": "_documents/originals/intrascope/intrascope.original.md",
+      "sha256": "e4a9b52ebd940a60b8e6452574b85cd8d7d25bd2e3d243b87022110c87f39d41",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/intrascope.ru.md",
+      "destination": "_documents/originals/intrascope/intrascope.ru.md",
+      "articles": [
+        "articles/2026/intrascope.md"
+      ],
+      "retrieved_at": "2026-12-23T13:35:04+00:00",
+      "retrieved_from": "https://intrascope.app/",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Главная страница продукта с тарифами. Картинки интерфейса не сохранялись",
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ref-bf1a353e4189",
+      "status": "catalog",
+      "source_card": "_sources/qwen.md",
+      "language": "zh-Hans",
+      "original_title": "Qwen4 · Collection · ModelScope",
+      "source_date": null,
+      "source_url": "https://www.modelscope.cn/collections/Qwen/Qwen4",
+      "original_path": "_documents/originals/ref-bf1a353e4189/ref-bf1a353e4189.original.md",
+      "sha256": "21b80baccba5e26c2696c5b1a05940a0f31bb1dbd42e6b1b61cffa28b17c9aba",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": null,
+      "articles": [
+        "articles/2026/qwen.md"
+      ],
+      "retrieved_at": "2026-12-23T13:36:06+00:00",
+      "retrieved_from": "https://www.modelscope.cn/collections/Qwen/Qwen4"
     }
   ]
 }

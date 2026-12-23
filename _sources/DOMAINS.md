@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-23 в реестре 2547 адресов по 60 доменам. Ссылок с локальным файлом, включая метаданные — 2539. Без файла — 8, из них с ошибкой загрузки — 8. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-23 в реестре 2554 адресов по 67 доменам. Ссылок с локальным файлом, включая метаданные — 2548. Без файла — 6, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -30,6 +30,7 @@ generated_by: domains.py
 | [civitai.com](civitai.com.md) | 5 | 5 | 0 | 0 | 0 |
 | [cloud.google.com](cloud.google.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [cms.jina.ai](cms.jina.ai.md) | 6 | 6 | 0 | 0 | 0 |
+| [cxotoday.com](cxotoday.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [d2908q01vomqb2.cloudfront.net](d2908q01vomqb2.cloudfront.net.md) | 7 | 7 | 0 | 0 | 0 |
 | [data.stat.gov.rs](data.stat.gov.rs.md) | 4 | 4 | 0 | 0 | 0 |
 | [deepmind.google](deepmind.google.md) | 2 | 2 | 0 | 0 | 0 |
@@ -38,22 +39,26 @@ generated_by: domains.py
 | [docs.digital.ai](docs.digital.ai.md) | 7 | 7 | 0 | 0 | 0 |
 | [docs.kie.ai](docs.kie.ai.md) | 54 | 54 | 0 | 0 | 0 |
 | [ec.europa.eu](ec.europa.eu.md) | 14 | 14 | 0 | 0 | 0 |
+| [fairs.pks.rs](fairs.pks.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [github.com](github.com.md) | 2183 | 2183 | 0 | 0 | 0 |
-| [huggingface.co](huggingface.co.md) | 63 | 62 | 1 | 0 | 1 |
+| [huggingface.co](huggingface.co.md) | 63 | 63 | 0 | 0 | 0 |
 | [images.ctfassets.net](images.ctfassets.net.md) | 11 | 11 | 0 | 0 | 0 |
-| [ir.kuaishou.com](ir.kuaishou.com.md) | 1 | 0 | 1 | 0 | 1 |
+| [intrascope.app](intrascope.app.md) | 1 | 1 | 0 | 0 | 0 |
+| [ir.kuaishou.com](ir.kuaishou.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [itsamachar.careertoolkit.in](itsamachar.careertoolkit.in.md) | 1 | 1 | 0 | 0 | 0 |
 | [jantascope.in](jantascope.in.md) | 1 | 1 | 0 | 0 | 0 |
 | [jina.ai](jina.ai.md) | 1 | 1 | 0 | 0 | 0 |
 | [kie.ai](kie.ai.md) | 1 | 1 | 0 | 0 | 0 |
 | [kovapi.com](kovapi.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [kw.beijing.gov.cn](kw.beijing.gov.cn.md) | 1 | 1 | 0 | 0 | 0 |
+| [macaubusiness.com](macaubusiness.com.md) | 1 | 1 | 0 | 0 | 0 |
+| [metallicheckiy-portal.ru](metallicheckiy-portal.ru.md) | 1 | 0 | 0 | 0 | 1 |
 | [mistral.ai](mistral.ai.md) | 4 | 4 | 0 | 0 | 0 |
 | [modelscope.cn](modelscope.cn.md) | 2 | 2 | 0 | 0 | 0 |
 | [news.mit.edu](news.mit.edu.md) | 1 | 1 | 0 | 0 | 0 |
 | [news.siemens.com](news.siemens.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [neyrolearn.cloud](neyrolearn.cloud.md) | 3 | 3 | 0 | 0 | 0 |
-| [omk.ru](omk.ru.md) | 1 | 0 | 1 | 0 | 1 |
+| [omk.ru](omk.ru.md) | 1 | 1 | 0 | 0 | 0 |
 | [openai.com](openai.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [portal.tesla.rgf.bg.ac.rs](portal.tesla.rgf.bg.ac.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [presscentar.uns.org.rs](presscentar.uns.org.rs.md) | 1 | 1 | 0 | 0 | 0 |
@@ -69,9 +74,11 @@ generated_by: domains.py
 | [www.bacs.admin.ch](www.bacs.admin.ch.md) | 3 | 3 | 0 | 0 | 0 |
 | [www.istat.it](www.istat.it.md) | 8 | 8 | 0 | 0 | 0 |
 | [www.ithome.com.tw](www.ithome.com.tw.md) | 8 | 8 | 0 | 0 | 0 |
-| [www.modelscope.cn](www.modelscope.cn.md) | 1 | 0 | 1 | 0 | 1 |
+| [www.modelscope.cn](www.modelscope.cn.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.netokracija.rs](www.netokracija.rs.md) | 1 | 1 | 0 | 0 | 0 |
+| [www.plataformamedia.com](www.plataformamedia.com.md) | 1 | 0 | 0 | 0 | 1 |
 | [www.prabhasakshi.com](www.prabhasakshi.com.md) | 1 | 1 | 0 | 0 | 0 |
+| [www.psuconnect.in](www.psuconnect.in.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.qbeyond.de](www.qbeyond.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.research.google](www.research.google.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.rivista.ai](www.rivista.ai.md) | 1 | 1 | 0 | 0 | 0 |
@@ -81,7 +88,7 @@ generated_by: domains.py
 | [www.trendmicro.com](www.trendmicro.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.tum.de](www.tum.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.uns.org.rs](www.uns.org.rs.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 2547 | 2539 | 8 | 0 | 8 |
+| **Всего** | 2554 | 2548 | 4 | 0 | 6 |
 
 ## Границы учёта
 

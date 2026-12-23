@@ -8,6 +8,8 @@ sources:
 - https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains
 - https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf
 - https://itsamachar.careertoolkit.in/tcs-future-ready-manufacturing-study-2026/
+- https://www.psuconnect.in/corporate-news/tcs-study-86-of-manufacturers-using-ai-in-production-see-margin-gains/69505
+- https://cxotoday.com/ai/industrial-ai-moves-to-the-pl-86-of-manufacturers-using-ai-in-production-report-operating-margin-gains-tcs-amd-study/
 languages:
 - en
 - hi
@@ -31,6 +33,8 @@ revised: '2026-12-21'
 > **Читать полностью**
 >
 > - [Исследование TCS: у 86% производителей, применяющих ИИ, выросла маржа](../../_documents/originals/tcs-hi/tcs-hi.ru.md) · перевод с хинди · 3 мин · [оригинал](../../_documents/originals/tcs-hi/tcs-hi.original.md)
+> - [TCS: у 86% производителей с ИИ в производстве выросла маржа](../../_documents/originals/tcs-psu/tcs-psu.original.md) · оригинал, перевода пока нет
+> - [Промышленный ИИ и прибыль: исследование TCS и AMD](../../_documents/originals/tcs-cxo/tcs-cxo.original.md) · оригинал, перевода пока нет
 > - Рост маржи у 86% опрошенных производителей с ИИ в производстве · копии нет: сайт отклоняет загрузку (HTTP 403) · [на сайте](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains)
 > - Исследование готовности промышленности к будущему, 2026 · копии нет: сайт отклоняет загрузку (HTTP 403) · [на сайте](https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf)
 <!-- /read -->
@@ -80,6 +84,8 @@ TCS выпустила пресс-релиз и отчёт Future-Ready Manufact
 - [Tata Consultancy Services](../../_sources/tcs.md) · [Рост маржи у 86% опрошенных производителей с ИИ в производстве](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains)
 - [TCS и AMD](../../_sources/tcs-study.md) · [Исследование готовности промышленности к будущему, 2026](https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf)
 - [IT Samachar](../../_sources/tcs-hi.md) · [По данным TCS, у 86% производителей, применяющих ИИ, выросла маржа](https://itsamachar.careertoolkit.in/tcs-future-ready-manufacturing-study-2026/)
+- [PSU Connect](../../_sources/tcs-psu.md) · [TCS: у 86% производителей с ИИ в производстве выросла маржа](https://www.psuconnect.in/corporate-news/tcs-study-86-of-manufacturers-using-ai-in-production-see-margin-gains/69505)
+- [CXOtoday News Desk](../../_sources/tcs-cxo.md) · [Промышленный ИИ и прибыль: исследование TCS и AMD](https://cxotoday.com/ai/industrial-ai-moves-to-the-pl-86-of-manufacturers-using-ai-in-production-report-operating-margin-gains-tcs-amd-study/)
 
 <!-- local-sources -->
 ## Локальные копии источников
@@ -87,4 +93,6 @@ TCS выпустила пресс-релиз и отчёт Future-Ready Manufact
 - [Рост маржи у 86% опрошенных производителей с ИИ в производстве](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains) · копии нет, HTTP 403, доступ отклонён · [www.tcs.com](../../_sources/www.tcs.com.md)
 - [Исследование готовности промышленности к будущему, 2026](https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf) · копии нет, HTTP 403, доступ отклонён · [www.tcs.com](../../_sources/www.tcs.com.md)
 - [По данным TCS, у 86% производителей, применяющих ИИ, выросла маржа](../../_documents/originals/tcs-hi/tcs-hi.original.md) · [Перевод](../../_documents/originals/tcs-hi/tcs-hi.ru.md) · Снимок страницы · [itsamachar.careertoolkit.in](../../_sources/itsamachar.careertoolkit.in.md)
+- [TCS: у 86% производителей с ИИ в производстве выросла маржа](../../_documents/originals/tcs-psu/tcs-psu.original.md) · Снимок страницы · [www.psuconnect.in](../../_sources/www.psuconnect.in.md)
+- [Промышленный ИИ и прибыль: исследование TCS и AMD](../../_documents/originals/tcs-cxo/tcs-cxo.original.md) · Снимок страницы · [cxotoday.com](../../_sources/cxotoday.com.md)
 <!-- /local-sources -->

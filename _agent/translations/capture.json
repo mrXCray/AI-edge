@@ -34,7 +34,7 @@
   {
     "id": "asi",
     "source_url": "https://ir.kuaishou.com/zh-hans/node/11901/pdf",
-    "status": "unavailable",
+    "status": "verified",
     "attempts": [
       {
         "url": "https://ir.kuaishou.com/zh-hans/node/11901/pdf",
@@ -61,7 +61,16 @@
         "result": "http_403"
       }
     ],
-    "checked": "2026-12-23"
+    "page_title": "快手科技發佈2026年第三季度未經審核財務業績",
+    "format": "web_text",
+    "characters": 14489,
+    "response_sha256": "59e82d5489f5eff4ffd265c75197f469bf4dc7acb1a4e6f70dc1575f13f4f607",
+    "sha256": "709e91aeafce9fc2aa0c761edeb413eb75f34a2eaa76a73b552e206613ee441e",
+    "bytes": 31239,
+    "path": "_documents/originals/asi/asi.original.md",
+    "retrieved_from": "https://www.plataformamedia.com/zh-hant/2026/11/19/快手科技發佈2026年第三季度未經審核財務業績/",
+    "retrieved_at": "2026-12-23T13:33:53+00:00",
+    "note": "Официальный релиз целиком, китайская рассылка PR Newswire (традиционные иероглифы). Загружен с сайта Plataforma Media, сайт Kuaishou отвечает 403"
   },
   {
     "id": "aws",
@@ -1832,7 +1841,7 @@
   {
     "id": "omk",
     "source_url": "https://omk.ru/press/news/100748/",
-    "status": "unavailable",
+    "status": "verified",
     "attempts": [
       {
         "url": "https://omk.ru/press/news/100748/",
@@ -1874,7 +1883,16 @@
         "via": "chromium"
       }
     ],
-    "checked": "2026-12-23"
+    "page_title": "”ОМК” благодаря нейросетям стала прогнозировать поломки оборудования за 12 часов",
+    "format": "web_text",
+    "characters": 2519,
+    "response_sha256": "7f5e82dbfc455edb53bd98a8b8e848bf7af0bb6c7054703dd6138709c27da06b",
+    "sha256": "138a573c8fcebb37a465cca440b5b5e757803f2067a7e7e4b4db667c974a6f93",
+    "bytes": 4624,
+    "path": "_documents/originals/omk/omk.original.md",
+    "retrieved_from": "https://metallicheckiy-portal.ru/news/2026/9/26/omk_blagodara_neirosetam_stala_prognozirovat_polomki_oborudovania_za_12_chasov",
+    "retrieved_at": "2026-12-23T13:34:36+00:00",
+    "note": "Текст пресс-релиза ОМК, перепечатан отраслевым порталом 26 сентября. Сайт omk.ru не отвечает"
   },
   {
     "id": "priv",
@@ -2075,7 +2093,7 @@
   {
     "id": "ref-356885f5f1f8",
     "source_url": "https://huggingface.co/google/embeddinggemma-biomed/blob/main/README.md",
-    "status": "unavailable",
+    "status": "review",
     "attempts": [
       {
         "url": "https://huggingface.co/google/embeddinggemma-biomed/raw/main/README.md",
@@ -2098,7 +2116,15 @@
         "result": "http_401"
       }
     ],
-    "checked": "2026-12-23"
+    "page_title": "google/embeddinggemma-biomed · Hugging Face",
+    "format": "web_text",
+    "characters": 40123,
+    "sha256": "b0dcfb576004cbd233642a796b3641477458008ddfedb5a8ba1b89c18b7ed398",
+    "bytes": 40230,
+    "path": "_documents/originals/embed/embed.original.md",
+    "retrieved_from": "https://huggingface.co/google/embeddinggemma-biomed",
+    "retrieved_at": "2026-12-19T23:26:39+00:00",
+    "note": "Файл README.md отдаётся только после входа. Тот же текст открыт на странице модели и сохранён как embed, сверка со страницей 23 декабря: пропусков нет"
   },
   {
     "id": "ref-36a830bf7b02",
@@ -2482,7 +2508,7 @@
   {
     "id": "ref-bf1a353e4189",
     "source_url": "https://www.modelscope.cn/collections/Qwen/Qwen4",
-    "status": "unavailable",
+    "status": "review",
     "attempts": [
       {
         "url": "https://www.modelscope.cn/collections/Qwen/Qwen4",
@@ -2520,7 +2546,17 @@
         "via": "chromium"
       }
     ],
-    "checked": "2026-12-23"
+    "page_title": "Qwen4 · Collection · ModelScope",
+    "format": "web_text",
+    "characters": 717,
+    "response_sha256": "7e36b19f029a72c12e2f36d6362c802c50fbec5ffc02e48b117a9b09674a5349",
+    "sha256": "21b80baccba5e26c2696c5b1a05940a0f31bb1dbd42e6b1b61cffa28b17c9aba",
+    "bytes": 852,
+    "path": "_documents/originals/ref-bf1a353e4189/ref-bf1a353e4189.original.md",
+    "retrieved_from": "https://www.modelscope.cn/collections/Qwen/Qwen4",
+    "retrieved_at": "2026-12-23T13:36:06+00:00",
+    "note": "Страница отрисована браузером: список из двух моделей",
+    "rendered": "chromium"
   },
   {
     "id": "ref-c08eb3428c9a",
@@ -3263,5 +3299,85 @@
     "path": "_documents/originals/xm/xm.original.md",
     "retrieved_from": "https://huggingface.co/te-sla/XLMali/raw/main/README.md",
     "retrieved_at": "2026-12-19T23:21:10+00:00"
+  },
+  {
+    "id": "tcs-psu",
+    "source_url": "https://www.psuconnect.in/corporate-news/tcs-study-86-of-manufacturers-using-ai-in-production-see-margin-gains/69505",
+    "status": "verified",
+    "attempts": [],
+    "page_title": "TCS Study: 86% of Manufacturers Using AI in Production See Margin Gains",
+    "format": "web_text",
+    "characters": 3449,
+    "response_sha256": "9195288b6d53b98b87259f12fe9f75c2ebc0bb597024a398b80cbb07ba1a5fdb",
+    "sha256": "2b00881d5f61eb6b723f759195980c5fd0098dbf6ad2f3f46eb113b3d28b617c",
+    "bytes": 3451,
+    "path": "_documents/originals/tcs-psu/tcs-psu.original.md",
+    "retrieved_from": "https://www.psuconnect.in/corporate-news/tcs-study-86-of-manufacturers-using-ai-in-production-see-margin-gains/69505",
+    "retrieved_at": "2026-12-23T13:33:53+00:00",
+    "note": "Изложение исследования редакцией PSU Connect"
+  },
+  {
+    "id": "tcs-cxo",
+    "source_url": "https://cxotoday.com/ai/industrial-ai-moves-to-the-pl-86-of-manufacturers-using-ai-in-production-report-operating-margin-gains-tcs-amd-study/",
+    "status": "verified",
+    "attempts": [],
+    "page_title": "Industrial AI Moves to the P&L: 86% of Manufacturers Using AI in Production Report Operating Margin Gains : TCS–AMD Study",
+    "format": "web_text",
+    "characters": 3844,
+    "response_sha256": "6e3a2475c964a7591f088ef70dbdbeac82e4bc87047ab47c3577753b06a72113",
+    "sha256": "b54c9059a7882e8cecf54dd7cb6f99583ba8d6316856ad4264ef0cc1f654fb46",
+    "bytes": 3862,
+    "path": "_documents/originals/tcs-cxo/tcs-cxo.original.md",
+    "retrieved_from": "https://cxotoday.com/ai/industrial-ai-moves-to-the-pl-86-of-manufacturers-using-ai-in-production-report-operating-margin-gains-tcs-amd-study/",
+    "retrieved_at": "2026-12-23T13:33:53+00:00",
+    "note": "Сокращённый пресс-релиз TCS с цитатой, опубликован CXOtoday News Desk"
+  },
+  {
+    "id": "intra-pks",
+    "source_url": "https://fairs.pks.rs/intrascope-ens26/",
+    "status": "verified",
+    "attempts": [],
+    "page_title": "Intrascope",
+    "format": "web_text",
+    "characters": 2053,
+    "response_sha256": "c84186bf179a1d69ac44a27c45acff35b0f4aa8df9d42635cebbdd2e88b54a5b",
+    "sha256": "4f9163a3f79505ec3a1d6a7b79baa4b3bcce2a42fcb250f4051fe7bd258efb51",
+    "bytes": 2054,
+    "path": "_documents/originals/intra-pks/intra-pks.original.md",
+    "retrieved_from": "https://fairs.pks.rs/intrascope-ens26/",
+    "retrieved_at": "2026-12-23T13:35:10+00:00",
+    "note": "Анкета компании на странице сербского стенда ярмарки, Торгово-промышленная палата Сербии"
+  },
+  {
+    "id": "intrascope",
+    "source_url": "https://intrascope.app/",
+    "status": "verified",
+    "attempts": [],
+    "page_title": "AI Control Layer for Companies | Intrascope",
+    "format": "web_text",
+    "characters": 12357,
+    "response_sha256": "c66d502d78b41319ba65ed1fd73a601172f5f949d33871cf6e60599c4c6dcad9",
+    "sha256": "e4a9b52ebd940a60b8e6452574b85cd8d7d25bd2e3d243b87022110c87f39d41",
+    "bytes": 12381,
+    "path": "_documents/originals/intrascope/intrascope.original.md",
+    "retrieved_from": "https://intrascope.app/",
+    "retrieved_at": "2026-12-23T13:35:04+00:00",
+    "note": "Главная страница продукта с тарифами. Картинки интерфейса не сохранялись"
+  },
+  {
+    "id": "asi-en",
+    "source_url": "https://macaubusiness.com/kuaishou-technology-announces-third-quarter-2026-unaudited-financial-results/",
+    "status": "verified",
+    "attempts": [],
+    "page_title": "Kuaishou Technology Announces Third Quarter 2026 Unaudited Financial Results",
+    "format": "web_text",
+    "characters": 41801,
+    "response_sha256": "bffa5e45c5c3e810e577b65a79d565cb31ee60ba3e5372696d1a19776b804b50",
+    "sha256": "f59a31e967fdd2ef71037640fbfe3054e57a5dd66706c5b841548730b7150399",
+    "bytes": 42165,
+    "path": "_documents/originals/asi-en/asi-en.original.md",
+    "retrieved_from": "https://macaubusiness.com/kuaishou-technology-announces-third-quarter-2026-unaudited-financial-results/",
+    "retrieved_at": "2026-12-23T13:35:07+00:00",
+    "note": "Официальная английская версия того же релиза, PR Newswire. Перевод сделан с китайской, термины сверены по этой"
   }
 ]

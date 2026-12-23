@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Qwen4-35B-A3B · Qwen4](https://www.modelscope.cn/collections/Qwen/Qwen4) | Нет | Неизвестно | Текст не извлечён | [в книге](../_llms/qwen--qwen4-35b-a3b/index.md) | 2026-12-20 |
+| [Qwen4-35B-A3B · Qwen4](https://www.modelscope.cn/collections/Qwen/Qwen4) | [Снимок страницы](../_documents/originals/ref-bf1a353e4189/ref-bf1a353e4189.original.md) | Нет | Каталог | [в книге](../_llms/qwen--qwen4-35b-a3b/index.md) | 2026-12-23 |

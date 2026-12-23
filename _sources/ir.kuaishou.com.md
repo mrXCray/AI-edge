@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Неаудированные результаты Kuaishou за III квартал 2026 года](https://ir.kuaishou.com/zh-hans/node/11901/pdf) | Нет | Неизвестно | HTTP 403, доступ отклонён | [asi](asi.md) | 2026-12-20 |
+| [Неаудированные результаты Kuaishou за III квартал 2026 года](https://ir.kuaishou.com/zh-hans/node/11901/pdf) · [файл у автора](https://www.plataformamedia.com/zh-hant/2026/11/19/快手科技發佈2026年第三季度未經審核財務業績/) | [Снимок страницы](../_documents/originals/asi/asi.original.md) | Нет | Полный текст | [asi](asi.md) | 2026-12-23 |

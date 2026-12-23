@@ -19,10 +19,10 @@ generated_by: pages.py
 | | Сейчас | Пояснение |
 | --- | ---: | --- |
 | Разборы | 58 | 14 недель, последняя [2026-W51](weeks/2026-W51.md) открыта |
-| Цитируемые адреса | 202 | с копией 194, без копии 8, отложено по правам 0 |
+| Цитируемые адреса | 209 | с копией 205, без копии 4, отложено по правам 0 |
 | Переводы на русский | 134 | По объёму: полные публикации — 132, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 405 000 слов |
 | Источники на русском | 5 | перевод не нужен |
-| Ждут перевода | 0 | сохранены, перевода пока нет |
+| Ждут перевода | 5 | сохранены, перевода пока нет |
 | Неполные копии | 1 | перевод сделан с того, что сохранено, в число полных не входит |
 | Кандидаты в новости | 1 185 | разные адреса из поиска, ещё не разобраны. Всего найдено 1 213, взято в книгу 28 |
 | Препринты в указателе | 28 685 | библиография, не переводится |
@@ -32,35 +32,31 @@ generated_by: pages.py
 
 | Неделя | Дайджест | Разборы | Источники | Переведено или на русском | Только оригинал | Без копии |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [2026-W51](weeks/2026-W51.md) | [Дайджест 14–20 декабря 2026](digest/2026-W51.md) | 18 | 30 | 23 | 3 | 3 |
+| [2026-W51](weeks/2026-W51.md) | [Дайджест 14–20 декабря 2026](digest/2026-W51.md) | 18 | 32 | 23 | 5 | 3 |
 | [2026-W50](weeks/2026-W50.md) | [Дайджест 7–13 декабря 2026](digest/2026-W50.md) | 4 | 9 | 9 | 0 | 0 |
 | [2026-W49](weeks/2026-W49.md) | [Дайджест 30 ноября — 6 декабря 2026](digest/2026-W49.md) | 4 | 11 | 11 | 0 | 0 |
 | [2026-W48](weeks/2026-W48.md) | [Дайджест 23–29 ноября 2026](digest/2026-W48.md) | 6 | 23 | 17 | 6 | 0 |
-| [2026-W47](weeks/2026-W47.md) | [Дайджест 16–22 ноября 2026](digest/2026-W47.md) | 4 | 8 | 6 | 1 | 1 |
-| [2026-W46](weeks/2026-W46.md) | [Дайджест 9–15 ноября 2026](digest/2026-W46.md) | 3 | 4 | 2 | 1 | 1 |
+| [2026-W47](weeks/2026-W47.md) | [Дайджест 16–22 ноября 2026](digest/2026-W47.md) | 4 | 8 | 6 | 2 | 0 |
+| [2026-W46](weeks/2026-W46.md) | [Дайджест 9–15 ноября 2026](digest/2026-W46.md) | 3 | 6 | 2 | 3 | 1 |
 | [2026-W45](weeks/2026-W45.md) | [Дайджест 2–8 ноября 2026](digest/2026-W45.md) | 3 | 6 | 6 | 0 | 0 |
 | [2026-W44](weeks/2026-W44.md) | [Дайджест 26 октября — 1 ноября 2026](digest/2026-W44.md) | 2 | 4 | 4 | 0 | 0 |
 | [2026-W43](weeks/2026-W43.md) | [Дайджест 19–25 октября 2026](digest/2026-W43.md) | 4 | 7 | 6 | 1 | 0 |
 | [2026-W42](weeks/2026-W42.md) | [Дайджест 12–18 октября 2026](digest/2026-W42.md) | 2 | 4 | 4 | 0 | 0 |
 | [2026-W41](weeks/2026-W41.md) | [Дайджест 5–11 октября 2026](digest/2026-W41.md) | 2 | 2 | 1 | 1 | 0 |
 | [2026-W40](weeks/2026-W40.md) | [Дайджест 28 сентября — 4 октября 2026](digest/2026-W40.md) | 2 | 2 | 2 | 0 | 0 |
-| [2026-W39](weeks/2026-W39.md) | [Дайджест 21–27 сентября 2026](digest/2026-W39.md) | 3 | 2 | 0 | 1 | 1 |
+| [2026-W39](weeks/2026-W39.md) | [Дайджест 21–27 сентября 2026](digest/2026-W39.md) | 3 | 2 | 1 | 1 | 0 |
 | [2026-W38](weeks/2026-W38.md) | [Дайджест 19–20 сентября 2026](digest/2026-W38.md) | 1 | 1 | 0 | 1 | 0 |
 
 «Источники» считаются по разборам недели. Каталоги и описания репозиториев не учитываются. Переводы с неполных копий входят в столбец «Переведено», их список ниже.
 
-## Без копии · 8
+## Без копии · 4
 
 | Адрес | Где цитируется | Причина | Проверено |
 | --- | --- | --- | --- |
-| [ir.kuaishou.com/zh-hans/node/11901/pdf](https://ir.kuaishou.com/zh-hans/node/11901/pdf) | [Неаудированные результаты Kuaishou за III квартал 2026 года](_sources/asi.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-23 |
 | [dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-](https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/) | [Каждое третье предприятие ЕС использовало ИИ в 2026 году](_sources/eu-dis.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-23 |
-| [omk.ru/press/news/100748/](https://omk.ru/press/news/100748/) | [ОМК благодаря нейросетям стала прогнозировать поломки оборудования на производстве за 12 часов](_sources/omk.md) | ошибка сервера (HTTP 502) | 2026-12-23 |
 | [dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upr](https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/) | [Сербский стартап Intrascope разработал платформу управления ИИ](_sources/serb.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-23 |
 | [www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manuf](https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf) | [Исследование готовности промышленности к будущему, 2026](_sources/tcs-study.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-23 |
 | [www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufact](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains) | [Рост маржи у 86% опрошенных производителей с ИИ в производстве](_sources/tcs.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-23 |
-| [huggingface.co/google/embeddinggemma-biomed/blob/main/README.md](https://huggingface.co/google/embeddinggemma-biomed/blob/main/README.md) | [EmbeddingGemma for Biomedicine](_llms/google--embeddinggemma-biomed/index.md) | нужен вход (HTTP 401) | 2026-12-23 |
-| [www.modelscope.cn/collections/Qwen/Qwen4](https://www.modelscope.cn/collections/Qwen/Qwen4) | [Qwen4-35B-A3B](_llms/qwen--qwen4-35b-a3b/index.md) | после загрузки текст не найден | 2026-12-23 |
 
 ## Неполные копии · 1
 
@@ -68,10 +64,15 @@ generated_by: pages.py
 | --- | --- | --- |
 | [Использование ИКТ на предприятиях Сербии](_sources/srs.md) | служебная страница: Страница портала статистики: заголовок, новость, три показателя и список наборов данных. Сами таблицы сохранены как srs-data | [перевод](_documents/originals/srs/srs.ru.md) |
 
-## Ждут перевода · 0
+## Ждут перевода · 5
 
 | Оригинал | Где используется | Слов |
 | --- | --- | ---: |
+| [快手科技發佈2026年第三季度未經審核財務業績](_documents/originals/asi/asi.original.md) | [Неаудированные результаты Kuaishou за III квартал 2026 года](_sources/asi.md) | 1 434 |
+| [Intrascope](_documents/originals/intra-pks/intra-pks.original.md) | [Анкета Intrascope на сербском стенде ярмарки](_sources/intra-pks.md) | 297 |
+| [AI Control Layer for Companies / Intrascope](_documents/originals/intrascope/intrascope.original.md) | [Intrascope: слой управления ИИ для компаний, главная страница и тарифы](_sources/intrascope.md) | 1 973 |
+| [Industrial AI Moves to the P&L: 86% of Manufacturers Using AI in Production Report Operati](_documents/originals/tcs-cxo/tcs-cxo.original.md) | [Промышленный ИИ и прибыль: исследование TCS и AMD](_sources/tcs-cxo.md) | 581 |
+| [TCS Study: 86% of Manufacturers Using AI in Production See Margin Gains](_documents/originals/tcs-psu/tcs-psu.original.md) | [TCS: у 86% производителей с ИИ в производстве выросла маржа](_sources/tcs-psu.md) | 519 |
 
 ## Кандидаты в новости · 1 185
 

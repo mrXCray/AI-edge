@@ -33,8 +33,8 @@ revised: '2026-12-21'
 <!-- read -->
 > **Читать полностью**
 >
+> - [Неаудированные результаты Kuaishou за III квартал 2026 года](../../_documents/originals/asi/asi.original.md) · оригинал, перевода пока нет
 > - [История изменений каталога, API и тарифов](../../_documents/originals/spicy/spicy.5c8fbd44e53f.original.md) · снимок ленты или каталога
-> - Неаудированные результаты Kuaishou за III квартал 2026 года · копии нет: сайт отклоняет загрузку (HTTP 403) · [на сайте](https://ir.kuaishou.com/zh-hans/node/11901/pdf)
 <!-- /read -->
 
 Kuaishou 19 ноября опубликовала неаудированные результаты за третий квартал 2026 года, где описала профессиональное применение видеогенерации Kling. Для ИТ-директора это пример того, что компания называет внедрением, и напоминание, что из квартального отчёта нельзя вычислить окупаемость отдельной модели.
@@ -85,6 +85,6 @@ Kuaishou 19 ноября опубликовала неаудированные �
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Неаудированные результаты Kuaishou за III квартал 2026 года](https://ir.kuaishou.com/zh-hans/node/11901/pdf) · копии нет, HTTP 403, доступ отклонён · [ir.kuaishou.com](../../_sources/ir.kuaishou.com.md)
+- [Неаудированные результаты Kuaishou за III квартал 2026 года](../../_documents/originals/asi/asi.original.md) · Снимок страницы · [у издателя](https://ir.kuaishou.com/zh-hans/node/11901/pdf) · [ir.kuaishou.com](../../_sources/ir.kuaishou.com.md)
 - [История изменений каталога, API и тарифов](../../_documents/originals/spicy/spicy.original.md) · Снимок страницы · [spicyapi.ai](../../_sources/spicyapi.ai.md)
 <!-- /local-sources -->

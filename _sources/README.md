@@ -210,6 +210,10 @@ sources:
 ## Хинди
 
 - [IT Samachar · По данным TCS, у 86% производителей, применяющих ИИ, выросла маржа](tcs-hi.md)
+- [PSU Connect · TCS: у 86% производителей с ИИ в производстве выросла маржа](tcs-psu.md)
+- [CXOtoday News Desk · Промышленный ИИ и прибыль: исследование TCS и AMD](tcs-cxo.md)
+- [Intrascope · Intrascope: слой управления ИИ для компаний, главная страница и тарифы](intrascope.md)
+- [Privredna komora Srbije · Анкета Intrascope на сербском стенде ярмарки](intra-pks.md)
 - [जनतास्कोप · Jantascope · IBM открыла архитектуру CoFrNets](cofrhi.md)
 - [प्रभासाक्षी · Prabhasakshi · По словам Прии Наир, ИИ вдвое сократил цикл разработки продуктов HUL](hul.md)
 
