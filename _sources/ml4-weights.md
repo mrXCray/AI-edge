@@ -22,10 +22,10 @@ Mistral AI · en · 2026-10-29
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [Mistral открыла веса Large 4: сильный код и спорное лидерство в защите](../articles/2026/mistral-weights.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[mistral.ai](mistral.ai.md) · [Снимок · ml4-weights](../_documents/originals/ml4-weights/ml4-weights.original.md)
+[mistral.ai](mistral.ai.md) · [Снимок · ml4-weights](../_documents/originals/ml4-weights/ml4-weights.original.md) · [Перевод](../_documents/originals/ml4-weights/ml4-weights.ru.md)
 <!-- /source-ledger -->

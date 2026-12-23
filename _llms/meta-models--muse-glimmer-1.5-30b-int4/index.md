@@ -6,7 +6,8 @@ id: meta-models--muse-glimmer-1.5-30b-int4
 name: Muse-Glimmer-1.5-30B-INT4
 author: meta-models
 info_url: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4
-research: []
+research:
+- articles/2026/muse-glimmer.md
 repositories:
 - https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4
 parameters:
@@ -25,6 +26,9 @@ history:
   event: repository_created
 - date: '2026-12-19'
   event: catalog_seen
+- date: '2026-12-18'
+  event: related_publication
+  note: articles/2026/muse-glimmer.md
 sources:
 - https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv
@@ -56,3 +60,7 @@ readme_url: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4/blob/ma
 [meta-models/Muse-Glimmer-1.5-30B-INT4](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4) · [Файлы](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4/tree/main) · [Проверить README](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4/blob/main/README.md)
 
 Предварительная карточка. Дата относится к созданию репозитория. Наличие и состав файлов по отдельности не сверены.
+
+## Упоминания и исследования
+
+- 2026-12-18 · [Muse Glimmer 1.5 помещается в одну видеокарту вместе с длинным контекстом](../../articles/2026/muse-glimmer.md)

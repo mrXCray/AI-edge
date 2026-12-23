@@ -22,10 +22,10 @@ Boris Knyazev и соавторы · Weight Space Labs, University of St. Gallen
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [Theta сжимает веса нейросетей вдвое, но теряет часть их точности](../articles/2026/theta.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [weightspacelabs.ai](weightspacelabs.ai.md) · [Снимок · Theta: модель, которую обучили на весах 50 000 нейросетей](../_documents/originals/theta/theta.original.md)
+[arxiv.org](arxiv.org.md) · [weightspacelabs.ai](weightspacelabs.ai.md) · [Снимок · Theta: модель, которую обучили на весах 50 000 нейросетей](../_documents/originals/theta/theta.original.md) · [Перевод](../_documents/originals/theta/theta.ru.md)
 <!-- /source-ledger -->

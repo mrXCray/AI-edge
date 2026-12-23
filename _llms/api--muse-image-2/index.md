@@ -6,7 +6,8 @@ id: api--muse-image-2
 name: Muse Image 2
 author: Meta
 info_url: https://spicyapi.ai/changelog
-research: []
+research:
+- articles/2026/muse-video-2.md
 repositories: []
 parameters:
   total_b: null
@@ -23,6 +24,9 @@ history:
   provider: SpicyAPI
   version: 2026.12.17.1
   detail: Появились генерация и редактирование изображений и пять режимов видео со звуком
+- date: '2026-12-16'
+  event: related_publication
+  note: articles/2026/muse-video-2.md
 sources:
 - https://spicyapi.ai/changelog
 tags:
@@ -43,3 +47,7 @@ providers:
 ## История
 
 - [2026-12-17](../../catalog/services/2026-W51.md) · [SpicyAPI](../../_sources/spicy.md) · Появились генерация и редактирование изображений и пять режимов видео со звуком.
+
+## Упоминания и исследования
+
+- 2026-12-16 · [Muse Video 2 берёт плату и за исходный ролик, а не только за результат](../../articles/2026/muse-video-2.md)

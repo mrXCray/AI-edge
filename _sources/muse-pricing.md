@@ -21,10 +21,10 @@ Meta · en · дата на странице не указана
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [Muse Video 2 берёт плату и за исходный ролик, а не только за результат](../articles/2026/muse-video-2.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[dev.meta.ai](dev.meta.ai.md) · [Снимок · muse-pricing](../_documents/originals/muse-pricing/muse-pricing.original.md)
+[dev.meta.ai](dev.meta.ai.md) · [Снимок · muse-pricing](../_documents/originals/muse-pricing/muse-pricing.original.md) · [Перевод](../_documents/originals/muse-pricing/muse-pricing.ru.md)
 <!-- /source-ledger -->

@@ -22,10 +22,12 @@ Meta Superintelligence Labs · en · 2026-12-18
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [Muse Glimmer 1.5 помещается в одну видеокарту вместе с длинным контекстом](../articles/2026/muse-glimmer.md)
+- [Amazon открыла веса Ergo: быстрая и недорогая модель, но только для текста](../articles/2026/ergo.md)
+- [Meta открыла веса Muse Spark, но запустить модель смогут немногие](../articles/2026/muse-spark-open.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[research.meta.ai](research.meta.ai.md) · [Снимок · glimmer15](../_documents/originals/glimmer15/glimmer15.original.md)
+[research.meta.ai](research.meta.ai.md) · [Снимок · glimmer15](../_documents/originals/glimmer15/glimmer15.original.md) · [Перевод](../_documents/originals/glimmer15/glimmer15.ru.md)
 <!-- /source-ledger -->

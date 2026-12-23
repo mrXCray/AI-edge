@@ -22,10 +22,10 @@ Meta · en · 2026-12-16
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [Muse Video 2 берёт плату и за исходный ролик, а не только за результат](../articles/2026/muse-video-2.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[about.fb.com](about.fb.com.md) · [Снимок · muse-video-fb](../_documents/originals/muse-video-fb/muse-video-fb.original.md)
+[about.fb.com](about.fb.com.md) · [Снимок · muse-video-fb](../_documents/originals/muse-video-fb/muse-video-fb.original.md) · [Перевод](../_documents/originals/muse-video-fb/muse-video-fb.ru.md)
 <!-- /source-ledger -->

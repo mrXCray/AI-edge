@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [TechTimes: 97% от предела относятся к 24 слоям из 93](https://www.techtimes.com/articles/332824/20261221/openai-etched-chip-kernel-hits-97-ceiling-yet-covers-only-24-kimi-k3s-93-layers.htm) | [Снимок страницы](../_documents/originals/etched-tt/etched-tt.original.md) | Нет | Полный текст | [etched-tt](etched-tt.md) | 2026-12-23 |
+| [TechTimes: 97% от предела относятся к 24 слоям из 93](https://www.techtimes.com/articles/332824/20261221/openai-etched-chip-kernel-hits-97-ceiling-yet-covers-only-24-kimi-k3s-93-layers.htm) | [Снимок страницы](../_documents/originals/etched-tt/etched-tt.original.md) · [Перевод](../_documents/originals/etched-tt/etched-tt.ru.md) | Нет | Полный текст | [etched-tt](etched-tt.md) | 2026-12-23 |

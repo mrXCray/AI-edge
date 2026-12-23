@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [TNW: критики считают ограничения Claude защитой от конкурентов](https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus) | [Снимок страницы](../_documents/originals/anth-tnw/anth-tnw.original.md) | Нет | Полный текст | [anth-tnw](anth-tnw.md) | 2026-12-23 |
+| [TNW: критики считают ограничения Claude защитой от конкурентов](https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus) | [Снимок страницы](../_documents/originals/anth-tnw/anth-tnw.original.md) · [Перевод](../_documents/originals/anth-tnw/anth-tnw.ru.md) | Нет | Полный текст | [anth-tnw](anth-tnw.md) | 2026-12-23 |

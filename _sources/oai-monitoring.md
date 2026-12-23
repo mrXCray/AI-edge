@@ -22,10 +22,10 @@ OpenAI · en · 2026-10-29
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [OpenAI сразу замечает около 80% реальных инцидентов со своими агентами](../articles/2026/monitoring.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · oai-monitoring](../_documents/originals/oai-monitoring/oai-monitoring.original.md)
+[openai.com](openai.com.md) · [Снимок · oai-monitoring](../_documents/originals/oai-monitoring/oai-monitoring.original.md) · [Перевод](../_documents/originals/oai-monitoring/oai-monitoring.ru.md)
 <!-- /source-ledger -->

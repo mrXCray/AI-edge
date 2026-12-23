@@ -6,7 +6,8 @@ id: mistralai--mistral-large-4-1t-a52b
 name: Mistral-Large-4-1T-A52B
 author: mistralai
 info_url: https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B
-research: []
+research:
+- articles/2026/mistral-weights.md
 repositories:
 - https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B
 parameters:
@@ -25,6 +26,9 @@ history:
   event: repository_created
 - date: '2026-10-30'
   event: catalog_seen
+- date: '2026-10-29'
+  event: related_publication
+  note: articles/2026/mistral-weights.md
 sources:
 - https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv
@@ -97,3 +101,7 @@ readme_url: https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/R
 [mistralai/Mistral-Large-4-1T-A52B](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B) · [Файлы](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/tree/main) · [Проверить README](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/README.md)
 
 Предварительная карточка. Дата относится к созданию репозитория. Наличие и состав файлов по отдельности не сверены.
+
+## Упоминания и исследования
+
+- 2026-10-29 · [Mistral открыла веса Large 4: сильный код и спорное лидерство в защите](../../articles/2026/mistral-weights.md)

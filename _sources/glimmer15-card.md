@@ -22,10 +22,10 @@ Meta Superintelligence Labs · en · 2026-12-18
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [Muse Glimmer 1.5 помещается в одну видеокарту вместе с длинным контекстом](../articles/2026/muse-glimmer.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Markdown · glimmer15-card](../_documents/originals/glimmer15-card/glimmer15-card.original.md)
+[huggingface.co](huggingface.co.md) · [Markdown · glimmer15-card](../_documents/originals/glimmer15-card/glimmer15-card.original.md) · [Перевод](../_documents/originals/glimmer15-card/glimmer15-card.ru.md)
 <!-- /source-ledger -->

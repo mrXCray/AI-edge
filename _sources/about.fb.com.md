@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Meta встроила Muse Video 2 и Muse Image 2 в свои приложения](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/) | [Снимок страницы](../_documents/originals/muse-video-fb/muse-video-fb.original.md) | Нет | Полный текст | [muse-video-fb](muse-video-fb.md) | 2026-12-23 |
+| [Meta встроила Muse Video 2 и Muse Image 2 в свои приложения](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/) | [Снимок страницы](../_documents/originals/muse-video-fb/muse-video-fb.original.md) · [Перевод](../_documents/originals/muse-video-fb/muse-video-fb.ru.md) | Нет | Полный текст | [muse-video-fb](muse-video-fb.md) | 2026-12-23 |

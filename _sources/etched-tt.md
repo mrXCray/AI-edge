@@ -22,10 +22,10 @@ Mark Rutherford · TechTimes · en · 2026-12-21
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [OpenAI и Etched: 97% от предела относятся к одному ядру, а не ко всей модели](../articles/2026/etched.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.techtimes.com](www.techtimes.com.md) · [Снимок · etched-tt](../_documents/originals/etched-tt/etched-tt.original.md)
+[www.techtimes.com](www.techtimes.com.md) · [Снимок · etched-tt](../_documents/originals/etched-tt/etched-tt.original.md) · [Перевод](../_documents/originals/etched-tt/etched-tt.ru.md)
 <!-- /source-ledger -->

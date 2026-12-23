@@ -22,10 +22,10 @@ Amazon Frontier Model Research · en · 2026-12-01
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [Amazon открыла веса Ergo: быстрая и недорогая модель, но только для текста](../articles/2026/ergo.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Markdown · ergo-card](../_documents/originals/ergo-card/ergo-card.original.md)
+[huggingface.co](huggingface.co.md) · [Markdown · ergo-card](../_documents/originals/ergo-card/ergo-card.original.md) · [Перевод](../_documents/originals/ergo-card/ergo-card.ru.md)
 <!-- /source-ledger -->

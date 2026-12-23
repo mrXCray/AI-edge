@@ -58,8 +58,8 @@
       "kie_events": 2
     },
     "2026-W42": {
-      "articles": 2,
-      "models": 232,
+      "articles": 3,
+      "models": 233,
       "papers": 2364,
       "events": 10,
       "additional_hf": 26602,
@@ -76,7 +76,7 @@
       "additional_hf": 24797
     },
     "2026-W44": {
-      "articles": 2,
+      "articles": 4,
       "models": 244,
       "papers": 2009,
       "events": 11,
@@ -103,7 +103,7 @@
       "additional_hf": 24087
     },
     "2026-W47": {
-      "articles": 4,
+      "articles": 5,
       "models": 276,
       "papers": 2053,
       "events": 9,
@@ -114,7 +114,7 @@
     },
     "2026-W48": {
       "articles": 6,
-      "models": 227,
+      "models": 228,
       "papers": 2326,
       "events": 10,
       "kie_events": 3,
@@ -122,8 +122,8 @@
       "additional_hf": 32524
     },
     "2026-W49": {
-      "articles": 4,
-      "models": 275,
+      "articles": 5,
+      "models": 276,
       "papers": 2659,
       "events": 5,
       "kie_events": 2,
@@ -131,8 +131,8 @@
       "additional_hf": 25383
     },
     "2026-W50": {
-      "articles": 4,
-      "models": 338,
+      "articles": 6,
+      "models": 339,
       "papers": 2248,
       "events": 6,
       "additional_hf": 26926,
@@ -141,7 +141,7 @@
       "kie_new_routes": 1
     },
     "2026-W51": {
-      "articles": 18,
+      "articles": 22,
       "models": 374,
       "papers": 2375,
       "events": 14,
@@ -200,19 +200,19 @@
     "next_week_entries": 2
   },
   "current_totals": {
-    "articles": 58,
+    "articles": 69,
     "week_indexes": 14,
-    "models_and_routes": 3371,
+    "models_and_routes": 3375,
     "arxiv_ids": 29533,
     "code_links": 2710,
     "provider_events": 192,
     "primary_search_queries": 216,
     "search_hits_before_deduplication": 2285,
-    "source_cards": 99,
+    "source_cards": 118,
     "unverified_search_links": 1185,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
-    "model_cards_in_git": 329802
+    "model_cards_in_git": 329806
   },
   "ghlists": {
     "files": 2096,

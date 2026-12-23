@@ -22,10 +22,10 @@ Meta Superintelligence Labs · en · 2026-10-15
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [Meta открыла веса Muse Spark, но запустить модель смогут немногие](../articles/2026/muse-spark-open.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[research.meta.ai](research.meta.ai.md) · [Снимок · spark-open](../_documents/originals/spark-open/spark-open.original.md)
+[research.meta.ai](research.meta.ai.md) · [Снимок · spark-open](../_documents/originals/spark-open/spark-open.original.md) · [Перевод](../_documents/originals/spark-open/spark-open.ru.md)
 <!-- /source-ledger -->

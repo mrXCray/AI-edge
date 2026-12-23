@@ -4,13 +4,6 @@
 
 Published Dec 18, 2026
 
-
-Related articles
-
-- Frontier Red TeamSep 10, 2026[Measuring tactical intelligence targeting and conventional weapons capabilities of AI models](https://www.anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities)
-
-View more
-
 *By Sam McCandlish, Co-Founder and Responsible Scaling Officer*
 
 ### Overview

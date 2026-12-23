@@ -22,10 +22,10 @@ inclusionAI · Ant Group · en · 2026-12-07
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [Ling-3.2-flash открыта по MIT, но для запуска нужны восемь ускорителей](../articles/2026/ling-flash.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Markdown · ling32](../_documents/originals/ling32/ling32.original.md)
+[huggingface.co](huggingface.co.md) · [Markdown · ling32](../_documents/originals/ling32/ling32.original.md) · [Перевод](../_documents/originals/ling32/ling32.ru.md)
 <!-- /source-ledger -->

@@ -9,15 +9,15 @@
 | Неделя | Карточки | С меткой LoRA | Сервисы |
 | --- | ---: | ---: | --- |
 | [2026-W51](../catalog/models/2026-W51.md) | 374 | 29 | [Журнал](../catalog/services/2026-W51.md) |
-| [2026-W50](../catalog/models/2026-W50.md) | 338 | 33 | [Журнал](../catalog/services/2026-W50.md) |
-| [2026-W49](../catalog/models/2026-W49.md) | 275 | 9 | [Журнал](../catalog/services/2026-W49.md) |
-| [2026-W48](../catalog/models/2026-W48.md) | 227 | 6 | [Журнал](../catalog/services/2026-W48.md) |
+| [2026-W50](../catalog/models/2026-W50.md) | 339 | 33 | [Журнал](../catalog/services/2026-W50.md) |
+| [2026-W49](../catalog/models/2026-W49.md) | 276 | 9 | [Журнал](../catalog/services/2026-W49.md) |
+| [2026-W48](../catalog/models/2026-W48.md) | 228 | 6 | [Журнал](../catalog/services/2026-W48.md) |
 | [2026-W47](../catalog/models/2026-W47.md) | 276 | 3 | [Журнал](../catalog/services/2026-W47.md) |
 | [2026-W46](../catalog/models/2026-W46.md) | 255 | 6 | [Журнал](../catalog/services/2026-W46.md) |
 | [2026-W45](../catalog/models/2026-W45.md) | 220 | 4 | [Журнал](../catalog/services/2026-W45.md) |
 | [2026-W44](../catalog/models/2026-W44.md) | 244 | 3 | [Журнал](../catalog/services/2026-W44.md) |
 | [2026-W43](../catalog/models/2026-W43.md) | 201 | 1 | [Журнал](../catalog/services/2026-W43.md) |
-| [2026-W42](../catalog/models/2026-W42.md) | 232 | 3 | [Журнал](../catalog/services/2026-W42.md) |
+| [2026-W42](../catalog/models/2026-W42.md) | 233 | 3 | [Журнал](../catalog/services/2026-W42.md) |
 | [2026-W41](../catalog/models/2026-W41.md) | 168 | 23 | [Журнал](../catalog/services/2026-W41.md) |
 | [2026-W40](../catalog/models/2026-W40.md) | 141 | 2 | [Журнал](../catalog/services/2026-W40.md) |
 | [2026-W39](../catalog/models/2026-W39.md) | 394 | 37 | [Журнал](../catalog/services/2026-W39.md) |
@@ -27,6 +27,7 @@
 
 | Дата | Карточка | Назначение |
 | --- | --- | --- |
+| 2026-10-15 | [Muse Spark Open](meta-models--muse-spark-open-816b-a42b/index.md) | Программирование, вызов инструментов, изображения и видео |
 | 2026-10-16 | [MOSS-Image-Base](openmoss-team--moss-image-base/index.md) | Генерация изображений с текстом и сложной композицией |
 | 2026-10-16 | [MOSS-Image-SFT](openmoss-team--moss-image-sft/index.md) | Генерация изображений с текстом и сложной композицией |
 | 2026-10-17 | [DeepSeek-V4.1-Flash-1017](deepseek-ai--deepseek-v4.1-flash-1017/index.md) | Программирование, работа с изображениями и вызовы инструментов |
@@ -35,6 +36,7 @@
 | 2026-11-04 | [Kimi K3](moonshotai--kimi-k3/index.md) | Длинные мультимодальные запросы и агентные задачи |
 | 2026-11-12 | [01422026 · v1.0](civitai--3048834-3466796/index.md) | Стилевой адаптер LoRA для SD 1.5 |
 | 2026-11-16 | [Apriel Agent Preview](servicenow-ai--apriel-agent-26b-a4b-preview/index.md) | Агент для корпоративных процессов |
+| 2026-11-23 | [Ergo](amazon-fmr--ergo/index.md) | Программирование и офисные задачи с длинным контекстом |
 | 2026-11-24 | [CoFrNets](ibm--cofrnets/index.md) | Семейство нейросетевых слоёв на основе цепных дробей |
 | 2026-11-26 | [Orao2](tesla--orao2/index.md) | Ответы на вопросы и резюмирование на сербском |
 | 2026-11-26 | [Tesla81](te-sla--tesla81/index.md) | Восстановление пропусков в сербском тексте |
@@ -42,6 +44,8 @@
 | 2026-11-26 | [XLMali](te-sla--xlmali/index.md) | Контекстные представления сербского текста |
 | 2026-12-03 | [BEAUTY NSWF](civitai--2250321/index.md) | Портретная фотография и стилизация освещения |
 | 2026-12-03 | [Qwen4-35B-A3B](qwen--qwen4-35b-a3b/index.md) | Длинный контекст и мультимодальные агентные задачи |
+| 2026-12-04 | [Theta-3B](weightspacelabs--theta-3b/index.md) | Сжатие и восстановление весов других нейросетей |
+| 2026-12-07 | [Ling-3.2-flash](inclusionai--ling-3.2-flash/index.md) | Программирование, работа с документами, изображениями и видео |
 | 2026-12-12 | [DeepSeek-V4.1-Flash-1214](deepseek-ai--deepseek-v4.1-flash-1214/index.md) | Программирование, работа с изображениями и вызовы инструментов |
 | 2026-12-12 | [LowPolyStyle](civitai--3054727/index.md) | Стилизация изображений под низкополигональную графику |
 | 2026-12-13 | [Cxy Kiss H3](civitai--3081769/index.md) | Видеоадаптер для мимики и движения лиц |

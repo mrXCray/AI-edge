@@ -22,10 +22,10 @@ Ana Maria Constantin · The Next Web · en · 2026-12-20
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [Anthropic закроет следующему Opus работу над предобучением языковых моделей](../articles/2026/pretraining-limits.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[thenextweb.com](thenextweb.com.md) · [Снимок · anth-tnw](../_documents/originals/anth-tnw/anth-tnw.original.md)
+[thenextweb.com](thenextweb.com.md) · [Снимок · anth-tnw](../_documents/originals/anth-tnw/anth-tnw.original.md) · [Перевод](../_documents/originals/anth-tnw/anth-tnw.ru.md)
 <!-- /source-ledger -->

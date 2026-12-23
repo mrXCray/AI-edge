@@ -22,10 +22,10 @@ OpenAI · en · 2026-12-18
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [OpenAI и Etched: 97% от предела относятся к одному ядру, а не ко всей модели](../articles/2026/etched.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · etched](../_documents/originals/etched/etched.original.md)
+[openai.com](openai.com.md) · [Снимок · etched](../_documents/originals/etched/etched.original.md) · [Перевод](../_documents/originals/etched/etched.ru.md)
 <!-- /source-ledger -->

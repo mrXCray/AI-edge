@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Amazon выпустила открытую модель Ergo](https://www.aboutamazon.com/amazon-ergo) | [Снимок страницы](../_documents/originals/ergo/ergo.original.md) | Нет | Полный текст | [ergo](ergo.md) | 2026-12-23 |
+| [Amazon выпустила открытую модель Ergo](https://www.aboutamazon.com/amazon-ergo) | [Снимок страницы](../_documents/originals/ergo/ergo.original.md) · [Перевод](../_documents/originals/ergo/ergo.ru.md) | Нет | Полный текст | [ergo](ergo.md) | 2026-12-23 |
