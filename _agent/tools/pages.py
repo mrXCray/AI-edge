@@ -18,6 +18,7 @@ Only text between these markers and the generated files is changed. Run after ac
 import datetime, difflib, json, os, re, subprocess, sys
 from collections import Counter, defaultdict
 from pathlib import Path
+from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 import yaml
@@ -530,6 +531,8 @@ for i, u in enumerate(updates):
     for k in SHOWN:
         if c[k]['A'] or c[k]['M']:
             body.append(f'| {k} | {num(c[k]["A"])} | {num(c[k]["M"])} |')
+    if body[-1].startswith('| ---'):
+        body[-2:] = ['Новых материалов нет. Изменены реестры, инструкции или инструменты.']
     body.append('')
     if add['Разборы']:
         body += [f'## Новые разборы · {len(add["Разборы"])}', '']
@@ -564,7 +567,7 @@ written += page('updates/README.md', 'Обновления книги', '\n'.joi
 print('update notes written', written)
 
 # Status
-import archive  # noqa: E402  (imports the capture helpers)
+import accept, archive  # noqa: E402  (what a translation covers, the capture helpers)
 
 extra = read('_agent/translations/extra.json')
 have = archive.known_copies({r['id']: r for r in records}, assets, plan + extra)
@@ -575,7 +578,8 @@ for u, w in cited.items():
     if u in held and u not in have:
         held_cited.setdefault(w, []).append(u)
 st = Counter(j['status'] for j in plan)
-scopes = Counter(j.get('existing_scope') for j in plan if j['status'] == 'translated')
+covers = Counter(accept.kind(j) for j in plan if j['status'] == 'translated')
+covers['abstract'] += sum(bool(j.get('abstract_translation')) for j in plan)
 tr_words = sum(translation(j['existing_translation'])[1] for j in plan
                if j['status'] == 'translated' and (ROOT / j['existing_translation']).is_file())
 done = {j['id'] for j in plan if j['status'] in ('translated', 'russian', 'duplicate', 'catalog')}
@@ -612,14 +616,34 @@ for r in records:
         continue  # another copy of a text that is already translated, e.g. a README on the Hub and on GitHub
     waiting.append((r, words(content) if content else None, cited.get(r['source_url'].split('#')[0])))
 flawed = [j for j in plan if (j.get('original_check') or {}).get('verdict') in BAD]
-leads = []
+CLOSED = {'linked', 'rejected', 'duplicate', 'closed'}
+PROGRESS = ['linked', 'rejected', 'duplicate', 'closed', 'retrieved', 'retry', 'candidate']  # the furthest state counts
+
+
+def canonical(u):
+    s = urlsplit(u.strip())
+    return f'{s.scheme.lower()}://{(s.hostname or "").removeprefix("www.")}{s.path.rstrip("/")}' + (f'?{s.query}' if s.query else '')
+
+
+# One address may be found by several queries and in several logs: count it once, keep every row in its log.
+leads, lead_urls = [], {}
 for p in sorted((ROOT / '_agent/log').glob('*-leads.jsonl')):
-    c = Counter(json.loads(x).get('status') for x in p.read_text(encoding='utf-8').splitlines() if x.strip())
-    leads.append((p.relative_to(ROOT).as_posix(), sum(c.values()), c))
+    items = [json.loads(x) for x in p.read_text(encoding='utf-8').splitlines() if x.strip()]
+    leads.append((p.relative_to(ROOT).as_posix(), len(items), Counter(x.get('status') for x in items)))
+    for x in items:
+        lead_urls.setdefault(canonical(x['url']), []).append(x.get('status'))
+in_book = {canonical(u) for u in cited}
+lead_state = Counter('linked' if u in in_book else min(ss, key=lambda s: PROGRESS.index(s) if s in PROGRESS else 99)
+                     for u, ss in lead_urls.items())
+lead_open = sum(n for s, n in lead_state.items() if s not in CLOSED)
+lead_rows = sum(n for _, n, _ in leads)
 LEAD = {'retrieved': 'текст получен', 'retry': 'повторить загрузку', 'linked': 'взято в книгу',
         'candidate': 'не просмотрено'}
 state = read('_agent/state.json')
 last = sorted(weeks)[-1]
+# «Что нового» leads to the latest update that brought something to read, not to a day of technical commits.
+news = next((u for u in reversed(updates) if any(u['count'][k]['A'] for k in (
+    'Разборы', 'Переводы на русский', 'Копии оригиналов', 'Карточки Hugging Face'))), updates[-1] if updates else None)
 monday = TODAY + datetime.timedelta(days=(7 - TODAY.weekday()) % 7 or 7)
 
 
@@ -628,7 +652,7 @@ def where(w):
 
 
 body = ['# Статус архива', '',
-        '[Книга](README.md) · ' + (f'[Что нового](updates/{updates[-1]["date"]}.md) · ' if updates else '')
+        '[Книга](README.md) · ' + (f'[Что нового](updates/{news["date"]}.md) · ' if news else '')
         + digest_link(last, '.') + ' · [Переводы](_translations/README.md) · [Копии по доменам](_sources/DOMAINS.md)'
         ' · [Журнал и очередь](_agent/QUEUE.md)', '',
         f'На {day(TODAY)}. Следующее обновление: понедельник, {day(monday)}. Сначала агент новостей закрывает '
@@ -639,12 +663,13 @@ body = ['# Статус архива', '',
         f'[{last}](weeks/{last}.md) {"открыта" if weeks[last].get("status") == "partial" else "закрыта"} |',
         f'| Цитируемые адреса | {len(cited)} | с копией {len(cited) - len(missing) - sum(map(len, held_cited.values()))}, без копии '
         f'{len(missing)}, отложено по правам {sum(map(len, held_cited.values()))} |',
-        f'| Переводы на русский | {st["translated"]} | полных {scopes["full"] + scopes["readme"]}, частичных '
-        f'{scopes["partial"]}, около {num(round(tr_words, -3))} слов |',
+        f'| Переводы на русский | {st["translated"]} | {accept.summary(covers)} Всего около '
+        f'{num(round(tr_words, -3))} слов |',
         f'| Источники на русском | {st["russian"]} | перевод не нужен |',
         f'| Ждут перевода | {len(waiting)} | сохранены, перевода пока нет |',
-        f'| Копии с изъянами | {len(flawed)} | перевод сделан с неполной копии |',
-        f'| Кандидаты в новости | {num(sum(n for _, n, _ in leads))} | адреса из поиска, ещё не разобраны |',
+        f'| Неполные копии | {len(flawed)} | перевод сделан с того, что сохранено, в число полных не входит |',
+        f'| Кандидаты в новости | {num(lead_open)} | разные адреса из поиска, ещё не разобраны. Всего найдено '
+        f'{num(len(lead_urls))}, взято в книгу {num(lead_state["linked"])} |',
         f'| Препринты в указателе | {num(state["current_totals"]["arxiv_ids"])} | библиография, не переводится |',
         f'| Карточки моделей | {num(state["current_totals"]["model_cards_in_git"])} | основных '
         f'{num(state["current_totals"]["models_and_routes"])}, остальные из выгрузок Hugging Face |', '',
@@ -655,7 +680,8 @@ for w in sorted(weeks, reverse=True):
     k = Counter(e['kind'] for e in es.values())
     body.append(f'| [{w}](weeks/{w}.md) | {digest_link(w, ".")} | {len(week_articles.get(w, []))} | {len(es)} | '
                 f'{k["tr"] + k["ru"]} | {k["orig"] + k["catalog"]} | {k["missing"] + k["hold"]} |')
-body += ['', '«Источники» считаются по разборам недели. Каталоги и описания репозиториев не учитываются.', '',
+body += ['', '«Источники» считаются по разборам недели. Каталоги и описания репозиториев не учитываются. Переводы с '
+         'неполных копий входят в столбец «Переведено», их список ниже.', '',
          f'## Без копии · {len(missing)}', '', '| Адрес | Где цитируется | Причина | Проверено |', '| --- | --- | --- | --- |']
 for u, w in missing:
     r = rec_by_url.get(u)
@@ -665,7 +691,7 @@ if held_cited:
     body += ['', f'## Отложено по правам · {len(held_cited)}', '', '| Источник | Адреса | Почему |', '| --- | --- | --- |']
     body += [f'| {where(w)} | ' + ' · '.join(f'[{clean(u.split("//")[-1])}]({u})' for u in us)
              + f' | {clean(held[us[0]].get("note", ""))} |' for w, us in held_cited.items()]
-body += ['', f'## Копии с изъянами · {len(flawed)}', '', '| Источник | Что не так | Перевод |', '| --- | --- | --- |']
+body += ['', f'## Неполные копии · {len(flawed)}', '', '| Источник | Что не так | Перевод |', '| --- | --- | --- |']
 for j in flawed:
     card = j.get('source_card')
     t = where(card) if card else j['id']
@@ -675,7 +701,12 @@ body += ['', f'## Ждут перевода · {len(waiting)}', '', '| Ориг�
 for r, n, w in sorted(waiting, key=lambda x: (x[2] or '', x[0]['id'])):
     t = clean(r.get('page_title') or r['source_url'].split('//')[-1])[:90]
     body.append(f'| [{t}]({r["path"]}) | {where(w)} | {num(n) if n is not None else "—"} |')
-body += ['', '## Кандидаты в новости', '', '| Реестр | Адресов | Состояние |', '| --- | ---: | --- |']
+body += ['', f'## Кандидаты в новости · {num(lead_open)}', '',
+         f'В журналах {num(lead_rows)} {plural(lead_rows, "строка", "строки", "строк")} и {num(len(lead_urls))} разных '
+         f'{plural(len(lead_urls), "адрес", "адреса", "адресов")}: один адрес попадает в несколько журналов, если его '
+         'нашли повторно. Запросы, по которым он найден, записаны в поле `queries` каждой строки. Состояние разных '
+         'адресов: ' + ', '.join(f'{LEAD.get(k, k)} {num(v)}' for k, v in lead_state.most_common()) + '.', '',
+         '| Журнал | Строк | Состояние |', '| --- | ---: | --- |']
 for p, n, c in leads:
     body.append(f'| [{p.rsplit("/", 1)[-1]}]({p}) | {num(n)} | '
                 + ', '.join(f'{LEAD.get(k, k)} {num(v)}' for k, v in c.most_common()) + ' |')
@@ -684,8 +715,8 @@ print('status written', page('STATUS.md', 'Статус архива', '\n'.join
 
 # Front page, week list, sections and week pages
 copies = len(cited) - len(missing) - sum(map(len, held_cited.values()))
-if updates:
-    u = updates[-1]
+if news:
+    u = news
     c = u['count']
     parts = [f'{num(c[k]["A"])} {plural(c[k]["A"], *label)}' for k, label in (
         ('Разборы', ('разбор', 'разбора', 'разборов')), ('Переводы на русский', ('перевод', 'перевода', 'переводов')),
@@ -697,15 +728,15 @@ if updates:
     block = '\n'.join([
         '<!-- latest -->',
         f'**{span(first, weeks[last]["period_end"])}** · обновляется по понедельникам · последнее обновление '
-        f'{day(u["date"])}', '', '## Читать', '',
+        f'{day(updates[-1]["date"])}', '', '## Читать', '',
         f'- **[Дайджест недели · {span(weeks[last]["period_start"], weeks[last]["period_end"])}](digest/{last}.md)**. '
         f'{n} {plural(n, "разбор", "разбора", "разборов")} одним текстом, под каждым ссылки на полные переводы '
         f'первоисточников, их {nt}.' + (' Неделя ещё дополняется.' if weeks[last].get('status') == 'partial' else ''),
         f'- **[Что нового](updates/{u["date"]})** в обновлении {day(u["date"])}'
         + (f': {", ".join(parts)}.' if parts else '.'),
         f'- **[Статус архива](STATUS.md)**. Сохранено {copies} из {len(cited)} цитируемых адресов, переведено '
-        f'{st["translated"]} {plural(st["translated"], "материал", "материала", "материалов")}, ждут перевода '
-        f'{len(waiting)}.', '<!-- /latest -->', ''])
+        f'{st["translated"]} {plural(st["translated"], "материал", "материала", "материалов")}, '
+        f'{covers["flawed"]} из них с неполных копий, ждут перевода {len(waiting)}.', '<!-- /latest -->', ''])
     block = block.replace(f'(updates/{u["date"]})', f'(updates/{u["date"]}.md)')
     p = ROOT / 'README.md'
     t = p.read_text(encoding='utf-8')

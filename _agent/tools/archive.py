@@ -3,7 +3,7 @@
 Run from the root of a checkout after the weekly news pass:
 
     python3 _agent/tools/archive.py            # download what is missing, convert PDFs
-    python3 _agent/tools/archive.py --dry-run  # only list what is missing
+    python3 _agent/tools/archive.py --dry-run  # only list what is missing or saved incompletely
 
 Python 3.11+, lxml, trafilatura 2.0.0, pymupdf4llm. Pages that need JavaScript are opened in
 headless Chromium through Node and Playwright when they are installed. Pages behind a bot check,
@@ -11,7 +11,9 @@ a login or a paywall are not worked around: the attempt is logged and the addres
 An address with `"hold": true` in _agent/translations/access.json (rights not confirmed) is skipped.
 
 The download, safety checks and file naming come from snapshot_sources.py. New copies get the
-status `review` in _agent/translations/capture.json. After the run, execute domains.py and check.py.
+status `review` in _agent/translations/capture.json. A translation job that waited for its original gets
+the saved file and the status `review`. Earlier editions stay on disk and in `previous`. After the run,
+look at `domains.py --dry-run`, then execute domains.py and check.py.
 """
 import datetime, hashlib, json, os, re, shutil, subprocess, sys
 from pathlib import Path
@@ -78,6 +80,12 @@ def cited_urls():
     return urls
 
 
+def same_work(u):
+    """Addresses of the same text: arXiv serves one work and edition as abs and pdf."""
+    m = re.fullmatch(r'https?://(?:www\.)?arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5}(?:v\d+)?)(?:\.pdf)?/?', u)
+    return {f'https://arxiv.org/{x}/{m[1]}' for x in ('abs', 'pdf')} | {u} if m else {u}
+
+
 def known_copies(records, assets, jobs):
     have = set()
     for r in records.values():
@@ -92,7 +100,20 @@ def known_copies(records, assets, jobs):
     for j in jobs:
         if j.get('original_path') and (ROOT / j['original_path']).is_file():
             have.add(j['source_url'].split('#')[0])
-    return have
+    return set().union(*map(same_work, have)) if have else have
+
+
+def incomplete_copies(records, jobs):
+    """Saved originals that are not the whole document: (id, path, reason)."""
+    out = {}
+    for r in records.values():
+        if r.get('path') and r.get('status') in ('incomplete', 'partial'):
+            out[r['id']] = (r['path'], r.get('note') or r['status'])
+    for j in jobs:
+        check = j.get('original_check') or {}
+        if j.get('original_path') and check.get('verdict', 'complete') != 'complete':
+            out[j['id']] = (j['original_path'], f'{check["verdict"]}: {check.get("note", "")}')
+    return sorted((k, *v) for k, v in out.items())
 
 
 def render(url):
@@ -219,9 +240,20 @@ def primary_sources():
 
 
 def add_jobs(plan, records):
-    """A translation job for every source card whose original is saved and that has no job yet."""
-    have = {j['id'] for j in plan['jobs']}
+    """A translation job for every source card whose original is saved and that has no job yet.
+
+    A job left without a file by an earlier failure gets the file and waits for the check.
+    """
+    have = {j['id']: j for j in plan['jobs']}
     added = []
+    for k, j in have.items():
+        rec = records.get(k)
+        if j['status'] in ('unavailable', 'pending') and not j.get('original_path') and rec and rec.get('path'):
+            j.update(status='russian' if j.get('language') == 'ru' else 'review', original_path=rec['path'], sha256=rec['sha256'],
+                     retrieved_at=rec.get('retrieved_at'), retrieved_from=rec.get('retrieved_from'))
+            if j['status'] == 'review' and not j.get('destination'):
+                j['destination'] = f'_documents/originals/{k}/{k}.ru.md'
+            added.append(k)
     for u, k in primary_sources().items():
         rec = records.get(k)
         if k in have or not rec or not rec.get('path'):
@@ -252,12 +284,20 @@ def main(dry=False):
     overrides = read(A / 'access.json')['overrides']
     held = {u for u, o in overrides.items() if o.get('hold')}
     held |= {o['evidence'] for o in overrides.values() if o.get('hold') and o.get('evidence')}
-    missing = [(u, w) for u, w in cited_urls().items()
-               if u not in have and u not in held and not any(f in u for f in FEEDS)]
+    missing, listed = [], set()
+    for u, w in cited_urls().items():
+        if u in have or u in held or u in listed or any(f in u for f in FEEDS):
+            continue
+        missing.append((u, w))
+        listed |= same_work(u)
+    partial = incomplete_copies(records, plan['jobs'])
     today = str(datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date())
     print('Cited addresses without a local copy:', len(missing))
     for u, w in missing:
         print('  ', u, '←', w)
+    print('Saved copies that are not complete, a new run does not repeat them:', len(partial))
+    for k, path, why in partial:
+        print('  ', k, path, '—', why)
     if dry:
         return
     primary = primary_sources()
@@ -274,20 +314,27 @@ def main(dry=False):
         rec = capture_with_render(job)
         prior = records.get(rec['id'], {})
         rec['attempts'] = prior.get('attempts', []) + rec['attempts']
-        if not rec.get('path'):
+        got = rec.get('path')
+        if prior.get('path') and not got:  # a failed attempt does not replace a saved copy
+            rec = dict(prior, attempts=rec['attempts'])
+        else:
+            for k in ('page_title', 'author', 'language', 'previous'):
+                if prior.get(k) and not rec.get(k):
+                    rec[k] = prior[k]
+            if prior.get('path') and prior['path'] != got:
+                rec['previous'] = rec.get('previous', []) + [{k: prior.get(k) for k in ('path', 'sha256', 'retrieved_at')}]
+        if not got:
             rec['checked'] = today
-            for k in ('page_title', 'author', 'language'):
-                if prior.get(k):
-                    rec.setdefault(k, prior[k])
         records[rec['id']] = rec
-        print(('saved ' + rec['path']) if rec.get('path') else ('failed ' + rec['attempts'][-1]['result']), u)
+        print(('saved ' + got) if got else ('failed ' + rec['attempts'][-1]['result']), u)
     converted = convert_pdfs(records, assets)
     added = add_jobs(plan, records)
     (A / 'capture.json').write_text(json.dumps(sorted(records.values(), key=lambda x: x['id']), ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    (ROOT / '_agent/assets.json').write_text(json.dumps(assets, ensure_ascii=False) + '\n', encoding='utf-8')
+    if converted:
+        (ROOT / '_agent/assets.json').write_text(json.dumps(assets, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     if added:
         (A / 'jobs.json').write_text(json.dumps(plan, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print('PDF converted:', converted, '· new translation jobs:', len(added), ' '.join(added))
+    print('PDF converted:', converted, '· translation jobs added or given a file:', len(added), ' '.join(added))
 
 
 if __name__ == '__main__':

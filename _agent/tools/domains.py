@@ -1,11 +1,19 @@
-"""Build the Obsidian source tables from editorial records. Run from a complete checkout.
+"""Add new sources to the Obsidian tables by domain. Run from a complete checkout.
+
+    python3 _agent/tools/domains.py --dry-run  # show the lines that would be added or replaced
+    python3 _agent/tools/domains.py
+
+Existing rows, notes and links are kept: the script adds rows for new addresses, replaces a row whose
+copy was missing and is now saved, and appends a link when a newer edition is saved. DOMAINS.md is counted
+from the resulting tables. Nothing is written when any file would lose a link. Safe to repeat.
+
 Manual access overrides in _agent/translations/access.json are keyed by URL.
 Keys: paid (true/false/null), note, checked (ISO), evidence (URL), login (true/false).
 """
 from pathlib import Path
 from urllib.parse import urlsplit
 from collections import defaultdict, Counter
-import json,re,yaml
+import datetime,json,re,sys,yaml
 ROOT=Path(__file__).resolve().parents[2]
 S=ROOT/'_sources'
 A=ROOT/'_agent/translations'
@@ -18,16 +26,22 @@ def host(u):
     assert h and re.fullmatch('[a-z0-9.-]+',h) and '..' not in h and '.' in h
     return h
 def link(title,url):return '['+clean(title)+']('+address(url)+')'
-def write(p,title,lines):
-    added=front(p)['added'] if p.exists() else today
-    if p.exists() and front(p).get('generated_by')!='domains.py':raise RuntimeError('manual file: '+str(p))
-    header={'kind':'index','title':title,'added':str(added),'sources':[],'tags':['source','catalog'],'generated_by':'domains.py'}
-    p.write_text('---\n'+yaml.safe_dump(header,allow_unicode=True,sort_keys=False)+'---\n\n# '+title+'\n\n'+'\n'.join(lines).rstrip()+'\n',encoding='utf-8')
+DRY='--dry-run' in sys.argv
+today=str(datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date())
+out={}
+def current(p):return out[p] if p in out else p.read_text(encoding='utf-8') if p.exists() else ''
+def targets(text):return set(re.findall(r'\]\(([^)\s]+)\)',text))
+def new_page(title,lines):
+    header={'kind':'index','title':title,'added':today,'sources':[],'tags':['source','catalog'],'generated_by':'domains.py'}
+    return '---\n'+yaml.safe_dump(header,allow_unicode=True,sort_keys=False)+'---\n\n# '+title+'\n\n'+'\n'.join(lines).rstrip()+'\n'
 access=read(A/'access.json')
-today=access['checked']
 sources={p.stem:front(p) for p in sorted(S.glob('*.md')) if front(p).get('kind')=='source'}
 jobs={j['id']:j for j in read(A/'jobs.json')['jobs']}
-records={r['source_url']:r for r in read(A/'capture.json')}
+captured=read(A/'capture.json')
+records={r['source_url']:r for r in captured}
+editions=defaultdict(set)  # every saved file of an address, earlier editions included
+for r in captured:
+    editions[r['source_url']].update(x['path'] for x in [r,*r.get('previous',[])] if x.get('path'))
 files=defaultdict(list)
 for item in read(ROOT/'_agent/assets.json'):files[item['url']].append(item)
 cards=defaultdict(list)
@@ -81,19 +95,22 @@ for c in list(records.values()):
     alt=raw.replace('/raw/main/README.md','/blob/main/README.md')
     if alt!=raw and alt in titles and alt not in records:records[alt]=c
 def local(u):
-    if u in files:return [f['path'] for f in files[u]]
-    return [records[u]['path']] if records.get(u,{}).get('path') else []
-job_by_url={j['source_url']:j for j in jobs.values()}
-def companions(u):
-    """Markdown version of a PDF and an accepted Russian translation, as (label, path) pairs."""
-    out=[]
-    item=records.get(u) or (files[u][0] if u in files else {})
-    if item.get('text_path'):out.append(('Markdown',item['text_path']))
-    j=jobs.get(records.get(u,{}).get('id')) or job_by_url.get(u) or {}
+    """Saved files of an address: the captured document first, then attachments."""
+    first=[records[u]['path']] if records.get(u,{}).get('path') else []
+    return first+[f['path'] for f in files.get(u,[]) if f['path'] not in first]
+versions={x['path']:x['text_path'] for x in captured+[f for fs in files.values() for f in fs] if x.get('path') and x.get('text_path')}
+translated={}
+for j in jobs.values():
     t=j.get('existing_translation')
     if j.get('status')=='translated' and t and (ROOT/t).is_file():
-        out.append(('Перевод' if j.get('existing_scope')!='partial' else 'Перевод части',t))
-    return out
+        for path in [j.get('original_path'),*j.get('also_at',[])]:translated[path]=('Перевод части' if j.get('existing_scope')=='partial' else 'Перевод',t)
+def companions(u):
+    """Markdown version of a PDF and an accepted Russian translation, as (label, path) pairs."""
+    pairs=[]
+    for path in local(u):
+        pairs+=[('Таблицы' if versions[path].endswith('.tables.text.md') else 'Markdown',versions[path])] if path in versions else []
+        pairs+=[translated[path]] if path in translated else []
+    return list(dict.fromkeys(pairs))
 def reason(c):
     if not c.get('attempts'):return ''
     s=c['attempts'][-1]['result']
@@ -120,7 +137,8 @@ def row(u):
     if not refs and u in files:refs=link('вложения','../_agent/assets.json')
     note=''
     if saved:
-        if c.get('pages'):label='PDF, '+str(c['pages'])+' стр.'
+        if c.get('path','').endswith('.pdf') and not c.get('pages'):label='PDF'
+        elif c.get('pages'):label='PDF, '+str(c['pages'])+' стр.'
         elif c.get('format')=='web_text':label='Снимок страницы'
         elif c.get('format')=='source_data':label=Path(saved[0]).suffix.upper()[1:]
         elif c.get('format') in ('directory','repository','civitai'):label='Метаданные JSON'
@@ -145,73 +163,158 @@ def row(u):
 hosts=defaultdict(list)
 for u in sorted(titles):hosts[host(u)].append(u)
 def daily(glob):
-    return ' · '.join(link(p.stem if p.name!='README.md' else p.parent.name,'../'+p.relative_to(ROOT).as_posix()) for p in sorted(ROOT.glob(glob)))
+    return [link(p.stem if p.name!='README.md' else p.parent.name,'../'+p.relative_to(ROOT).as_posix()) for p in sorted(ROOT.glob(glob))]
+def cells(line):return [x.strip() for x in re.split(r'(?<!\\)\|',line)[1:-1]]
+def table(lines,head):
+    """First and last line numbers of the rows under a table header."""
+    i=next(n for n,x in enumerate(lines) if x.startswith(head))+2
+    j=i
+    while j<len(lines) and lines[j].startswith('|'):j+=1
+    return i,j
+def merge(lines,head,items):
+    """Add rows for (address, generated row, saved path or None) and keep the rows that are there."""
+    i,j=table(lines,head)
+    rows=lines[i:j]
+    where={u:n for n,row in enumerate(rows) for u in targets(cells(row)[0])}
+    fresh=[]
+    for u,line,path in items:
+        n=where.get(address(u))
+        if n is None:
+            fresh.append(line)
+            where.update({x:len(rows)+len(fresh)-1 for x in targets(cells(line)[0])})
+        elif path and n<len(rows):
+            row=rows[n]
+            if cells(row)[1]=='Нет':
+                kept=[x for x in targets(row) if x not in targets(line)]
+                rows[n]=line if not kept else line[:-2]+' · '+' · '.join('['+(host(x) if '://' in x else x)+']('+x+')' for x in kept)+' |'
+            elif '](../'+path+')' not in row and records.get(u,{}).get('path')==path:
+                parts=re.split(r'(?<!\\)\|',row)
+                parts[2]=parts[2].rstrip()+' · '+link('Редакция '+records[u].get('retrieved_at','')[:10],'../'+path)+' '
+                rows[n]='|'.join(parts)
+    lines[i:j]=rows+fresh
+def extend(lines,title,links):
+    """Append the missing links to the line under a bold title."""
+    n=next(n for n,x in enumerate(lines) if x==title)+2
+    have=targets('\n'.join(lines))
+    add=[x for x in links if not targets(x)<=have]
+    if add:lines[n]=' · '.join([lines[n],*add])
+HEAD='| Материал |'
+HOURS='| Окно UTC и ссылка на CSV |'
+def hour_rows():
+    for u,(day,hour,p) in sorted(csv.items()):
+        loc='_documents/feeds/hours/'+u.split('/')[-1]
+        copied=(ROOT/loc).is_file()
+        yield u,'| '+link(day+' '+hour,u)+' | '+(link('CSV','../'+loc) if copied else 'Нет')+' | Нет | '+link(p.stem[-3:],'../'+p.relative_to(ROOT).as_posix())+' |',loc if copied else None
+SECTIONS={'arxiv.org':[('**Работы и код по дням**','catalog/papers/????-??-??.md')],'github.com':[('**Работы и код по дням**','catalog/papers/????-??-??.md')],
+          'huggingface.co':[('**Модели по неделям**','catalog/models/????-W??.md'),('**Импорт по дням**','_llms/hf/*/README.md')]}
 summary=[]
 totals=Counter()
-for h,urls in sorted(hosts.items()):
-    rows=[];cnt=Counter()
-    for u in urls:
+manual={p.stem for p in S.glob('*.md') if p.name!='DOMAINS.md' and front(p).get('generated_by')=='domains.py'}
+for h in sorted(set(hosts)|manual):
+    p=S/(h+'.md')
+    if p.exists() and h not in manual:raise RuntimeError('manual file: '+str(p))
+    items=[]
+    for u in hosts.get(h,[]):
         line,saved,pay=row(u)
-        cnt.update(total=1,saved=int(saved),paid=int(pay is True),unknown=int(pay is None),failed=int(not saved and u in records))
-        rows.append((saved,pay is not True,line))
-    lines=['[Все домены](DOMAINS.md) · [Карточки источников](README.md)','',
-           'В названии открывается исходный адрес. В колонке «В Git» открывается сохранённый файл. Дата относится к проверке доступа или получению копии.','',
-           '| Материал | В Git | Платный доступ | Примечание | Связь | Дата |','| --- | --- | --- | --- | --- | --- |']
-    lines.extend(line for _,__,line in sorted(rows))
+        items.append((not saved,pay is True,line,u))
+    items=[(u,line,(local(u) or [None])[0]) for _,__,line,u in sorted(items)]
+    if p.exists():text=current(p)
+    else:
+        lines=['[Все домены](DOMAINS.md) · [Карточки источников](README.md)','',
+               'В названии открывается исходный адрес. В колонке «В Git» открывается сохранённый файл. Дата относится к проверке доступа или получению копии.','',
+               HEAD+' В Git | Платный доступ | Примечание | Связь | Дата |','| --- | --- | --- | --- | --- | --- |']
+        text=new_page(h,lines)
+    lines=text.rstrip('\n').split('\n')
+    merge(lines,HEAD,items)
+    if h=='github.com':merge(lines,HOURS,list(hour_rows()))
+    for title,glob in SECTIONS.get(h,[]):extend(lines,title,daily(glob))
+    out[p]='\n'.join(lines)+'\n'
+    cnt=Counter()
+    i,j=table(lines,HEAD)
+    for x in lines[i:j]:
+        c=cells(x)
+        saved=c[1]!='Нет'
+        cnt.update(total=1,saved=int(saved),paid=int(c[2].startswith('Да')),unknown=int(c[2].startswith('Неизвестно')),
+                   failed=int(not saved and any(address(u) in targets(c[0]) for u in records if host(u)==h)))
     if h=='github.com':
-        lines+=['','## Исходные CSV из GHLists','','Файлы прочитаны без оплаты и проверены по Git SHA. В книге сохранены результаты импорта. Для каждой строки доступны исходный CSV и журнал обработки.','',
-                '| Окно UTC и ссылка на CSV | В Git | Платный доступ | Журнал |','| --- | --- | --- | --- |']
-        for u,(day,hour,p) in sorted(csv.items()):
-            loc='_documents/feeds/hours/'+u.split('/')[-1]
-            copied=(ROOT/loc).is_file()
-            cnt.update(saved=int(copied))
-            lines.append('| '+link(day+' '+hour,u)+' | '+(link('CSV','../'+loc) if copied else 'Нет')+' | Нет | '+link(p.stem[-3:],'../'+p.relative_to(ROOT).as_posix())+' |')
-        cnt.update(total=len(csv))
-    if h in ('arxiv.org','huggingface.co','github.com'):
-        lines+=['','## Записи массового каталога','','Вне таблицы выше для записей каталога по умолчанию сохранены только метаданные. Платность полного текста неизвестна. Ссылки на отдельные работы, код и модели открываются из указателей ниже.','']
-        if h!='huggingface.co':lines+=['**Работы и код по дням**','',daily('catalog/papers/????-??-??.md'),'']
-        if h=='huggingface.co':lines+=['**Модели по неделям**','',daily('catalog/models/????-W??.md'),'','**Импорт по дням**','',daily('_llms/hf/*/README.md')]
-    write(S/(h+'.md'),h,lines)
+        i,j=table(lines,HOURS)
+        cnt.update(total=j-i,saved=sum(cells(x)[1]!='Нет' for x in lines[i:j]))
+        hours=j-i
     totals.update(cnt)
     summary.append('| '+link(h,h+'.md')+' | '+' | '.join(str(cnt[k]) for k in ('total','saved','failed','paid','unknown'))+' |')
-lines=['[Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)','',
-       f"На {today} в реестре {totals['total']} адресов по {len(hosts)} доменам. Ссылок с локальным файлом, включая метаданные — {totals['saved']}. Неудачных загрузок — {totals['failed']}. В число адресов входят {len(csv)} исходных CSV из GHLists.",'',
-       'Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.','','«Платный доступ» относится к чтению материала. «Нет» означает, что при получении оплата не требовалась. Стоимость API, лицензии и весов модели учитывается отдельно. При ошибке сети, HTTP 401 или 403 платность остаётся неизвестной без дополнительных подтверждений.','',
-       '| Домен | Адреса | С копией | Ошибки загрузки | Платные | Платность неизвестна |','| --- | ---: | ---: | ---: | ---: | ---: |',*summary,'| **Всего** | '+' | '.join(str(totals[k]) for k in ('total','saved','failed','paid','unknown'))+' |','',
-       '## Границы учёта','','В таблицах учтены использованные публикации, ссылки из карточек источников, справочные страницы редакционных карточек моделей, вложения и входные файлы каталогов. Ссылки из очереди поиска попадают сюда после использования. Для массовой библиографии и реестра моделей ссылки на каждую запись остаются в существующих указателях [arXiv](arxiv.org.md), [кода](github.com.md) и [Hugging Face](huggingface.co.md). Они не входят в итог адресов выше.']
-write(S/'DOMAINS.md','Материалы по доменам',lines)
-for k,x in sources.items():
+# The counts of DOMAINS.md. The text around them stays as it is.
+p=S/'DOMAINS.md'
+lines=current(p).rstrip('\n').split('\n')
+i,j=table(lines,'| Домен |')
+lines[i:j]=summary+['| **Всего** | '+' | '.join(str(totals[k]) for k in ('total','saved','failed','paid','unknown'))+' |']
+n=next(n for n,x in enumerate(lines) if re.match(r'На \d{4}-\d\d-\d\d в реестре ',x))
+numbers=(f"в реестре {totals['total']} адресов по {len(summary)} доменам. Ссылок с локальным файлом, включая метаданные — {totals['saved']}. "
+         f"Без файла — {totals['total']-totals['saved']}, из них с ошибкой загрузки — {totals['failed']}. В число адресов входят {hours} исходных CSV из GHLists.")
+if not lines[n].endswith(numbers):lines[n]='На '+today+' '+numbers
+out[p]='\n'.join(lines)+'\n'
+
+# Copies in the block of every source card.
+for k in sources:
     p=S/(k+'.md')
-    before,_,tail=p.read_text(encoding='utf-8').partition('<!-- source-ledger -->')
-    old=before.rstrip()
-    extra=tail.partition('<!-- /source-ledger -->')[2]
+    text=current(p)
     us=sorted(u for u,ids in cards.items() if k in ids)
     links=[link(h,h+'.md') for h in sorted(set(map(host,us)))]
     for u in us:
         if not local(u):continue
         loc=local(u)[0]
-        if '](../'+loc+')' in old:continue
+        name=titles.get(u,k) if len(us)>1 else k
         label=Path(loc).suffix[1:].upper() if loc.endswith(('.json','.csv','.pdf')) else 'Снимок' if records.get(u,{}).get('format')=='web_text' else 'Markdown'
-        links.append(link(label+' · '+(titles[u] if len(us)>1 else k),'../'+loc))
-        links.extend(link(a+' · '+(titles[u] if len(us)>1 else k),'../'+b) for a,b in companions(u) if '](../'+b+')' not in old)
-    p.write_text(old+'\n\n<!-- source-ledger -->\n## Копии и доступ\n\n'+' · '.join(links)+'\n<!-- /source-ledger -->'+(extra or '\n'),encoding='utf-8')
-print(dict(totals,hosts=len(hosts),csv=len(csv)))
+        links+=[link(label+' · '+name,'../'+loc)]+[link(a+' · '+name,'../'+b) for a,b in companions(u)]
+    links=[x for x in dict.fromkeys(links) if not targets(x)<=targets(text)]
+    if '<!-- source-ledger -->' not in text:
+        text=text.rstrip()+'\n\n<!-- source-ledger -->\n## Копии и доступ\n\n'+' · '.join(links or [link(h,h+'.md') for h in sorted(set(map(host,us)))])+'\n<!-- /source-ledger -->\n'
+    elif links:
+        before,rest=text.split('\n<!-- /source-ledger -->',1)
+        text=before+' · '+' · '.join(links)+'\n<!-- /source-ledger -->'+rest
+    out[p]=text
 
-# Keep article links usable offline, preserving manually written notes.
+# Keep article links usable offline. A line is added for a source the article does not cover yet.
 for p in sorted(ROOT.glob('articles/*/*.md')):
-    text=p.read_text(encoding='utf-8')
-    before,_,tail=text.partition('<!-- local-sources -->')
-    after=tail.partition('<!-- /local-sources -->')[2]
-    lines=[]
+    text=current(p)
+    found=re.search(r'<!-- local-sources -->\n.*?(?=\n<!-- /local-sources -->)',text,re.S)
+    block=found[0].split('\n') if found else []
+    fresh=[]
     for u in dict.fromkeys(front(p)['sources']):
         paths=local(u)
         rec=records.get(u,{})
+        if any('](../../'+x+')' in text for x in editions[u]|set(paths)):continue
         title=access['overrides'].get(u,{}).get('title',titles.get(u,host(u)))
+        old=next((n for n,x in enumerate(block) if address(u) in targets(x)),None)
+        if old is not None and not paths:continue
         if paths:
             lab='Снимок страницы' if rec.get('format')=='web_text' else Path(paths[0]).suffix.upper()[1:]
-            if jobs.get(rec.get('id'),{}).get('status')=='partial':lab='Фрагмент'
             line=link(title,'../../'+paths[0])+' · '+lab+''.join(' · '+link(a,'../../'+b) for a,b in companions(u))
+            if old is not None:line+=' · '+link('у издателя',u)
         else:
             line=link(title,u)+' · копии нет, '+(reason(rec) or 'нужна проверка')
-        lines.append('- '+line+' · '+link(host(u),'../../_sources/'+host(u)+'.md'))
-    p.write_text(before.rstrip()+'\n\n<!-- local-sources -->\n## Локальные копии источников\n\n'+'\n'.join(lines)+'\n<!-- /local-sources -->'+(after or '\n'),encoding='utf-8')
+        line='- '+line+' · '+link(host(u),'../../_sources/'+host(u)+'.md')
+        if old is None:fresh.append(line)
+        else:block[old]=line
+    if found:
+        while block and not block[-1].strip():block.pop()
+        text=text[:found.start()]+'\n'.join(block+fresh)+text[found.end():]
+    elif fresh:
+        text=text.rstrip()+'\n\n<!-- local-sources -->\n## Локальные копии источников\n\n'+'\n'.join(fresh)+'\n<!-- /local-sources -->\n'
+    out[p]=text
+
+changed,lost={},{}
+for p,text in out.items():
+    old=p.read_text(encoding='utf-8') if p.exists() else ''
+    if text==old:continue
+    changed[p]=(old,text)
+    if targets(old)-targets(text):lost[p]=targets(old)-targets(text)
+for p,(old,text) in changed.items():
+    print(('new ' if not old else '')+p.relative_to(ROOT).as_posix())
+    if DRY:
+        for x in text.split('\n'):
+            if x not in old.split('\n'):print('   +',x[:260])
+if lost:
+    sys.exit('nothing written, links would be lost: '+'; '.join(p.name+' '+' '.join(sorted(x)) for p,x in lost.items()))
+if not DRY:
+    for p,(_,text) in changed.items():p.write_text(text,encoding='utf-8')
+print(dict(totals,hosts=len(summary),csv=hours,changed=len(changed),dry_run=DRY))
