@@ -67,3 +67,35 @@ SHA-256 `6fe449a36f8c7aed4e01cfec57dbfe44db8c964086d105595903874a56caffa1`
 | [llmjacking-fig1-usage.png](sec1/llmjacking-fig1-usage.png), [llmjacking-fig2-tests.png](sec1/llmjacking-fig2-tests.png), [llmjacking-fig3-plans.png](sec1/llmjacking-fig3-plans.png) | LLMjacking: всплеск запросов, скрипт проверки Ollama, тарифы Jet Night | [перевод статьи GTIG](../_documents/originals/sec1/sec1.ru.md) |
 
 Таблицы, свёрстанные на страницах в HTML, лежат рядом с оригиналами: [decision](../_documents/originals/decision/decision.tables.text.md), [sec1](../_documents/originals/sec1/sec1.tables.text.md), [sec2](../_documents/originals/sec2/sec2.tables.text.md); сами страницы сохранены как `*.page.html`.
+
+## Графики и рисунки, 23 декабря 2026
+
+Вторая партия: 132 файла, около 51 МБ. Для каждого файла в [реестре](../_agent/assets.json) записаны адрес, SHA-256 и основание, для рисунков из PDF ещё и страница. Обложки, портреты, логотипы и карточки с цитатами не сохранялись.
+
+С сайтов, файлы издателя без изменений:
+
+| Папка | Что показано | Файлов | Где вставлено |
+| --- | --- | ---: | --- |
+| `titan` | Gemini Titanium: сводная таблица и десять графиков бенчмарков | 11 | [перевод статьи Google](../_documents/originals/titan/titan.ru.md) |
+| `deepoct` | DeepSeek-V4.1-Flash-1017: таблица бенчмарков, точность против стоимости, четыре анимации | 6 | [перевод новости DeepSeek](../_documents/originals/deepoct/deepoct.ru.md) |
+| `mistral` | Mistral 5: два графика теста на 200 PR и вклад в монорепозиторий | 3 | [перевод анонса Mistral](../_documents/originals/mistral/mistral.ru.md) |
+| `priv` | Конфиденциальное федеративное обучение: схема системы и кривые «приватность — полезность» | 2 | [перевод блога Google Research](../_documents/originals/priv/priv.ru.md) |
+| `ntu-chip` | Два чипа для обучения трансформеров: слайды об архитектуре и параметрах, фото | 6 | [перевод статьи iThome](../_documents/originals/ntu-chip/ntu-chip.ru.md) |
+| `sec5` | Операции влияния: матрица 30 операций, хронология статей, снимки экрана | 11 | [перевод отчёта OpenAI](../_documents/originals/sec5/sec5.ru.md) |
+
+Из сохранённых PDF, вырезано с разрешением 200 dpi. Имя файла совпадает с номером рисунка: `fig01` — рисунок 1. Тяжёлые фотографии сохранены в WebP.
+
+| Папка | Документ | Файлов | Где вставлено |
+| --- | --- | ---: | --- |
+| `apaper` | отчёт Apriel Agent | 4 | [перевод](../_documents/originals/apaper/apaper.ru.md) |
+| `charm` | статья CHARM | 18 | [перевод](../_documents/originals/charm/charm.ru.md) |
+| `italy` | отчёт Istat | 6 | [перевод](../_documents/originals/italy/italy.ru.md) |
+| `jpaper` | статья jina-decision-v1 | 2 | [перевод](../_documents/originals/jpaper/jpaper.ru.md) |
+| `kimipdf` | отчёт Kimi K3 | 16 | [перевод](../_documents/kimi-k3-2026-08.full.ru.md) |
+| `mossreport` | отчёт MOSS-Image | 10 | [перевод](../_documents/originals/mossreport/mossreport.ru.md) |
+| `not-paper` | статья Network of Theseus | 10 | [перевод](../_documents/originals/not-paper/not-paper.ru.md) |
+| `qwenpdf` | отчёт Qwen3.8-Flash-Next | 13 | [перевод](../_documents/qwen38-next-2026-08.full.ru.md) |
+| `rogue` | статья ROGUE-AI | 5 | [перевод](../_documents/originals/rogue/rogue.ru.md) |
+| `specpaper` | статья Spec-CoFrGeNet | 7 | [перевод](../_documents/originals/specpaper/specpaper.ru.md) |
+| `srs-pdf` | отчёт РЗС Сербии, график 2.9 | 1 | [перевод](../_documents/originals/srs-pdf/srs-pdf.ru.md) |
+| `tsec` | отчёт BACS, график уведомлений | 1 | [перевод](../_documents/originals/tsec/tsec.ru.md) |

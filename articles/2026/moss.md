@@ -34,7 +34,7 @@ revised: '2026-12-21'
 > **Читать полностью**
 >
 > - [MOSS-Image](../../_llms/openmoss-team--moss-image-base/readme.ru.md) · перевод с английского · 12 мин · [оригинал](../../_llms/openmoss-team--moss-image-base/readme.md)
-> - [Технический отчёт MOSS-Image](../../_documents/originals/mossreport/mossreport.ru.md) · перевод с английского · 1 ч 30 мин · [оригинал, PDF](../../_documents/originals/mossreport/mossreport.original.pdf) · [Markdown](../../_documents/originals/mossreport/mossreport.text.md)
+> - [Технический отчёт MOSS-Image](../../_documents/originals/mossreport/mossreport.ru.md) · перевод с английского · 1 ч 31 мин · [оригинал, PDF](../../_documents/originals/mossreport/mossreport.original.pdf) · [Markdown](../../_documents/originals/mossreport/mossreport.text.md)
 <!-- /read -->
 
 Команда OpenMOSS (MOSI.AI) 16 октября 2026 года открыла код и веса двух моделей генерации изображений, [MOSS-Image-Base](../../_llms/openmoss-team--moss-image-base/index.md) и [MOSS-Image-SFT](../../_llms/openmoss-team--moss-image-sft/index.md), с 5 млрд параметров в основной сети. Авторы заявляют сильную отрисовку длинных надписей и управление вёрсткой, поэтому модель стоит проверить тем, кто делает постеры, инфографику и интерфейсные макеты. Все цифры в отчёте получены самими авторами.

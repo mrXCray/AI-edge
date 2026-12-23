@@ -24,6 +24,47 @@ generated_by: domains.py
 | [Сеть Тесея (как корабль)](https://arxiv.org/pdf/2512.04198) | [PDF, 23 стр.](../_documents/originals/not-paper/not-paper.original.pdf) · [Перевод](../_documents/originals/not-paper/not-paper.ru.md) · [Markdown](../_documents/originals/not-paper/not-paper.text.md) | Нет | Полный текст | [not-paper](not-paper.md) | 2026-12-20 |
 | [Стабилизация обучения сетей на основе цепных дробей](https://arxiv.org/abs/2611.32041) · [файл у автора](https://arxiv.org/pdf/2611.32041) | [PDF, 19 стр.](../_documents/originals/specpaper/specpaper.original.pdf) · [Перевод](../_documents/originals/specpaper/specpaper.ru.md) · [Markdown](../_documents/originals/specpaper/specpaper.text.md) | Нет | Полный текст | [specpaper](specpaper.md) | 2026-12-20 |
 | [Технический отчёт MOSS-Image](https://arxiv.org/abs/2610.23374) · [файл у автора](https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/paper/MOSS_Image_Technical_Report.pdf) | [PDF, 35 стр.](../_documents/originals/mossreport/mossreport.original.pdf) · [Перевод](../_documents/originals/mossreport/mossreport.ru.md) · [Markdown](../_documents/originals/mossreport/mossreport.text.md) | Нет | Полный текст | [mossreport](mossreport.md) | 2026-12-20 |
+| [apaper / 2612.25636#page=10](https://arxiv.org/pdf/2612.25636#page=10) | [fig04.png](../_media/apaper/fig04.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [apaper / 2612.25636#page=2](https://arxiv.org/pdf/2612.25636#page=2) | [fig01.png](../_media/apaper/fig01.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [apaper / 2612.25636#page=3](https://arxiv.org/pdf/2612.25636#page=3) | [fig02.png](../_media/apaper/fig02.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [apaper / 2612.25636#page=4](https://arxiv.org/pdf/2612.25636#page=4) | [fig03.png](../_media/apaper/fig03.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=10](https://arxiv.org/pdf/2612.30271#page=10) | [fig06.png](../_media/charm/fig06.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=17](https://arxiv.org/pdf/2612.30271#page=17) | [fig07.webp](../_media/charm/fig07.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=18](https://arxiv.org/pdf/2612.30271#page=18) | [fig08.webp](../_media/charm/fig08.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=19](https://arxiv.org/pdf/2612.30271#page=19) | [fig09.webp](../_media/charm/fig09.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=21](https://arxiv.org/pdf/2612.30271#page=21) | [fig10.png](../_media/charm/fig10.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=23](https://arxiv.org/pdf/2612.30271#page=23) | [fig11.webp](../_media/charm/fig11.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=24](https://arxiv.org/pdf/2612.30271#page=24) | [fig12.png](../_media/charm/fig12.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=26](https://arxiv.org/pdf/2612.30271#page=26) | [fig13.png](../_media/charm/fig13.png) · [копия 2](../_media/charm/fig14.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=2](https://arxiv.org/pdf/2612.30271#page=2) | [fig01.png](../_media/charm/fig01.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=45](https://arxiv.org/pdf/2612.30271#page=45) | [fig15.webp](../_media/charm/fig15.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=46](https://arxiv.org/pdf/2612.30271#page=46) | [fig16.png](../_media/charm/fig16.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=54](https://arxiv.org/pdf/2612.30271#page=54) | [fig17.png](../_media/charm/fig17.png) · [копия 2](../_media/charm/fig18.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=5](https://arxiv.org/pdf/2612.30271#page=5) | [fig02.png](../_media/charm/fig02.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=8](https://arxiv.org/pdf/2612.30271#page=8) | [fig03.png](../_media/charm/fig03.png) · [копия 2](../_media/charm/fig04.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [charm / 2612.30271#page=9](https://arxiv.org/pdf/2612.30271#page=9) | [fig05.png](../_media/charm/fig05.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [jpaper / 2612.23866#page=2](https://arxiv.org/pdf/2612.23866#page=2) | [fig01.png](../_media/jpaper/fig01.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [jpaper / 2612.23866#page=5](https://arxiv.org/pdf/2612.23866#page=5) | [fig02.png](../_media/jpaper/fig02.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [not-paper / 2512.04198#page=18](https://arxiv.org/pdf/2512.04198#page=18) | [fig07.png](../_media/not-paper/fig07.png) · [копия 2](../_media/not-paper/fig08.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [not-paper / 2512.04198#page=20](https://arxiv.org/pdf/2512.04198#page=20) | [fig09.png](../_media/not-paper/fig09.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [not-paper / 2512.04198#page=21](https://arxiv.org/pdf/2512.04198#page=21) | [fig10.png](../_media/not-paper/fig10.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [not-paper / 2512.04198#page=3](https://arxiv.org/pdf/2512.04198#page=3) | [fig01.png](../_media/not-paper/fig01.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [not-paper / 2512.04198#page=5](https://arxiv.org/pdf/2512.04198#page=5) | [fig02.png](../_media/not-paper/fig02.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [not-paper / 2512.04198#page=6](https://arxiv.org/pdf/2512.04198#page=6) | [fig03.png](../_media/not-paper/fig03.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [not-paper / 2512.04198#page=7](https://arxiv.org/pdf/2512.04198#page=7) | [fig04.png](../_media/not-paper/fig04.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [not-paper / 2512.04198#page=9](https://arxiv.org/pdf/2512.04198#page=9) | [fig05.png](../_media/not-paper/fig05.png) · [копия 2](../_media/not-paper/fig06.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [rogue / 2611.26553#page=10](https://arxiv.org/pdf/2611.26553#page=10) | [fig05.png](../_media/rogue/fig05.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [rogue / 2611.26553#page=2](https://arxiv.org/pdf/2611.26553#page=2) | [fig01.png](../_media/rogue/fig01.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [rogue / 2611.26553#page=7](https://arxiv.org/pdf/2611.26553#page=7) | [fig02.png](../_media/rogue/fig02.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [rogue / 2611.26553#page=8](https://arxiv.org/pdf/2611.26553#page=8) | [fig03.png](../_media/rogue/fig03.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [rogue / 2611.26553#page=9](https://arxiv.org/pdf/2611.26553#page=9) | [fig04.png](../_media/rogue/fig04.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [specpaper / 2611.32041#page=10](https://arxiv.org/pdf/2611.32041#page=10) | [fig05.png](../_media/specpaper/fig05.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [specpaper / 2611.32041#page=16](https://arxiv.org/pdf/2611.32041#page=16) | [figA1.png](../_media/specpaper/figA1.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [specpaper / 2611.32041#page=18](https://arxiv.org/pdf/2611.32041#page=18) | [figC1.webp](../_media/specpaper/figC1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [specpaper / 2611.32041#page=2](https://arxiv.org/pdf/2611.32041#page=2) | [fig01.png](../_media/specpaper/fig01.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [specpaper / 2611.32041#page=3](https://arxiv.org/pdf/2611.32041#page=3) | [fig02.png](../_media/specpaper/fig02.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [specpaper / 2611.32041#page=6](https://arxiv.org/pdf/2611.32041#page=6) | [fig03.png](../_media/specpaper/fig03.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [specpaper / 2611.32041#page=9](https://arxiv.org/pdf/2611.32041#page=9) | [fig04.png](../_media/specpaper/fig04.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 
 ## Записи массового каталога
 

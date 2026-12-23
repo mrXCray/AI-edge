@@ -38,7 +38,7 @@ revised: '2026-12-21'
 > - [vLLM: поддержка Kimi K3.1 Pro с первого дня](../../_documents/originals/kimiv/kimiv.ru.md) · перевод с английского · 23 мин · [оригинал](../../_documents/originals/kimiv/kimiv.original.md)
 > - [Kimi K3.1 Pro: описание модели (README)](../../_documents/originals/k31/k31.ru.md) · перевод с английского · 15 мин · [оригинал](../../_documents/originals/k31/k31.original.md)
 > - [Kimi K3](../../_llms/moonshotai--kimi-k3/readme.ru.md) · перевод с английского · 14 мин · [оригинал](../../_llms/moonshotai--kimi-k3/readme.md)
-> - [Kimi K3: открытый интеллект передового уровня. Технический отчёт о Kimi K3](../../_documents/kimi-k3-2026-08.full.ru.md) · перевод с английского · 2 ч 53 мин · [оригинал, PDF](../../_documents/kimi-k3-2026-08.pdf) · [Markdown](../../_documents/kimi-k3-2026-08.text.md)
+> - [Kimi K3: открытый интеллект передового уровня. Технический отчёт о Kimi K3](../../_documents/kimi-k3-2026-08.full.ru.md) · перевод с английского · 2 ч 49 мин · [оригинал, PDF](../../_documents/kimi-k3-2026-08.pdf) · [Markdown](../../_documents/kimi-k3-2026-08.text.md)
 <!-- /read -->
 
 Команда vLLM (Inferact) 4 ноября опубликовала запись о поддержке [Kimi K3.1 Pro](../../_llms/moonshotai--kimi-k3.1-pro/index.md) с первого дня и показала, как сократить время до первого токена на длинном контексте. Для инженера, который выбирает, как запускать модель на 2,8 трлн параметров, это ориентиры по памяти и задержке, но все цифры получены самими авторами движка и никем не повторены.

@@ -34,7 +34,7 @@ revised: '2026-12-21'
 <!-- read -->
 > **Читать полностью**
 >
-> - [Mistral 5. Nano и Flash](../../_documents/originals/mistral/mistral.ru.md) · перевод с английского · 11 мин · [оригинал](../../_documents/originals/mistral/mistral.original.md)
+> - [Mistral 5. Nano и Flash](../../_documents/originals/mistral/mistral.ru.md) · перевод с английского · 12 мин · [оригинал](../../_documents/originals/mistral/mistral.original.md)
 > - [Mistral 5 Nano - NemoChonk 95B (Preview): карточка модели](../../_documents/originals/m5n/m5n.ru.md) · перевод с английского · 12 мин · [оригинал](../../_documents/originals/m5n/m5n.original.md)
 > - [Mistral 5 Flash Preview (NemoChonk-Flash-422B-A24B-Preview): карточка модели](../../_documents/originals/m5f/m5f.ru.md) · перевод с английского · 11 мин · [оригинал](../../_documents/originals/m5f/m5f.original.md)
 <!-- /read -->
@@ -55,13 +55,13 @@ Mistral AI 17 декабря 2026 года выпустила в предвар�
 
 Из карточки Flash ([перевод, раздел «Бенчмарки»](../../_documents/originals/m5f/m5f.ru.md)): Artificial Analysis Intelligence Index 40,4 против 40,6 у DeepSeek V4.1 Flash 1214; Terminal-Bench 4.1 44,4 против 53,0; Coding Agent Index 43,1 против 49,0; Cyber Index 65,0 против 56,8 у DeepSeek 1017. Из карточки Nano ([перевод](../../_documents/originals/m5n/m5n.ru.md)): Intelligence Index 35,7, Cyber Index 64,4 против 49,9 у GLM-5.3-Flash.
 
-Внутренний тест Mistral из 200 влитых PR: Flash решает 77% задач, Mistral Large 4 — 60%.
+Внутренний тест Mistral из 200 влитых PR, Pass@1 с графика анонса: Flash 77,2%, Nano 68,3%, Mistral Large 4 60,5%, Kimi K3.1 74,0%, DeepSeek V4.1 Flash 1214 77,8%, Claude Opus 5.5 82,3%.
 
 ## Границы доказанного
 
 Независимыми можно считать индексы Artificial Analysis из карточек, но их приводит сама Mistral, и версию «Preview» оценщик может обновить. Остальное — собственные тесты: 200 PR из монорепозитория Mistral, 301 многоходовая задача, Agentic CAD-QA, внутренние тесты безопасности. Кода и данных этих тестов в локальных файлах нет.
 
-Текст анонса сильнее карточек. Он обещает, что Flash конкурентоспособна на FrontierCode 2.0, но в карточке у неё 24,9 против 28,4 у DeepSeek 1214, и в индексе кодирующих агентов она отстаёт от него на шесть пунктов. Анонс называет DeepSeek-V4.1-Flash-1012, хотя в карточках речь идёт о ревизиях 1017 и 1214. Возможна опечатка. Карточка Flash даёт для DeepSeek 1214 параметры 552 млрд всего и 8 или 16 млрд активных, а [карточка модели в книге](../../_llms/deepseek-ai--deepseek-v4.1-flash-1214/index.md) — 763 млрд. Расхождение не разрешено.
+Текст анонса сильнее карточек. На собственном тесте из 200 PR Flash на 0,6 пункта ниже DeepSeek V4.1 Flash 1214, это и стоит за словами «не уступает». График вклада в монорепозиторий с подписью «в 13 раз за 9 недель» не имеет шкалы, что именно посчитано, не сказано. Анонс обещает, что Flash конкурентоспособна на FrontierCode 2.0, но в карточке у неё 24,9 против 28,4 у DeepSeek 1214, и в индексе кодирующих агентов она отстаёт от него на шесть пунктов. Анонс называет DeepSeek-V4.1-Flash-1012, хотя в карточках речь идёт о ревизиях 1017 и 1214. Возможна опечатка. Карточка Flash даёт для DeepSeek 1214 параметры 552 млрд всего и 8 или 16 млрд активных, а [карточка модели в книге](../../_llms/deepseek-ai--deepseek-v4.1-flash-1214/index.md) — 763 млрд. Расхождение не разрешено.
 
 Лицензия названа в анонсе «Mistral Ecosystem Open-Weight 5», в карточках — Mistral 5 Ecosystem Open-Weight License. Модифицированная MIT требует отдельного соглашения для сервисов Model-as-a-Service и для организаций с годовой выручкой свыше 1 млрд долларов. Внешний red teaming ещё идёт, результатов нет. Доля отказов 97,7–100% дана как предварительная.
 

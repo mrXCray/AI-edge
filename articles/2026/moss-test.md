@@ -38,7 +38,7 @@ revised: '2026-12-21'
 > **Читать полностью**
 >
 > - [MOSS-Image](../../_llms/openmoss-team--moss-image-base/readme.ru.md) · перевод с английского · 12 мин · [оригинал](../../_llms/openmoss-team--moss-image-base/readme.md)
-> - [Технический отчёт MOSS-Image](../../_documents/originals/mossreport/mossreport.ru.md) · перевод с английского · 1 ч 30 мин · [оригинал, PDF](../../_documents/originals/mossreport/mossreport.original.pdf) · [Markdown](../../_documents/originals/mossreport/mossreport.text.md)
+> - [Технический отчёт MOSS-Image](../../_documents/originals/mossreport/mossreport.ru.md) · перевод с английского · 1 ч 31 мин · [оригинал, PDF](../../_documents/originals/mossreport/mossreport.original.pdf) · [Markdown](../../_documents/originals/mossreport/mossreport.text.md)
 > - [LongLongTextBench](../../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md) · оригинал, перевода пока нет
 > - [RealLayoutArena](../../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md) · оригинал, перевода пока нет
 > - [layout-bboxes.webp](../../_media/moss-layout-bboxes.webp) · оригинал, перевода пока нет

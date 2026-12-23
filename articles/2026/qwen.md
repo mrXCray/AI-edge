@@ -37,7 +37,7 @@ revised: '2026-12-21'
 >
 > - [Qwen4](../../_llms/qwen--qwen4-35b-a3b/readme.ru.md) · перевод с английского · 9 мин · [оригинал](../../_llms/qwen--qwen4-35b-a3b/readme.md)
 > - [Qwen4-35B-A3B](../../_documents/originals/qwen/qwen.ru.md) · перевод с английского · 12 мин · [оригинал](../../_documents/originals/qwen/qwen.original.md)
-> - [Предшествующая архитектура Qwen3.8-Next и оценка устойчивости обучения](../../_documents/qwen38-next-2026-08.full.ru.md) · перевод с английского · 1 ч 32 мин · [оригинал, PDF](../../_documents/qwen38-next-2026-08.pdf) · [Markdown](../../_documents/qwen38-next-2026-08.text.md)
+> - [Предшествующая архитектура Qwen3.8-Next и оценка устойчивости обучения](../../_documents/qwen38-next-2026-08.full.ru.md) · перевод с английского · 1 ч 33 мин · [оригинал, PDF](../../_documents/qwen38-next-2026-08.pdf) · [Markdown](../../_documents/qwen38-next-2026-08.text.md)
 <!-- /read -->
 
 Qwen Team (Alibaba) 4 декабря 2026 года открыла веса Qwen4-35B-A3B на Hugging Face и ModelScope. Модель на 35 млрд параметров основной сети активирует около 3 млрд на токен, а сверх неё хранит таблицы n-грамм на 20 млрд параметров. Для тех, кто разворачивает модель у себя, это меняет расчёт памяти: размер набора весов и число активных параметров здесь — разные величины.

@@ -32,7 +32,7 @@ revised: '2026-12-21'
 > **Читать полностью**
 >
 > - [Как снизить потребление памяти и энергии после развёртывания](../../_documents/originals/mit-not/mit-not.ru.md) · перевод с английского · 6 мин · [оригинал](../../_documents/originals/mit-not/mit-not.original.md)
-> - [Сеть Тесея (как корабль)](../../_documents/originals/not-paper/not-paper.ru.md) · перевод с английского · 71 мин · [оригинал, PDF](../../_documents/originals/not-paper/not-paper.original.pdf) · [Markdown](../../_documents/originals/not-paper/not-paper.text.md)
+> - [Сеть Тесея (как корабль)](../../_documents/originals/not-paper/not-paper.ru.md) · перевод с английского · 72 мин · [оригинал, PDF](../../_documents/originals/not-paper/not-paper.original.pdf) · [Markdown](../../_documents/originals/not-paper/not-paper.text.md)
 > - [MIT снижает энергопотребление ИИ на уровне архитектуры модели](../../_documents/originals/not-tw/not-tw.ru.md) · перевод с китайского · 4 мин · [оригинал](../../_documents/originals/not-tw/not-tw.original.md)
 <!-- /read -->
 

@@ -32,7 +32,7 @@ revised: '2026-12-21'
 > **Читать полностью**
 >
 > - [deepseek-recipe · Журнал изменений 0.2.0](../../_documents/originals/deepcode/deepcode.ru.md) · перевод с английского · 9 мин · [оригинал](../../_documents/originals/deepcode/deepcode.original.md)
-> - [DeepSeek-V4.1-Flash-1017: программирование «по желанию» становится реальностью](../../_documents/originals/deepoct/deepoct.ru.md) · перевод с английского · 2 мин · [оригинал](../../_documents/originals/deepoct/deepoct.original.md)
+> - [DeepSeek-V4.1-Flash-1017: программирование «по желанию» становится реальностью](../../_documents/originals/deepoct/deepoct.ru.md) · перевод с английского · 4 мин · [оригинал](../../_documents/originals/deepoct/deepoct.original.md)
 <!-- /read -->
 
 Версия 0.2.0 библиотеки deepseek-recipe от 20 октября 2026 года меняет публичный интерфейс каждого Rust-крейта и Python-пакета и вводит выбор поведения по имени модели. Библиотека превращает запросы Messages, Chat Completions и Responses в промпт DeepSeek, поэтому владельцу собственного сервера смена имени или версии модели теперь затрагивает ещё и слой преобразования.
