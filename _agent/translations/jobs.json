@@ -5911,7 +5911,7 @@
     },
     {
       "id": "doc-e76e6de141f2",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/arxiv-oai.md",
       "language": "en",
       "original_title": "Open Archives Initiative (OAI)",
@@ -5920,18 +5920,19 @@
       "original_path": "_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.original.md",
       "sha256": "c429fd5750793d63e75db3c700465b493ce22dd29b93c8b642d2f96f532dbf45",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/doc-e76e6de141f2.ru.md",
+      "existing_translation": "_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T16:27:15+00:00",
       "retrieved_from": "https://info.arxiv.org/help/oa/index.html",
       "original_check": {
         "verdict": "complete",
-        "note": "Справка arXiv целиком: порядок сбора метаданных и история изменений",
+        "note": "Справка arXiv целиком. Ссылки сверены скриптом, текст перечитан переводчиком.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     }
   ]
 }

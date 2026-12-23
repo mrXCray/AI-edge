@@ -170,17 +170,20 @@
     "translate-beam-report"
   ],
   "lead_review": {
-    "log_rows": 2627,
+    "log_rows": 2674,
     "unique": 1213,
-    "open": 47,
-    "linked": 31,
-    "duplicate": 84,
-    "rejected": 1051,
-    "later": 47,
+    "open": 0,
+    "linked": 40,
+    "duplicate": 109,
+    "rejected": 1064,
+    "later": 0,
     "retrieved": 0,
     "retry": 0,
     "candidate": 0,
-    "decisions": "_agent/log/2026-12-23-leads.jsonl",
+    "decisions": [
+      "_agent/log/2026-12-23-leads.jsonl",
+      "_agent/log/2026-12-23-postponed-leads.jsonl"
+    ],
     "decided": "2026-12-23"
   },
   "kie": {
@@ -240,22 +243,22 @@
   "source_registry": {
     "as_of": "2026-12-23",
     "index": "_sources/DOMAINS.md",
-    "domains": 67,
-    "addresses": 2554,
+    "domains": 107,
+    "addresses": 2858,
     "included_ghlists_csv": 2096,
-    "with_local_copy": 2548,
+    "with_local_copy": 2851,
     "failed": 4,
     "confirmed_paid": 0,
-    "payment_unknown": 6,
+    "payment_unknown": 7,
     "new_distinct_snapshots": 91,
     "originals_commit": "3417990672e3f521c360907c29b55e9238fd0ec2",
     "translation_jobs": "_agent/translations/jobs.json",
-    "ready": 0,
+    "ready": 2,
     "local_hourly_csv": 2096,
     "local_catalog_files": 30,
     "metadata_only": 33,
     "rights_pending": 0,
-    "latest_capture_commit": "584c8c29c8a6a06cd1923458a99af0cf049399c5"
+    "latest_capture_commit": "0a1bb2192c2af780d4754575f6bca372627e52e5"
   },
   "civitai_w51": {
     "models": 3799,
@@ -277,16 +280,16 @@
     "pdf_text_versions": 26,
     "translations_index": "_translations/README.md",
     "translation_jobs": {
-      "translated": 197,
+      "translated": 198,
       "catalog": 11,
       "duplicate": 2,
       "russian": 8,
       "unavailable": 4,
-      "ready": 3
+      "ready": 2
     },
     "accepted_2026_12_21": 68,
     "original_check": {
-      "complete": 196,
+      "complete": 197,
       "boilerplate": 1
     },
     "held_for_rights": [],
@@ -296,7 +299,7 @@
       "retry-4-unverified-pages"
     ],
     "translations_cover": {
-      "full": 195,
+      "full": 196,
       "flawed": 1,
       "readme": 1,
       "abstract_kept_separately": 2

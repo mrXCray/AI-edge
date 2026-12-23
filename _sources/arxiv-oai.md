@@ -31,5 +31,5 @@ arXiv отдаёт библиографию всех работ по откры�
 <!-- source-ledger -->
 ## Копии и доступ
 
-[info.arxiv.org](info.arxiv.org.md) · [oaipmh.arxiv.org](oaipmh.arxiv.org.md) · [JSON · oai](../_documents/feeds/catalogs/arxiv-20261223/w51.json) · [Снимок · index.html](../_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.original.md)
+[info.arxiv.org](info.arxiv.org.md) · [oaipmh.arxiv.org](oaipmh.arxiv.org.md) · [JSON · oai](../_documents/feeds/catalogs/arxiv-20261223/w51.json) · [Снимок · index.html](../_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.original.md) · [Перевод](../_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.ru.md)
 <!-- /source-ledger -->

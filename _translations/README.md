@@ -13,7 +13,7 @@ generated_by: accept.py
 
 [Книга](../README.md) · [Порядок перевода и приёмки](../_agent/TRANSLATIONS.md) · [Реестр заданий](../_agent/translations/jobs.json) · [Документы](../_documents/README.md)
 
-Принято переводов: 197. По объёму: полные публикации — 195, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Каждый перевод лежит рядом с сохранённым оригиналом и сверен с ним по SHA-256. Перевод сделан с локальной копии, а не с текущей версии страницы. Код, команды, идентификаторы и список литературы оставлены как в оригинале.
+Принято переводов: 198. По объёму: полные публикации — 196, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Каждый перевод лежит рядом с сохранённым оригиналом и сверен с ним по SHA-256. Перевод сделан с локальной копии, а не с текущей версии страницы. Код, команды, идентификаторы и список литературы оставлены как в оригинале.
 
 Пометка «неполная копия» означает, что сохранён не весь документ и переведено только то, что есть. Такие переводы не входят в число полных, их источники ждут повторного получения.
 
@@ -160,6 +160,7 @@ generated_by: accept.py
 | — | [MiniMax H3: изображение по тексту](../_documents/originals/doc-ee6723c49679/doc-ee6723c49679.ru.md) | MiniMax H3 Text-to-Image | английский | полный | [оригинал](../_documents/originals/doc-ee6723c49679/doc-ee6723c49679.original.md) · [карточка](../_sources/kie-log.md) |
 | — | [Theta-3B: карточка модели](../_documents/originals/doc-ece5ad025454/doc-ece5ad025454.ru.md) | Theta-3B | английский | полный | [оригинал](../_documents/originals/doc-ece5ad025454/doc-ece5ad025454.original.md) · [карточка](../_sources/theta.md) |
 | — | [Kling 4.0 Flash: видео по референсам](../_documents/originals/doc-e777c8113677/doc-e777c8113677.ru.md) | Kling 4.0 Flash Reference To Video | английский | полный | [оригинал](../_documents/originals/doc-e777c8113677/doc-e777c8113677.original.md) · [карточка](../_sources/kie-log.md) |
+| — | [Инициатива открытых архивов (OAI)](../_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.ru.md) | Open Archives Initiative (OAI) | английский | полный | [оригинал](../_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.original.md) · [карточка](../_sources/arxiv-oai.md) |
 | — | [Vidu Q4: видео по изображению](../_documents/originals/doc-e01bd4d742c1/doc-e01bd4d742c1.ru.md) | Vidu Q4 Image To Video | английский | полный | [оригинал](../_documents/originals/doc-e01bd4d742c1/doc-e01bd4d742c1.original.md) · [карточка](../_sources/kie-log.md) |
 | — | [LongLongTextBench (LLTB): длинный текст на сгенерированных изображениях](../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.ru.md) | LongLongTextBench (LLTB) | английский | полный | [оригинал](../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md) · [карточка](../_sources/mossrepo.md) |
 | — | [RealLayoutArena: интерфейсы, постеры и инфографика для сравнения моделей](../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.ru.md) | RealLayoutArena | английский | полный | [оригинал](../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md) · [карточка](../_sources/mossrepo.md) |

@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [index.html](https://info.arxiv.org/help/oa/index.html) | [Снимок страницы](../_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.original.md) | Нет | Полный текст | [arxiv-oai](arxiv-oai.md) | 2026-12-23 |
+| [index.html](https://info.arxiv.org/help/oa/index.html) | [Снимок страницы](../_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.original.md) · [Перевод](../_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.ru.md) | Нет | Полный текст | [arxiv-oai](arxiv-oai.md) | 2026-12-23 |
