@@ -127,3 +127,19 @@ SHA-256 `6fe449a36f8c7aed4e01cfec57dbfe44db8c964086d105595903874a56caffa1`
 | [moss-teaser.webp](moss-teaser.webp), [moss-overview.webp](moss-overview.webp) | Образцы MOSS-Image | 2 | [перевод README MOSS-Image](../_llms/openmoss-team--moss-image-base/readme.ru.md) |
 
 Четырнадцать карточек с отзывами о Gemini Titanium содержат только текст, он переведён в [статье Google](../_documents/originals/titan/titan.ru.md). Не сохранены обложки, портреты и стоковые фотографии, а также вторая часть галереи MOSS-Image: на неё стоит ссылка.
+
+## Графики к новым источникам, 23 декабря 2026
+
+Пятая партия: 43 файла к одиннадцати событиям октября – декабря. Графики OpenAI, Theta и Mistral страница рисует сама, поэтому они сняты в браузере. Числа с этих графиков записаны таблицами рядом с картинками.
+
+| Файлы | Что показано | Файлов | Где вставлено |
+| --- | --- | ---: | --- |
+| `etched/` | OpenAI и Etched: ход оптимизации четырёх вычислительных ядер | 4 | [оригинал](../_documents/originals/etched/etched.original.md) |
+| `anth-pretrain/` | Fable 5.2 с изменениями в обучении и без них: честность, код, машинное обучение | 2 | [оригинал](../_documents/originals/anth-pretrain/anth-pretrain.original.md) |
+| `oai-monitoring/` | Мониторинг OpenAI: схемы уровней и доля найденных инцидентов | 8 | [оригинал](../_documents/originals/oai-monitoring/oai-monitoring.original.md) |
+| `theta/` | Theta: разбиение весов, архитектура, данные, восстановление сетей | 16 | [оригинал](../_documents/originals/theta/theta.original.md) |
+| `ling32/` | Ling-3.2-flash: тесты и схема архитектуры | 3 | [оригинал](../_documents/originals/ling32/ling32.original.md) |
+| `ergo/` | Amazon Ergo: пять тестов программирования | 1 | [оригинал карточки](../_documents/originals/ergo-card/ergo-card.original.md) |
+| `ml4-weights/` | Mistral Large 4: код, защита, поиск, устойчивость агента | 9 | [оригинал](../_documents/originals/ml4-weights/ml4-weights.original.md) |
+
+Не сохранены обложки, логотипы, портреты и заставки роликов.

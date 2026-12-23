@@ -2545,5 +2545,349 @@
     "basis": "Снимок публичного каталога",
     "added": "2026-12-23",
     "retrieved_at": "2026-12-23T13:57:55+00:00"
+  },
+  {
+    "path": "_media/etched/etched-mla.png",
+    "url": "https://openai.com/index/faster-inference-with-etched/",
+    "sha256": "aed776ab1ca65f202c958ae6d66ae40d104eb3fabac1732a901cad47e2c2c680",
+    "bytes": 71592,
+    "basis": "OpenAI · ядро MLA: доля предела производительности по часам, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/etched/etched-prefill.png",
+    "url": "https://openai.com/index/faster-inference-with-etched/",
+    "sha256": "a2ae4a3e3bd00a8bd857bb59915a68653f5e32d72f08680305b0e47c10078a57",
+    "bytes": 75596,
+    "basis": "OpenAI · Kimi K3: рост скорости чтения запроса, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/etched/etched-deepseek.png",
+    "url": "https://openai.com/index/faster-inference-with-etched/",
+    "sha256": "e040aa07757d0911ccf0683a85e407d89c7a13f44684cf80a19b2a1988380c14",
+    "bytes": 84997,
+    "basis": "OpenAI · DeepSeek-V3.1: рост скорости генерации, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/etched/etched-kda.png",
+    "url": "https://openai.com/index/faster-inference-with-etched/",
+    "sha256": "999bf4f7a1c77ed30345d0d76416a9755e8ce5c1ee10d269b15811eaaccd2d0e",
+    "bytes": 79081,
+    "basis": "OpenAI · Kimi KDA: рост скорости генерации, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/anth-pretrain/anth-honesty.png",
+    "url": "https://assets.claude.com/58c4f529037701c4a6c51983dc9474d506e9df69.png",
+    "sha256": "49502aa4968780806b7bfa97cb7df60f3ef844ed893d4e44b9030e346fd8791a",
+    "bytes": 36482,
+    "basis": "Anthropic · честность и ошибки Fable 5.2 · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/anth-pretrain/anth-coding.png",
+    "url": "https://assets.claude.com/c7e5de93cc95a781d34ff51c027c46618527426e.png",
+    "sha256": "16f787e775ace2b1c07cfdb1f94a93f32859567dd5a7205280c36036656a5869",
+    "bytes": 73822,
+    "basis": "Anthropic · код и классическое машинное обучение, Fable 5.2 · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/oai-monitoring/oai-defense-layers.svg",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/5rhmXVqt97QSUziNQpodZ6/489ce1991e23d13a2fb36b0ec991cda5/d1_desktop_light.svg",
+    "sha256": "3ae86151a334b6da173283372e5c7ea2ffec9f7337727e063a9b9577b4c0f40e",
+    "bytes": 34810,
+    "basis": "OpenAI · три слоя защиты · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/oai-monitoring/oai-system.png",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/4jeM8tKIZvFaRPFLn0ffw7/0c201050f8bb34364b2c3e80246b49e0/monitoring-the-frontier-monitoring-system-diagram.png",
+    "sha256": "22268b5555349710518c8d2889248956f079f771288a1bc56c8508de33196fba",
+    "bytes": 1082356,
+    "basis": "OpenAI · схема уровней L0–L3 · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/oai-monitoring/oai-funnel.png",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/AxJ01LQycPgvS648roDUY/16d799a32dac1ff6f7194ef6ccbabbfd/monitoring-the-frontier-monitoring-funnel-diagram.png",
+    "sha256": "84a840fb6585a65fbf724d44c2bce2bfe70f3d7f55b6a9bf4d9a348c88df2672",
+    "bytes": 828931,
+    "basis": "OpenAI · воронка проверок · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/oai-monitoring/oai-coverage.png",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/6i2A1vaBJwQJarjvebm7VQ/5c19378d20b3843bc81cbd0ff92f80be/monitoring-the-frontier-security-alignment-coverage-diagram.png",
+    "sha256": "1086c0094862c43883329b249066db7370859fec001d84d1aad1bf11def136c4",
+    "bytes": 859511,
+    "basis": "OpenAI · виды поведения, которые ищет мониторинг · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/oai-monitoring/oai-l2-recall.png",
+    "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+    "sha256": "6a40a2f48bc5d0c4fd1afa2871d4ba51d79ae7f0fd7d9d0b7cd493cafa4c1fea",
+    "bytes": 93260,
+    "basis": "OpenAI · полнота обнаружения на уровне L2, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/oai-monitoring/oai-threats-real.png",
+    "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+    "sha256": "f430c5f3d975a83367218f5aab9b740dd1d17478af1dd6f90c62b347c8940a3c",
+    "bytes": 189377,
+    "basis": "OpenAI · полнота по видам угроз, реальные инциденты, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/oai-monitoring/oai-threats-synthetic.png",
+    "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+    "sha256": "536f9d4e56c25402dde10ef277b4a2f5ff5c21c5b881929aac06c44a16f9f117",
+    "bytes": 225004,
+    "basis": "OpenAI · полнота по видам угроз, синтетические инциденты, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/oai-monitoring/oai-monitor-models.png",
+    "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+    "sha256": "1f18c6e24c45743006f92a25521ec004fd5c0cb1d41158d9206faedd42469505",
+    "bytes": 80508,
+    "basis": "OpenAI · сравнение моделей-проверяющих, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig01.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "9e5c5d43e7e4018e879691037f52bc280fc62c976008530e60bfaba591d12917",
+    "bytes": 118363,
+    "basis": "Weight Space Labs · рисунок 1, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig02.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "301a89bab73d12328c6966a1d34c1a872104457f2db637d7e7ad452e873d4f89",
+    "bytes": 230946,
+    "basis": "Weight Space Labs · рисунок 2, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig03.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "d20f103e3a259c58762058befa355720e7b135f8400bee24c7b5500343dc4cb2",
+    "bytes": 199316,
+    "basis": "Weight Space Labs · рисунок 3, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig04.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "7548ca4a60a3d3591751fd768c1ff67ca5715e9db51f0eb6bed9d6a107899652",
+    "bytes": 74250,
+    "basis": "Weight Space Labs · рисунок 4, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig05.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "3f78568d50651713a3a4970df3e043c2f93bb4f89b4544b5d16bd7c6608aa82d",
+    "bytes": 92794,
+    "basis": "Weight Space Labs · рисунок 5, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig07.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "ebd296e9c30773388e518c960bf36c7ba9a2282d5f9f1f2c9a3f4e1c29b1618c",
+    "bytes": 126924,
+    "basis": "Weight Space Labs · рисунок 7, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig08.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "efeec84ba8ac691519dc96706bacb2c59993495d2dd7d9cc10ff90df0ff4663a",
+    "bytes": 65938,
+    "basis": "Weight Space Labs · рисунок 8, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig09.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "021460e157ab8a812ce8992257317b651c27ef7cf714575fb265b616e2819ed2",
+    "bytes": 53254,
+    "basis": "Weight Space Labs · рисунок 9, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig10.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "46af5ea7b76259087dd37f1314f26ec96768698a7d9f2644382cdc3f6b89c916",
+    "bytes": 143428,
+    "basis": "Weight Space Labs · рисунок 10, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig11.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "010c6a589aff1f6816124f04929639233c36acff8ebf185a37765d664f9d249a",
+    "bytes": 147617,
+    "basis": "Weight Space Labs · рисунок 11, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig12.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "595a9fcc45c3527cd4438abc497ff48b3b9ccc5cba5fcdfb34a49af075b1c44f",
+    "bytes": 570513,
+    "basis": "Weight Space Labs · рисунок 12, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig13.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "903cafbe25679e397cf2e488cea6fe8450360097fb3cd028a8a7675fd11917df",
+    "bytes": 210990,
+    "basis": "Weight Space Labs · рисунок 13, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig14.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "d5f82f0cf4a0845ded0edcc61fc269e35d1e4843d0e252a6b16a064674d96c01",
+    "bytes": 187588,
+    "basis": "Weight Space Labs · рисунок 14, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig15.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "524755bde12efb34df0dce165a8dbe7d47377b020ad412363050291caeb32b49",
+    "bytes": 189683,
+    "basis": "Weight Space Labs · рисунок 15, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig16.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "c73f929348efb89f38a75bb73d43cb6f23b16b25711d0efd72c0ff887f3f9564",
+    "bytes": 174249,
+    "basis": "Weight Space Labs · рисунок 16, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/theta/theta-fig18.png",
+    "url": "https://weightspacelabs.ai/theta/",
+    "sha256": "e385536c073b93bd1e6f2208a3b8c952276193e3ca1d6b5a50e9d41b18130c24",
+    "bytes": 78619,
+    "basis": "Weight Space Labs · рисунок 18, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ling32/ling-language.png",
+    "url": "https://intranetproxy.alipay.com/skylark/lark/0/2026/png/308395/1796640519352-111b8cb2-b345-4754-aa49-aa9bf83d0d66.png",
+    "sha256": "dcff1918b00aa66f1296f52d0d4ba370e60c79ad803e83bd93c34e86823eb59c",
+    "bytes": 291182,
+    "basis": "inclusionAI · языковые тесты · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ling32/ling-vision.png",
+    "url": "https://intranetproxy.alipay.com/skylark/lark/0/2026/png/308395/1796640534662-7257673f-f631-4e64-95ff-89ddcb881d65.png",
+    "sha256": "d73cf9d9f754e345eab9a6f9a7a44fd930c4d44db270cff68f3eba39ded7812f",
+    "bytes": 287430,
+    "basis": "inclusionAI · тесты с изображениями · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ling32/ling-architecture.png",
+    "url": "https://intranetproxy.alipay.com/skylark/lark/0/2026/png/308395/1796638586511-cbbd0dd5-b444-40ab-b631-e88827f17471.png",
+    "sha256": "b52f6f175d6d80b080e088c0e8e620ffcc215589422d8ac5f2348c2e6369cae5",
+    "bytes": 1543723,
+    "basis": "inclusionAI · схема архитектуры · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ergo/ergo-benchmarks.png",
+    "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/main/assets/benchmarks.png",
+    "sha256": "aa35d4ca706c28980410d99b83cebdabce95a659e418291e39238db843fe16dc",
+    "bytes": 113997,
+    "basis": "Amazon · пять тестов программирования · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ml4-weights/ml4-frontiercode.png",
+    "url": "https://mistral.ai/news/mistral-large-4-oss/",
+    "sha256": "738db61574f84184c5f45f32c09b38b19b6c27922c1a23ed1599df9ac0da6806",
+    "bytes": 57813,
+    "basis": "Mistral AI · FrontierCode 2.0, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ml4-weights/ml4-tokens.png",
+    "url": "https://mistral.ai/news/mistral-large-4-oss/",
+    "sha256": "fccaeff18e70fde534306b8f1ed5ebb95153fef098507ce58bd2b9bc987d2032",
+    "bytes": 101595,
+    "basis": "Mistral AI · индекс агентов-программистов и расход токенов, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ml4-weights/ml4-terminalbench.png",
+    "url": "https://mistral.ai/news/mistral-large-4-oss/",
+    "sha256": "71481f561197c8d3273c6aeaf49983f2faac4a699139462311cb107d0eca42ed",
+    "bytes": 66972,
+    "basis": "Mistral AI · Terminal-Bench 4.0, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ml4-weights/ml4-surge.png",
+    "url": "https://mistral.ai/news/mistral-large-4-oss/",
+    "sha256": "62353bc2f9ac5e81023854f99be594afc0d4acbb8353dd4983740069d67dd3b9",
+    "bytes": 77309,
+    "basis": "Mistral AI · слепое сравнение кода людьми, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ml4-weights/ml4-cyber.png",
+    "url": "https://mistral.ai/news/mistral-large-4-oss/",
+    "sha256": "021a2760efef4bd244e78a511be707bd3b0bb4985562a3ab143e7893127392bb",
+    "bytes": 55870,
+    "basis": "Mistral AI · индекс кибербезопасности, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ml4-weights/ml4-refusal.png",
+    "url": "https://mistral.ai/news/mistral-large-4-oss/",
+    "sha256": "8cab749d06f6f8f218646ea64beb1989addcbdd8c273eecfd08af907b4c4068b",
+    "bytes": 71792,
+    "basis": "Mistral AI · отказы на вредоносные запросы, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ml4-weights/ml4-finch.png",
+    "url": "https://mistral.ai/news/mistral-large-4-oss/",
+    "sha256": "dcd0f8a0655069511e84165ba5b0792e816b2d4b5d9081a20f4624a4b2cd411a",
+    "bytes": 56015,
+    "basis": "Mistral AI · FinWorkBench, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ml4-weights/ml4-browsecomp.png",
+    "url": "https://mistral.ai/news/mistral-large-4-oss/",
+    "sha256": "b7aa6b7c888b7326b5e0b651affa905bfb60625f92272b9d4d35ad8a8cdd0f62",
+    "bytes": 56491,
+    "basis": "Mistral AI · BrowseComp, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ml4-weights/ml4-b3.png",
+    "url": "https://mistral.ai/news/mistral-large-4-oss/",
+    "sha256": "41dc9e4d571d56de78d72c1223d084efaf2ec6da8dc5319f290e9f71109859e8",
+    "bytes": 60402,
+    "basis": "Mistral AI · устойчивость агента к атакам, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
   }
 ]

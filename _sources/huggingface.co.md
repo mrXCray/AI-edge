@@ -80,6 +80,11 @@ generated_by: domains.py
 | [xm / mali-ds.png](https://huggingface.co/te-sla/XLMali/resolve/b8db59302d964daf33067d8ceef69b7c9637a2cd/mali-ds.png) | [xlmali-ds.png](../_media/xm/xlmali-ds.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-21 |
 | [xm / mali-fm.png](https://huggingface.co/te-sla/XLMali/resolve/b8db59302d964daf33067d8ceef69b7c9637a2cd/mali-fm.png) | [xlmali-fm.png](../_media/xm/xlmali-fm.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-21 |
 | [xm / mali-pr.png](https://huggingface.co/te-sla/XLMali/resolve/b8db59302d964daf33067d8ceef69b7c9637a2cd/mali-pr.png) | [xlmali-pr.png](../_media/xm/xlmali-pr.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-21 |
+| [ergo / benchmarks.png](https://huggingface.co/Amazon-FMR/Ergo/resolve/main/assets/benchmarks.png) | [ergo-benchmarks.png](../_media/ergo/ergo-benchmarks.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [Карточка модели Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo) · [файл у автора](https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md) | [Markdown](../_documents/originals/ergo-card/ergo-card.original.md) | Нет | Полный текст | [ergo-card](ergo-card.md) | 2026-12-23 |
+| [Карточка модели Ling-3.2-flash](https://huggingface.co/inclusionAI/Ling-3.2-flash) · [файл у автора](https://huggingface.co/inclusionAI/Ling-3.2-flash/raw/main/README.md) | [Markdown](../_documents/originals/ling32/ling32.original.md) | Нет | Полный текст | [ling32](ling32.md) | 2026-12-23 |
+| [Карточка модели Muse Glimmer 1.5](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · [файл у автора](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/raw/main/README.md) | [Markdown](../_documents/originals/glimmer15-card/glimmer15-card.original.md) | Нет | Полный текст | [glimmer15-card](glimmer15-card.md) | 2026-12-23 |
+| [Карточка модели Muse Spark Open](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B) | [Снимок страницы](../_documents/originals/spark-open-card/spark-open-card.original.md) | Нет | Полный текст | [spark-open-card](spark-open-card.md) | 2026-12-23 |
 
 ## Записи массового каталога
 

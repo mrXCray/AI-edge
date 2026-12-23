@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-23 в реестре 2555 адресов по 67 доменам. Ссылок с локальным файлом, включая метаданные — 2549. Без файла — 6, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-23 в реестре 2586 адресов по 79 доменам. Ссылок с локальным файлом, включая метаданные — 2578. Без файла — 8, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -21,8 +21,10 @@ generated_by: domains.py
 
 | Домен | Адреса | С копией | Ошибки загрузки | Платные | Платность неизвестна |
 | --- | ---: | ---: | ---: | ---: | ---: |
+| [about.fb.com](about.fb.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [api-docs.deepseek.com](api-docs.deepseek.com.md) | 15 | 15 | 0 | 0 | 0 |
-| [arxiv.org](arxiv.org.md) | 52 | 52 | 0 | 0 | 0 |
+| [arxiv.org](arxiv.org.md) | 53 | 52 | 0 | 0 | 1 |
+| [assets.claude.com](assets.claude.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [aws.amazon.com](aws.amazon.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [blog.github.com](blog.github.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [blog.google](blog.google.md) | 2 | 2 | 0 | 0 | 0 |
@@ -34,6 +36,7 @@ generated_by: domains.py
 | [d2908q01vomqb2.cloudfront.net](d2908q01vomqb2.cloudfront.net.md) | 7 | 7 | 0 | 0 | 0 |
 | [data.stat.gov.rs](data.stat.gov.rs.md) | 4 | 4 | 0 | 0 | 0 |
 | [deepmind.google](deepmind.google.md) | 2 | 2 | 0 | 0 | 0 |
+| [dev.meta.ai](dev.meta.ai.md) | 3 | 3 | 0 | 0 | 0 |
 | [digital.ai](digital.ai.md) | 2 | 2 | 0 | 0 | 0 |
 | [dis.org.rs](dis.org.rs.md) | 2 | 0 | 2 | 0 | 2 |
 | [docs.digital.ai](docs.digital.ai.md) | 7 | 7 | 0 | 0 | 0 |
@@ -41,8 +44,9 @@ generated_by: domains.py
 | [ec.europa.eu](ec.europa.eu.md) | 14 | 14 | 0 | 0 | 0 |
 | [fairs.pks.rs](fairs.pks.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [github.com](github.com.md) | 2184 | 2184 | 0 | 0 | 0 |
-| [huggingface.co](huggingface.co.md) | 63 | 63 | 0 | 0 | 0 |
-| [images.ctfassets.net](images.ctfassets.net.md) | 11 | 11 | 0 | 0 | 0 |
+| [huggingface.co](huggingface.co.md) | 68 | 68 | 0 | 0 | 0 |
+| [images.ctfassets.net](images.ctfassets.net.md) | 15 | 15 | 0 | 0 | 0 |
+| [intranetproxy.alipay.com](intranetproxy.alipay.com.md) | 3 | 3 | 0 | 0 | 0 |
 | [intrascope.app](intrascope.app.md) | 1 | 1 | 0 | 0 | 0 |
 | [ir.kuaishou.com](ir.kuaishou.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [itsamachar.careertoolkit.in](itsamachar.careertoolkit.in.md) | 1 | 1 | 0 | 0 | 0 |
@@ -53,13 +57,13 @@ generated_by: domains.py
 | [kw.beijing.gov.cn](kw.beijing.gov.cn.md) | 1 | 1 | 0 | 0 | 0 |
 | [macaubusiness.com](macaubusiness.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [metallicheckiy-portal.ru](metallicheckiy-portal.ru.md) | 1 | 0 | 0 | 0 | 1 |
-| [mistral.ai](mistral.ai.md) | 4 | 4 | 0 | 0 | 0 |
+| [mistral.ai](mistral.ai.md) | 5 | 5 | 0 | 0 | 0 |
 | [modelscope.cn](modelscope.cn.md) | 2 | 2 | 0 | 0 | 0 |
 | [news.mit.edu](news.mit.edu.md) | 1 | 1 | 0 | 0 | 0 |
 | [news.siemens.com](news.siemens.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [neyrolearn.cloud](neyrolearn.cloud.md) | 3 | 3 | 0 | 0 | 0 |
 | [omk.ru](omk.ru.md) | 1 | 1 | 0 | 0 | 0 |
-| [openai.com](openai.com.md) | 2 | 2 | 0 | 0 | 0 |
+| [openai.com](openai.com.md) | 4 | 4 | 0 | 0 | 0 |
 | [portal.tesla.rgf.bg.ac.rs](portal.tesla.rgf.bg.ac.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [presscentar.uns.org.rs](presscentar.uns.org.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [publikacije.stat.gov.rs](publikacije.stat.gov.rs.md) | 22 | 22 | 0 | 0 | 0 |
@@ -67,11 +71,18 @@ generated_by: domains.py
 | [qianwen-res.oss-cn-beijing.aliyuncs.com](qianwen-res.oss-cn-beijing.aliyuncs.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [raw.githubusercontent.com](raw.githubusercontent.com.md) | 11 | 11 | 0 | 0 | 0 |
 | [research.ibm.com](research.ibm.com.md) | 2 | 2 | 0 | 0 | 0 |
+| [research.meta.ai](research.meta.ai.md) | 2 | 2 | 0 | 0 | 0 |
 | [spicyapi.ai](spicyapi.ai.md) | 1 | 1 | 0 | 0 | 0 |
 | [storage.googleapis.com](storage.googleapis.com.md) | 16 | 16 | 0 | 0 | 0 |
 | [tesla.rgf.bg.ac.rs](tesla.rgf.bg.ac.rs.md) | 1 | 1 | 0 | 0 | 0 |
+| [thenextweb.com](thenextweb.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [vk.company.ru](vk.company.ru.md) | 1 | 1 | 0 | 0 | 0 |
+| [weightspacelabs.ai](weightspacelabs.ai.md) | 1 | 1 | 0 | 0 | 0 |
+| [www.aboutamazon.com](www.aboutamazon.com.md) | 1 | 1 | 0 | 0 | 0 |
+| [www.anthropic.com](www.anthropic.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.bacs.admin.ch](www.bacs.admin.ch.md) | 3 | 3 | 0 | 0 | 0 |
+| [www.bsi-lagebericht.de](www.bsi-lagebericht.de.md) | 1 | 0 | 0 | 0 | 1 |
+| [www.bsi.bund.de](www.bsi.bund.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.istat.it](www.istat.it.md) | 8 | 8 | 0 | 0 | 0 |
 | [www.ithome.com.tw](www.ithome.com.tw.md) | 8 | 8 | 0 | 0 | 0 |
 | [www.modelscope.cn](www.modelscope.cn.md) | 1 | 1 | 0 | 0 | 0 |
@@ -84,11 +95,12 @@ generated_by: domains.py
 | [www.rivista.ai](www.rivista.ai.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.stat.gov.rs](www.stat.gov.rs.md) | 2 | 2 | 0 | 0 | 0 |
 | [www.tcs.com](www.tcs.com.md) | 2 | 0 | 2 | 0 | 2 |
+| [www.techtimes.com](www.techtimes.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.theweek.in](www.theweek.in.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.trendmicro.com](www.trendmicro.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.tum.de](www.tum.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.uns.org.rs](www.uns.org.rs.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 2555 | 2549 | 4 | 0 | 6 |
+| **Всего** | 2586 | 2578 | 4 | 0 | 8 |
 
 ## Границы учёта
 

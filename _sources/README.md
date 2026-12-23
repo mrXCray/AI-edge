@@ -171,6 +171,24 @@ sources:
 - [te-sla · Hugging Face · Карточка многоязычного энкодера TeslaXLM](tx.md)
 - [vLLM · инженерный блог · Как обслуживать запросы к Kimi K3.1 Pro](kimiv.md)
 - [Университет Белграда · Hugging Face · Сербские языковые ресурсы и векторные модели](srhf.md)
+- [Meta · Meta встроила Muse Video 2 и Muse Image 2 в свои приложения](muse-video-fb.md)
+- [Meta · Как начать работу с Muse Image 2 и Muse Video 2](muse-video-dev.md)
+- [Meta · Документация Muse Video 2: параметры, ограничения, примеры запросов](muse-video-docs.md)
+- [Meta · Цены и лимиты Meta Model API](muse-pricing.md)
+- [Meta Superintelligence Labs · Muse Glimmer 1.5: Meta выпустила локальную модель для агентов](glimmer15.md)
+- [Meta Superintelligence Labs · Карточка модели Muse Glimmer 1.5](glimmer15-card.md)
+- [OpenAI · OpenAI: модели сами написали код для чипов Etched](etched.md)
+- [TechTimes · TechTimes: 97% от предела относятся к 24 слоям из 93](etched-tt.md)
+- [Anthropic · Anthropic ограничит помощь Claude в предобучении моделей](anth-pretrain.md)
+- [The Next Web · TNW: критики считают ограничения Claude защитой от конкурентов](anth-tnw.md)
+- [Weight Space Labs, University of St. Gallen · Theta: модель, которую обучили на весах 50 000 нейросетей](theta.md)
+- [Ant Group · Карточка модели Ling-3.2-flash](ling32.md)
+- [Amazon · Amazon выпустила открытую модель Ergo](ergo.md)
+- [Amazon Frontier Model Research · Карточка модели Amazon Ergo](ergo-card.md)
+- [OpenAI · Как OpenAI замечает опасное поведение своих моделей](oai-monitoring.md)
+- [Mistral AI · Mistral открыла веса Mistral Large 4](ml4-weights.md)
+- [Meta Superintelligence Labs · Meta открыла веса Muse Spark](spark-open.md)
+- [Meta Superintelligence Labs · Карточка модели Muse Spark Open](spark-open-card.md)
 
 ## Китайский
 
@@ -186,6 +204,7 @@ sources:
 - [BACS · Швейцария · Киберугрозы и меры защиты в эпоху ИИ](tsec.md)
 - [Technische Universität München · Независимые от облака чипы для локального ИИ](chipfull.md)
 - [q.beyond · Платформа учёта и управления корпоративными приложениями ИИ](qb.md)
+- [Bundesamt für Sicherheit in der Informationstechnik · BSI: положение с кибербезопасностью в Германии от напряжённого до критического](bsi2026.md)
 
 ## Итальянский
 
