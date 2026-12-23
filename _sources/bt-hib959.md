@@ -27,5 +27,5 @@ Deutscher Bundestag · de · 2026-11-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[dserver.bundestag.de](dserver.bundestag.de.md) · [www.bundestag.de](www.bundestag.de.md) · [Снимок · Правительство Германии о доказательствах применения ИИ в кибератаках](../_documents/originals/bt-hib959/bt-hib959.original.md) · [Перевод · Правительство Германии о доказательствах применения ИИ в кибератаках](../_documents/originals/bt-hib959/bt-hib959.ru.md) · [PDF · 2109223.pdf](../_documents/originals/doc-757687913092/doc-757687913092.original.pdf) · [Markdown · 2109223.pdf](../_documents/originals/doc-757687913092/doc-757687913092.text.md)
+[dserver.bundestag.de](dserver.bundestag.de.md) · [www.bundestag.de](www.bundestag.de.md) · [Снимок · Правительство Германии о доказательствах применения ИИ в кибератаках](../_documents/originals/bt-hib959/bt-hib959.original.md) · [Перевод · Правительство Германии о доказательствах применения ИИ в кибератаках](../_documents/originals/bt-hib959/bt-hib959.ru.md) · [PDF · 2109223.pdf](../_documents/originals/doc-757687913092/doc-757687913092.original.pdf) · [Перевод](../_documents/originals/doc-757687913092/doc-757687913092.ru.md) · [Markdown · 2109223.pdf](../_documents/originals/doc-757687913092/doc-757687913092.text.md)
 <!-- /source-ledger -->

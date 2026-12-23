@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-23 в реестре 2594 адресов по 82 доменам. Ссылок с локальным файлом, включая метаданные — 2587. Без файла — 7, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-23 в реестре 2714 адресов по 82 доменам. Ссылок с локальным файлом, включая метаданные — 2707. Без файла — 7, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -23,12 +23,12 @@ generated_by: domains.py
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [about.fb.com](about.fb.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [api-docs.deepseek.com](api-docs.deepseek.com.md) | 15 | 15 | 0 | 0 | 0 |
-| [arxiv.org](arxiv.org.md) | 53 | 53 | 0 | 0 | 0 |
+| [arxiv.org](arxiv.org.md) | 67 | 67 | 0 | 0 | 0 |
 | [assets.claude.com](assets.claude.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [aws.amazon.com](aws.amazon.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [blog.github.com](blog.github.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [blog.google](blog.google.md) | 2 | 2 | 0 | 0 | 0 |
-| [bsi-lagebericht.de](bsi-lagebericht.de.md) | 1 | 1 | 0 | 0 | 0 |
+| [bsi-lagebericht.de](bsi-lagebericht.de.md) | 107 | 107 | 0 | 0 | 0 |
 | [civarchive.com](civarchive.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [civitai.com](civitai.com.md) | 5 | 5 | 0 | 0 | 0 |
 | [cloud.google.com](cloud.google.com.md) | 2 | 2 | 0 | 0 | 0 |
@@ -103,7 +103,7 @@ generated_by: domains.py
 | [www.trendmicro.com](www.trendmicro.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.tum.de](www.tum.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.uns.org.rs](www.uns.org.rs.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 2594 | 2587 | 4 | 0 | 7 |
+| **Всего** | 2714 | 2707 | 4 | 0 | 7 |
 
 ## Границы учёта
 

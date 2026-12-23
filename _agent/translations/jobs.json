@@ -4525,7 +4525,7 @@
     },
     {
       "id": "doc-964fb0eadb7c",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/theta.md",
       "language": "en",
       "original_title": "Theta: A Foundation Model of Neural Networks",
@@ -4534,9 +4534,9 @@
       "original_path": "_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf",
       "sha256": "edf84a745bcd9033544ecc300c49ad2687f6679ddf9f125c44a9df2c84dca076",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/doc-964fb0eadb7c.ru.md",
+      "existing_translation": "_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.ru.md",
       "articles": [
         "articles/2026/theta.md"
@@ -4546,10 +4546,10 @@
       "pages": 30,
       "original_check": {
         "verdict": "complete",
-        "note": "Все 30 страниц препринта с приложениями",
+        "note": "30 страниц PDF, препринт arXiv 2612.25075 v1 с приложениями A–D.",
         "checked": "2026-12-23"
       },
-      "translated": null
+      "translated": "2026-12-23"
     },
     {
       "id": "ling32",
@@ -4662,7 +4662,7 @@
     },
     {
       "id": "bsi-pdf",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/bsi-pdf.md",
       "language": "de",
       "original_title": "Die Lage der IT-Sicherheit in Deutschland 2026",
@@ -4673,9 +4673,9 @@
       "also_at": [
         "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126.pdf"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/bsi-pdf.ru.md",
+      "existing_translation": "_documents/originals/bsi-pdf/bsi-pdf.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/bsi-pdf/bsi-pdf.ru.md",
       "articles": [
         "articles/2026/bsi-report.md"
@@ -4685,10 +4685,10 @@
       "pages": 166,
       "original_check": {
         "verdict": "complete",
-        "note": "Все 166 страниц, текстовый слой есть. Диаграммы в Markdown теряются, сверять по PDF",
+        "note": "166 страниц PDF, полный отчёт BSI за 2026 год. В вёрстке оригинала абзацы разделов 5.1.1 и 6.1 попали внутрь ссылок в 1.1, 1.4, 2.2 и 3.2.1.1.",
         "checked": "2026-12-23"
       },
-      "translated": null
+      "translated": "2026-12-23"
     },
     {
       "id": "bt-hib959",
@@ -4719,7 +4719,7 @@
     },
     {
       "id": "doc-757687913092",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/bt-hib959.md",
       "language": "de",
       "original_title": "Künstliche Intelligenz bei Cyberangriffen und technische Vorfallunterstützung des Bundes. Drucksache 21/9223",
@@ -4728,9 +4728,9 @@
       "original_path": "_documents/originals/doc-757687913092/doc-757687913092.original.pdf",
       "sha256": "4a91a86f2c6c17e9589a0f5c47a23fa660fff73354f0dfb6adea09b72cbab920",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/doc-757687913092.ru.md",
+      "existing_translation": "_documents/originals/doc-757687913092/doc-757687913092.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/doc-757687913092/doc-757687913092.ru.md",
       "articles": [
         "articles/2026/bsi-report.md"
@@ -4740,10 +4740,10 @@
       "pages": 12,
       "original_check": {
         "verdict": "complete",
-        "note": "Все 12 страниц, текстовый слой есть",
+        "note": "12 страниц PDF, документ 21/9223 целиком, страница 11 пустая.",
         "checked": "2026-12-23"
       },
-      "translated": null
+      "translated": "2026-12-23"
     },
     {
       "id": "oai-monitoring",

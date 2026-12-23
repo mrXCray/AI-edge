@@ -27,5 +27,5 @@ Bundesamt für Sicherheit in der Informationstechnik · de · 2026-11-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[bsi-lagebericht.de](bsi-lagebericht.de.md) · [PDF · bsi-pdf](../_documents/originals/bsi-pdf/bsi-pdf.original.pdf) · [Markdown · bsi-pdf](../_documents/originals/bsi-pdf/bsi-pdf.text.md)
+[bsi-lagebericht.de](bsi-lagebericht.de.md) · [PDF · bsi-pdf](../_documents/originals/bsi-pdf/bsi-pdf.original.pdf) · [Перевод](../_documents/originals/bsi-pdf/bsi-pdf.ru.md) · [Markdown · bsi-pdf](../_documents/originals/bsi-pdf/bsi-pdf.text.md)
 <!-- /source-ledger -->

@@ -99,6 +99,8 @@ SHA-256 `6fe449a36f8c7aed4e01cfec57dbfe44db8c964086d105595903874a56caffa1`
 | `specpaper` | статья Spec-CoFrGeNet | 7 | [перевод](../_documents/originals/specpaper/specpaper.ru.md) |
 | `srs-pdf` | отчёт РЗС Сербии, графики 1.1–1.25 и 2.1–2.9 | 34 | [перевод](../_documents/originals/srs-pdf/srs-pdf.ru.md) |
 | `tsec` | отчёт BACS, график уведомлений | 1 | [перевод](../_documents/originals/tsec/tsec.ru.md) |
+| `bsi-pdf` | отчёт BSI, все рисунки. В имени файла номер страницы PDF и порядковый номер на ней | 129 | [перевод](../_documents/originals/bsi-pdf/bsi-pdf.ru.md) |
+| `doc-964fb0eadb7c` | препринт Theta. В имени файла страница PDF и номер рисунка | 15 | [перевод](../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.ru.md) |
 
 ## Графики и рисунки к полным редакциям, 23 декабря 2026
 

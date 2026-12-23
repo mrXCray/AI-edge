@@ -997,7 +997,7 @@
   {
     "id": "doc-757687913092",
     "source_url": "https://dserver.bundestag.de/btd/21/092/2109223.pdf",
-    "status": "review",
+    "status": "verified",
     "attempts": [],
     "sha256": "4a91a86f2c6c17e9589a0f5c47a23fa660fff73354f0dfb6adea09b72cbab920",
     "bytes": 263151,
@@ -1026,7 +1026,7 @@
   {
     "id": "doc-964fb0eadb7c",
     "source_url": "https://arxiv.org/abs/2612.25075",
-    "status": "review",
+    "status": "verified",
     "attempts": [],
     "sha256": "edf84a745bcd9033544ecc300c49ad2687f6679ddf9f125c44a9df2c84dca076",
     "bytes": 1341012,

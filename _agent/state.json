@@ -166,7 +166,6 @@
   },
   "open_tasks": [
     "postponed-leads-w52",
-    "translate-ready-pdfs",
     "retry-attachments",
     "expand-arxiv"
   ],
@@ -278,28 +277,24 @@
     "pdf_text_versions": 19,
     "translations_index": "_translations/README.md",
     "translation_jobs": {
-      "translated": 160,
+      "translated": 163,
       "catalog": 11,
       "duplicate": 2,
       "russian": 5,
-      "unavailable": 4,
-      "ready": 3
+      "unavailable": 4
     },
     "accepted_2026_12_21": 68,
     "original_check": {
-      "complete": 159,
+      "complete": 162,
       "boilerplate": 1
     },
     "held_for_rights": [],
     "next": [
-      "translate-bsi-pdf",
-      "translate-theta-preprint",
-      "translate-bundestag-answer",
       "retry-4-missing-monthly",
       "retry-4-unverified-pages"
     ],
     "translations_cover": {
-      "full": 137,
+      "full": 140,
       "flawed": 1,
       "readme": 1,
       "abstract_kept_separately": 2

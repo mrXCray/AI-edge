@@ -69,7 +69,21 @@ generated_by: domains.py
 | [ibmp-pdf / moe_expert_replace.png](https://arxiv.org/html/2611.26835v2/moe_expert_replace.png) | [fig01.png](../_media/ibmp-pdf/fig01.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [ibmp-pdf / nlp_mlp_arc2.png](https://arxiv.org/html/2611.26835v2/figs/nlp_mlp_arc2.png) | [fig03.png](../_media/ibmp-pdf/fig03.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [Полный текст работы IBM о слоях на цепных дробях](https://arxiv.org/abs/2611.26835) · [файл у автора](https://arxiv.org/pdf/2611.26835v2) | [PDF, 13 стр.](../_documents/originals/ibmp-pdf/ibmp-pdf.original.pdf) · [Перевод](../_documents/originals/ibmp-pdf/ibmp-pdf.ru.md) · [Markdown](../_documents/originals/ibmp-pdf/ibmp-pdf.text.md) | Нет | Полный текст | [ibmp-pdf](ibmp-pdf.md) | 2026-12-23 |
-| [2612.25075](https://arxiv.org/abs/2612.25075) · [файл у автора](https://arxiv.org/pdf/2612.25075) | [PDF](../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf) · [Markdown](../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.text.md) | Нет | Полный текст | [theta](theta.md) | 2026-12-23 |
+| [2612.25075](https://arxiv.org/abs/2612.25075) · [файл у автора](https://arxiv.org/pdf/2612.25075) | [PDF](../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf) · [Перевод](../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.ru.md) · [Markdown](../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.text.md) | Нет | Полный текст | [theta](theta.md) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=10](https://arxiv.org/pdf/2612.25075#page=10) | [th-p10-fig8.png](../_media/doc-964fb0eadb7c/th-p10-fig8.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=11](https://arxiv.org/pdf/2612.25075#page=11) | [th-p11-fig9.png](../_media/doc-964fb0eadb7c/th-p11-fig9.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=13](https://arxiv.org/pdf/2612.25075#page=13) | [th-p13-fig10.png](../_media/doc-964fb0eadb7c/th-p13-fig10.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=14](https://arxiv.org/pdf/2612.25075#page=14) | [th-p14-fig11.png](../_media/doc-964fb0eadb7c/th-p14-fig11.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=15](https://arxiv.org/pdf/2612.25075#page=15) | [th-p15-fig12.png](../_media/doc-964fb0eadb7c/th-p15-fig12.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=1](https://arxiv.org/pdf/2612.25075#page=1) | [th-p01-fig1.png](../_media/doc-964fb0eadb7c/th-p01-fig1.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=25](https://arxiv.org/pdf/2612.25075#page=25) | [th-p25-fig13.png](../_media/doc-964fb0eadb7c/th-p25-fig13.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=26](https://arxiv.org/pdf/2612.25075#page=26) | [th-p26-fig14.png](../_media/doc-964fb0eadb7c/th-p26-fig14.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=30](https://arxiv.org/pdf/2612.25075#page=30) | [th-p30-fig15.png](../_media/doc-964fb0eadb7c/th-p30-fig15.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=4](https://arxiv.org/pdf/2612.25075#page=4) | [th-p04-fig2.png](../_media/doc-964fb0eadb7c/th-p04-fig2.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=5](https://arxiv.org/pdf/2612.25075#page=5) | [th-p05-fig3.png](../_media/doc-964fb0eadb7c/th-p05-fig3.png) · [копия 2](../_media/doc-964fb0eadb7c/th-p05-fig4.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=6](https://arxiv.org/pdf/2612.25075#page=6) | [th-p06-fig5.png](../_media/doc-964fb0eadb7c/th-p06-fig5.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=7](https://arxiv.org/pdf/2612.25075#page=7) | [th-p07-fig6.png](../_media/doc-964fb0eadb7c/th-p07-fig6.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [doc-964fb0eadb7c / 2612.25075#page=8](https://arxiv.org/pdf/2612.25075#page=8) | [th-p08-fig7.png](../_media/doc-964fb0eadb7c/th-p08-fig7.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 
 ## Записи массового каталога
 

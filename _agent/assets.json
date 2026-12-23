@@ -2889,5 +2889,1157 @@
     "bytes": 60402,
     "basis": "Mistral AI · устойчивость агента к атакам, снимок страницы в браузере · права у издателя, копия для личного архива",
     "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p009-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=9",
+    "sha256": "c86de47357b6d9725693e7878f371b87658e82517175f4e7769f73fe62bcca45",
+    "bytes": 129804,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1. Карта цифровой версии, стр. 9 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p013-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=13",
+    "sha256": "0341bfb52e89ddded7ec4b52421e0306fb25181a82a7b64dfd6e38e0c620e18c",
+    "bytes": 12966,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, bSI Cyber Index, стр. 13 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p014-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=14",
+    "sha256": "bb8b764cbd0b005a48367e21faf7c5cd2f54598e505e264ff1fe8f0c40b920f4",
+    "bytes": 7154,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, сканирование портов на ханипоте MADCAT, стр. 14 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p015-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=15",
+    "sha256": "d697a08b0556a2bb1bdc3977f92b87d79a2ef6627df58439a487bb74ff42f9bc",
+    "bytes": 13219,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, attack Surface Score, стр. 15 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p016-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=16",
+    "sha256": "06c54b9ed3cc53f09dd3b46ecbb51c7001a01cea5117fae06b773375b6a14508",
+    "bytes": 8133,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, time-to-Exploit, стр. 16 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p016-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=16",
+    "sha256": "b29f1c54a5f1bfea18c0a86c8aa1b7a56069ad723941cd0c6e0e9933502fb692",
+    "bytes": 10997,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, attack Score, стр. 16 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p017-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=17",
+    "sha256": "bc045922c427e080276ac7fa7335f7819048ea77300c70b4dc44a251b75bbf71",
+    "bytes": 6778,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, атаки через уязвимости на ханипоте MADCAT, стр. 17 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p018-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=18",
+    "sha256": "adee871aacdd177a4588f538708b1596f782abcebfee9a6e2c9675f3df1c0ba1",
+    "bytes": 12824,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, impact Score, стр. 18 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p018-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=18",
+    "sha256": "71ea2fd8ec1ffd632dbc6dac53c6dee31753161cb43ecce54bb60247ec6ca07a",
+    "bytes": 6819,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, заражённые системы, стр. 18 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p020-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=20",
+    "sha256": "c1e96512504570b9baea1b052dd80ff8862fe6afa0edf5489c6c5d7d1bbe33b3",
+    "bytes": 12338,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, мСП по самооценке и по CyberRisikoCheck, стр. 20 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p022-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=22",
+    "sha256": "a61694ab9a448db16dcd4a8f9ad20c56f6a3171244c4771c1ca8311fe55bf00a",
+    "bytes": 3869,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-1. Найденные уязвимости высокой степени серьёзности за неделю, стр. 22 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p023-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=23",
+    "sha256": "a08bb1134866a3f8812755ccd4ccd4f3b35b936c15e1cb8c4d97d6b4a18b53ec",
+    "bytes": 14755,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-2. Ботнеты с июля 2025 по июнь 2026 года по уникальным IP-адресам, стр. 23 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p024-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=24",
+    "sha256": "c3cc0fc031262216a31cc06b50cbe458354977bec4d5dd32f0ea310c0e411912",
+    "bytes": 9939,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-3. Научные работы по требуемой мощности квантового компьютера, стр. 24 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p026-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=26",
+    "sha256": "deb5c3b3424ce53c316f16160db2e02ab751907d4e735b887abcf0eab04acb06",
+    "bytes": 10819,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-4. Фишинговые сайты во всём мире, стр. 26 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p027-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=27",
+    "sha256": "14c8d9aa4a0341577a42f2696325c6386b43110407292250b8c6c28acc84e994",
+    "bytes": 43843,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-5. Отдельные фишинговые хосты по отраслям, которым они подражают, стр. 27 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p027-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=27",
+    "sha256": "f5de58673d2add4e87b552f26abac25a0f82bfee3607059c1384217e17b366aa",
+    "bytes": 10586,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-6. Сканирование портов на ханипоте MADCAT, который ведёт BSI, стр. 27 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p029-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=29",
+    "sha256": "2bf4fa2171478e0fb70a1dc18d8fe69ab636e6995f5684ecf78a1fdcc4e252bb",
+    "bytes": 74926,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-7. Сканирование портов на ханипоте MADCAT, который ведёт BSI, стр. 29 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p030-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=30",
+    "sha256": "92708d06ce6b629be7bcefcad80b08b4c45466105b0cc932144debab600de256",
+    "bytes": 28676,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-8. Сканирование портов на ханипоте MADCAT с июля 2025 по июнь 2026 года по портам (топ-5), стр. 30 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p031-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=31",
+    "sha256": "85bf622151875c0148ecd9f6af9fcdd0daca3d4218d753291bb2aed663589d62",
+    "bytes": 67422,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-9. Сканирование порта 443 на ханипоте MADCAT по географическому происхождению, стр. 31 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p031-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=31",
+    "sha256": "2b4a1e8e37a9e2b72e9a0f6c01dd46ef394a9ab250f98d890abf6072b622673f",
+    "bytes": 27085,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-10. Средний ежедневный прирост новых вариантов вредоносных программ, стр. 31 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p032-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=32",
+    "sha256": "3366021add9a3a8010e68a177c583aa76a5cd56db9018f5fc342a70c2226c691",
+    "bytes": 19922,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-11. Активные группировки злоумышленников в мире на 30.06.2026 по мотивации, стр. 32 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p033-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=33",
+    "sha256": "07695d3bca62fca099ab6309bbb688851d056ba257d6a9630f1ab9660bde0338",
+    "bytes": 53828,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-12. Активные сайты утечек в мире, стр. 33 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p034-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=34",
+    "sha256": "2309fbf6eb7dd70c62bf79d8eaddb8a3ac4a87a713ab2427a414e1c27c19fd4e",
+    "bytes": 13736,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-13. Предположительно пострадавшие организации в мире по сайтам утечек, стр. 34 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p035-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=35",
+    "sha256": "6a71ab9ce5008710bec083cece78b0fdd8f9c479384fc306647e44690d3eac3e",
+    "bytes": 15849,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-14. Активные APT-группы на 30.06.2026 по странам-целям, стр. 35 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p036-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=36",
+    "sha256": "3102cda99e3dabcf257f100bc31d23e0d1b01db93be191adc00e0c8d4de2cd01",
+    "bytes": 21951,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 1-15. APT-группы по странам-целям и атрибуции, стр. 36 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p037-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=37",
+    "sha256": "1ccf42ce4faf506fb17b7a3d5247c932cdd434103c43a352f84ee0a3f532e7b8",
+    "bytes": 93525,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, гибридные угрозы, стр. 37 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p041-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=41",
+    "sha256": "0c9e8e5f2815636531134ad265b3e734a242fa7b5d09e976aeae9342fa85cc2c",
+    "bytes": 20315,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-1. Attack Surface Score, стр. 41 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p042-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=42",
+    "sha256": "b6e744077a1d1bfc70cba1d92891ee207fafdf49d54ca734754bf8a4392b6237",
+    "bytes": 36468,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-2. Time-to-Exploit, стр. 42 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p043-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=43",
+    "sha256": "18e348fcf6defdb817d8da70bbb01dd611be3331cf763156f3e8d599e322097d",
+    "bytes": 36374,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-3. Новые выявленные уязвимости в мире по степени серьёзности, стр. 43 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p044-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=44",
+    "sha256": "1dca79981166ad59e50c871c48e6b8eed8c17559cde15fd882209246b3f62bfe",
+    "bytes": 15026,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-4. Новые выявленные аппаратные уязвимости, стр. 44 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p045-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=45",
+    "sha256": "9c8f52815c0f51de6543b4262118d3c16db28509f1b9c5c7ac5d178e58a9cca5",
+    "bytes": 10604,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-5. Уязвимости в ИИ-агентах, стр. 45 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p046-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=46",
+    "sha256": "c62b2df5972813df0fb00bd631ebee3a4da4fd8e2e84d645484179cbbd5017d7",
+    "bytes": 22180,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-6. Новые выявленные уязвимости в ИИ-агентах по степени серьёзности, стр. 46 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p047-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=47",
+    "sha256": "fa0d36a0a812919a47706438e04a0fec081f3bd6483452f512e5657253622c1b",
+    "bytes": 17012,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-7. Уязвимости к внедрению инструкций (prompt injection) в системах ИИ по степени серьёзности, стр. 47 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p048-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=48",
+    "sha256": "18a5740b0436367a8b8008a0957e30365110937625b319a7c20052137c1b49b9",
+    "bytes": 14473,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-8. Новые уязвимости в криптографических методах, стр. 48 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p049-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=49",
+    "sha256": "5f440474257deaf66cfc617d1fd61602dea2aab2ac812a727ab70715992ab32c",
+    "bytes": 25212,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-9. Прогноз числа соединений подключённых устройств с интернетом в Германии, все подключённые устройства, стр. 49 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p050-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=50",
+    "sha256": "96a198223d75431798fcbe3c68814b539d387b5c97901c6d60b9ff22b201f560",
+    "bytes": 31924,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-10. Прогноз числа соединений подключённых устройств с интернетом в Германии по типу устройства, стр. 50 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p051-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=51",
+    "sha256": "85cd676942187dda2a33ed2b04719a9399da066857a36e1dead55b3fcff112c2",
+    "bytes": 27167,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-11. Прогноз числа соединений подключённых устройств с интернетом в Германии, потребительский IoT, стр. 51 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p052-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=52",
+    "sha256": "013ae20cb9efece353acc9de3fa73567c85a65a9ad508c3991c0ca672dd94045",
+    "bytes": 25569,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-12. Прогноз числа соединений подключённых устройств с интернетом в Германии, промышленный IoT, стр. 52 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p053-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=53",
+    "sha256": "452c5e64abdad8086c37fcf5a4ee6d214dc7ad12d9dc40172333eb76f3ebd7e3",
+    "bytes": 22588,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-13. Прогноз числа соединений подключённых устройств с интернетом в Германии, умный город, стр. 53 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p053-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=53",
+    "sha256": "d9244207e006355fab26e83940264127fe05865073984249442a755bea5068f5",
+    "bytes": 27244,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-14. Прогноз числа соединений подключённых устройств с интернетом в Германии, автомобильный IoT, стр. 53 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p054-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=54",
+    "sha256": "151131ccceb72ff404c68f3313b325303ca6feb426513ec0e93b4a8738fcefff",
+    "bytes": 12834,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-15. Уязвимости, связанные с автомобилями, с июля 2025 по июнь 2026 года по возможности эксплуатации, стр. 54 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p055-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=55",
+    "sha256": "94a55d9befed5eff69d60acb199d12e3304ebbcd0ee75b8c0f12b17fb9220cd6",
+    "bytes": 19339,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-16. Уязвимости, связанные с автомобилями, с июля 2025 по июнь 2026 года по возможному пути атаки, стр. 55 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p056-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=56",
+    "sha256": "8187a1e1800aef7cddf03297a37ca8c6ce58879d4cf0a4048cb57f12d296f306",
+    "bytes": 28534,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-17. Прогноз числа соединений подключённых устройств с интернетом в Германии, здравоохранение и телематическая инфраструктура, стр. 56 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p057-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=57",
+    "sha256": "c5c19c957d459e51ff43a7e3d7238a4c24f3965377c96f77dc3b4631cb497f5b",
+    "bytes": 9654,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-18. Критические события в телематической инфраструктуре и здравоохранении, стр. 57 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p058-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=58",
+    "sha256": "e4a19589cd63ff743fcdf0937505627f60e177dc696b3d0926a10c121605e6f8",
+    "bytes": 9333,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-19. Поверхность атаки Германии в вебе, стр. 58 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p059-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=59",
+    "sha256": "0ec6607890fe8934cded73222c640217ead8521cfc178db79777946ea8d089ad",
+    "bytes": 21787,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-20. Доступные из интернета домены .de по географическому расположению, стр. 59 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p059-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=59",
+    "sha256": "59d4fa683bbba680601366f90b5b7f59861a87c60e0b11693251884ca291c064",
+    "bytes": 15371,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-21. Домены .de по хостинг-провайдерам, стр. 59 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p060-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=60",
+    "sha256": "041fe5650a863b790ffe3c338a5f9a633066a5510bc407f9f13f736e4286d53a",
+    "bytes": 16379,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-22. Доступные из интернета IP-адреса федеральной администрации по наличию подозрения на уязвимости, стр. 60 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p061-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=61",
+    "sha256": "1f96d47b0b7885f92b4b7c69e1e8a7ba0c16c18785a52f23ce11c6d5d4805e2b",
+    "bytes": 12799,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-23. Новые подозрения на уязвимости в федеральной администрации, стр. 61 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p061-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=61",
+    "sha256": "37000a0cecb2d14eafc4201f7712158448c982099a9cc6bcbeef7310967769b4",
+    "bytes": 36285,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-24. Доступные IP-адреса федеральной администрации с подозрением на уязвимости по степени серьёзности уязвимости, стр. 61 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p062-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=62",
+    "sha256": "315bfd9787ca65e82d9b62ea85a6945cd99281cab5c837a22032e438fac52b8e",
+    "bytes": 41822,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 2-25. Активные адреса электронной почты федеральной администрации, стр. 62 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p065-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=65",
+    "sha256": "f69752ace561c877549f16b0a885a31c4bef7add408725731a201a4f059acb6d",
+    "bytes": 17202,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-1. Attack Score, стр. 65 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p066-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=66",
+    "sha256": "b194ea9fdec0bb10235b3432bdb3044f868124a05b5c85f7828dbdb1771cdf68",
+    "bytes": 10875,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-2. Атаки через уязвимости на ханипот MADCAT, стр. 66 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p066-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=66",
+    "sha256": "5d6068f6175e3b5e5425d0866526e22e33f830c5c10ff41bb129e6d158e1e7c5",
+    "bytes": 27395,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-3. Атаки через уязвимости на ханипот MADCAT, стр. 66 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p067-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=67",
+    "sha256": "b8e5c3496fc27d22acbd9aae26189ead57156b3a9b0049515fe1587c96e2749e",
+    "bytes": 12068,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-4. Атаки через уязвимости с июля 2025 по июнь 2026 года по используемому протоколу (топ-5), стр. 67 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p068-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=68",
+    "sha256": "71daa4935e0bf55742e337cf3f7c05b714f307fa172998208a687462e5718cd1",
+    "bytes": 59286,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-5. Среднее число атак через уязвимость React2Shell, стр. 68 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p069-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=69",
+    "sha256": "a235c2583aa5ef6ad6fd3805ee116b0c8ea89057d4e934ac42bbac715d3865fa",
+    "bytes": 36564,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-6. Известные DDoS-атаки в Германии, стр. 69 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p070-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=70",
+    "sha256": "adb6d733d35fdfecb506cfb6d85e8ed2b5347f114bcb412e05da98b2fe2341c6",
+    "bytes": 36528,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-7. Средняя полоса пропускания всех известных DDoS-атак в Германии, стр. 70 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p071-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=71",
+    "sha256": "9f59cd3016231a11c0d4bc24c16b227311f4302894c14b8fa4f43b0160ed81fb",
+    "bytes": 30024,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-8. Среднее число писем и спама, поступающих в федеральную администрацию за день, стр. 71 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p072-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=72",
+    "sha256": "a2598e6e608c866890b0c8c83d99e4f8e45cbfba08b50fe47c690cc1dca60a88",
+    "bytes": 37237,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-9. Индекс спама для федеральной администрации, стр. 72 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p072-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=72",
+    "sha256": "6f9855e197a76f5b9e94f011d9e68cd9919dd8fd9a25b1e69eda6064f9dfd9b5",
+    "bytes": 10253,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-10. Спам с июля 2025 года по июнь 2026 года по видам, стр. 72 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p073-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=73",
+    "sha256": "4660522d4ae84acdd2de4433553030be3bf0d361a87c7d8f66913d17123485cb",
+    "bytes": 11704,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-11. Среднее число атак за день на федеральную администрацию через письма с вредоносными программами, стр. 73 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p073-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=73",
+    "sha256": "3b02a9f5d0fdf70fdd37695935eff645dded99f44210eeea6c1c8dd338a747e6",
+    "bytes": 11988,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-12. Среднее число попыток обращения за день из федеральной администрации к серверам с вредоносным кодом, стр. 73 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p074-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=74",
+    "sha256": "229083cb5ad4c83d717cebf62e7f944dec3477b0ae189091340b438d75373af7",
+    "bytes": 15914,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-13. Уровень активности группировок злоумышленников в мире, стр. 74 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p075-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=75",
+    "sha256": "1383c13f3b52ef0f92984563029d924954b2a80adfaeb88d972d3203e145b09b",
+    "bytes": 16476,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-14. Уровень активности киберпреступников, стр. 75 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p075-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=75",
+    "sha256": "0efeee7fbb49700350c36fd8f513eadd7695786ff2b4f70dd584a7ef7a94a5e8",
+    "bytes": 6203,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-15. Общее количество заявлений об атаках программ-вымогателей, стр. 75 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p077-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=77",
+    "sha256": "d525d18bc7933de8231ca86aea49bb4685571bbd6a8be3bc6781014f71104c3f",
+    "bytes": 15468,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-16. Уровень активности APT-групп, стр. 77 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p078-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=78",
+    "sha256": "443971429c97cf5061ba19b22ae45f54c3b2ebaf0044780ed7e71ca935e093ad",
+    "bytes": 17001,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-17. Сбои в критической инфраструктуре по причинам, стр. 78 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p079-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=79",
+    "sha256": "18fef26fe1d0b1f64a2adddd64929e2abbf61025fad4c56ebadb17a851ff36b7",
+    "bytes": 22036,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-18. Сбои на критически важных объектах по секторам, стр. 79 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p080-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=80",
+    "sha256": "f55c0016817b701c75e41dd0e3068e1abfa036de999055020389e40ad8f4e869",
+    "bytes": 28042,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-19. Сбои на критически важных объектах по отдельным причинам, стр. 80 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p081-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=81",
+    "sha256": "b244531d5a4176e6cf67b40cc01e11c0e9bc5d078f968b73c9e723b318289c8a",
+    "bytes": 8704,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-20. Сбои в сфере авиационной безопасности и в авиационной отрасли по причинам, стр. 81 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p081-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=81",
+    "sha256": "1ea75f1221e6f06074cb32f908cbec247c6d1e8d38f53e13cefe43a0d3bf06eb",
+    "bytes": 8353,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-21. Заявления малых и средних предприятий об инцидентах с программами-вымогателями, стр. 81 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p082-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=82",
+    "sha256": "9ddca6cb66e243f342a323a4a81eee13cd4efaecf2010412867f84cc13961b6e",
+    "bytes": 18966,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-22. Фишинговые письма по отраслям, под которые они маскируются, стр. 82 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p083-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=83",
+    "sha256": "6d397ca3b16e1ebf8a7fbebef13b0a6ee71fa39e7770bf2f34dc5ba99c4f619d",
+    "bytes": 5955,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-23. Потребители в Германии, пострадавшие от преступлений в интернете, стр. 83 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p084-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=84",
+    "sha256": "d2ad347ef729e9214bb8eb53879c4aaba45d2e19cc099268384b17a25a1bac80",
+    "bytes": 20436,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 3-24. Потребители в Германии по видам киберпреступлений, от которых они пострадали, стр. 84 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p086-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=86",
+    "sha256": "1bdbccae32c69595ca6f840396e01342ce48dd082038c8a8f0979c4b9466c477",
+    "bytes": 22248,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 4-1. Impact Score, стр. 86 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p087-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=87",
+    "sha256": "142e4e190aa1790bade467f9c9574b81c6fc25dd416e2f521590e47766e9dde9",
+    "bytes": 15054,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 4-2. Заражённые системы, стр. 87 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p087-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=87",
+    "sha256": "d75dbecc30032b00292ee21f9d4544705c9812aebc7270922633bb4dc35a1fbc",
+    "bytes": 31060,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 4-3. Заражённые системы (уникальные IP-адреса) по операционным системам, стр. 87 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p088-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=88",
+    "sha256": "14679c1fbd88e3534a3f0372d69851c600428e4224e0bd559f57d8c89ad96abe",
+    "bytes": 9729,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 4-4. Общая сумма выкупов, стр. 88 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p089-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=89",
+    "sha256": "90050b59de314b8edd1d3c931527330869d1c3bc11cf1142d05c6389651d4da1",
+    "bytes": 56623,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 4-5. Средний размер выкупа, стр. 89 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p090-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=90",
+    "sha256": "b82bfe4677c560d5edfc5a9961f3e11b6d85881415383bba47750a4fde61ce34",
+    "bytes": 55782,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 4-6. Пострадавшие от программ-вымогателей по готовности платить, стр. 90 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p090-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=90",
+    "sha256": "d76b2b86f564b2aa77ad50e23300c51df9dcc6ddeae925e882b7d4298705cd96",
+    "bytes": 18438,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 4-7. Предположительно пострадавшие организации из Германии на сайтах утечек, стр. 90 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p091-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=91",
+    "sha256": "7305fd7107b72b4dd4d8c75392309663e12ed89fc64a09efbed2fcce7ad00648",
+    "bytes": 65934,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 4-8. Организации из Германии и всего мира, предположительно пострадавшие от публикации данных, стр. 91 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p092-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=92",
+    "sha256": "fdbf13b3e44e0145026d4de81122cd289adfb730c6809d5713bbea7faf53aff5",
+    "bytes": 30579,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 4-9. Организации из Германии, предположительно пострадавшие от публикации данных, по сайтам утечек, стр. 92 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p093-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=93",
+    "sha256": "5dd0c79026374dd0081ea740929157d401dbc3dda6bc5414a1c8c8260c7cf832",
+    "bytes": 35275,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 4-10. Утечки данных с июля 2025 по июнь 2026 года по видам утёкших данных, стр. 93 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p094-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=94",
+    "sha256": "96ba28fcb92d3d0bb6cb1a486cb3e2c6d596b23d40fa2f3c5d5c8f78bbfd9082",
+    "bytes": 23966,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 4-11. Серверы в Германии и во всём мире, атакованные DDoSia, по доступности, стр. 94 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p095-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=95",
+    "sha256": "497bd59fa3118c5bd54a4801cf240c6b5035dd7cb04efc7202867cc149dda8de",
+    "bytes": 17992,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 4-12. Серверы в Германии и во всём мире, атакованные DDoSia, по степени замедления, стр. 95 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p097-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=97",
+    "sha256": "0de4599bc475cfe6149d409f12fc263cdf0f0cfb1cb42bfcebb56fb7b6a5fc7d",
+    "bytes": 17706,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-1. Ход работ по стандартизации CRA, стр. 97 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p099-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=99",
+    "sha256": "689eaa20232cc5ee35c9fe8112d47aac0b4488011d06d300f0532070a85228b1",
+    "bytes": 16123,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-2. Пример из практики: уязвимости высокой степени серьёзности в распространённом браузере, стр. 99 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p100-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=100",
+    "sha256": "41310c85bc5eb76d9f6e24ee6a471b08d93583cbfe55c5d763b07e9bf2b78574",
+    "bytes": 14771,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-3. 31 языковая модель по устойчивости к внедрению инструкций (prompt injection), 2024–2026 годы, стр. 100 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p101-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=101",
+    "sha256": "c8a1d9b4aa66b4fc325157fee29672dfee9cbd7516ff50bedd5ce4912e01c772",
+    "bytes": 86568,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-4. Предложения BSI в комитете по стандартизации 3GPP SA3, стр. 101 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p102-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=102",
+    "sha256": "6cd887fc1cf1569894b3a8ee38dcab1b33bed6d2ae5c23d6c52d22fc47b78081",
+    "bytes": 138688,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-5. Знак ИТ-безопасности BSI, стр. 102 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p102-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=102",
+    "sha256": "1a2b4a99df76c4fb81c9a1f0ba54cd44e08ec793823aca025a74bb709dfaf488",
+    "bytes": 7938,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-6. Общее число знаков ИТ-безопасности, стр. 102 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p103-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=103",
+    "sha256": "c981cf087eeb1d1db6473899d088c6eb6b26d401823e92741cb41472d1d4ef99",
+    "bytes": 13350,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-7. Сертификация специалистов по отдельным направлениям, стр. 103 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p104-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=104",
+    "sha256": "051958d1402c6f3040904380b4402d5fa76115d8c0098439a5137b1958e8ca0b",
+    "bytes": 15413,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-8. Сертифицированные цифровые медицинские приложения, стр. 104 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p105-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=105",
+    "sha256": "1d003e6b1d5ff00bcf0e78530d12206022786631e1120215dfe1f697511bb10c",
+    "bytes": 11651,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-9. Сертификация по Common Criteria, стр. 105 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p105-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=105",
+    "sha256": "f959cd7a85742907eb2389ae6e639e947769f50cc24dc026955035e63c21ffb4",
+    "bytes": 8392,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-10. Облачные провайдеры с аттестатом C5, стр. 105 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p106-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=106",
+    "sha256": "7686f24ce6ef4ce87be6ef891bc3361aa0b330ee95ec731ca7644852f62ae84b",
+    "bytes": 270770,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-11. Дорожная карта ЕС по переходу на постквантовую криптографию, стр. 106 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p107-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=107",
+    "sha256": "f6a63b871102763fc4b58a5c81b48e04877a212a3f9b31bf8d5e326abab668a7",
+    "bytes": 135358,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, операционные технологии (OT), стр. 107 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p108-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=108",
+    "sha256": "783ded3571cfe1639347a81277d7945b5d81cb0518ed3165ddb4b4c76080c473",
+    "bytes": 11833,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-12. Среднесуточное число уникальных посетителей и просмотров библиотеки Stand der Technik, стр. 108 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p110-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=110",
+    "sha256": "5d6e2fcc4b49633ed6aa8c19ea638e8daab378d7a67e1e1e154a0a53b6d196d1",
+    "bytes": 30997,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-13. Меры защиты, которыми пользуются потребители, стр. 110 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p110-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=110",
+    "sha256": "0728adaf43a1558e887391b0136569031941cbc4f656b42cc6c1d6fd2728d1c8",
+    "bytes": 15550,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-14. Почему потребители не пользуются мерами защиты, стр. 110 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p111-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=111",
+    "sha256": "ebe60d8761f85119789158f954b75239ab87d82ff424b9c0c03b2ff19f49f59b",
+    "bytes": 14753,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-15. Операторы критической инфраструктуры с уровнем зрелости или степенью внедрения 3 и выше с июля 2025 по июнь 2026 года по видам систем, стр. 111 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p112-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=112",
+    "sha256": "bf9a7fc317cad71b689b97b40dd51a20f401a77fe99602c8c43975a4526d368a",
+    "bytes": 14007,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-16. Операторы критической инфраструктуры по уровню зрелости или степени внедрения их систем, стр. 112 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p113-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=113",
+    "sha256": "de04b25bd9c80f5ae6af246224df385bd77317c8a84f54d74080e7673a4d2b0d",
+    "bytes": 13529,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-17. МСП по самооценке и по результатам CyberRisikoCheck, стр. 113 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p114-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=114",
+    "sha256": "094e6f6847b291ab52ae89c2075dd494228a1d39d956b8a760977eb87ee9ce96",
+    "bytes": 16560,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-18. МСП в CyberRisikoCheck с июля 2025 по июнь 2026 года по степени выполнения требований, стр. 114 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p115-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=115",
+    "sha256": "3639996ee46cf87cca0fa328f1fde532deae3f855bc48e9b8202a523f837e7af",
+    "bytes": 16927,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-19. IP-адреса федеральной администрации по соблюдению стандарта шифрования (TLS 1.2 и выше), стр. 115 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p116-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=116",
+    "sha256": "24d1f813b7217a4ac477ca35853acd704836bf2267e79408ad7b63ef7c41bef8",
+    "bytes": 15682,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-20. Адресные сообщения BSI затронутым ведомствам об уязвимостях, требующих срочных мер, стр. 116 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p116-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=116",
+    "sha256": "cf7a2627e70616e68a7cd577ad9cf05b47f6c34a2a60e16c36c71d96813d2394",
+    "bytes": 11604,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-21. Среднесуточное число новых блокировок вредоносных сайтов, стр. 116 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p117-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=117",
+    "sha256": "3559e5eb546c9a5e3f739a768240b4a53710007af5ccf546875154b166f9ada0",
+    "bytes": 11717,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-22. Среднее число детекторов вредоносных программ, создаваемых за день, стр. 117 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p118-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=118",
+    "sha256": "d62d6fd4b0c72bfc25f6ed2010045814550d2890b950b576014761db4ff3c7d3",
+    "bytes": 11568,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-23. Уведомления BITS и сообщения WID с июля 2025 по июнь 2026 года, стр. 118 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p118-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=118",
+    "sha256": "718ee14f9c73e3ebfade4562b251760b027f3de2da11d1bb9fbd8ed3848fb5fd",
+    "bytes": 16904,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-24. Сообщения исследователей ИТ-безопасности в BSI в рамках CVD, стр. 118 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p119-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=119",
+    "sha256": "dd59347c23daece7c110e6808e483abc246d866f8b3a86c54efe1563bf4e6871",
+    "bytes": 19271,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-25. Сообщения исследователей ИТ-безопасности в BSI по видам, стр. 119 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p120-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=120",
+    "sha256": "65513c810aa9605980d7e560c201728edceccd0dbd7991060b7652c1052f6343",
+    "bytes": 14189,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-26. Запросы на консультации от земель и муниципалитетов, стр. 120 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p121-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=121",
+    "sha256": "2dc7066246b2a046d0f96962ce333dab9af54e865522b377633123796e7e95cb",
+    "bytes": 23939,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-27. Консультации для федеральной администрации с июля 2025 по июнь 2026 года по темам, стр. 121 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p122-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=122",
+    "sha256": "9945b0670704723b070b2022b4a9ddf4f1e6a1bd51252f1b80350d80888f345e",
+    "bytes": 23595,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-28. Консультации для федеральной юстиции с июля 2025 по июнь 2026 года по темам, стр. 122 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p122-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=122",
+    "sha256": "8b698d20e81d4f2976dd19696a2dc69e70672c6fc6d5d5c18f9593a90c3b0ffc",
+    "bytes": 24827,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-29. Консультации для федеральных политических структур с июля 2025 по июнь 2026 года по темам, стр. 122 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p123-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=123",
+    "sha256": "8e94d45aa02113c9896bb2ae7c33a8439042395a833cbcff2e6ffa0cfea6e4c7",
+    "bytes": 25736,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-30. Какие консультационные предложения BSI известны федеральным ведомствам, по темам, стр. 123 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p123-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=123",
+    "sha256": "4d974b9ebc850aa0f323214646d2fada55c1fdf1f43cd3ab3ba65f69afe8fa1c",
+    "bytes": 6499,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-31. Федеральные учреждения, прошедшие аудит, стр. 123 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p124-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=124",
+    "sha256": "5f69e6c850586327c51a49376e9c818b5405b41bd4f86a65df454c0ecc559a48",
+    "bytes": 134118,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-32. Как стандартная ревизия, сбор базовых данных, консультации по внедрению, а также контроль и сопровождение принятых мер повышают устойчивость, стр. 124 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p125-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=125",
+    "sha256": "778a10ac8fb99ada9c9f78f9b928d9811864b17887535f7bf4bbb32ecaabb6ba",
+    "bytes": 4185,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-33. Регистрации по NIS-2 на портале BSI на 30 июня 2026 года, стр. 125 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p125-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=125",
+    "sha256": "3afc6aa3d38912d79b9506616417c8e81d125ab6720a433f4bd624ef5c8de263",
+    "bytes": 13005,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-34. Участники авиационной безопасности в Германии, стр. 125 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p126-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=126",
+    "sha256": "b506ae0ec97b8f66c31fcaeb49969656e544b18d1b7aa0ab4195fed2df204e87",
+    "bytes": 9467,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-35. Зарегистрированные участники авиационной безопасности в Германии, стр. 126 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p126-2.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=126",
+    "sha256": "023c7aaee7c329880338fe83db9ab379c5b2bf9b9dfcd5a62508d5bbcd638abe",
+    "bytes": 28407,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-36. Услуги BSI для участников авиационной безопасности, стр. 126 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p127-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=127",
+    "sha256": "27a2484b5b213c11d441b7c78f07ecdafa4fd0744ab9d8562bac54de71e80dbe",
+    "bytes": 30407,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-37. Индекс уникальных IP-адресов (Unique-IP-Index), стр. 127 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p128-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=128",
+    "sha256": "431dda67acab47a607e0d3c6768e24f517106af8d32964d5670f18f0cfd04718",
+    "bytes": 12836,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-38. Обращения в сервисный центр BSI, стр. 128 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p129-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=129",
+    "sha256": "a99f81a4f1bdfe9b7ce69288e39bcd001556b5f328211fe8f7ef02d907d4ab56",
+    "bytes": 29327,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-39. Обращения потребителей в сервисный центр по темам, стр. 129 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p130-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=130",
+    "sha256": "c59d7a2c6e414b643f692591f9e144f721fce67fe9be3d088ed09793b78e5160",
+    "bytes": 9176,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 5-40. Подписки на рассылку, стр. 130 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/bsi-pdf/bsi-p133-1.png",
+    "url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf#page=133",
+    "sha256": "b11e7ac622656670a5a9d70a15a2fa90142e68a54813ffec6943514c69c60202",
+    "bytes": 236041,
+    "basis": "BSI · Die Lage der IT-Sicherheit in Deutschland 2026, рисунок 6-1. Cyberdome, стр. 133 PDF · вырезано из _documents/originals/bsi-pdf/bsi-pdf.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p01-fig1.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=1",
+    "sha256": "3533c4b7e24e41b2af9ff5993e89a7e4ab266f33dc81f35345ca473f1d268282",
+    "bytes": 146119,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 1. Первые возможности Theta, стр. 1 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p04-fig2.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=4",
+    "sha256": "27816067243978a00d889368a5a1478d09def34e23e717b2df66b0a7371c1e55",
+    "bytes": 81622,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 2. Архитектура Theta и два сигнала, которые её обусловливают, стр. 4 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p05-fig3.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=5",
+    "sha256": "6f0488212b6eeeac6ffce6a91366361fa8f2b3f1c29c7c0b93d2d1fe057307e1",
+    "bytes": 59125,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 3. Разбиение весов на токены, стр. 5 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p05-fig4.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=5",
+    "sha256": "4cc1f9f0a20c159c21e76fa35d8cdd350b0fd1914d734f8b0cbc7649ced52acb",
+    "bytes": 100930,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 4. С крупными токенами целые сети становятся посильными, стр. 5 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p06-fig5.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=6",
+    "sha256": "4e68e64d05a6102a207c30947f9bb7b8ef10e2e03de342687563b96899a9c34a",
+    "bytes": 9087,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 5. Токены весов, загруженные на Hugging Face Hub за год, стр. 6 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p07-fig6.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=7",
+    "sha256": "4a008b8850fa1aa44db37fa63aa9de5cdbb8c34fdd38c4830a417fd188cda508",
+    "bytes": 87113,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 6. Что делают модели обучающего набора, стр. 7 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p08-fig7.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=8",
+    "sha256": "6dc34a40864452ec59c680eae0a94f5e4d43f9258d79a6b698073515344cf40c",
+    "bytes": 70142,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 7. Оценка качества почти не зависит от размера модели, стр. 8 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p10-fig8.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=10",
+    "sha256": "be498fc6f4468934e2ccf339777267bf4bd1bcb2452f4fa422a74ebcd82b89bb",
+    "bytes": 94862,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 8. Предобучение Theta-200M, 1B и 3B, стр. 10 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p11-fig9.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=11",
+    "sha256": "4bca89764f28e4ee0724a688cee96c9e6d5fbfebad2607b5cf8e20dba9e507b5",
+    "bytes": 378431,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 9. Обучающие модели в латентном пространстве Theta, стр. 11 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p13-fig10.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=13",
+    "sha256": "ca37157dbf07c1e9b405f0beea9ef80f2ab0efe62a0a30c58a670842414cebef",
+    "bytes": 117997,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 10. Больше шагов уточнения, ближе к исходной сети, стр. 13 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p14-fig11.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=14",
+    "sha256": "c3a5570e3697c5b76abc4f64e5fd80dd35f0fe7e135ae58058f283395560f4fa",
+    "bytes": 82979,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 11. Обучение в латентном пространстве Theta в сравнении с Adam по весам и с весами, которые написала LLM, стр. 14 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p15-fig12.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=15",
+    "sha256": "05e2967a8fc0220865e449937463a9a86f10ad4db70299981e7747b94516d5b5",
+    "bytes": 31227,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 12. KL-член делает латентное пространство устойчивее, стр. 15 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p25-fig13.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=25",
+    "sha256": "2066a9d18f462dd0555dcb5c442d99e11e644a699712b71a6df2fba85566d0f7",
+    "bytes": 13559,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 13. Модели, созданные на Hugging Face Hub, по годам, стр. 25 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p26-fig14.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=26",
+    "sha256": "ca2c6580c3411a02708449407aef00a1ccd11ac9c3b5bb68fe21d189497c6c9e",
+    "bytes": 80014,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 14. Размеры моделей, стр. 26 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/doc-964fb0eadb7c/th-p30-fig15.png",
+    "url": "https://arxiv.org/pdf/2612.25075#page=30",
+    "sha256": "9c3d1041f149acf2879b4505f9da8a7bdabe7aae3707d2191f9bc71dc098d97e",
+    "bytes": 100582,
+    "basis": "Weight Space Labs · препринт Theta, рисунок 15. Оптимизация в латентном пространстве на трёх задачах, стр. 30 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
   }
 ]
