@@ -27,5 +27,5 @@ Privredna komora Srbije · en · 2026-12-01
 <!-- source-ledger -->
 ## Копии и доступ
 
-[fairs.pks.rs](fairs.pks.rs.md) · [Снимок · intra-pks](../_documents/originals/intra-pks/intra-pks.original.md)
+[fairs.pks.rs](fairs.pks.rs.md) · [Снимок · intra-pks](../_documents/originals/intra-pks/intra-pks.original.md) · [Перевод](../_documents/originals/intra-pks/intra-pks.ru.md)
 <!-- /source-ledger -->

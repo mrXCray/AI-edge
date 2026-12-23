@@ -30,5 +30,5 @@ Kuaishou Technology · zh-Hans · 2026-11-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[ir.kuaishou.com](ir.kuaishou.com.md) · [macaubusiness.com](macaubusiness.com.md) · [www.plataformamedia.com](www.plataformamedia.com.md) · [Снимок · Неаудированные результаты Kuaishou за III квартал 2026 года](../_documents/originals/asi/asi.original.md) · [Снимок · macaubusiness.com](../_documents/originals/asi-en/asi-en.original.md)
+[ir.kuaishou.com](ir.kuaishou.com.md) · [macaubusiness.com](macaubusiness.com.md) · [www.plataformamedia.com](www.plataformamedia.com.md) · [Снимок · Неаудированные результаты Kuaishou за III квартал 2026 года](../_documents/originals/asi/asi.original.md) · [Перевод](../_documents/originals/asi/asi.ru.md) · [Снимок · macaubusiness.com](../_documents/originals/asi-en/asi-en.original.md)
 <!-- /source-ledger -->

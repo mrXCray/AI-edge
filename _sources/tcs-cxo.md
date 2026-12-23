@@ -27,5 +27,5 @@ CXOtoday News Desk · en · 2026-12-16
 <!-- source-ledger -->
 ## Копии и доступ
 
-[cxotoday.com](cxotoday.com.md) · [Снимок · tcs-cxo](../_documents/originals/tcs-cxo/tcs-cxo.original.md)
+[cxotoday.com](cxotoday.com.md) · [Снимок · tcs-cxo](../_documents/originals/tcs-cxo/tcs-cxo.original.md) · [Перевод](../_documents/originals/tcs-cxo/tcs-cxo.ru.md)
 <!-- /source-ledger -->

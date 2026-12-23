@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Intrascope: слой управления ИИ для компаний, главная страница и тарифы](https://intrascope.app/) | [Снимок страницы](../_documents/originals/intrascope/intrascope.original.md) | Нет | Полный текст | [intrascope](intrascope.md) | 2026-12-23 |
+| [Intrascope: слой управления ИИ для компаний, главная страница и тарифы](https://intrascope.app/) | [Снимок страницы](../_documents/originals/intrascope/intrascope.original.md) · [Перевод](../_documents/originals/intrascope/intrascope.ru.md) | Нет | Полный текст | [intrascope](intrascope.md) | 2026-12-23 |

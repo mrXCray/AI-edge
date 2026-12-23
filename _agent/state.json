@@ -208,7 +208,7 @@
     "provider_events": 192,
     "primary_search_queries": 216,
     "search_hits_before_deduplication": 2285,
-    "source_cards": 95,
+    "source_cards": 99,
     "unverified_search_links": 1185,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
@@ -229,13 +229,13 @@
   "source_registry": {
     "as_of": "2026-12-23",
     "index": "_sources/DOMAINS.md",
-    "domains": 59,
-    "addresses": 2475,
+    "domains": 67,
+    "addresses": 2554,
     "included_ghlists_csv": 2096,
-    "with_local_copy": 2467,
-    "failed": 8,
+    "with_local_copy": 2548,
+    "failed": 4,
     "confirmed_paid": 0,
-    "payment_unknown": 8,
+    "payment_unknown": 6,
     "new_distinct_snapshots": 91,
     "originals_commit": "3417990672e3f521c360907c29b55e9238fd0ec2",
     "translation_jobs": "_agent/translations/jobs.json",
@@ -244,7 +244,7 @@
     "local_catalog_files": 30,
     "metadata_only": 33,
     "rights_pending": 0,
-    "latest_capture_commit": "b49a883f5e41ced1d1b9945ef81c76588a74dfef"
+    "latest_capture_commit": "584c8c29c8a6a06cd1923458a99af0cf049399c5"
   },
   "civitai_w51": {
     "models": 3781,
@@ -262,28 +262,28 @@
     "as_of": "2026-12-23",
     "tool": "_agent/tools/archive.py",
     "cited_addresses": 166,
-    "cited_without_copy": 8,
+    "cited_without_copy": 4,
     "pdf_text_versions": 14,
     "translations_index": "_translations/README.md",
     "translation_jobs": {
-      "translated": 134,
-      "catalog": 10,
-      "duplicate": 1,
+      "translated": 139,
+      "catalog": 11,
+      "duplicate": 2,
       "russian": 5,
-      "unavailable": 5
+      "unavailable": 4
     },
     "accepted_2026_12_21": 68,
     "original_check": {
-      "complete": 133,
+      "complete": 139,
       "boilerplate": 1
     },
     "held_for_rights": [],
     "next": [
-      "retry-8-missing",
+      "retry-4-missing-monthly",
       "retry-4-unverified-pages"
     ],
     "translations_cover": {
-      "full": 132,
+      "full": 137,
       "flawed": 1,
       "readme": 1,
       "abstract_kept_separately": 2

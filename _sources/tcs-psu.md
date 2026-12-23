@@ -27,5 +27,5 @@ PSU Connect · en · 2026-12-16
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.psuconnect.in](www.psuconnect.in.md) · [Снимок · tcs-psu](../_documents/originals/tcs-psu/tcs-psu.original.md)
+[www.psuconnect.in](www.psuconnect.in.md) · [Снимок · tcs-psu](../_documents/originals/tcs-psu/tcs-psu.original.md) · [Перевод](../_documents/originals/tcs-psu/tcs-psu.ru.md)
 <!-- /source-ledger -->

@@ -2209,7 +2209,7 @@
     },
     {
       "id": "asi",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/asi.md",
       "language": "zh-Hant",
       "original_title": "快手科技發佈2026年第三季度未經審核財務業績",
@@ -2218,9 +2218,9 @@
       "original_path": "_documents/originals/asi/asi.original.md",
       "sha256": "709e91aeafce9fc2aa0c761edeb413eb75f34a2eaa76a73b552e206613ee441e",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/asi.ru.md",
+      "existing_translation": "_documents/originals/asi/asi.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/asi/asi.ru.md",
       "articles": [
         "articles/2026/kuaishou.md"
@@ -2229,9 +2229,10 @@
       "retrieved_from": "https://www.plataformamedia.com/zh-hant/2026/11/19/快手科技發佈2026年第三季度未經審核財務業績/",
       "original_check": {
         "verdict": "complete",
-        "note": "Официальный релиз целиком, китайская рассылка PR Newswire (традиционные иероглифы). Загружен с сайта Plataforma Media, сайт Kuaishou отвечает 403",
+        "note": "Перевод с китайской рассылки PR Newswire. Все суммы сверены с английской версией asi-en: расхождений нет. Таблицы собраны скриптом из оригинала",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "asi-en",
@@ -4069,7 +4070,7 @@
     },
     {
       "id": "tcs-psu",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/tcs-psu.md",
       "language": "en",
       "original_title": "TCS Study: 86% of Manufacturers Using AI in Production See Margin Gains",
@@ -4078,9 +4079,9 @@
       "original_path": "_documents/originals/tcs-psu/tcs-psu.original.md",
       "sha256": "2b00881d5f61eb6b723f759195980c5fd0098dbf6ad2f3f46eb113b3d28b617c",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/tcs-psu.ru.md",
+      "existing_translation": "_documents/originals/tcs-psu/tcs-psu.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/tcs-psu/tcs-psu.ru.md",
       "articles": [
         "articles/2026/tcs-manufacturing.md"
@@ -4089,13 +4090,14 @@
       "retrieved_from": "https://www.psuconnect.in/corporate-news/tcs-study-86-of-manufacturers-using-ai-in-production-see-margin-gains/69505",
       "original_check": {
         "verdict": "complete",
-        "note": "Изложение исследования редакцией PSU Connect",
+        "note": "Все числа оригинала есть в переводе",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "tcs-cxo",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/tcs-cxo.md",
       "language": "en",
       "original_title": "Industrial AI Moves to the P&L: 86% of Manufacturers Using AI in Production Report Operating Margin Gains : TCS–AMD Study",
@@ -4104,9 +4106,9 @@
       "original_path": "_documents/originals/tcs-cxo/tcs-cxo.original.md",
       "sha256": "b54c9059a7882e8cecf54dd7cb6f99583ba8d6316856ad4264ef0cc1f654fb46",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/tcs-cxo.ru.md",
+      "existing_translation": "_documents/originals/tcs-cxo/tcs-cxo.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/tcs-cxo/tcs-cxo.ru.md",
       "articles": [
         "articles/2026/tcs-manufacturing.md"
@@ -4115,13 +4117,14 @@
       "retrieved_from": "https://cxotoday.com/ai/industrial-ai-moves-to-the-pl-86-of-manufacturers-using-ai-in-production-report-operating-margin-gains-tcs-amd-study/",
       "original_check": {
         "verdict": "complete",
-        "note": "Сокращённый пресс-релиз TCS с цитатой, опубликован CXOtoday News Desk",
+        "note": "Все числа оригинала есть в переводе",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "intra-pks",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/intra-pks.md",
       "language": "en",
       "original_title": "Intrascope",
@@ -4130,9 +4133,9 @@
       "original_path": "_documents/originals/intra-pks/intra-pks.original.md",
       "sha256": "4f9163a3f79505ec3a1d6a7b79baa4b3bcce2a42fcb250f4051fe7bd258efb51",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/intra-pks.ru.md",
+      "existing_translation": "_documents/originals/intra-pks/intra-pks.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/intra-pks/intra-pks.ru.md",
       "articles": [
         "articles/2026/intrascope.md"
@@ -4141,13 +4144,14 @@
       "retrieved_from": "https://fairs.pks.rs/intrascope-ens26/",
       "original_check": {
         "verdict": "complete",
-        "note": "Анкета компании на странице сербского стенда ярмарки, Торгово-промышленная палата Сербии",
+        "note": "Все числа оригинала есть в переводе",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "intrascope",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/intrascope.md",
       "language": "en",
       "original_title": "AI Control Layer for Companies | Intrascope",
@@ -4156,9 +4160,9 @@
       "original_path": "_documents/originals/intrascope/intrascope.original.md",
       "sha256": "e4a9b52ebd940a60b8e6452574b85cd8d7d25bd2e3d243b87022110c87f39d41",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/intrascope.ru.md",
+      "existing_translation": "_documents/originals/intrascope/intrascope.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/intrascope/intrascope.ru.md",
       "articles": [
         "articles/2026/intrascope.md"
@@ -4167,9 +4171,10 @@
       "retrieved_from": "https://intrascope.app/",
       "original_check": {
         "verdict": "complete",
-        "note": "Главная страница продукта с тарифами. Картинки интерфейса не сохранялись",
+        "note": "Карточки тарифов сведены в таблицу, повторы кнопок опущены. Все числа оригинала есть в переводе",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "ref-bf1a353e4189",

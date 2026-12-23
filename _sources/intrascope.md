@@ -26,5 +26,5 @@ Intrascope · en · дата на странице не указана
 <!-- source-ledger -->
 ## Копии и доступ
 
-[intrascope.app](intrascope.app.md) · [Снимок · intrascope](../_documents/originals/intrascope/intrascope.original.md)
+[intrascope.app](intrascope.app.md) · [Снимок · intrascope](../_documents/originals/intrascope/intrascope.original.md) · [Перевод](../_documents/originals/intrascope/intrascope.ru.md)
 <!-- /source-ledger -->

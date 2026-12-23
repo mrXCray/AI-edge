@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [TCS: у 86% производителей с ИИ в производстве выросла маржа](https://www.psuconnect.in/corporate-news/tcs-study-86-of-manufacturers-using-ai-in-production-see-margin-gains/69505) | [Снимок страницы](../_documents/originals/tcs-psu/tcs-psu.original.md) | Нет | Полный текст | [tcs-psu](tcs-psu.md) | 2026-12-23 |
+| [TCS: у 86% производителей с ИИ в производстве выросла маржа](https://www.psuconnect.in/corporate-news/tcs-study-86-of-manufacturers-using-ai-in-production-see-margin-gains/69505) | [Снимок страницы](../_documents/originals/tcs-psu/tcs-psu.original.md) · [Перевод](../_documents/originals/tcs-psu/tcs-psu.ru.md) | Нет | Полный текст | [tcs-psu](tcs-psu.md) | 2026-12-23 |
