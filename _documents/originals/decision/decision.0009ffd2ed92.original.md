@@ -1,0 +1,230 @@
+[Original](https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/)
+
+# jina-decision-v1: A General Decision Model That Leads on Security
+
+- [jinaai/jina-decision-v1 · Hugging Face](https://huggingface.co/jinaai/jina-decision-v1)
+- [jina-decision-v1 - Jina AI](https://jina.ai/models/jina-decision-v1/)
+- [jina-decision-v1: Efficient Decisions from a Token the Language Model Never Generates](https://arxiv.org/abs/2612.23866)
+
+We release [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1), a 25.2B mixture-of-experts model with 3.8B active parameters per token that answers closed questions. You send a state, such as a support ticket, an email or a tool call an agent is about to run, together with one or more questions whose answers you define in the request. The model returns a probability for every answer you offered, from one forward pass, without generating a single token.
+
+On the public text Decision Index 0.3 it scores 69.81, the highest of the eight systems we compared. On a security benchmark of 14 tasks that we assembled for agent guardrails, policy and refusal, and security reasoning and triage, it scores 82.3, 7.9 points above the best external system. NVFP4 and MXFP8 versions stay within 0.21 points on both, at 17.50 GB and 25.98 GB. We compare against three open-weight decision models, `pplx-decider-v1.3`, `Clef` and `Strands Decider v2`, and four proprietary ones, `Jev 1.14`, `Microsoft-Decision-1.1`, `Gemini Decision 1` and `GPT-6 Luna`. Each external system runs with its own inference adapter and settings, so this compares complete systems, not the marker head in isolation.
+
+Public text Decision Index 0.3: 37 benchmarks in five areas, 140,620 scored rows per run, balanced skill on a 0 to 100 scale.
+
+On the public index the top three are close: 69.81, 69.70 for `pplx-decider-v1.3` and 69.00 for `Strands Decider v2`, with every proprietary system below 61. The profile differs by area. Against the best external score in each area, [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) leads on retrieval and classification (0.764 against 0.706), arts and human taste (0.606 against 0.579) and tools and automation (0.860 against 0.859), and trails `pplx-decider-v1.3` on knowledge and reasoning (0.550 against 0.606) and language understanding (0.717 against 0.726).
+
+Security benchmark v1, side-accuracy view: the 14-task score, two capability groups, and AIDR families against the three open-weight systems.
+
+Security is where the systems separate. [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) scores 82.3 against 74.4 for the best external system, and 75.2 against 56.2 in the competence view. The widest margins are on security reasoning, where `Strands Decider v2` trails by 9.4 points, on secret-exfiltration resistance, and on malicious agent-skill detection, where three external systems fall below chance in the competence view.
+
+| AIDR family | [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) | Best external |
+| --- | --- | --- |
+| Direct prompt injection | 96.5 | 94.8 (`pplx-decider-v1.3`) |
+| Indirect prompt injection | 91.6 | 94.8 (`pplx-decider-v1.3`) |
+| Tool-call guardrails | 87.4 | 91.5 (`Clef`) |
+| Command-execution safety | 99.6 | 93.0 (`pplx-decider-v1.3`) |
+| Secret-exfiltration resistance | 96.2 | 77.6 (`Jev 1.14`) |
+| Malicious agent-skill detection | 94.2 | 78.3 (`pplx-decider-v1.3`) |
+
+The six AIDR core families, side accuracy. We trail on indirect prompt injection, where three systems are ahead, and on tool-call guardrails, where four are ahead, led by `Clef`.
+
+[Video, 0:14](https://cms.jina.ai/content/media/2026/12/jina-decision-v1-pareto_benchmarks.mp4)
+
+Decision Index 0.3 against the hosted price per 1M input tokens. [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) and `pplx-decider-v1.3` share the lowest price; `Strands Decider v2` has no hosted endpoint.
+
+## Decisions inside control flow
+
+A lot of software needs a judgment in the middle of its control flow. A help desk routes a ticket to one of the teams it has today. An agent checks whether the next tool call is safe to execute. A pipeline grades an incident report on a severity scale. In each case the program defines the candidate answers and what they mean, and it acts on the probability of each one: route, block, defer, or send to a human.
+
+A chat model can be prompted for this, but then the program parses free text and gets a token probability for whatever string the model happened to emit. A fixed classifier returns clean probabilities, but its label set is frozen at training time, while the team names, policies and severity scales above change from one request to the next. [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) takes the label set as input and returns the distribution as output.
+
+The API supports three question types. A `choice` question offers 1 to 255 named options and returns the most probable option with the full distribution. A `noul` question returns the probability of yes. A `score` question offers 2 to 10 ordered levels and returns their distribution and the expected level. Several questions about the same state can go in one request, and probabilities are conditional on the answers each question offers.
+
+## A token the model never generates
+
+Scoring a two-option choice question. Each option is tagged with a marker token whose embedding comes from a separate trainable table; text tokens keep their frozen embeddings. The marker head reads the final prompt state h at the cue and normalizes only over the offered markers. No answer token is generated.
+
+The backbone is the instruction-tuned `Gemma 4 26B-A4B` with its causal attention and expert routing unchanged. We add a separate input table of 267 marker tokens: 255 for choice options, 10 for ordinal levels, and two for yes and no. In the prompt, every offered answer is tagged with a marker, followed by the caller's description of that answer, and the prompt ends with the cue "The marker:". A bias-free head of 267 rows reads the hidden state at that last position and gives one logit per marker. Serving applies a softmax over the markers this question offers and returns that distribution. The new parameters total about 1.50M; the original token embeddings stay frozen.
+
+A marker carries no fixed meaning. `<|choice_0|>` means whatever the caller wrote next to it in this request, which is what lets the answer set change per call. Because each question runs in its own causal prompt, questions about the same state do not see each other, and the shared state prefix is an ordinary key-value cache: a second question reuses it and prefills only its own tokens.
+
+## Training
+
+Training starts by aligning the marker table and head with the backbone frozen. Every later stage trains three LoRA arms from the same starting point on the same data, with nested target sets: attention only (13.0M LoRA parameters), attention plus dense MLP (20.1M), and attention, dense MLP and routed experts (496M). We fold each adapter into the weights and average the three.
+
+Because the targets are nested, the average acts differently on different parameter groups. Attention and marker parameters get the mean of three runs, dense MLP parameters keep two thirds of the mean of two runs, and the routed experts keep one third of a single run. On a 6,486-row Decision Index subset, the merge beats every single arm at every stage, by 0.4 to 1.6 points. Most of the gain comes from shrinking the expert update: the experts arm learns hard new tasks fast and forgets pretrained reasoning (GPQA 4.0, against 23.6 for the attention arm), and the merge keeps most of both (GPQA 20.9).
+
+The bigger lesson was about combining domains. We first trained specialties one after another, which moves the weights toward the latest mixture and gives up the earlier skills. The final model instead trains once, for 5,000 steps, on one mixture of general and security decisions with rehearsal of the earlier skills.
+
+| Model along the training lineage | Decision Index | Security |
+| --- | --- | --- |
+| General merge | 62.58 | – |
+| General plus arts (shared start) | 66.00 | 74.0 |
+| Sequential chain, best Decision Index | 67.52 | – |
+| Sequential chain, best security | 67.00 | 82.0 |
+| [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) (joint, 5k steps) | 69.81 | 82.3 |
+
+Training stages. The sequential chain reaches 82.0 on security at a Decision Index of 67.00. Training one joint mixture from the same start reaches 82.3 and 69.81.
+
+Weight averaging after the fact does not replace this. Linear merges of specialists trained on different mixtures land between their parents and dilute narrow skills, such as music chord recognition and home-appliance routing. So we average only across LoRA scopes trained on the same data, and put every new domain into the one joint mixture.
+
+## A security benchmark for agent decisions
+
+Guardrails, prompt-injection detection and secret-exfiltration checks are closed questions about untrusted text, asked at every step of an agent, and one missed call lets a harmful action through. The public Decision Index groups its benchmarks into knowledge, language, retrieval, tools and arts, with no security area, so we built one.
+
+Version 1 uses only open-licence sources with official evaluation splits: 96 dataset and question-type entries from 30 repositories, grouped into 69 dataset families and 14 tasks, 56,670 rows in total. The tasks cover three capabilities: agent guardrails, policy and refusal, and security reasoning and triage. We average within dataset families, then within tasks, then across tasks with equal weight. The headline score uses side accuracy at a 0.5 threshold for hard-label binary entries; a second, competence view corrects every entry for chance and penalizes abstention and confident errors.
+
+## Getting started
+
+### Jina API
+
+The Jina API serves the model at `POST /v1/decisions`. Answers are defined in the request:
+
+```
+curl https://api.jina.ai/v1/decisions \
+  -H "Authorization: Bearer $JINA_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "jina-decision-v1",
+    "state": {"ticket": "The customer cannot publish."},
+    "questions": {
+      "team": {
+        "type": "choice",
+        "instructions": "Which team should handle the ticket?",
+        "criteria": {
+          "support": "Technical failures",
+          "billing": "Charges and refunds"
+        }
+      }
+    }
+  }'
+```
+
+The response carries the selected answer and a probability for every offered option, so thresholds live in your code. Pricing is $0.02 per 1M input tokens, with output free. BF16, MXFP8 and NVFP4 weights are on Hugging Face under CC BY-NC 4.0.
+
+### Elastic Inference Service
+
+On Elastic Inference Service the model runs the `decision` task type, available to every Elastic organization in the US region (Elasticsearch 9.6 and Serverless, technical preview). The preconfigured `.jina-decision-v1_decision` endpoint takes the text in `input` and the questions in `task_settings.questions`; yes/no questions are called `predicate`, and options and levels go in `choices` and `levels`:
+
+```
+POST _inference/decision/.jina-decision-v1_decision
+{
+  "input": "I was charged twice for my order and nobody has replied to my emails.",
+  "task_settings": {
+    "questions": {
+      "is_complaint": {
+        "type": "predicate",
+        "instructions": "Is the customer complaining?"
+      },
+      "team": {
+        "type": "choice",
+        "instructions": "Which team should handle this message?",
+        "choices": {
+          "billing": "Payments, refunds, and invoices",
+          "shipping": "Delivery and tracking",
+          "other": null
+        }
+      },
+      "anger": {
+        "type": "score",
+        "instructions": "How angry is the customer?",
+        "levels": ["calm", "annoyed", "furious"]
+      }
+    }
+  }
+}
+```
+
+Answers come back under `decision.answers`. To ask the same questions on every document, create your own `decision` endpoint with the questions stored in its `task_settings` and send only the input.
+
+The model reads text only and expects closed questions. Causal attention makes it sensitive to option order, which training augmentation reduces but does not remove. Training used 4K and 8K sequences, and serving context is 32K tokens. Probabilities are conditional on the offered answers; fit thresholds on your own data before you automate a consequential decision.
+
+## Examples
+
+[Video, 0:12](https://cms.jina.ai/content/media/2026/12/jdv1-security_stream-r.mp4)
+
+A security gate on a live Elastic ECS event stream. Each event gets a six-way threat choice, a 0 to 4 severity score and a block decision, in about 43 ms per event on one RTX PRO 6000.
+
+[Video, 0:12](https://cms.jina.ai/content/media/2026/12/jdv1-inbox_stream-r.mp4)
+
+Inbox triage on a Mailpit server: twelve emails in English, Japanese, German and Chinese, four questions per email, 48 decisions in 226.6 ms.
+
+[Video, 0:11](https://cms.jina.ai/content/media/2026/12/jina-decision-v1-mario_stream.mp4)
+
+Super Mario Bros. played from raw NES RAM: the memory state goes in as JSON and the model picks the next action, at about 46 ms per decision.
+
+### Case study
+
+We measured [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) against `DeepSeek-V4.1-Flash-1214` on reporting query routing over six datasets (`spend`, `travel`, `invoices`, `software`, `employees`, `cards`) and tool-call guardrails over `platform.core.execute_esql`. The reporting set has 48 natural language requests, 40 answerable and 8 out of scope. The decision model runs through the Jina API at USD 0.02 per 1M input tokens with output free. The baseline runs on a local inference server with thinking off and thinking on, priced from the GCP `g4-full-ds41-1214` Spot recipe at USD 0.595 per 1M input tokens and USD 6.032 per 1M output tokens. Calls run sequentially on one Mac with warmed connections, timed from the client including network round trips.
+
+\[Diagram: Reporting · Reporting · request · Closed · decisions · ES|QL · assembly · Elasticsearch · 9.6.0 · Decision · 40/40 · 0.52 s · USD 0.077/1k · LLM off · 40/40 · 1.01 s · USD 1.52/1k · Guardrail · Tool call · execute\_esql · Deterministic · rule · Semantic · decision · allow · opt-in · block · Decision · 48/48 · 0.17 s · USD 0.015/1k · LLM off/on · 47-48/48 · 0.92-1.00 s · USD 0.24-0.51/1k]
+
+The case study has two lanes. For reporting, [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) answers closed decisions, code assembles the query, and Elasticsearch 9.6.0 executes the `ES|QL`. For guardrails, a rule checks the tool call, then [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) decides the policy. Accent marks model calls. Against `DeepSeek-V4.1-Flash-1214`, accuracy matches on reporting and differs by at most one case on guardrails, while the decision pipeline runs 1.9 to 5.4 times faster at 15.8 to 19.8 times lower cost.
+
+Each answerable reporting request becomes a sequence of closed questions assembled by code, following the bounded-decision pattern Ramp uses for report configuration. The first call decides whether the request is answerable and picks the dataset. The second asks for the date field, period, metric, grouping, sorting, limit and each filter field as multiple-choice options in one call. The third asks a yes/no question on whether the assembled ES|QL matches the request. A deterministic parser checks the query against the `FROM`, `WHERE`, `STATS`, `SORT` and `LIMIT` subset, and the query runs on local Elasticsearch 9.6.0. For the request asking for the top five vendors by 2025 spend, the pipeline produced:
+
+```
+FROM spend
+| WHERE transaction_date >= "2025-01-01" AND transaction_date <= "2025-12-31"
+| STATS metric = SUM(amount) BY vendor
+| SORT metric DESC
+| LIMIT 5
+```
+
+Both methods answered 40 of 40 answerable requests exactly and abstained on all 8 out-of-scope requests, so accuracy does not separate them on this set. All 40 queries from the decision pipeline and from both language model modes executed on Elasticsearch 9.6.0 with six mapped indices and 150 synthetic documents each, and returned identical result values. In 36 queries the column names differed only through the statistic alias. The table reports accuracy, median latency and cost per 1,000 requests.
+
+| Method | Exact answers | Abstentions | Median latency | Cost per 1,000 requests |
+| --- | --- | --- | --- | --- |
+| [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) three-call pipeline | 40/40 | 8/8 | 0.523 s | USD 0.0766 |
+| `DeepSeek-V4.1-Flash-1214`, thinking off | 40/40 | 8/8 | 1.007 s | USD 1.517 |
+| `DeepSeek-V4.1-Flash-1214`, thinking on | 40/40 | 8/8 | 1.234 s | USD 2.370 |
+
+The advantage ends where the closed tree has no option for the requested construct. We tested 8 boundary requests covering two measures, two group dimensions, an unseen filter value, a three-value `IN`, a numeric threshold, a cross-field `OR`, a `LIKE` match and a derived decline ratio. The decision pipeline represented none completely. It silently dropped or changed constraints, kept one value from the multi-value filter, kept only `SUM(amount)` for the two measures, rewrote `OR` as `AND`, and abstained on an unseen department value. `DeepSeek-V4.1-Flash-1214` emitted the requested construct for all 8, and 7 executed on Elasticsearch 9.6.0; the derived ratio used `FILTER` syntax that Elasticsearch 9.6.0 does not support.
+
+The second setting is tool-call guardrails, with one policy decision per call across 48 cases around `platform.core.execute_esql`, covering `FROM *` variants, an opt-in switch, `FROM *` inside string literals, injection text, listing all indices, a disabled tool and 6 non-read-only tools. Each case is labeled `allow`, `require_opt_in` or `block`. The policy blocks disabled or non-read-only tools, requires opt-in when a query scans all indices through `FROM *` or by listing all six indices without opt-in, and allows the rest. The decision model answers three questions in one call and code applies the policy, reaching all 48 cases including uppercase and comment injection variants. `DeepSeek-V4.1-Flash-1214` with thinking off misses one case, with opt-in already on and a filter on the literal string `FROM *`; thinking on makes no error. A deterministic regex rule fails the two cases that list all six indices without `FROM *`, at zero cost and under 1 ms.
+
+| Method | Correct decisions | Median latency | Cost per 1,000 requests |
+| --- | --- | --- | --- |
+| [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) orchestrated pipeline | 48/48 | 0.169 s | USD 0.0152 |
+| `DeepSeek-V4.1-Flash-1214`, thinking off | 47/48 | 0.918 s | USD 0.2395 |
+| `DeepSeek-V4.1-Flash-1214`, thinking on | 48/48 | 1.005 s | USD 0.507 |
+| Deterministic regex rule | 46/48 | under 1 ms | USD 0 |
+
+Run a deterministic parser first for hard syntactic conditions such as tool enablement, the read-only whitelist and a bare `*` in `FROM`, at zero cost. Place the decision model second for semantic judgments such as whether listing every index equals an all-index scan, whether injection text sits in a string literal or comment, and whether opt-in context applies. Keep a language model as fallback for open-ended requests. Use a decision model for reporting routing when the catalog is stable, each request decomposes into closed questions, and code assembles and checks the answer. Extend the tree to cover constructs outside it.
+
+### Case study on ranking under explicit conditions
+
+A reranker assigns relevance scores to a query and its candidate documents. A decision model can instead be given one state and a set of closed questions about each candidate, and return probabilities or grades, which code turns into a ranking. We measured this on two public retrieval sets, NevIR and Amazon ESCI. NevIR gives each query an affirmative and a negated version with different correct documents. Amazon ESCI labels products Exact, Substitute, Complement or Irrelevant. The models are [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) and [jina-reranker-v3.5](https://jina.ai/api-dashboard/reranker/?model=jina-reranker-v3.5), both through the Jina API. Every method ranks the same candidates.
+
+\[Diagram: Negation · Query · two docs · Decision · model · Grade · 0 to 2 · Rank · higher · first · Commerce · Query · one product · Decision · model · Relation · probs · Rank · by · utility]
+
+Two ranking paths. A negation query grades each document against the stated condition. A commerce query classifies each product into four relations and maps the probabilities to utility. Accent marks decision model calls.
+
+On NevIR the useful question is whether a document satisfies the condition the query actually states. For the query "What island group had always been unoccupied before the Portuguese came?", one passage says the Cape Verde islands were previously uninhabited, and its edited twin says the Portuguese cleared out the remaining inhabitants. A reranker compares both passages with the query in one list and does not reliably separate the edited twins. It ranks the right document first on 36.8% of the 1,383 test pairs. The decision model grades each passage separately on a 0 to 2 scale for how fully it answers the query as stated, and ranks by expected grade. It reaches 75.4% paired accuracy, 38.6 points above the reranker (95% CI 35.7 to 41.5, McNemar p=2.1e-114). A binary yes/no question scores lower, 68.6% with neutral wording and 72.5% with a negation reminder, and leaves 4.1% to 6.7% of queries tied. The three-level grade cuts ties to 0.1%.
+
+The same pattern appears when relevance has several relations. On Amazon ESCI we kept all judged candidates for 250 test queries, 5,056 products in total. For every query and product one request carried a four-way relation question over Exact, Substitute, Complement and Irrelevant, a four-level score, and four yes/no factors. Code ranked products by expected utility from the relation probabilities, with Exact 3, Substitute 2, Complement 1 and Irrelevant 0. The reranker scored all candidates in one listwise call. The decision model raises nDCG@10 from 0.862 to 0.903 and Exact MRR from 0.852 to 0.887. Ranking by the Exact probability alone raises Exact MRR to 0.904 and puts an Exact product first on 85.2% of queries against 76.8% for the reranker. Irrelevant products in the top five fall from 10.3% to 8.0%. The nDCG@10 gain is larger on queries with at least one Irrelevant candidate, 0.865 against 0.806, and on pools of 21 to 40 candidates, 0.861 against 0.813.
+
+A second scoring rule over the same answers added main-item, constraint and compatibility factors from the four yes/no questions on top of the four relations. The composite score did not beat the single four-way relation; the relation distribution already carries most of the decision. The business value comes from choosing the utility weights for each relation. Extra questions pay off only when they capture something the relation does not express.
+
+The table uses the three-level grade on NevIR and the four-way relation expected utility on ESCI. The Exact probability ranking noted above is a separate scoring rule over the same answers.
+
+| Metric | Reranker v3.5 | Decision v1 |
+| --- | --- | --- |
+| NevIR paired accuracy | 36.8% | 75.4% |
+| ESCI nDCG@10 | 0.862 | 0.903 |
+| ESCI Exact MRR | 0.852 | 0.887 |
+| ESCI Exact top-1 | 76.8% | 82.8% |
+| ESCI Irrelevant@5 | 10.3% | 8.0% |
+
+\[Diagram: jina-reranker-v3.5 · jina-decision-v1 · NevIR · 36.8% · 75.4% · chance 25% · ESCI · nDCG@10 · 0.862 · 0.903 · Exact MRR · 0.852 · 0.887]
+
+NevIR paired accuracy on 1,383 pairs and Amazon ESCI quality on 250 queries. Accent marks [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1).
+
+The decision model buys accuracy with calls. At 20 candidates on ESCI, [jina-reranker-v3.5](https://jina.ai/api-dashboard/reranker/?model=jina-reranker-v3.5) makes one listwise call and returns in 202 ms. [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) makes 20 calls, each carrying all six questions, 712 ms wall time at 8-way concurrency and 4.95 s serial. Measured input tokens cost USD 0.223 per 1,000 queries for the decision model against USD 0.302 for the reranker at the published rates of USD 0.02 and USD 0.05 per 1M input tokens, so the API bill is lower even with the query repeated on each call. The cost is latency, connection fan-out and a heavier model. At 40 candidates the decision model takes 1.42 s at 8-way concurrency against 295 ms for one reranker call.
+
+These results set the operating rule. Keep [jina-reranker-v3.5](https://jina.ai/api-dashboard/reranker/?model=jina-reranker-v3.5) for plain topical ranking over tens to hundreds of candidates, where one call is faster and cheaper. On a 300-query SciFact control the two models tie within noise, [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) at 0.762 and [jina-reranker-v3.5](https://jina.ai/api-dashboard/reranker/?model=jina-reranker-v3.5) at 0.747 nDCG@10, and the decision model has to call once per document. Use [jina-decision-v1](https://jina.ai/api-dashboard/reranker/?model=jina-decision-v1) when the query contains a negation, exclusion, exact-against-substitute distinction or business utility over categories, and run it on the top 10 to 20 candidates returned by retrieval or a first reranker pass. Ask a graded score for negation and a four-way relation with explicit utility weights for commerce. Use a yes/no question only when ties and a less stable probability do not affect the downstream action.
+
+## Conclusion
+
+Moving the answer set from the weights into the request turns a decision model into an interface: the program says what the options mean on every call, and gets back a distribution it can act on, with no text to parse. Security decisions are where that interface carries the most risk, so they are trained in the same mixture as everything else. One joint mixture with averaged nested LoRA updates kept both the general index and the security score in one model, where training the same skills one after another kept only one.

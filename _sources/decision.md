@@ -30,5 +30,5 @@ Jina AI · Elastic · en · 2026-12-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[jina.ai](jina.ai.md) · [Снимок · decision](../_documents/originals/decision/decision.original.md) · [Перевод](../_documents/originals/decision/decision.ru.md) · [Таблицы · decision](../_documents/originals/decision/decision.tables.text.md)
+[jina.ai](jina.ai.md) · [Снимок · decision](../_documents/originals/decision/decision.original.md) · [Перевод](../_documents/originals/decision/decision.ru.md) · [Таблицы · decision](../_documents/originals/decision/decision.tables.text.md) · [Полная редакция 2026-12-23 · decision](../_documents/originals/decision/decision.0009ffd2ed92.original.md)
 <!-- /source-ledger -->

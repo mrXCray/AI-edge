@@ -92,6 +92,9 @@ sources:
 - https://neyrolearn.cloud/news/civitai--3081769-cxy-kiss-h3/
 - https://neyrolearn.cloud/news/civitai--2250321-beauty-nswf/
 - https://kie.ai/changelog
+- https://arxiv.org/abs/2611.26835
+- https://deepmind.google/models/genie/prompt-guide/
+- http://data.stat.gov.rs/Home/Result/270302?languageCode=sr-Cyrl
 ---
 
 # Источники
@@ -128,11 +131,13 @@ sources:
 - [Google · Применение Gemini Titanium в киберзащите](titan.md)
 - [Google DeepMind · Genie 4 и интерактивное моделирование мира в реальном времени](gens.md)
 - [Google DeepMind · Демонстрации интерактивной модели мира](genie.md)
+- [Google DeepMind · Руководство Google DeepMind по промптам для Genie 4](genie-guide.md)
 - [Google Research · Как проверять конфиденциальность при обучении на распределённых данных](priv.md)
 - [Google Threat Intelligence Group · Наблюдения за использованием агентных платформ в реальных атаках](sec2.md)
 - [Google · Hugging Face · Векторные представления медицинских текстов и изображений](embed.md)
 - [IBM Research · IBM открывает код нейронных сетей на основе цепных дробей](ibm.md)
 - [IBM Research · NeurIPS · Слои языковой модели на основе цепных дробей с управляемым затвором без расширения размерности](ibmp.md)
+- [IBM Research · Полный текст работы IBM о слоях на цепных дробях](ibmp-pdf.md)
 - [IBM · GitHub · Код, примеры и публикации о сетях на основе цепных дробей](cofrrepo.md)
 - [IBM · arXiv · Стабилизация обучения сетей на основе цепных дробей](specpaper.md)
 - [Jina AI · Elastic · Модель выбора между заданными вариантами с тестами безопасности](decision.md)
@@ -199,6 +204,7 @@ sources:
 - [te-sla · Hugging Face · Карточка модели заполнения пропусков](t81.md)
 - [Републички завод за статистику Србије · Использование ИКТ на предприятиях Сербии](srs.md)
 - [Републички завод за статистику Србије · Использование ИКТ в Республике Сербия в 2026 году, раздел 2.3.6](srs-pdf.md)
+- [Републички завод за статистику Србије · Таблицы РЗС Сербии об ИКТ на предприятиях, 2006–2026](srs-data.md)
 - [Удружење новинара Србије · Презентация языковых моделей проекта TESLA в пресс-центре УНС](tesla.md)
 
 ## Хинди

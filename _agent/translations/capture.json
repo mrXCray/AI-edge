@@ -164,13 +164,20 @@
     "attempts": [],
     "page_title": "IBM CoFrNets: 30-50% कम पैरामीटर्स में AI मॉडल बनाने की नई तकनीक - जनतास्कोप",
     "format": "web_text",
-    "characters": 6073,
-    "response_sha256": "a621a29e2bf29a491b84217f7b83e2b2c0976f4432916da889edd5842cf027d1",
-    "sha256": "f208377979e0b40591d82ed3184e6e9806ca0b1973d5566c05ee92b5eedcf7f3",
-    "bytes": 14599,
-    "path": "_documents/originals/cofrhi/cofrhi.original.md",
+    "characters": 6739,
+    "response_sha256": "c2d4bbed2ab43ff5e89d85553d1ac81d1b14a8c39a4e8e75e79700a3739cba3c",
+    "sha256": "865b98b6d910c1c5b68f1c1da1db58c5972304f9ab2a0cb6fa33a09140b30077",
+    "bytes": 15987,
+    "path": "_documents/originals/cofrhi/cofrhi.865b98b6d910.original.md",
     "retrieved_from": "https://jantascope.in/ai-news/ibm-ne-opana-sorsa-kiyaa-cofrnets-ai-aarkitekchara-3050-kama-pairaameetarsa-men-behatara-pradarshana-kaa-daavaa",
-    "retrieved_at": "2026-12-19T23:21:00+00:00"
+    "retrieved_at": "2026-12-23T11:25:40+00:00",
+    "previous": [
+      {
+        "path": "_documents/originals/cofrhi/cofrhi.original.md",
+        "sha256": "f208377979e0b40591d82ed3184e6e9806ca0b1973d5566c05ee92b5eedcf7f3",
+        "retrieved_at": "2026-12-19T23:21:00+00:00"
+      }
+    ]
   },
   {
     "id": "decision",
@@ -179,14 +186,20 @@
     "attempts": [],
     "page_title": "jina-decision-v1: A General Decision Model That Leads on Security - Jina AI",
     "format": "web_text",
-    "characters": 11133,
-    "response_sha256": "fb0c69323907446607fc1132be2e75e4b4727cd4f22fe5c7b4c9c3d5438e425d",
-    "sha256": "8e1d77efc6a322536a99ce7f21fed7c56be709f581e0de0206b4fc451f88d000",
-    "bytes": 11238,
-    "path": "_documents/originals/decision/decision.original.md",
+    "characters": 26488,
+    "response_sha256": "2588691887ccd1e3a88c84e5e2657395870b179955857f8e5b217a6fcda9b2c1",
+    "sha256": "0009ffd2ed92587c752eb5f8527ebf4a99a2080878a78ce7052f73e95e7c040d",
+    "bytes": 26659,
+    "path": "_documents/originals/decision/decision.0009ffd2ed92.original.md",
     "retrieved_from": "https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/",
-    "retrieved_at": "2026-12-19T23:21:00+00:00",
-    "note": "Таблиц и видео нет в текстовом снимке. Сохранены отдельно: decision.page.html (HTML страницы) с таблицами в decision.tables.text.md, рисунки и видео в _media/decision"
+    "retrieved_at": "2026-12-23T11:28:21+00:00",
+    "previous": [
+      {
+        "path": "_documents/originals/decision/decision.original.md",
+        "sha256": "8e1d77efc6a322536a99ce7f21fed7c56be709f581e0de0206b4fc451f88d000",
+        "retrieved_at": "2026-12-19T23:21:00+00:00"
+      }
+    ]
   },
   {
     "id": "deep",
@@ -725,13 +738,35 @@
     "attempts": [],
     "page_title": "Genie 4 — Google DeepMind",
     "format": "web_text",
-    "characters": 7186,
-    "response_sha256": "f34bc7cba3be178f93855f76f2c594bb4bca0cb8fc3e66db6c213e717e1ec67a",
-    "sha256": "008cd4aabb58bcb72ae7b00d4191e794c274f0184f222c8750abcbce2ecfaf36",
-    "bytes": 7264,
-    "path": "_documents/originals/genie/genie.original.md",
+    "characters": 27530,
+    "response_sha256": "c0ff47d12b21c70a5a166ad2b6fe40769edecf072c85ad25036756f80a6a0307",
+    "sha256": "99ea5267ad2455ca3bf50148dcc38333596c895eaf19e224d70198acad89211d",
+    "bytes": 27608,
+    "path": "_documents/originals/genie/genie.99ea5267ad24.original.md",
     "retrieved_from": "https://deepmind.google/models/genie/",
-    "retrieved_at": "2026-12-19T23:21:05+00:00"
+    "retrieved_at": "2026-12-23T11:25:39+00:00",
+    "previous": [
+      {
+        "path": "_documents/originals/genie/genie.original.md",
+        "sha256": "008cd4aabb58bcb72ae7b00d4191e794c274f0184f222c8750abcbce2ecfaf36",
+        "retrieved_at": "2026-12-19T23:21:05+00:00"
+      }
+    ]
+  },
+  {
+    "id": "genie-guide",
+    "source_url": "https://deepmind.google/models/genie/prompt-guide/",
+    "status": "verified",
+    "attempts": [],
+    "page_title": "How to create effective prompts with Genie 4 — Google DeepMind",
+    "format": "web_text",
+    "characters": 4737,
+    "response_sha256": "5b54f533b37a9ddbf5ffb68646b0b24dc1cae46cbf98d4c6909bf4e94b4979de",
+    "sha256": "49557ffa37f2a97691e02c2cca4179c237841f31dde62513ad077423497f7813",
+    "bytes": 4840,
+    "path": "_documents/originals/genie-guide/genie-guide.original.md",
+    "retrieved_from": "https://deepmind.google/models/genie/prompt-guide/",
+    "retrieved_at": "2026-12-23T11:26:33+00:00"
   },
   {
     "id": "gens",
@@ -847,13 +882,37 @@
     "attempts": [],
     "page_title": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models for NeurIPS 2026 - IBM Research",
     "format": "web_text",
-    "characters": 1711,
+    "characters": 2277,
     "response_sha256": "af913ef0821c116f811a656a26df56afffc1a34823fed1fac76997990cb83df8",
-    "sha256": "ee52b116d2fea124ac2d1f1b8aa0ddd4d0d8b2a22047ef1cd04e3499b4c693e0",
-    "bytes": 1861,
-    "path": "_documents/originals/ibmp/ibmp.original.md",
+    "sha256": "8ca49b4016da6853e9a2bc689e7b6f3c11caa01be26f7cac03aa037a58a9406c",
+    "bytes": 2427,
+    "path": "_documents/originals/ibmp/ibmp.8ca49b4016da.original.md",
     "retrieved_from": "https://research.ibm.com/publications/non-expanding-gated-continued-fraction-architecture-for-feedforward-layers-in-language-models",
-    "retrieved_at": "2026-12-19T23:21:09+00:00"
+    "retrieved_at": "2026-12-23T11:25:39+00:00",
+    "previous": [
+      {
+        "path": "_documents/originals/ibmp/ibmp.original.md",
+        "sha256": "ee52b116d2fea124ac2d1f1b8aa0ddd4d0d8b2a22047ef1cd04e3499b4c693e0",
+        "retrieved_at": "2026-12-19T23:21:09+00:00"
+      }
+    ]
+  },
+  {
+    "id": "ibmp-pdf",
+    "source_url": "https://arxiv.org/abs/2611.26835",
+    "status": "verified",
+    "attempts": [],
+    "sha256": "8205ce9b03670c0c04b8b5b0b609d58f1ced2e356bf16183fd6ea1c570270412",
+    "bytes": 1020322,
+    "path": "_documents/originals/ibmp-pdf/ibmp-pdf.original.pdf",
+    "retrieved_from": "https://arxiv.org/pdf/2611.26835v2",
+    "retrieved_at": "2026-12-23T11:26:33+00:00",
+    "pages": 13,
+    "first_page_heading": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
+    "text_path": "_documents/originals/ibmp-pdf/ibmp-pdf.text.md",
+    "text_sha256": "0756feb05368d9c10ac8e96c506eff5fdec8a7360dfb172d5054a270acb914ed",
+    "text_bytes": 54095,
+    "text_tool": "pymupdf4llm 2.3"
   },
   {
     "id": "italy",
@@ -1274,13 +1333,20 @@
     "attempts": [],
     "page_title": "Toward provably private learning from federated data",
     "format": "web_text",
-    "characters": 11230,
-    "response_sha256": "44f41db5245eb2b163dcb7602865bde312906f2bddbbe87f6eeabbd5ccaf5662",
-    "sha256": "0b4563a66c04704644d167de22d0b3e7c8df075ebf023267510dd9d18ab4cc09",
-    "bytes": 11343,
-    "path": "_documents/originals/priv/priv.original.md",
+    "characters": 12197,
+    "response_sha256": "a20241efb39a33826b48b4abe331aa47e1001465f2540ab6a9bf476cb9bc467a",
+    "sha256": "8be53bae6d672ba1a8d99e4245ff2b2efaff78987bbebcfaa5a0edf2581d9ec0",
+    "bytes": 12306,
+    "path": "_documents/originals/priv/priv.8be53bae6d67.original.md",
     "retrieved_from": "https://www.research.google/blog/toward-provably-private-learning-from-federated-data/",
-    "retrieved_at": "2026-12-19T23:21:09+00:00"
+    "retrieved_at": "2026-12-23T11:28:23+00:00",
+    "previous": [
+      {
+        "path": "_documents/originals/priv/priv.original.md",
+        "sha256": "0b4563a66c04704644d167de22d0b3e7c8df075ebf023267510dd9d18ab4cc09",
+        "retrieved_at": "2026-12-19T23:21:09+00:00"
+      }
+    ]
   },
   {
     "id": "q41",
@@ -2189,13 +2255,20 @@
     "attempts": [],
     "page_title": "Disrupting a coordinated model-distillation campaign | OpenAI",
     "format": "web_text",
-    "characters": 5660,
-    "response_sha256": "c5c079b30d147beaa5ff0feed629272a6b861371e62869eeedd7c2c4661a8e71",
-    "sha256": "78d6ebe3afbc8a4e616efb26971aeba16aad1990e443fb10ec29e31996154d25",
-    "bytes": 5763,
-    "path": "_documents/originals/sec4/sec4.original.md",
+    "characters": 5840,
+    "response_sha256": "856b5804e07a3752389af1c6ccad2452c06b3f2f9c8dd6ca683b55fbb1eb00e8",
+    "sha256": "c57d44ef19624853293bf98e4d30986e5f933f51e03f0418fcaac6b6cf536b81",
+    "bytes": 5945,
+    "path": "_documents/originals/sec4/sec4.c57d44ef1962.original.md",
     "retrieved_from": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign/",
-    "retrieved_at": "2026-12-19T23:21:11+00:00"
+    "retrieved_at": "2026-12-23T11:28:23+00:00",
+    "previous": [
+      {
+        "path": "_documents/originals/sec4/sec4.original.md",
+        "sha256": "78d6ebe3afbc8a4e616efb26971aeba16aad1990e443fb10ec29e31996154d25",
+        "retrieved_at": "2026-12-19T23:21:11+00:00"
+      }
+    ]
   },
   {
     "id": "sec5",
@@ -2247,13 +2320,20 @@
     "attempts": [],
     "page_title": "Siemens bridges the AI governance gap | Siemens",
     "format": "web_text",
-    "characters": 5419,
+    "characters": 6884,
     "response_sha256": "b934ef3f901d9ac6cd802dab818ab439add0b9f570d0f0424e87ac68b5acecbb",
-    "sha256": "1fb27258e032ce3c47feed72fe73cb0757c187ab38d295d2f79d2852954bf005",
-    "bytes": 5509,
-    "path": "_documents/originals/siemens/siemens.original.md",
+    "sha256": "933c71733655981692de9493a91eaf251b11701f01792d93760a9634effb65eb",
+    "bytes": 7017,
+    "path": "_documents/originals/siemens/siemens.933c71733655.original.md",
     "retrieved_from": "https://news.siemens.com/ru-ru/siemens-mendix-headless/",
-    "retrieved_at": "2026-12-19T23:21:12+00:00"
+    "retrieved_at": "2026-12-23T11:28:23+00:00",
+    "previous": [
+      {
+        "path": "_documents/originals/siemens/siemens.original.md",
+        "sha256": "1fb27258e032ce3c47feed72fe73cb0757c187ab38d295d2f79d2852954bf005",
+        "retrieved_at": "2026-12-19T23:21:12+00:00"
+      }
+    ]
   },
   {
     "id": "specpaper",
@@ -2344,6 +2424,21 @@
     "format": "web_text",
     "retrieved_at": "2026-12-20T06:36:46.120314+00:00",
     "retrieved_from": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/"
+  },
+  {
+    "id": "srs-data",
+    "source_url": "http://data.stat.gov.rs/Home/Result/270302?languageCode=sr-Cyrl",
+    "status": "verified",
+    "attempts": [],
+    "page_title": "Употреба ИКТ у предузећима, подаци РЗС",
+    "format": "web_text",
+    "characters": 10550,
+    "response_sha256": "5d06f4bd578fd7b766238d6e7e1d560e5b0205074276fefbc1af182086551949",
+    "sha256": "1d54ce96849cf40124035f572519875642313421e3e214a49dde0db79e00ecf7",
+    "bytes": 12782,
+    "path": "_documents/originals/srs-data/srs-data.original.md",
+    "retrieved_from": "https://opendata.stat.gov.rs/data/WcfJsonRestService.Service1.svc/dataset/270302IND01/1/json",
+    "retrieved_at": "2026-12-23T11:29:45+00:00"
   },
   {
     "id": "srs-pdf",
@@ -2530,13 +2625,20 @@
     "attempts": [],
     "page_title": "UNS Press centar :: PC info :: Projekat TESLA donosi nove jezičke modele i alate za srpski",
     "format": "web_text",
-    "characters": 5467,
+    "characters": 13145,
     "response_sha256": "fbf76fa8433e85447242a1ff16d606446c9a576164750a33aa24ef54281c9316",
-    "sha256": "8e25b3bf99f83a29c0fb359803d3843b50a88ab705555dade1d0c0d6313b72a8",
-    "bytes": 5728,
-    "path": "_documents/originals/tsl/tsl.original.md",
+    "sha256": "1a674c93fb5f5efe769726c37c5dc1eeb51450a23b200ad4f225d4a4a62753b4",
+    "bytes": 13610,
+    "path": "_documents/originals/tsl/tsl.1a674c93fb5f.original.md",
     "retrieved_from": "https://presscentar.uns.org.rs/info/7525/projekat-tesla-donosi-nove-jezicke-modele-i-alate-za-srpski.html",
-    "retrieved_at": "2026-12-19T23:21:15+00:00"
+    "retrieved_at": "2026-12-23T11:28:24+00:00",
+    "previous": [
+      {
+        "path": "_documents/originals/tsl/tsl.original.md",
+        "sha256": "8e25b3bf99f83a29c0fb359803d3843b50a88ab705555dade1d0c0d6313b72a8",
+        "retrieved_at": "2026-12-19T23:21:15+00:00"
+      }
+    ]
   },
   {
     "id": "tx",

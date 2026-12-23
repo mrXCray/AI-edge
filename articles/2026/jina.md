@@ -34,9 +34,9 @@ revised: '2026-12-21'
 <!-- read -->
 > **Читать полностью**
 >
-> - [Модель выбора между заданными вариантами с тестами безопасности](../../_documents/originals/decision/decision.ru.md) · перевод с английского · 12 мин · [оригинал](../../_documents/originals/decision/decision.original.md) · [Markdown](../../_documents/originals/decision/decision.tables.text.md)
 > - [jina-decision-v1: универсальная модель решений](../../_documents/originals/jind/jind.ru.md) · перевод с английского · 11 мин · [оригинал](../../_documents/originals/jind/jind.original.md)
 > - [jina-decision-v1: эффективные решения по токену, который языковая модель никогда не генерирует](../../_documents/originals/jpaper/jpaper.ru.md) · перевод с английского · 45 мин · [оригинал, PDF](../../_documents/originals/jpaper/jpaper.original.pdf) · [Markdown](../../_documents/originals/jpaper/jpaper.text.md)
+> - [Модель выбора между заданными вариантами с тестами безопасности](../../_documents/originals/decision/decision.0009ffd2ed92.original.md) · оригинал, перевода пока нет · [Markdown](../../_documents/originals/decision/decision.tables.text.md)
 <!-- /read -->
 
 Jina AI 15 декабря выпустила [jina-decision-v1](../../_llms/jinaai--jina-decision-v1/index.md), модель, которая не генерирует ответ, а выдаёт вероятности для вариантов, заданных программой в самом запросе. Для CISO и разработчика это способ ставить порог на решение «пропустить или заблокировать вызов инструмента», но выигрыш по безопасности измерен на собственном бенчмарке Jina.

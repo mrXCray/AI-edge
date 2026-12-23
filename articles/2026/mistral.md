@@ -34,7 +34,7 @@ revised: '2026-12-21'
 <!-- read -->
 > **Читать полностью**
 >
-> - [Mistral 5. Nano и Flash](../../_documents/originals/mistral/mistral.ru.md) · перевод с английского · 12 мин · [оригинал](../../_documents/originals/mistral/mistral.original.md)
+> - [Mistral 5. Nano и Flash](../../_documents/originals/mistral/mistral.ru.md) · перевод с английского · 12 мин · [оригинал](../../_documents/originals/mistral/mistral.original.md) · [Markdown](../../_documents/originals/mistral/mistral.tables.text.md)
 > - [Mistral 5 Nano - NemoChonk 95B (Preview): карточка модели](../../_documents/originals/m5n/m5n.ru.md) · перевод с английского · 12 мин · [оригинал](../../_documents/originals/m5n/m5n.original.md)
 > - [Mistral 5 Flash Preview (NemoChonk-Flash-422B-A24B-Preview): карточка модели](../../_documents/originals/m5f/m5f.ru.md) · перевод с английского · 11 мин · [оригинал](../../_documents/originals/m5f/m5f.original.md)
 <!-- /read -->

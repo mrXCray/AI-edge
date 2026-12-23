@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-23 в реестре 2457 адресов по 57 доменам. Ссылок с локальным файлом, включая метаданные — 2449. Без файла — 8, из них с ошибкой загрузки — 8. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-23 в реестре 2475 адресов по 59 доменам. Ссылок с локальным файлом, включая метаданные — 2467. Без файла — 8, из них с ошибкой загрузки — 8. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -22,15 +22,17 @@ generated_by: domains.py
 | Домен | Адреса | С копией | Ошибки загрузки | Платные | Платность неизвестна |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [api-docs.deepseek.com](api-docs.deepseek.com.md) | 11 | 11 | 0 | 0 | 0 |
-| [arxiv.org](arxiv.org.md) | 48 | 48 | 0 | 0 | 0 |
+| [arxiv.org](arxiv.org.md) | 52 | 52 | 0 | 0 | 0 |
 | [aws.amazon.com](aws.amazon.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [blog.github.com](blog.github.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [blog.google](blog.google.md) | 2 | 2 | 0 | 0 | 0 |
 | [civarchive.com](civarchive.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [civitai.com](civitai.com.md) | 5 | 5 | 0 | 0 | 0 |
 | [cloud.google.com](cloud.google.com.md) | 2 | 2 | 0 | 0 | 0 |
-| [cms.jina.ai](cms.jina.ai.md) | 5 | 5 | 0 | 0 | 0 |
-| [deepmind.google](deepmind.google.md) | 1 | 1 | 0 | 0 | 0 |
+| [cms.jina.ai](cms.jina.ai.md) | 6 | 6 | 0 | 0 | 0 |
+| [d2908q01vomqb2.cloudfront.net](d2908q01vomqb2.cloudfront.net.md) | 7 | 7 | 0 | 0 | 0 |
+| [data.stat.gov.rs](data.stat.gov.rs.md) | 4 | 4 | 0 | 0 | 0 |
+| [deepmind.google](deepmind.google.md) | 2 | 2 | 0 | 0 | 0 |
 | [digital.ai](digital.ai.md) | 2 | 2 | 0 | 0 | 0 |
 | [dis.org.rs](dis.org.rs.md) | 2 | 0 | 2 | 0 | 2 |
 | [docs.digital.ai](docs.digital.ai.md) | 1 | 1 | 0 | 0 | 0 |
@@ -72,13 +74,13 @@ generated_by: domains.py
 | [www.qbeyond.de](www.qbeyond.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.research.google](www.research.google.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.rivista.ai](www.rivista.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| [www.stat.gov.rs](www.stat.gov.rs.md) | 1 | 1 | 0 | 0 | 0 |
+| [www.stat.gov.rs](www.stat.gov.rs.md) | 2 | 2 | 0 | 0 | 0 |
 | [www.tcs.com](www.tcs.com.md) | 2 | 0 | 2 | 0 | 2 |
 | [www.theweek.in](www.theweek.in.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.trendmicro.com](www.trendmicro.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.tum.de](www.tum.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.uns.org.rs](www.uns.org.rs.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 2457 | 2449 | 8 | 0 | 8 |
+| **Всего** | 2475 | 2467 | 8 | 0 | 8 |
 
 ## Границы учёта
 

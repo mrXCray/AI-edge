@@ -30,5 +30,5 @@ IBM Research · NeurIPS · en · 2026-12-06
 <!-- source-ledger -->
 ## Копии и доступ
 
-[research.ibm.com](research.ibm.com.md) · [Снимок · ibmp](../_documents/originals/ibmp/ibmp.original.md) · [Перевод](../_documents/originals/ibmp/ibmp.ru.md)
+[research.ibm.com](research.ibm.com.md) · [Снимок · ibmp](../_documents/originals/ibmp/ibmp.original.md) · [Перевод](../_documents/originals/ibmp/ibmp.ru.md) · [Полная редакция 2026-12-23 · ibmp](../_documents/originals/ibmp/ibmp.8ca49b4016da.original.md)
 <!-- /source-ledger -->

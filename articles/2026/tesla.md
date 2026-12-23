@@ -42,12 +42,12 @@ revised: '2026-12-21'
 > **Читать полностью**
 >
 > - [Презентация языковых моделей проекта TESLA в пресс-центре УНС](../../_documents/originals/tesla/tesla.ru.md) · перевод с сербского · 3 мин · [оригинал](../../_documents/originals/tesla/tesla.original.md)
-> - [Проект TESLA приносит новые языковые модели и инструменты для сербского языка](../../_documents/originals/tsl/tsl.ru.md) · перевод с сербского · 4 мин · [оригинал](../../_documents/originals/tsl/tsl.original.md)
 > - [TeslaXLM: карточка многоязычного энкодера](../../_documents/originals/tx/tx.ru.md) · перевод с английского · 4 мин · [оригинал](../../_documents/originals/tx/tx.original.md)
 > - [XLMali: карточка компактного энкодера](../../_documents/originals/xm/xm.ru.md) · перевод с сербского · 4 мин · [оригинал](../../_documents/originals/xm/xm.original.md)
 > - [Tesla 81: карточка модели заполнения пропусков (fill-mask)](../../_documents/originals/t81/t81.ru.md) · перевод с сербского · 2 мин · [оригинал](../../_documents/originals/t81/t81.original.md)
 > - [tesla.rgf.bg.ac.rs](../../_documents/originals/doc-710dbed34865/doc-710dbed34865.original.md) · оригинал, перевода пока нет
 > - [portal.tesla.rgf.bg.ac.rs](../../_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.original.md) · оригинал, перевода пока нет
+> - [Новые модели и инструменты TESLA для сербского языка](../../_documents/originals/tsl/tsl.1a674c93fb5f.original.md) · оригинал, перевода пока нет
 > - [Сербские языковые ресурсы и векторные модели](../../_documents/originals/srhf/srhf.original.md) · снимок ленты или каталога
 <!-- /read -->
 

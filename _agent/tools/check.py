@@ -5,6 +5,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from hashlib import sha256
 import json
+import multiprocessing
 import re
 import sys
 import os
@@ -31,6 +32,7 @@ def book_files():
         for item in names:
             yield Path(folder)/item
 
+todo = []
 for path in book_files():
     if not path.is_file() or '.git' in path.parts:
         continue
@@ -38,58 +40,83 @@ for path in book_files():
     check(name.casefold() not in seen, 'конфликт регистра с ' + seen.get(name.casefold(), ''))
     seen[name.casefold()] = name
     check(path.suffix.lower() not in {'.zip','.7z','.rar','.tar','.tgz','.gz','.xz','.bz2','.zst'}, 'архив вместо открытых файлов')
-    # Исходный файл издателя сохраняется без редактирования.
-    if name.startswith('_documents/feeds/catalogs/') and path.suffix=='.md':continue
-    if name.startswith('_documents/') and path.name.endswith(('.original.md', '.text.md')):
-        continue  # Third-party text or its Markdown version. Integrity is verified against capture.json and assets.json below.
-    if path.suffix != '.md' or (name.startswith('_llms/') and path.name == 'readme.md'):
-        continue
-    text = path.read_text(encoding='utf-8')
-    if name.startswith(('articles/', 'weeks/', '_sources/', 'catalog/')) or (name.startswith('_llms/') and path.name == 'index.md'):
-        check(text.startswith('---\n') and '\n---\n' in text, 'нет YAML')
-    if text.startswith('---\n'):
-        try:
-            data, text = text[4:].split('\n---\n',1)
-            m = yaml.load(data, Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))
-            if not isinstance(m, dict):
-                raise ValueError('ожидался словарь')
-        except (ValueError, yaml.YAMLError) as e:
-            errors.append(f'{name} — {e}')
+    todo.append(path)
+
+def inspect(paths):
+    """Проверяет часть файлов. Возвращает ошибки, счётчики и модели этой части."""
+    global name
+    errors.clear(); counts.clear(); found = []
+    for path in paths:
+        name = path.relative_to(ROOT).as_posix()
+        # Исходный файл издателя сохраняется без редактирования.
+        if name.startswith('_documents/feeds/catalogs/') and path.suffix=='.md':continue
+        if name.startswith('_documents/') and path.name.endswith(('.original.md', '.text.md')):
+            continue  # Third-party text or its Markdown version. Integrity is verified against capture.json and assets.json below.
+        if path.suffix != '.md' or (name.startswith('_llms/') and path.name == 'readme.md'):
             continue
-        kind = m.get('kind', 'unknown')
-        counts[kind] += 1
-        check(valid_date(m.get('added')), 'added не в ISO 8601')
-        check(isinstance(m.get('tags'),list) and bool(m['tags']) and not set(m['tags'])-tags, 'теги вне словаря')
-        check(isinstance(m.get('sources'),list) and all(urlsplit(s).scheme in ('https','http') and urlsplit(s).netloc for s in m['sources']), 'проверьте источники')
-        if kind == 'article':
-            check(valid_date(m.get('date')) and bool(m.get('sources')), 'дата или источники')
-            check(str(m.get('date')) <= str(m.get('added')), 'будущее событие')
-            for model in m.get('models', []):
-                check('_llms/'+model+'/index.md' in text, 'нет ссылки на '+model)
-            if str(m.get('added')) > FORMAT_FROM or m.get('revised'):  # _agent/ARTICLE.md
-                main = re.sub(r'<!-- read -->.*?<!-- /read -->', '', text, flags=re.S).split('\n## Связанные материалы')[0]
-                for part in ARTICLE_PARTS:
-                    check(re.search(r'^'+part+r'\s*$', main, re.M) is not None, 'нет раздела '+part)
-            if str(m.get('added')) > FORMAT_FROM:
-                lead = re.sub(r'^#[^\n]*\n|^\d{4}-\d\d-\d\d · [^\n]*\n', '', main.strip(), count=2, flags=re.M)
-                check(len(re.findall(r'\w+', re.sub(r'\]\([^)]*\)', ']', lead))) >= 350, 'разбор короче 350 слов')
-        if kind == 'model':
-            for k in ('name','author','info_url','research','repositories','parameters','purpose','modalities','weights','history'):
-                check(k in m, 'нет '+k)
-            mid = m.get('id',path.parent.name).casefold()
-            check(mid not in models, 'повтор модели '+mid)
-            models[mid]=name
-            check(bool(m.get('sources')), 'нет источника модели')
-        if kind == 'source':
-            check(bool(m.get('sources')), 'не указан URL')
-    text = re.sub(r'```.*?```|`[^`\n]*`','',text,flags=re.S)
-    for ref in re.findall(r'\]\(([^)\n]+)\)',text):
-        if ref.startswith(('http://','https://','#','mailto:')): continue
-        q = (path.parent/unquote(ref.split('#')[0])).resolve()
-        check(q.is_relative_to(ROOT) and q.is_file(), 'битая ссылка '+ref)
-    for ref in re.findall(r'\[\[([^#|\]]+)',text):
-        q = (ROOT/ref)
-        check(q.is_file() or (ROOT/(ref+'.md')).is_file(), 'битая wikilink '+ref)
+        text = path.read_text(encoding='utf-8')
+        if name.startswith(('articles/', 'weeks/', '_sources/', 'catalog/')) or (name.startswith('_llms/') and path.name == 'index.md'):
+            check(text.startswith('---\n') and '\n---\n' in text, 'нет YAML')
+        if text.startswith('---\n'):
+            try:
+                data, text = text[4:].split('\n---\n',1)
+                m = yaml.load(data, Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))
+                if not isinstance(m, dict):
+                    raise ValueError('ожидался словарь')
+            except (ValueError, yaml.YAMLError) as e:
+                errors.append(f'{name} — {e}')
+                continue
+            kind = m.get('kind', 'unknown')
+            counts[kind] += 1
+            check(valid_date(m.get('added')), 'added не в ISO 8601')
+            check(isinstance(m.get('tags'),list) and bool(m['tags']) and not set(m['tags'])-tags, 'теги вне словаря')
+            check(isinstance(m.get('sources'),list) and all(urlsplit(s).scheme in ('https','http') and urlsplit(s).netloc for s in m['sources']), 'проверьте источники')
+            if kind == 'article':
+                check(valid_date(m.get('date')) and bool(m.get('sources')), 'дата или источники')
+                check(str(m.get('date')) <= str(m.get('added')), 'будущее событие')
+                for model in m.get('models', []):
+                    check('_llms/'+model+'/index.md' in text, 'нет ссылки на '+model)
+                if str(m.get('added')) > FORMAT_FROM or m.get('revised'):  # _agent/ARTICLE.md
+                    main = re.sub(r'<!-- read -->.*?<!-- /read -->', '', text, flags=re.S).split('\n## Связанные материалы')[0]
+                    for part in ARTICLE_PARTS:
+                        check(re.search(r'^'+part+r'\s*$', main, re.M) is not None, 'нет раздела '+part)
+                if str(m.get('added')) > FORMAT_FROM:
+                    lead = re.sub(r'^#[^\n]*\n|^\d{4}-\d\d-\d\d · [^\n]*\n', '', main.strip(), count=2, flags=re.M)
+                    check(len(re.findall(r'\w+', re.sub(r'\]\([^)]*\)', ']', lead))) >= 350, 'разбор короче 350 слов')
+            if kind == 'model':
+                for k in ('name','author','info_url','research','repositories','parameters','purpose','modalities','weights','history'):
+                    check(k in m, 'нет '+k)
+                mid = m.get('id',path.parent.name).casefold()
+                found.append((mid, name))
+                check(bool(m.get('sources')), 'нет источника модели')
+            if kind == 'source':
+                check(bool(m.get('sources')), 'не указан URL')
+        text = re.sub(r'```.*?```|`[^`\n]*`','',text,flags=re.S)
+        for ref in re.findall(r'\]\(([^)\n]+)\)',text):
+            if ref.startswith(('http://','https://','#','mailto:')): continue
+            q = (path.parent/unquote(ref.split('#')[0])).resolve()
+            check(q.is_relative_to(ROOT) and q.is_file(), 'битая ссылка '+ref)
+        for ref in re.findall(r'\[\[([^#|\]]+)',text):
+            q = (ROOT/ref)
+            check(q.is_file() or (ROOT/(ref+'.md')).is_file(), 'битая wikilink '+ref)
+    return list(errors), Counter(counts), found
+
+# Карточек моделей сотни тысяч, поэтому файлы читаются в нескольких процессах. Без fork (Windows) проверка идёт в одном.
+parts = [todo[i:i+4000] for i in range(0, len(todo), 4000)]
+before, totals, merged = list(errors), Counter(), []
+if 'fork' in multiprocessing.get_all_start_methods():
+    with multiprocessing.get_context('fork').Pool() as pool:
+        results = pool.map(inspect, parts, chunksize=1)
+else:
+    results = [inspect(p) for p in parts]
+for part_errors, part_counts, found in results:
+    merged += part_errors
+    totals += part_counts
+    for mid, name in found:
+        if mid in models: merged.append(f'{name} — повтор модели {mid}')
+        models[mid] = name
+errors[:] = before + merged
+counts = totals
 
 name = '_llms/hf/days.json'
 manifest = json.loads((ROOT/name).read_text(encoding='utf-8'))

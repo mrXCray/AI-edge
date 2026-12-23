@@ -65,6 +65,10 @@ generated_by: domains.py
 | [specpaper / 2611.32041#page=3](https://arxiv.org/pdf/2611.32041#page=3) | [fig02.png](../_media/specpaper/fig02.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [specpaper / 2611.32041#page=6](https://arxiv.org/pdf/2611.32041#page=6) | [fig03.png](../_media/specpaper/fig03.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [specpaper / 2611.32041#page=9](https://arxiv.org/pdf/2611.32041#page=9) | [fig04.png](../_media/specpaper/fig04.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [ibmp-pdf / cofrnet-moe200M.png](https://arxiv.org/html/2611.26835v2/figs/cofrnet-moe200M.png) | [fig02.png](../_media/ibmp-pdf/fig02.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [ibmp-pdf / moe_expert_replace.png](https://arxiv.org/html/2611.26835v2/moe_expert_replace.png) | [fig01.png](../_media/ibmp-pdf/fig01.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [ibmp-pdf / nlp_mlp_arc2.png](https://arxiv.org/html/2611.26835v2/figs/nlp_mlp_arc2.png) | [fig03.png](../_media/ibmp-pdf/fig03.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [Полный текст работы IBM о слоях на цепных дробях](https://arxiv.org/abs/2611.26835) · [файл у автора](https://arxiv.org/pdf/2611.26835v2) | [PDF, 13 стр.](../_documents/originals/ibmp-pdf/ibmp-pdf.original.pdf) · [Markdown](../_documents/originals/ibmp-pdf/ibmp-pdf.text.md) | Нет | Полный текст | [ibmp-pdf](ibmp-pdf.md) | 2026-12-23 |
 
 ## Записи массового каталога
 

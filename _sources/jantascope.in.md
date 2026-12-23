@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [IBM открыла архитектуру CoFrNets](https://jantascope.in/ai-news/ibm-ne-opana-sorsa-kiyaa-cofrnets-ai-aarkitekchara-3050-kama-pairaameetarsa-men-behatara-pradarshana-kaa-daavaa) | [Частично](../_documents/originals/cofrhi/cofrhi.original.md) · [Перевод](../_documents/originals/cofrhi/cofrhi.ru.md) | Нет | Проверить начало статьи | [cofrhi](cofrhi.md) | 2026-12-20 |
+| [IBM открыла архитектуру CoFrNets](https://jantascope.in/ai-news/ibm-ne-opana-sorsa-kiyaa-cofrnets-ai-aarkitekchara-3050-kama-pairaameetarsa-men-behatara-pradarshana-kaa-daavaa) | [Частично](../_documents/originals/cofrhi/cofrhi.original.md) · [Перевод](../_documents/originals/cofrhi/cofrhi.ru.md) · [Редакция 2026-12-23](../_documents/originals/cofrhi/cofrhi.865b98b6d910.original.md) | Нет | Полная статья с 23 декабря 2026, в прежней копии не было заголовка, автора и даты | [cofrhi](cofrhi.md) | 2026-12-23 |

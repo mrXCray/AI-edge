@@ -35,10 +35,10 @@ revised: '2026-12-21'
 > **Читать полностью**
 >
 > - [IBM открывает код нейронных сетей на основе цепных дробей](../../_documents/originals/ibm/ibm.ru.md) · перевод с английского · 6 мин · [оригинал](../../_documents/originals/ibm/ibm.original.md)
-> - [Слои прямого распространения языковой модели на основе цепных дробей с затвором без расширения размерности](../../_documents/originals/ibmp/ibmp.ru.md) · перевод с английского · 2 мин · [оригинал](../../_documents/originals/ibmp/ibmp.original.md) · сохранён фрагмент: Только аннотация доклада
-> - [IBM открыла исходный код архитектуры ИИ CoFrNets: заявлена лучшая производительность при на 30–50% меньшем числе параметров](../../_documents/originals/cofrhi/cofrhi.ru.md) · перевод с хинди · 5 мин · [оригинал](../../_documents/originals/cofrhi/cofrhi.original.md) · сохранён фрагмент: Копия без заголовка, автора и даты, начинается с лида
 > - [CoFrNets · русская версия README](../../_llms/ibm--cofrnets/readme.ru.md) · перевод с английского · 6 мин · [оригинал](../../_llms/ibm--cofrnets/readme.md)
 > - [Spec-CoFrGeNet: репараметризация сетей на цепных дробях для стабильного и точного обучения](../../_documents/originals/specpaper/specpaper.ru.md) · перевод с английского · 55 мин · [оригинал, PDF](../../_documents/originals/specpaper/specpaper.original.pdf) · [Markdown](../../_documents/originals/specpaper/specpaper.text.md)
+> - [Слои языковой модели на основе цепных дробей с управляемым затвором без расширения размерности](../../_documents/originals/ibmp/ibmp.8ca49b4016da.original.md) · оригинал, перевода пока нет
+> - [IBM открыла архитектуру CoFrNets](../../_documents/originals/cofrhi/cofrhi.865b98b6d910.original.md) · оригинал, перевода пока нет
 <!-- /read -->
 
 IBM Research 4 декабря опубликовала в блоге и в репозитории на GitHub открытый код [CoFrNets](../../_llms/ibm--cofrnets/index.md), слоёв нейросети на цепных дробях, вместе с работами к конференции NeurIPS 2026. Для инженера это готовая заготовка для проверки замены полносвязных блоков языковой модели; заявленное сокращение числа параметров на 30–50% пока подтверждено только самой IBM.
