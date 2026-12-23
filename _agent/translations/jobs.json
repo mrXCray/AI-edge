@@ -643,7 +643,7 @@
       "sha256": "1462cd636cece936795fbb79a855879917f8ab2026fb0d7b71e594bdd84cb559",
       "also_at": [],
       "existing_translation": "_documents/originals/srs-pdf/srs-pdf.ru.md",
-      "existing_scope": "partial",
+      "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/srs-pdf/srs-pdf.ru.md",
       "articles": [
@@ -652,11 +652,11 @@
       "retrieved_at": "2026-12-19T23:21:19+00:00",
       "retrieved_from": "https://publikacije.stat.gov.rs/G2026/Pdf/G202616021.pdf",
       "pages": 129,
-      "translated": "2026-12-21",
+      "translated": "2026-12-23",
       "original_check": {
         "verdict": "complete",
-        "note": "Переведены только страницы об ИИ: 43–44, 77, 98–105, 112. Числа модуля Д перенесены скриптом и сверены",
-        "checked": "2026-12-21"
+        "note": "Все 129 страниц, 149 таблиц, 34 графика, обе анкеты и глоссарий. Числа перенесены скриптом и сверены постранично. Страница 5 пустая",
+        "checked": "2026-12-23"
       }
     },
     {

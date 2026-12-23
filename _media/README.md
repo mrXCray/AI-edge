@@ -97,7 +97,7 @@ SHA-256 `6fe449a36f8c7aed4e01cfec57dbfe44db8c964086d105595903874a56caffa1`
 | `qwenpdf` | отчёт Qwen3.8-Flash-Next | 13 | [перевод](../_documents/qwen38-next-2026-08.full.ru.md) |
 | `rogue` | статья ROGUE-AI | 5 | [перевод](../_documents/originals/rogue/rogue.ru.md) |
 | `specpaper` | статья Spec-CoFrGeNet | 7 | [перевод](../_documents/originals/specpaper/specpaper.ru.md) |
-| `srs-pdf` | отчёт РЗС Сербии, график 2.9 | 1 | [перевод](../_documents/originals/srs-pdf/srs-pdf.ru.md) |
+| `srs-pdf` | отчёт РЗС Сербии, графики 1.1–1.25 и 2.1–2.9 | 34 | [перевод](../_documents/originals/srs-pdf/srs-pdf.ru.md) |
 | `tsec` | отчёт BACS, график уведомлений | 1 | [перевод](../_documents/originals/tsec/tsec.ru.md) |
 
 ## Графики и рисунки к полным редакциям, 23 декабря 2026
