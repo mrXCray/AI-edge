@@ -5059,5 +5059,581 @@
     "bytes": 41527,
     "basis": "Beyond Predictable Paths: AI Security Incident Reporting for Compromised Agents, рисунок 1, стр. 2 PDF · вырезано из _documents/originals/agent-incidents/agent-incidents.original.pdf, 200 dpi · права у авторов, копия для личного архива",
     "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig01.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=8",
+    "sha256": "436f2e45be37e9888d235b725ea4db2d19513def540478bca60f9d8969d4e5db",
+    "bytes": 55173,
+    "basis": "Beam Model Technical Report, рисунок 1, стр. 8 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig02.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=9",
+    "sha256": "f7b79f8a9bc213a35166bc46e38fcfc473e44867692fd84c8dedfc85c70c4980",
+    "bytes": 30048,
+    "basis": "Beam Model Technical Report, рисунок 2, стр. 9 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig03.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=11",
+    "sha256": "09d67919f87798c7836809752415a3a60466cb8e847448514876163d65916c90",
+    "bytes": 36660,
+    "basis": "Beam Model Technical Report, рисунок 3, стр. 11 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig04.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=12",
+    "sha256": "329df65b1c82f13b27a3e8e29d632fc6553840823fdd80745ba341d0a5e3e1b9",
+    "bytes": 99028,
+    "basis": "Beam Model Technical Report, рисунок 4, стр. 12 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig05.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=14",
+    "sha256": "a9e61e79b08a22063a81cbdb2d4835b4c9ad7ed846249d3c6b80747551788bcd",
+    "bytes": 82025,
+    "basis": "Beam Model Technical Report, рисунок 5, стр. 14 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig06.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=15",
+    "sha256": "70593f2875dbebbfba023901c27405c2724ebff068658f8361b1e20ad7d564c1",
+    "bytes": 66000,
+    "basis": "Beam Model Technical Report, рисунок 6, стр. 15 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig07.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=17",
+    "sha256": "53bb5c66d2cdb5228b665371f1350598213320802e22ec29214b33aed5d7e96e",
+    "bytes": 99850,
+    "basis": "Beam Model Technical Report, рисунок 7, стр. 17 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig08.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=18",
+    "sha256": "0a902a9de23ee818e2c725f80719e4a73c4386a186f5c3d5d9088d4c3f1b8233",
+    "bytes": 569730,
+    "basis": "Beam Model Technical Report, рисунок 8, стр. 18 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig09.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=19",
+    "sha256": "8898cd862e1e3e5b839c45a93dd199df55c690e13d8dce2f06192f2a6f1024b8",
+    "bytes": 102579,
+    "basis": "Beam Model Technical Report, рисунок 9, стр. 19 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig10.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=20",
+    "sha256": "ca2703d5a719ef7fe075fe3cd4c8a00c14f2ade8f4f43b027fac375c140079ec",
+    "bytes": 46938,
+    "basis": "Beam Model Technical Report, рисунок 10, стр. 20 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig11.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=20",
+    "sha256": "7c55da82e72434f0171928faa557449e6eb5b22d4b77c7c2b28194a6588c9272",
+    "bytes": 50824,
+    "basis": "Beam Model Technical Report, рисунок 11, стр. 20 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig12.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=24",
+    "sha256": "99fcdb1d9c80cce7c607efe9123dd261f576662a00af139efd66dda3fbb65e1a",
+    "bytes": 115046,
+    "basis": "Beam Model Technical Report, рисунок 12, стр. 24 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig13.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=25",
+    "sha256": "70b0ef1a2987a45c5a05729a34ec745d5bf5f1e915a8a7a4e18a28531d1011ed",
+    "bytes": 93311,
+    "basis": "Beam Model Technical Report, рисунок 13, стр. 25 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig14.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=29",
+    "sha256": "18be584e2ff74ab77c87a98a628fee723ace4d69d9d16d8e6983e7c629fd8785",
+    "bytes": 60657,
+    "basis": "Beam Model Technical Report, рисунок 14, стр. 29 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig15.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=31",
+    "sha256": "4682211a3bc7b230205aa53695956e9cbc09205e7b26f8725a3ac842e828180f",
+    "bytes": 54761,
+    "basis": "Beam Model Technical Report, рисунок 15, стр. 31 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig16.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=32",
+    "sha256": "3144f28043bf5fa7922e81dbfe2605b36da1f14a48e59af93afb421e82602db5",
+    "bytes": 74985,
+    "basis": "Beam Model Technical Report, рисунок 16, стр. 32 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig17.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=32",
+    "sha256": "2585c0cfbf646b4901ad7d2793f563f2c009cc6cc6e2349635d081ac344dc919",
+    "bytes": 113691,
+    "basis": "Beam Model Technical Report, рисунок 17, стр. 32 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig18.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=36",
+    "sha256": "85045ceeaf1a99bb3196812df2a6e3a4221f6d97e20ae62d891a5a0795c04c53",
+    "bytes": 414381,
+    "basis": "Beam Model Technical Report, рисунок 18, стр. 36 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig19.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=38",
+    "sha256": "8fd90812856ffb80b7f402f1122dbc4d72ab1a0f8a40271850ba911b31fef619",
+    "bytes": 42329,
+    "basis": "Beam Model Technical Report, рисунок 19, стр. 38 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig20.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=39",
+    "sha256": "c225ec158c1acd37a72bfb8b97c4f8d488a8d213ba62e383ac88c6221f472124",
+    "bytes": 80148,
+    "basis": "Beam Model Technical Report, рисунок 20, стр. 39 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig21.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=40",
+    "sha256": "35b565d8783871d12032d4a255149feb7c436b1baf1ecdaeac5c634f2ef80573",
+    "bytes": 142718,
+    "basis": "Beam Model Technical Report, рисунок 21, стр. 40 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig22.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=43",
+    "sha256": "912bd8c1362b649a4bc435373f258b3a5080a8c368a54e0f228b9c86bee74992",
+    "bytes": 42966,
+    "basis": "Beam Model Technical Report, рисунок 22, стр. 43 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig23.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=44",
+    "sha256": "5a5d30325b0b89293492beca917eae2c13b75018edb186d177455739d7f93711",
+    "bytes": 490505,
+    "basis": "Beam Model Technical Report, рисунок 23, стр. 44 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig24.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=47",
+    "sha256": "f9df0e2031898b07ab8becb5854caca3876c9f47ce92073fe00d4162428111d4",
+    "bytes": 111859,
+    "basis": "Beam Model Technical Report, рисунок 24, стр. 47 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig25.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=52",
+    "sha256": "2c45899d3dcb16f3b051e37ce587a7d2581e749b7a1a6545478f9aa5b24c8356",
+    "bytes": 160896,
+    "basis": "Beam Model Technical Report, рисунок 25, стр. 52 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig26.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=55",
+    "sha256": "131cb79782068d790a493e31ef45a7a381ab7aba5750d917fc652d7fc507789c",
+    "bytes": 94754,
+    "basis": "Beam Model Technical Report, рисунок 26, стр. 55 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig27.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=56",
+    "sha256": "b1096cfee55535851ac17f910919f93cb3258f561e1fd79d273f2525fcc7b1bb",
+    "bytes": 142400,
+    "basis": "Beam Model Technical Report, рисунок 27, стр. 56 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig28.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=56",
+    "sha256": "9fdcdc87d0c1c650afc2ef5090fb5f7c4f6efca5086c27fb312d4d545dac8960",
+    "bytes": 131024,
+    "basis": "Beam Model Technical Report, рисунок 28, стр. 56 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig29.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=58",
+    "sha256": "e8eee92ad148b278262e1b2e0d0fd54d82fb7d7bae21555069721350c82b87ad",
+    "bytes": 79528,
+    "basis": "Beam Model Technical Report, рисунок 29, стр. 58 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig30.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=61",
+    "sha256": "18e3eafefb98797c3fd7ce814e8ed5bf01b479adee083867bb7ac20daa7552f1",
+    "bytes": 38368,
+    "basis": "Beam Model Technical Report, рисунок 30, стр. 61 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig31.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=62",
+    "sha256": "f3d1a90aed3cff156317c1dcbd9a83e18d4341dad022096703fa5467f8a0e00c",
+    "bytes": 29477,
+    "basis": "Beam Model Technical Report, рисунок 31, стр. 62 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig32.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=66",
+    "sha256": "270aba45184cc479bcf5ef51becd76c816db359ac4760285b20d38e970dff99a",
+    "bytes": 71810,
+    "basis": "Beam Model Technical Report, рисунок 32, стр. 66 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig33.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=67",
+    "sha256": "6065eb3201d858b68904d297685989aaea09669d8c6394cdaf81cd8752514568",
+    "bytes": 24758,
+    "basis": "Beam Model Technical Report, рисунок 33, стр. 67 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig34.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=68",
+    "sha256": "f4e301acc4684251f8a0bb734194d3199bdc30616dcff01ef58b334e08616019",
+    "bytes": 35794,
+    "basis": "Beam Model Technical Report, рисунок 34, стр. 68 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig35.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=69",
+    "sha256": "a24b1f70bac3e833ecb74d207d54e6e3ad6a17147cdb67bf9ad3d3481f594cbb",
+    "bytes": 99831,
+    "basis": "Beam Model Technical Report, рисунок 35, стр. 69 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig36.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=73",
+    "sha256": "270fc261b65b8f9691f5ea4a3f71560208666f980c013b0e8377b7635067d587",
+    "bytes": 104204,
+    "basis": "Beam Model Technical Report, рисунок 36, стр. 73 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig37.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=74",
+    "sha256": "03dac2a63af900a9b903cfd314a37d5054a6f4e628ecba69b9c49f67c80fe2a0",
+    "bytes": 96784,
+    "basis": "Beam Model Technical Report, рисунок 37, стр. 74 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig38.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=74",
+    "sha256": "313846d844a4397d91af9e2243a8183051fdde97325ff775f303443ab4a567d5",
+    "bytes": 142278,
+    "basis": "Beam Model Technical Report, рисунок 38, стр. 74 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig39.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=75",
+    "sha256": "c503796ded046d5550da585bf93a25cef6bf8157be411dc7c42f657a8888c79e",
+    "bytes": 114045,
+    "basis": "Beam Model Technical Report, рисунок 39, стр. 75 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig40.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=78",
+    "sha256": "5d3d4fb89581173265b9ef25bba74ddf71111a3f635888f8b8a921f6bab97e3b",
+    "bytes": 97526,
+    "basis": "Beam Model Technical Report, рисунок 40, стр. 78 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig41.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=81",
+    "sha256": "78ec9afc63cd1f0d797b51fa08696ee60665c869645b5cd23cae1766e3f81674",
+    "bytes": 50817,
+    "basis": "Beam Model Technical Report, рисунок 41, стр. 81 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig42.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=81",
+    "sha256": "20ac6ca07a1a5741c8dc8a902d3d5da51d1c7e93c35950e8b8e6642c5683de5b",
+    "bytes": 45447,
+    "basis": "Beam Model Technical Report, рисунок 42, стр. 81 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig43.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=83",
+    "sha256": "7567ff488024953554b12a75d7f9aea67d78aec912f19c666b60b9c11a6519db",
+    "bytes": 134623,
+    "basis": "Beam Model Technical Report, рисунок 43, стр. 83 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig44.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=88",
+    "sha256": "5385f63345a254eb8f19bbdd5e9a12a6587364539e3c2194e0661e4b493bd055",
+    "bytes": 57016,
+    "basis": "Beam Model Technical Report, рисунок 44, стр. 88 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig45.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=90",
+    "sha256": "cc8b1aabad6fec263a7f8e0f35cfefb47546f7146746fb399bf8fabd104971c1",
+    "bytes": 105948,
+    "basis": "Beam Model Technical Report, рисунок 45, стр. 90 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig46.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=92",
+    "sha256": "65b24b0bed4c7f8de9118a9b6c192e31be47ab928a2375f173cb82e11faf4431",
+    "bytes": 66101,
+    "basis": "Beam Model Technical Report, рисунок 46, стр. 92 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig47.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=93",
+    "sha256": "821ab3f8330664279b5ee5cde4f45712d2c225a6310ff98eb28177901e0ad6cb",
+    "bytes": 34411,
+    "basis": "Beam Model Technical Report, рисунок 47, стр. 93 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig48.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=98",
+    "sha256": "a389eeb50df2349be109d79e026a14f6138c204b2b8dafa18640433a9830ae21",
+    "bytes": 40553,
+    "basis": "Beam Model Technical Report, рисунок 48, стр. 98 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig49.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=99",
+    "sha256": "507dab89d888892c6fe55a9dc0f1cb051476d359a518bc26d08356e13bdb7104",
+    "bytes": 41195,
+    "basis": "Beam Model Technical Report, рисунок 49, стр. 99 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig50.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=102",
+    "sha256": "bd642a5ca46a1a78ad35eef554befa544780b39dddc8be502a4c470e06f5b03f",
+    "bytes": 75277,
+    "basis": "Beam Model Technical Report, рисунок 50, стр. 102 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig51.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=103",
+    "sha256": "2fbe26ba3f5662978e0b1c793fcd38e007e7cdee8f688ae7e1ea0acb1146c0b1",
+    "bytes": 85370,
+    "basis": "Beam Model Technical Report, рисунок 51, стр. 103 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig52.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=104",
+    "sha256": "3648e0b7829b77df2b9d4c614d9f396c3fcc446418e039132a88a9fa3f4585b3",
+    "bytes": 74372,
+    "basis": "Beam Model Technical Report, рисунок 52, стр. 104 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig53.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=105",
+    "sha256": "d90f0faa199de6dbf09f89d9b56057025da06c77da19dfa9850a7ec8c58118d9",
+    "bytes": 74134,
+    "basis": "Beam Model Technical Report, рисунок 53, стр. 105 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig54.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=106",
+    "sha256": "2720ba5f582feed177991519b228423c7e4620424a1b26c308b4e84ca586d8ed",
+    "bytes": 73512,
+    "basis": "Beam Model Technical Report, рисунок 54, стр. 106 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig55.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=107",
+    "sha256": "9b7e9b59a891d45d6dc0b98a0ea7101a625e768a61a102c8a3639044a56e6e70",
+    "bytes": 80417,
+    "basis": "Beam Model Technical Report, рисунок 55, стр. 107 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig56.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=109",
+    "sha256": "6d23151072a34f637cd66e8c9ab66d1826f1864def4abce5a529005b1317a1b6",
+    "bytes": 85923,
+    "basis": "Beam Model Technical Report, рисунок 56, стр. 109 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig57.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=110",
+    "sha256": "c32c650a71fe311130d85c7823181d607dcd576d2a474491dfe7c1da3347bdee",
+    "bytes": 82937,
+    "basis": "Beam Model Technical Report, рисунок 57, стр. 110 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig58.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=111",
+    "sha256": "341b06f6d2a5b838009e4630278e895e57719eee5d3fbe6bead8cef4184f0500",
+    "bytes": 87392,
+    "basis": "Beam Model Technical Report, рисунок 58, стр. 111 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig59.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=111",
+    "sha256": "e5f21383cda6aa34366e7b7827deec99e3c47a8df785343263de629dcf83809b",
+    "bytes": 32872,
+    "basis": "Beam Model Technical Report, рисунок 59, стр. 111 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig60.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=113",
+    "sha256": "87372808eec1b2dde881c76db3a1e7ac2c3c60079b679c3204b62056200b2815",
+    "bytes": 69285,
+    "basis": "Beam Model Technical Report, рисунок 60, стр. 113 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig61.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=114",
+    "sha256": "e73851818c4d6cd111fb8c41c5e037be18339673152ce5dd4c1ec608af39f9ad",
+    "bytes": 114443,
+    "basis": "Beam Model Technical Report, рисунок 61, стр. 114 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig62.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=116",
+    "sha256": "954480c2d75245aab5d4f5cc54f43a5fa489c0409ecea7ecc038aa8f1df29bf4",
+    "bytes": 110145,
+    "basis": "Beam Model Technical Report, рисунок 62, стр. 116 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig63.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=117",
+    "sha256": "bb41008d2b4f530ebf7c2d725a922115d86ac669d2022b64af92d9ae62425e32",
+    "bytes": 71237,
+    "basis": "Beam Model Technical Report, рисунок 63, стр. 117 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig64.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=120",
+    "sha256": "b0d04130aeb7857fbee1d0dc352e72a27b25b3adc499153f40d83b7f6569810c",
+    "bytes": 159980,
+    "basis": "Beam Model Technical Report, рисунок 64, стр. 120 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig65.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=123",
+    "sha256": "a6dc228f83db3f772b69ab4e51800ac250ebfa74a629e2416bac812c55cbf134",
+    "bytes": 113726,
+    "basis": "Beam Model Technical Report, рисунок 65, стр. 123 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig66.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=124",
+    "sha256": "4e6b4a210949ef3af82475703ecda5c944eb6ef5b0be3700a39d8b9b51c92b55",
+    "bytes": 57071,
+    "basis": "Beam Model Technical Report, рисунок 66, стр. 124 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig67.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=126",
+    "sha256": "fce4adf2acee37ce64ec04f9266024092e24cb85dbd15d43512608043405cd06",
+    "bytes": 103863,
+    "basis": "Beam Model Technical Report, рисунок 67, стр. 126 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig68.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=128",
+    "sha256": "54dd5c410ec99cf01877a14ee708ffcb97b207e22aa0ea576eea4e1fcea386e4",
+    "bytes": 60611,
+    "basis": "Beam Model Technical Report, рисунок 68, стр. 128 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig69.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=133",
+    "sha256": "ba9a05d31896bb8d34f142273b3913f56f4685f15c9eba858c6c434d478730bb",
+    "bytes": 33466,
+    "basis": "Beam Model Technical Report, рисунок 69, стр. 133 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig70.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=133",
+    "sha256": "eaa048afb0ce32683034a0574f86902513a101802da0ea0be00c941df8f7c547",
+    "bytes": 28197,
+    "basis": "Beam Model Technical Report, рисунок 70, стр. 133 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig71.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=134",
+    "sha256": "4740e4a3baa3bd57a65e5e1678c621900182a73762c50d28e8beb0c444558a07",
+    "bytes": 51292,
+    "basis": "Beam Model Technical Report, рисунок 71, стр. 134 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-report/fig72.png",
+    "url": "https://arxiv.org/pdf/2611.26358#page=150",
+    "sha256": "bc15e9110a8e8c5fc0b71d6cf87acf9f51eccc52e22e1fcb9f51c8234bf004fa",
+    "bytes": 114139,
+    "basis": "Beam Model Technical Report, рисунок 72, стр. 150 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
   }
 ]

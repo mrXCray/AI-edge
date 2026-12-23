@@ -89,7 +89,7 @@ generated_by: domains.py
 | [μ-TUNA: ответ нейросети за микросекунды на чипах AMD ACAP](https://arxiv.org/abs/2612.06529) · [файл у автора](https://arxiv.org/pdf/2612.06529) | [PDF](../_documents/originals/mutuna/mutuna.original.pdf) · [Перевод](../_documents/originals/mutuna/mutuna.ru.md) · [Markdown](../_documents/originals/mutuna/mutuna.text.md) | Нет | Полный текст | [mutuna](mutuna.md) | 2026-12-23 |
 | [Из кода в веса: языковая модель собирает нейросхемы для управления облаком](https://arxiv.org/abs/2612.25465) · [файл у автора](https://arxiv.org/pdf/2612.25465) | [PDF](../_documents/originals/neuro-code/neuro-code.original.pdf) · [Перевод](../_documents/originals/neuro-code/neuro-code.ru.md) · [Markdown](../_documents/originals/neuro-code/neuro-code.text.md) | Нет | Полный текст | [neuro-code](neuro-code.md) | 2026-12-23 |
 | [Как описывать взлом агента ИИ: предложение исследователей](https://arxiv.org/abs/2609.24515) · [файл у автора](https://arxiv.org/pdf/2609.24515) | [PDF](../_documents/originals/agent-incidents/agent-incidents.original.pdf) · [Перевод](../_documents/originals/agent-incidents/agent-incidents.ru.md) · [Markdown](../_documents/originals/agent-incidents/agent-incidents.text.md) | Нет | Полный текст | [agent-incidents](agent-incidents.md) | 2026-12-23 |
-| [2611.26358](https://arxiv.org/abs/2611.26358) · [файл у автора](https://arxiv.org/pdf/2611.26358) | [PDF](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf) · [Markdown](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.text.md) | Нет | Полный текст | [beam-blog](beam-blog.md) | 2026-12-23 |
+| [2611.26358](https://arxiv.org/abs/2611.26358) · [файл у автора](https://arxiv.org/pdf/2611.26358) | [PDF](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf) · [Перевод](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.ru.md) · [Markdown](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.text.md) | Нет | Полный текст | [beam-blog](beam-blog.md) | 2026-12-23 |
 | [agent-incidents / 2609.24515#page=2](https://arxiv.org/pdf/2609.24515#page=2) | [fig01.png](../_media/agent-incidents/fig01.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [mutuna / 2612.06529#page=10](https://arxiv.org/pdf/2612.06529#page=10) | [fig05.png](../_media/mutuna/fig05.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [mutuna / 2612.06529#page=11](https://arxiv.org/pdf/2612.06529#page=11) | [fig06.png](../_media/mutuna/fig06.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
@@ -125,6 +125,71 @@ generated_by: domains.py
 | [nextron / 2612.20313#page=7](https://arxiv.org/pdf/2612.20313#page=7) | [fig05.png](../_media/nextron/fig05.png) · [копия 2](../_media/nextron/fig06.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [nextron / 2612.20313#page=8](https://arxiv.org/pdf/2612.20313#page=8) | [fig07.png](../_media/nextron/fig07.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [nextron / 2612.20313#page=9](https://arxiv.org/pdf/2612.20313#page=9) | [fig08.png](../_media/nextron/fig08.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=102](https://arxiv.org/pdf/2611.26358#page=102) | [fig50.png](../_media/beam-report/fig50.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=103](https://arxiv.org/pdf/2611.26358#page=103) | [fig51.png](../_media/beam-report/fig51.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=104](https://arxiv.org/pdf/2611.26358#page=104) | [fig52.png](../_media/beam-report/fig52.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=105](https://arxiv.org/pdf/2611.26358#page=105) | [fig53.png](../_media/beam-report/fig53.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=106](https://arxiv.org/pdf/2611.26358#page=106) | [fig54.png](../_media/beam-report/fig54.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=107](https://arxiv.org/pdf/2611.26358#page=107) | [fig55.png](../_media/beam-report/fig55.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=109](https://arxiv.org/pdf/2611.26358#page=109) | [fig56.png](../_media/beam-report/fig56.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=110](https://arxiv.org/pdf/2611.26358#page=110) | [fig57.png](../_media/beam-report/fig57.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=111](https://arxiv.org/pdf/2611.26358#page=111) | [fig58.png](../_media/beam-report/fig58.png) · [копия 2](../_media/beam-report/fig59.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=113](https://arxiv.org/pdf/2611.26358#page=113) | [fig60.png](../_media/beam-report/fig60.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=114](https://arxiv.org/pdf/2611.26358#page=114) | [fig61.png](../_media/beam-report/fig61.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=116](https://arxiv.org/pdf/2611.26358#page=116) | [fig62.png](../_media/beam-report/fig62.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=117](https://arxiv.org/pdf/2611.26358#page=117) | [fig63.png](../_media/beam-report/fig63.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=11](https://arxiv.org/pdf/2611.26358#page=11) | [fig03.png](../_media/beam-report/fig03.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=120](https://arxiv.org/pdf/2611.26358#page=120) | [fig64.png](../_media/beam-report/fig64.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=123](https://arxiv.org/pdf/2611.26358#page=123) | [fig65.png](../_media/beam-report/fig65.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=124](https://arxiv.org/pdf/2611.26358#page=124) | [fig66.png](../_media/beam-report/fig66.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=126](https://arxiv.org/pdf/2611.26358#page=126) | [fig67.png](../_media/beam-report/fig67.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=128](https://arxiv.org/pdf/2611.26358#page=128) | [fig68.png](../_media/beam-report/fig68.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=12](https://arxiv.org/pdf/2611.26358#page=12) | [fig04.png](../_media/beam-report/fig04.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=133](https://arxiv.org/pdf/2611.26358#page=133) | [fig69.png](../_media/beam-report/fig69.png) · [копия 2](../_media/beam-report/fig70.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=134](https://arxiv.org/pdf/2611.26358#page=134) | [fig71.png](../_media/beam-report/fig71.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=14](https://arxiv.org/pdf/2611.26358#page=14) | [fig05.png](../_media/beam-report/fig05.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=150](https://arxiv.org/pdf/2611.26358#page=150) | [fig72.png](../_media/beam-report/fig72.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=15](https://arxiv.org/pdf/2611.26358#page=15) | [fig06.png](../_media/beam-report/fig06.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=17](https://arxiv.org/pdf/2611.26358#page=17) | [fig07.png](../_media/beam-report/fig07.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=18](https://arxiv.org/pdf/2611.26358#page=18) | [fig08.png](../_media/beam-report/fig08.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=19](https://arxiv.org/pdf/2611.26358#page=19) | [fig09.png](../_media/beam-report/fig09.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=20](https://arxiv.org/pdf/2611.26358#page=20) | [fig10.png](../_media/beam-report/fig10.png) · [копия 2](../_media/beam-report/fig11.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=24](https://arxiv.org/pdf/2611.26358#page=24) | [fig12.png](../_media/beam-report/fig12.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=25](https://arxiv.org/pdf/2611.26358#page=25) | [fig13.png](../_media/beam-report/fig13.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=29](https://arxiv.org/pdf/2611.26358#page=29) | [fig14.png](../_media/beam-report/fig14.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=31](https://arxiv.org/pdf/2611.26358#page=31) | [fig15.png](../_media/beam-report/fig15.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=32](https://arxiv.org/pdf/2611.26358#page=32) | [fig16.png](../_media/beam-report/fig16.png) · [копия 2](../_media/beam-report/fig17.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=36](https://arxiv.org/pdf/2611.26358#page=36) | [fig18.png](../_media/beam-report/fig18.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=38](https://arxiv.org/pdf/2611.26358#page=38) | [fig19.png](../_media/beam-report/fig19.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=39](https://arxiv.org/pdf/2611.26358#page=39) | [fig20.png](../_media/beam-report/fig20.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=40](https://arxiv.org/pdf/2611.26358#page=40) | [fig21.png](../_media/beam-report/fig21.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=43](https://arxiv.org/pdf/2611.26358#page=43) | [fig22.png](../_media/beam-report/fig22.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=44](https://arxiv.org/pdf/2611.26358#page=44) | [fig23.png](../_media/beam-report/fig23.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=47](https://arxiv.org/pdf/2611.26358#page=47) | [fig24.png](../_media/beam-report/fig24.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=52](https://arxiv.org/pdf/2611.26358#page=52) | [fig25.png](../_media/beam-report/fig25.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=55](https://arxiv.org/pdf/2611.26358#page=55) | [fig26.png](../_media/beam-report/fig26.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=56](https://arxiv.org/pdf/2611.26358#page=56) | [fig27.png](../_media/beam-report/fig27.png) · [копия 2](../_media/beam-report/fig28.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=58](https://arxiv.org/pdf/2611.26358#page=58) | [fig29.png](../_media/beam-report/fig29.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=61](https://arxiv.org/pdf/2611.26358#page=61) | [fig30.png](../_media/beam-report/fig30.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=62](https://arxiv.org/pdf/2611.26358#page=62) | [fig31.png](../_media/beam-report/fig31.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=66](https://arxiv.org/pdf/2611.26358#page=66) | [fig32.png](../_media/beam-report/fig32.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=67](https://arxiv.org/pdf/2611.26358#page=67) | [fig33.png](../_media/beam-report/fig33.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=68](https://arxiv.org/pdf/2611.26358#page=68) | [fig34.png](../_media/beam-report/fig34.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=69](https://arxiv.org/pdf/2611.26358#page=69) | [fig35.png](../_media/beam-report/fig35.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=73](https://arxiv.org/pdf/2611.26358#page=73) | [fig36.png](../_media/beam-report/fig36.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=74](https://arxiv.org/pdf/2611.26358#page=74) | [fig37.png](../_media/beam-report/fig37.png) · [копия 2](../_media/beam-report/fig38.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=75](https://arxiv.org/pdf/2611.26358#page=75) | [fig39.png](../_media/beam-report/fig39.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=78](https://arxiv.org/pdf/2611.26358#page=78) | [fig40.png](../_media/beam-report/fig40.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=81](https://arxiv.org/pdf/2611.26358#page=81) | [fig41.png](../_media/beam-report/fig41.png) · [копия 2](../_media/beam-report/fig42.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=83](https://arxiv.org/pdf/2611.26358#page=83) | [fig43.png](../_media/beam-report/fig43.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=88](https://arxiv.org/pdf/2611.26358#page=88) | [fig44.png](../_media/beam-report/fig44.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=8](https://arxiv.org/pdf/2611.26358#page=8) | [fig01.png](../_media/beam-report/fig01.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=90](https://arxiv.org/pdf/2611.26358#page=90) | [fig45.png](../_media/beam-report/fig45.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=92](https://arxiv.org/pdf/2611.26358#page=92) | [fig46.png](../_media/beam-report/fig46.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=93](https://arxiv.org/pdf/2611.26358#page=93) | [fig47.png](../_media/beam-report/fig47.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=98](https://arxiv.org/pdf/2611.26358#page=98) | [fig48.png](../_media/beam-report/fig48.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=99](https://arxiv.org/pdf/2611.26358#page=99) | [fig49.png](../_media/beam-report/fig49.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [beam-report / 2611.26358#page=9](https://arxiv.org/pdf/2611.26358#page=9) | [fig02.png](../_media/beam-report/fig02.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 
 ## Записи массового каталога
 

@@ -5884,18 +5884,18 @@
     },
     {
       "id": "doc-64f871a853d0",
-      "status": "ready",
-      "source_card": "_sources/beam-blog.md",
+      "status": "translated",
+      "source_card": "_sources/beam-report.md",
       "language": "en",
       "original_title": "Beam Model Technical Report",
-      "source_date": null,
+      "source_date": "2026-11-19",
       "source_url": "https://arxiv.org/abs/2611.26358",
       "original_path": "_documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf",
       "sha256": "1a5856b85509fe9b49ae35003f2ae0b1a770947ad0c68400739f54f54e0acc7d",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/doc-64f871a853d0.ru.md",
+      "existing_translation": "_documents/originals/doc-64f871a853d0/doc-64f871a853d0.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/doc-64f871a853d0/doc-64f871a853d0.ru.md",
       "articles": [
         "articles/2026/beam.md"
@@ -5904,10 +5904,11 @@
       "retrieved_from": "https://arxiv.org/pdf/2611.26358",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком. Текстовая копия сделана для поиска, рисунки и формулы смотрите в PDF",
-        "checked": "2026-12-23"
+        "note": "PDF целиком, 156 страниц. Числа текста и таблиц сверены с PDF постранично скриптом, формулы собраны без ошибок, рисунки просмотрены, текст прочитан выборочно. Список литературы на языке оригинала",
+        "checked": "2026-12-24"
       },
-      "pages": 156
+      "pages": 156,
+      "translated": "2026-12-23"
     },
     {
       "id": "doc-e76e6de141f2",

@@ -18,7 +18,7 @@ Reflection · en · 2026-10-05
 
 [Оригинал · Introducing Beam: Reflection’s 501B open-weight model](https://reflection.ai/blog/introducing-beam)
 
-Анонс: тесты, обучение с подкреплением, предобучение, проверки безопасности. Технический отчёт на 156 страниц ([arXiv 2611.26358](https://arxiv.org/abs/2611.26358)) пока не разобран.
+Анонс: тесты, обучение с подкреплением, предобучение, проверки безопасности. Технический отчёт на 156 страниц вынесен в [отдельную карточку](beam-report.md).
 
 ## Разборы
 
@@ -27,5 +27,5 @@ Reflection · en · 2026-10-05
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [reflection.ai](reflection.ai.md) · [Снимок · Reflection представила открытую модель Beam](../_documents/originals/beam-blog/beam-blog.original.md) · [Перевод](../_documents/originals/beam-blog/beam-blog.ru.md) · [PDF · 2611.26358](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf) · [Markdown · 2611.26358](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.text.md)
+[arxiv.org](arxiv.org.md) · [reflection.ai](reflection.ai.md) · [Снимок · Reflection представила открытую модель Beam](../_documents/originals/beam-blog/beam-blog.original.md) · [Перевод](../_documents/originals/beam-blog/beam-blog.ru.md) · [PDF · 2611.26358](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf) · [Перевод](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.ru.md) · [Markdown · 2611.26358](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.text.md)
 <!-- /source-ledger -->
