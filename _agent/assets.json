@@ -4627,5 +4627,437 @@
     "basis": "Метаданные arXiv, лицензия CC0. Выборка полей из ответов OAI-PMH",
     "added": "2026-12-23",
     "retrieved_at": "2026-12-23T15:43:55+00:00"
+  },
+  {
+    "path": "_media/tulu-paper/fig01.png",
+    "url": "https://allenai.org/papers/dr-tulu2#page=1",
+    "sha256": "5f84733ae7a65351a9ea8b6e40a493e006020e0e3e19c3c1f250b26c6e61f3e2",
+    "bytes": 113045,
+    "basis": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents, рисунок 1, стр. 1 PDF · вырезано из _documents/originals/tulu-paper/tulu-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/tulu-paper/fig02.png",
+    "url": "https://allenai.org/papers/dr-tulu2#page=4",
+    "sha256": "735b645cd3e08d2473219c13fe52f6957ccd43c8648380ec1df751167b40cb0a",
+    "bytes": 235881,
+    "basis": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents, рисунок 2, стр. 4 PDF · вырезано из _documents/originals/tulu-paper/tulu-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/tulu-paper/fig03.png",
+    "url": "https://allenai.org/papers/dr-tulu2#page=7",
+    "sha256": "1325f407ce98c0e4b5ca55a753f058ac82227ebf54e2d44b3aa025f58bbc7900",
+    "bytes": 97160,
+    "basis": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents, рисунок 3, стр. 7 PDF · вырезано из _documents/originals/tulu-paper/tulu-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/tulu-paper/fig04.png",
+    "url": "https://allenai.org/papers/dr-tulu2#page=10",
+    "sha256": "70bba5a566c2a6a5342d329f57a4cf19a130d003fe7054fdf49475bdc8680ac7",
+    "bytes": 89485,
+    "basis": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents, рисунок 4, стр. 10 PDF · вырезано из _documents/originals/tulu-paper/tulu-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/tulu-paper/fig05.png",
+    "url": "https://allenai.org/papers/dr-tulu2#page=11",
+    "sha256": "9e7643461aab79334b4a80e6f0dd88635ac6290bd18811c8c2a82984e57167df",
+    "bytes": 45798,
+    "basis": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents, рисунок 5, стр. 11 PDF · вырезано из _documents/originals/tulu-paper/tulu-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/tulu-paper/fig06.png",
+    "url": "https://allenai.org/papers/dr-tulu2#page=13",
+    "sha256": "a118b5c500cb49fbd7b6170639099fd43dc5a778b15932d40314f0de9262bac0",
+    "bytes": 104352,
+    "basis": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents, рисунок 6, стр. 13 PDF · вырезано из _documents/originals/tulu-paper/tulu-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/tulu-paper/fig07.png",
+    "url": "https://allenai.org/papers/dr-tulu2#page=14",
+    "sha256": "293fd1789d48d1fe7bd68386738c6e551fa8587699f762df02439a5044ae0c7a",
+    "bytes": 84258,
+    "basis": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents, рисунок 7, стр. 14 PDF · вырезано из _documents/originals/tulu-paper/tulu-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/tulu-paper/fig09.png",
+    "url": "https://allenai.org/papers/dr-tulu2#page=24",
+    "sha256": "078d8e17d98299dca28c4d5cf27bf3a50247830895154ab7864f90e05601e84c",
+    "bytes": 59516,
+    "basis": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents, рисунок 9, стр. 24 PDF · вырезано из _documents/originals/tulu-paper/tulu-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/tulu-paper/fig10.png",
+    "url": "https://allenai.org/papers/dr-tulu2#page=26",
+    "sha256": "1339e8ca87f5d651362ed43d78aaa3a2dc9237c344a1a56b183468cb949922c9",
+    "bytes": 261907,
+    "basis": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents, рисунок 10, стр. 26 PDF · вырезано из _documents/originals/tulu-paper/tulu-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/nextron/fig01.png",
+    "url": "https://arxiv.org/pdf/2612.20313#page=2",
+    "sha256": "cccca6089b9c60d6e3fff1a1251da3f4e2044748592c6d8aacbaada2c579ff13",
+    "bytes": 146885,
+    "basis": "NexTron: Next-Generation Training Engine for Frontier Models, рисунок 1, стр. 2 PDF · вырезано из _documents/originals/nextron/nextron.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/nextron/fig02.png",
+    "url": "https://arxiv.org/pdf/2612.20313#page=4",
+    "sha256": "e2677dcaeab39e2bf3e7c6bba926af674fdcdf1a36d0eeacb42a5bbb653f8fd1",
+    "bytes": 253480,
+    "basis": "NexTron: Next-Generation Training Engine for Frontier Models, рисунок 2, стр. 4 PDF · вырезано из _documents/originals/nextron/nextron.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/nextron/fig03.png",
+    "url": "https://arxiv.org/pdf/2612.20313#page=5",
+    "sha256": "a26e6f583ec5b9f4e9f6921a6bfb0ef06dbd7c2606778c0ea482536efc9f17d5",
+    "bytes": 127071,
+    "basis": "NexTron: Next-Generation Training Engine for Frontier Models, рисунок 3, стр. 5 PDF · вырезано из _documents/originals/nextron/nextron.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/nextron/fig04.png",
+    "url": "https://arxiv.org/pdf/2612.20313#page=6",
+    "sha256": "ef1bcb6708316a5bdef1f069e0928a8eb051d77bcc12790141b9cd6db8e87f47",
+    "bytes": 75925,
+    "basis": "NexTron: Next-Generation Training Engine for Frontier Models, рисунок 4, стр. 6 PDF · вырезано из _documents/originals/nextron/nextron.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/nextron/fig05.png",
+    "url": "https://arxiv.org/pdf/2612.20313#page=7",
+    "sha256": "254a79e0f9ca87cd481eda81c0e830551d68dcb8eb3d9c82ee06345d1481e6d3",
+    "bytes": 96961,
+    "basis": "NexTron: Next-Generation Training Engine for Frontier Models, рисунок 5, стр. 7 PDF · вырезано из _documents/originals/nextron/nextron.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/nextron/fig06.png",
+    "url": "https://arxiv.org/pdf/2612.20313#page=7",
+    "sha256": "855ca305adaebb7ece88a2fe53c3c4062862f8c72df2badca363debe4b2f002d",
+    "bytes": 41829,
+    "basis": "NexTron: Next-Generation Training Engine for Frontier Models, рисунок 6, стр. 7 PDF · вырезано из _documents/originals/nextron/nextron.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/nextron/fig07.png",
+    "url": "https://arxiv.org/pdf/2612.20313#page=8",
+    "sha256": "24e4cfd4df34136540025128c9046330c81160d30ef16ed379261a747dc7e297",
+    "bytes": 72624,
+    "basis": "NexTron: Next-Generation Training Engine for Frontier Models, рисунок 7, стр. 8 PDF · вырезано из _documents/originals/nextron/nextron.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/nextron/fig08.png",
+    "url": "https://arxiv.org/pdf/2612.20313#page=9",
+    "sha256": "e4e2322d024fe486bc13349f79b33a813f188e3510d4ae669dec9a0b49885397",
+    "bytes": 86647,
+    "basis": "NexTron: Next-Generation Training Engine for Frontier Models, рисунок 8, стр. 9 PDF · вырезано из _documents/originals/nextron/nextron.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/nextron/fig09.png",
+    "url": "https://arxiv.org/pdf/2612.20313#page=10",
+    "sha256": "baac80d1a52195ff27010f53c2a36a229852fae03611bcb87ede715d66122baa",
+    "bytes": 75562,
+    "basis": "NexTron: Next-Generation Training Engine for Frontier Models, рисунок 9, стр. 10 PDF · вырезано из _documents/originals/nextron/nextron.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/nextron/fig10.png",
+    "url": "https://arxiv.org/pdf/2612.20313#page=10",
+    "sha256": "dce308e38db642fa4d188d2f12f75b04221bc52bd27aae83df1781f2bdbf6d69",
+    "bytes": 74424,
+    "basis": "NexTron: Next-Generation Training Engine for Frontier Models, рисунок 10, стр. 10 PDF · вырезано из _documents/originals/nextron/nextron.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/nextron/fig11.png",
+    "url": "https://arxiv.org/pdf/2612.20313#page=11",
+    "sha256": "46ef894a9b60849d74337b1b9e95e9a652bed224b4749dcd94072cfaf180b90e",
+    "bytes": 63593,
+    "basis": "NexTron: Next-Generation Training Engine for Frontier Models, рисунок 11, стр. 11 PDF · вырезано из _documents/originals/nextron/nextron.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/nextron/fig12.png",
+    "url": "https://arxiv.org/pdf/2612.20313#page=11",
+    "sha256": "1e38e9d8fa0e68b7a57aaeb1fce29c261b28ccdc76f67877ea81ac7b416784ca",
+    "bytes": 88819,
+    "basis": "NexTron: Next-Generation Training Engine for Frontier Models, рисунок 12, стр. 11 PDF · вырезано из _documents/originals/nextron/nextron.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig01.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=5",
+    "sha256": "4ba70bb101a017b872271053c7ebcc4525a692a7b247f2e7471ebf53825d48da",
+    "bytes": 67941,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 1, стр. 5 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig02.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=8",
+    "sha256": "6fd76d49c11fb7931896274fb72364dc8f61bf27ad85a9c68688a8dd7e7cfb6a",
+    "bytes": 54025,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 2, стр. 8 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig03.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=9",
+    "sha256": "49a3d33a47cf4422c01a5cd8093c42a010fe00e06bccc795864980dc25c138e2",
+    "bytes": 17051,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 3, стр. 9 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig04.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=10",
+    "sha256": "f1009d3fa8fca7f6439c55acb954b0dba5f5599bb1a9b6b19cc608fda3a97774",
+    "bytes": 15658,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 4, стр. 10 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig05.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=10",
+    "sha256": "b74b6f1a0f5fccb55ce7d381344e0b3e4b82572aef6f027b8d7f92fe3ac4238b",
+    "bytes": 21746,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 5, стр. 10 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig06.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=10",
+    "sha256": "7ae4a6fde0c0408c7f2ee203c2dd37b36e720a8d29212ba323790a0edd49470a",
+    "bytes": 20171,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 6, стр. 10 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig07.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=11",
+    "sha256": "7afb01e55b172068de0d522623fcc1ef5c12067e46b8f7fa4682638e19549f04",
+    "bytes": 18961,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 7, стр. 11 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig08.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=13",
+    "sha256": "917852fbf6e5026264441e2adb21466e28eef5c9841c13c4276a9173f9552367",
+    "bytes": 12638,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 8, стр. 13 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig09.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=14",
+    "sha256": "a810c859184ff2b7d3893dfa8d7bfbc0e2ab7aa2f07123737b03088e0d61fbb8",
+    "bytes": 58021,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 9, стр. 14 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig10.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=14",
+    "sha256": "c114a77a1bffcbe7816a51d5cca213b425685cb417dda3d0551ef7dd35bab2b2",
+    "bytes": 64360,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 10, стр. 14 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig11.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=14",
+    "sha256": "aaeea4daac20af33e9db7b304c05cccbe7ee217411974eeaa79c8449e54de0eb",
+    "bytes": 13892,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 11, стр. 14 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig12.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=15",
+    "sha256": "61c11d48aa86ac24fecce720e1886c4aa466485dfaadaad00f30c20671e9ef8f",
+    "bytes": 52879,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 12, стр. 15 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig13.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=15",
+    "sha256": "4327a18ee09306b9bfb434bfb08df378b2645b9265d33e2962f22b261ed973d9",
+    "bytes": 74791,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 13, стр. 15 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/neuro-code/fig14.png",
+    "url": "https://arxiv.org/pdf/2612.25465#page=16",
+    "sha256": "0f1e844c037b7741fb93602e6bb35956bb8de928ba27405ab10ffab8d24da973",
+    "bytes": 66321,
+    "basis": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Res, рисунок 14, стр. 16 PDF · вырезано из _documents/originals/neuro-code/neuro-code.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig01.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=7",
+    "sha256": "20da6b61365fcf4263c83efc2e98aeea2cdbc54f0c797e5713120e916fdc319a",
+    "bytes": 20382,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 1, стр. 7 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig02.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=7",
+    "sha256": "c72e0f58dc3027e47dc4572b877f3f0094e2aed2c3ee78a81aae3df58eb4c0c7",
+    "bytes": 44925,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 2, стр. 7 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig03.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=8",
+    "sha256": "b00e7056ddcdb3e74bb41fa70af85e585f9e31d7dd2722d4d5f68c16ec0e8e5c",
+    "bytes": 35950,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 3, стр. 8 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig04.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=9",
+    "sha256": "9c7ece01c2049479e9865b4f248a4f105045e07a257ffd8b859828baf5eeb589",
+    "bytes": 42748,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 4, стр. 9 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig05.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=10",
+    "sha256": "ce14cecd63125ebd8ad69d80fe1b9ffbe8bbe9adc935982828e16c13470e0d73",
+    "bytes": 55707,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 5, стр. 10 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig06.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=11",
+    "sha256": "1f555d3df03d15ca441043e494924cae25d1eb5d3bdf4e26abc475679bd06dc3",
+    "bytes": 138300,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 6, стр. 11 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig07.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=12",
+    "sha256": "c38b1aabc4389fbf4c4145f20af9c95eb9d9d57b71c95089ab1618e0cbdc7c78",
+    "bytes": 43241,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 7, стр. 12 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig08.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=14",
+    "sha256": "43db2b1458638f7ec16889febe1777d38850ca8125a4a5089bf059c79a06f09c",
+    "bytes": 47104,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 8, стр. 14 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig09.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=16",
+    "sha256": "6eb991c781708c8b12736531c3ca2d68d8ed4b518e4db55aef24719471e78abd",
+    "bytes": 75642,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 9, стр. 16 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig10.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=17",
+    "sha256": "603206b8d0b0b252c69f97e84fd5965c4b5ff39a5b16093dca1c2c871ae4afb5",
+    "bytes": 49742,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 10, стр. 17 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig11.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=18",
+    "sha256": "363d60af33117e1f0b896db08e4b61ebef77a3f083e620b5ea68842db7f62fe9",
+    "bytes": 69437,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 11, стр. 18 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig12.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=19",
+    "sha256": "07fb0bb6584f6345d9c55089243f7b6af07c45633d3939bede7357d8a3810857",
+    "bytes": 46442,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 12, стр. 19 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig13.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=20",
+    "sha256": "9429b1852784bda3da2515d9e6b070dcb3860c6069849f700f6b66ebc00bbf53",
+    "bytes": 72283,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 13, стр. 20 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig14.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=21",
+    "sha256": "570aa44ee8de6da8a319d42136202523dabb4c91a4be03f1a72a0663a45fd2db",
+    "bytes": 72032,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 14, стр. 21 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig15.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=23",
+    "sha256": "77355af8689a999442e19edc8534ae064dc50213c3cbc1e22a342eb97973b567",
+    "bytes": 222463,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 15, стр. 23 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig16.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=24",
+    "sha256": "8e8d685f32047a6f05d502d8e1118a12ad3023ffbff988f719d8aa904189a558",
+    "bytes": 125878,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 16, стр. 24 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig17.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=24",
+    "sha256": "e55579c1f25ab91c6ae28441100c353da6d7cbd5d7ce04ad78617e84e9854c7c",
+    "bytes": 36106,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 17, стр. 24 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mutuna/fig18.png",
+    "url": "https://arxiv.org/pdf/2612.06529#page=25",
+    "sha256": "f5b2471582b1d55200a4706ab3efe986a504f7f1195a3d9e342f598081813a88",
+    "bytes": 86975,
+    "basis": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors, рисунок 18, стр. 25 PDF · вырезано из _documents/originals/mutuna/mutuna.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/agent-incidents/fig01.png",
+    "url": "https://arxiv.org/pdf/2609.24515#page=2",
+    "sha256": "4408873c343572df2a226a819a1748af5ae2d77e0b329e394c6fce8bd4c99cd4",
+    "bytes": 41527,
+    "basis": "Beyond Predictable Paths: AI Security Incident Reporting for Compromised Agents, рисунок 1, стр. 2 PDF · вырезано из _documents/originals/agent-incidents/agent-incidents.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
   }
 ]

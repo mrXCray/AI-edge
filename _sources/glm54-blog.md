@@ -27,5 +27,5 @@ Z.ai · en · 2026-11-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[z.ai](z.ai.md) · [Снимок · glm54-blog](../_documents/originals/glm54-blog/glm54-blog.original.md)
+[z.ai](z.ai.md) · [Снимок · glm54-blog](../_documents/originals/glm54-blog/glm54-blog.original.md) · [Перевод](../_documents/originals/glm54-blog/glm54-blog.ru.md)
 <!-- /source-ledger -->

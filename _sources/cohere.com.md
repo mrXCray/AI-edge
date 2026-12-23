@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Cohere выпустила North Code для закрытых контуров](https://cohere.com/blog/introducing-north-code) | [Снимок страницы](../_documents/originals/north-code/north-code.original.md) | Нет | Полный текст | [north-code](north-code.md) | 2026-12-23 |
+| [Cohere выпустила North Code для закрытых контуров](https://cohere.com/blog/introducing-north-code) | [Снимок страницы](../_documents/originals/north-code/north-code.original.md) · [Перевод](../_documents/originals/north-code/north-code.ru.md) | Нет | Полный текст | [north-code](north-code.md) | 2026-12-23 |

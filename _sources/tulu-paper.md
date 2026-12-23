@@ -27,5 +27,5 @@ Zijian Chen и соавторы · Ai2 · en · 2026-12-01
 <!-- source-ledger -->
 ## Копии и доступ
 
-[allenai.org](allenai.org.md) · [PDF · tulu-paper](../_documents/originals/tulu-paper/tulu-paper.original.pdf) · [Markdown · tulu-paper](../_documents/originals/tulu-paper/tulu-paper.text.md)
+[allenai.org](allenai.org.md) · [PDF · tulu-paper](../_documents/originals/tulu-paper/tulu-paper.original.pdf) · [Перевод](../_documents/originals/tulu-paper/tulu-paper.ru.md) · [Markdown · tulu-paper](../_documents/originals/tulu-paper/tulu-paper.text.md)
 <!-- /source-ledger -->

@@ -27,5 +27,5 @@ Luka Lambrecht и соавторы · Brown University · en · 2026-12-03
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [PDF · mutuna](../_documents/originals/mutuna/mutuna.original.pdf) · [Markdown · mutuna](../_documents/originals/mutuna/mutuna.text.md)
+[arxiv.org](arxiv.org.md) · [PDF · mutuna](../_documents/originals/mutuna/mutuna.original.pdf) · [Перевод](../_documents/originals/mutuna/mutuna.ru.md) · [Markdown · mutuna](../_documents/originals/mutuna/mutuna.text.md)
 <!-- /source-ledger -->

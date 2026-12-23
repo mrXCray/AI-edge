@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Хорватия подтвердила атаки с агентами ИИ](https://www.ictbusiness.info/internet/napadi-uz-pomoc-ai-ja-ubrzavaju) | [Снимок страницы](../_documents/originals/ncsc-hr/ncsc-hr.original.md) | Нет | Полный текст | [ncsc-hr](ncsc-hr.md) | 2026-12-23 |
+| [Хорватия подтвердила атаки с агентами ИИ](https://www.ictbusiness.info/internet/napadi-uz-pomoc-ai-ja-ubrzavaju) | [Снимок страницы](../_documents/originals/ncsc-hr/ncsc-hr.original.md) · [Перевод](../_documents/originals/ncsc-hr/ncsc-hr.ru.md) | Нет | Полный текст | [ncsc-hr](ncsc-hr.md) | 2026-12-23 |

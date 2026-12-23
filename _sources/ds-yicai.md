@@ -27,5 +27,5 @@ Liu Xiaojie · Yicai Global · en · 2026-12-04
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.yicaiglobal.com](www.yicaiglobal.com.md) · [Снимок · ds-yicai](../_documents/originals/ds-yicai/ds-yicai.original.md)
+[www.yicaiglobal.com](www.yicaiglobal.com.md) · [Снимок · ds-yicai](../_documents/originals/ds-yicai/ds-yicai.original.md) · [Перевод](../_documents/originals/ds-yicai/ds-yicai.ru.md)
 <!-- /source-ledger -->

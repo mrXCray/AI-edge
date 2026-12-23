@@ -27,5 +27,5 @@ Moysis Symeonides · University of Cyprus · en · 2026-12-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [PDF · neuro-code](../_documents/originals/neuro-code/neuro-code.original.pdf) · [Markdown · neuro-code](../_documents/originals/neuro-code/neuro-code.text.md)
+[arxiv.org](arxiv.org.md) · [PDF · neuro-code](../_documents/originals/neuro-code/neuro-code.original.pdf) · [Перевод](../_documents/originals/neuro-code/neuro-code.ru.md) · [Markdown · neuro-code](../_documents/originals/neuro-code/neuro-code.text.md)
 <!-- /source-ledger -->

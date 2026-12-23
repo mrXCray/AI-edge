@@ -4855,7 +4855,7 @@
     },
     {
       "id": "ds-yicai",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ds-yicai.md",
       "language": "en",
       "original_title": "China’s DeepSeek Tightens AI Model Safety Checks Under New Risk Framework",
@@ -4864,18 +4864,19 @@
       "original_path": "_documents/originals/ds-yicai/ds-yicai.original.md",
       "sha256": "a04611a336d6e1e2914c22fd1df591c1722c5321e54de1f6c4fc5113d07ab9dc",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ds-yicai.ru.md",
+      "existing_translation": "_documents/originals/ds-yicai/ds-yicai.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ds-yicai/ds-yicai.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:46:50+00:00",
       "retrieved_from": "https://www.yicaiglobal.com/news/chinas-deepseek-releases-ai-risk-management-policy",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком. Призывы подписаться опущены",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "ds-keydealer",
@@ -4903,7 +4904,7 @@
     },
     {
       "id": "pplx-harness",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/pplx-harness.md",
       "language": "en",
       "original_title": "Rearchitecting the Perplexity Harness",
@@ -4912,22 +4913,23 @@
       "original_path": "_documents/originals/pplx-harness/pplx-harness.original.md",
       "sha256": "ef30ed0c25526a269714cffcbf204a54cd1785fd646b7cb59fcb73a805c99b02",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/pplx-harness.ru.md",
+      "existing_translation": "_documents/originals/pplx-harness/pplx-harness.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/pplx-harness/pplx-harness.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:45:22+00:00",
       "retrieved_from": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком и снимки двенадцати интерактивных схем в исходном положении. Данные рисунков 10 и 11 сведены в таблицы",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "gpt-live12",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/gpt-live12.md",
       "language": "en",
       "original_title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -4936,22 +4938,23 @@
       "original_path": "_documents/originals/gpt-live12/gpt-live12.original.md",
       "sha256": "47f2ed29f637f736dbfca0d788d652cb1827c25d37b7de2c86b71808ef70acb2",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/gpt-live12.ru.md",
+      "existing_translation": "_documents/originals/gpt-live12/gpt-live12.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/gpt-live12/gpt-live12.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:45:21+00:00",
       "retrieved_from": "https://openai.com/index/introducing-gpt-live-1-2/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком с примечаниями. Обе таблицы тестов взяты из данных страницы и сверены со снимками",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "gpt63",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/gpt63.md",
       "language": "en",
       "original_title": "GPT-6.3 Astra",
@@ -4960,22 +4963,23 @@
       "original_path": "_documents/originals/gpt63/gpt63.original.md",
       "sha256": "eb3403cbe6542b6dcc15be614ac9fedcc4ee992ae1cc289f2cfe49d5aa99e9d3",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/gpt63.ru.md",
+      "existing_translation": "_documents/originals/gpt63/gpt63.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/gpt63/gpt63.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:45:21+00:00",
       "retrieved_from": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком. Данные графиков сведены в таблицы, числа не менялись. Интерактивный пример с теннисом описан в скобках",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "bgh-laion",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/bgh-laion.md",
       "language": "de",
       "original_title": "Bundesgerichtshof legt Gerichtshof der Europäischen Union Fragen zur urheberrechtlichen Zulässigkeit der Vervielfältigung einer Fotografie im Zusammenhang mit dem Training Künstlicher Intelligenz vor",
@@ -4984,22 +4988,23 @@
       "original_path": "_documents/originals/bgh-laion/bgh-laion.original.md",
       "sha256": "bf53677b903e2f5665418d2ee7a8654c3d964921fa2f9a2efd3e2bd8215066a7",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/bgh-laion.ru.md",
+      "existing_translation": "_documents/originals/bgh-laion/bgh-laion.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/bgh-laion/bgh-laion.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:46:49+00:00",
       "retrieved_from": "https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/ndsr/recht/BGH-EuGH-Fragen-Urheberrecht-Vervielfaeltigung-Fotografie-KI-Training",
       "original_check": {
         "verdict": "complete",
-        "note": "Сообщение суда целиком. Адрес пресс-службы суда из нашей сети не открылся",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "laion-beck",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/laion-beck.md",
       "language": "de",
       "original_title": "Wo endet die Freiheit beim Datensammeln?",
@@ -5008,22 +5013,23 @@
       "original_path": "_documents/originals/laion-beck/laion-beck.original.md",
       "sha256": "d48006442e8c8dc37f067fea525d728577c16e5165a53f76103f50109730ec59",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/laion-beck.ru.md",
+      "existing_translation": "_documents/originals/laion-beck/laion-beck.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/laion-beck/laion-beck.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:46:50+00:00",
       "retrieved_from": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком. Блоки с рассылкой и другими новостями опущены",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "gemini-agent",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/gemini-agent.md",
       "language": "en",
       "original_title": "Meet the new Gemini agent, built to stay steps ahead",
@@ -5032,22 +5038,23 @@
       "original_path": "_documents/originals/gemini-agent/gemini-agent.original.md",
       "sha256": "5455a42cb43283f82e7bb310654001d0ef3439febd65b82339758f5986bf176a",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/gemini-agent.ru.md",
+      "existing_translation": "_documents/originals/gemini-agent/gemini-agent.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/gemini-agent/gemini-agent.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:47:58+00:00",
       "retrieved_from": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком с примечаниями. Ролики и подписка опущены",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "eka1-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/eka1-card.md",
       "language": "en",
       "original_title": "EKA-1",
@@ -5056,22 +5063,23 @@
       "original_path": "_documents/originals/eka1-card/eka1-card.original.md",
       "sha256": "f7dc780dd5eaa5a561f905fb02c45f09f1f56627bfe0e299d50645515f953c1b",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/eka1-card.ru.md",
+      "existing_translation": "_documents/originals/eka1-card/eka1-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/eka1-card/eka1-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:45:56+00:00",
       "retrieved_from": "https://huggingface.co/soketlabs/EKA-1/raw/main/README.md",
       "original_check": {
         "verdict": "complete",
-        "note": "README целиком, ревизия f343b6eb2a92",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "param2-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/param2-card.md",
       "language": "en",
       "original_title": "Param2-Embedding-1.4B",
@@ -5080,22 +5088,23 @@
       "original_path": "_documents/originals/param2-card/param2-card.original.md",
       "sha256": "20959943e92f0ea8addc25367619ccb265943cb7826a4188178a097ab9bafba9",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/param2-card.ru.md",
+      "existing_translation": "_documents/originals/param2-card/param2-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/param2-card/param2-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:47:26+00:00",
       "retrieved_from": "https://huggingface.co/bharatgenai/Param2-Embedding-1.4B",
       "original_check": {
         "verdict": "complete",
-        "note": "Карточка целиком со страницы модели, ревизия cba1c07aa46a",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "flung-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/flung-card.md",
       "language": "en",
       "original_title": "FLUNG 8B",
@@ -5104,18 +5113,19 @@
       "original_path": "_documents/originals/flung-card/flung-card.original.md",
       "sha256": "fbaaaac22cead9753b8dd0c6ad05933586547c6fdb19c50776b983c271c258a7",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/flung-card.ru.md",
+      "existing_translation": "_documents/originals/flung-card/flung-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/flung-card/flung-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:45:21+00:00",
       "retrieved_from": "https://huggingface.co/black-forest-labs/flung-8b/raw/main/README.md",
       "original_check": {
         "verdict": "complete",
-        "note": "README целиком, ревизия 38e2406e4850. HTML-таблица переведена в Markdown",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "alice-card",
@@ -5167,7 +5177,7 @@
     },
     {
       "id": "beam-blog",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/beam-blog.md",
       "language": "en",
       "original_title": "Introducing Beam: Reflection’s 501B open-weight model",
@@ -5176,22 +5186,23 @@
       "original_path": "_documents/originals/beam-blog/beam-blog.original.md",
       "sha256": "b3cb3cb444053418fcccc827c597213ccb3bdbbfa7c6ffb287d367212a2254ff",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/beam-blog.ru.md",
+      "existing_translation": "_documents/originals/beam-blog/beam-blog.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/beam-blog/beam-blog.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:45:22+00:00",
       "retrieved_from": "https://reflection.ai/blog/introducing-beam",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком, четыре таблицы и девять рисунков. Четыре ролика с примерами описаны подписями",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "beam-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/beam-card.md",
       "language": "en",
       "original_title": "Beam-1.0-501B-A23B",
@@ -5200,22 +5211,23 @@
       "original_path": "_documents/originals/beam-card/beam-card.original.md",
       "sha256": "fb5fe429ae0e6d5c56770ca5d0c7d4f378f2b85b0152f8b494e3a7436d80b925",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/beam-card.ru.md",
+      "existing_translation": "_documents/originals/beam-card/beam-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/beam-card/beam-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:45:22+00:00",
       "retrieved_from": "https://huggingface.co/reflection/Beam-1.0-501B-A23B/raw/main/README.md",
       "original_check": {
         "verdict": "complete",
-        "note": "README целиком, ревизия 26ffcbfd40e0. HTML-таблицы переведены в Markdown",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "glm54-blog",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/glm54-blog.md",
       "language": "en",
       "original_title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
@@ -5224,22 +5236,23 @@
       "original_path": "_documents/originals/glm54-blog/glm54-blog.original.md",
       "sha256": "626b386de6cbf1022be6b7cd6182730ab3547de7dee9633b79c539149c60a773",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/glm54-blog.ru.md",
+      "existing_translation": "_documents/originals/glm54-blog/glm54-blog.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/glm54-blog/glm54-blog.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:50:18+00:00",
       "retrieved_from": "https://z.ai/blog/glm-5.4",
       "original_check": {
         "verdict": "complete",
-        "note": "Страница отрисована в браузере: текст целиком. Числа двух графиков записаны таблицами. График побед взят из [документации](https://docs.z.ai/guides/llm/GLM-5.4)",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "glm54-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/glm54-card.md",
       "language": "en",
       "original_title": "GLM-5.4",
@@ -5248,22 +5261,23 @@
       "original_path": "_documents/originals/glm54-card/glm54-card.original.md",
       "sha256": "742991c7ed7746350dfafe1d0ef1d8ed76559ef8db1b2e36703d0883f8f6535e",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/glm54-card.ru.md",
+      "existing_translation": "_documents/originals/glm54-card/glm54-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/glm54-card/glm54-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:45:56+00:00",
       "retrieved_from": "https://huggingface.co/zai-org/GLM-5.4/raw/main/README.md",
       "original_check": {
         "verdict": "complete",
-        "note": "README целиком, ревизия e123c583d8ce. Схема карточки лежит на GitHub и не загружалась, вместо неё вставлена схема той же петли из блога",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "tulu-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/tulu-card.md",
       "language": "en",
       "original_title": "DR-Tulu2-4B",
@@ -5272,22 +5286,23 @@
       "original_path": "_documents/originals/tulu-card/tulu-card.original.md",
       "sha256": "a93b2dca8e03c0179a7d36cea8cba2100aaee28235cb2bc109afbdafe24a8239",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/tulu-card.ru.md",
+      "existing_translation": "_documents/originals/tulu-card/tulu-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/tulu-card/tulu-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:45:57+00:00",
       "retrieved_from": "https://huggingface.co/allenai/DR-Tulu2-4B/raw/main/README.md",
       "original_check": {
         "verdict": "complete",
-        "note": "README целиком, ревизия bde87918a225",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "oai-hf",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/oai-hf.md",
       "language": "en",
       "original_title": "The Hugging Face incident and other third-party impacts from misaligned models",
@@ -5296,22 +5311,23 @@
       "original_path": "_documents/originals/oai-hf/oai-hf.original.md",
       "sha256": "3c5ff2ea7b79dbdb4ba74115b062a79b7b79357bf5d70149acde766374242112",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/oai-hf.ru.md",
+      "existing_translation": "_documents/originals/oai-hf/oai-hf.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/oai-hf/oai-hf.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:55:42+00:00",
       "retrieved_from": "https://openai.com/hugging-face-incident-and-misalignment/",
       "original_check": {
         "verdict": "complete",
-        "note": "Страница отрисована в браузере: текст и вся хронология целиком, одна схема",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "ftc-decoder",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ftc-decoder.md",
       "language": "en",
       "original_title": "FTC launches sweeping probe into OpenAI, Anthropic, and other AI labs over consumer protection concerns",
@@ -5320,22 +5336,23 @@
       "original_path": "_documents/originals/ftc-decoder/ftc-decoder.original.md",
       "sha256": "3feef2836d503aa2aeba58e3dc90c2088a6df067da48d793aba2aaf312b4459e",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ftc-decoder.ru.md",
+      "existing_translation": "_documents/originals/ftc-decoder/ftc-decoder.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ftc-decoder/ftc-decoder.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:47:59+00:00",
       "retrieved_from": "https://the-decoder.com/ftc-launches-sweeping-probe-into-openai-anthropic-and-other-ai-labs-over-consumer-protection-concerns/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком. Реклама опущена",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "ftc-yicai",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ftc-yicai.md",
       "language": "zh",
       "original_title": "美国前沿模型面临“安全执法”",
@@ -5344,22 +5361,23 @@
       "original_path": "_documents/originals/ftc-yicai/ftc-yicai.original.md",
       "sha256": "44fe97b60e0d5bed9ffe24b3fee8db6b506751756c3e2ee6819f11d6d745d581",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ftc-yicai.ru.md",
+      "existing_translation": "_documents/originals/ftc-yicai/ftc-yicai.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ftc-yicai/ftc-yicai.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:43:56+00:00",
       "retrieved_from": "https://www.yicai.com/news/103408254.html",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "north-code",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/north-code.md",
       "language": "en",
       "original_title": "Introducing North Code: The sovereign AI coding platform, built for enterprise control",
@@ -5368,22 +5386,23 @@
       "original_path": "_documents/originals/north-code/north-code.original.md",
       "sha256": "9c45c30f02a28ea49821d193b8893239bee33b2e0cf4b3506e5bf071ef6135e5",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/north-code.ru.md",
+      "existing_translation": "_documents/originals/north-code/north-code.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/north-code/north-code.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:47:26+00:00",
       "retrieved_from": "https://cohere.com/blog/introducing-north-code",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком и четыре снимка экрана",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "acn-agents",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/acn-agents.md",
       "language": "it",
       "original_title": "Impiego di agenti di IA in campagne di compromissione automatizzate",
@@ -5392,22 +5411,23 @@
       "original_path": "_documents/originals/acn-agents/acn-agents.original.md",
       "sha256": "337ba0a71a97fe02b9c5ab112933ccdc0614a79127fb58553b30fb31c2271ea5",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/acn-agents.ru.md",
+      "existing_translation": "_documents/originals/acn-agents/acn-agents.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/acn-agents/acn-agents.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:45:23+00:00",
       "retrieved_from": "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate",
       "original_check": {
         "verdict": "complete",
-        "note": "Бюллетень целиком с таблицей уязвимостей и рисунком. Меню и контакты опущены",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "ncsc-hr",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ncsc-hr.md",
       "language": "hr",
       "original_title": "Napadi uz pomoć AI-ja ubrzavaju",
@@ -5416,22 +5436,23 @@
       "original_path": "_documents/originals/ncsc-hr/ncsc-hr.original.md",
       "sha256": "14955fd45296bcaf4f0fb9ad6ccb844a88454f93a31e4638c355d562cbf4e044",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ncsc-hr.ru.md",
+      "existing_translation": "_documents/originals/ncsc-hr/ncsc-hr.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ncsc-hr/ncsc-hr.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:43:57+00:00",
       "retrieved_from": "https://www.ictbusiness.info/internet/napadi-uz-pomoc-ai-ja-ubrzavaju",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "ir-itres",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ir-itres.md",
       "language": "de",
       "original_title": "KI-Angriffe bringen Cybersecurity-Dienstleister ans Limit",
@@ -5440,22 +5461,23 @@
       "original_path": "_documents/originals/ir-itres/ir-itres.original.md",
       "sha256": "c54570a4fc50845993133ab35c7e6110acae889a5421d106bc023917de6634bb",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ir-itres.ru.md",
+      "existing_translation": "_documents/originals/ir-itres/ir-itres.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ir-itres/ir-itres.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:46:51+00:00",
       "retrieved_from": "https://www.itreseller.ch/Artikel/106711/KI-Angriffe_bringen_Cybersecurity-Dienstleister_ans_Limit.html",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком. Другие новости и реклама опущены",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "ir-digt",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ir-digt.md",
       "language": "en",
       "original_title": "AI-fueled hacks are getting so rampant that cybersecurity firms are leaving victims to fend for themselves",
@@ -5464,22 +5486,23 @@
       "original_path": "_documents/originals/ir-digt/ir-digt.original.md",
       "sha256": "51b79736d2efb211637961ebcd4322d080a0d01a373ca18873ef1005614d2633",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ir-digt.ru.md",
+      "existing_translation": "_documents/originals/ir-digt/ir-digt.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ir-digt/ir-digt.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:47:27+00:00",
       "retrieved_from": "https://www.digitaltrends.com/computing/ai-fueled-hacks-are-getting-so-rampant-that-cybersecurity-firms-are-leaving-victims-to-fend-for-themselves/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком. Фото из фотобанка опущено",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "ir-infow",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ir-infow.md",
       "language": "en",
       "original_title": "How CIOs can avoid the incident response bottleneck",
@@ -5488,22 +5511,23 @@
       "original_path": "_documents/originals/ir-infow/ir-infow.original.md",
       "sha256": "0d3a3eb2f5b2032dfa809bf3d3e4f07cad94f271dbf57e845ad91adb82cafd69",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ir-infow.ru.md",
+      "existing_translation": "_documents/originals/ir-infow/ir-infow.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ir-infow/ir-infow.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:47:26+00:00",
       "retrieved_from": "https://www.informationweek.com/incident-response/how-cios-can-avoid-the-incident-response-bottleneck",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком. Сведения об авторе и подборки опущены",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "oldcastle",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/oldcastle.md",
       "language": "en",
       "original_title": "How Oldcastle APG Automates 13 Million Order Lines with Amazon Bedrock",
@@ -5512,22 +5536,23 @@
       "original_path": "_documents/originals/oldcastle/oldcastle.original.md",
       "sha256": "15490947fe82ec80e578d4ebec1010dce6c987ab5de5a872296d2c0ba4aacf52",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/oldcastle.ru.md",
+      "existing_translation": "_documents/originals/oldcastle/oldcastle.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/oldcastle/oldcastle.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:43:56+00:00",
       "retrieved_from": "https://aws.amazon.com/blogs/industries/how-oldcastle-apg-automates-13-million-order-lines-with-amazon-bedrock/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком и четыре рисунка",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "ibm-emea",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ibm-emea.md",
       "language": "it",
       "original_title": "Studio IBM: in EMEA, per otto aziende su dieci, incidenti e governance dell’AI agentica arrivano all’attenzione dei CdA",
@@ -5536,22 +5561,23 @@
       "original_path": "_documents/originals/ibm-emea/ibm-emea.original.md",
       "sha256": "3fc15592da9766a862b46beeefb2c11c6d3c4eff7d59c0b4c22905be0a87f851",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ibm-emea.ru.md",
+      "existing_translation": "_documents/originals/ibm-emea/ibm-emea.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ibm-emea/ibm-emea.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:45:57+00:00",
       "retrieved_from": "https://it.newsroom.ibm.com/studio-ibm-incidenti-AI",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком и карточка с числами. Контакты опущены",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "nsport",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/nsport.md",
       "language": "sr",
       "original_title": "Kako je veštačka inteligencija skratila dva dana posla na dva sata: Regionalni gigant u 140 radnji uveo AI rešenje",
@@ -5560,18 +5586,19 @@
       "original_path": "_documents/originals/nsport/nsport.original.md",
       "sha256": "8ca2786669bbe4bd5737d6f8c4ff00343f0f3b558b7c1edfe0fe0fdfede4ab44",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/nsport.ru.md",
+      "existing_translation": "_documents/originals/nsport/nsport.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/nsport/nsport.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:43:56+00:00",
       "retrieved_from": "https://www.blic.rs/biznis/tech/kako-je-vestacka-inteligencija-skratila-dva-dana-posla-na-dva-sata-regionalni-gigant/j69llxv",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком. Фотографии с конференции опущены",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "flung-paper",
@@ -5596,11 +5623,12 @@
         "note": "PDF целиком, 21 страниц. Текстовая копия сделана для поиска, рисунки и часть формул смотрите в PDF",
         "checked": "2026-12-23"
       },
-      "pages": 21
+      "pages": 21,
+      "note": "Перевод не сделан: фильтр безопасности остановил работу над этим текстом 23 декабря 2026 года. Статья хранится на английском, карточка модели flung-card переведена."
     },
     {
       "id": "tulu-paper",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/tulu-paper.md",
       "language": "en",
       "original_title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
@@ -5609,23 +5637,24 @@
       "original_path": "_documents/originals/tulu-paper/tulu-paper.original.pdf",
       "sha256": "533a6ea2bb14c1d3008147b1543efa27bedee5663edc339968ccfa8c0d1d416f",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/tulu-paper.ru.md",
+      "existing_translation": "_documents/originals/tulu-paper/tulu-paper.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/tulu-paper/tulu-paper.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:51:54+00:00",
       "retrieved_from": "https://allenai.org/papers/dr-tulu2",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 32 страниц. Текстовая копия сделана для поиска, рисунки и часть формул смотрите в PDF",
+        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF.",
         "checked": "2026-12-23"
       },
-      "pages": 32
+      "pages": 32,
+      "translated": "2026-12-23"
     },
     {
       "id": "nextron",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/nextron.md",
       "language": "en",
       "original_title": "NexTron: Next-Generation Training Engine for Frontier Models",
@@ -5634,23 +5663,24 @@
       "original_path": "_documents/originals/nextron/nextron.original.pdf",
       "sha256": "7ef7e3d22a4b9f44d279336f532b694d25227ba2fd3e24b9ddfbbdbe237f4bf2",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/nextron.ru.md",
+      "existing_translation": "_documents/originals/nextron/nextron.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/nextron/nextron.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:51:54+00:00",
       "retrieved_from": "https://arxiv.org/pdf/2612.20313",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 20 страниц. Текстовая копия сделана для поиска, рисунки и часть формул смотрите в PDF",
+        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF.",
         "checked": "2026-12-23"
       },
-      "pages": 20
+      "pages": 20,
+      "translated": "2026-12-23"
     },
     {
       "id": "neuro-code",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/neuro-code.md",
       "language": "en",
       "original_title": "From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Resource Management",
@@ -5659,23 +5689,24 @@
       "original_path": "_documents/originals/neuro-code/neuro-code.original.pdf",
       "sha256": "edc36da0f002c3cf2bf380945aa26f6975f60144aa177c1ed2465efea0879faf",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/neuro-code.ru.md",
+      "existing_translation": "_documents/originals/neuro-code/neuro-code.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/neuro-code/neuro-code.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:51:54+00:00",
       "retrieved_from": "https://arxiv.org/pdf/2612.25465",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 18 страниц. Текстовая копия сделана для поиска, рисунки и часть формул смотрите в PDF",
+        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF.",
         "checked": "2026-12-23"
       },
-      "pages": 18
+      "pages": 18,
+      "translated": "2026-12-23"
     },
     {
       "id": "mutuna",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/mutuna.md",
       "language": "en",
       "original_title": "Algorithm-Hardware Co-Design on AMD ACAP for Ultrafast AI Inference for Particle Detectors",
@@ -5684,23 +5715,24 @@
       "original_path": "_documents/originals/mutuna/mutuna.original.pdf",
       "sha256": "7d524a2e8b4074a356d44ed8d22f7a5ed8e175f5efa0b91eaf6bfdd74fbf9581",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/mutuna.ru.md",
+      "existing_translation": "_documents/originals/mutuna/mutuna.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/mutuna/mutuna.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:51:54+00:00",
       "retrieved_from": "https://arxiv.org/pdf/2612.06529",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 29 страниц. Текстовая копия сделана для поиска, рисунки и часть формул смотрите в PDF",
+        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF.",
         "checked": "2026-12-23"
       },
-      "pages": 29
+      "pages": 29,
+      "translated": "2026-12-23"
     },
     {
       "id": "agent-incidents",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/agent-incidents.md",
       "language": "en",
       "original_title": "Beyond Predictable Paths: AI Security Incident Reporting for Compromised Agents",
@@ -5709,19 +5741,20 @@
       "original_path": "_documents/originals/agent-incidents/agent-incidents.original.pdf",
       "sha256": "c5b5a6941cdb12b19eda0f8475340c93a4883114185b0533af3ee103f3d99018",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/agent-incidents.ru.md",
+      "existing_translation": "_documents/originals/agent-incidents/agent-incidents.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/agent-incidents/agent-incidents.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-23T15:51:54+00:00",
       "retrieved_from": "https://arxiv.org/pdf/2609.24515",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 12 страниц. Текстовая копия сделана для поиска, рисунки и часть формул смотрите в PDF",
+        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF.",
         "checked": "2026-12-23"
       },
-      "pages": 12
+      "pages": 12,
+      "translated": "2026-12-23"
     }
   ]
 }

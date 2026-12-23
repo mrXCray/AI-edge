@@ -27,5 +27,5 @@ Bundesgerichtshof · DATEV · de · 2026-12-17
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.datev.de](www.datev.de.md) · [Снимок · bgh-laion](../_documents/originals/bgh-laion/bgh-laion.original.md)
+[www.datev.de](www.datev.de.md) · [Снимок · bgh-laion](../_documents/originals/bgh-laion/bgh-laion.original.md) · [Перевод](../_documents/originals/bgh-laion/bgh-laion.ru.md)
 <!-- /source-ledger -->

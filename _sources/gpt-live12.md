@@ -27,5 +27,5 @@ OpenAI · en · 2026-12-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · gpt-live12](../_documents/originals/gpt-live12/gpt-live12.original.md)
+[openai.com](openai.com.md) · [Снимок · gpt-live12](../_documents/originals/gpt-live12/gpt-live12.original.md) · [Перевод](../_documents/originals/gpt-live12/gpt-live12.ru.md)
 <!-- /source-ledger -->

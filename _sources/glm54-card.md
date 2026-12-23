@@ -27,5 +27,5 @@ Z.ai · en · 2026-12-01
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Markdown · glm54-card](../_documents/originals/glm54-card/glm54-card.original.md)
+[huggingface.co](huggingface.co.md) · [Markdown · glm54-card](../_documents/originals/glm54-card/glm54-card.original.md) · [Перевод](../_documents/originals/glm54-card/glm54-card.ru.md)
 <!-- /source-ledger -->

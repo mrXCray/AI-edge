@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Reflection представила открытую модель Beam](https://reflection.ai/blog/introducing-beam) | [Снимок страницы](../_documents/originals/beam-blog/beam-blog.original.md) | Нет | Полный текст | [beam-blog](beam-blog.md) | 2026-12-23 |
+| [Reflection представила открытую модель Beam](https://reflection.ai/blog/introducing-beam) | [Снимок страницы](../_documents/originals/beam-blog/beam-blog.original.md) · [Перевод](../_documents/originals/beam-blog/beam-blog.ru.md) | Нет | Полный текст | [beam-blog](beam-blog.md) | 2026-12-23 |

@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [InformationWeek: как не остаться без помощи при взломе](https://www.informationweek.com/incident-response/how-cios-can-avoid-the-incident-response-bottleneck) | [Снимок страницы](../_documents/originals/ir-infow/ir-infow.original.md) | Нет | Полный текст | [ir-infow](ir-infow.md) | 2026-12-23 |
+| [InformationWeek: как не остаться без помощи при взломе](https://www.informationweek.com/incident-response/how-cios-can-avoid-the-incident-response-bottleneck) | [Снимок страницы](../_documents/originals/ir-infow/ir-infow.original.md) · [Перевод](../_documents/originals/ir-infow/ir-infow.ru.md) | Нет | Полный текст | [ir-infow](ir-infow.md) | 2026-12-23 |

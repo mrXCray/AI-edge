@@ -27,5 +27,5 @@ OpenAI · en · 2026-09-30
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · oai-hf](../_documents/originals/oai-hf/oai-hf.original.md)
+[openai.com](openai.com.md) · [Снимок · oai-hf](../_documents/originals/oai-hf/oai-hf.original.md) · [Перевод](../_documents/originals/oai-hf/oai-hf.ru.md)
 <!-- /source-ledger -->

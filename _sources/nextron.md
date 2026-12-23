@@ -27,5 +27,5 @@ Eric Zhengqing Yuan и соавторы · Physion Labs · en · 2026-12-12
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [PDF · nextron](../_documents/originals/nextron/nextron.original.pdf) · [Markdown · nextron](../_documents/originals/nextron/nextron.text.md)
+[arxiv.org](arxiv.org.md) · [PDF · nextron](../_documents/originals/nextron/nextron.original.pdf) · [Перевод](../_documents/originals/nextron/nextron.ru.md) · [Markdown · nextron](../_documents/originals/nextron/nextron.text.md)
 <!-- /source-ledger -->

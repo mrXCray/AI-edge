@@ -27,5 +27,5 @@ Reflection · en · 2026-10-16
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Markdown · beam-card](../_documents/originals/beam-card/beam-card.original.md)
+[huggingface.co](huggingface.co.md) · [Markdown · beam-card](../_documents/originals/beam-card/beam-card.original.md) · [Перевод](../_documents/originals/beam-card/beam-card.ru.md)
 <!-- /source-ledger -->

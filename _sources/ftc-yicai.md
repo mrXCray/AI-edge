@@ -27,5 +27,5 @@ date: '2026-10-25'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.yicai.com](www.yicai.com.md) · [Снимок · ftc-yicai](../_documents/originals/ftc-yicai/ftc-yicai.original.md)
+[www.yicai.com](www.yicai.com.md) · [Снимок · ftc-yicai](../_documents/originals/ftc-yicai/ftc-yicai.original.md) · [Перевод](../_documents/originals/ftc-yicai/ftc-yicai.ru.md)
 <!-- /source-ledger -->

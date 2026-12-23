@@ -27,5 +27,5 @@ Stefan Anđelković · Blic Biznis · sr · 2026-11-25
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.blic.rs](www.blic.rs.md) · [Снимок · nsport](../_documents/originals/nsport/nsport.original.md)
+[www.blic.rs](www.blic.rs.md) · [Снимок · nsport](../_documents/originals/nsport/nsport.original.md) · [Перевод](../_documents/originals/nsport/nsport.ru.md)
 <!-- /source-ledger -->

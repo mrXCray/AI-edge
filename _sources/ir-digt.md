@@ -27,5 +27,5 @@ Dwayne Cubbins · Digital Trends · en · 2026-12-01
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.digitaltrends.com](www.digitaltrends.com.md) · [Снимок · ir-digt](../_documents/originals/ir-digt/ir-digt.original.md)
+[www.digitaltrends.com](www.digitaltrends.com.md) · [Снимок · ir-digt](../_documents/originals/ir-digt/ir-digt.original.md) · [Перевод](../_documents/originals/ir-digt/ir-digt.ru.md)
 <!-- /source-ledger -->

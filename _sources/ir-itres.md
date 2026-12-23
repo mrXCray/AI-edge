@@ -27,5 +27,5 @@ IT Reseller · de · 2026-12-01
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.itreseller.ch](www.itreseller.ch.md) · [Снимок · ir-itres](../_documents/originals/ir-itres/ir-itres.original.md)
+[www.itreseller.ch](www.itreseller.ch.md) · [Снимок · ir-itres](../_documents/originals/ir-itres/ir-itres.original.md) · [Перевод](../_documents/originals/ir-itres/ir-itres.ru.md)
 <!-- /source-ledger -->

@@ -27,5 +27,5 @@ Ai2 · en · 2026-12-01
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Markdown · tulu-card](../_documents/originals/tulu-card/tulu-card.original.md)
+[huggingface.co](huggingface.co.md) · [Markdown · tulu-card](../_documents/originals/tulu-card/tulu-card.original.md) · [Перевод](../_documents/originals/tulu-card/tulu-card.ru.md)
 <!-- /source-ledger -->

@@ -27,5 +27,5 @@ Josh Woodward · Google · en · 2026-12-14
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.google](blog.google.md) · [Снимок · gemini-agent](../_documents/originals/gemini-agent/gemini-agent.original.md)
+[blog.google](blog.google.md) · [Снимок · gemini-agent](../_documents/originals/gemini-agent/gemini-agent.original.md) · [Перевод](../_documents/originals/gemini-agent/gemini-agent.ru.md)
 <!-- /source-ledger -->

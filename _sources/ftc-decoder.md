@@ -27,5 +27,5 @@ Manuel Uth · The Decoder · en · 2026-09-30
 <!-- source-ledger -->
 ## Копии и доступ
 
-[the-decoder.com](the-decoder.com.md) · [Снимок · ftc-decoder](../_documents/originals/ftc-decoder/ftc-decoder.original.md)
+[the-decoder.com](the-decoder.com.md) · [Снимок · ftc-decoder](../_documents/originals/ftc-decoder/ftc-decoder.original.md) · [Перевод](../_documents/originals/ftc-decoder/ftc-decoder.ru.md)
 <!-- /source-ledger -->

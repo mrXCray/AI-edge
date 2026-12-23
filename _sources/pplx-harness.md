@@ -27,5 +27,5 @@ Perplexity Frontier Research · en · 2026-12-17
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.perplexity.ai](www.perplexity.ai.md) · [Снимок · pplx-harness](../_documents/originals/pplx-harness/pplx-harness.original.md)
+[www.perplexity.ai](www.perplexity.ai.md) · [Снимок · pplx-harness](../_documents/originals/pplx-harness/pplx-harness.original.md) · [Перевод](../_documents/originals/pplx-harness/pplx-harness.ru.md)
 <!-- /source-ledger -->

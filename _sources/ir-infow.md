@@ -27,5 +27,5 @@ Madeleine Streets · InformationWeek · en · 2026-12-17
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.informationweek.com](www.informationweek.com.md) · [Снимок · ir-infow](../_documents/originals/ir-infow/ir-infow.original.md)
+[www.informationweek.com](www.informationweek.com.md) · [Снимок · ir-infow](../_documents/originals/ir-infow/ir-infow.original.md) · [Перевод](../_documents/originals/ir-infow/ir-infow.ru.md)
 <!-- /source-ledger -->

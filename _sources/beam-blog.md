@@ -27,5 +27,5 @@ Reflection · en · 2026-10-05
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [reflection.ai](reflection.ai.md) · [Снимок · Reflection представила открытую модель Beam](../_documents/originals/beam-blog/beam-blog.original.md)
+[arxiv.org](arxiv.org.md) · [reflection.ai](reflection.ai.md) · [Снимок · Reflection представила открытую модель Beam](../_documents/originals/beam-blog/beam-blog.original.md) · [Перевод](../_documents/originals/beam-blog/beam-blog.ru.md)
 <!-- /source-ledger -->

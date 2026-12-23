@@ -17,5 +17,5 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [IBM: инциденты с ИИ дошли до советов директоров](https://it.newsroom.ibm.com/studio-ibm-incidenti-AI) | [Снимок страницы](../_documents/originals/ibm-emea/ibm-emea.original.md) | Нет | Полный текст | [ibm-emea](ibm-emea.md) | 2026-12-23 |
+| [IBM: инциденты с ИИ дошли до советов директоров](https://it.newsroom.ibm.com/studio-ibm-incidenti-AI) | [Снимок страницы](../_documents/originals/ibm-emea/ibm-emea.original.md) · [Перевод](../_documents/originals/ibm-emea/ibm-emea.ru.md) | Нет | Полный текст | [ibm-emea](ibm-emea.md) | 2026-12-23 |
 | [ibm-emea / 75-37.jpg](https://it.newsroom.ibm.com/image/75-37.jpg) | [ibm-75-37.jpg](../_media/ibm-emea/ibm-75-37.jpg) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |

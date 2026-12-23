@@ -27,5 +27,5 @@ OpenAI · en · 2026-12-11
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · gpt63](../_documents/originals/gpt63/gpt63.original.md)
+[openai.com](openai.com.md) · [Снимок · gpt63](../_documents/originals/gpt63/gpt63.original.md) · [Перевод](../_documents/originals/gpt63/gpt63.ru.md)
 <!-- /source-ledger -->

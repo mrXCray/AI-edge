@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Верховный суд Германии спросил суд ЕС о фотографиях для обучения ИИ](https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/ndsr/recht/BGH-EuGH-Fragen-Urheberrecht-Vervielfaeltigung-Fotografie-KI-Training) | [Снимок страницы](../_documents/originals/bgh-laion/bgh-laion.original.md) | Нет | Полный текст | [bgh-laion](bgh-laion.md) | 2026-12-23 |
+| [Верховный суд Германии спросил суд ЕС о фотографиях для обучения ИИ](https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/ndsr/recht/BGH-EuGH-Fragen-Urheberrecht-Vervielfaeltigung-Fotografie-KI-Training) | [Снимок страницы](../_documents/originals/bgh-laion/bgh-laion.original.md) · [Перевод](../_documents/originals/bgh-laion/bgh-laion.ru.md) | Нет | Полный текст | [bgh-laion](bgh-laion.md) | 2026-12-23 |

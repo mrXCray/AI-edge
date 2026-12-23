@@ -27,5 +27,5 @@ BharatGen · en · 2026-12-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Снимок · param2-card](../_documents/originals/param2-card/param2-card.original.md)
+[huggingface.co](huggingface.co.md) · [Снимок · param2-card](../_documents/originals/param2-card/param2-card.original.md) · [Перевод](../_documents/originals/param2-card/param2-card.ru.md)
 <!-- /source-ledger -->

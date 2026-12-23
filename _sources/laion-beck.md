@@ -27,5 +27,5 @@ beck-aktuell · de · 2026-12-17
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.beck-aktuell.de](www.beck-aktuell.de.md) · [Снимок · laion-beck](../_documents/originals/laion-beck/laion-beck.original.md)
+[www.beck-aktuell.de](www.beck-aktuell.de.md) · [Снимок · laion-beck](../_documents/originals/laion-beck/laion-beck.original.md) · [Перевод](../_documents/originals/laion-beck/laion-beck.ru.md)
 <!-- /source-ledger -->

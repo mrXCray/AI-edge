@@ -27,5 +27,5 @@ ICTbusiness · hr · 2026-12-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.ictbusiness.info](www.ictbusiness.info.md) · [Снимок · ncsc-hr](../_documents/originals/ncsc-hr/ncsc-hr.original.md)
+[www.ictbusiness.info](www.ictbusiness.info.md) · [Снимок · ncsc-hr](../_documents/originals/ncsc-hr/ncsc-hr.original.md) · [Перевод](../_documents/originals/ncsc-hr/ncsc-hr.ru.md)
 <!-- /source-ledger -->

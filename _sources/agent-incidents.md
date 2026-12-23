@@ -27,5 +27,5 @@ Anastasia Pustozerova и соавторы · SBA Research · en · 2026-09-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [PDF · agent-incidents](../_documents/originals/agent-incidents/agent-incidents.original.pdf) · [Markdown · agent-incidents](../_documents/originals/agent-incidents/agent-incidents.text.md)
+[arxiv.org](arxiv.org.md) · [PDF · agent-incidents](../_documents/originals/agent-incidents/agent-incidents.original.pdf) · [Перевод](../_documents/originals/agent-incidents/agent-incidents.ru.md) · [Markdown · agent-incidents](../_documents/originals/agent-incidents/agent-incidents.text.md)
 <!-- /source-ledger -->

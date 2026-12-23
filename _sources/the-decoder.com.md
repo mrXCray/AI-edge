@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [The Decoder: FTC проверяет OpenAI, Anthropic и других](https://the-decoder.com/ftc-launches-sweeping-probe-into-openai-anthropic-and-other-ai-labs-over-consumer-protection-concerns/) | [Снимок страницы](../_documents/originals/ftc-decoder/ftc-decoder.original.md) | Нет | Полный текст | [ftc-decoder](ftc-decoder.md) | 2026-12-23 |
+| [The Decoder: FTC проверяет OpenAI, Anthropic и других](https://the-decoder.com/ftc-launches-sweeping-probe-into-openai-anthropic-and-other-ai-labs-over-consumer-protection-concerns/) | [Снимок страницы](../_documents/originals/ftc-decoder/ftc-decoder.original.md) · [Перевод](../_documents/originals/ftc-decoder/ftc-decoder.ru.md) | Нет | Полный текст | [ftc-decoder](ftc-decoder.md) | 2026-12-23 |

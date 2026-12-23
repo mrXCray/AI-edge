@@ -27,5 +27,5 @@ Soket AI Labs · en · 2026-12-01
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Markdown · eka1-card](../_documents/originals/eka1-card/eka1-card.original.md)
+[huggingface.co](huggingface.co.md) · [Markdown · eka1-card](../_documents/originals/eka1-card/eka1-card.original.md) · [Перевод](../_documents/originals/eka1-card/eka1-card.ru.md)
 <!-- /source-ledger -->

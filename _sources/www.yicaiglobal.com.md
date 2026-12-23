@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Yicai Global: DeepSeek ввела проверку рисков перед выпуском моделей](https://www.yicaiglobal.com/news/chinas-deepseek-releases-ai-risk-management-policy) | [Снимок страницы](../_documents/originals/ds-yicai/ds-yicai.original.md) | Нет | Полный текст | [ds-yicai](ds-yicai.md) | 2026-12-23 |
+| [Yicai Global: DeepSeek ввела проверку рисков перед выпуском моделей](https://www.yicaiglobal.com/news/chinas-deepseek-releases-ai-risk-management-policy) | [Снимок страницы](../_documents/originals/ds-yicai/ds-yicai.original.md) · [Перевод](../_documents/originals/ds-yicai/ds-yicai.ru.md) | Нет | Полный текст | [ds-yicai](ds-yicai.md) | 2026-12-23 |

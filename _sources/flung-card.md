@@ -27,5 +27,5 @@ Black Forest Labs · en · 2026-12-04
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Markdown · flung-card](../_documents/originals/flung-card/flung-card.original.md)
+[huggingface.co](huggingface.co.md) · [Markdown · flung-card](../_documents/originals/flung-card/flung-card.original.md) · [Перевод](../_documents/originals/flung-card/flung-card.ru.md)
 <!-- /source-ledger -->

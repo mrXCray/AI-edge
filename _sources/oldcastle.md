@@ -27,5 +27,5 @@ Gurpreet Anand, Avdhesh Paliwal · AWS · en · 2026-11-13
 <!-- source-ledger -->
 ## Копии и доступ
 
-[aws.amazon.com](aws.amazon.com.md) · [Снимок · oldcastle](../_documents/originals/oldcastle/oldcastle.original.md)
+[aws.amazon.com](aws.amazon.com.md) · [Снимок · oldcastle](../_documents/originals/oldcastle/oldcastle.original.md) · [Перевод](../_documents/originals/oldcastle/oldcastle.ru.md)
 <!-- /source-ledger -->

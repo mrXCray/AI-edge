@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [N Sport: планирование запасов сократили с двух дней до двух часов](https://www.blic.rs/biznis/tech/kako-je-vestacka-inteligencija-skratila-dva-dana-posla-na-dva-sata-regionalni-gigant/j69llxv) | [Снимок страницы](../_documents/originals/nsport/nsport.original.md) | Нет | Полный текст | [nsport](nsport.md) | 2026-12-23 |
+| [N Sport: планирование запасов сократили с двух дней до двух часов](https://www.blic.rs/biznis/tech/kako-je-vestacka-inteligencija-skratila-dva-dana-posla-na-dva-sata-regionalni-gigant/j69llxv) | [Снимок страницы](../_documents/originals/nsport/nsport.original.md) · [Перевод](../_documents/originals/nsport/nsport.ru.md) | Нет | Полный текст | [nsport](nsport.md) | 2026-12-23 |

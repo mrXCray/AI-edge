@@ -27,5 +27,5 @@ CSIRT Italia · ACN · it · 2026-11-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.acn.gov.it](www.acn.gov.it.md) · [Снимок · acn-agents](../_documents/originals/acn-agents/acn-agents.original.md)
+[www.acn.gov.it](www.acn.gov.it.md) · [Снимок · acn-agents](../_documents/originals/acn-agents/acn-agents.original.md) · [Перевод](../_documents/originals/acn-agents/acn-agents.ru.md)
 <!-- /source-ledger -->

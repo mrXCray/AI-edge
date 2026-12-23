@@ -27,5 +27,5 @@ IBM · it · 2026-10-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[it.newsroom.ibm.com](it.newsroom.ibm.com.md) · [Снимок · ibm-emea](../_documents/originals/ibm-emea/ibm-emea.original.md)
+[it.newsroom.ibm.com](it.newsroom.ibm.com.md) · [Снимок · ibm-emea](../_documents/originals/ibm-emea/ibm-emea.original.md) · [Перевод](../_documents/originals/ibm-emea/ibm-emea.ru.md)
 <!-- /source-ledger -->
