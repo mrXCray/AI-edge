@@ -43,5 +43,5 @@ OpenMOSS · GitHub · en · проверено 2026-12-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [huggingface.co](huggingface.co.md) · [Markdown · geometric-art.webp](../_media/moss-geometric-art.webp) · [Markdown · layout-bboxes.webp](../_media/moss-layout-bboxes.webp) · [Markdown · layout-control.webp](../_media/moss-layout-control.webp) · [Markdown · text-rendering.webp](../_media/moss-text-rendering.webp) · [Markdown · LongLongTextBench](../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md) · [Markdown · RealLayoutArena](../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md)
+[github.com](github.com.md) · [huggingface.co](huggingface.co.md) · [Markdown · geometric-art.webp](../_media/moss-geometric-art.webp) · [Markdown · layout-bboxes.webp](../_media/moss-layout-bboxes.webp) · [Markdown · layout-control.webp](../_media/moss-layout-control.webp) · [Markdown · text-rendering.webp](../_media/moss-text-rendering.webp) · [Markdown · LongLongTextBench](../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md) · [Перевод](../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.ru.md) · [Markdown · RealLayoutArena](../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md) · [Перевод](../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.ru.md)
 <!-- /source-ledger -->

@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [tesla.rgf.bg.ac.rs](https://tesla.rgf.bg.ac.rs/) | [Снимок страницы](../_documents/originals/doc-710dbed34865/doc-710dbed34865.original.md) | Нет | Лента новостей с фрагментами статей | [tsl](tsl.md) | 2026-12-20 |
+| [tesla.rgf.bg.ac.rs](https://tesla.rgf.bg.ac.rs/) | [Снимок страницы](../_documents/originals/doc-710dbed34865/doc-710dbed34865.original.md) · [Перевод](../_documents/originals/doc-710dbed34865/doc-710dbed34865.ru.md) | Нет | Лента новостей с фрагментами статей | [tsl](tsl.md) | 2026-12-20 |

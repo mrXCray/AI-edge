@@ -41,13 +41,13 @@ revised: '2026-12-23'
 <!-- read -->
 > **Читать полностью**
 >
+> - [Лента новостей проекта TESLA, ноябрь и начало декабря 2026 года](../../_documents/originals/doc-710dbed34865/doc-710dbed34865.ru.md) · перевод с сербского · 3 мин · [оригинал](../../_documents/originals/doc-710dbed34865/doc-710dbed34865.original.md)
+> - [TESLA: инструменты для сербского языка](../../_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.c40be237ae69.ru.md) · перевод с сербского · 3 мин · [оригинал](../../_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.c40be237ae69.original.md)
 > - [Презентация языковых моделей проекта TESLA в пресс-центре УНС](../../_documents/originals/tesla/tesla.ru.md) · перевод с сербского · 3 мин · [оригинал](../../_documents/originals/tesla/tesla.original.md)
 > - [Проект TESLA приносит новые языковые модели и инструменты для сербского языка](../../_documents/originals/tsl/tsl.1a674c93fb5f.ru.md) · перевод с сербского · 10 мин · [оригинал](../../_documents/originals/tsl/tsl.1a674c93fb5f.original.md)
 > - [TeslaXLM: карточка многоязычного энкодера](../../_documents/originals/tx/tx.ru.md) · перевод с английского · 4 мин · [оригинал](../../_documents/originals/tx/tx.original.md)
 > - [XLMali: карточка компактного энкодера](../../_documents/originals/xm/xm.ru.md) · перевод с сербского · 4 мин · [оригинал](../../_documents/originals/xm/xm.original.md)
 > - [Tesla 81: карточка модели заполнения пропусков (fill-mask)](../../_documents/originals/t81/t81.ru.md) · перевод с сербского · 2 мин · [оригинал](../../_documents/originals/t81/t81.original.md)
-> - [tesla.rgf.bg.ac.rs](../../_documents/originals/doc-710dbed34865/doc-710dbed34865.original.md) · оригинал, перевода пока нет
-> - [TESLA — Alati za srpski jezik](../../_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.c40be237ae69.original.md) · оригинал, перевода пока нет
 > - [Сербские языковые ресурсы и векторные модели](../../_documents/originals/srhf/srhf.original.md) · снимок ленты или каталога
 <!-- /read -->
 
@@ -103,7 +103,7 @@ revised: '2026-12-23'
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [tesla.rgf.bg.ac.rs](../../_documents/originals/doc-710dbed34865/doc-710dbed34865.original.md) · Снимок страницы · [tesla.rgf.bg.ac.rs](../../_sources/tesla.rgf.bg.ac.rs.md)
+- [tesla.rgf.bg.ac.rs](../../_documents/originals/doc-710dbed34865/doc-710dbed34865.original.md) · [Перевод](../../_documents/originals/doc-710dbed34865/doc-710dbed34865.ru.md) · Снимок страницы · [tesla.rgf.bg.ac.rs](../../_sources/tesla.rgf.bg.ac.rs.md)
 - [portal.tesla.rgf.bg.ac.rs](../../_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.original.md) · Снимок страницы · [portal.tesla.rgf.bg.ac.rs](../../_sources/portal.tesla.rgf.bg.ac.rs.md)
 - [Презентация языковых моделей проекта TESLA в пресс-центре УНС](../../_documents/originals/tesla/tesla.original.md) · [Перевод](../../_documents/originals/tesla/tesla.ru.md) · Снимок страницы · [www.uns.org.rs](../../_sources/www.uns.org.rs.md)
 - [Новые модели и инструменты TESLA для сербского языка](../../_documents/originals/tsl/tsl.1a674c93fb5f.original.md) · [Перевод](../../_documents/originals/tsl/tsl.1a674c93fb5f.ru.md) · Полная редакция от 23 декабря · [прежняя копия](../../_documents/originals/tsl/tsl.original.md) · [её перевод](../../_documents/originals/tsl/tsl.ru.md) · [presscentar.uns.org.rs](../../_sources/presscentar.uns.org.rs.md)

@@ -39,8 +39,8 @@ revised: '2026-12-21'
 >
 > - [MOSS-Image](../../_llms/openmoss-team--moss-image-base/readme.ru.md) · перевод с английского · 12 мин · [оригинал](../../_llms/openmoss-team--moss-image-base/readme.md)
 > - [Технический отчёт MOSS-Image](../../_documents/originals/mossreport/mossreport.ru.md) · перевод с английского · 1 ч 31 мин · [оригинал, PDF](../../_documents/originals/mossreport/mossreport.original.pdf) · [Markdown](../../_documents/originals/mossreport/mossreport.text.md)
-> - [LongLongTextBench](../../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md) · оригинал, перевода пока нет
-> - [RealLayoutArena](../../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md) · оригинал, перевода пока нет
+> - [LongLongTextBench (LLTB): длинный текст на сгенерированных изображениях](../../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.ru.md) · перевод с английского · 4 мин · [оригинал](../../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md)
+> - [RealLayoutArena: интерфейсы, постеры и инфографика для сравнения моделей](../../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.ru.md) · перевод с английского · 2 мин · [оригинал](../../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md)
 > - [layout-bboxes.webp](../../_media/moss-layout-bboxes.webp) · оригинал, перевода пока нет
 > - [layout-control.webp](../../_media/moss-layout-control.webp) · оригинал, перевода пока нет
 > - [text-rendering.webp](../../_media/moss-text-rendering.webp) · оригинал, перевода пока нет
@@ -51,7 +51,7 @@ revised: '2026-12-21'
 
 ## Что произошло
 
-Публикацию наборов фиксирует запись от 28 ноября в [README репозитория](../../_llms/openmoss-team--moss-image-base/readme.ru.md). Задачи описаны в карточках [LLTB](../../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md) и [RLA](../../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md). Итоги на них разобраны в [основном материале](moss.md), доступ через сторонний сервис — в [материале об API](moss-api.md).
+Публикацию наборов фиксирует запись от 28 ноября в [README репозитория](../../_llms/openmoss-team--moss-image-base/readme.ru.md). Задачи описаны в карточках [LLTB](../../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md) · [Перевод](../../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.ru.md) и [RLA](../../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md) · [Перевод](../../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.ru.md). Итоги на них разобраны в [основном материале](moss.md), доступ через сторонний сервис — в [материале об API](moss-api.md).
 
 LLTB содержит 240 задач, по 120 на английском и китайском. Каждая просит страницу с названием, автором и литературным отрывком трёх длин, по 40 задач на язык и длину. RLA содержит 61 задачу с китайским запросом: 21 интерфейс, 20 постеров, 20 инфографик. Холст около одного мегапикселя.
 
@@ -96,8 +96,8 @@ RLA: оценщик видит пару изображений и исходны
 
 - [Релизы, контрольные точки и тесты генератора](../../_llms/openmoss-team--moss-image-base/readme.md) · [Перевод](../../_llms/openmoss-team--moss-image-base/readme.ru.md) · MD · [github.com](../../_sources/github.com.md)
 - [Технический отчёт MOSS-Image](../../_documents/originals/mossreport/mossreport.original.pdf) · [Перевод](../../_documents/originals/mossreport/mossreport.ru.md) · [Markdown](../../_documents/originals/mossreport/mossreport.text.md) · PDF · [arxiv.org](../../_sources/arxiv.org.md)
-- [LongLongTextBench](../../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
-- [RealLayoutArena](../../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [LongLongTextBench](../../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md) · [Перевод](../../_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
+- [RealLayoutArena](../../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md) · [Перевод](../../_documents/originals/doc-db1ba8254678/doc-db1ba8254678.ru.md) · MD · [huggingface.co](../../_sources/huggingface.co.md)
 - [layout-bboxes.webp](../../_media/moss-layout-bboxes.webp) · WEBP · [github.com](../../_sources/github.com.md)
 - [layout-control.webp](../../_media/moss-layout-control.webp) · WEBP · [github.com](../../_sources/github.com.md)
 - [text-rendering.webp](../../_media/moss-text-rendering.webp) · WEBP · [github.com](../../_sources/github.com.md)

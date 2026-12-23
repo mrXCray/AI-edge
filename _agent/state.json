@@ -167,7 +167,6 @@
   "open_tasks": [
     "finish-week-51",
     "resolve-civitai",
-    "translate-docs-and-readmes",
     "retry-attachments",
     "review-leads",
     "expand-arxiv"
@@ -267,7 +266,7 @@
     "pdf_text_versions": 14,
     "translations_index": "_translations/README.md",
     "translation_jobs": {
-      "translated": 73,
+      "translated": 134,
       "catalog": 10,
       "duplicate": 1,
       "russian": 5,
@@ -275,19 +274,17 @@
     },
     "accepted_2026_12_21": 68,
     "original_check": {
-      "complete": 72,
+      "complete": 133,
       "boilerplate": 1
     },
     "held_for_rights": [],
     "next": [
-      "reconcile-kie-log",
-      "translate-docs-and-readmes",
       "check-formulas",
       "retry-8-missing",
       "retry-4-unverified-pages"
     ],
     "translations_cover": {
-      "full": 70,
+      "full": 131,
       "partial": 1,
       "flawed": 1,
       "readme": 1,
@@ -295,6 +292,7 @@
     },
     "incomplete_originals": [
       "srs"
-    ]
+    ],
+    "openapi_memory": "_agent/translations/openapi-ru.json"
   }
 }
