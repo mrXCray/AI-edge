@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-23",
   "timezone": "Europe/Moscow",
   "archive_start": "2026-09-19",
-  "archive_end_inclusive": "2026-12-19",
+  "archive_end_inclusive": "2026-12-20",
   "last_observed_week": "2026-W51",
   "archive_status": "partial",
   "next_recheck": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-21",
+    "2026-12-27"
   ],
   "current_through_by_feed": {
     "nlp_arxiv_daily": "2026-12-20",
@@ -165,20 +165,24 @@
     "unverified_search_links": 879
   },
   "open_tasks": [
-    "finish-week-51",
-    "resolve-civitai",
+    "postponed-leads-w52",
+    "translate-ready-pdfs",
     "retry-attachments",
-    "review-leads",
     "expand-arxiv"
   ],
   "lead_review": {
-    "log_rows": 1412,
+    "log_rows": 2627,
     "unique": 1213,
-    "open": 1185,
-    "linked": 28,
-    "retrieved": 743,
-    "retry": 130,
-    "new_candidates": 312
+    "open": 47,
+    "linked": 31,
+    "duplicate": 84,
+    "rejected": 1051,
+    "later": 47,
+    "retrieved": 0,
+    "retry": 0,
+    "candidate": 0,
+    "decisions": "_agent/log/2026-12-23-leads.jsonl",
+    "decided": "2026-12-23"
   },
   "kie": {
     "events": 61,
@@ -208,8 +212,8 @@
     "provider_events": 192,
     "primary_search_queries": 216,
     "search_hits_before_deduplication": 2285,
-    "source_cards": 118,
-    "unverified_search_links": 1185,
+    "source_cards": 120,
+    "unverified_search_links": 47,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
     "model_cards_in_git": 329806
@@ -223,7 +227,15 @@
     "loRA": 25743,
     "nsfw": 420,
     "markdown_cards": 322618,
-    "carry_rows": 52
+    "carry_rows": 52,
+    "border_check": {
+      "checked": "2026-12-23",
+      "head": "abefe07b6f9a5566d583d1c0f76f87334dfa2826",
+      "csv_files": 66,
+      "rows": 11020,
+      "through_utc": "2026-12-23T13:20Z",
+      "late_rows_before_2026_12_20T21_00Z": 0
+    }
   },
   "last_review": "2026-12-23",
   "source_registry": {
@@ -263,22 +275,26 @@
     "tool": "_agent/tools/archive.py",
     "cited_addresses": 166,
     "cited_without_copy": 4,
-    "pdf_text_versions": 14,
+    "pdf_text_versions": 19,
     "translations_index": "_translations/README.md",
     "translation_jobs": {
-      "translated": 139,
+      "translated": 160,
       "catalog": 11,
       "duplicate": 2,
       "russian": 5,
-      "unavailable": 4
+      "unavailable": 4,
+      "ready": 3
     },
     "accepted_2026_12_21": 68,
     "original_check": {
-      "complete": 139,
+      "complete": 159,
       "boilerplate": 1
     },
     "held_for_rights": [],
     "next": [
+      "translate-bsi-pdf",
+      "translate-theta-preprint",
+      "translate-bundestag-answer",
       "retry-4-missing-monthly",
       "retry-4-unverified-pages"
     ],

@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [kurzmeldungen-1233852](https://www.bundestag.de/presse/hib/kurzmeldungen-1233852) | Нет | Неизвестно | Ссылка на ресурс | [в книге](../articles/2026/bsi-report.md) | — |
+| [Правительство Германии о доказательствах применения ИИ в кибератаках](https://www.bundestag.de/presse/hib/kurzmeldungen-1233852) | [Снимок страницы](../_documents/originals/bt-hib959/bt-hib959.original.md) · [Перевод](../_documents/originals/bt-hib959/bt-hib959.ru.md) | Нет | Есть перевод | [bt-hib959](bt-hib959.md) | 2026-12-23 · [../articles/2026/bsi-report.md](../articles/2026/bsi-report.md) |

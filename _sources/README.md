@@ -205,6 +205,8 @@ sources:
 - [Technische Universität München · Независимые от облака чипы для локального ИИ](chipfull.md)
 - [q.beyond · Платформа учёта и управления корпоративными приложениями ИИ](qb.md)
 - [Bundesamt für Sicherheit in der Informationstechnik · BSI: положение с кибербезопасностью в Германии от напряжённого до критического](bsi2026.md)
+- [Bundesamt für Sicherheit in der Informationstechnik · Полный отчёт BSI о положении с ИТ-безопасностью в Германии, 2026 год](bsi-pdf.md)
+- [Deutscher Bundestag · Правительство Германии о доказательствах применения ИИ в кибератаках](bt-hib959.md)
 
 ## Итальянский
 

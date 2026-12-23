@@ -41,6 +41,8 @@ def route(j):
     if k in ('asi','italy','srs-pdf','tsec','tcs-study') or p.endswith('.pdf'):return [(url,'pdf')]
     if u.hostname=='github.com' and '/blob/' in p:return [('https://raw.githubusercontent.com/'+p.replace('/blob/','/'),'md')]
     if k=='hfass':return [('https://arxiv.org/pdf/2612.25636','pdf')]
+    # A list of weight files is kept as the JSON answer of the public API, not as a page.
+    if u.hostname=='huggingface.co' and re.fullmatch(r'[^/]+/[^/]+/tree/.+',p):return [('https://huggingface.co/api/models/'+p,'files')]
     if u.hostname=='huggingface.co' and k not in ('apriel','srhf'):
         return [('https://huggingface.co/'+p.split('/blob/')[0]+'/raw/main/README.md','md')]
     if u.hostname=='docs.kie.ai':return [(url+'.md','md'),(url,'web')]
@@ -50,6 +52,9 @@ def parse_document(b,mime,fmt,url):
     if fmt=='pdf' or b.startswith(b'%PDF-'):
         if not b.startswith(b'%PDF-') or b'%%EOF' not in b[-16384:] or len(b)<5000:raise ValueError('invalid_pdf')
         return b,'pdf',meta
+    if fmt=='files':
+        if not (isinstance(json.loads(b),list) and json.loads(b)):raise ValueError('short_or_empty')
+        return b,'json',{'format':'directory'}
     if fmt=='md':
         if b.lstrip().lower().startswith((b'<!doctype',b'<html',b'{"error"',b'version https://git-lfs')) or len(b)<100:raise ValueError('invalid_markdown')
         txt=b.decode('utf-8-sig')
@@ -88,9 +93,9 @@ def capture(j):
             b,actual,mime=download(url)
             data,ext,meta=parse_document(b,mime,fmt,actual)
             sha=hashlib.sha256(data).hexdigest()
-            p=root/k/(k+'.original.'+ext)
+            p=Path('_documents/feeds/metadata')/(k+'.json') if ext=='json' else root/k/(k+'.original.'+ext)
             if (root.is_symlink() or p.parent.is_symlink() or p.is_symlink() or not p.resolve().is_relative_to(Path.cwd())):raise ValueError('bad_path')
-            if p.exists() and p.read_bytes()!=data:p=p.with_name(k+'.'+sha[:12]+'.original.'+ext)
+            if p.exists() and p.read_bytes()!=data:p=p.with_name(k+'.'+sha[:12]+('.' if ext=='json' else '.original.')+ext)
             p.parent.mkdir(parents=True,exist_ok=True)
             if not p.exists():
                 with p.open('xb') as f:f.write(data)

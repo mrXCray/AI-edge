@@ -210,6 +210,8 @@ def entry(u, titles):
     card = j.get('source_card')
     e['title'] = clean(titles.get(path) or titles.get(u) or (front(card)['title'] if card and (ROOT / card).is_file()
                        else (r or {}).get('page_title') or u.split('//')[-1].rstrip('/')))
+    if st == 'ready' and re.fullmatch(r'\d{4}\.\d{4,5}', e['title']):  # a bare preprint number says nothing
+        e['title'] = clean(j.get('original_title') or e['title'])
     if st == 'translated' and j.get('existing_translation') and (ROOT / j['existing_translation']).is_file():
         e['kind'] = 'tr'
         meta, n = translation(j['existing_translation'])
@@ -617,7 +619,7 @@ for r in records:
     waiting.append((r, words(content) if content else None, cited.get(r['source_url'].split('#')[0])))
 flawed = [j for j in plan if (j.get('original_check') or {}).get('verdict') in BAD]
 CLOSED = {'linked', 'rejected', 'duplicate', 'closed'}
-PROGRESS = ['linked', 'rejected', 'duplicate', 'closed', 'retrieved', 'retry', 'candidate']  # the furthest state counts
+PROGRESS = ['linked', 'rejected', 'duplicate', 'closed', 'later', 'retrieved', 'retry', 'candidate']  # the furthest state counts
 
 
 def canonical(u):
@@ -638,7 +640,8 @@ lead_state = Counter('linked' if u in in_book else min(ss, key=lambda s: PROGRES
 lead_open = sum(n for s, n in lead_state.items() if s not in CLOSED)
 lead_rows = sum(n for _, n, _ in leads)
 LEAD = {'retrieved': 'текст получен', 'retry': 'повторить загрузку', 'linked': 'взято в книгу',
-        'candidate': 'не просмотрено'}
+        'candidate': 'не просмотрено', 'later': 'отложено до следующего выпуска', 'duplicate': 'событие уже в книге',
+        'rejected': 'не берём', 'closed': 'закрыто'}
 state = read('_agent/state.json')
 total_cards = state['current_totals']['model_cards_in_git']
 main_cards = state['current_totals']['models_and_routes']
@@ -671,7 +674,7 @@ body = ['# Статус архива', '',
         f'| Источники на русском | {st["russian"]} | перевод не нужен |',
         f'| Ждут перевода | {len(waiting)} | сохранены, перевода пока нет |',
         f'| Неполные копии | {len(flawed)} | перевод сделан с того, что сохранено, в число полных не входит |',
-        f'| Кандидаты в новости | {num(lead_open)} | разные адреса из поиска, ещё не разобраны. Всего найдено '
+        f'| Кандидаты в новости | {num(lead_open)} | адреса из поиска без окончательного решения. Всего найдено '
         f'{num(len(lead_urls))}, взято в книгу {num(lead_state["linked"])} |',
         f'| Препринты в указателе | {num(state["current_totals"]["arxiv_ids"])} | библиография, не переводится |',
         f'| Карточки моделей | {num(state["current_totals"]["model_cards_in_git"])} | основных '
@@ -709,7 +712,8 @@ body += ['', f'## Кандидаты в новости · {num(lead_open)}', '',
          f'В журналах {num(lead_rows)} {plural(lead_rows, "строка", "строки", "строк")} и {num(len(lead_urls))} разных '
          f'{plural(len(lead_urls), "адрес", "адреса", "адресов")}: один адрес попадает в несколько журналов, если его '
          'нашли повторно. Запросы, по которым он найден, записаны в поле `queries` каждой строки. Состояние разных '
-         'адресов: ' + ', '.join(f'{LEAD.get(k, k)} {num(v)}' for k, v in lead_state.most_common()) + '.', '',
+         'адресов: ' + ', '.join(f'{LEAD.get(k, k)} {num(v)}' for k, v in lead_state.most_common()) + '. '
+         'Решение важнее прежней отметки, поэтому сумма по журналам в таблице с этими числами не совпадает.', '',
          '| Журнал | Строк | Состояние |', '| --- | ---: | --- |']
 for p, n, c in leads:
     body.append(f'| [{p.rsplit("/", 1)[-1]}]({p}) | {num(n)} | '

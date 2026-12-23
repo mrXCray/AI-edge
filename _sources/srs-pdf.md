@@ -26,5 +26,5 @@ tags:
 <!-- source-ledger -->
 ## Копии и доступ
 
-[publikacije.stat.gov.rs](publikacije.stat.gov.rs.md) · [PDF · srs-pdf](../_documents/originals/srs-pdf/srs-pdf.original.pdf) · [Перевод части](../_documents/originals/srs-pdf/srs-pdf.ru.md) · [Markdown](../_documents/originals/srs-pdf/srs-pdf.text.md)
+[publikacije.stat.gov.rs](publikacije.stat.gov.rs.md) · [PDF · srs-pdf](../_documents/originals/srs-pdf/srs-pdf.original.pdf) · [Перевод](../_documents/originals/srs-pdf/srs-pdf.ru.md) · [Markdown](../_documents/originals/srs-pdf/srs-pdf.text.md)
 <!-- /source-ledger -->

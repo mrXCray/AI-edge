@@ -4212,7 +4212,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/muse-video-fb/muse-video-fb.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/muse-video-2.md"
+      ],
       "retrieved_at": "2026-12-23T13:59:23+00:00",
       "retrieved_from": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
       "original_check": {
@@ -4237,7 +4239,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/muse-video-dev/muse-video-dev.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/muse-video-2.md"
+      ],
       "retrieved_at": "2026-12-23T13:59:55+00:00",
       "retrieved_from": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
       "original_check": {
@@ -4262,7 +4266,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/muse-video-docs/muse-video-docs.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/muse-video-2.md"
+      ],
       "retrieved_at": "2026-12-23T14:02:35+00:00",
       "retrieved_from": "https://dev.meta.ai/docs/muse-video",
       "original_check": {
@@ -4287,7 +4293,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/muse-pricing/muse-pricing.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/muse-video-2.md"
+      ],
       "retrieved_at": "2026-12-23T14:08:45+00:00",
       "retrieved_from": "https://dev.meta.ai/docs/pricing-rate-limits",
       "original_check": {
@@ -4312,7 +4320,11 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/glimmer15/glimmer15.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ergo.md",
+        "articles/2026/muse-glimmer.md",
+        "articles/2026/muse-spark-open.md"
+      ],
       "retrieved_at": "2026-12-23T13:59:55+00:00",
       "retrieved_from": "https://research.meta.ai/blog/muse-glimmer-1-5",
       "original_check": {
@@ -4337,7 +4349,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/glimmer15-card/glimmer15-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/muse-glimmer.md"
+      ],
       "retrieved_at": "2026-12-23T13:58:47+00:00",
       "retrieved_from": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/raw/main/README.md",
       "original_check": {
@@ -4362,7 +4376,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/etched/etched.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/etched.md"
+      ],
       "retrieved_at": "2026-12-23T13:59:55+00:00",
       "retrieved_from": "https://openai.com/index/faster-inference-with-etched/",
       "original_check": {
@@ -4387,7 +4403,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/etched-tt/etched-tt.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/etched.md"
+      ],
       "retrieved_at": "2026-12-23T13:59:20+00:00",
       "retrieved_from": "https://www.techtimes.com/articles/332824/20261221/openai-etched-chip-kernel-hits-97-ceiling-yet-covers-only-24-kimi-k3s-93-layers.htm",
       "original_check": {
@@ -4412,7 +4430,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/anth-pretrain/anth-pretrain.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/pretraining-limits.md"
+      ],
       "retrieved_at": "2026-12-23T14:00:44+00:00",
       "retrieved_from": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "original_check": {
@@ -4437,7 +4457,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/anth-tnw/anth-tnw.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/pretraining-limits.md"
+      ],
       "retrieved_at": "2026-12-23T13:59:55+00:00",
       "retrieved_from": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus",
       "original_check": {
@@ -4462,7 +4484,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/theta/theta.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/theta.md"
+      ],
       "retrieved_at": "2026-12-23T14:10:19+00:00",
       "retrieved_from": "https://weightspacelabs.ai/theta/",
       "original_check": {
@@ -4471,6 +4495,61 @@
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
+    },
+    {
+      "id": "doc-ece5ad025454",
+      "status": "translated",
+      "source_card": "_sources/theta.md",
+      "language": "en",
+      "original_title": "Theta-3B",
+      "source_date": null,
+      "source_url": "https://huggingface.co/weightspacelabs/theta-3B",
+      "original_path": "_documents/originals/doc-ece5ad025454/doc-ece5ad025454.original.md",
+      "sha256": "338940748261a08992491922c4de4e536a89aea4e8f803f005746c9d5726c7dd",
+      "also_at": [],
+      "existing_translation": "_documents/originals/doc-ece5ad025454/doc-ece5ad025454.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
+      "destination": "_documents/originals/doc-ece5ad025454/doc-ece5ad025454.ru.md",
+      "articles": [
+        "articles/2026/theta.md"
+      ],
+      "retrieved_at": "2026-12-23T14:35:09+00:00",
+      "retrieved_from": "https://huggingface.co/weightspacelabs/theta-3B/raw/main/README.md",
+      "original_check": {
+        "verdict": "complete",
+        "note": "README целиком. Таблицы, ссылки и код сверены построчно",
+        "checked": "2026-12-23"
+      },
+      "translated": "2026-12-23"
+    },
+    {
+      "id": "doc-964fb0eadb7c",
+      "status": "ready",
+      "source_card": "_sources/theta.md",
+      "language": "en",
+      "original_title": "Theta: A Foundation Model of Neural Networks",
+      "source_date": "2026-12-15",
+      "source_url": "https://arxiv.org/abs/2612.25075",
+      "original_path": "_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf",
+      "sha256": "edf84a745bcd9033544ecc300c49ad2687f6679ddf9f125c44a9df2c84dca076",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/doc-964fb0eadb7c.ru.md",
+      "destination": "_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.ru.md",
+      "articles": [
+        "articles/2026/theta.md"
+      ],
+      "retrieved_at": "2026-12-23T14:35:08+00:00",
+      "retrieved_from": "https://arxiv.org/pdf/2612.25075",
+      "pages": 30,
+      "original_check": {
+        "verdict": "complete",
+        "note": "Все 30 страниц препринта с приложениями",
+        "checked": "2026-12-23"
+      },
+      "translated": null
     },
     {
       "id": "ling32",
@@ -4487,7 +4566,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ling32/ling32.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ling-flash.md"
+      ],
       "retrieved_at": "2026-12-23T13:58:47+00:00",
       "retrieved_from": "https://huggingface.co/inclusionAI/Ling-3.2-flash/raw/main/README.md",
       "original_check": {
@@ -4512,7 +4593,10 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ergo/ergo.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ergo.md",
+        "articles/2026/mistral-weights.md"
+      ],
       "retrieved_at": "2026-12-23T14:03:11+00:00",
       "retrieved_from": "https://www.aboutamazon.com/amazon-ergo",
       "original_check": {
@@ -4537,7 +4621,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ergo-card/ergo-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ergo.md"
+      ],
       "retrieved_at": "2026-12-23T13:59:55+00:00",
       "retrieved_from": "https://huggingface.co/Amazon-FMR/Ergo/raw/main/README.md",
       "original_check": {
@@ -4562,7 +4648,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/bsi2026/bsi2026.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/bsi-report.md"
+      ],
       "retrieved_at": "2026-12-23T14:02:23+00:00",
       "retrieved_from": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261119_Lagebericht.html",
       "original_check": {
@@ -4571,6 +4659,91 @@
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
+    },
+    {
+      "id": "bsi-pdf",
+      "status": "ready",
+      "source_card": "_sources/bsi-pdf.md",
+      "language": "de",
+      "original_title": "Die Lage der IT-Sicherheit in Deutschland 2026",
+      "source_date": "2026-11-19",
+      "source_url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf",
+      "original_path": "_documents/originals/bsi-pdf/bsi-pdf.original.pdf",
+      "sha256": "e4b5360f1fd0f93184b1d8940fdeda2c7112a006e95968124aeb8da38439b075",
+      "also_at": [
+        "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126.pdf"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/bsi-pdf.ru.md",
+      "destination": "_documents/originals/bsi-pdf/bsi-pdf.ru.md",
+      "articles": [
+        "articles/2026/bsi-report.md"
+      ],
+      "retrieved_at": "2026-12-23T13:55:00+00:00",
+      "retrieved_from": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf",
+      "pages": 166,
+      "original_check": {
+        "verdict": "complete",
+        "note": "Все 166 страниц, текстовый слой есть. Диаграммы в Markdown теряются, сверять по PDF",
+        "checked": "2026-12-23"
+      },
+      "translated": null
+    },
+    {
+      "id": "bt-hib959",
+      "status": "translated",
+      "source_card": "_sources/bt-hib959.md",
+      "language": "de",
+      "original_title": "KI-Einsatz bei Cyberangriffen nur eingeschränkt nachweisbar",
+      "source_date": "2026-11-18",
+      "source_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1233852",
+      "original_path": "_documents/originals/bt-hib959/bt-hib959.original.md",
+      "sha256": "dfc06f75271865af8b7ffe10f220c58d7383f15f2bea90180b7e39e0a73b410f",
+      "also_at": [],
+      "existing_translation": "_documents/originals/bt-hib959/bt-hib959.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
+      "destination": "_documents/originals/bt-hib959/bt-hib959.ru.md",
+      "articles": [
+        "articles/2026/bsi-report.md"
+      ],
+      "retrieved_at": "2026-12-23T13:55:00+00:00",
+      "retrieved_from": "https://www.bundestag.de/presse/hib/kurzmeldungen-1233852",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Все шесть абзацев заметки, числа и ссылки сверены",
+        "checked": "2026-12-23"
+      },
+      "translated": "2026-12-23"
+    },
+    {
+      "id": "doc-757687913092",
+      "status": "ready",
+      "source_card": "_sources/bt-hib959.md",
+      "language": "de",
+      "original_title": "Künstliche Intelligenz bei Cyberangriffen und technische Vorfallunterstützung des Bundes. Drucksache 21/9223",
+      "source_date": "2026-11-13",
+      "source_url": "https://dserver.bundestag.de/btd/21/092/2109223.pdf",
+      "original_path": "_documents/originals/doc-757687913092/doc-757687913092.original.pdf",
+      "sha256": "4a91a86f2c6c17e9589a0f5c47a23fa660fff73354f0dfb6adea09b72cbab920",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/doc-757687913092.ru.md",
+      "destination": "_documents/originals/doc-757687913092/doc-757687913092.ru.md",
+      "articles": [
+        "articles/2026/bsi-report.md"
+      ],
+      "retrieved_at": "2026-12-23T14:35:07+00:00",
+      "retrieved_from": "https://dserver.bundestag.de/btd/21/092/2109223.pdf",
+      "pages": 12,
+      "original_check": {
+        "verdict": "complete",
+        "note": "Все 12 страниц, текстовый слой есть",
+        "checked": "2026-12-23"
+      },
+      "translated": null
     },
     {
       "id": "oai-monitoring",
@@ -4587,7 +4760,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/oai-monitoring/oai-monitoring.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/monitoring.md"
+      ],
       "retrieved_at": "2026-12-23T14:00:44+00:00",
       "retrieved_from": "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
       "original_check": {
@@ -4612,7 +4787,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ml4-weights/ml4-weights.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/mistral-weights.md"
+      ],
       "retrieved_at": "2026-12-23T14:00:44+00:00",
       "retrieved_from": "https://mistral.ai/news/mistral-large-4-oss/",
       "original_check": {
@@ -4637,7 +4814,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/spark-open/spark-open.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/muse-spark-open.md"
+      ],
       "retrieved_at": "2026-12-23T14:03:11+00:00",
       "retrieved_from": "https://research.meta.ai/blog/muse-spark-open",
       "original_check": {
@@ -4662,7 +4841,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/spark-open-card/spark-open-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/muse-spark-open.md"
+      ],
       "retrieved_at": "2026-12-23T14:03:11+00:00",
       "retrieved_from": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
       "original_check": {

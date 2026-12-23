@@ -27,5 +27,5 @@ Boris Knyazev и соавторы · Weight Space Labs, University of St. Gallen
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [weightspacelabs.ai](weightspacelabs.ai.md) · [Снимок · Theta: модель, которую обучили на весах 50 000 нейросетей](../_documents/originals/theta/theta.original.md) · [Перевод](../_documents/originals/theta/theta.ru.md)
+[arxiv.org](arxiv.org.md) · [weightspacelabs.ai](weightspacelabs.ai.md) · [Снимок · Theta: модель, которую обучили на весах 50 000 нейросетей](../_documents/originals/theta/theta.original.md) · [Перевод](../_documents/originals/theta/theta.ru.md) · [PDF · 2612.25075](../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf) · [Markdown · 2612.25075](../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.text.md)
 <!-- /source-ledger -->

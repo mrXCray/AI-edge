@@ -69,7 +69,7 @@ generated_by: domains.py
 | [ibmp-pdf / moe_expert_replace.png](https://arxiv.org/html/2611.26835v2/moe_expert_replace.png) | [fig01.png](../_media/ibmp-pdf/fig01.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [ibmp-pdf / nlp_mlp_arc2.png](https://arxiv.org/html/2611.26835v2/figs/nlp_mlp_arc2.png) | [fig03.png](../_media/ibmp-pdf/fig03.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [Полный текст работы IBM о слоях на цепных дробях](https://arxiv.org/abs/2611.26835) · [файл у автора](https://arxiv.org/pdf/2611.26835v2) | [PDF, 13 стр.](../_documents/originals/ibmp-pdf/ibmp-pdf.original.pdf) · [Перевод](../_documents/originals/ibmp-pdf/ibmp-pdf.ru.md) · [Markdown](../_documents/originals/ibmp-pdf/ibmp-pdf.text.md) | Нет | Полный текст | [ibmp-pdf](ibmp-pdf.md) | 2026-12-23 |
-| [2612.25075](https://arxiv.org/abs/2612.25075) | Нет | Неизвестно | Ссылка на ресурс | [theta](theta.md) | — |
+| [2612.25075](https://arxiv.org/abs/2612.25075) · [файл у автора](https://arxiv.org/pdf/2612.25075) | [PDF](../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf) · [Markdown](../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.text.md) | Нет | Полный текст | [theta](theta.md) | 2026-12-23 |
 
 ## Записи массового каталога
 

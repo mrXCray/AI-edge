@@ -7,6 +7,7 @@ date_kind: исследование
 sources:
 - https://weightspacelabs.ai/theta/
 - https://arxiv.org/abs/2612.25075
+- https://huggingface.co/weightspacelabs/theta-3B
 languages:
 - en
 tags:
@@ -31,7 +32,8 @@ text_type: original_analysis_ru
 > **Читать полностью**
 >
 > - [Представляем Theta, первую фундаментальную модель нейронных сетей](../../_documents/originals/theta/theta.ru.md) · перевод с английского · 65 мин · [оригинал](../../_documents/originals/theta/theta.original.md)
-> - 2612.25075 · копии нет: адрес не сохранялся · [на сайте](https://arxiv.org/abs/2612.25075)
+> - [Theta-3B: карточка модели](../../_documents/originals/doc-ece5ad025454/doc-ece5ad025454.ru.md) · перевод с английского · 5 мин · [оригинал](../../_documents/originals/doc-ece5ad025454/doc-ece5ad025454.original.md)
+> - [Theta: A Foundation Model of Neural Networks](../../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf) · оригинал, PDF, перевода пока нет · [Markdown](../../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.text.md)
 <!-- /read -->
 
 Weight Space Labs и Университет Санкт-Галлена 8 декабря 2026 года показали Theta, модель, которая обучалась не на текстах и картинках, а на весах 50 000 чужих нейросетей. Она сжимает веса вдвое и восстанавливает их обратно. Восстановленные сети работают, но заметно хуже исходных. Это любопытное исследование с открытым кодом, для сжатия рабочих моделей оно пока не годится.
@@ -60,7 +62,7 @@ Weight Space Labs и Университет Санкт-Галлена 8 дека
 
 ## Границы доказанного
 
-Меньше шагов не значит быстрее. Авторы пишут, что один шаг в сжатом пространстве стоит как 4–6 шагов Adam у Theta-200M, 10–15 у версии на 1 млрд и около 40 у старшей. Выигрыш в 2,8 раза получен как раз на младшей, поэтому по времени обычное обучение остаётся быстрее. Опыт проведён на маленькой сети и простом наборе картинок.
+Меньше шагов не значит быстрее. Авторы пишут, что один шаг в сжатом пространстве стоит как 4–6 шагов Adam у Theta-200M, 10–15 у версии на 1 млрд и около 40 у старшей. Выигрыш в 2,8 раза получен как раз на младшей, поэтому по времени обычное обучение остаётся быстрее. К тому же это лучший случай, с дополнительным ограничением. По трём задачам [карточка модели](../../_documents/originals/doc-ece5ad025454/doc-ece5ad025454.ru.md) даёт среднее ускорение от 1,23 до 1,46 раза, а в двух опытах из девяти шагов понадобилось больше, чем с Adam. Все три сети маленькие.
 
 Двукратное сжатие само по себе скромно. Обычное квантование до четырёх бит уменьшает веса вчетверо и почти не портит ответы: у [Muse Glimmer 1.5](muse-glimmer.md) потеря составила 1,3–2,0%. Здесь ResNet-50 даже после уточнения теряет около девяти пунктов.
 
@@ -92,5 +94,6 @@ Weight Space Labs и Университет Санкт-Галлена 8 дека
 ## Локальные копии источников
 
 - [Theta: модель, которую обучили на весах 50 000 нейросетей](../../_documents/originals/theta/theta.original.md) · Снимок страницы · [Перевод](../../_documents/originals/theta/theta.ru.md) · [weightspacelabs.ai](../../_sources/weightspacelabs.ai.md)
-- [2612.25075](https://arxiv.org/abs/2612.25075) · копии нет, нужна проверка · [arxiv.org](../../_sources/arxiv.org.md)
+- [2612.25075](../../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf) · PDF · [Markdown](../../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.text.md) · [у издателя](https://arxiv.org/abs/2612.25075) · [arxiv.org](../../_sources/arxiv.org.md)
+- [theta-3B](../../_documents/originals/doc-ece5ad025454/doc-ece5ad025454.original.md) · MD · [Перевод](../../_documents/originals/doc-ece5ad025454/doc-ece5ad025454.ru.md) · [huggingface.co](../../_sources/huggingface.co.md)
 <!-- /local-sources -->

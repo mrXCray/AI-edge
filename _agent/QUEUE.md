@@ -32,7 +32,7 @@
 
 ## Журнал поиска
 
-В [журнале запросов](log/2026-12-19-queries.jsonl) 162 комбинации. Это три периода, шесть тем, девять вариантов письма для семи языков. Всего 1 748 поисковых совпадений до устранения повторов. Для отдельных материалов дополнительно проверены первоисточники и код. В [очереди адресов](log/2026-12-19-leads.jsonl) после нормализации 906 URL, связано с источниками 27. Из 889 проверенных адресов получен текст по 759, ещё 130 требуют повторного доступа. Статус retrieved (749) означает доступный текст без окончательной оценки. Поля title_hint и date_hints служат подсказками. Даты в тексте могут относиться к другим событиям. Статус retry требует повторного открытия. Поля topics и languages относятся к поисковому запросу. Параметры отслеживания и временные ссылки удалены. Номер запроса соответствует полю idx. Адреса могут быть нерелевантными, устаревшими, недоступными или представлять одно событие. Не переносить их в книгу автоматически.
+В [журнале запросов](log/2026-12-19-queries.jsonl) 162 комбинации. Это три периода, шесть тем, девять вариантов письма для семи языков. Всего 1 748 поисковых совпадений до устранения повторов. Для отдельных материалов дополнительно проверены первоисточники и код. В [очереди адресов](log/2026-12-19-leads.jsonl) после нормализации 906 URL, связано с источниками 27. Из 889 проверенных адресов получен текст по 759, ещё 130 требуют повторного доступа. Статус retrieved (749) означает доступный текст без окончательной оценки. Поля title_hint и date_hints служат подсказками. Даты в тексте могут относиться к другим событиям. Статус retry требует повторного открытия. Поля topics и languages относятся к поисковому запросу. Параметры отслеживания и временные ссылки удалены. Номер запроса соответствует полю idx. Адреса могут быть нерелевантными, устаревшими, недоступными или представлять одно событие. Не переносить их в книгу автоматически. Решение по каждому адресу принято 23 декабря, оно записано в [журнале решений](log/2026-12-23-leads.jsonl).
 
 ## Принятые решения
 
@@ -59,7 +59,7 @@
 
 ## W51 · 14–20 декабря 2026, Москва
 
-[Выпуск](../weeks/2026-W51.md) остаётся открытым. [54 запроса](log/2026-12-21-queries.jsonl) по шести разделам и девяти вариантам письма дали 537 совпадений. В [реестре](log/2026-12-21-leads.jsonl) 506 разных URL, из них 169 уже встречались 19 декабря. Совпадение URL не доказывает совпадение редакции. Просмотреть 337 новых адресов, затем изменения прежних. Фильтры поиска работают по дате индекса, перепроверять границы 13 и 20 декабря по UTC. Ссылки кандидатов не означают прочтения или сохранения статьи.
+[Выпуск](../weeks/2026-W51.md) закрыт 23 декабря, итог [ниже](#23-декабря-2026--разборы-кандидаты-и-закрытие-w51). [54 запроса](log/2026-12-21-queries.jsonl) по шести разделам и девяти вариантам письма дали 537 совпадений. В [реестре](log/2026-12-21-leads.jsonl) 506 разных URL, из них 169 уже встречались 19 декабря. Совпадение URL не доказывает совпадение редакции. Все адреса просмотрены 23 декабря. Фильтры поиска работают по дате индекса, перепроверять границы 13 и 20 декабря по UTC. Ссылки кандидатов не означают прочтения или сохранения статьи.
 
 | Поток | Проверка 21 декабря | Следующее действие |
 | --- | --- | --- |
@@ -108,13 +108,13 @@
 - **Формулы.** Закрыто 23 декабря: все формулы `apaper`, `not-paper`, `qwenpdf`, `kimipdf`, `mossreport` и `charm` сверены со страницами PDF, см. запись «Формулы переводов» ниже.
 - **Оговорки в оригиналах.** Пост `kimiv` помечен в исходнике как черновик, цифры могут быть предварительными. Китайская версия `digital-tw` — машинный перевод, переведено по английскому релизу. В `aws` пустой раздел и расхождения сроков, отмечены в примечании переводчика.
 - **Документация и README.** Закрыто 23 декабря, см. запись ниже. Ленты SpicyAPI, KovAPI и Kie.ai — каталоги, переводить заголовки записей. Данные каталогов JSON и CSV не переводятся.
-- **Кандидаты.** Около 1,2 тыс. адресов из реестров кандидатов не скачиваются, пока агент новостей не возьмёт их в книгу.
+- **Кандидаты.** Адреса из реестров не скачиваются, пока их не взяли в книгу. Решения по ним приняты 23 декабря, отложено 47.
 
 ## 22 декабря 2026 · задачи после сверки инструкций
 
 Срез [453c1bb](https://github.com/mrXCray/AI-edge/commit/453c1bb63709b2bedc16a6536f11520d162597e9). Перед выполнением проверить, какие расхождения ещё актуальны. Этот список дополняет задачи по источникам выше.
 
-Первые четыре работы закрыты 23 декабря, результат ниже. В «Каталогах» осталось окно HF.
+Все пять работ закрыты 23 декабря, результаты ниже.
 
 | Работа | Что проверить | Когда закрыть |
 | --- | --- | --- |
@@ -122,7 +122,7 @@
 | Переводы | Для `cofrhi`, `genie`, `ibmp`, `srs` перепроверить оригинал и область перевода. В `jobs.json` 70 принятых переводов, в `state.json` 69 | Указатель, статус и состояние согласованы по редакциям, фрагменты выделены отдельно |
 | CHARM | Сопоставить [разбор](../articles/2026/charm.md), [источник](../_sources/charm.md), [домен](../_sources/arxiv.org.md), сводку и отметки в состоянии | Во всех местах отражены реально сохранённые файлы, сведения о доступе и правах описаны отдельно |
 | Инструменты | Проверить `accept.py`, `archive.py`, `kie_changelog.py`, `domains.py` на повторном запуске | Нет преждевременной приёмки, пропущенных неполных копий, версий только из-за времени рендеринга и потери ручных строк |
-| Каталоги | Kie.ai и Civitai в [статусе](../STATUS.md) закрыты 23 декабря. Осталось повторить пограничное окно HF с 20 декабря, 21:00 UTC | Каждая разница объяснена, подтверждённые дополнения связаны с исходными неделями, пробелы перечислены явно |
+| Каталоги | Закрыто 23 декабря: Kie.ai, Civitai в [статусе](../STATUS.md) и пограничное окно HF с 20 декабря, 21:00 UTC | Каждая разница объяснена, подтверждённые дополнения связаны с исходными неделями, пробелы перечислены явно |
 
 ## 23 декабря 2026 · графики и рисунки
 
@@ -236,3 +236,56 @@
 - **Препятствия.** 403 у dis.org.rs (два адреса) и tcs.com (два адреса). Не сверены со страницами копии `digital-press` и `digital-tw` (403), `hul2` (Access Denied), `gov` на istat.it (обрыв соединения).
 - **Замечено.** Число коннекторов Intrascope в анкете и на сайте разное. У Kuaishou выручка Kling отдельно не раскрыта.
 - **Следующий шаг.** Повторить оставшиеся адреса в январе. В еженедельный цикл их не включать.
+
+## 23 декабря 2026 · разборы, кандидаты и закрытие W51
+
+23 декабря · направления 1, 2 и 3 · журналы кандидатов за 19 и 21 декабря, события с 19 сентября по 20 декабря · выполнено, 47 адресов отложены.
+
+- **Разборы, 11.** [Muse Video 2](../articles/2026/muse-video-2.md), [Muse Glimmer 1.5](../articles/2026/muse-glimmer.md), [чипы Etched](../articles/2026/etched.md), [ограничения предобучения у Anthropic](../articles/2026/pretraining-limits.md), [Theta](../articles/2026/theta.md), [Ling-3.2-flash](../articles/2026/ling-flash.md), [Ergo](../articles/2026/ergo.md), [отчёт BSI](../articles/2026/bsi-report.md), [наблюдение за моделями в OpenAI](../articles/2026/monitoring.md), [веса Mistral](../articles/2026/mistral-weights.md) и [Muse Spark Open](../articles/2026/muse-spark-open.md).
+- **Источники.** 19 оригиналов сохранены и переведены: [оригиналы](https://github.com/mrXCray/AI-edge/commit/79c4d4550e), [разборы и переводы](https://github.com/mrXCray/AI-edge/commit/2cf59d207d). Позже добавлены полный [отчёт BSI](../_sources/bsi-pdf.md), [заметка Бундестага](../_sources/bt-hib959.md) с ответом правительства, препринт Theta и списки файлов четырёх моделей.
+- **Уточнены разборы.** Отчёт BSI разобран по полному тексту, прежде был только пресс-релиз. Выигрыш Theta в 2,8 раза оказался лучшим случаем, среднее ускорение для трёх размеров модели — от 1,23 до 1,46 раза.
+- **Кандидаты.** В [журнале решений](log/2026-12-23-leads.jsonl) 1 215 строк, у каждой есть причина. По разным адресам: не берём 1 051, событие уже в книге 84, отложено 47, взято в книгу 31. Решения приняты по заголовку, адресу и дате, спорные страницы открывались. При выборочной проверке отказов нашлись два настоящих события, они перенесены в отложенные. Среди остальных отказов возможны такие же ошибки.
+- **Пограничное окно HF.** Просмотрены 66 файлов GHLists по 23 декабря, 13:20 UTC, всего 11 020 строк, версия `abefe07b6f9a5566d583d1c0f76f87334dfa2826`. Поздних строк с датой создания раньше 20 декабря, 21:00 UTC, нет. Из 141 строки последнего файла W51 к следующей неделе относятся 52.
+- **Счётчики моделей.** Исправлены на восьми страницах недель, теперь совпадают с каталогом.
+- **Инструменты.** `archive.py` сохраняет список файлов модели на Hugging Face через открытый API. Раньше он строил для таких ссылок неверный адрес README и получал 404. На странице статуса появились состояния «отложено» и «событие уже в книге».
+- **Препятствия.** Без копии остаются четыре адреса dis.org.rs и tcs.com (403).
+- **Следующий шаг.** Перевести три сохранённых документа: отчёт BSI (166 страниц), препринт Theta (30 страниц), ответ правительства Германии (12 страниц). В W52 начать с таблицы ниже. Записи Kie.ai за 22 и 23 декабря о Seedance 2.6 Flash и Kling 4.5 Preview тоже относятся к W52.
+- **Где искать дальше.** Указатели [evalmap.ai](https://evalmap.ai), [siloadout.com](https://siloadout.com) и [contextstudios.ai](https://contextstudios.ai) дают даты и ссылки на первоисточники. Сами они источником не считаются.
+
+### События без разбора
+
+События найдены в журналах, но в книгу не вошли. Часть ссылок ведёт на пересказы: перед разбором найти первоисточник и проверить дату.
+
+| Событие | Где найдено |
+| --- | --- |
+| Политика DeepSeek о рисках: веса самых сильных моделей могут не открыть, 5 декабря | [keydealer.ru](https://keydealer.ru/blog/deepseek-otkrytye-vesa-politika-riskov/) |
+| Новая архитектура агента Perplexity Harness, 17 декабря | [perplexity.ai](https://www.perplexity.ai/hi/hub/blog/intelligence-architecture), [perplexity.ai](https://www.perplexity.ai/it/hub/blog/intelligence-architecture), [perplexity.ai](https://www.perplexity.ai/ru/hub/blog/intelligence-architecture), [perplexity.ai](https://www.perplexity.ai/zh-TW/hub/blog/intelligence-architecture) |
+| ChatGPT Live 1.2, выпуск OpenAI 18–19 декабря | [subkuz.com](https://subkuz.com/news/hindi/details/chatgpt-live-1-2-openai-new-voice-model-live-video-ai-features/235694), [subahsamachar.com](https://www.subahsamachar.com/news/detail/openai-gpt-live-1-2-chatgpt-gets-real-time-voice-and-video-features-2026-12-19/796907) |
+| GPT-6 Astra: официальная страница OpenAI | [openai.com](https://openai.com/sr-RS/index/gpt-6-astra-next-generation-work/), [openai.com](https://openai.com/sr-RS/index/gpt-6-astra/) |
+| GPT-6.3 Astra, агент Gemini и передача дела LAION в Суд ЕС: обзор недели W51 | [nbtimes.de](https://www.nbtimes.de/post/ki-woche-kuenstliche-intelligenz-news-kw-51-2026) |
+| EKA-1 и Dhīr, модели программы IndiaAI | [timetrolls.in](https://timetrolls.in/indiaai-eka-1-dhir-models/), [yelklo.com](https://yelklo.com/soket-ai-eka-1-india-foundation-model/) |
+| Param 1.5 и Param 2 от BharatGen | [theintelligent.in](https://theintelligent.in/technology/2026/bharatgen-param-2-embedding-launch), [tuput.com](https://tuput.com/blog/hi/bharatgen-launched-patram-1-5-a-7b-open-weight-model-that-reads-handwritten-indian-documents-on-26-november-2026/) |
+| FLUNG-8b от Black Forest Labs, 3 декабря | [huggingface.co](https://huggingface.co/black-forest-labs/flung-8b) |
+| Apertus v1.5, открытая модель Швейцарии, 14 октября | [publicai.ch](https://publicai.ch/de/apertus/), [huggingface.co](https://huggingface.co/swiss-ai/Apertus-v1.5-8B), [huggingface.co](https://huggingface.co/swiss-ai/Apertus-v1.5-8B-base) |
+| AliceAI-Foundation 80B от Яндекса, 21 сентября | [keydealer.ru](https://keydealer.ru/blog/yandex-otkryl-vesa-aliceai-foundation/) |
+| Beam 501B от Reflection, 26 октября | [trongreen.com](https://www.trongreen.com/articles/reflection-beam-501b-open-weights-apache-2-kimi-k3-still-ahead/) |
+| Velvet2-3B от Almawave | [huggingface.co](https://huggingface.co/AlmawaveLabs/Velvet2-3B) |
+| Nemotron 4, DR Tulu 2 и GLM-5.4: обзор открытых моделей декабря | [airassvet.ru](https://airassvet.ru/articles/otkrytye-llm-modeli-dekabr-2026) |
+| Xing4.1-Preview от China Telecom, 5 декабря | [finance.sina.cn](https://finance.sina.cn/tech/2026-12-05/detail-inkcanzh4889841.d.html) |
+| Агенты OpenAI и взлом Hugging Face: отчёт компании и пересказы | [openai.com](https://openai.com/zh-Hans-CN/hugging-face-incident-and-misalignment/), [thepaper.cn](https://www.thepaper.cn/newsDetail_forward_34113468), [zone.ci](https://zone.ci/secarticles/wx/637272.html) |
+| Проверка передовых моделей надзором США, октябрь | [m.yicai.com](https://m.yicai.com/news/103408254.html), [yicai.com](https://www.yicai.com/news/103408254.html) |
+| NexTron, система обучения больших моделей, arXiv 2612.20313 | [arxiv.org](https://arxiv.org/abs/2612.20313) |
+| Синтез программируемых нейросетей языковой моделью, arXiv 2612.25465 | [arxiv.org](https://arxiv.org/abs/2612.25465) |
+| Совместная разработка алгоритма и AMD ACAP, arXiv 2612.06529 | [arxiv.org](https://arxiv.org/abs/2612.06529) |
+| Отчётность об инцидентах с агентами, arXiv 2609.24515 | [arxiv.org](https://arxiv.org/abs/2609.24515) |
+| Переговоры Сербии с Mistral о модели для сербского языка | [rts.rs](https://rts.rs/magazin/tehnologija/5903101/srpski-jezicki-model-razvoj-mistral-ai.html), [politika.rs](https://www.politika.rs/scc/clanak/805868/dodatna-potvrda-pozicije-srbije-u-vestackoj-inteligenciji) |
+| Cohere North Code, 18 декабря | [itpro.com](https://www.itpro.com/software-engineering/cohere-just-unveiled-a-new-sovereign-ai-coding-platform) |
+| Перегрузка компаний по реагированию на атаки с ИИ, Golem, декабрь | [golem.de](https://www.golem.de/news/ki-hacking-it-sicherheitsfirmen-schicken-angriffsopfer-weg-2612-215844.html) |
+| Атаки с ИИ-агентами в Хорватии, подтверждение NCSC-HR, 18 декабря | [ictbusiness.info](https://www.ictbusiness.info/internet/napadi-uz-pomoc-ai-ja-ubrzavaju) |
+| Предупреждение агентства ACN Италии об атаках агентов, 24 ноября | [rainews.it](https://www.rainews.it/articoli/2026/11/cybersicurezza-lalert-dellagenzia-nazionale-gravi-rischi-dallia-agentica-915b92fd-0e4b-422a-b0a0-63fa643a4851.html) |
+| Oldcastle APG: обработка 13 млн строк заказов, 13 ноября | [aws.amazon.com](https://aws.amazon.com/blogs/industries/how-oldcastle-apg-automates-13-million-order-lines-with-amazon-bedrock/) |
+| Снижение брака на 15% на российском заводе, 18 декабря | [dg-yug.ru](https://www.dg-yug.ru/news/20261960.html) |
+| BE-terna: распределение запасов по 140 магазинам, 25 ноября | [blic.rs](https://www.blic.rs/biznis/tech/kako-je-vestacka-inteligencija-skratila-dva-dana-posla-na-dva-sata-regionalni-gigant/j69llxv) |
+| Kutesmart: комплектность 50 → 90%, 5 ноября | [kutesmart.com](https://kutesmart.com/article/kutesmart-ktos-ai-manufacturing-case-studies) |
+| Miele: планирование смен в SAP, 23 октября | [link.springer.com](https://link.springer.com/chapter/10.1007/978-3-662-73053-9_29) |
+| Опрос IBM об инцидентах с ИИ в EMEA, 15 октября | [it.newsroom.ibm.com](https://it.newsroom.ibm.com/studio-ibm-incidenti-AI), [techbusiness.it](https://techbusiness.it/ai-agentica-aziende-incidenti-governance-studio-ibm/) |
