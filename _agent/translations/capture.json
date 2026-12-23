@@ -151,6 +151,23 @@
     "retrieved_at": "2026-12-19T23:20:58+00:00"
   },
   {
+    "id": "bsi-pdf",
+    "source_url": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf",
+    "status": "verified",
+    "attempts": [],
+    "sha256": "e4b5360f1fd0f93184b1d8940fdeda2c7112a006e95968124aeb8da38439b075",
+    "bytes": 7848682,
+    "path": "_documents/originals/bsi-pdf/bsi-pdf.original.pdf",
+    "retrieved_from": "https://bsi-lagebericht.de/system/files/download/2026-11/Die%20Lage%20der%20IT-Sicherheit%20in%20Deutschland%202026_komplett_201126_0.pdf",
+    "retrieved_at": "2026-12-23T13:55:00+00:00",
+    "pages": 166,
+    "first_page_heading": "Die Lage der IT-Sicherheit in Deutschland 2026",
+    "text_path": "_documents/originals/bsi-pdf/bsi-pdf.text.md",
+    "text_sha256": "42506e7b6f6bf206834ad0ce2e2e99a380cc4deb2df85b870f40a73f2bc156d6",
+    "text_bytes": 403930,
+    "text_tool": "pymupdf4llm 2.3"
+  },
+  {
     "id": "bsi2026",
     "source_url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261119_Lagebericht.html",
     "status": "verified",
@@ -165,6 +182,22 @@
     "retrieved_from": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261119_Lagebericht.html",
     "retrieved_at": "2026-12-23T14:02:23+00:00",
     "note": "Пресс-релиз целиком. Фотография и контакты пресс-службы опущены"
+  },
+  {
+    "id": "bt-hib959",
+    "source_url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1233852",
+    "status": "verified",
+    "attempts": [],
+    "page_title": "KI-Einsatz bei Cyberangriffen nur eingeschränkt nachweisbar",
+    "format": "web_text",
+    "characters": 2874,
+    "response_sha256": "04dc570d682593b447dce5924e8f6e7f93fd9c302803f14731687f74583fd943",
+    "sha256": "dfc06f75271865af8b7ffe10f220c58d7383f15f2bea90180b7e39e0a73b410f",
+    "bytes": 2929,
+    "path": "_documents/originals/bt-hib959/bt-hib959.original.md",
+    "retrieved_from": "https://www.bundestag.de/presse/hib/kurzmeldungen-1233852",
+    "retrieved_at": "2026-12-23T13:55:00+00:00",
+    "note": "Заметка целиком. Состав редакции опущен"
   },
   {
     "id": "charm",
@@ -382,6 +415,18 @@
     "retrieved_at": "2026-12-19T23:21:04+00:00"
   },
   {
+    "id": "doc-003af43db88e",
+    "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/tree/main",
+    "status": "review",
+    "attempts": [],
+    "format": "directory",
+    "sha256": "f12de38c8fdadd8f478a538704631ce556a19b114b6e7a3571464ffe28b4970e",
+    "bytes": 19383,
+    "path": "_documents/feeds/metadata/doc-003af43db88e.json",
+    "retrieved_from": "https://huggingface.co/api/models/inclusionAI/Ling-3.2-flash/tree/main",
+    "retrieved_at": "2026-12-23T14:36:11+00:00"
+  },
+  {
     "id": "doc-015285d3a11b",
     "source_url": "https://docs.kie.ai/suno-api/generate-music",
     "status": "review",
@@ -408,6 +453,18 @@
     "path": "_documents/originals/doc-022d8daacfa6/doc-022d8daacfa6.original.md",
     "retrieved_from": "https://docs.kie.ai/market/google/gemini-3-8-flash-lite-tts.md",
     "retrieved_at": "2026-12-23T13:14:11+00:00"
+  },
+  {
+    "id": "doc-05b071275eec",
+    "source_url": "https://huggingface.co/Amazon-FMR/Ergo/tree/main",
+    "status": "review",
+    "attempts": [],
+    "format": "directory",
+    "sha256": "f21e4c68e37fe00c43bd609077244de4c34df0163cf88788dd4554faad603aec",
+    "bytes": 22689,
+    "path": "_documents/feeds/metadata/doc-05b071275eec.json",
+    "retrieved_from": "https://huggingface.co/api/models/Amazon-FMR/Ergo/tree/main",
+    "retrieved_at": "2026-12-23T14:36:11+00:00"
   },
   {
     "id": "doc-069a435dfb6c",
@@ -938,6 +995,21 @@
     "retrieved_at": "2026-12-19T23:26:51+00:00"
   },
   {
+    "id": "doc-757687913092",
+    "source_url": "https://dserver.bundestag.de/btd/21/092/2109223.pdf",
+    "status": "review",
+    "attempts": [],
+    "sha256": "4a91a86f2c6c17e9589a0f5c47a23fa660fff73354f0dfb6adea09b72cbab920",
+    "bytes": 263151,
+    "path": "_documents/originals/doc-757687913092/doc-757687913092.original.pdf",
+    "retrieved_from": "https://dserver.bundestag.de/btd/21/092/2109223.pdf",
+    "retrieved_at": "2026-12-23T14:35:07+00:00",
+    "text_path": "_documents/originals/doc-757687913092/doc-757687913092.text.md",
+    "text_sha256": "41308f27f05189c70894136f109368928f841410deefe6a2d52516c1aea13f47",
+    "text_bytes": 32223,
+    "text_tool": "pymupdf4llm 2.3"
+  },
+  {
     "id": "doc-84ce54df7f0e",
     "source_url": "https://docs.kie.ai/market/grok-imagine/1-5-preview",
     "status": "review",
@@ -950,6 +1022,21 @@
     "path": "_documents/originals/doc-84ce54df7f0e/doc-84ce54df7f0e.original.md",
     "retrieved_from": "https://docs.kie.ai/market/grok-imagine/1-5-preview.md",
     "retrieved_at": "2026-12-23T13:14:12+00:00"
+  },
+  {
+    "id": "doc-964fb0eadb7c",
+    "source_url": "https://arxiv.org/abs/2612.25075",
+    "status": "review",
+    "attempts": [],
+    "sha256": "edf84a745bcd9033544ecc300c49ad2687f6679ddf9f125c44a9df2c84dca076",
+    "bytes": 1341012,
+    "path": "_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf",
+    "retrieved_from": "https://arxiv.org/pdf/2612.25075",
+    "retrieved_at": "2026-12-23T14:35:08+00:00",
+    "text_path": "_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.text.md",
+    "text_sha256": "f9dabcba2421717d1ecff98d63d71be17e7585aa24dd41b996166c4993796605",
+    "text_bytes": 118216,
+    "text_tool": "pymupdf4llm 2.3"
   },
   {
     "id": "doc-9c6cec7fd5d1",
@@ -1193,6 +1280,18 @@
     "retrieved_at": "2026-12-19T23:26:58+00:00"
   },
   {
+    "id": "doc-daac5f0187d9",
+    "source_url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/tree/main",
+    "status": "review",
+    "attempts": [],
+    "format": "directory",
+    "sha256": "e8e996d407d86a24181dda5507f99dd89fc106caef43ded8ede4284e5ba83bde",
+    "bytes": 22407,
+    "path": "_documents/feeds/metadata/doc-daac5f0187d9.json",
+    "retrieved_from": "https://huggingface.co/api/models/meta-models/Muse-Spark-Open-816B-A42B/tree/main",
+    "retrieved_at": "2026-12-23T14:36:11+00:00"
+  },
+  {
     "id": "doc-db1ba8254678",
     "source_url": "https://huggingface.co/datasets/OpenMOSS-Team/RealLayoutArena",
     "status": "review",
@@ -1249,6 +1348,20 @@
     "retrieved_at": "2026-12-23T13:14:13+00:00"
   },
   {
+    "id": "doc-ece5ad025454",
+    "source_url": "https://huggingface.co/weightspacelabs/theta-3B",
+    "status": "verified",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 5853,
+    "response_sha256": "825c5355c42187f207d091144138775c93131ce58ccfd6587e9704519dea9928",
+    "sha256": "338940748261a08992491922c4de4e536a89aea4e8f803f005746c9d5726c7dd",
+    "bytes": 6029,
+    "path": "_documents/originals/doc-ece5ad025454/doc-ece5ad025454.original.md",
+    "retrieved_from": "https://huggingface.co/weightspacelabs/theta-3B/raw/main/README.md",
+    "retrieved_at": "2026-12-23T14:35:09+00:00"
+  },
+  {
     "id": "doc-ee6723c49679",
     "source_url": "https://docs.kie.ai/market/minimax-h3/text-to-image",
     "status": "review",
@@ -1275,6 +1388,18 @@
     "path": "_documents/originals/doc-f187c15596d8/doc-f187c15596d8.original.md",
     "retrieved_from": "https://docs.kie.ai/market/seedream/5-flash-text-to-image.md",
     "retrieved_at": "2026-12-23T13:14:14+00:00"
+  },
+  {
+    "id": "doc-fd4af2267ca5",
+    "source_url": "https://huggingface.co/weightspacelabs/theta-3B/tree/main",
+    "status": "review",
+    "attempts": [],
+    "format": "directory",
+    "sha256": "a411ac752729055a0859efb98fa854d75ff69a309b612bc182ea553a40562860",
+    "bytes": 491,
+    "path": "_documents/feeds/metadata/doc-fd4af2267ca5.json",
+    "retrieved_from": "https://huggingface.co/api/models/weightspacelabs/theta-3B/tree/main",
+    "retrieved_at": "2026-12-23T14:36:11+00:00"
   },
   {
     "id": "embed",
@@ -1365,6 +1490,14 @@
     "source_url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
     "status": "unavailable",
     "attempts": [
+      {
+        "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
+        "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
+        "result": "http_403"
+      },
       {
         "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
         "result": "http_403"
@@ -3216,6 +3349,14 @@
       {
         "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
         "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
+        "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
+        "result": "http_403"
       }
     ],
     "checked": "2026-12-23"
@@ -3444,6 +3585,14 @@
       {
         "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
         "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
+        "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
+        "result": "http_403"
       }
     ],
     "checked": "2026-12-23"
@@ -3500,6 +3649,14 @@
     "source_url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
     "status": "unavailable",
     "attempts": [
+      {
+        "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
+        "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
+        "result": "http_403"
+      },
       {
         "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
         "result": "http_403"
