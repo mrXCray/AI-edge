@@ -22,10 +22,10 @@ Reflection · en · 2026-10-05
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [Beam даёт американские открытые веса на 501 млрд параметров, но в больших задачах кода уступает](../articles/2026/beam.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [reflection.ai](reflection.ai.md) · [Снимок · Reflection представила открытую модель Beam](../_documents/originals/beam-blog/beam-blog.original.md) · [Перевод](../_documents/originals/beam-blog/beam-blog.ru.md)
+[arxiv.org](arxiv.org.md) · [reflection.ai](reflection.ai.md) · [Снимок · Reflection представила открытую модель Beam](../_documents/originals/beam-blog/beam-blog.original.md) · [Перевод](../_documents/originals/beam-blog/beam-blog.ru.md) · [PDF · 2611.26358](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf) · [Markdown · 2611.26358](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.text.md)
 <!-- /source-ledger -->

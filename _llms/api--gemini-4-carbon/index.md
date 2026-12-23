@@ -6,7 +6,8 @@ id: api--gemini-4-carbon
 name: Gemini 4 Carbon
 author: Google
 info_url: https://kie.ai/changelog
-research: []
+research:
+- articles/2026/pplx-harness.md
 repositories: []
 parameters:
   total_b: null
@@ -27,6 +28,9 @@ history:
   event: provider_update
   provider: Kie.ai
   detail: 'Модель для сложных задач на основе Gemini 4 Argon, три уровня рассуждения.'
+- date: '2026-12-17'
+  event: related_publication
+  note: articles/2026/pplx-harness.md
 sources:
 - https://kie.ai/changelog
 - https://docs.kie.ai/market/gemini/gemini-4-carbon
@@ -49,3 +53,7 @@ providers:
 ## История
 
 - [2026-11-11](../../catalog/services/2026-W46.md) · [Kie.ai](../../_sources/kie-log.md) · Модель для сложных задач на основе Gemini 4 Argon, три уровня рассуждения. [Документация по анонсу](https://docs.kie.ai/market/gemini/gemini-4-carbon)
+
+## Упоминания и исследования
+
+- 2026-12-17 · [Perplexity сократила набор инструментов агента втрое и снизила расход токенов](../../articles/2026/pplx-harness.md)

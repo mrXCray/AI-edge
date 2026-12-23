@@ -8,25 +8,27 @@
 
 | Неделя | Карточки | С меткой LoRA | Сервисы |
 | --- | ---: | ---: | --- |
-| [2026-W51](../catalog/models/2026-W51.md) | 374 | 29 | [Журнал](../catalog/services/2026-W51.md) |
+| [2026-W51](../catalog/models/2026-W51.md) | 375 | 29 | [Журнал](../catalog/services/2026-W51.md) |
 | [2026-W50](../catalog/models/2026-W50.md) | 339 | 33 | [Журнал](../catalog/services/2026-W50.md) |
-| [2026-W49](../catalog/models/2026-W49.md) | 276 | 9 | [Журнал](../catalog/services/2026-W49.md) |
+| [2026-W49](../catalog/models/2026-W49.md) | 280 | 9 | [Журнал](../catalog/services/2026-W49.md) |
 | [2026-W48](../catalog/models/2026-W48.md) | 228 | 6 | [Журнал](../catalog/services/2026-W48.md) |
 | [2026-W47](../catalog/models/2026-W47.md) | 276 | 3 | [Журнал](../catalog/services/2026-W47.md) |
 | [2026-W46](../catalog/models/2026-W46.md) | 255 | 6 | [Журнал](../catalog/services/2026-W46.md) |
-| [2026-W45](../catalog/models/2026-W45.md) | 220 | 4 | [Журнал](../catalog/services/2026-W45.md) |
+| [2026-W45](../catalog/models/2026-W45.md) | 222 | 4 | [Журнал](../catalog/services/2026-W45.md) |
 | [2026-W44](../catalog/models/2026-W44.md) | 244 | 3 | [Журнал](../catalog/services/2026-W44.md) |
 | [2026-W43](../catalog/models/2026-W43.md) | 201 | 1 | [Журнал](../catalog/services/2026-W43.md) |
 | [2026-W42](../catalog/models/2026-W42.md) | 233 | 3 | [Журнал](../catalog/services/2026-W42.md) |
-| [2026-W41](../catalog/models/2026-W41.md) | 168 | 23 | [Журнал](../catalog/services/2026-W41.md) |
+| [2026-W41](../catalog/models/2026-W41.md) | 169 | 23 | [Журнал](../catalog/services/2026-W41.md) |
 | [2026-W40](../catalog/models/2026-W40.md) | 141 | 2 | [Журнал](../catalog/services/2026-W40.md) |
-| [2026-W39](../catalog/models/2026-W39.md) | 394 | 37 | [Журнал](../catalog/services/2026-W39.md) |
+| [2026-W39](../catalog/models/2026-W39.md) | 395 | 37 | [Журнал](../catalog/services/2026-W39.md) |
 | [2026-W38](../catalog/models/2026-W38.md) | 18 | 2 | [Журнал](../catalog/services/2026-W38.md) |
 
 ## Технические карточки к разборам
 
 | Дата | Карточка | Назначение |
 | --- | --- | --- |
+| 2026-09-21 | [AliceAI-Foundation-80B-A3B-Base](yandex--aliceai-foundation-80b-a3b-base/index.md) | Базовая модель для русского языка и дообучения |
+| 2026-10-07 | [Beam 1.0](reflection--beam-1.0-501b-a23b/index.md) | Программирование, вызов инструментов и работа с длинным контекстом |
 | 2026-10-15 | [Muse Spark Open](meta-models--muse-spark-open-816b-a42b/index.md) | Программирование, вызов инструментов, изображения и видео |
 | 2026-10-16 | [MOSS-Image-Base](openmoss-team--moss-image-base/index.md) | Генерация изображений с текстом и сложной композицией |
 | 2026-10-16 | [MOSS-Image-SFT](openmoss-team--moss-image-sft/index.md) | Генерация изображений с текстом и сложной композицией |
@@ -34,6 +36,8 @@
 | 2026-10-27 | [Genie 4](research--genie-4/index.md) | Интерактивное моделирование среды со звуком |
 | 2026-11-02 | [Kimi K3.1 Pro](moonshotai--kimi-k3.1-pro/index.md) | Мультимодальное рассуждение, разработка и длительные сессии |
 | 2026-11-04 | [Kimi K3](moonshotai--kimi-k3/index.md) | Длинные мультимодальные запросы и агентные задачи |
+| 2026-11-05 | [Dhīr 2B](zenteiq-ai--dhir-2b/index.md) | Перевод и ответы по документам на индийских языках |
+| 2026-11-05 | [Dhīr 5B MoE](zenteiq-ai--dhir-5b-a1.7b/index.md) | Перевод, код и вызов инструментов на индийских языках |
 | 2026-11-12 | [01422026 · v1.0](civitai--3048834-3466796/index.md) | Стилевой адаптер LoRA для SD 1.5 |
 | 2026-11-16 | [Apriel Agent Preview](servicenow-ai--apriel-agent-26b-a4b-preview/index.md) | Агент для корпоративных процессов |
 | 2026-11-23 | [Ergo](amazon-fmr--ergo/index.md) | Программирование и офисные задачи с длинным контекстом |
@@ -42,14 +46,19 @@
 | 2026-11-26 | [Tesla81](te-sla--tesla81/index.md) | Восстановление пропусков в сербском тексте |
 | 2026-11-26 | [TeslaXLM](te-sla--teslaxlm/index.md) | Контекстные представления сербского текста |
 | 2026-11-26 | [XLMali](te-sla--xlmali/index.md) | Контекстные представления сербского текста |
+| 2026-11-30 | [EKA-1](soketlabs--eka-1/index.md) | Математика, код и рассуждения с длинным контекстом |
+| 2026-11-30 | [DR-Tulu2-4B](allenai--dr-tulu2-4b/index.md) | Глубокий поиск с ответом по источникам |
+| 2026-12-01 | [GLM-5.4](zai-org--glm-5.4/index.md) | Программирование и длительные агентные задачи |
 | 2026-12-03 | [BEAUTY NSWF](civitai--2250321/index.md) | Портретная фотография и стилизация освещения |
 | 2026-12-03 | [Qwen4-35B-A3B](qwen--qwen4-35b-a3b/index.md) | Длинный контекст и мультимодальные агентные задачи |
 | 2026-12-04 | [Theta-3B](weightspacelabs--theta-3b/index.md) | Сжатие и восстановление весов других нейросетей |
+| 2026-12-04 | [FLUNG 8B](black-forest-labs--flung-8b/index.md) | Исследование потоковой генерации текста блоками |
 | 2026-12-07 | [Ling-3.2-flash](inclusionai--ling-3.2-flash/index.md) | Программирование, работа с документами, изображениями и видео |
 | 2026-12-12 | [DeepSeek-V4.1-Flash-1214](deepseek-ai--deepseek-v4.1-flash-1214/index.md) | Программирование, работа с изображениями и вызовы инструментов |
 | 2026-12-12 | [LowPolyStyle](civitai--3054727/index.md) | Стилизация изображений под низкополигональную графику |
 | 2026-12-13 | [Cxy Kiss H3](civitai--3081769/index.md) | Видеоадаптер для мимики и движения лиц |
 | 2026-12-15 | [jina-decision-v1](jinaai--jina-decision-v1/index.md) | Оценка вероятностей для заданных вариантов ответа |
+| 2026-12-15 | [Param2-Embedding-1.4B](bharatgenai--param2-embedding-1.4b/index.md) | Поиск по текстам на английском и 22 языках Индии |
 | 2026-12-16 | [Gemini Titanium](research--gemini-titanium/index.md) | Помощь командам защитной разработки |
 | 2026-12-16 | [Mistral 5 Flash Preview](mistralai--nemochonk-flash-422b-a24b-preview/index.md) | Мультимодальные запросы, код и работа с инструментами |
 | 2026-12-16 | [Mistral 5 Nano Preview](mistralai--nemochonk-nano-95b-a7b-preview/index.md) | Мультимодальные запросы, код и работа с инструментами |

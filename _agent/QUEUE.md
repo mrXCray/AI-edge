@@ -252,43 +252,43 @@
 - **Следующий шаг.** Три сохранённых документа переведены в тот же день, см. запись ниже. В W52 начать с таблицы ниже. Записи Kie.ai за 22 и 23 декабря о Seedance 2.6 Flash и Kling 4.5 Preview тоже относятся к W52.
 - **Где искать дальше.** Указатели [evalmap.ai](https://evalmap.ai), [siloadout.com](https://siloadout.com) и [contextstudios.ai](https://contextstudios.ai) дают даты и ссылки на первоисточники. Сами они источником не считаются.
 
-### События без разбора
+### Отложенные события
 
-События найдены в журналах, но в книгу не вошли. Часть ссылок ведёт на пересказы: перед разбором найти первоисточник и проверить дату.
+Все события разобраны 23 декабря, решение стоит в последнем столбце. Подробности в записи «отложенные события» ниже.
 
-| Событие | Где найдено |
-| --- | --- |
-| Политика DeepSeek о рисках: веса самых сильных моделей могут не открыть, 5 декабря | [keydealer.ru](https://keydealer.ru/blog/deepseek-otkrytye-vesa-politika-riskov/) |
-| Новая архитектура агента Perplexity Harness, 17 декабря | [perplexity.ai](https://www.perplexity.ai/hi/hub/blog/intelligence-architecture), [perplexity.ai](https://www.perplexity.ai/it/hub/blog/intelligence-architecture), [perplexity.ai](https://www.perplexity.ai/ru/hub/blog/intelligence-architecture), [perplexity.ai](https://www.perplexity.ai/zh-TW/hub/blog/intelligence-architecture) |
-| ChatGPT Live 1.2, выпуск OpenAI 18–19 декабря | [subkuz.com](https://subkuz.com/news/hindi/details/chatgpt-live-1-2-openai-new-voice-model-live-video-ai-features/235694), [subahsamachar.com](https://www.subahsamachar.com/news/detail/openai-gpt-live-1-2-chatgpt-gets-real-time-voice-and-video-features-2026-12-19/796907) |
-| GPT-6 Astra: официальная страница OpenAI | [openai.com](https://openai.com/sr-RS/index/gpt-6-astra-next-generation-work/), [openai.com](https://openai.com/sr-RS/index/gpt-6-astra/) |
-| GPT-6.3 Astra, агент Gemini и передача дела LAION в Суд ЕС: обзор недели W51 | [nbtimes.de](https://www.nbtimes.de/post/ki-woche-kuenstliche-intelligenz-news-kw-51-2026) |
-| EKA-1 и Dhīr, модели программы IndiaAI | [timetrolls.in](https://timetrolls.in/indiaai-eka-1-dhir-models/), [yelklo.com](https://yelklo.com/soket-ai-eka-1-india-foundation-model/) |
-| Param 1.5 и Param 2 от BharatGen | [theintelligent.in](https://theintelligent.in/technology/2026/bharatgen-param-2-embedding-launch), [tuput.com](https://tuput.com/blog/hi/bharatgen-launched-patram-1-5-a-7b-open-weight-model-that-reads-handwritten-indian-documents-on-26-november-2026/) |
-| FLUNG-8b от Black Forest Labs, 3 декабря | [huggingface.co](https://huggingface.co/black-forest-labs/flung-8b) |
-| Apertus v1.5, открытая модель Швейцарии, 14 октября | [publicai.ch](https://publicai.ch/de/apertus/), [huggingface.co](https://huggingface.co/swiss-ai/Apertus-v1.5-8B), [huggingface.co](https://huggingface.co/swiss-ai/Apertus-v1.5-8B-base) |
-| AliceAI-Foundation 80B от Яндекса, 21 сентября | [keydealer.ru](https://keydealer.ru/blog/yandex-otkryl-vesa-aliceai-foundation/) |
-| Beam 501B от Reflection, 26 октября | [trongreen.com](https://www.trongreen.com/articles/reflection-beam-501b-open-weights-apache-2-kimi-k3-still-ahead/) |
-| Velvet2-3B от Almawave | [huggingface.co](https://huggingface.co/AlmawaveLabs/Velvet2-3B) |
-| Nemotron 4, DR Tulu 2 и GLM-5.4: обзор открытых моделей декабря | [airassvet.ru](https://airassvet.ru/articles/otkrytye-llm-modeli-dekabr-2026) |
-| Xing4.1-Preview от China Telecom, 5 декабря | [finance.sina.cn](https://finance.sina.cn/tech/2026-12-05/detail-inkcanzh4889841.d.html) |
-| Агенты OpenAI и взлом Hugging Face: отчёт компании и пересказы | [openai.com](https://openai.com/zh-Hans-CN/hugging-face-incident-and-misalignment/), [thepaper.cn](https://www.thepaper.cn/newsDetail_forward_34113468), [zone.ci](https://zone.ci/secarticles/wx/637272.html) |
-| Проверка передовых моделей надзором США, октябрь | [m.yicai.com](https://m.yicai.com/news/103408254.html), [yicai.com](https://www.yicai.com/news/103408254.html) |
-| NexTron, система обучения больших моделей, arXiv 2612.20313 | [arxiv.org](https://arxiv.org/abs/2612.20313) |
-| Синтез программируемых нейросетей языковой моделью, arXiv 2612.25465 | [arxiv.org](https://arxiv.org/abs/2612.25465) |
-| Совместная разработка алгоритма и AMD ACAP, arXiv 2612.06529 | [arxiv.org](https://arxiv.org/abs/2612.06529) |
-| Отчётность об инцидентах с агентами, arXiv 2609.24515 | [arxiv.org](https://arxiv.org/abs/2609.24515) |
-| Переговоры Сербии с Mistral о модели для сербского языка | [rts.rs](https://rts.rs/magazin/tehnologija/5903101/srpski-jezicki-model-razvoj-mistral-ai.html), [politika.rs](https://www.politika.rs/scc/clanak/805868/dodatna-potvrda-pozicije-srbije-u-vestackoj-inteligenciji) |
-| Cohere North Code, 18 декабря | [itpro.com](https://www.itpro.com/software-engineering/cohere-just-unveiled-a-new-sovereign-ai-coding-platform) |
-| Перегрузка компаний по реагированию на атаки с ИИ, Golem, декабрь | [golem.de](https://www.golem.de/news/ki-hacking-it-sicherheitsfirmen-schicken-angriffsopfer-weg-2612-215844.html) |
-| Атаки с ИИ-агентами в Хорватии, подтверждение NCSC-HR, 18 декабря | [ictbusiness.info](https://www.ictbusiness.info/internet/napadi-uz-pomoc-ai-ja-ubrzavaju) |
-| Предупреждение агентства ACN Италии об атаках агентов, 24 ноября | [rainews.it](https://www.rainews.it/articoli/2026/11/cybersicurezza-lalert-dellagenzia-nazionale-gravi-rischi-dallia-agentica-915b92fd-0e4b-422a-b0a0-63fa643a4851.html) |
-| Oldcastle APG: обработка 13 млн строк заказов, 13 ноября | [aws.amazon.com](https://aws.amazon.com/blogs/industries/how-oldcastle-apg-automates-13-million-order-lines-with-amazon-bedrock/) |
-| Снижение брака на 15% на российском заводе, 18 декабря | [dg-yug.ru](https://www.dg-yug.ru/news/20261960.html) |
-| BE-terna: распределение запасов по 140 магазинам, 25 ноября | [blic.rs](https://www.blic.rs/biznis/tech/kako-je-vestacka-inteligencija-skratila-dva-dana-posla-na-dva-sata-regionalni-gigant/j69llxv) |
-| Kutesmart: комплектность 50 → 90%, 5 ноября | [kutesmart.com](https://kutesmart.com/article/kutesmart-ktos-ai-manufacturing-case-studies) |
-| Miele: планирование смен в SAP, 23 октября | [link.springer.com](https://link.springer.com/chapter/10.1007/978-3-662-73053-9_29) |
-| Опрос IBM об инцидентах с ИИ в EMEA, 15 октября | [it.newsroom.ibm.com](https://it.newsroom.ibm.com/studio-ibm-incidenti-AI), [techbusiness.it](https://techbusiness.it/ai-agentica-aziende-incidenti-governance-studio-ibm/) |
+| Событие | Где найдено | Решение |
+| --- | --- | --- |
+| Политика DeepSeek о рисках: веса самых сильных моделей могут не открыть, 5 декабря | [keydealer.ru](https://keydealer.ru/blog/deepseek-otkrytye-vesa-politika-riskov/) | [Разбор](../articles/2026/deepseek-risk.md) по Yicai Global и русскому изложению. Сам документ на 14 страниц отдаёт 403 |
+| Новая архитектура агента Perplexity Harness, 17 декабря | [perplexity.ai](https://www.perplexity.ai/hi/hub/blog/intelligence-architecture), [perplexity.ai](https://www.perplexity.ai/it/hub/blog/intelligence-architecture), [perplexity.ai](https://www.perplexity.ai/ru/hub/blog/intelligence-architecture), [perplexity.ai](https://www.perplexity.ai/zh-TW/hub/blog/intelligence-architecture) | [Разбор](../articles/2026/pplx-harness.md) по английскому оригиналу |
+| ChatGPT Live 1.2, выпуск OpenAI 18–19 декабря | [subkuz.com](https://subkuz.com/news/hindi/details/chatgpt-live-1-2-openai-new-voice-model-live-video-ai-features/235694), [subahsamachar.com](https://www.subahsamachar.com/news/detail/openai-gpt-live-1-2-chatgpt-gets-real-time-voice-and-video-features-2026-12-19/796907) | [Разбор](../articles/2026/gpt-live12.md) по странице OpenAI от 18 декабря |
+| GPT-6 Astra: официальная страница OpenAI | [openai.com](https://openai.com/sr-RS/index/gpt-6-astra-next-generation-work/), [openai.com](https://openai.com/sr-RS/index/gpt-6-astra/) | Не берём: страницы вышли 3 и 9 сентября, до начала периода 19 сентября |
+| GPT-6.3 Astra, агент Gemini и передача дела LAION в Суд ЕС: обзор недели W51 | [nbtimes.de](https://www.nbtimes.de/post/ki-woche-kuenstliche-intelligenz-news-kw-51-2026) | Три разбора: [GPT-6.3 Astra](../articles/2026/gpt63.md), [агент Gemini](../articles/2026/gemini-agent.md), [дело LAION](../articles/2026/laion-bgh.md) |
+| EKA-1 и Dhīr, модели программы IndiaAI | [timetrolls.in](https://timetrolls.in/indiaai-eka-1-dhir-models/), [yelklo.com](https://yelklo.com/soket-ai-eka-1-india-foundation-model/) | [Разбор EKA-1](../articles/2026/eka-1.md) и [разбор Dhīr](../articles/2026/dhir.md) по карточкам моделей |
+| Param 1.5 и Param 2 от BharatGen | [theintelligent.in](https://theintelligent.in/technology/2026/bharatgen-param-2-embedding-launch), [tuput.com](https://tuput.com/blog/hi/bharatgen-launched-patram-1-5-a-7b-open-weight-model-that-reads-handwritten-indian-documents-on-26-november-2026/) | [Разбор Param2-Embedding](../articles/2026/param2.md). Модели «Param 1.5» нет: статья описывает Patram 1.5 от 26 ноября, это распознавание документов, отдельно не разбирали |
+| FLUNG-8b от Black Forest Labs, 3 декабря | [huggingface.co](https://huggingface.co/black-forest-labs/flung-8b) | [Разбор](../articles/2026/flung.md) по карточке. Препринт сохранён, но не переведён |
+| Apertus v1.5, открытая модель Швейцарии, 14 октября | [publicai.ch](https://publicai.ch/de/apertus/), [huggingface.co](https://huggingface.co/swiss-ai/Apertus-v1.5-8B), [huggingface.co](https://huggingface.co/swiss-ai/Apertus-v1.5-8B-base) | Не берём: веса открыты 24 июля, до начала периода |
+| AliceAI-Foundation 80B от Яндекса, 21 сентября | [keydealer.ru](https://keydealer.ru/blog/yandex-otkryl-vesa-aliceai-foundation/) | [Разбор](../articles/2026/alice-80b.md) по карточке и статье Яндекса |
+| Beam 501B от Reflection, 26 октября | [trongreen.com](https://www.trongreen.com/articles/reflection-beam-501b-open-weights-apache-2-kimi-k3-still-ahead/) | [Разбор](../articles/2026/beam.md): анонс вышел 5 октября, веса 16 октября, 26 октября — дата пересказа |
+| Velvet2-3B от Almawave | [huggingface.co](https://huggingface.co/AlmawaveLabs/Velvet2-3B) | Не берём: описание открывают после запроса, объявления компании нет |
+| Nemotron 4, DR Tulu 2 и GLM-5.4: обзор открытых моделей декабря | [airassvet.ru](https://airassvet.ru/articles/otkrytye-llm-modeli-dekabr-2026) | Разборы [DR Tulu 2](../articles/2026/dr-tulu2.md) и [GLM-5.4](../articles/2026/glm54.md). Nemotron 4 объявлена без весов, ждём публикации |
+| Xing4.1-Preview от China Telecom, 5 декабря | [finance.sina.cn](https://finance.sina.cn/tech/2026-12-05/detail-inkcanzh4889841.d.html) | Не берём: есть только пресс-релиз, без весов, карточки и тестов |
+| Агенты OpenAI и взлом Hugging Face: отчёт компании и пересказы | [openai.com](https://openai.com/zh-Hans-CN/hugging-face-incident-and-misalignment/), [thepaper.cn](https://www.thepaper.cn/newsDetail_forward_34113468), [zone.ci](https://zone.ci/secarticles/wx/637272.html) | [Разбор](../articles/2026/ftc-agents.md) по странице OpenAI в редакции от 30 сентября |
+| Проверка передовых моделей надзором США, октябрь | [m.yicai.com](https://m.yicai.com/news/103408254.html), [yicai.com](https://www.yicai.com/news/103408254.html) | Тот же [разбор](../articles/2026/ftc-agents.md): это проверка FTC, подтверждена 30 сентября |
+| NexTron, система обучения больших моделей, arXiv 2612.20313 | [arxiv.org](https://arxiv.org/abs/2612.20313) | [Разбор](../articles/2026/nextron.md) |
+| Синтез программируемых нейросетей языковой моделью, arXiv 2612.25465 | [arxiv.org](https://arxiv.org/abs/2612.25465) | [Разбор](../articles/2026/code-to-weights.md) |
+| Совместная разработка алгоритма и AMD ACAP, arXiv 2612.06529 | [arxiv.org](https://arxiv.org/abs/2612.06529) | [Разбор](../articles/2026/mu-tuna.md) |
+| Отчётность об инцидентах с агентами, arXiv 2609.24515 | [arxiv.org](https://arxiv.org/abs/2609.24515) | [Разбор](../articles/2026/agent-incident-reports.md) |
+| Переговоры Сербии с Mistral о модели для сербского языка | [rts.rs](https://rts.rs/magazin/tehnologija/5903101/srpski-jezicki-model-razvoj-mistral-ai.html), [politika.rs](https://www.politika.rs/scc/clanak/805868/dodatna-potvrda-pozicije-srbije-u-vestackoj-inteligenciji) | Не берём: сообщение RTS вышло в марте, «Политика» 25 ноября дала комментарий без новых фактов |
+| Cohere North Code, 18 декабря | [itpro.com](https://www.itpro.com/software-engineering/cohere-just-unveiled-a-new-sovereign-ai-coding-platform) | [Разбор](../articles/2026/north-code.md) по анонсу Cohere от 17 декабря |
+| Перегрузка компаний по реагированию на атаки с ИИ, Golem, декабрь | [golem.de](https://www.golem.de/news/ki-hacking-it-sicherheitsfirmen-schicken-angriffsopfer-weg-2612-215844.html) | [Разбор](../articles/2026/ir-queue.md) по трём открытым публикациям. Golem закрыт окном согласия |
+| Атаки с ИИ-агентами в Хорватии, подтверждение NCSC-HR, 18 декабря | [ictbusiness.info](https://www.ictbusiness.info/internet/napadi-uz-pomoc-ai-ja-ubrzavaju) | [Разбор](../articles/2026/ncsc-hr.md) |
+| Предупреждение агентства ACN Италии об атаках агентов, 24 ноября | [rainews.it](https://www.rainews.it/articoli/2026/11/cybersicurezza-lalert-dellagenzia-nazionale-gravi-rischi-dallia-agentica-915b92fd-0e4b-422a-b0a0-63fa643a4851.html) | [Разбор](../articles/2026/acn-agents.md) по бюллетеню CSIRT Italia от 23 ноября |
+| Oldcastle APG: обработка 13 млн строк заказов, 13 ноября | [aws.amazon.com](https://aws.amazon.com/blogs/industries/how-oldcastle-apg-automates-13-million-order-lines-with-amazon-bedrock/) | [Разбор](../articles/2026/oldcastle.md) |
+| Снижение брака на 15% на российском заводе, 18 декабря | [dg-yug.ru](https://www.dg-yug.ru/news/20261960.html) | Не берём: одно устное утверждение, без завода, срока и способа измерения |
+| BE-terna: распределение запасов по 140 магазинам, 25 ноября | [blic.rs](https://www.blic.rs/biznis/tech/kako-je-vestacka-inteligencija-skratila-dva-dana-posla-na-dva-sata-regionalni-gigant/j69llxv) | [Разбор](../articles/2026/nsport.md) о сети N Sport |
+| Kutesmart: комплектность 50 → 90%, 5 ноября | [kutesmart.com](https://kutesmart.com/article/kutesmart-ktos-ai-manufacturing-case-studies) | Не берём: страница поставщика без даты и методики |
+| Miele: планирование смен в SAP, 23 октября | [link.springer.com](https://link.springer.com/chapter/10.1007/978-3-662-73053-9_29) | Не берём: платная глава Springer |
+| Опрос IBM об инцидентах с ИИ в EMEA, 15 октября | [it.newsroom.ibm.com](https://it.newsroom.ibm.com/studio-ibm-incidenti-AI), [techbusiness.it](https://techbusiness.it/ai-agentica-aziende-incidenti-governance-studio-ibm/) | [Разбор](../articles/2026/ibm-governance.md) по пресс-релизу IBM |
 
 ## 23 декабря 2026 · три последних перевода
 
@@ -298,3 +298,17 @@
 - **Ответ правительства Германии.** [Перевод](../_documents/originals/doc-757687913092/doc-757687913092.ru.md) документа 21/9223, все 21 вопрос и ответы.
 - **Препринт Theta.** [Перевод](../_documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.ru.md) 30 страниц с приложениями, 15 рисунками и таблицами. Список литературы оставлен на английском.
 - **Разборы.** В [разборе отчёта BSI](../articles/2026/bsi-report.md) отмечено, что один и тот же показатель в тексте равен 55%, а на графике 50%.
+
+## 23 декабря 2026 · отложенные события
+
+23 декабря · направления 1, 2 и 3 · 31 событие из таблицы «Отложенные события», 47 адресов · выполнено, один препринт остался без перевода.
+
+- **Решения.** По 23 событиям написаны 26 разборов, восемь событий не взяты. Решения по адресам записаны в [журнале](log/2026-12-23-postponed-leads.jsonl): взято 9, событие уже в книге 25, не берём 13.
+- **Источники.** Сохранены 38 оригиналов. Переведены 34 с английского, немецкого, итальянского, китайского, сербского и хорватского, три написаны на русском. Числа, таблицы, ссылки и код сверены скриптом, сам текст переводов прочитан выборочно.
+- **Рисунки.** 72 файла с веб-страниц и 54 рисунка из пяти PDF, состав в [описании](../_media/README.md).
+- **Без перевода.** [Препринт FLUNG](../_sources/flung-paper.md) хранится на английском: перевод остановил фильтр безопасности. Обходить его не стали, разбор опирается на карточку модели.
+- **Карточки моделей, 9.** EKA-1, Dhīr 2B и 5B, Param2-Embedding, FLUNG 8B, AliceAI-Foundation, Beam 1.0, GLM-5.4, DR-Tulu2-4B.
+- **Не прочитаны полные отчёты.** EKA-1 (около 35 страниц), Beam ([копия на английском](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf), 156 страниц), системная карта GPT-6.3 Astra, доклад METR об инциденте с агентами OpenAI (91 страница). В разборах это указано там, где влияет на вывод.
+- **Недоступные адреса.** Повторены 23 декабря, все четыре по-прежнему отвечают 403: два на dis.org.rs, два на tcs.com. Следующая попытка в январе. Документ DeepSeek о рисках тоже отвечает 403.
+- **Замечено в источниках.** У Beam числа в тексте блога и в карточке расходятся. У µ-TUNA ошибка модели задержки названа дважды по-разному. OpenAI пишет то о десятках, то о более чем 100 уведомлённых организациях. Остальное в примечаниях к переводам.
+- **Следующий шаг.** Перевести отчёт Beam, это около 79 тысяч слов. В W52 проверить бюллетень CSIRT Italia от 17 декабря об атаках на среды разработки, выход весов Nemotron 4 и версию EKA-1 после обучения с подкреплением.

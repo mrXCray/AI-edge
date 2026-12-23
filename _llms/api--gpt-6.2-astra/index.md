@@ -6,7 +6,8 @@ id: api--gpt-6.2-astra
 name: GPT-6.2 Astra
 author: OpenAI
 info_url: https://kovapi.com/new
-research: []
+research:
+- articles/2026/gpt63.md
 repositories: []
 parameters:
   total_b: null
@@ -27,6 +28,9 @@ history:
   provider: KovAPI
   version: null
   detail: Позиция в календаре запусков платформы
+- date: '2026-12-11'
+  event: related_publication
+  note: articles/2026/gpt63.md
 sources:
 - https://kovapi.com/new
 - https://kie.ai/changelog
@@ -50,3 +54,7 @@ providers:
 - [2026-11-20](../../catalog/services/2026-W47.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
 
 - [2026-11-18](../../catalog/services/2026-W47.md) · [Kie.ai](../../_sources/kie-log.md) · Два варианта сервиса для задач разной сложности. Для интеграции заявлен совместимый с Responses интерфейс. [Документация по анонсу](https://docs.kie.ai/market/chat/gpt-6-2-sol)
+
+## Упоминания и исследования
+
+- 2026-12-11 · [GPT-6.3 Astra работает часами и чаще идёт дальше, чем её просили](../../articles/2026/gpt63.md)

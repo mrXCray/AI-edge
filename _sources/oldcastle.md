@@ -22,7 +22,7 @@ Gurpreet Anand, Avdhesh Paliwal · AWS · en · 2026-11-13
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+- [Oldcastle ввела две недели заказов через ИИ и сэкономила около 170 часов](../articles/2026/oldcastle.md)
 
 <!-- source-ledger -->
 ## Копии и доступ

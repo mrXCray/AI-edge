@@ -198,6 +198,8 @@ sources:
 - [OpenAI · OpenAI выпустила GPT-6.3 Astra](gpt63.md)
 - [Google · Google встроила агента в приложение Gemini](gemini-agent.md)
 - [Soket AI Labs · Карточка модели EKA-1](eka1-card.md)
+- [ZenteiQ · Карточка модели Dhīr 2B](dhir2-card.md)
+- [ZenteiQ · Карточка модели Dhīr 5B MoE](dhir5-card.md)
 - [BharatGen · Карточка модели Param2-Embedding-1.4B](param2-card.md)
 - [Black Forest Labs · Карточка модели FLUNG 8B](flung-card.md)
 - [Reflection · Reflection представила открытую модель Beam](beam-blog.md)

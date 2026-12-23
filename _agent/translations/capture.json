@@ -486,6 +486,38 @@
     "retrieved_at": "2026-12-19T23:21:02+00:00"
   },
   {
+    "id": "dhir2-card",
+    "source_url": "https://huggingface.co/zenteiq-ai/Dhir-2B",
+    "status": "verified",
+    "attempts": [],
+    "page_title": "Dhir-2B",
+    "format": "web_text",
+    "characters": 9857,
+    "response_sha256": "32779068fd14864a008f92f43d1e347835e2e3d1039c88db25b96c6c85a2b431",
+    "sha256": "afc5cacb741c612eede4408e4d44105e5b44fae5cec9c727ac1d8628834dd7db",
+    "bytes": 9955,
+    "path": "_documents/originals/dhir2-card/dhir2-card.original.md",
+    "retrieved_from": "https://huggingface.co/zenteiq-ai/Dhir-2B/resolve/main/README.md",
+    "retrieved_at": "2026-12-23T16:23:46+00:00",
+    "note": "README карточки целиком, ревизия 7cbe444cd1e4"
+  },
+  {
+    "id": "dhir5-card",
+    "source_url": "https://huggingface.co/zenteiq-ai/Dhir-5B-A1.7B",
+    "status": "verified",
+    "attempts": [],
+    "page_title": "Dhir-5B-A1.7B",
+    "format": "web_text",
+    "characters": 10431,
+    "response_sha256": "a30ef65bf04ce36a9b97411115ddf6d818f8d0439eb3e7e08e2e5348dd9d1b10",
+    "sha256": "569db7836ebcbf9ec488eaacb91296de66f541f87d5d68a78f24d104f7694dfb",
+    "bytes": 10531,
+    "path": "_documents/originals/dhir5-card/dhir5-card.original.md",
+    "retrieved_from": "https://huggingface.co/zenteiq-ai/Dhir-5B-A1.7B/resolve/main/README.md",
+    "retrieved_at": "2026-12-23T16:23:46+00:00",
+    "note": "README карточки целиком, ревизия b2e70cd2c335"
+  },
+  {
     "id": "digital-docs",
     "source_url": "https://docs.digital.ai/release/docs/release-notes/release-notes-release",
     "status": "verified",
@@ -571,6 +603,18 @@
     "retrieved_at": "2026-12-23T13:14:11+00:00"
   },
   {
+    "id": "doc-04cd3bacb083",
+    "source_url": "https://huggingface.co/zai-org/GLM-5.4/tree/main",
+    "status": "review",
+    "attempts": [],
+    "format": "directory",
+    "sha256": "2c80c677e8dec92659bc0cb4a5f03ccea6ba98e39e6bccc27556b601b2321fb1",
+    "bytes": 91387,
+    "path": "_documents/feeds/metadata/doc-04cd3bacb083.json",
+    "retrieved_from": "https://huggingface.co/api/models/zai-org/GLM-5.4/tree/main",
+    "retrieved_at": "2026-12-23T16:27:17+00:00"
+  },
+  {
     "id": "doc-05b071275eec",
     "source_url": "https://huggingface.co/Amazon-FMR/Ergo/tree/main",
     "status": "review",
@@ -595,6 +639,18 @@
     "path": "_documents/originals/doc-069a435dfb6c/doc-069a435dfb6c.original.md",
     "retrieved_from": "https://docs.kie.ai/market/claude/claude-sonnet-5-5.md",
     "retrieved_at": "2026-12-23T13:14:10+00:00"
+  },
+  {
+    "id": "doc-07188c36e1f8",
+    "source_url": "https://huggingface.co/allenai/DR-Tulu2-4B/tree/main",
+    "status": "review",
+    "attempts": [],
+    "format": "directory",
+    "sha256": "d347a9ea70f1082c9d9d726f1052ce1dcb4231cddc682efe0247555184ddc000",
+    "bytes": 1670,
+    "path": "_documents/feeds/metadata/doc-07188c36e1f8.json",
+    "retrieved_from": "https://huggingface.co/api/models/allenai/DR-Tulu2-4B/tree/main",
+    "retrieved_at": "2026-12-23T16:27:17+00:00"
   },
   {
     "id": "doc-0d82885a5315",
@@ -667,6 +723,18 @@
     "retrieved_at": "2026-12-23T13:14:12+00:00"
   },
   {
+    "id": "doc-1f5faaa60128",
+    "source_url": "https://huggingface.co/zenteiq-ai/Dhir-5B-A1.7B/tree/main",
+    "status": "review",
+    "attempts": [],
+    "format": "directory",
+    "sha256": "76ebcf8d591757298a80e1413edacaaccd8d09dbb786cba846c913558835de8d",
+    "bytes": 2522,
+    "path": "_documents/feeds/metadata/doc-1f5faaa60128.json",
+    "retrieved_from": "https://huggingface.co/api/models/zenteiq-ai/Dhir-5B-A1.7B/tree/main",
+    "retrieved_at": "2026-12-23T16:27:18+00:00"
+  },
+  {
     "id": "doc-233243a9b0d7",
     "source_url": "https://docs.kie.ai/market/nvidia/nemotron-3-5-transcribe",
     "status": "review",
@@ -693,6 +761,18 @@
     "path": "_documents/originals/doc-24ea7a9c90c9/doc-24ea7a9c90c9.original.md",
     "retrieved_from": "https://docs.kie.ai/market/kling-4-0/image.md",
     "retrieved_at": "2026-12-19T23:26:53+00:00"
+  },
+  {
+    "id": "doc-28e110e9690b",
+    "source_url": "https://huggingface.co/bharatgenai/Param2-Embedding-1.4B/tree/main",
+    "status": "review",
+    "attempts": [],
+    "format": "directory",
+    "sha256": "817b7311d31fb10ee5ebf027ac5152f98881d94775e99921fbb37785713fe111",
+    "bytes": 1589,
+    "path": "_documents/feeds/metadata/doc-28e110e9690b.json",
+    "retrieved_from": "https://huggingface.co/api/models/bharatgenai/Param2-Embedding-1.4B/tree/main",
+    "retrieved_at": "2026-12-23T16:27:17+00:00"
   },
   {
     "id": "doc-2b21889b642a",
@@ -1018,6 +1098,22 @@
     "retrieved_at": "2026-12-19T23:26:49+00:00"
   },
   {
+    "id": "doc-64f871a853d0",
+    "source_url": "https://arxiv.org/abs/2611.26358",
+    "status": "verified",
+    "attempts": [],
+    "sha256": "1a5856b85509fe9b49ae35003f2ae0b1a770947ad0c68400739f54f54e0acc7d",
+    "bytes": 9070202,
+    "path": "_documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf",
+    "retrieved_from": "https://arxiv.org/pdf/2611.26358",
+    "retrieved_at": "2026-12-23T16:27:16+00:00",
+    "text_path": "_documents/originals/doc-64f871a853d0/doc-64f871a853d0.text.md",
+    "text_sha256": "6f8e7f20ded2eea42fc9a2c73d80443318aeb03d023b6ba899a993ceb76bc718",
+    "text_bytes": 572455,
+    "text_tool": "pymupdf4llm 2.3",
+    "note": "PDF целиком. Текстовая копия сделана для поиска, рисунки и формулы смотрите в PDF"
+  },
+  {
     "id": "doc-6570a95fa4ef",
     "source_url": "https://docs.kie.ai/suno-api/convert-to-wav",
     "status": "review",
@@ -1124,6 +1220,30 @@
     "text_sha256": "41308f27f05189c70894136f109368928f841410deefe6a2d52516c1aea13f47",
     "text_bytes": 32223,
     "text_tool": "pymupdf4llm 2.3"
+  },
+  {
+    "id": "doc-7734193c908d",
+    "source_url": "https://huggingface.co/yandex/AliceAI-Foundation-80B-A3B-Base/tree/main",
+    "status": "review",
+    "attempts": [],
+    "format": "directory",
+    "sha256": "d78576b7ef8f75105435897a2df631a0619a6c2f6230b9aefd1270390e08c11e",
+    "bytes": 17356,
+    "path": "_documents/feeds/metadata/doc-7734193c908d.json",
+    "retrieved_from": "https://huggingface.co/api/models/yandex/AliceAI-Foundation-80B-A3B-Base/tree/main",
+    "retrieved_at": "2026-12-23T16:27:17+00:00"
+  },
+  {
+    "id": "doc-77b200ef83bc",
+    "source_url": "https://huggingface.co/zenteiq-ai/Dhir-2B/tree/main",
+    "status": "review",
+    "attempts": [],
+    "format": "directory",
+    "sha256": "7e42dd17f11f1e56415d79d25852fa747635828423e781735bd2312aff3f2ab8",
+    "bytes": 1875,
+    "path": "_documents/feeds/metadata/doc-77b200ef83bc.json",
+    "retrieved_from": "https://huggingface.co/api/models/zenteiq-ai/Dhir-2B/tree/main",
+    "retrieved_at": "2026-12-23T16:27:18+00:00"
   },
   {
     "id": "doc-84ce54df7f0e",
@@ -1267,6 +1387,18 @@
     "retrieved_at": "2026-12-23T13:14:11+00:00"
   },
   {
+    "id": "doc-b20a59761f89",
+    "source_url": "https://huggingface.co/soketlabs/EKA-1/tree/main",
+    "status": "review",
+    "attempts": [],
+    "format": "directory",
+    "sha256": "b73f1fdd0e46940990f29a5e200827ffc0b77af39e1b9fb1a69a8152b9b9f2b1",
+    "bytes": 2046,
+    "path": "_documents/feeds/metadata/doc-b20a59761f89.json",
+    "retrieved_from": "https://huggingface.co/api/models/soketlabs/EKA-1/tree/main",
+    "retrieved_at": "2026-12-23T16:27:17+00:00"
+  },
+  {
     "id": "doc-b3e1d99e66d2",
     "source_url": "https://docs.kie.ai/market/happywan/video-prime",
     "status": "review",
@@ -1382,6 +1514,18 @@
     "retrieved_at": "2026-12-23T13:14:10+00:00"
   },
   {
+    "id": "doc-d5960fff8e3c",
+    "source_url": "https://huggingface.co/black-forest-labs/flung-8b/tree/main",
+    "status": "review",
+    "attempts": [],
+    "format": "directory",
+    "sha256": "8d8f7f57c1545b8bfe36f201ca4a73ce873d5b287f2d14ec639ed2ecc97d6b48",
+    "bytes": 1736,
+    "path": "_documents/feeds/metadata/doc-d5960fff8e3c.json",
+    "retrieved_from": "https://huggingface.co/api/models/black-forest-labs/flung-8b/tree/main",
+    "retrieved_at": "2026-12-23T16:27:17+00:00"
+  },
+  {
     "id": "doc-d6cd5e3621d2",
     "source_url": "https://docs.kie.ai/market/omnihuman-2-0",
     "status": "review",
@@ -1448,6 +1592,35 @@
     "path": "_documents/originals/doc-e01bd4d742c1/doc-e01bd4d742c1.original.md",
     "retrieved_from": "https://docs.kie.ai/market/vidu-q4/image-to-video.md",
     "retrieved_at": "2026-12-23T13:14:14+00:00"
+  },
+  {
+    "id": "doc-e2f624b2ecb9",
+    "source_url": "https://huggingface.co/reflection/Beam-1.0-501B-A23B/tree/main",
+    "status": "review",
+    "attempts": [],
+    "format": "directory",
+    "sha256": "d0d4657e19de4db97e8f8243c240679e87b75aff0b3a57b3deb6f6836c16a00d",
+    "bytes": 61111,
+    "path": "_documents/feeds/metadata/doc-e2f624b2ecb9.json",
+    "retrieved_from": "https://huggingface.co/api/models/reflection/Beam-1.0-501B-A23B/tree/main",
+    "retrieved_at": "2026-12-23T16:27:17+00:00"
+  },
+  {
+    "id": "doc-e76e6de141f2",
+    "source_url": "https://info.arxiv.org/help/oa/index.html",
+    "status": "verified",
+    "attempts": [],
+    "page_title": "Open Archives Initiative (OAI) - arXiv info  | arXiv e-print repository",
+    "format": "web_text",
+    "gaps": 0,
+    "characters": 7706,
+    "response_sha256": "b2f9a94c8e9fc28a0e92c3a18f766bd70e14aeb22974f985a2889592876d68ad",
+    "sha256": "c429fd5750793d63e75db3c700465b493ce22dd29b93c8b642d2f96f532dbf45",
+    "bytes": 7762,
+    "path": "_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.original.md",
+    "retrieved_from": "https://info.arxiv.org/help/oa/index.html",
+    "retrieved_at": "2026-12-23T16:27:15+00:00",
+    "note": "Справка arXiv целиком: порядок сбора метаданных и история изменений"
   },
   {
     "id": "doc-e777c8113677",
@@ -1654,6 +1827,10 @@
     "source_url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
     "status": "unavailable",
     "attempts": [
+      {
+        "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
+        "result": "http_403"
+      },
       {
         "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
         "result": "http_403"
@@ -3921,6 +4098,10 @@
       {
         "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
         "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
+        "result": "http_403"
       }
     ],
     "checked": "2026-12-23"
@@ -4157,6 +4338,10 @@
       {
         "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
         "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
+        "result": "http_403"
       }
     ],
     "checked": "2026-12-23"
@@ -4213,6 +4398,10 @@
     "source_url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
     "status": "unavailable",
     "attempts": [
+      {
+        "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
+        "result": "http_403"
+      },
       {
         "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
         "result": "http_403"

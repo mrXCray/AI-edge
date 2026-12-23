@@ -4868,12 +4868,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ds-yicai/ds-yicai.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/deepseek-risk.md"
+      ],
       "retrieved_at": "2026-12-23T15:46:50+00:00",
       "retrieved_from": "https://www.yicaiglobal.com/news/chinas-deepseek-releases-ai-risk-management-policy",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -4893,7 +4895,9 @@
       "existing_scope": null,
       "delivery": null,
       "destination": null,
-      "articles": [],
+      "articles": [
+        "articles/2026/deepseek-risk.md"
+      ],
       "retrieved_at": "2026-12-23T15:43:54+00:00",
       "retrieved_from": "https://keydealer.ru/blog/deepseek-otkrytye-vesa-politika-riskov/",
       "original_check": {
@@ -4917,12 +4921,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/pplx-harness/pplx-harness.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/pplx-harness.md"
+      ],
       "retrieved_at": "2026-12-23T15:45:22+00:00",
       "retrieved_from": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -4942,12 +4948,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/gpt-live12/gpt-live12.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/gpt-live12.md"
+      ],
       "retrieved_at": "2026-12-23T15:45:21+00:00",
       "retrieved_from": "https://openai.com/index/introducing-gpt-live-1-2/",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -4967,12 +4975,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/gpt63/gpt63.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/gpt63.md"
+      ],
       "retrieved_at": "2026-12-23T15:45:21+00:00",
       "retrieved_from": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -4992,12 +5002,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/bgh-laion/bgh-laion.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/laion-bgh.md"
+      ],
       "retrieved_at": "2026-12-23T15:46:49+00:00",
       "retrieved_from": "https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/ndsr/recht/BGH-EuGH-Fragen-Urheberrecht-Vervielfaeltigung-Fotografie-KI-Training",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5017,12 +5029,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/laion-beck/laion-beck.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/laion-bgh.md"
+      ],
       "retrieved_at": "2026-12-23T15:46:50+00:00",
       "retrieved_from": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5042,12 +5056,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/gemini-agent/gemini-agent.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/gemini-agent.md"
+      ],
       "retrieved_at": "2026-12-23T15:47:58+00:00",
       "retrieved_from": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5067,12 +5083,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/eka1-card/eka1-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/eka-1.md"
+      ],
       "retrieved_at": "2026-12-23T15:45:56+00:00",
       "retrieved_from": "https://huggingface.co/soketlabs/EKA-1/raw/main/README.md",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5092,12 +5110,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/param2-card/param2-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/param2.md"
+      ],
       "retrieved_at": "2026-12-23T15:47:26+00:00",
       "retrieved_from": "https://huggingface.co/bharatgenai/Param2-Embedding-1.4B",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5117,12 +5137,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/flung-card/flung-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/flung.md"
+      ],
       "retrieved_at": "2026-12-23T15:45:21+00:00",
       "retrieved_from": "https://huggingface.co/black-forest-labs/flung-8b/raw/main/README.md",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5142,7 +5164,9 @@
       "existing_scope": null,
       "delivery": null,
       "destination": null,
-      "articles": [],
+      "articles": [
+        "articles/2026/alice-80b.md"
+      ],
       "retrieved_at": "2026-12-23T15:45:22+00:00",
       "retrieved_from": "https://huggingface.co/yandex/AliceAI-Foundation-80B-A3B-Base/raw/main/README.md",
       "original_check": {
@@ -5166,7 +5190,9 @@
       "existing_scope": null,
       "delivery": null,
       "destination": null,
-      "articles": [],
+      "articles": [
+        "articles/2026/alice-80b.md"
+      ],
       "retrieved_at": "2026-12-23T15:46:51+00:00",
       "retrieved_from": "https://habr.com/ru/companies/yandex/articles/1083300/",
       "original_check": {
@@ -5190,12 +5216,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/beam-blog/beam-blog.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/beam.md"
+      ],
       "retrieved_at": "2026-12-23T15:45:22+00:00",
       "retrieved_from": "https://reflection.ai/blog/introducing-beam",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5215,12 +5243,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/beam-card/beam-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/beam.md"
+      ],
       "retrieved_at": "2026-12-23T15:45:22+00:00",
       "retrieved_from": "https://huggingface.co/reflection/Beam-1.0-501B-A23B/raw/main/README.md",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5240,12 +5270,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/glm54-blog/glm54-blog.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/glm54.md"
+      ],
       "retrieved_at": "2026-12-23T15:50:18+00:00",
       "retrieved_from": "https://z.ai/blog/glm-5.4",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5265,12 +5297,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/glm54-card/glm54-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/glm54.md"
+      ],
       "retrieved_at": "2026-12-23T15:45:56+00:00",
       "retrieved_from": "https://huggingface.co/zai-org/GLM-5.4/raw/main/README.md",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5290,12 +5324,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/tulu-card/tulu-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/dr-tulu2.md"
+      ],
       "retrieved_at": "2026-12-23T15:45:57+00:00",
       "retrieved_from": "https://huggingface.co/allenai/DR-Tulu2-4B/raw/main/README.md",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5315,12 +5351,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/oai-hf/oai-hf.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ftc-agents.md"
+      ],
       "retrieved_at": "2026-12-23T15:55:42+00:00",
       "retrieved_from": "https://openai.com/hugging-face-incident-and-misalignment/",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5340,12 +5378,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ftc-decoder/ftc-decoder.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ftc-agents.md"
+      ],
       "retrieved_at": "2026-12-23T15:47:59+00:00",
       "retrieved_from": "https://the-decoder.com/ftc-launches-sweeping-probe-into-openai-anthropic-and-other-ai-labs-over-consumer-protection-concerns/",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5365,12 +5405,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ftc-yicai/ftc-yicai.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ftc-agents.md"
+      ],
       "retrieved_at": "2026-12-23T15:43:56+00:00",
       "retrieved_from": "https://www.yicai.com/news/103408254.html",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5390,12 +5432,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/north-code/north-code.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/north-code.md"
+      ],
       "retrieved_at": "2026-12-23T15:47:26+00:00",
       "retrieved_from": "https://cohere.com/blog/introducing-north-code",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5415,12 +5459,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/acn-agents/acn-agents.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/acn-agents.md"
+      ],
       "retrieved_at": "2026-12-23T15:45:23+00:00",
       "retrieved_from": "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5440,12 +5486,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ncsc-hr/ncsc-hr.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ncsc-hr.md"
+      ],
       "retrieved_at": "2026-12-23T15:43:57+00:00",
       "retrieved_from": "https://www.ictbusiness.info/internet/napadi-uz-pomoc-ai-ja-ubrzavaju",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5465,12 +5513,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ir-itres/ir-itres.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ir-queue.md"
+      ],
       "retrieved_at": "2026-12-23T15:46:51+00:00",
       "retrieved_from": "https://www.itreseller.ch/Artikel/106711/KI-Angriffe_bringen_Cybersecurity-Dienstleister_ans_Limit.html",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5490,12 +5540,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ir-digt/ir-digt.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ir-queue.md"
+      ],
       "retrieved_at": "2026-12-23T15:47:27+00:00",
       "retrieved_from": "https://www.digitaltrends.com/computing/ai-fueled-hacks-are-getting-so-rampant-that-cybersecurity-firms-are-leaving-victims-to-fend-for-themselves/",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5515,12 +5567,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ir-infow/ir-infow.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ir-queue.md"
+      ],
       "retrieved_at": "2026-12-23T15:47:26+00:00",
       "retrieved_from": "https://www.informationweek.com/incident-response/how-cios-can-avoid-the-incident-response-bottleneck",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5540,12 +5594,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/oldcastle/oldcastle.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/oldcastle.md"
+      ],
       "retrieved_at": "2026-12-23T15:43:56+00:00",
       "retrieved_from": "https://aws.amazon.com/blogs/industries/how-oldcastle-apg-automates-13-million-order-lines-with-amazon-bedrock/",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5565,12 +5621,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ibm-emea/ibm-emea.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ibm-governance.md"
+      ],
       "retrieved_at": "2026-12-23T15:45:57+00:00",
       "retrieved_from": "https://it.newsroom.ibm.com/studio-ibm-incidenti-AI",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5590,12 +5648,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/nsport/nsport.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/nsport.md"
+      ],
       "retrieved_at": "2026-12-23T15:43:56+00:00",
       "retrieved_from": "https://www.blic.rs/biznis/tech/kako-je-vestacka-inteligencija-skratila-dva-dana-posla-na-dva-sata-regionalni-gigant/j69llxv",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом, текст перечитан.",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
@@ -5615,7 +5675,9 @@
       "existing_scope": null,
       "delivery": "_translations/inbox/flung-paper.ru.md",
       "destination": "_documents/originals/flung-paper/flung-paper.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/flung.md"
+      ],
       "retrieved_at": "2026-12-23T15:51:54+00:00",
       "retrieved_from": "https://arxiv.org/pdf/2612.06003",
       "original_check": {
@@ -5641,12 +5703,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/tulu-paper/tulu-paper.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/dr-tulu2.md"
+      ],
       "retrieved_at": "2026-12-23T15:51:54+00:00",
       "retrieved_from": "https://allenai.org/papers/dr-tulu2",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF.",
+        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "pages": 32,
@@ -5667,12 +5731,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/nextron/nextron.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/nextron.md"
+      ],
       "retrieved_at": "2026-12-23T15:51:54+00:00",
       "retrieved_from": "https://arxiv.org/pdf/2612.20313",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF.",
+        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "pages": 20,
@@ -5693,12 +5759,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/neuro-code/neuro-code.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/code-to-weights.md"
+      ],
       "retrieved_at": "2026-12-23T15:51:54+00:00",
       "retrieved_from": "https://arxiv.org/pdf/2612.25465",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF.",
+        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "pages": 18,
@@ -5719,12 +5787,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/mutuna/mutuna.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/mu-tuna.md"
+      ],
       "retrieved_at": "2026-12-23T15:51:54+00:00",
       "retrieved_from": "https://arxiv.org/pdf/2612.06529",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF.",
+        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "pages": 29,
@@ -5745,16 +5815,123 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/agent-incidents/agent-incidents.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/agent-incident-reports.md"
+      ],
       "retrieved_at": "2026-12-23T15:51:54+00:00",
       "retrieved_from": "https://arxiv.org/pdf/2609.24515",
       "original_check": {
         "verdict": "complete",
-        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF.",
+        "note": "Структура, ссылки на литературу, таблицы и числа сверены с PDF скриптом, рисунки вставлены из PDF. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-23"
       },
       "pages": 12,
       "translated": "2026-12-23"
+    },
+    {
+      "id": "dhir2-card",
+      "status": "translated",
+      "source_card": "_sources/dhir2-card.md",
+      "language": "en",
+      "original_title": "Dhīr 2B",
+      "source_date": "2026-11-05",
+      "source_url": "https://huggingface.co/zenteiq-ai/Dhir-2B",
+      "original_path": "_documents/originals/dhir2-card/dhir2-card.original.md",
+      "sha256": "afc5cacb741c612eede4408e4d44105e5b44fae5cec9c727ac1d8628834dd7db",
+      "also_at": [],
+      "existing_translation": "_documents/originals/dhir2-card/dhir2-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
+      "destination": "_documents/originals/dhir2-card/dhir2-card.ru.md",
+      "articles": [
+        "articles/2026/dhir.md"
+      ],
+      "retrieved_at": "2026-12-23T16:23:46+00:00",
+      "retrieved_from": "https://huggingface.co/zenteiq-ai/Dhir-2B/resolve/main/README.md",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Переводчик перечитал текст.",
+        "checked": "2026-12-23"
+      },
+      "translated": "2026-12-23"
+    },
+    {
+      "id": "dhir5-card",
+      "status": "translated",
+      "source_card": "_sources/dhir5-card.md",
+      "language": "en",
+      "original_title": "Dhīr 5B MoE",
+      "source_date": "2026-11-05",
+      "source_url": "https://huggingface.co/zenteiq-ai/Dhir-5B-A1.7B",
+      "original_path": "_documents/originals/dhir5-card/dhir5-card.original.md",
+      "sha256": "569db7836ebcbf9ec488eaacb91296de66f541f87d5d68a78f24d104f7694dfb",
+      "also_at": [],
+      "existing_translation": "_documents/originals/dhir5-card/dhir5-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
+      "destination": "_documents/originals/dhir5-card/dhir5-card.ru.md",
+      "articles": [
+        "articles/2026/dhir.md"
+      ],
+      "retrieved_at": "2026-12-23T16:23:46+00:00",
+      "retrieved_from": "https://huggingface.co/zenteiq-ai/Dhir-5B-A1.7B/resolve/main/README.md",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Структура, ссылки, рисунки, таблицы, код и числа сверены с оригиналом скриптом. Переводчик перечитал текст.",
+        "checked": "2026-12-23"
+      },
+      "translated": "2026-12-23"
+    },
+    {
+      "id": "doc-64f871a853d0",
+      "status": "ready",
+      "source_card": "_sources/beam-blog.md",
+      "language": "en",
+      "original_title": "Beam Model Technical Report",
+      "source_date": null,
+      "source_url": "https://arxiv.org/abs/2611.26358",
+      "original_path": "_documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf",
+      "sha256": "1a5856b85509fe9b49ae35003f2ae0b1a770947ad0c68400739f54f54e0acc7d",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/doc-64f871a853d0.ru.md",
+      "destination": "_documents/originals/doc-64f871a853d0/doc-64f871a853d0.ru.md",
+      "articles": [
+        "articles/2026/beam.md"
+      ],
+      "retrieved_at": "2026-12-23T16:27:16+00:00",
+      "retrieved_from": "https://arxiv.org/pdf/2611.26358",
+      "original_check": {
+        "verdict": "complete",
+        "note": "PDF целиком. Текстовая копия сделана для поиска, рисунки и формулы смотрите в PDF",
+        "checked": "2026-12-23"
+      },
+      "pages": 156
+    },
+    {
+      "id": "doc-e76e6de141f2",
+      "status": "ready",
+      "source_card": "_sources/arxiv-oai.md",
+      "language": "en",
+      "original_title": "Open Archives Initiative (OAI)",
+      "source_date": null,
+      "source_url": "https://info.arxiv.org/help/oa/index.html",
+      "original_path": "_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.original.md",
+      "sha256": "c429fd5750793d63e75db3c700465b493ce22dd29b93c8b642d2f96f532dbf45",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/doc-e76e6de141f2.ru.md",
+      "destination": "_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-23T16:27:15+00:00",
+      "retrieved_from": "https://info.arxiv.org/help/oa/index.html",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Справка arXiv целиком: порядок сбора метаданных и история изменений",
+        "checked": "2026-12-23"
+      }
     }
   ]
 }

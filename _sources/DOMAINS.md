@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-23 в реестре 2847 адресов по 107 доменам. Ссылок с локальным файлом, включая метаданные — 2838. Без файла — 9, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-23 в реестре 2858 адресов по 107 доменам. Ссылок с локальным файлом, включая метаданные — 2851. Без файла — 7, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -24,7 +24,7 @@ generated_by: domains.py
 | [about.fb.com](about.fb.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [allenai.org](allenai.org.md) | 10 | 10 | 0 | 0 | 0 |
 | [api-docs.deepseek.com](api-docs.deepseek.com.md) | 15 | 15 | 0 | 0 | 0 |
-| [arxiv.org](arxiv.org.md) | 108 | 107 | 0 | 0 | 1 |
+| [arxiv.org](arxiv.org.md) | 108 | 108 | 0 | 0 | 0 |
 | [assets.claude.com](assets.claude.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [aws.amazon.com](aws.amazon.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [blog.github.com](blog.github.com.md) | 1 | 1 | 0 | 0 | 0 |
@@ -52,9 +52,9 @@ generated_by: domains.py
 | [github.com](github.com.md) | 2184 | 2184 | 0 | 0 | 0 |
 | [habr.com](habr.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [habrastorage.org](habrastorage.org.md) | 20 | 20 | 0 | 0 | 0 |
-| [huggingface.co](huggingface.co.md) | 83 | 83 | 0 | 0 | 0 |
+| [huggingface.co](huggingface.co.md) | 94 | 94 | 0 | 0 | 0 |
 | [images.ctfassets.net](images.ctfassets.net.md) | 17 | 17 | 0 | 0 | 0 |
-| [info.arxiv.org](info.arxiv.org.md) | 1 | 0 | 0 | 0 | 1 |
+| [info.arxiv.org](info.arxiv.org.md) | 1 | 1 | 0 | 0 | 0 |
 | [intranetproxy.alipay.com](intranetproxy.alipay.com.md) | 3 | 3 | 0 | 0 | 0 |
 | [intrascope.app](intrascope.app.md) | 1 | 1 | 0 | 0 | 0 |
 | [ir.kuaishou.com](ir.kuaishou.com.md) | 1 | 1 | 0 | 0 | 0 |
@@ -128,7 +128,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 2847 | 2838 | 4 | 0 | 9 |
+| **Всего** | 2858 | 2851 | 4 | 0 | 7 |
 
 ## Границы учёта
 
