@@ -10,17 +10,17 @@
     "2026-12-20"
   ],
   "current_through_by_feed": {
-    "nlp_arxiv_daily": "2026-12-17",
+    "nlp_arxiv_daily": "2026-12-20",
     "spicyapi_changelog": "2026-12-20",
     "kovapi_launches": "2026-12-20",
     "hf_model_watcher_snapshot": "2026-12-20",
     "ghlists_last_csv_utc": "2026-12-20T21:21:06Z",
-    "civitai_direct": null,
+    "civitai_direct": "2026-12-20",
     "cv_arxiv_daily": "2026-12-18"
   },
   "catalog_snapshots": {
-    "monologg/nlp-arxiv-daily": "a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22",
-    "Vincentqyw/cv-arxiv-daily": "389dd8175c9c2f26ce93c22ac6d6e386d23d166d",
+    "monologg/nlp-arxiv-daily": "8f689f52a8c53e4dd956726326879a7fbada10bb",
+    "Vincentqyw/cv-arxiv-daily": "04d027e314a3aece99f89e8085682366c608f1dc",
     "GHLists/new-huggingface-models": "c96175b40c74f97511b673d30386512529370b83",
     "arielshakaramiro/hf-model-watcher": "d98a521635b9ee1452405169fcaf3000e39a3863"
   },
@@ -143,10 +143,10 @@
     "2026-W51": {
       "articles": 18,
       "models": 374,
-      "papers": 1527,
+      "papers": 2375,
       "events": 14,
       "additional_hf": 26558,
-      "civitai": 3781,
+      "civitai": 3799,
       "watcher_extra": 12,
       "kie_events": 9,
       "kie_new_routes": 2
@@ -203,8 +203,8 @@
     "articles": 58,
     "week_indexes": 14,
     "models_and_routes": 3371,
-    "arxiv_ids": 28685,
-    "code_links": 2653,
+    "arxiv_ids": 29533,
+    "code_links": 2710,
     "provider_events": 192,
     "primary_search_queries": 216,
     "search_hits_before_deduplication": 2285,
@@ -212,7 +212,7 @@
     "unverified_search_links": 1185,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
-    "model_cards_in_git": 329784
+    "model_cards_in_git": 329802
   },
   "ghlists": {
     "files": 2096,
@@ -247,11 +247,11 @@
     "latest_capture_commit": "584c8c29c8a6a06cd1923458a99af0cf049399c5"
   },
   "civitai_w51": {
-    "models": 3781,
-    "catalog": 3781,
-    "media": 3781,
-    "lora": 3595,
-    "versions": 4413,
+    "models": 3799,
+    "catalog": 3799,
+    "media": 3799,
+    "lora": 3612,
+    "versions": 4431,
     "nsfw": 69
   },
   "latest_interval": [

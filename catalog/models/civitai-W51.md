@@ -10,7 +10,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 
 [Выпуск](../../weeks/2026-W51.md) · [Источник и границы](../../_sources/civitai-w51.md)
 
-3 781 карточка, 4 413 версий. По времени публикации версии в Москве. В скобках указан ID версии.
+3 799 карточек, 4 431 версия. По времени публикации версии в Москве. В скобках указан ID версии.
 
 ## [2026-12-14](civitai-2026-12-14.md) · 632 версий
 
@@ -647,7 +647,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3083898](../../_llms/civitai--3083898/index.md) (3517513) · LoRA
 - [3083902](../../_llms/civitai--3083902/index.md) (3517520) · LoRA
 
-## [2026-12-15](civitai-2026-12-15.md) · 657 версий
+## [2026-12-15](civitai-2026-12-15.md) · 658 версий
 
 - [2220](../../_llms/civitai--2220/index.md) (3517626)
 - [267671](../../_llms/civitai--267671/index.md) (3517897) · LoRA
@@ -917,6 +917,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3083985](../../_llms/civitai--3083985/index.md) (3517647) · LoRA
 - [3083986](../../_llms/civitai--3083986/index.md) (3517648) · LoRA
 - [3083987](../../_llms/civitai--3083987/index.md) (3517656) · LoRA
+- [3083988](../../_llms/civitai--3083988/index.md) (3517651) · LoRA
 - [3083989](../../_llms/civitai--3083989/index.md) (3517652) · LoRA
 - [3083995](../../_llms/civitai--3083995/index.md) (3517662) · LoRA
 - [3083997](../../_llms/civitai--3083997/index.md) (3517665) · LoRA
@@ -1945,7 +1946,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3085763](../../_llms/civitai--3085763/index.md) (3520395) · LoRA
 - [3085765](../../_llms/civitai--3085765/index.md) (3520396) · LoRA
 
-## [2026-12-17](civitai-2026-12-17.md) · 600 версий
+## [2026-12-17](civitai-2026-12-17.md) · 601 версий
 
 - [111945](../../_llms/civitai--111945/index.md) (3521364) · LoRA
 - [118734](../../_llms/civitai--118734/index.md) (3477153) · LoRA
@@ -2244,6 +2245,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3086007](../../_llms/civitai--3086007/index.md) (3520766) · LoRA
 - [3086016](../../_llms/civitai--3086016/index.md) (3520778) · LoRA
 - [3086034](../../_llms/civitai--3086034/index.md) (3520799) · LoRA
+- [3086040](../../_llms/civitai--3086040/index.md) (3520810) · LoRA
 - [3086042](../../_llms/civitai--3086042/index.md) (3520818) · LoRA
 - [3086047](../../_llms/civitai--3086047/index.md) (3520824) · LoRA
 - [3086048](../../_llms/civitai--3086048/index.md) (3520825) · LoRA
@@ -2548,7 +2550,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3086688](../../_llms/civitai--3086688/index.md) (3521797) · LoRA
 - [3086700](../../_llms/civitai--3086700/index.md) (3521811) · LoRA
 
-## [2026-12-18](civitai-2026-12-18.md) · 610 версий
+## [2026-12-18](civitai-2026-12-18.md) · 612 версий
 
 - [200329](../../_llms/civitai--200329/index.md) (3522587) · LoRA
 - [320280](../../_llms/civitai--320280/index.md) (3364972) · LoRA
@@ -2890,6 +2892,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3086875](../../_llms/civitai--3086875/index.md) (3522086) · LoRA
 - [3086876](../../_llms/civitai--3086876/index.md) (3522087) · LoRA
 - [3086881](../../_llms/civitai--3086881/index.md) (3522097) · LoRA · NSFW
+- [3086885](../../_llms/civitai--3086885/index.md) (3522107) · LoRA
 - [3086886](../../_llms/civitai--3086886/index.md) (3522108) · LoRA
 - [3086886](../../_llms/civitai--3086886/index.md) (3522112) · LoRA
 - [3086886](../../_llms/civitai--3086886/index.md) (3522117) · LoRA
@@ -3124,6 +3127,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3087452](../../_llms/civitai--3087452/index.md) (3522929) · LoRA
 - [3087455](../../_llms/civitai--3087455/index.md) (3522927) · LoRA
 - [3087458](../../_llms/civitai--3087458/index.md) (3522935) · LoRA
+- [3087459](../../_llms/civitai--3087459/index.md) (3522934) · LoRA
 - [3087461](../../_llms/civitai--3087461/index.md) (3522938) · LoRA
 - [3087462](../../_llms/civitai--3087462/index.md) (3522939) · LoRA
 - [3087465](../../_llms/civitai--3087465/index.md) (3522944) · LoRA
@@ -3161,7 +3165,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3087565](../../_llms/civitai--3087565/index.md) (3523106) · LoRA
 - [3087566](../../_llms/civitai--3087566/index.md) (3523110) · LoRA
 
-## [2026-12-19](civitai-2026-12-19.md) · 616 версий
+## [2026-12-19](civitai-2026-12-19.md) · 625 версий
 
 - [136469](../../_llms/civitai--136469/index.md) (3523931) · LoRA
 - [136469](../../_llms/civitai--136469/index.md) (3524022) · LoRA
@@ -3256,6 +3260,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [2796678](../../_llms/civitai--2796678/index.md) (3523152) · LoRA
 - [2802267](../../_llms/civitai--2802267/index.md) (3524223) · LoRA
 - [2821661](../../_llms/civitai--2821661/index.md) (3523201) · LoRA
+- [2838831](../../_llms/civitai--2838831/index.md) (3523965) · LoRA
 - [2850880](../../_llms/civitai--2850880/index.md) (3496289) · NSFW
 - [2863183](../../_llms/civitai--2863183/index.md) (3497386) · LoRA
 - [2873039](../../_llms/civitai--2873039/index.md) (3523706) · LoRA
@@ -3272,6 +3277,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [2974521](../../_llms/civitai--2974521/index.md) (3524047)
 - [2987568](../../_llms/civitai--2987568/index.md) (3387365) · LoRA
 - [2993227](../../_llms/civitai--2993227/index.md) (3523442) · LoRA
+- [3005653](../../_llms/civitai--3005653/index.md) (3524037) · LoRA
 - [3005883](../../_llms/civitai--3005883/index.md) (3498629) · LoRA
 - [3009760](../../_llms/civitai--3009760/index.md) (3511939)
 - [3010139](../../_llms/civitai--3010139/index.md) (3524210) · LoRA
@@ -3311,6 +3317,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3071463](../../_llms/civitai--3071463/index.md) (3498707) · LoRA
 - [3071559](../../_llms/civitai--3071559/index.md) (3524299) · LoRA · NSFW
 - [3072361](../../_llms/civitai--3072361/index.md) (3501283) · LoRA
+- [3072821](../../_llms/civitai--3072821/index.md) (3524036)
 - [3072825](../../_llms/civitai--3072825/index.md) (3500728) · LoRA
 - [3073555](../../_llms/civitai--3073555/index.md) (3501795) · LoRA · NSFW
 - [3074059](../../_llms/civitai--3074059/index.md) (3523564) · LoRA
@@ -3514,6 +3521,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3087781](../../_llms/civitai--3087781/index.md) (3523446) · LoRA
 - [3087783](../../_llms/civitai--3087783/index.md) (3523452) · LoRA
 - [3087784](../../_llms/civitai--3087784/index.md) (3523454) · LoRA
+- [3087785](../../_llms/civitai--3087785/index.md) (3523455) · LoRA
 - [3087786](../../_llms/civitai--3087786/index.md) (3523457) · LoRA
 - [3087791](../../_llms/civitai--3087791/index.md) (3523466) · LoRA
 - [3087793](../../_llms/civitai--3087793/index.md) (3523468) · LoRA
@@ -3598,7 +3606,9 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3087967](../../_llms/civitai--3087967/index.md) (3523722) · LoRA
 - [3087968](../../_llms/civitai--3087968/index.md) (3523723) · LoRA
 - [3087970](../../_llms/civitai--3087970/index.md) (3523734) · LoRA
+- [3087971](../../_llms/civitai--3087971/index.md) (3523735) · LoRA
 - [3087973](../../_llms/civitai--3087973/index.md) (3523737) · LoRA
+- [3087974](../../_llms/civitai--3087974/index.md) (3523740) · LoRA
 - [3087979](../../_llms/civitai--3087979/index.md) (3523747) · LoRA
 - [3087984](../../_llms/civitai--3087984/index.md) (3523754) · LoRA
 - [3087991](../../_llms/civitai--3087991/index.md) (3523762) · LoRA
@@ -3709,17 +3719,20 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3088269](../../_llms/civitai--3088269/index.md) (3524219) · LoRA
 - [3088272](../../_llms/civitai--3088272/index.md) (3524217) · LoRA
 - [3088274](../../_llms/civitai--3088274/index.md) (3524222) · LoRA
+- [3088278](../../_llms/civitai--3088278/index.md) (3524221) · LoRA
 - [3088281](../../_llms/civitai--3088281/index.md) (3524230) · LoRA
 - [3088282](../../_llms/civitai--3088282/index.md) (3524235) · LoRA
 - [3088283](../../_llms/civitai--3088283/index.md) (3524234) · LoRA
 - [3088285](../../_llms/civitai--3088285/index.md) (3524236) · LoRA
 - [3088287](../../_llms/civitai--3088287/index.md) (3524238) · LoRA
 - [3088290](../../_llms/civitai--3088290/index.md) (3524241) · LoRA
+- [3088291](../../_llms/civitai--3088291/index.md) (3524243) · LoRA
 - [3088292](../../_llms/civitai--3088292/index.md) (3524244) · LoRA
 - [3088294](../../_llms/civitai--3088294/index.md) (3524246) · LoRA
 - [3088296](../../_llms/civitai--3088296/index.md) (3524253) · LoRA
 - [3088297](../../_llms/civitai--3088297/index.md) (3524251) · LoRA
 - [3088298](../../_llms/civitai--3088298/index.md) (3524254) · LoRA
+- [3088301](../../_llms/civitai--3088301/index.md) (3524257) · LoRA
 - [3088302](../../_llms/civitai--3088302/index.md) (3524258) · LoRA
 - [3088305](../../_llms/civitai--3088305/index.md) (3524261) · LoRA
 - [3088307](../../_llms/civitai--3088307/index.md) (3524263) · LoRA
@@ -3780,7 +3793,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3088507](../../_llms/civitai--3088507/index.md) (3524543) · LoRA
 - [3088510](../../_llms/civitai--3088510/index.md) (3524544) · LoRA
 
-## [2026-12-20](civitai-2026-12-20.md) · 663 версий
+## [2026-12-20](civitai-2026-12-20.md) · 668 версий
 
 - [267750](../../_llms/civitai--267750/index.md) (3525951) · LoRA
 - [267983](../../_llms/civitai--267983/index.md) (3526014) · LoRA
@@ -4015,6 +4028,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3088509](../../_llms/civitai--3088509/index.md) (3524546) · LoRA
 - [3088513](../../_llms/civitai--3088513/index.md) (3524554) · LoRA
 - [3088516](../../_llms/civitai--3088516/index.md) (3524560) · LoRA
+- [3088518](../../_llms/civitai--3088518/index.md) (3524570) · LoRA
 - [3088519](../../_llms/civitai--3088519/index.md) (3524573) · LoRA
 - [3088522](../../_llms/civitai--3088522/index.md) (3524580) · LoRA
 - [3088524](../../_llms/civitai--3088524/index.md) (3524582) · LoRA
@@ -4150,6 +4164,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3088842](../../_llms/civitai--3088842/index.md) (3525035) · LoRA
 - [3088845](../../_llms/civitai--3088845/index.md) (3525038) · LoRA
 - [3088846](../../_llms/civitai--3088846/index.md) (3525040)
+- [3088848](../../_llms/civitai--3088848/index.md) (3525044) · LoRA
 - [3088860](../../_llms/civitai--3088860/index.md) (3525060) · LoRA
 - [3088862](../../_llms/civitai--3088862/index.md) (3525061) · LoRA
 - [3088862](../../_llms/civitai--3088862/index.md) (3525080) · LoRA
@@ -4212,6 +4227,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3088978](../../_llms/civitai--3088978/index.md) (3525227) · LoRA
 - [3088980](../../_llms/civitai--3088980/index.md) (3525230) · LoRA
 - [3088982](../../_llms/civitai--3088982/index.md) (3525231) · LoRA
+- [3088983](../../_llms/civitai--3088983/index.md) (3525234) · LoRA
 - [3088984](../../_llms/civitai--3088984/index.md) (3525235) · LoRA
 - [3088988](../../_llms/civitai--3088988/index.md) (3525254) · LoRA
 - [3088995](../../_llms/civitai--3088995/index.md) (3525247) · LoRA
@@ -4286,6 +4302,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3089101](../../_llms/civitai--3089101/index.md) (3525424) · LoRA
 - [3089102](../../_llms/civitai--3089102/index.md) (3525427) · LoRA
 - [3089103](../../_llms/civitai--3089103/index.md) (3525430) · LoRA
+- [3089104](../../_llms/civitai--3089104/index.md) (3525432) · LoRA
 - [3089105](../../_llms/civitai--3089105/index.md) (3525436) · LoRA
 - [3089105](../../_llms/civitai--3089105/index.md) (3525437) · LoRA
 - [3089105](../../_llms/civitai--3089105/index.md) (3525440) · LoRA
@@ -4318,6 +4335,7 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 - [3089168](../../_llms/civitai--3089168/index.md) (3525555) · LoRA
 - [3089172](../../_llms/civitai--3089172/index.md) (3525560) · LoRA
 - [3089174](../../_llms/civitai--3089174/index.md) (3525562) · LoRA
+- [3089176](../../_llms/civitai--3089176/index.md) (3525565) · LoRA
 - [3089181](../../_llms/civitai--3089181/index.md) (3525576) · LoRA
 - [3089184](../../_llms/civitai--3089184/index.md) (3525572) · LoRA
 - [3089189](../../_llms/civitai--3089189/index.md) (3525587) · LoRA

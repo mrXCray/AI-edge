@@ -2535,5 +2535,15 @@
     "bytes": 1538551,
     "basis": "DeepSeek · новость о V4.1-Flash-1214, ролик · права у издателя, копия для личного архива",
     "added": "2026-12-23"
+  },
+  {
+    "path": "_documents/feeds/catalogs/8f689f52a8c5/nlp-arxiv-daily-web.json",
+    "url": "https://github.com/monologg/nlp-arxiv-daily/blob/8f689f52a8c53e4dd956726326879a7fbada10bb/docs/nlp-arxiv-daily-web.json",
+    "author": "monologg",
+    "sha256": "ec979bc28244a442910228c4b4f6dd6c9e45eee2f54d236648ca0772cf4f4ae2",
+    "bytes": 4195431,
+    "basis": "Снимок публичного каталога",
+    "added": "2026-12-23",
+    "retrieved_at": "2026-12-23T13:57:55+00:00"
   }
 ]

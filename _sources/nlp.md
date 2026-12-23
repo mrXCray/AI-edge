@@ -8,6 +8,7 @@ sources:
 - https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-10.json
 - https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-11.json
 - https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/nlp-arxiv-daily-web.json
+- https://github.com/monologg/nlp-arxiv-daily/blob/8f689f52a8c53e4dd956726326879a7fbada10bb/docs/nlp-arxiv-daily-web.json
 tags:
 - source
 - catalog
@@ -19,12 +20,15 @@ tags:
 
 В четырёх снимках найдено 28198 различных arXiv ID за выбранный период. Последний месяц взят из текущего файла. Указатель даёт дату, исходное название, рубрики и ссылки. Тематические метки требуют проверки. Дата arXiv может предшествовать анонсу команды.
 
+23 декабря взята новая редакция текущего месяца. За 14–20 декабря добавлено 848 работ, в том числе все за 19 и 20 декабря. Работы за 21 и 22 декабря относятся к W52.
+
 ## Исходные данные
 
 - [2026-09.json](https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-09.json)
 - [2026-10.json](https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-10.json)
 - [2026-11.json](https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-11.json)
 - [nlp-arxiv-daily-web.json](https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/nlp-arxiv-daily-web.json)
+- [nlp-arxiv-daily-web.json](https://github.com/monologg/nlp-arxiv-daily/blob/8f689f52a8c53e4dd956726326879a7fbada10bb/docs/nlp-arxiv-daily-web.json) · снимок 23 декабря, 1–22 декабря
 
 ## Где используется
 
@@ -41,10 +45,10 @@ tags:
 - [2026-W48 · 2326](../catalog/papers/2026-W48.md)
 - [2026-W49 · 2659](../catalog/papers/2026-W49.md)
 - [2026-W50 · 2248](../catalog/papers/2026-W50.md)
-- [2026-W51 · 1481](../catalog/papers/2026-W51.md)
+- [2026-W51 · 2375](../catalog/papers/2026-W51.md)
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [JSON · 2026-09.json](../_documents/feeds/catalogs/2026-09.json) · [JSON · 2026-10.json](../_documents/feeds/catalogs/2026-10.json) · [JSON · 2026-11.json](../_documents/feeds/catalogs/2026-11.json) · [JSON · nlp-arxiv-daily-web.json](../_documents/feeds/catalogs/nlp-arxiv-daily-web.json)
+[github.com](github.com.md) · [JSON · 2026-09.json](../_documents/feeds/catalogs/2026-09.json) · [JSON · 2026-10.json](../_documents/feeds/catalogs/2026-10.json) · [JSON · 2026-11.json](../_documents/feeds/catalogs/2026-11.json) · [JSON · nlp-arxiv-daily-web.json](../_documents/feeds/catalogs/nlp-arxiv-daily-web.json) · [JSON · nlp-arxiv-daily-web.json](../_documents/feeds/catalogs/8f689f52a8c5/nlp-arxiv-daily-web.json)
 <!-- /source-ledger -->
