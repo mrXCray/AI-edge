@@ -570,13 +570,21 @@
     "attempts": [],
     "page_title": "TESLA — Alati za srpski jezik",
     "format": "web_text",
-    "characters": 855,
-    "response_sha256": "1753b919b95517cd86c6a0f9a9f77e14ec953f302c3b5d4d2870b786c9f7f9c9",
-    "sha256": "bcbb03e3a6bf7588202840efe4edd615cd2ff723754a2ab3e0d3a86b2b4c1840",
-    "bytes": 926,
-    "path": "_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.original.md",
+    "characters": 3999,
+    "response_sha256": "daca6b43bbdd85a100db5d31e2bd3a437b10a987fd2c5bdc79f04efbe55b1714",
+    "sha256": "c40be237ae690384fba3f0e71964a4cb6deeaed54c49413c48087479cd633b1c",
+    "bytes": 4071,
+    "path": "_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.c40be237ae69.original.md",
     "retrieved_from": "https://portal.tesla.rgf.bg.ac.rs/",
-    "retrieved_at": "2026-12-19T23:26:40+00:00"
+    "retrieved_at": "2026-12-23T13:23:52+00:00",
+    "checked": "2026-12-23",
+    "previous": [
+      {
+        "path": "_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.original.md",
+        "sha256": "bcbb03e3a6bf7588202840efe4edd615cd2ff723754a2ab3e0d3a86b2b4c1840",
+        "retrieved_at": "2026-12-19T23:26:40+00:00"
+      }
+    ]
   },
   {
     "id": "doc-3f455940d12d",

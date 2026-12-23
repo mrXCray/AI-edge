@@ -129,7 +129,7 @@ generated_by: pages.py
 | [docs.kie.ai/market/seedream/5-flash-text-to-image](_documents/originals/doc-f187c15596d8/doc-f187c15596d8.original.md) | [Kie.ai · Журнал обновлений API](_sources/kie-log.md) | 1 779 |
 | [huggingface.co/datasets/OpenMOSS-Team/RealLayoutArena](_documents/originals/doc-db1ba8254678/doc-db1ba8254678.original.md) | [Релизы, контрольные точки и тесты генератора](_sources/mossrepo.md) | 338 |
 | [huggingface.co/datasets/OpenMOSS-Team/LongLongTextBench](_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md) | [Релизы, контрольные точки и тесты генератора](_sources/mossrepo.md) | 694 |
-| [TESLA — Alati za srpski jezik](_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.original.md) | [Новые модели и инструменты TESLA для сербского языка](_sources/tsl.md) | 122 |
+| [TESLA — Alati za srpski jezik](_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.c40be237ae69.original.md) | [Новые модели и инструменты TESLA для сербского языка](_sources/tsl.md) | 580 |
 | [tesla.rgf.bg.ac.rs/](_documents/originals/doc-710dbed34865/doc-710dbed34865.original.md) | [Новые модели и инструменты TESLA для сербского языка](_sources/tsl.md) | 427 |
 
 ## Кандидаты в новости · 1 185

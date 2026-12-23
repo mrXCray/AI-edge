@@ -47,7 +47,7 @@ revised: '2026-12-23'
 > - [XLMali: карточка компактного энкодера](../../_documents/originals/xm/xm.ru.md) · перевод с сербского · 4 мин · [оригинал](../../_documents/originals/xm/xm.original.md)
 > - [Tesla 81: карточка модели заполнения пропусков (fill-mask)](../../_documents/originals/t81/t81.ru.md) · перевод с сербского · 2 мин · [оригинал](../../_documents/originals/t81/t81.original.md)
 > - [tesla.rgf.bg.ac.rs](../../_documents/originals/doc-710dbed34865/doc-710dbed34865.original.md) · оригинал, перевода пока нет
-> - [portal.tesla.rgf.bg.ac.rs](../../_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.original.md) · оригинал, перевода пока нет
+> - [TESLA — Alati za srpski jezik](../../_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.c40be237ae69.original.md) · оригинал, перевода пока нет
 > - [Сербские языковые ресурсы и векторные модели](../../_documents/originals/srhf/srhf.original.md) · снимок ленты или каталога
 <!-- /read -->
 

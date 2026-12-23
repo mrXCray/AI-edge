@@ -32,6 +32,8 @@ def book_files():
         for item in names:
             yield Path(folder)/item
 
+files = set()  # абсолютные пути файлов книги: ссылка на такой файл не требует обращения к диску
+
 todo = []
 for path in book_files():
     if not path.is_file() or '.git' in path.parts:
@@ -39,6 +41,7 @@ for path in book_files():
     name = path.relative_to(ROOT).as_posix()
     check(name.casefold() not in seen, 'конфликт регистра с ' + seen.get(name.casefold(), ''))
     seen[name.casefold()] = name
+    files.add(str(path))
     check(path.suffix.lower() not in {'.zip','.7z','.rar','.tar','.tgz','.gz','.xz','.bz2','.zst'}, 'архив вместо открытых файлов')
     todo.append(path)
 
@@ -94,8 +97,10 @@ def inspect(paths):
         text = re.sub(r'```.*?```|`[^`\n]*`','',text,flags=re.S)
         for ref in re.findall(r'\]\(([^)\n]+)\)',text):
             if ref.startswith(('http://','https://','#','mailto:')): continue
-            q = (path.parent/unquote(ref.split('#')[0])).resolve()
-            check(q.is_relative_to(ROOT) and q.is_file(), 'битая ссылка '+ref)
+            q = os.path.normpath(f"{path.parent}/{unquote(ref.split('#')[0])}")
+            if q not in files:
+                q = Path(q).resolve()
+                check(q.is_relative_to(ROOT) and q.is_file(), 'битая ссылка '+ref)
         for ref in re.findall(r'\[\[([^#|\]]+)',text):
             q = (ROOT/ref)
             check(q.is_file() or (ROOT/(ref+'.md')).is_file(), 'битая wikilink '+ref)
