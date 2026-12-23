@@ -91,7 +91,7 @@ SHA-256 `6fe449a36f8c7aed4e01cfec57dbfe44db8c964086d105595903874a56caffa1`
 | `charm` | статья CHARM | 18 | [перевод](../_documents/originals/charm/charm.ru.md) |
 | `italy` | отчёт Istat | 6 | [перевод](../_documents/originals/italy/italy.ru.md) |
 | `jpaper` | статья jina-decision-v1 | 2 | [перевод](../_documents/originals/jpaper/jpaper.ru.md) |
-| `kimipdf` | отчёт Kimi K3 | 16 | [перевод](../_documents/kimi-k3-2026-08.full.ru.md) |
+| `kimipdf` | отчёт Kimi K3 | 17 | [перевод](../_documents/kimi-k3-2026-08.full.ru.md) |
 | `mossreport` | отчёт MOSS-Image | 10 | [перевод](../_documents/originals/mossreport/mossreport.ru.md) |
 | `not-paper` | статья Network of Theseus | 10 | [перевод](../_documents/originals/not-paper/not-paper.ru.md) |
 | `qwenpdf` | отчёт Qwen3.8-Flash-Next | 13 | [перевод](../_documents/qwen38-next-2026-08.full.ru.md) |

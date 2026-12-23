@@ -279,7 +279,6 @@
     },
     "held_for_rights": [],
     "next": [
-      "check-formulas",
       "retry-8-missing",
       "retry-4-unverified-pages"
     ],

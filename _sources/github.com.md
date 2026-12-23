@@ -103,6 +103,7 @@ generated_by: domains.py
 | [qwenpdf / tech_report.pdf#page=9](https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=9) | [fig05.png](../_media/qwenpdf/fig05.png) · [копия 2](../_media/qwenpdf/fig06.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [_media / overview.webp](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/showcase/overview.webp) | [moss-overview.webp](../_media/moss-overview.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [_media / teaser.webp](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/teaser.webp) | [moss-teaser.webp](../_media/moss-teaser.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [kimipdf / k3_tech_report.pdf#page=18](https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=18) | [eq17.png](../_media/kimipdf/eq17.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 
 ## Исходные CSV из GHLists
 

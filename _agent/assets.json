@@ -1602,6 +1602,14 @@
     "added": "2026-12-23"
   },
   {
+    "path": "_media/kimipdf/eq17.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=18",
+    "sha256": "79fc06259bce54c023a19827a901614f447f769c4be8244e2bc041d4d79f04c0",
+    "bytes": 17186,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, схема под формулой 17, стр. 18 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
     "path": "_media/qwenpdf/fig01.png",
     "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=2",
     "sha256": "2dd3d28496887799e541236ee903e379cb563a19879cefbe5ea9b491e2ba661f",
