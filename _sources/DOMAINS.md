@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-23 в реестре 2801 адресов по 105 доменам. Ссылок с локальным файлом, включая метаданные — 2793. Без файла — 8, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-23 в реестре 2803 адресов по 107 доменам. Ссылок с локальным файлом, включая метаданные — 2794. Без файла — 9, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -54,6 +54,7 @@ generated_by: domains.py
 | [habrastorage.org](habrastorage.org.md) | 20 | 20 | 0 | 0 | 0 |
 | [huggingface.co](huggingface.co.md) | 83 | 83 | 0 | 0 | 0 |
 | [images.ctfassets.net](images.ctfassets.net.md) | 17 | 17 | 0 | 0 | 0 |
+| [info.arxiv.org](info.arxiv.org.md) | 1 | 0 | 0 | 0 | 1 |
 | [intranetproxy.alipay.com](intranetproxy.alipay.com.md) | 3 | 3 | 0 | 0 | 0 |
 | [intrascope.app](intrascope.app.md) | 1 | 1 | 0 | 0 | 0 |
 | [ir.kuaishou.com](ir.kuaishou.com.md) | 1 | 1 | 0 | 0 | 0 |
@@ -72,6 +73,7 @@ generated_by: domains.py
 | [news.mit.edu](news.mit.edu.md) | 1 | 1 | 0 | 0 | 0 |
 | [news.siemens.com](news.siemens.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [neyrolearn.cloud](neyrolearn.cloud.md) | 3 | 3 | 0 | 0 | 0 |
+| [oaipmh.arxiv.org](oaipmh.arxiv.org.md) | 1 | 1 | 0 | 0 | 0 |
 | [omk.ru](omk.ru.md) | 1 | 1 | 0 | 0 | 0 |
 | [openai.com](openai.com.md) | 7 | 7 | 0 | 0 | 0 |
 | [portal.tesla.rgf.bg.ac.rs](portal.tesla.rgf.bg.ac.rs.md) | 1 | 1 | 0 | 0 | 0 |
@@ -126,7 +128,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 2801 | 2793 | 4 | 0 | 8 |
+| **Всего** | 2803 | 2794 | 4 | 0 | 9 |
 
 ## Границы учёта
 

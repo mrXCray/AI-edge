@@ -16,13 +16,15 @@
     "hf_model_watcher_snapshot": "2026-12-20",
     "ghlists_last_csv_utc": "2026-12-20T21:21:06Z",
     "civitai_direct": "2026-12-20",
-    "cv_arxiv_daily": "2026-12-18"
+    "cv_arxiv_daily": "2026-12-18",
+    "arxiv_oai_pmh": "2026-12-20"
   },
   "catalog_snapshots": {
     "monologg/nlp-arxiv-daily": "8f689f52a8c53e4dd956726326879a7fbada10bb",
     "Vincentqyw/cv-arxiv-daily": "04d027e314a3aece99f89e8085682366c608f1dc",
     "GHLists/new-huggingface-models": "c96175b40c74f97511b673d30386512529370b83",
-    "arielshakaramiro/hf-model-watcher": "d98a521635b9ee1452405169fcaf3000e39a3863"
+    "arielshakaramiro/hf-model-watcher": "d98a521635b9ee1452405169fcaf3000e39a3863",
+    "arXiv OAI-PMH": "2026-12-23T15:43:55Z"
   },
   "weeks": {
     "2026-W38": {
@@ -143,7 +145,7 @@
     "2026-W51": {
       "articles": 22,
       "models": 374,
-      "papers": 2375,
+      "papers": 4750,
       "events": 14,
       "additional_hf": 26558,
       "civitai": 3799,
@@ -166,8 +168,7 @@
   },
   "open_tasks": [
     "postponed-leads-w52",
-    "retry-attachments",
-    "expand-arxiv"
+    "retry-attachments"
   ],
   "lead_review": {
     "log_rows": 2627,
@@ -206,8 +207,8 @@
     "articles": 69,
     "week_indexes": 14,
     "models_and_routes": 3375,
-    "arxiv_ids": 29533,
-    "code_links": 2710,
+    "arxiv_ids": 31908,
+    "code_links": 2924,
     "provider_events": 192,
     "primary_search_queries": 216,
     "search_hits_before_deduplication": 2285,

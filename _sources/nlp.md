@@ -45,7 +45,7 @@ tags:
 - [2026-W48 · 2326](../catalog/papers/2026-W48.md)
 - [2026-W49 · 2659](../catalog/papers/2026-W49.md)
 - [2026-W50 · 2248](../catalog/papers/2026-W50.md)
-- [2026-W51 · 2375](../catalog/papers/2026-W51.md)
+- [2026-W51 · 4750](../catalog/papers/2026-W51.md)
 
 <!-- source-ledger -->
 ## Копии и доступ

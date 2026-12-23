@@ -4617,5 +4617,15 @@
     "bytes": 20268,
     "basis": "ACN · пример команд, рисунок 1 · права у издателя, копия для личного архива",
     "added": "2026-12-23"
+  },
+  {
+    "path": "_documents/feeds/catalogs/arxiv-20261223/w51.json",
+    "url": "https://oaipmh.arxiv.org/oai",
+    "author": "arXiv",
+    "sha256": "5615cec5e9107685dcea3a7d96f2ddbe6d37f11346e01fb80d8cdbc5d89997de",
+    "bytes": 604303,
+    "basis": "Метаданные arXiv, лицензия CC0. Выборка полей из ответов OAI-PMH",
+    "added": "2026-12-23",
+    "retrieved_at": "2026-12-23T15:43:55+00:00"
   }
 ]

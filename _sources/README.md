@@ -105,7 +105,7 @@ sources:
 
 ## Каталоги
 
-[NLP ArXiv Daily](nlp.md) · [CV ArXiv Daily](cv.md) · [HF Model Watcher](hf.md) · [GHLists](hours.md) · [SpicyAPI](spicy.md) · [KovAPI](kov.md)
+[Метаданные arXiv](arxiv-oai.md) · [NLP ArXiv Daily](nlp.md) · [CV ArXiv Daily](cv.md) · [HF Model Watcher](hf.md) · [GHLists](hours.md) · [SpicyAPI](spicy.md) · [KovAPI](kov.md)
 
 ## Русский
 
