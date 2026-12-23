@@ -28,9 +28,15 @@ history:
   provider: KovAPI
   version: null
   detail: Позиция в календаре запусков платформы
+- date: '2026-12-07'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Видео со звуком от 2 до 45 секунд, до 1080p. Генерация, образцы, правка и продолжение в одном запросе.'
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/happywan/video
 tags:
 - models
 - catalog
@@ -49,5 +55,6 @@ providers:
 
 ## История
 
+- [2026-12-07](../../catalog/services/2026-W50.md) · [Kie.ai](../../_sources/kie-log.md) · Видео со звуком от 2 до 45 секунд, до 1080p. Генерация, образцы, правка и продолжение в одном запросе. [Документация по анонсу](https://docs.kie.ai/market/happywan/video)
 - [2026-12-08](../../catalog/services/2026-W50.md) · [SpicyAPI](../../_sources/spicy.md) · Появились видеосцены со звуком длительностью до 45 секунд.
 - [2026-12-08](../../catalog/services/2026-W50.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.

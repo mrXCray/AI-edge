@@ -31,10 +31,16 @@ history:
 - date: '2026-11-04'
   event: related_publication
   note: articles/2026/kimi.md
+- date: '2026-09-23'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Контекст 1 048 576 токенов, вход с изображениями, три уровня рассуждения, вызов функций.'
 sources:
 - https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/README.md
 - https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf
 - https://huggingface.co/moonshotai/Kimi-K3
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/kimi/kimi-k3
 tags:
 - models
 - weights
@@ -66,3 +72,7 @@ readme: readme.md
 ## Упоминания и исследования
 
 - 2026-11-04 · [Kimi K3.1 Pro и стоимость первого токена на длинном контексте](../../articles/2026/kimi.md)
+
+## У провайдеров
+
+- [2026-09-23](../../catalog/services/2026-W39.md) · [Kie.ai](../../_sources/kie-log.md) · Контекст 1 048 576 токенов, вход с изображениями, три уровня рассуждения, вызов функций. [Документация по анонсу](https://docs.kie.ai/market/kimi/kimi-k3)

@@ -23,8 +23,14 @@ history:
   provider: SpicyAPI
   version: 2026.10.08.1
   detail: Пополнение языковых моделей
+- date: '2026-10-08'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Быстрая модель для массовых задач: контекст в миллион токенов, до 128 тысяч токенов ответа.'
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/claude/claude-haiku-5-5
 tags:
 - models
 - catalog
@@ -42,3 +48,4 @@ providers:
 ## История
 
 - [2026-10-08](../../catalog/services/2026-W41.md) · [SpicyAPI](../../_sources/spicy.md) · Пополнение языковых моделей.
+- [2026-10-08](../../catalog/services/2026-W41.md) · [Kie.ai](../../_sources/kie-log.md) · Быстрая модель для массовых задач: контекст в миллион токенов, до 128 тысяч токенов ответа. [Документация по анонсу](https://docs.kie.ai/market/claude/claude-haiku-5-5)

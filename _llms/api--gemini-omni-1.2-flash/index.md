@@ -31,11 +31,16 @@ history:
   event: provider_update
   provider: Kie.ai
   detail: Появились продолжение видео и работа с персонажами.
+- date: '2026-11-09'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Генерация и правка видео со звуком от 3 до 15 секунд, от 360p до 4K.'
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
 - https://kie.ai/changelog
 - https://docs.kie.ai/market/google/gemini-omni-flash-1-2-extend
+- https://docs.kie.ai/market/google/gemini-omni-flash-1-2
 tags:
 - models
 - catalog
@@ -55,6 +60,7 @@ providers:
 ## История
 
 - [2026-11-06](../../catalog/services/2026-W45.md) · [SpicyAPI](../../_sources/spicy.md) · Пополнение мультимодальных моделей и средств замены объектов.
+- [2026-11-09](../../catalog/services/2026-W46.md) · [Kie.ai](../../_sources/kie-log.md) · Генерация и правка видео со звуком от 3 до 15 секунд, от 360p до 4K. [Документация по анонсу](https://docs.kie.ai/market/google/gemini-omni-flash-1-2)
 - [2026-11-11](../../catalog/services/2026-W46.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
 
 - [2026-11-12](../../catalog/services/2026-W46.md) · [Kie.ai](../../_sources/kie-log.md) · Появились продолжение видео и работа с персонажами. [Документация по анонсу](https://docs.kie.ai/market/google/gemini-omni-flash-1-2-extend)

@@ -55,9 +55,13 @@
       {
         "url": "https://ir.kuaishou.com/zh-hans/node/11901/pdf",
         "result": "http_403"
+      },
+      {
+        "url": "https://ir.kuaishou.com/zh-hans/node/11901/pdf",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-21"
+    "checked": "2026-12-23"
   },
   {
     "id": "aws",
@@ -305,6 +309,48 @@
     "retrieved_at": "2026-12-19T23:21:04+00:00"
   },
   {
+    "id": "doc-015285d3a11b",
+    "source_url": "https://docs.kie.ai/suno-api/generate-music",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 36805,
+    "response_sha256": "d3d130f4f43ac43b845ce64a2fd677dfe29dc9b657a70be9d5978a55db82584e",
+    "sha256": "32108dac692f05f8110e39b0007dc9fb83edf4361bb324c8e66208cd1b7301a6",
+    "bytes": 36952,
+    "path": "_documents/originals/doc-015285d3a11b/doc-015285d3a11b.original.md",
+    "retrieved_from": "https://docs.kie.ai/suno-api/generate-music.md",
+    "retrieved_at": "2026-12-23T13:14:14+00:00"
+  },
+  {
+    "id": "doc-022d8daacfa6",
+    "source_url": "https://docs.kie.ai/market/google/gemini-3-8-flash-lite-tts",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 41083,
+    "response_sha256": "4b8b4f1da31d91c01e39ebe51d8b3f01bbf83bef35bb93929417ddc9e695adfe",
+    "sha256": "01ab22d00349e700af39c983308423bbe85951c44cfefab9c583f054544d9881",
+    "bytes": 41217,
+    "path": "_documents/originals/doc-022d8daacfa6/doc-022d8daacfa6.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/google/gemini-3-8-flash-lite-tts.md",
+    "retrieved_at": "2026-12-23T13:14:11+00:00"
+  },
+  {
+    "id": "doc-069a435dfb6c",
+    "source_url": "https://docs.kie.ai/market/claude/claude-sonnet-5-5",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 17023,
+    "response_sha256": "bc133fa07fa2d8d5461543a3c7116fae80bf0d4e8f2548f174bc1258dd712fea",
+    "sha256": "e6c606908a4efaca6b98594ed862c49d7b683ffe81dbc394954dab6625912e3c",
+    "bytes": 17145,
+    "path": "_documents/originals/doc-069a435dfb6c/doc-069a435dfb6c.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/claude/claude-sonnet-5-5.md",
+    "retrieved_at": "2026-12-23T13:14:10+00:00"
+  },
+  {
     "id": "doc-0d82885a5315",
     "source_url": "https://docs.kie.ai/market/kling/v4-reference-to-video",
     "status": "review",
@@ -317,6 +363,62 @@
     "path": "_documents/originals/doc-0d82885a5315/doc-0d82885a5315.original.md",
     "retrieved_from": "https://docs.kie.ai/market/kling/v4-reference-to-video.md",
     "retrieved_at": "2026-12-19T23:26:54+00:00"
+  },
+  {
+    "id": "doc-0ecc03d37861",
+    "source_url": "https://docs.kie.ai/market/gpt/gpt-image-2-6-flare-text-to-image",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 29498,
+    "response_sha256": "01c965c20333cf551b5f3dfd7e4c93edcecd3ae798655cbc8377f4cec187fb6e",
+    "sha256": "12c83c30bc72bdc3311ca22f53e6f1506a6890eb7cf7c7cdd4dca6df45a41630",
+    "bytes": 29730,
+    "path": "_documents/originals/doc-0ecc03d37861/doc-0ecc03d37861.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/gpt/gpt-image-2-6-flare-text-to-image.md",
+    "retrieved_at": "2026-12-23T13:14:12+00:00"
+  },
+  {
+    "id": "doc-1229b6a586a1",
+    "source_url": "https://docs.kie.ai/market/ideogram/v4-6-dev-text-to-image",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 28286,
+    "response_sha256": "2f164a4fd930083c07ccce06218ff32bdebd7f8d9b0ab48d114bb6145e7910e3",
+    "sha256": "9514294fc1539605f9e16b5bea803dfdb4be927cc63cd138ece2ccd896a70c91",
+    "bytes": 28452,
+    "path": "_documents/originals/doc-1229b6a586a1/doc-1229b6a586a1.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/ideogram/v4-6-dev-text-to-image.md",
+    "retrieved_at": "2026-12-23T13:14:12+00:00"
+  },
+  {
+    "id": "doc-1b93087fbaf2",
+    "source_url": "https://docs.kie.ai/market/chat/gpt-6-3-astra",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 18708,
+    "response_sha256": "116cd79868aa37f5c1df296ed917475f42f7c2b10ff55b886f0355573c622027",
+    "sha256": "3ff13180f065710b2404599e9ef80f6fbd3f45bf9e1c046060b536bd7dcc9b1a",
+    "bytes": 18839,
+    "path": "_documents/originals/doc-1b93087fbaf2/doc-1b93087fbaf2.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/chat/gpt-6-3-astra.md",
+    "retrieved_at": "2026-12-23T13:14:09+00:00"
+  },
+  {
+    "id": "doc-1e95f72a740f",
+    "source_url": "https://docs.kie.ai/market/happywan/video",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 32711,
+    "response_sha256": "1668a2faf897e409d77ace948943c773eafb602c57a4df00817c331143a1493b",
+    "sha256": "f4b9f7c83d1e440809d705a6f3c39ee61b0de86d3cf1473de780671f37c55fe6",
+    "bytes": 32847,
+    "path": "_documents/originals/doc-1e95f72a740f/doc-1e95f72a740f.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/happywan/video.md",
+    "retrieved_at": "2026-12-23T13:14:12+00:00"
   },
   {
     "id": "doc-233243a9b0d7",
@@ -347,6 +449,20 @@
     "retrieved_at": "2026-12-19T23:26:53+00:00"
   },
   {
+    "id": "doc-2b21889b642a",
+    "source_url": "https://docs.kie.ai/market/google/nanobanana-2-1",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 25430,
+    "response_sha256": "743729cc49febd2fb3c47963741ad6c38084cfc8f1eedcb1f8d89ecfb151c7bb",
+    "sha256": "74e61c80df3077a8e89a75e78768214baa176f622492dab4ea87ca27b17b36bd",
+    "bytes": 25549,
+    "path": "_documents/originals/doc-2b21889b642a/doc-2b21889b642a.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/google/nanobanana-2-1.md",
+    "retrieved_at": "2026-12-23T13:14:12+00:00"
+  },
+  {
     "id": "doc-30e88c0f72fb",
     "source_url": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft",
     "status": "review",
@@ -374,15 +490,78 @@
     ],
     "checked": "2026-12-21",
     "author": "Kie.ai",
-    "sha256": "07ea266a3c342c47ca873323442d3746356ef841466c49acb31bc35a808b2fdf",
-    "bytes": 1591,
-    "path": "_documents/originals/doc-30e88c0f72fb/doc-30e88c0f72fb.original.md",
-    "retrieved_from": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft",
-    "retrieved_at": "2026-12-21T06:18:34+00:00",
-    "format": "web_text",
-    "response_sha256": "d2d827a5c9193f5854a1451ef2e380312c12242a39c3fcec23e15b7f45b90331",
-    "characters": 1587,
-    "page_title": "Bytedance Seedance 2.5 Draft - docs.kie.ai"
+    "sha256": "cf5ff8c3cccb069c449c3390852110aec9bc7deaec0ce2b74fb4f81c23d80d20",
+    "bytes": 16750,
+    "path": "_documents/originals/doc-30e88c0f72fb/doc-30e88c0f72fb.cf5ff8c3cccb.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/bytedance/seedance-2-5-draft.md",
+    "retrieved_at": "2026-12-23T13:15:44+00:00",
+    "format": "markdown",
+    "response_sha256": "a7b1fefdc4adb129688d42b6909805931c6f20d2c80d7dd2fecf15d785e4861c",
+    "characters": 16696,
+    "page_title": "Bytedance Seedance 2.5 Draft - docs.kie.ai",
+    "previous": [
+      {
+        "path": "_documents/originals/doc-30e88c0f72fb/doc-30e88c0f72fb.original.md",
+        "sha256": "07ea266a3c342c47ca873323442d3746356ef841466c49acb31bc35a808b2fdf",
+        "retrieved_at": "2026-12-21T06:18:34+00:00"
+      }
+    ]
+  },
+  {
+    "id": "doc-34964f8a929b",
+    "source_url": "https://docs.kie.ai/market/kie/image-upscale",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 21114,
+    "response_sha256": "dab03aaf98d1f3c08e17d66655e22973860ffb31a8f3f96c508cff09f95ba49b",
+    "sha256": "dfe3afb7026cbb3f2f08915e77fafc5905702786a8668d1c64cddf3626137532",
+    "bytes": 21273,
+    "path": "_documents/originals/doc-34964f8a929b/doc-34964f8a929b.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/kie/image-upscale.md",
+    "retrieved_at": "2026-12-23T13:14:13+00:00"
+  },
+  {
+    "id": "doc-3712ec8571f4",
+    "source_url": "https://docs.kie.ai/market/pixverse/v6-max-text-to-video",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 21475,
+    "response_sha256": "22734abcd68fbfee9564895af3a4344212e5607424b773a868304b5c101addae",
+    "sha256": "7792379e928afecd0561d87874621c471e74abd9cbf72aedcdb7c9451d52b778",
+    "bytes": 21606,
+    "path": "_documents/originals/doc-3712ec8571f4/doc-3712ec8571f4.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/pixverse/v6-max-text-to-video.md",
+    "retrieved_at": "2026-12-23T13:14:14+00:00"
+  },
+  {
+    "id": "doc-3cdd51d1c4ac",
+    "source_url": "https://docs.kie.ai/market/chat/gpt-6-1-sol",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 19789,
+    "response_sha256": "7af323f5a4af8e64c7498eb520f24ca4b0498446eb0eb08c12e2b8430dedf22c",
+    "sha256": "24e364251d7ba3a677b37cc19233f2d11cbc3fdd03201a694993b286f611bebc",
+    "bytes": 19918,
+    "path": "_documents/originals/doc-3cdd51d1c4ac/doc-3cdd51d1c4ac.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/chat/gpt-6-1-sol.md",
+    "retrieved_at": "2026-12-23T13:14:09+00:00"
+  },
+  {
+    "id": "doc-3d092a9d443b",
+    "source_url": "https://docs.kie.ai/market/kimi/kimi-k3-1-pro",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 56949,
+    "response_sha256": "ae0f045ef545552401832db211a1875197077ae7672caa6907b45d46a88af766",
+    "sha256": "fdf4963a5c75b74a63141689794f0d0f8d36bc525d55a3c08704c48fee9ea0d5",
+    "bytes": 57083,
+    "path": "_documents/originals/doc-3d092a9d443b/doc-3d092a9d443b.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/kimi/kimi-k3-1-pro.md",
+    "retrieved_at": "2026-12-23T13:14:13+00:00"
   },
   {
     "id": "doc-3e4fbe0ee32e",
@@ -398,6 +577,20 @@
     "path": "_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.original.md",
     "retrieved_from": "https://portal.tesla.rgf.bg.ac.rs/",
     "retrieved_at": "2026-12-19T23:26:40+00:00"
+  },
+  {
+    "id": "doc-3f455940d12d",
+    "source_url": "https://docs.kie.ai/market/google/gemini-3-8-flash-tts",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 41018,
+    "response_sha256": "45b24519f381969e92013aa8cef3be88ccef5350304f5f264c07311696c4dfb8",
+    "sha256": "b166eaf956a98b525e8a0f3c0224e92b5e1e99fe707e4e19e140060d7269760e",
+    "bytes": 41147,
+    "path": "_documents/originals/doc-3f455940d12d/doc-3f455940d12d.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/google/gemini-3-8-flash-tts.md",
+    "retrieved_at": "2026-12-23T13:14:11+00:00"
   },
   {
     "id": "doc-40074ce7e72c",
@@ -427,15 +620,22 @@
     ],
     "checked": "2026-12-21",
     "author": "Kie.ai",
-    "sha256": "1378199cac534d6ff8ac779ff226cc4cc826f6fedcaa52bb880ca1e1ed51decc",
-    "bytes": 3289,
-    "path": "_documents/originals/doc-40074ce7e72c/doc-40074ce7e72c.original.md",
-    "retrieved_from": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash",
-    "retrieved_at": "2026-12-21T06:18:34+00:00",
-    "format": "web_text",
-    "response_sha256": "8761982c5fc3aa988056df5cf2204350a937daea125fae8d868fccd1d1178009",
-    "characters": 3284,
-    "page_title": "Bytedance Seedance 2.5 Flash - docs.kie.ai"
+    "sha256": "5a7052ea99354c79cec0943e6c902a56013e33cb9191c2f2913b3c61eac6affe",
+    "bytes": 30230,
+    "path": "_documents/originals/doc-40074ce7e72c/doc-40074ce7e72c.5a7052ea9935.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/bytedance/seedance-2-5-flash.md",
+    "retrieved_at": "2026-12-23T13:15:44+00:00",
+    "format": "markdown",
+    "response_sha256": "1ccfcce7c09d6e029f8e5f116137030d3db22e1b8b091882a8ee8ed4be210216",
+    "characters": 30167,
+    "page_title": "Bytedance Seedance 2.5 Flash - docs.kie.ai",
+    "previous": [
+      {
+        "path": "_documents/originals/doc-40074ce7e72c/doc-40074ce7e72c.original.md",
+        "sha256": "1378199cac534d6ff8ac779ff226cc4cc826f6fedcaa52bb880ca1e1ed51decc",
+        "retrieved_at": "2026-12-21T06:18:34+00:00"
+      }
+    ]
   },
   {
     "id": "doc-4188e6525027",
@@ -452,6 +652,62 @@
     "retrieved_at": "2026-12-19T23:26:39+00:00"
   },
   {
+    "id": "doc-422732f77f85",
+    "source_url": "https://docs.kie.ai/market/chat/gpt-6-sol",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 19451,
+    "response_sha256": "ccfbde95221edfd3adecf1e8fdc7822a867b9a71c1121cf0b75b925ae3392835",
+    "sha256": "384147fb33fc0914f5b5507921e6e8943d07db64b2f36d1712e3f80e3095a6cd",
+    "bytes": 19578,
+    "path": "_documents/originals/doc-422732f77f85/doc-422732f77f85.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/chat/gpt-6-sol.md",
+    "retrieved_at": "2026-12-23T13:14:10+00:00"
+  },
+  {
+    "id": "doc-4489c78009ff",
+    "source_url": "https://docs.kie.ai/market/claude/claude-haiku-5-5",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 16961,
+    "response_sha256": "199a8780c15011b55a4362de8eac0713faeed156969673677faf09310292e823",
+    "sha256": "6544d1efb9e0e97be92aba48c6fcab129a2c4cea10514e636ea31af37f8c6e16",
+    "bytes": 17082,
+    "path": "_documents/originals/doc-4489c78009ff/doc-4489c78009ff.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/claude/claude-haiku-5-5.md",
+    "retrieved_at": "2026-12-23T13:14:10+00:00"
+  },
+  {
+    "id": "doc-4c0f38dea924",
+    "source_url": "https://docs.kie.ai/market/chat/gpt-6-1-terra",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 19835,
+    "response_sha256": "3172884868b6aa5125642e9ed922bc1aa8025c8ea718b8ff709c36ae1bcf85f8",
+    "sha256": "fbad5e4b4072c2dc097c418ef3ed9fd38de35015545b560ae6cbd56ecce2025e",
+    "bytes": 19966,
+    "path": "_documents/originals/doc-4c0f38dea924/doc-4c0f38dea924.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/chat/gpt-6-1-terra.md",
+    "retrieved_at": "2026-12-23T13:14:09+00:00"
+  },
+  {
+    "id": "doc-4ecea2f5df1d",
+    "source_url": "https://docs.kie.ai/market/kie/video-upscale",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 19957,
+    "response_sha256": "e51ac89f75da9d3e04dc570c96d05fe98ed8790f762d8250807fba9d81714bea",
+    "sha256": "01a45ca837ceb39e383e111ed2f636cfe637c03b8eb220c4320a045035a38ee5",
+    "bytes": 20094,
+    "path": "_documents/originals/doc-4ecea2f5df1d/doc-4ecea2f5df1d.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/kie/video-upscale.md",
+    "retrieved_at": "2026-12-23T13:14:13+00:00"
+  },
+  {
     "id": "doc-51b390ee4353",
     "source_url": "https://docs.kie.ai/market/google/gemini-omni-flash-1-2-extend",
     "status": "review",
@@ -464,6 +720,20 @@
     "path": "_documents/originals/doc-51b390ee4353/doc-51b390ee4353.original.md",
     "retrieved_from": "https://docs.kie.ai/market/google/gemini-omni-flash-1-2-extend.md",
     "retrieved_at": "2026-12-19T23:26:52+00:00"
+  },
+  {
+    "id": "doc-566cbc442849",
+    "source_url": "https://docs.kie.ai/suno-api/generate-speech",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 19875,
+    "response_sha256": "5683894c98b0bdbb8c8995f4073c70c928cca01acf32257459fdc1ace6d462c5",
+    "sha256": "6976bddf89b9c802ba1ad244be218c6728a25e57057c0286ce4a2a00214e35b3",
+    "bytes": 20008,
+    "path": "_documents/originals/doc-566cbc442849/doc-566cbc442849.original.md",
+    "retrieved_from": "https://docs.kie.ai/suno-api/generate-speech.md",
+    "retrieved_at": "2026-12-23T13:14:15+00:00"
   },
   {
     "id": "doc-5b7fc9fa27fb",
@@ -494,6 +764,34 @@
     "retrieved_at": "2026-12-19T23:26:49+00:00"
   },
   {
+    "id": "doc-6570a95fa4ef",
+    "source_url": "https://docs.kie.ai/suno-api/convert-to-wav",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 14660,
+    "response_sha256": "db098c31ad3c8642196912d0e0466a260bfe8849d92a01fc4903e806b8e15d8a",
+    "sha256": "eba2fd2823b2d3845e46b76bf82fb43b6105c48ffedd2f97a66e9a4e6f271034",
+    "bytes": 14774,
+    "path": "_documents/originals/doc-6570a95fa4ef/doc-6570a95fa4ef.original.md",
+    "retrieved_from": "https://docs.kie.ai/suno-api/convert-to-wav.md",
+    "retrieved_at": "2026-12-23T13:14:14+00:00"
+  },
+  {
+    "id": "doc-68e557c235c3",
+    "source_url": "https://docs.kie.ai/market/grok/grok-4-7",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 16986,
+    "response_sha256": "aee6e070ec60604a5c9b5a0ddf292f2ac317a1f78ba4d8c0b4c6cf352760e5da",
+    "sha256": "b25380f13d00a7c04cbd3d0160bf70c8a9c4e77aeb41aaae8358a833ce5b551a",
+    "bytes": 17109,
+    "path": "_documents/originals/doc-68e557c235c3/doc-68e557c235c3.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/grok/grok-4-7.md",
+    "retrieved_at": "2026-12-23T13:14:12+00:00"
+  },
+  {
     "id": "doc-6cee13f15433",
     "source_url": "https://docs.kie.ai/market/ltx/2-5-fast-text-to-video",
     "status": "review",
@@ -506,6 +804,20 @@
     "path": "_documents/originals/doc-6cee13f15433/doc-6cee13f15433.original.md",
     "retrieved_from": "https://docs.kie.ai/market/ltx/2-5-fast-text-to-video.md",
     "retrieved_at": "2026-12-19T23:26:55+00:00"
+  },
+  {
+    "id": "doc-6de18134163d",
+    "source_url": "https://docs.kie.ai/market/claude/claude-opus-5-5",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 17003,
+    "response_sha256": "8243039a39c88092eb16c337878fb3fa2f2ad73f913b75483ef67620ff647f89",
+    "sha256": "14ba57ec53b338c857e726ffa3c3b8675e732a294b9fb19fc2e48b581e867f52",
+    "bytes": 17123,
+    "path": "_documents/originals/doc-6de18134163d/doc-6de18134163d.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/claude/claude-opus-5-5.md",
+    "retrieved_at": "2026-12-23T13:14:10+00:00"
   },
   {
     "id": "doc-710dbed34865",
@@ -545,6 +857,20 @@
     "retrieved_at": "2026-12-19T23:26:51+00:00"
   },
   {
+    "id": "doc-84ce54df7f0e",
+    "source_url": "https://docs.kie.ai/market/grok-imagine/1-5-preview",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 22931,
+    "response_sha256": "fabcd764e29f047ba1a205de3acfd2fb6a4174b4ae3f5f02ce39f8772c6106a1",
+    "sha256": "3582522179a607939a235b9406af02c9602774fb50bb0d8334b198070e22bda6",
+    "bytes": 23053,
+    "path": "_documents/originals/doc-84ce54df7f0e/doc-84ce54df7f0e.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/grok-imagine/1-5-preview.md",
+    "retrieved_at": "2026-12-23T13:14:12+00:00"
+  },
+  {
     "id": "doc-9c6cec7fd5d1",
     "source_url": "https://docs.kie.ai/market/chat/gpt-6-2-sol",
     "status": "review",
@@ -573,6 +899,62 @@
     "retrieved_at": "2026-12-19T23:26:48+00:00"
   },
   {
+    "id": "doc-a8214176970f",
+    "source_url": "https://docs.kie.ai/market/pixverse/v7-text-to-video",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 21964,
+    "response_sha256": "69f9eb4b3d296f7cd564c498e5b7868b6304f0faa9f982f1f2a70329abf5e3a9",
+    "sha256": "1393409ca0eefc85fbe74e5354a7762a19b5515a36461b090c1787e49f005ea4",
+    "bytes": 22087,
+    "path": "_documents/originals/doc-a8214176970f/doc-a8214176970f.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/pixverse/v7-text-to-video.md",
+    "retrieved_at": "2026-12-23T13:14:14+00:00"
+  },
+  {
+    "id": "doc-a8f3ecfcc638",
+    "source_url": "https://docs.kie.ai/market/longcat/avatar-1-6",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 15346,
+    "response_sha256": "559ecfe42c8fca73e0f9cc441096b0fd07a6d7ee0e0bc90db43c0811002fef41",
+    "sha256": "39011a17e9f0c917b475430a93601bca0d0f55b40d23bd15c651ea8d0965b4e2",
+    "bytes": 15470,
+    "path": "_documents/originals/doc-a8f3ecfcc638/doc-a8f3ecfcc638.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/longcat/avatar-1-6.md",
+    "retrieved_at": "2026-12-23T13:14:13+00:00"
+  },
+  {
+    "id": "doc-ab053a870766",
+    "source_url": "https://docs.kie.ai/market/kimi/kimi-k3",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 56770,
+    "response_sha256": "6b347c760b57cc30a35bb5b04388e7e23b4d37e5eb93f643d9cae13925730b7e",
+    "sha256": "823ced7eec4c375b1fd237cf0feeb19a83b7c21e5143b5c4e7545dbfb6d321c2",
+    "bytes": 56898,
+    "path": "_documents/originals/doc-ab053a870766/doc-ab053a870766.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/kimi/kimi-k3.md",
+    "retrieved_at": "2026-12-23T13:14:13+00:00"
+  },
+  {
+    "id": "doc-ab132ecc89aa",
+    "source_url": "https://docs.kie.ai/suno-api/upload-and-cover-audio",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 34324,
+    "response_sha256": "9d22f12b3920c5b98fa71ec085b87cdaf0b6c5075cffeb2e70188002c3bd10fb",
+    "sha256": "911460eaa797ca354ee4ec02e7317fd34f0273a2551dbbe2bd5d72789ed18c09",
+    "bytes": 34479,
+    "path": "_documents/originals/doc-ab132ecc89aa/doc-ab132ecc89aa.original.md",
+    "retrieved_from": "https://docs.kie.ai/suno-api/upload-and-cover-audio.md",
+    "retrieved_at": "2026-12-23T13:14:15+00:00"
+  },
+  {
     "id": "doc-acbdda8f6511",
     "source_url": "https://docs.kie.ai/market/gemini/gemini-4-hydrogen",
     "status": "review",
@@ -585,6 +967,76 @@
     "path": "_documents/originals/doc-acbdda8f6511/doc-acbdda8f6511.original.md",
     "retrieved_from": "https://docs.kie.ai/market/gemini/gemini-4-hydrogen.md",
     "retrieved_at": "2026-12-19T23:26:50+00:00"
+  },
+  {
+    "id": "doc-b13cf2e1bc1d",
+    "source_url": "https://docs.kie.ai/market/google/gemini-omni-flash-1-2",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 25230,
+    "response_sha256": "647a2c5bf98ea31dcbd2674c527c4c55b10fbcfc8cd7d259358b007cbe8a58bb",
+    "sha256": "73e10505ddc425bd0028424d54815b25fc6f0a7c9377268b013e2df3d3d4690d",
+    "bytes": 25384,
+    "path": "_documents/originals/doc-b13cf2e1bc1d/doc-b13cf2e1bc1d.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/google/gemini-omni-flash-1-2.md",
+    "retrieved_at": "2026-12-23T13:14:11+00:00"
+  },
+  {
+    "id": "doc-b3e1d99e66d2",
+    "source_url": "https://docs.kie.ai/market/happywan/video-prime",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 36557,
+    "response_sha256": "5291e9f3e39cb10c17f3bd1900be03ab7a9550ab31dddd4199111d54e4d13348",
+    "sha256": "e9c4977192c5a6b136c1ad267d144a33c9d10c5de3a7587efa17f687ed6c887d",
+    "bytes": 36709,
+    "path": "_documents/originals/doc-b3e1d99e66d2/doc-b3e1d99e66d2.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/happywan/video-prime.md",
+    "retrieved_at": "2026-12-23T13:14:12+00:00"
+  },
+  {
+    "id": "doc-b89a57769d96",
+    "source_url": "https://docs.kie.ai/market/bytedance/seed3d-3-0-image-to-3d",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 26531,
+    "response_sha256": "7517f9edbe31b7792e54a09c58cc02c235f80cf3cfa64a88de72bc23369fbc73",
+    "sha256": "a9f4fdc37f0e6d5b9b4287f1c02243d6e622746de42d385af1c2f46b3d240f64",
+    "bytes": 26661,
+    "path": "_documents/originals/doc-b89a57769d96/doc-b89a57769d96.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/bytedance/seed3d-3-0-image-to-3d.md",
+    "retrieved_at": "2026-12-23T13:14:09+00:00"
+  },
+  {
+    "id": "doc-bb9c4d0fa24f",
+    "source_url": "https://docs.kie.ai/market/google/nano-banana-3",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 30496,
+    "response_sha256": "bf88687ed5d5c2b7b25092082b6804108772551587b38c6f9c476602da3df8b7",
+    "sha256": "4d17d136c55d80cd41dd737c0c91245bac121eacad5eaa4aa241639738cb5c86",
+    "bytes": 30619,
+    "path": "_documents/originals/doc-bb9c4d0fa24f/doc-bb9c4d0fa24f.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/google/nano-banana-3.md",
+    "retrieved_at": "2026-12-23T13:14:11+00:00"
+  },
+  {
+    "id": "doc-c5f8c74adb30",
+    "source_url": "https://docs.kie.ai/market/gemini/gemini-4-carbon",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 18096,
+    "response_sha256": "71ef7f799ff411fad8c7f588237c0af34ab337d57ca26b91b2d8b32f9ace4f55",
+    "sha256": "bda200e7dd9ee7e57def2fe47f07f0920ddabf39bba20a35cbbcad69952cf84d",
+    "bytes": 18220,
+    "path": "_documents/originals/doc-c5f8c74adb30/doc-c5f8c74adb30.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/gemini/gemini-4-carbon.md",
+    "retrieved_at": "2026-12-23T13:14:10+00:00"
   },
   {
     "id": "doc-d1e609c816e1",
@@ -614,15 +1066,36 @@
     ],
     "checked": "2026-12-21",
     "author": "Kie.ai",
-    "sha256": "0b0da0fb34d814a2fa28f23535a8213d0c04004c5f7809000e67b9d26e1f49e8",
-    "bytes": 3275,
-    "path": "_documents/originals/doc-d1e609c816e1/doc-d1e609c816e1.original.md",
-    "retrieved_from": "https://docs.kie.ai/market/bytedance/seedance-2-5",
-    "retrieved_at": "2026-12-21T06:18:34+00:00",
-    "format": "web_text",
-    "response_sha256": "9f8b32c0d07fb943362b79ffe581d59be06aef9565c4b3e65a91b1b738af4d3d",
-    "characters": 3270,
-    "page_title": "Bytedance Seedance 2.5 - docs.kie.ai"
+    "sha256": "825a851dfe5ef68fd6cc768fd694786a57dd23a00fc14c162017a19341c8fc88",
+    "bytes": 29864,
+    "path": "_documents/originals/doc-d1e609c816e1/doc-d1e609c816e1.825a851dfe5e.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/bytedance/seedance-2-5.md",
+    "retrieved_at": "2026-12-23T13:15:44+00:00",
+    "format": "markdown",
+    "response_sha256": "ea4e58ec40e96c57c8e0e7811f7e6e8df3aa1132b905d44fdc5cf0e354dc5122",
+    "characters": 29800,
+    "page_title": "Bytedance Seedance 2.5 - docs.kie.ai",
+    "previous": [
+      {
+        "path": "_documents/originals/doc-d1e609c816e1/doc-d1e609c816e1.original.md",
+        "sha256": "0b0da0fb34d814a2fa28f23535a8213d0c04004c5f7809000e67b9d26e1f49e8",
+        "retrieved_at": "2026-12-21T06:18:34+00:00"
+      }
+    ]
+  },
+  {
+    "id": "doc-d2535c1d548c",
+    "source_url": "https://docs.kie.ai/market/gemini/gemini-4-argon",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 18440,
+    "response_sha256": "52132b096d9dbbb4cc73bbea7ed8d8726535f68e9413393f7ce3905930d8255f",
+    "sha256": "f49fa2ba46d9b38b925b593d6c2b4e428c5cbe5fe402449f1c75edde9774dcf9",
+    "bytes": 18563,
+    "path": "_documents/originals/doc-d2535c1d548c/doc-d2535c1d548c.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/gemini/gemini-4-argon.md",
+    "retrieved_at": "2026-12-23T13:14:10+00:00"
   },
   {
     "id": "doc-d6cd5e3621d2",
@@ -665,6 +1138,62 @@
     "path": "_documents/originals/doc-dcc8133d1ab3/doc-dcc8133d1ab3.original.md",
     "retrieved_from": "https://huggingface.co/datasets/OpenMOSS-Team/LongLongTextBench/raw/main/README.md",
     "retrieved_at": "2026-12-19T23:26:40+00:00"
+  },
+  {
+    "id": "doc-e01bd4d742c1",
+    "source_url": "https://docs.kie.ai/market/vidu-q4/image-to-video",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 14912,
+    "response_sha256": "8471929fbdca6b17bca931dfc9b11a44e1bd819cc220388888db2b0312f47d96",
+    "sha256": "ca908d306e6440974dd7a51ed7ffb04dc19e59da9590b1bbcdbc2ee6561aed0f",
+    "bytes": 15032,
+    "path": "_documents/originals/doc-e01bd4d742c1/doc-e01bd4d742c1.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/vidu-q4/image-to-video.md",
+    "retrieved_at": "2026-12-23T13:14:14+00:00"
+  },
+  {
+    "id": "doc-e777c8113677",
+    "source_url": "https://docs.kie.ai/market/kling/v4-flash-reference-to-video",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 31939,
+    "response_sha256": "8d8a0822dcfa933c5f3ca71e905b78e5b03f487c036a7ed4d6e99ad1f65573ac",
+    "sha256": "8e44edfda3709c38ccaa5a2da3a73f0ba248b2febd023b8b9146383a8ded3712",
+    "bytes": 32118,
+    "path": "_documents/originals/doc-e777c8113677/doc-e777c8113677.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/kling/v4-flash-reference-to-video.md",
+    "retrieved_at": "2026-12-23T13:14:13+00:00"
+  },
+  {
+    "id": "doc-ee6723c49679",
+    "source_url": "https://docs.kie.ai/market/minimax-h3/text-to-image",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 28362,
+    "response_sha256": "bb6123bd95e698f90c730b268d0650ff7796d27f9ff4d3989bfd8e2d6a3afe4b",
+    "sha256": "6226b2eb1b1584a9ccfc6538943fb79847a93ef77f7f70db80730f99193d31b2",
+    "bytes": 28559,
+    "path": "_documents/originals/doc-ee6723c49679/doc-ee6723c49679.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/minimax-h3/text-to-image.md",
+    "retrieved_at": "2026-12-23T13:14:13+00:00"
+  },
+  {
+    "id": "doc-f187c15596d8",
+    "source_url": "https://docs.kie.ai/market/seedream/5-flash-text-to-image",
+    "status": "review",
+    "attempts": [],
+    "format": "markdown",
+    "characters": 24322,
+    "response_sha256": "8f2dde307773f31b45dd32ee1c03039b218306b16fde6821cd9fb34c42f3423c",
+    "sha256": "2b30a50e58cc7c74aeefdca671a73b93098fc3b9625199aae22a9b698cebbfaa",
+    "bytes": 24452,
+    "path": "_documents/originals/doc-f187c15596d8/doc-f187c15596d8.original.md",
+    "retrieved_from": "https://docs.kie.ai/market/seedream/5-flash-text-to-image.md",
+    "retrieved_at": "2026-12-23T13:14:14+00:00"
   },
   {
     "id": "embed",
@@ -710,9 +1239,13 @@
       {
         "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
         "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-21"
+    "checked": "2026-12-23"
   },
   {
     "id": "eu-stat",
@@ -1322,9 +1855,18 @@
         "url": "https://omk.ru/press/news/100748/",
         "result": "http_502",
         "via": "chromium"
+      },
+      {
+        "url": "https://omk.ru/press/news/100748/",
+        "result": "http_503"
+      },
+      {
+        "url": "https://omk.ru/press/news/100748/",
+        "result": "http_502",
+        "via": "chromium"
       }
     ],
-    "checked": "2026-12-21"
+    "checked": "2026-12-23"
   },
   {
     "id": "priv",
@@ -1542,9 +2084,13 @@
       {
         "url": "https://huggingface.co/google/embeddinggemma-biomed/raw/main/README.md",
         "result": "http_401"
+      },
+      {
+        "url": "https://huggingface.co/google/embeddinggemma-biomed/raw/main/README.md",
+        "result": "http_401"
       }
     ],
-    "checked": "2026-12-21"
+    "checked": "2026-12-23"
   },
   {
     "id": "ref-36a830bf7b02",
@@ -1955,9 +2501,18 @@
         "url": "https://www.modelscope.cn/collections/Qwen/Qwen4",
         "result": "short_or_empty",
         "via": "chromium"
+      },
+      {
+        "url": "https://www.modelscope.cn/collections/Qwen/Qwen4",
+        "result": "short_or_empty"
+      },
+      {
+        "url": "https://www.modelscope.cn/collections/Qwen/Qwen4",
+        "result": "short_or_empty",
+        "via": "chromium"
       }
     ],
-    "checked": "2026-12-21"
+    "checked": "2026-12-23"
   },
   {
     "id": "ref-c08eb3428c9a",
@@ -2309,9 +2864,13 @@
       {
         "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
         "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-21"
+    "checked": "2026-12-23"
   },
   {
     "id": "siemens",
@@ -2501,9 +3060,13 @@
       {
         "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
         "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-21"
+    "checked": "2026-12-23"
   },
   {
     "id": "tcs-hi",
@@ -2544,9 +3107,13 @@
       {
         "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
         "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-21"
+    "checked": "2026-12-23"
   },
   {
     "id": "te-sla-models",

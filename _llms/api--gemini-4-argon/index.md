@@ -23,8 +23,14 @@ history:
   provider: KovAPI
   version: null
   detail: Позиция в календаре запусков платформы
+- date: '2026-10-14'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Контекст в миллион токенов, вход с текстом, изображениями, видео, звуком и PDF.'
 sources:
 - https://kovapi.com/new
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/gemini/gemini-4-argon
 tags:
 - models
 - catalog
@@ -42,3 +48,4 @@ providers:
 ## История
 
 - [2026-10-14](../../catalog/services/2026-W42.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
+- [2026-10-14](../../catalog/services/2026-W42.md) · [Kie.ai](../../_sources/kie-log.md) · Контекст в миллион токенов, вход с текстом, изображениями, видео, звуком и PDF. [Документация по анонсу](https://docs.kie.ai/market/gemini/gemini-4-argon)

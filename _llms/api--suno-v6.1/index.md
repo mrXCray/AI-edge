@@ -22,8 +22,14 @@ history:
   provider: SpicyAPI
   version: 2026.12.15.4
   detail: Добавили режим Max и референс в MIDI
+- date: '2026-12-15'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Доступны на всех маршрутах V6, включая режим Max. Принимают MIDI.'
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/suno-api/generate-music
 tags:
 - models
 - catalog
@@ -42,3 +48,4 @@ providers:
 ## История
 
 - [2026-12-15](../../catalog/services/2026-W51.md) · [SpicyAPI](../../_sources/spicy.md) · Добавили режим Max и референс в MIDI.
+- [2026-12-15](../../catalog/services/2026-W51.md) · [Kie.ai](../../_sources/kie-log.md) · Доступны на всех маршрутах V6, включая режим Max. Принимают MIDI. [Документация по анонсу](https://docs.kie.ai/suno-api/generate-music)

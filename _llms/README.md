@@ -8,19 +8,19 @@
 
 | Неделя | Карточки | С меткой LoRA | Сервисы |
 | --- | ---: | ---: | --- |
-| [2026-W51](../catalog/models/2026-W51.md) | 372 | 29 | [Журнал](../catalog/services/2026-W51.md) |
-| [2026-W50](../catalog/models/2026-W50.md) | 337 | 33 | [Журнал](../catalog/services/2026-W50.md) |
+| [2026-W51](../catalog/models/2026-W51.md) | 374 | 29 | [Журнал](../catalog/services/2026-W51.md) |
+| [2026-W50](../catalog/models/2026-W50.md) | 338 | 33 | [Журнал](../catalog/services/2026-W50.md) |
 | [2026-W49](../catalog/models/2026-W49.md) | 275 | 9 | [Журнал](../catalog/services/2026-W49.md) |
 | [2026-W48](../catalog/models/2026-W48.md) | 227 | 6 | [Журнал](../catalog/services/2026-W48.md) |
 | [2026-W47](../catalog/models/2026-W47.md) | 276 | 3 | [Журнал](../catalog/services/2026-W47.md) |
-| [2026-W46](../catalog/models/2026-W46.md) | 252 | 6 | [Журнал](../catalog/services/2026-W46.md) |
+| [2026-W46](../catalog/models/2026-W46.md) | 255 | 6 | [Журнал](../catalog/services/2026-W46.md) |
 | [2026-W45](../catalog/models/2026-W45.md) | 220 | 4 | [Журнал](../catalog/services/2026-W45.md) |
-| [2026-W44](../catalog/models/2026-W44.md) | 243 | 3 | [Журнал](../catalog/services/2026-W44.md) |
-| [2026-W43](../catalog/models/2026-W43.md) | 200 | 1 | [Журнал](../catalog/services/2026-W43.md) |
-| [2026-W42](../catalog/models/2026-W42.md) | 230 | 3 | [Журнал](../catalog/services/2026-W42.md) |
+| [2026-W44](../catalog/models/2026-W44.md) | 244 | 3 | [Журнал](../catalog/services/2026-W44.md) |
+| [2026-W43](../catalog/models/2026-W43.md) | 201 | 1 | [Журнал](../catalog/services/2026-W43.md) |
+| [2026-W42](../catalog/models/2026-W42.md) | 232 | 3 | [Журнал](../catalog/services/2026-W42.md) |
 | [2026-W41](../catalog/models/2026-W41.md) | 168 | 23 | [Журнал](../catalog/services/2026-W41.md) |
-| [2026-W40](../catalog/models/2026-W40.md) | 140 | 2 | [Журнал](../catalog/services/2026-W40.md) |
-| [2026-W39](../catalog/models/2026-W39.md) | 392 | 37 | [Журнал](../catalog/services/2026-W39.md) |
+| [2026-W40](../catalog/models/2026-W40.md) | 141 | 2 | [Журнал](../catalog/services/2026-W40.md) |
+| [2026-W39](../catalog/models/2026-W39.md) | 394 | 37 | [Журнал](../catalog/services/2026-W39.md) |
 | [2026-W38](../catalog/models/2026-W38.md) | 18 | 2 | [Журнал](../catalog/services/2026-W38.md) |
 
 ## Технические карточки к разборам

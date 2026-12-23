@@ -33,8 +33,14 @@ history:
   provider: KovAPI
   version: null
   detail: Позиция в календаре запусков платформы
+- date: '2026-11-05'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Варианты Flare и Sunburst до 4K, вывод GIF и прозрачный фон. Отдельный вариант Economy только в 1K.'
 sources:
 - https://kovapi.com/new
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/gpt/gpt-image-2-6-flare-text-to-image
 tags:
 - models
 - catalog
@@ -52,6 +58,7 @@ providers:
 
 ## История
 
+- [2026-11-05](../../catalog/services/2026-W45.md) · [Kie.ai](../../_sources/kie-log.md) · Варианты Flare и Sunburst до 4K, вывод GIF и прозрачный фон. Отдельный вариант Economy только в 1K. [Документация по анонсу](https://docs.kie.ai/market/gpt/gpt-image-2-6-flare-text-to-image)
 - [2026-11-06](../../catalog/services/2026-W45.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
 - [2026-11-07](../../catalog/services/2026-W45.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
 - [2026-11-10](../../catalog/services/2026-W46.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.

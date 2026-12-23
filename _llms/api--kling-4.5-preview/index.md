@@ -33,9 +33,14 @@ history:
   provider: KovAPI
   version: null
   detail: Позиция в календаре запусков платформы
+- date: '2026-12-16'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Предварительная версия: видео от 3 до 45 секунд со звуком, 480p или 1080p.'
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
+- https://kie.ai/changelog
 tags:
 - models
 - catalog
@@ -56,4 +61,5 @@ providers:
 
 - [2026-12-15](../../catalog/services/2026-W51.md) · [SpicyAPI](../../_sources/spicy.md) · Расширили выбор видеомоделей и работы с референсами.
 - [2026-12-16](../../catalog/services/2026-W51.md) · [SpicyAPI](../../_sources/spicy.md) · Добавили черновой рендер и расширили каталог генераторов.
+- [2026-12-16](../../catalog/services/2026-W51.md) · [Kie.ai](../../_sources/kie-log.md) · Предварительная версия: видео от 3 до 45 секунд со звуком, 480p или 1080p.
 - [2026-12-17](../../catalog/services/2026-W51.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.

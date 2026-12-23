@@ -640,6 +640,9 @@ lead_rows = sum(n for _, n, _ in leads)
 LEAD = {'retrieved': 'текст получен', 'retry': 'повторить загрузку', 'linked': 'взято в книгу',
         'candidate': 'не просмотрено'}
 state = read('_agent/state.json')
+total_cards = state['current_totals']['model_cards_in_git']
+main_cards = state['current_totals']['models_and_routes']
+civitai_cards = sum(v['catalog'] for k, v in state.items() if k.startswith('civitai_w'))
 last = sorted(weeks)[-1]
 # «Что нового» leads to the latest update that brought something to read, not to a day of technical commits.
 news = next((u for u in reversed(updates) if any(u['count'][k]['A'] for k in (
@@ -672,7 +675,8 @@ body = ['# Статус архива', '',
         f'{num(len(lead_urls))}, взято в книгу {num(lead_state["linked"])} |',
         f'| Препринты в указателе | {num(state["current_totals"]["arxiv_ids"])} | библиография, не переводится |',
         f'| Карточки моделей | {num(state["current_totals"]["model_cards_in_git"])} | основных '
-        f'{num(state["current_totals"]["models_and_routes"])}, остальные из выгрузок Hugging Face |', '',
+        f'{num(main_cards)}, из [каталога Civitai](_sources/civitai-w51.md) {num(civitai_cards)}, '
+        f'из [выгрузок Hugging Face](_llms/hf/README.md) {num(total_cards - main_cards - civitai_cards)} |', '',
         '## По неделям', '', '| Неделя | Дайджест | Разборы | Источники | Переведено или на русском | Только оригинал | Без копии |',
         '| --- | --- | ---: | ---: | ---: | ---: | ---: |']
 for w in sorted(weeks, reverse=True):

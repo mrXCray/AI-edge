@@ -23,8 +23,14 @@ history:
   provider: SpicyAPI
   version: 2026.09.22
   detail: Добавлена языковая модель
+- date: '2026-09-22'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Языковая модель xAI: контекст 500 тысяч токенов, текст, изображения и файлы в одном сообщении.'
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/grok/grok-4-7
 tags:
 - models
 - catalog
@@ -42,3 +48,4 @@ providers:
 ## История
 
 - [2026-09-22](../../catalog/services/2026-W39.md) · [SpicyAPI](../../_sources/spicy.md) · Добавлена языковая модель.
+- [2026-09-22](../../catalog/services/2026-W39.md) · [Kie.ai](../../_sources/kie-log.md) · Языковая модель xAI: контекст 500 тысяч токенов, текст, изображения и файлы в одном сообщении. [Документация по анонсу](https://docs.kie.ai/market/grok/grok-4-7)

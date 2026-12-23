@@ -33,9 +33,19 @@ history:
   provider: SpicyAPI
   version: 2026.12.15.2
   detail: Обновили инструменты генерации видео, 3D и изображений
+- date: '2026-12-09'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Изображения до 8K, прозрачный фон и разделение на слои, до 14 образцов.'
+- date: '2026-12-11'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Добавлены увеличение до 8K, вырезание объектов, правка по маске и видео как образец.'
 sources:
 - https://kovapi.com/new
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/google/nano-banana-3
 tags:
 - models
 - catalog
@@ -55,5 +65,7 @@ providers:
 ## История
 
 - [2026-12-09](../../catalog/services/2026-W50.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
+- [2026-12-09](../../catalog/services/2026-W50.md) · [Kie.ai](../../_sources/kie-log.md) · Изображения до 8K, прозрачный фон и разделение на слои, до 14 образцов. [Документация по анонсу](https://docs.kie.ai/market/google/nano-banana-3)
+- [2026-12-11](../../catalog/services/2026-W50.md) · [Kie.ai](../../_sources/kie-log.md) · Добавлены увеличение до 8K, вырезание объектов, правка по маске и видео как образец. [Документация по анонсу](https://docs.kie.ai/market/google/nano-banana-3)
 - [2026-12-14](../../catalog/services/2026-W51.md) · [SpicyAPI](../../_sources/spicy.md) · Открыли страницу состояния и расширили каталог.
 - [2026-12-15](../../catalog/services/2026-W51.md) · [SpicyAPI](../../_sources/spicy.md) · Обновили инструменты генерации видео, 3D и изображений.

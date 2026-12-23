@@ -37,12 +37,17 @@ history:
   event: provider_update
   provider: SpicyAPI
   detail: Добавили версию с параллельными вызовами инструментов
+- date: '2026-12-15'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Маршрут deepseek-v4-1-flash переведён на версию 1214, имя модели и формат запроса не изменились.'
 sources:
 - https://api-docs.deepseek.com/news/news261214/
 - https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
 - https://github.com/deepseek-ai/deepseek-recipe/blob/935817c66f5d6e64838f419692545f06787e485f/CHANGELOG.md
 - https://docs.kie.ai/market/deepseek-v4-1-flash
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv
+- https://kie.ai/changelog
 tags:
 - models
 - weights
@@ -77,3 +82,4 @@ readme_url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/mai
 ## У провайдеров
 
 - [2026-12-15](../../catalog/services/2026-W51.md) · SpicyAPI · Добавили версию с параллельными вызовами инструментов
+- [2026-12-15](../../catalog/services/2026-W51.md) · [Kie.ai](../../_sources/kie-log.md) · Маршрут deepseek-v4-1-flash переведён на версию 1214, имя модели и формат запроса не изменились. [Документация по анонсу](https://docs.kie.ai/market/deepseek-v4-1-flash)

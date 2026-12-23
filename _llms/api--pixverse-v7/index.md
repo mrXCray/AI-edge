@@ -28,9 +28,15 @@ history:
   provider: KovAPI
   version: null
   detail: Позиция в календаре запусков платформы
+- date: '2026-12-15'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Видео от 3 до 60 секунд, до 2K, со звуком. До 30 изображений, 5 видео и 5 звуковых образцов.'
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/pixverse/v7-text-to-video
 tags:
 - models
 - catalog
@@ -50,4 +56,5 @@ providers:
 ## История
 
 - [2026-12-15](../../catalog/services/2026-W51.md) · [SpicyAPI](../../_sources/spicy.md) · Обновили инструменты генерации видео, 3D и изображений.
+- [2026-12-15](../../catalog/services/2026-W51.md) · [Kie.ai](../../_sources/kie-log.md) · Видео от 3 до 60 секунд, до 2K, со звуком. До 30 изображений, 5 видео и 5 звуковых образцов. [Документация по анонсу](https://docs.kie.ai/market/pixverse/v7-text-to-video)
 - [2026-12-16](../../catalog/services/2026-W51.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.

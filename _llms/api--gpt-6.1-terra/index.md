@@ -1,0 +1,49 @@
+---
+kind: model
+title: GPT-6.1 Terra
+added: '2026-12-23'
+id: api--gpt-6.1-terra
+name: GPT-6.1 Terra
+author: OpenAI
+info_url: https://kie.ai/changelog
+research: []
+repositories: []
+parameters:
+  total_b: null
+  active_b: null
+purpose: Языковые задачи
+modalities:
+  input:
+  - file
+  - image
+  - text
+  output:
+  - text
+weights: []
+history:
+- date: '2026-10-27'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Анализ изображений, работа с компьютером и тексты. Запрос на 898 828 токенов прошёл в проверке Kie.ai.'
+sources:
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/chat/gpt-6-1-terra
+tags:
+- models
+- catalog
+- api
+role: hosted_route
+author_role: base_publisher
+providers:
+- Kie.ai
+---
+
+# GPT-6.1 Terra
+
+Языковые задачи. Издатель базовой модели — OpenAI. Карточка отражает предложение сервиса. Доступность весов для локального запуска по этой записи не установлена.
+
+[Реестр недели](../../catalog/models/2026-W44.md)
+
+## История
+
+- [2026-10-27](../../catalog/services/2026-W44.md) · [Kie.ai](../../_sources/kie-log.md) · Анализ изображений, работа с компьютером и тексты. Запрос на 898 828 токенов прошёл в проверке Kie.ai. [Документация по анонсу](https://docs.kie.ai/market/chat/gpt-6-1-terra)

@@ -23,8 +23,14 @@ history:
   provider: SpicyAPI
   version: 2026.09.30.1
   detail: Быстрая генерация изображений и разделение на слои
+- date: '2026-09-29'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Быстрая генерация и правка изображений, разделение на слои отдельной моделью.'
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/seedream/5-flash-text-to-image
 tags:
 - models
 - catalog
@@ -42,4 +48,5 @@ providers:
 
 ## История
 
+- [2026-09-29](../../catalog/services/2026-W40.md) · [Kie.ai](../../_sources/kie-log.md) · Быстрая генерация и правка изображений, разделение на слои отдельной моделью. [Документация по анонсу](https://docs.kie.ai/market/seedream/5-flash-text-to-image)
 - [2026-09-30](../../catalog/services/2026-W40.md) · [SpicyAPI](../../_sources/spicy.md) · Быстрая генерация изображений и разделение на слои.

@@ -23,8 +23,14 @@ history:
   provider: SpicyAPI
   version: 2026.09.29.1
   detail: Расширена линейка синтеза речи
+- date: '2026-09-28'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Синтез речи с низкой задержкой более чем на 100 языках.'
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/google/gemini-3-8-flash-lite-tts
 tags:
 - models
 - catalog
@@ -42,4 +48,5 @@ providers:
 
 ## История
 
+- [2026-09-28](../../catalog/services/2026-W40.md) · [Kie.ai](../../_sources/kie-log.md) · Синтез речи с низкой задержкой более чем на 100 языках. [Документация по анонсу](https://docs.kie.ai/market/google/gemini-3-8-flash-lite-tts)
 - [2026-09-29](../../catalog/services/2026-W40.md) · [SpicyAPI](../../_sources/spicy.md) · Расширена линейка синтеза речи.

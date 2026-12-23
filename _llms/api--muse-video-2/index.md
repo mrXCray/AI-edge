@@ -23,8 +23,13 @@ history:
   provider: SpicyAPI
   version: 2026.12.17.1
   detail: Появились генерация и редактирование изображений и пять режимов видео со звуком
+- date: '2026-12-18'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Видео 720p со звуком от 4 до 30 секунд, правка и продолжение ролика.'
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
 tags:
 - models
 - catalog
@@ -43,3 +48,4 @@ providers:
 ## История
 
 - [2026-12-17](../../catalog/services/2026-W51.md) · [SpicyAPI](../../_sources/spicy.md) · Появились генерация и редактирование изображений и пять режимов видео со звуком.
+- [2026-12-18](../../catalog/services/2026-W51.md) · [Kie.ai](../../_sources/kie-log.md) · Видео 720p со звуком от 4 до 30 секунд, правка и продолжение ролика.

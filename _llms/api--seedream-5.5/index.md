@@ -47,6 +47,10 @@ history:
   provider: SpicyAPI
   version: 2026.12.03
   detail: Новый размер результата 3K
+- date: '2026-11-10'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Многошаговая правка, прозрачный фон и разделение на слои. При запуске до 2K.'
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
@@ -74,6 +78,7 @@ providers:
 - [2026-11-06](../../catalog/services/2026-W45.md) · [SpicyAPI](../../_sources/spicy.md) · Выход генератора с прозрачным PNG и слоями.
 - [2026-11-07](../../catalog/services/2026-W45.md) · [SpicyAPI](../../_sources/spicy.md) · Сервис сообщил о снятии фильтра контента.
 - [2026-11-10](../../catalog/services/2026-W46.md) · [SpicyAPI](../../_sources/spicy.md) · Уточнены характеристики выходных изображений.
+- [2026-11-10](../../catalog/services/2026-W46.md) · [Kie.ai](../../_sources/kie-log.md) · Многошаговая правка, прозрачный фон и разделение на слои. При запуске до 2K. [Документация по анонсу](https://docs.kie.ai/market/seedream/5-5-text-to-image)
 - [2026-11-12](../../catalog/services/2026-W46.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
 - [2026-12-03](../../catalog/services/2026-W49.md) · [SpicyAPI](../../_sources/spicy.md) · Новый размер результата 3K.
 

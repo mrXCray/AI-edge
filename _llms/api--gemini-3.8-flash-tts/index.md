@@ -23,8 +23,14 @@ history:
   provider: SpicyAPI
   version: 2026.09.29.1
   detail: Расширена линейка синтеза речи
+- date: '2026-09-28'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Выразительный синтез речи с настройкой тона, темпа и произношения, один или несколько голосов.'
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/google/gemini-3-8-flash-tts
 tags:
 - models
 - catalog
@@ -42,4 +48,5 @@ providers:
 
 ## История
 
+- [2026-09-28](../../catalog/services/2026-W40.md) · [Kie.ai](../../_sources/kie-log.md) · Выразительный синтез речи с настройкой тона, темпа и произношения, один или несколько голосов. [Документация по анонсу](https://docs.kie.ai/market/google/gemini-3-8-flash-tts)
 - [2026-09-29](../../catalog/services/2026-W40.md) · [SpicyAPI](../../_sources/spicy.md) · Расширена линейка синтеза речи.

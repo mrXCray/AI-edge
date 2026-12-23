@@ -28,9 +28,15 @@ history:
   provider: KovAPI
   version: null
   detail: Позиция в календаре запусков платформы
+- date: '2026-09-28'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Длительные агентные задачи: контекст в миллион токенов, до 128 тысяч токенов ответа.'
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/claude/claude-opus-5-5
 tags:
 - models
 - catalog
@@ -49,4 +55,5 @@ providers:
 ## История
 
 - [2026-09-28](../../catalog/services/2026-W40.md) · [SpicyAPI](../../_sources/spicy.md) · Новая языковая модель.
+- [2026-09-28](../../catalog/services/2026-W40.md) · [Kie.ai](../../_sources/kie-log.md) · Длительные агентные задачи: контекст в миллион токенов, до 128 тысяч токенов ответа. [Документация по анонсу](https://docs.kie.ai/market/claude/claude-opus-5-5)
 - [2026-10-04](../../catalog/services/2026-W40.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.

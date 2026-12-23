@@ -23,8 +23,14 @@ history:
   provider: SpicyAPI
   version: 2026.10.07.1
   detail: Добавлены генерация и правка изображений
+- date: '2026-10-07'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Генерация и правка изображений до 4K, до 10 образцов в запросе.'
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/google/nanobanana-2-1
 tags:
 - models
 - catalog
@@ -43,3 +49,4 @@ providers:
 ## История
 
 - [2026-10-07](../../catalog/services/2026-W41.md) · [SpicyAPI](../../_sources/spicy.md) · Добавлены генерация и правка изображений.
+- [2026-10-07](../../catalog/services/2026-W41.md) · [Kie.ai](../../_sources/kie-log.md) · Генерация и правка изображений до 4K, до 10 образцов в запросе. [Документация по анонсу](https://docs.kie.ai/market/google/nanobanana-2-1)

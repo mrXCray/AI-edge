@@ -28,8 +28,14 @@ history:
   provider: SpicyAPI
   version: 2026.11.07.2
   detail: Цена изображения стала зависеть от числа токенов
+- date: '2026-11-05'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Варианты Flare и Sunburst до 4K, вывод GIF и прозрачный фон. Отдельный вариант Economy только в 1K.'
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/gpt/gpt-image-2-6-flare-text-to-image
 tags:
 - models
 - catalog
@@ -48,4 +54,5 @@ providers:
 ## История
 
 - [2026-11-05](../../catalog/services/2026-W45.md) · [SpicyAPI](../../_sources/spicy.md) · Добавили генерацию GIF и новые варианты изображений и видео.
+- [2026-11-05](../../catalog/services/2026-W45.md) · [Kie.ai](../../_sources/kie-log.md) · Варианты Flare и Sunburst до 4K, вывод GIF и прозрачный фон. Отдельный вариант Economy только в 1K. [Документация по анонсу](https://docs.kie.ai/market/gpt/gpt-image-2-6-flare-text-to-image)
 - [2026-11-07](../../catalog/services/2026-W45.md) · [SpicyAPI](../../_sources/spicy.md) · Цена изображения стала зависеть от числа токенов.

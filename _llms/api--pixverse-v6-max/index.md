@@ -23,8 +23,14 @@ history:
   provider: SpicyAPI
   version: 2026.10.25.1
   detail: Генерация, работа по референсу и продолжение роликов
+- date: '2026-10-23'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Видео со звуком от 1 до 15 секунд, до 1080p, раскадровка в запросе до 5000 знаков.'
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/pixverse/v6-max-text-to-video
 tags:
 - models
 - catalog
@@ -42,4 +48,5 @@ providers:
 
 ## История
 
+- [2026-10-23](../../catalog/services/2026-W43.md) · [Kie.ai](../../_sources/kie-log.md) · Видео со звуком от 1 до 15 секунд, до 1080p, раскадровка в запросе до 5000 знаков. [Документация по анонсу](https://docs.kie.ai/market/pixverse/v6-max-text-to-video)
 - [2026-10-25](../../catalog/services/2026-W43.md) · [SpicyAPI](../../_sources/spicy.md) · Генерация, работа по референсу и продолжение роликов.

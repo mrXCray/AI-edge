@@ -23,8 +23,14 @@ history:
   provider: SpicyAPI
   version: 2026.10.01.1
   detail: Добавлена модель для диалога и разработки
+- date: '2026-09-30'
+  event: provider_update
+  provider: Kie.ai
+  detail: 'Разработка, тексты и рабочие документы, вход с текстом и изображениями.'
 sources:
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
+- https://docs.kie.ai/market/claude/claude-sonnet-5-5
 tags:
 - models
 - catalog
@@ -41,4 +47,5 @@ providers:
 
 ## История
 
+- [2026-09-30](../../catalog/services/2026-W40.md) · [Kie.ai](../../_sources/kie-log.md) · Разработка, тексты и рабочие документы, вход с текстом и изображениями. [Документация по анонсу](https://docs.kie.ai/market/claude/claude-sonnet-5-5)
 - [2026-10-01](../../catalog/services/2026-W40.md) · [SpicyAPI](../../_sources/spicy.md) · Добавлена модель для диалога и разработки.
