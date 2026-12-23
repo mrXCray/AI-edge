@@ -1,0 +1,86 @@
+[Original](https://cohere.com/blog/introducing-north-code)
+
+# Introducing North Code: The sovereign AI coding platform, built for enterprise control
+
+Cohere Team · December 17, 2026
+
+Today, we’re introducing [North Code](http://cohere.com/north-code), Cohere’s secure AI coding platform for enterprises that don’t want to compromise on control or innovation. North Code brings coding agents, optional security review on every pull request, and centralized governance into one platform. With North Code, engineering teams can adopt AI coding across the entire software lifecycle with the controls that enterprise security teams require.
+
+North Code is available for enterprise deployments starting today after daily use across Cohere and pilots with customers. Within weeks of our internal rollout, Cohere’s engineers were using North Code more than three times as much as the coding tool they used most before.
+
+## Why we built North Code
+
+Every large enterprise wants AI agents across its software development lifecycle, from implementing features to reviewing pull requests, detecting security vulnerabilities, and handling maintenance in the background.
+
+In environments with strict privacy and security requirements, sending proprietary code to a model provider’s cloud often isn’t an option, which limits the tools that teams can use. Agents also cannot run across thousands of laptops without central security policies, visibility, and spend controls in place. Until now, these challenges have often prevented enterprises from deploying AI agents within their software engineering organizations.
+
+North Code is built to remove these compromises: a full AI software product suite, all managed through a single governance platform, with agents that help catch bugs and security vulnerabilities, powered by a proprietary cyber-capable model trained by Cohere.
+
+The entire stack deploys where you need it: on dedicated Cohere infrastructure reserved for your organization, and, starting in 2027, on-premises.
+
+## Control deployment, models, policies, and spend
+
+- **Sovereign deployment:** Run North Code on dedicated Cohere infrastructure today, with your own cloud account and on-premises planned for 2027.
+- **Model choice and private inference:** Approve models from any provider. Use Cohere Model Vault for dedicated private inference, or connect your existing cloud or self-hosted endpoints.
+- **Centralized governance:** Enforce policies across every laptop and cloud sandbox: which models, tools, commands, and Model Context Protocol (MCP) servers each team can use, and which actions require human approval.
+- **Spend and adoption visibility:** Cap budgets per person and team across every agent and model, and track real-time adoption, usage, and cost with a full audit log of every model call.
+
+## Build, review, automate, and measure engineering work
+
+North Code agents take on implementation, code review, and maintenance, delivering tested changes for your engineers to approve and ship.
+
+![Image 1](../../../_media/north-code/north-1.png)
+
+**Image 1:** Engineers ask North Code to prototype tasks from Jira requirements, migrate and test a batch job, explain how an order flows from the API to the database, and refactor code to match a repository's standards.
+
+![Image 2](../../../_media/north-code/north-2.png)
+
+**Image 2:** North Code reviews a pull request in GitHub, flags that two partial refunds can add up to more than the captured charge, explains why, and offers a fix the engineer can apply in one click. North Code also adds tests and has an optional check on every pull request for security issues with Cohere's proprietary cyber-capable model.
+
+![Image 3](../../../_media/north-code/north-3.png)
+
+**Image 3:** The North Code Automations panel, where users can set up automations that run on a schedule or start from events such as a failed build or a new Jira bug.
+
+![Image 4](../../../_media/north-code/north-4.png)
+
+**Image 4:** The North Code admin panel gives engineering and finance teams one view of who uses AI agents, what it costs, and what the agents deliver.
+
+North Code offers an optional security review on pull requests before they merge, powered by a proprietary cyber-capable model trained by Cohere. North Code flags issues, explains why they matter, and proposes a fix. Engineers or agents review the fix, challenge the model when needed, and apply it, helping catch vulnerabilities before they reach production and senior engineers spend less time on review.
+
+AI code review builds on [cubic](https://www.cubic.dev/), the AI code review company Cohere acquired in November 2026. North Code runs the first round of review when a pull request opens, writes tests to increase coverage, and scans repositories for vulnerabilities on request.
+
+## Switch models without changing developer workflows
+
+North Code is model-agnostic. From one control plane, administrators can connect models from providers they choose and switch their teams’ default model in a single setting.
+
+Enterprises can run models from any provider, whether privately through [Cohere Model Vault](https://cohere.com/model-vault), open-weights via GPUs, or routing through your existing cloud agreements on Amazon Bedrock, Microsoft Azure, or Google Vertex AI. With [open models on Model Vault](https://cohere.com/blog/open-source-model-vault), users can access Cohere models, Nemotron agentic coding models from our partners at NVIDIA, among others.
+
+## Extensible to your engineering stack
+
+North Code connects to the code hosts, CI/CD pipelines, issue trackers, documentation systems, and identity providers that your teams already run, through administrator-approved MCP connections.
+
+Platform teams can centrally publish custom MCP servers, shared skills, and coding instructions to share workflows and standards across teams.
+
+## Governance your security and IT teams can verify
+
+Every model call in North Code passes through a central governance layer, so the same policy applies on laptops and in cloud sandboxes, and every call is recorded in an exportable audit log.
+
+- **Code stays inside your perimeter:** Local agent transcripts stay on the developer’s laptop and prompts and code reach only the model endpoints that your organization approves.
+- **Hierarchical policies:** Administrators define which models, tools, shell commands, and MCP servers that each group may use, which commands require human approval, and which actions are blocked outright. Teams and repositories can make rules stricter, never looser.
+- **Deployment and access:** IT teams deploy North Code using standard device-management tools, with signed installers and version pinning. Single sign-on keeps access and permissions synced with your corporate directory.
+
+## Proven inside Cohere
+
+Cohere builds with agents every day, using North Code for technical tasks. Teams across the company tested North Code alongside the coding tools they already used. Within a short period of time, weekly users nearly tripled, and almost 9 in 10 were still using it four weeks later.
+
+Our team members have used North Code for predictable use cases and use cases that pushed our internal definitions of creativity. New hires built coding agents to onboard to new codebases. Tenured members of technical staff set automations in the background to work while they focused on being more present in meetings. Team leaders dreamed big on passion projects, building prototypes of music visualizers. Non-technical team members began to code more, implementing skills that scaled the ability to iterate on marketing materials faster. Hear it in their words below.
+
+## Built on open source
+
+North Code builds on open-source projects, including [OpenCode](https://opencode.ai/) and [T3 Code](https://t3.codes/), alongside other open-source libraries and Cohere's own open-weight model releases. Building on the open ecosystem means that North Code delivers strong coding performance across a wide range of models. Open source gave us a strong start. Enterprise demands more, which means North Code is hardened for further coding use cases as well as rigorous privacy and security standards.
+
+## Plan your deployment with Cohere
+
+North Code is available for enterprise deployments.
+
+To schedule a product demo or scope a deployment for your engineering organization, [talk to our team](https://cohere.com/blog/introducing-north-code#north-code-demo) or reach out to your Cohere account representative.

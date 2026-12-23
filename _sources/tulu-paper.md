@@ -1,0 +1,31 @@
+---
+kind: source
+title: 'DR Tulu 2: агента учат искать в придуманных интернет-средах'
+added: '2026-12-23'
+author: 'Zijian Chen и соавторы · Ai2'
+language: en
+original_title: 'DR Tulu 2: Scaling Simulated Environments for Deep Research Agents'
+sources:
+- https://allenai.org/papers/dr-tulu2
+tags:
+- source
+date: '2026-12-01'
+---
+
+# DR Tulu 2: агента учат искать в придуманных интернет-средах
+
+Zijian Chen и соавторы · Ai2 · en · 2026-12-01
+
+[Оригинал · DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](https://allenai.org/papers/dr-tulu2)
+
+Статья Ai2: искусственные среды поиска, обучение модели на 4B параметров, сравнение с крупными системами.
+
+## Разборы
+
+Разбор готовится, перевод стоит в очереди.
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[allenai.org](allenai.org.md) · [PDF · tulu-paper](../_documents/originals/tulu-paper/tulu-paper.original.pdf) · [Markdown · tulu-paper](../_documents/originals/tulu-paper/tulu-paper.text.md)
+<!-- /source-ledger -->

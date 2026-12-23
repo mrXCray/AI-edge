@@ -1,0 +1,31 @@
+---
+kind: source
+title: 'N Sport: планирование запасов сократили с двух дней до двух часов'
+added: '2026-12-23'
+author: 'Stefan Anđelković · Blic Biznis'
+language: sr
+original_title: 'Kako je veštačka inteligencija skratila dva dana posla na dva sata: Regionalni gigant u 140 radnji uveo AI rešenje'
+sources:
+- https://www.blic.rs/biznis/tech/kako-je-vestacka-inteligencija-skratila-dva-dana-posla-na-dva-sata-regionalni-gigant/j69llxv
+tags:
+- source
+date: '2026-11-25'
+---
+
+# N Sport: планирование запасов сократили с двух дней до двух часов
+
+Stefan Anđelković · Blic Biznis · sr · 2026-11-25
+
+[Оригинал · Kako je veštačka inteligencija skratila dva dana posla na dva sata: Regionalni gigant u 140 radnji uveo AI rešenje](https://www.blic.rs/biznis/tech/kako-je-vestacka-inteligencija-skratila-dva-dana-posla-na-dva-sata-regionalni-gigant/j69llxv)
+
+Рассказ подрядчика BE-terna на конференции «Синергия 26».
+
+## Разборы
+
+Разбор готовится, перевод стоит в очереди.
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.blic.rs](www.blic.rs.md) · [Снимок · nsport](../_documents/originals/nsport/nsport.original.md)
+<!-- /source-ledger -->

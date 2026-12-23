@@ -4041,5 +4041,581 @@
     "bytes": 100582,
     "basis": "Weight Space Labs · препринт Theta, рисунок 15. Оптимизация в латентном пространстве на трёх задачах, стр. 30 PDF · вырезано из _documents/originals/doc-964fb0eadb7c/doc-964fb0eadb7c.original.pdf · права у издателя, копия для личного архива",
     "added": "2026-12-23"
+  },
+  {
+    "path": "_media/pplx/pplx-fig01.png",
+    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+    "sha256": "a77f5e87d6b670c32b683c650e3e7b82c703f3468daa5f3c3ce011c1c08e25ac",
+    "bytes": 196676,
+    "basis": "Perplexity · рисунок 1: Rearchitecting the Perplexity Harness, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/pplx/pplx-fig02.png",
+    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+    "sha256": "dff8fb39c8c7859b2917159dc0d45a3ec2769a300c1e5dfc47168c6bce152da3",
+    "bytes": 256104,
+    "basis": "Perplexity · рисунок 2: Computer architecture and intelligence architecture, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/pplx/pplx-fig03.png",
+    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+    "sha256": "4b8cb55997ae9fd4f8b8aa8375199f00900e5e205542ecbee6ee8990aa7b89f6",
+    "bytes": 283038,
+    "basis": "Perplexity · рисунок 3: CISC vs. RISC in the harness, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/pplx/pplx-fig04.png",
+    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+    "sha256": "787bdec2abaf87642537174db9414e2b156d470b6f725a0ce6361d35c64cb3f5",
+    "bytes": 186530,
+    "basis": "Perplexity · рисунок 4: Who does the join?, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/pplx/pplx-fig05.png",
+    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+    "sha256": "22321f44adda86e0bcef9c74c9663d83ef4cea309533cb73d76b5f5911c4445b",
+    "bytes": 223369,
+    "basis": "Perplexity · рисунок 5: Two memory hierarchies, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/pplx/pplx-fig06.png",
+    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+    "sha256": "42fedb068f78e24ccee36e76e702d5cd24b00e6540cd975ed055230feb1a3a8d",
+    "bytes": 192253,
+    "basis": "Perplexity · рисунок 6: Same task, different contexts, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/pplx/pplx-fig07.png",
+    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+    "sha256": "f68dccc2d125b238ba36699e6ea0c7ee208c2603e0e929c2f79ae0648569250f",
+    "bytes": 169502,
+    "basis": "Perplexity · рисунок 7: How much does caching buy us?, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/pplx/pplx-fig08.png",
+    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+    "sha256": "d1a68534aed290280ebcc8e979e69589592dd3f9d3421ecdc696502454e1443a",
+    "bytes": 241289,
+    "basis": "Perplexity · рисунок 8: Can the cache outlast the command?, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/pplx/pplx-fig09.png",
+    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+    "sha256": "4217bca5c3552446064051be55f6199713460031bdbfebd3a6068a5a8d53ec6d",
+    "bytes": 176476,
+    "basis": "Perplexity · рисунок 9: Synchronous vs. asynchronous compaction, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/pplx/pplx-fig10.png",
+    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+    "sha256": "68f937c2c2fa9e705262bf55176d60c6ae940bdee59c419bcb45157739b00e57",
+    "bytes": 284133,
+    "basis": "Perplexity · рисунок 10: Artificial Analysis Coding Agent Index, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/pplx/pplx-fig11.png",
+    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+    "sha256": "843d72c05813701274e90b1b671dbe673a138b6a172c6bbbb288d2a3e267b7d3",
+    "bytes": 227989,
+    "basis": "Perplexity · рисунок 11: Software engineering (Terminal-Bench 4.1), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/pplx/pplx-fig12.png",
+    "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+    "sha256": "bbc8833d315260d876f5d706c65d6cbf5a3aedb7d47cdc0b17a8d6ac4de6b1e4",
+    "bytes": 134987,
+    "basis": "Perplexity · рисунок 12: Yielding and reclaiming control flow, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/gpt-live12/live-video.png",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "sha256": "beb3fe439478bff2c661faed4b270af70d00b7ecf7d892681f607571b54c829d",
+    "bytes": 129119,
+    "basis": "OpenAI · тесты с видео, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/gpt-live12/live-voice.png",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "sha256": "7f72c076d51d807865ddb144fee42aaef51023123b1f035eaf48d69cb3ee1c10",
+    "bytes": 179113,
+    "basis": "OpenAI · голосовые тесты, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/gpt-live12/live-screen-sharing.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/61CA0V3ADvoQf4I4AAfsbs/ec73e2daac47d1b7a392acea548fca82/chatgpt-voice-screen-sharing.png",
+    "sha256": "660c188ec980c996fe174e213f34b2194269f2878696aeafb050ae3312360dbe",
+    "bytes": 50156,
+    "basis": "OpenAI · как показать экран телефона · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/gpt63/g63-index.png",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "sha256": "3643362e17a54f88ec76ab728d730b5e9a9117e8db6b18f82b0767287bcb6239",
+    "bytes": 34897,
+    "basis": "OpenAI · индекс AA при среднем усилии, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/gpt63/g63-index-cost.png",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "sha256": "232e280852cc28632be12893a0875dccf7876e9e86c09ed33d3a194180df63a2",
+    "bytes": 36073,
+    "basis": "OpenAI · цена задачи в индексе AA при среднем усилии, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/gpt63/g63-terminal-bench.png",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "sha256": "26d4a99aaf9ee7a35afc8944dfe79e8f6e167f757d0395545f82de132d4c8865",
+    "bytes": 54529,
+    "basis": "OpenAI · Terminal-Bench 4.1: результат и цена по уровням усилия, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/gpt63/g63-lvbench.png",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "sha256": "2ba9522272906f9ea8a446cf898fbc7b53768528f6b7fa4ec6224cfc378f2b73",
+    "bytes": 27764,
+    "basis": "OpenAI · LVBench: точность, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/gpt63/g63-lvbench-cost.png",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "sha256": "00813143888591402ffba8fb1793fd5ce2b1b31ba333131dab9d3b1dac2a05ff",
+    "bytes": 29729,
+    "basis": "OpenAI · LVBench: цена ответа, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/gpt63/g63-kernel.png",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "sha256": "d109f00faef4bc12f4e1bc7d3d605094a545614408b400b59664ac69f146ca98",
+    "bytes": 56754,
+    "basis": "OpenAI · KernelGen 1P, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/gpt63/g63-math.png",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "sha256": "41ee6a29604af2c0bfea38e1a125356c557487ca4cd726031c4ddac89fa2308d",
+    "bytes": 56534,
+    "basis": "OpenAI · открытые математические задачи, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/oai-hf/oaihf-review.svg",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/2H10gWINtjHKdEsQkk6dwA/440b27dd97c29d18bc1490f1ba6ffa6a/light.svg",
+    "sha256": "81af93eac232481e449159c8edb2bf51bb9436d17014ae4bce0a6c8081ebc007",
+    "bytes": 164416,
+    "basis": "OpenAI · порядок проверки старых записей · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-blog/beam-tab1.png",
+    "url": "https://cdn.sanity.io/images/sp40emik/production/900e0014998c01040da948be7199f7d375dcbbc3-2070x1206.png",
+    "sha256": "b2f8d752729f5db0470ec057b48507ab84364b95b6e52244f2d1de924f807867",
+    "bytes": 121299,
+    "basis": "Reflection · тесты: код и терминал · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-blog/beam-tab2.png",
+    "url": "https://cdn.sanity.io/images/sp40emik/production/546f8601159f937262714891e7cb22d319a4933a-2070x1182.png",
+    "sha256": "ab4ec86c585585cee2e08c661be5c59d053f29f5d728c67505da4e4a4a0f97be",
+    "bytes": 117719,
+    "basis": "Reflection · тесты: рассуждения · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-blog/beam-tab3.png",
+    "url": "https://cdn.sanity.io/images/sp40emik/production/2e6705e07387aaea4a70c20444bf4d79e420fc13-2070x974.png",
+    "sha256": "cae9fdc0ab0d837acea9cc9e5a8b05049de36101452dbef9ee220790dacf9f05",
+    "bytes": 106947,
+    "basis": "Reflection · тесты: инструменты и поиск · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-blog/beam-tab4.png",
+    "url": "https://cdn.sanity.io/images/sp40emik/production/a9f3e70bdd33b5ea14a74d62b98b7332b3271d26-2070x872.png",
+    "sha256": "c46cdd9e819c4b3787a848fe6a86d91db61cc504ce7a127e226dce49adddb37d",
+    "bytes": 92363,
+    "basis": "Reflection · тесты: общие способности · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-blog/beam-fig02.png",
+    "url": "https://cdn.sanity.io/images/sp40emik/production/421fc4392ddd11099de35443077d3a84506c82d4-1200x675.png",
+    "sha256": "b133baa66b662e91850039d63fea650b672d9431c44fd24699281c7bedf3a422",
+    "bytes": 56810,
+    "basis": "Reflection · рисунок 2: расход вычислений и токенов · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-blog/beam-fig03.png",
+    "url": "https://cdn.sanity.io/images/sp40emik/production/fd3b739222992f2567c8a849718ba1f08e19ebc5-1200x675.png",
+    "sha256": "281eaf5ef77f8c4d18ccc6e3b93c2c7694d9c9d7b4ed300d11b33a3218386b8b",
+    "bytes": 46182,
+    "basis": "Reflection · рисунок 3: рост результатов по ходу RL · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-blog/beam-fig04.png",
+    "url": "https://cdn.sanity.io/images/sp40emik/production/588ef47c6e8ec182bfb47f96b1925feeb46822bc-2054x1366.png",
+    "sha256": "caed10b234724ca59daea0d6df5a0de122f70fd1f480048bce5a58e042fb310b",
+    "bytes": 108930,
+    "basis": "Reflection · рисунок 4: устойчивость при устаревании весов · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-blog/beam-fig05.gif",
+    "url": "https://cdn.sanity.io/images/sp40emik/production/62c20c588a2ac9266bafe361d3ace8e37bea6066-960x640.gif",
+    "sha256": "7f0566a322d1d13618250931ceb6304c646e52ee6e7ba18c454f01f4642c9b75",
+    "bytes": 329075,
+    "basis": "Reflection · рисунок 5: DeepSWE и длина рассуждений · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-blog/beam-fig06.png",
+    "url": "https://cdn.sanity.io/images/sp40emik/production/8da198b0524cc258485e4103a6ea33fd4563c5e8-3339x1950.png",
+    "sha256": "892e5368a21b1a100b49dd77f0534df5cc582478218e617d3e8ac91d31505a2b",
+    "bytes": 165747,
+    "basis": "Reflection · рисунок 6: масштабирование предобучения · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-blog/beam-fig07.png",
+    "url": "https://cdn.sanity.io/images/sp40emik/production/5ff28df3046fdc579de811cc69d4bcf7d520853e-3339x1950.png",
+    "sha256": "1640f24ae77467087e99e7dbca51f5441674c5b4a512bd5d122e25421455d323",
+    "bytes": 191613,
+    "basis": "Reflection · рисунок 7: загрузка экспертов · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-blog/beam-fig08.png",
+    "url": "https://cdn.sanity.io/images/sp40emik/production/92432d26f9a749bc8cf4b45e63da90a26a94a28c-3339x1787.png",
+    "sha256": "e6379607c702b7a052cb9bc1a379dbe8a684b73672bb870dbc23d0fbff290f31",
+    "bytes": 1001581,
+    "basis": "Reflection · рисунок 8: остаточный поток по слоям · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-blog/beam-fig09.png",
+    "url": "https://cdn.sanity.io/images/sp40emik/production/e130b22a55c8f006a6eccd6d7e82cf27fcdb5197-3339x1950.png",
+    "sha256": "940956bf961ee80ecc857f893bce9bbcb42f8d824c632454167a890bf95a500a",
+    "bytes": 173125,
+    "basis": "Reflection · рисунок 9: функция потерь предобучения · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/beam-blog/beam-fig10.gif",
+    "url": "https://cdn.sanity.io/images/sp40emik/production/e1f1bbf30f357348d94e88b057ce06cc26a59ac6-1360x840.gif",
+    "sha256": "dc8045c15e8542a3caddaa6c1d26cd48a58d90e41311be0ea6841d94eae29f00",
+    "bytes": 507635,
+    "basis": "Reflection · рисунок 10: прогноз и рост награды · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/glm54/glm54-winrate.png",
+    "url": "https://cdn.bigmodel.cn/markdown/feishu-77ddd119d9-1.jpg",
+    "sha256": "118c0243088ffa5d9cc804a9d4c8e1ae76356b6eb7aeb77139e4d676e59e38a3",
+    "bytes": 212343,
+    "basis": "Z.ai · доля побед, ничьих и поражений · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/glm54/glm54-loop.png",
+    "url": "https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/image.png",
+    "sha256": "e97a0c483d0cbd9dafc203b57625e06ec9bb2e648169a805cee97a40e10c1cbe",
+    "bytes": 249093,
+    "basis": "Z.ai · схема петли из 28 слоёв · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/glm54/glm54-ablation.png",
+    "url": "https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/img_v3_0217n_2d1a655c-5bce-4b3f-9115-2ad7c397ce5g.png",
+    "sha256": "7fe82c55f6267088d011e473e2bcb632fd95d328a947aa980fc71857d9023df2",
+    "bytes": 85055,
+    "basis": "Z.ai · сравнение с петлёй и без неё на модели 30B · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-benchmarks.png",
+    "url": "https://huggingface.co/yandex/AliceAI-Foundation-80B-A3B-Base/resolve/main/assets/benchmarks.png",
+    "sha256": "02f0b96da47baaad4bee621aba2b42f935174659691f15695a2c4e5774af1e51",
+    "bytes": 1046032,
+    "basis": "Яндекс · сводка тестов · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-01.png",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/f61/bed/25d/f61bed25d19bf52bf6eabc402260bb80.png",
+    "sha256": "62cec7753681769cb023f5a94fe434bdaf3739c610b9e5383b9803afbf2acc98",
+    "bytes": 125968,
+    "basis": "Яндекс · рисунок 1 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-02.png",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/099/a37/098/099a370981ec0ff1109bb0339f683963.png",
+    "sha256": "0a797c65c6e64f1c7e6cd1555d41ca4cfeed3ff190c6afc2a4db1eb7b31ddf78",
+    "bytes": 177094,
+    "basis": "Яндекс · рисунок 2 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-03.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/3d1/f23/131/3d1f23131de559f6fd2711d2665b37e8.svg",
+    "sha256": "4821a1daccf9d223a142be028463ca71c8c033025ff4b95b8e4b4a340b86ecfb",
+    "bytes": 4639,
+    "basis": "Яндекс · рисунок 3 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-04.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/048/b4d/9a0/048b4d9a05a155a6e4deb279cdbbea8d.svg",
+    "sha256": "ca8c0def6988c929e490ebf7d3f54fd884a23265f78ed660f08a69105a9473dd",
+    "bytes": 1121,
+    "basis": "Яндекс · рисунок 4 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-05.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/b45/7f3/ae2/b457f3ae2d305458496b1bd2358d9124.svg",
+    "sha256": "b6c014e437f39edcb832328433ebf5c2739134d6726e8edc1e8b610a0b41781c",
+    "bytes": 1056,
+    "basis": "Яндекс · рисунок 5 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-06.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/d36/976/ca7/d36976ca742a7368d2ede6938821860c.svg",
+    "sha256": "53f53411301ca767310d7594e6ccae95ff46c32ebadacec17de20a8726f59534",
+    "bytes": 996,
+    "basis": "Яндекс · рисунок 6 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-07.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/55c/7b2/c81/55c7b2c81e050d90b77f1fb3a1e536ca.svg",
+    "sha256": "9113c645344371bb38abfcb02bb2504ae2d4bfb437850ef6fbfc43e68a91087f",
+    "bytes": 1545,
+    "basis": "Яндекс · рисунок 7 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-08.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/1fb/7c6/0a1/1fb7c60a1ddccfa6938cf5488beb482b.svg",
+    "sha256": "182b91762d1fcd77df7d59d33ec6851c5c86d4a7a5c5ac215a965ac1adef3696",
+    "bytes": 2468,
+    "basis": "Яндекс · рисунок 8 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-09.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/0a1/b17/e53/0a1b17e535de17fab66d98072ccc253e.svg",
+    "sha256": "f8205325849929a5a538a2b0a3c60327bf30ef0b44eb84b4f8131ab7318f0e51",
+    "bytes": 15008,
+    "basis": "Яндекс · рисунок 9 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-10.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/827/c8d/165/827c8d165f083ed45a50e73f578f8242.svg",
+    "sha256": "6ee260bbe2d83514638b8d2889ea90594a1d7f139c7e8b92cd71055c7680a090",
+    "bytes": 910,
+    "basis": "Яндекс · рисунок 10 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-11.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/528/dc7/40e/528dc740eb43bfd640499467e9566341.svg",
+    "sha256": "6ee260bbe2d83514638b8d2889ea90594a1d7f139c7e8b92cd71055c7680a090",
+    "bytes": 910,
+    "basis": "Яндекс · рисунок 11 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-12.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/b2a/e50/4d9/b2ae504d9f3778bed2479ce579ea8356.svg",
+    "sha256": "88bb736a742406e4be87e675aa48b46c04305fd10fba5b5f1f2f455489df6094",
+    "bytes": 5054,
+    "basis": "Яндекс · рисунок 12 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-13.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/e40/d06/9fa/e40d069fa7ae5c4a13345e96758dae1f.svg",
+    "sha256": "2eafc5ae1ae74ad4c0a59f048a2bb7d7c2d65281f3ee3888cfa1e2917a869708",
+    "bytes": 5241,
+    "basis": "Яндекс · рисунок 13 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-14.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/4aa/ab1/344/4aaab13447a46d6d6c7b2889dfd9938d.svg",
+    "sha256": "4db158006529a9855420fed298770caa557f587d46511039a4a8b557c51533f7",
+    "bytes": 5586,
+    "basis": "Яндекс · рисунок 14 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-15.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/b84/7a5/b7a/b847a5b7a762a5399e993906021929f9.svg",
+    "sha256": "b6c014e437f39edcb832328433ebf5c2739134d6726e8edc1e8b610a0b41781c",
+    "bytes": 1056,
+    "basis": "Яндекс · рисунок 15 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-16.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/919/ec1/1dd/919ec11dd113b61354646c8a12b67142.svg",
+    "sha256": "3e49ac2495f3aa11a076cb25973be7c7e683ecf0868b602197f442891805e931",
+    "bytes": 965,
+    "basis": "Яндекс · рисунок 16 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-17.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/9b9/916/869/9b9916869e18b56dfdaeb1ccee46c83e.svg",
+    "sha256": "b6c014e437f39edcb832328433ebf5c2739134d6726e8edc1e8b610a0b41781c",
+    "bytes": 1056,
+    "basis": "Яндекс · рисунок 17 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-18.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/bfa/4f9/734/bfa4f97347ea4becb53902368fe7d24a.svg",
+    "sha256": "3e49ac2495f3aa11a076cb25973be7c7e683ecf0868b602197f442891805e931",
+    "bytes": 965,
+    "basis": "Яндекс · рисунок 18 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-19.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/c36/d39/6a7/c36d396a7e4abafff7b99ce24704ced2.svg",
+    "sha256": "16d28929400099db04d05bc371a855e4b37cff19de760d6b1b10af83580ca3bf",
+    "bytes": 2382,
+    "basis": "Яндекс · рисунок 19 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/alice/alice-20.svg",
+    "url": "https://habrastorage.org/getpro/habr/upload_files/2a2/625/62e/2a262562edecd33c94ead1e6980a2a23.svg",
+    "sha256": "5e749ab547ea445162ad8794b5b982f94af2ced56f72af86069bb6888707f9a6",
+    "bytes": 3176,
+    "basis": "Яндекс · рисунок 20 статьи · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/eka1/eka-architecture.svg",
+    "url": "https://huggingface.co/soketlabs/EKA-1/resolve/main/eka_architecture.svg",
+    "sha256": "2e04c0481a6f1f353261d659a6dd55c690821f2b245f1dadc3e8c7bf23a45b74",
+    "bytes": 51160,
+    "basis": "Soket AI Labs · схема архитектуры RASLNet · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/flung/flung-denoise.gif",
+    "url": "https://huggingface.co/black-forest-labs/flung-8b/resolve/main/assets/flung_denoise_train.gif",
+    "sha256": "09318f44368291066395f2dbb20b40d7333a0816a7cdb51d4fd972421d7c30dc",
+    "bytes": 344594,
+    "basis": "Black Forest Labs · ответ из двух блоков по 128 токенов · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/north-code/north-1.png",
+    "url": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/55e0f12b53b2e5df6c09064fb7dea7874a7c3b91-1920x1080.png",
+    "sha256": "362d8eee5239acc4a28c607fe45ec5334b48bc38fb11cdfe264bf18f7cb2a49a",
+    "bytes": 364555,
+    "basis": "Cohere · снимок экрана 1 · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/north-code/north-2.png",
+    "url": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/f4100e64c1b9f6ca483096ab883f841d13400fa9-1920x1080.png",
+    "sha256": "fb55d5b53c6552a2dd7992c843284e3b464adb98b44ea000c88335ae0ebdb20f",
+    "bytes": 313683,
+    "basis": "Cohere · снимок экрана 2 · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/north-code/north-3.png",
+    "url": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/a5a0b72a90fcc8e40241c47b33f283e8e12e9e32-1920x1080.png",
+    "sha256": "00f8e78c523bc0f121b6c7715598e5ce2e941f84688864447f4b568b290b2488",
+    "bytes": 259399,
+    "basis": "Cohere · снимок экрана 3 · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/north-code/north-4.png",
+    "url": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/faca2f87c8eea84354b0ad87cd146803a13100ca-1920x1080.png",
+    "sha256": "768638194fb9c5695c45a082f1f0f4e41bec7e4ccbc619f4b9570b3139f6101c",
+    "bytes": 265355,
+    "basis": "Cohere · снимок экрана 4 · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/oldcastle/oldcastle-1.png",
+    "url": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2026/11/10/Screenshot-2026-11-10-165525.png",
+    "sha256": "0456ec7ba30e2fd045249f5574ba9bfc6e808e9375251bb2c98dd4dfd30ca8ca",
+    "bytes": 106887,
+    "basis": "Oldcastle APG, AWS · схема обработки заказа · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/oldcastle/oldcastle-2.png",
+    "url": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2026/11/12/Figure-2a.-Customers-PO-.png",
+    "sha256": "ce3b4451979679b88f1b03c93ef6ae01a3bf139f2f17da412781adbbee888e36",
+    "bytes": 115399,
+    "basis": "Oldcastle APG, AWS · исходный заказ клиента · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/oldcastle/oldcastle-3.png",
+    "url": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2026/11/12/Figure-2b.-Amazon-Bedrock-extracted-line-items-.png",
+    "sha256": "9556f992d5f2d0bd39f974fc9e873892d88a9b1ef1d837d76e2dde545d470c9c",
+    "bytes": 207217,
+    "basis": "Oldcastle APG, AWS · строки, извлечённые моделью · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/oldcastle/oldcastle-4.png",
+    "url": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2026/11/10/Screenshot-2026-11-10-165643.png",
+    "sha256": "560630dcd43463ad2eab57d96286ab219668c1c2164481a9dcb5edec9d441d62",
+    "bytes": 71337,
+    "basis": "Oldcastle APG, AWS · экран проверки · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ibm-emea/ibm-75-37.jpg",
+    "url": "https://it.newsroom.ibm.com/image/75-37.jpg",
+    "sha256": "b097c7a6bd77a785ce83c810297520ebd24469aa7bf575caacb894a75a55d6e2",
+    "bytes": 207935,
+    "basis": "IBM · 75% и 37% опрошенных · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/acn-agents/acn-commands.webp",
+    "url": "https://www.acn.gov.it/portale/w/impiego-di-agenti-di-ia-in-campagne-di-compromissione-automatizzate",
+    "sha256": "8eb377eaf850670df20ad4e493c3e2b79f3565391f7ad5c2292f543b88113432",
+    "bytes": 20268,
+    "basis": "ACN · пример команд, рисунок 1 · права у издателя, копия для личного архива",
+    "added": "2026-12-23"
   }
 ]

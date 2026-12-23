@@ -1,0 +1,31 @@
+---
+kind: source
+title: 'Cohere выпустила North Code для закрытых контуров'
+added: '2026-12-23'
+author: 'Cohere'
+language: en
+original_title: 'Introducing North Code: The sovereign AI coding platform, built for enterprise control'
+sources:
+- https://cohere.com/blog/introducing-north-code
+tags:
+- source
+date: '2026-12-17'
+---
+
+# Cohere выпустила North Code для закрытых контуров
+
+Cohere · en · 2026-12-17
+
+[Оригинал · Introducing North Code: The sovereign AI coding platform, built for enterprise control](https://cohere.com/blog/introducing-north-code)
+
+Анонс платформы: агенты для кода, проверка изменений, поиск уязвимостей, где можно развернуть.
+
+## Разборы
+
+Разбор готовится, перевод стоит в очереди.
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[cohere.com](cohere.com.md) · [Снимок · north-code](../_documents/originals/north-code/north-code.original.md)
+<!-- /source-ledger -->

@@ -1,0 +1,487 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1650 1320" width="1650" height="1320" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#333"/></marker>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#444" stroke-width="2.4"/></pattern>
+<style>
+.ln{stroke:#2B3A55;stroke-width:1.4}
+.mamba{fill:#D3F1EC;stroke:#1F8A7D;stroke-width:1.3}
+.moe{fill:#FDE0E4;stroke:#C2455A;stroke-width:1.3}
+.attn{fill:#E6E0FB;stroke:#6B4FC8;stroke-width:1.3}
+.lin{fill:#E4ECF7;stroke:#4F6D9A;stroke-width:1.3}
+.norm{fill:#F5F1E8;stroke:#9A917F;stroke-width:1.3}
+.op{fill:#FFE8B8;stroke:#C28A12;stroke-width:1.3}
+.grp{fill:none;stroke:#8A97AD;stroke-width:1.1;stroke-dasharray:5 3}
+text{fill:#222}
+</style></defs>
+<rect width="1650" height="1320" fill="#F5F7FA"/>
+<text x="40" y="38" text-anchor="start" font-size="20" fill="#222" font-weight="700">EKA · Hybrid Mamba-2 / Latent MoE / MLA Language Model with Multi-Token Prediction</text>
+<text x="40" y="62" text-anchor="start" font-size="13" fill="#555" font-weight="400">52 decoder layers · hidden size 2688 · vocab 256,000 · 23× Mamba-2 · 23× LatentMoE · 6× MLA attention (*) · 1 MTP layer</text>
+<rect x="80" y="105" width="300" height="32" rx="10" class="lin"/>
+<text x="230.0" y="125.0" text-anchor="middle" font-size="12">Logits  (T × 256,000)</text>
+<rect x="80" y="165" width="300" height="40" rx="10" class="lin"/>
+<text x="230.0" y="182.2" text-anchor="middle" font-size="11.5">LM head  (Linear)</text>
+<text x="230.0" y="195.8" text-anchor="middle" font-size="11.5">2688 → 256,000, no bias</text>
+<rect x="80" y="233" width="300" height="32" rx="10" class="norm"/>
+<text x="230.0" y="253.0" text-anchor="middle" font-size="11.5">Final RMSNorm</text>
+<rect x="52" y="290" width="356" height="485" rx="10" fill="#FAFAFA" stroke="#555" stroke-width="1.5"/>
+<text x="230" y="312" text-anchor="middle" font-size="13" fill="#222" font-weight="700">Hybrid decoder · 52 layers</text>
+<rect x="62" y="340" width="336" height="84" rx="8" class="grp"/>
+<text x="74" y="358" text-anchor="start" font-size="11" fill="#555" font-weight="400">Layers 43–51</text>
+<rect x="88" y="376" width="28" height="28" rx="4" class="moe"/>
+<text x="102" y="395" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="120" y="376" width="28" height="28" rx="4" class="mamba"/>
+<text x="134" y="395" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="152" y="376" width="28" height="28" rx="4" class="moe"/>
+<text x="166" y="395" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="184" y="376" width="28" height="28" rx="4" class="mamba"/>
+<text x="198" y="395" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="216" y="376" width="28" height="28" rx="4" class="moe"/>
+<text x="230" y="395" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="248" y="376" width="28" height="28" rx="4" class="mamba"/>
+<text x="262" y="395" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="280" y="376" width="28" height="28" rx="4" class="moe"/>
+<text x="294" y="395" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="312" y="376" width="28" height="28" rx="4" class="mamba"/>
+<text x="326" y="395" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="344" y="376" width="28" height="28" rx="4" class="moe"/>
+<text x="358" y="395" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="62" y="448" width="336" height="84" rx="8" class="grp"/>
+<text x="74" y="466" text-anchor="start" font-size="11" fill="#555" font-weight="400">Layers 34–42</text>
+<rect x="88" y="484" width="28" height="28" rx="4" class="moe"/>
+<text x="102" y="503" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="120" y="484" width="28" height="28" rx="4" class="mamba"/>
+<text x="134" y="503" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="152" y="484" width="28" height="28" rx="4" class="moe"/>
+<text x="166" y="503" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="184" y="484" width="28" height="28" rx="4" class="mamba"/>
+<text x="198" y="503" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="216" y="484" width="28" height="28" rx="4" class="moe"/>
+<text x="230" y="503" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="248" y="484" width="28" height="28" rx="4" class="mamba"/>
+<text x="262" y="503" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="280" y="484" width="28" height="28" rx="4" class="moe"/>
+<text x="294" y="503" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="312" y="484" width="28" height="28" rx="4" class="mamba"/>
+<text x="326" y="503" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="344" y="484" width="28" height="28" rx="4" class="attn"/>
+<text x="358" y="508" text-anchor="middle" font-size="22" fill="#222" font-weight="700">*</text>
+<rect x="62" y="556" width="336" height="84" rx="8" class="grp"/>
+<text x="74" y="574" text-anchor="start" font-size="11" fill="#555" font-weight="400">Layers 6–33  (7-layer pattern, repeated)</text>
+<rect x="88" y="592" width="28" height="28" rx="4" class="moe"/>
+<text x="102" y="611" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="120" y="592" width="28" height="28" rx="4" class="mamba"/>
+<text x="134" y="611" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="152" y="592" width="28" height="28" rx="4" class="moe"/>
+<text x="166" y="611" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="184" y="592" width="28" height="28" rx="4" class="mamba"/>
+<text x="198" y="611" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="216" y="592" width="28" height="28" rx="4" class="moe"/>
+<text x="230" y="611" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="248" y="592" width="28" height="28" rx="4" class="mamba"/>
+<text x="262" y="611" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="280" y="592" width="28" height="28" rx="4" class="attn"/>
+<text x="294" y="616" text-anchor="middle" font-size="22" fill="#222" font-weight="700">*</text>
+<text x="326" y="613" text-anchor="start" font-size="18" fill="#222" font-weight="700">×4</text>
+<rect x="62" y="664" width="336" height="84" rx="8" class="grp"/>
+<text x="74" y="682" text-anchor="start" font-size="11" fill="#555" font-weight="400">Layers 0–5</text>
+<rect x="88" y="700" width="28" height="28" rx="4" class="mamba"/>
+<text x="102" y="719" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="120" y="700" width="28" height="28" rx="4" class="moe"/>
+<text x="134" y="719" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="152" y="700" width="28" height="28" rx="4" class="mamba"/>
+<text x="166" y="719" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="184" y="700" width="28" height="28" rx="4" class="moe"/>
+<text x="198" y="719" text-anchor="middle" font-size="13" fill="#222" font-weight="700">E</text>
+<rect x="216" y="700" width="28" height="28" rx="4" class="mamba"/>
+<text x="230" y="719" text-anchor="middle" font-size="13" fill="#222" font-weight="700">M</text>
+<rect x="248" y="700" width="28" height="28" rx="4" class="attn"/>
+<text x="262" y="724" text-anchor="middle" font-size="22" fill="#222" font-weight="700">*</text>
+<line x1="230" y1="448" x2="230" y2="426" class="ln" marker-end="url(#arr)"/>
+<line x1="230" y1="556" x2="230" y2="534" class="ln" marker-end="url(#arr)"/>
+<line x1="230" y1="664" x2="230" y2="642" class="ln" marker-end="url(#arr)"/>
+<line x1="230" y1="290" x2="230" y2="267" class="ln" marker-end="url(#arr)"/>
+<line x1="230" y1="233" x2="230" y2="207" class="ln" marker-end="url(#arr)"/>
+<line x1="230" y1="165" x2="230" y2="139" class="ln" marker-end="url(#arr)"/>
+<rect x="80" y="815" width="300" height="46" rx="10" class="lin"/>
+<text x="230.0" y="835.2" text-anchor="middle" font-size="11.5">Token embedding</text>
+<text x="230.0" y="848.8" text-anchor="middle" font-size="11.5">256,000 × 2688 · dropout p=0.0</text>
+<rect x="80" y="900" width="300" height="32" rx="10" class="norm"/>
+<text x="230.0" y="920.0" text-anchor="middle" font-size="11.5">Input token IDs  (T)</text>
+<line x1="230" y1="900" x2="230" y2="863" class="ln" marker-end="url(#arr)"/>
+<line x1="230" y1="815" x2="230" y2="777" class="ln" marker-end="url(#arr)"/>
+<text x="242" y="800" text-anchor="start" font-size="10" fill="#666" font-weight="400" font-style="italic">RoPE applied inside attention layers</text>
+<text x="40" y="965" text-anchor="start" font-size="13" fill="#222" font-weight="700">Legend</text>
+<rect x="40" y="980" width="24" height="22" rx="4" class="mamba"/>
+<text x="52" y="996" text-anchor="middle" font-size="12" fill="#222" font-weight="700">M</text>
+<text x="74" y="996" text-anchor="start" font-size="12" fill="#222" font-weight="400">Mamba-2 block (×23)</text>
+<rect x="40" y="1008" width="24" height="22" rx="4" class="moe"/>
+<text x="52" y="1024" text-anchor="middle" font-size="12" fill="#222" font-weight="700">E</text>
+<text x="74" y="1024" text-anchor="start" font-size="12" fill="#222" font-weight="400">Latent MoE block (×23)</text>
+<rect x="40" y="1036" width="24" height="22" rx="4" class="attn"/>
+<text x="52" y="1055" text-anchor="middle" font-size="18" fill="#222" font-weight="700">*</text>
+<text x="74" y="1052" text-anchor="start" font-size="12" fill="#222" font-weight="400">MLA attention block (×6)</text>
+<rect x="270" y="980" width="24" height="22" rx="4" class="lin"/>
+<text x="302" y="996" text-anchor="start" font-size="12" fill="#222" font-weight="400">Linear / embedding</text>
+<rect x="270" y="1008" width="24" height="22" rx="4" class="norm"/>
+<text x="302" y="1024" text-anchor="start" font-size="12" fill="#222" font-weight="400">Norm / glue</text>
+<rect x="270" y="1036" width="24" height="22" rx="4" class="op"/>
+<text x="302" y="1052" text-anchor="start" font-size="12" fill="#222" font-weight="400">Core op</text>
+<g transform="translate(450,90)">
+<rect x="3" y="4" width="580" height="560" rx="14" fill="#000" opacity="0.06"/>
+<rect x="0" y="0" width="580" height="560" rx="14" fill="#fff" stroke="#1F8A7D" stroke-width="1.6"/>
+<path d="M0 14a14 14 0 0 1 14-14H566a14 14 0 0 1 14 14V34H0z" fill="#1F8A7D" fill-opacity="0.14"/>
+<rect x="0" y="0" width="9" height="560" rx="4" fill="#1F8A7D"/>
+<text x="22" y="23" text-anchor="start" font-size="14.5" fill="#222" font-weight="700">(a) Mamba-2 mixer block  ×23</text>
+<rect x="389.0" y="10.0" width="32" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="401.0" y="19.0" width="8" height="10" rx="2" fill="#F2B24C" stroke="#9C6A12" stroke-width="1"/>
+<text x="429" y="28" text-anchor="start" font-size="11" fill="#444" font-weight="400">Kept in cache (inference)</text>
+<rect x="236.0" y="506.0" width="128" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="248.0" y="515.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="270.0" y="511.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="300.0" y="524" text-anchor="middle" font-size="13">···</text>
+<rect x="322.0" y="516.0" width="8" height="8" rx="2" fill="#4B7BD0"/>
+<rect x="344.0" y="513.0" width="8" height="14" rx="2" fill="#4B7BD0"/>
+<text x="228.0" y="525" text-anchor="end" font-size="13"><tspan font-size="13.0">Layer input </tspan><tspan font-size="13.0" font-style="italic" font-weight="700">x</tspan><tspan font-size="9.1" dy="4" font-style="italic">t</tspan></text>
+<rect x="236.0" y="38.0" width="128" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="248.0" y="47.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="270.0" y="43.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="300.0" y="56" text-anchor="middle" font-size="13">···</text>
+<rect x="322.0" y="48.0" width="8" height="8" rx="2" fill="#4B7BD0"/>
+<rect x="344.0" y="45.0" width="8" height="14" rx="2" fill="#4B7BD0"/>
+<text x="228.0" y="57" text-anchor="end" font-size="13"><tspan font-size="13.0">Layer output </tspan><tspan font-size="13.0" font-style="italic" font-weight="700">y</tspan><tspan font-size="9.1" dy="4" font-style="italic">t</tspan></text>
+<rect x="240" y="462" width="120" height="24" rx="10" class="norm"/>
+<text x="300.0" y="478.0" text-anchor="middle" font-size="11.5">RMSNorm</text>
+<line x1="300" y1="507" x2="300" y2="488" class="ln" marker-end="url(#arr)"/>
+<circle cx="300" cy="498" r="2.8" fill="#333"/>
+<path d="M300 498H18V92H288" class="ln" fill="none" marker-end="url(#arr)"/>
+<rect x="10" y="271" width="16" height="48" fill="#fff"/>
+<text transform="translate(21.5,295) rotate(-90)" text-anchor="middle" font-size="10.5" fill="#666" font-style="italic">residual</text>
+<rect x="288" y="80" width="24" height="24" rx="7" fill="#fff" stroke="#2B3A55" stroke-width="1.5"/>
+<path d="M294 92H306M300 86V98" stroke="#2B3A55" stroke-width="1.6"/>
+<line x1="300" y1="462" x2="300" y2="446" class="ln" marker-end="url(#arr)"/>
+<rect x="190" y="410" width="220" height="34" rx="10" class="lin"/>
+<text x="300.0" y="424.2" text-anchor="middle" font-size="11.5">in_proj  Linear</text>
+<text x="300.0" y="437.8" text-anchor="middle" font-size="11.5">2688 → 10304</text>
+<path d="M300 410V392" class="ln" fill="none"/>
+<path d="M120 392H460" class="ln" fill="none"/>
+<line x1="120" y1="392" x2="120" y2="375" class="ln" marker-end="url(#arr)"/>
+<line x1="300" y1="392" x2="300" y2="375" class="ln" marker-end="url(#arr)"/>
+<line x1="460" y1="392" x2="460" y2="375" class="ln" marker-end="url(#arr)"/>
+<rect x="78.0" y="346.0" width="84" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="90.0" y="355.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<text x="120.0" y="364" text-anchor="middle" font-size="13">···</text>
+<rect x="142.0" y="351.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="168" y="364" text-anchor="start" font-size="11" fill="#222" font-weight="400" font-style="italic">z · 4096</text>
+<rect x="258.0" y="346.0" width="84" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="270.0" y="355.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<text x="300.0" y="364" text-anchor="middle" font-size="13">···</text>
+<rect x="322.0" y="351.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="348" y="364" text-anchor="start" font-size="11" fill="#222" font-weight="400" font-style="italic">x, B, C · 6144</text>
+<rect x="444.0" y="346.0" width="32" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="456.0" y="355.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<text x="482" y="364" text-anchor="start" font-size="11" fill="#222" font-weight="400" font-style="italic">dt · 64</text>
+<rect x="215" y="292" width="170" height="34" rx="10" class="mamba"/>
+<text x="300.0" y="306.2" text-anchor="middle" font-size="11.5">Depthwise Conv1d (k=4)</text>
+<text x="300.0" y="319.8" text-anchor="middle" font-size="11.5">6144 ch + SiLU</text>
+<line x1="300" y1="347" x2="300" y2="328" class="ln" marker-end="url(#arr)"/>
+<rect x="200" y="228" width="270" height="40" rx="10" class="op"/>
+<text x="335.0" y="245.2" text-anchor="middle" font-size="11.5">Mamba-2 SSM  (selective scan)</text>
+<text x="335.0" y="258.8" text-anchor="middle" font-size="11.5">64 heads × 64 dim</text>
+<line x1="300" y1="292" x2="300" y2="270" class="ln" marker-end="url(#arr)"/>
+<path d="M460 347V270" class="ln" fill="none" marker-end="url(#arr)"/>
+<rect x="519.0" y="234.0" width="32" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="531.0" y="243.0" width="8" height="10" rx="2" fill="#F2B24C" stroke="#9C6A12" stroke-width="1"/>
+<line x1="472" y1="248" x2="517" y2="248" class="ln" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="535" y="274" text-anchor="middle" font-size="10" fill="#222" font-weight="400" font-style="italic">recurrent state</text>
+<rect x="80" y="172" width="440" height="28" rx="10" class="norm"/>
+<text x="300.0" y="190.0" text-anchor="middle" font-size="11.5">Gated RMSNorm :  RMSNorm( y ⊙ SiLU(z) )</text>
+<path d="M120 347V202" class="ln" fill="none" marker-end="url(#arr)"/>
+<line x1="330" y1="228" x2="330" y2="202" class="ln" marker-end="url(#arr)"/>
+<rect x="220" y="112" width="160" height="34" rx="10" class="lin"/>
+<text x="300.0" y="126.2" text-anchor="middle" font-size="11.5">out_proj  Linear</text>
+<text x="300.0" y="139.8" text-anchor="middle" font-size="11.5">4096 → 2688</text>
+<line x1="300" y1="172" x2="300" y2="148" class="ln" marker-end="url(#arr)"/>
+<line x1="300" y1="112" x2="300" y2="106" class="ln" marker-end="url(#arr)"/>
+<line x1="300" y1="80" x2="300" y2="67" class="ln" marker-end="url(#arr)"/>
+</g>
+<g transform="translate(1050,90)">
+<rect x="3" y="4" width="580" height="560" rx="14" fill="#000" opacity="0.06"/>
+<rect x="0" y="0" width="580" height="560" rx="14" fill="#fff" stroke="#C2455A" stroke-width="1.6"/>
+<path d="M0 14a14 14 0 0 1 14-14H566a14 14 0 0 1 14 14V34H0z" fill="#C2455A" fill-opacity="0.14"/>
+<rect x="0" y="0" width="9" height="560" rx="4" fill="#C2455A"/>
+<text x="22" y="23" text-anchor="start" font-size="14.5" fill="#222" font-weight="700">(b) Latent-space MoE block  ×23</text>
+<rect x="236.0" y="506.0" width="128" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="248.0" y="515.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="270.0" y="511.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="300.0" y="524" text-anchor="middle" font-size="13">···</text>
+<rect x="322.0" y="516.0" width="8" height="8" rx="2" fill="#4B7BD0"/>
+<rect x="344.0" y="513.0" width="8" height="14" rx="2" fill="#4B7BD0"/>
+<text x="228.0" y="525" text-anchor="end" font-size="13"><tspan font-size="13.0">Layer input </tspan><tspan font-size="13.0" font-style="italic" font-weight="700">x</tspan><tspan font-size="9.1" dy="4" font-style="italic">t</tspan></text>
+<rect x="236.0" y="38.0" width="128" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="248.0" y="47.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="270.0" y="43.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="300.0" y="56" text-anchor="middle" font-size="13">···</text>
+<rect x="322.0" y="48.0" width="8" height="8" rx="2" fill="#4B7BD0"/>
+<rect x="344.0" y="45.0" width="8" height="14" rx="2" fill="#4B7BD0"/>
+<text x="228.0" y="57" text-anchor="end" font-size="13"><tspan font-size="13.0">Layer output </tspan><tspan font-size="13.0" font-style="italic" font-weight="700">y</tspan><tspan font-size="9.1" dy="4" font-style="italic">t</tspan></text>
+<rect x="240" y="462" width="120" height="24" rx="10" class="norm"/>
+<text x="300.0" y="478.0" text-anchor="middle" font-size="11.5">RMSNorm</text>
+<line x1="300" y1="507" x2="300" y2="488" class="ln" marker-end="url(#arr)"/>
+<circle cx="300" cy="498" r="2.8" fill="#333"/>
+<path d="M300 498H18V120H288" class="ln" fill="none" marker-end="url(#arr)"/>
+<rect x="10" y="285" width="16" height="48" fill="#fff"/>
+<text transform="translate(21.5,309) rotate(-90)" text-anchor="middle" font-size="10.5" fill="#666" font-style="italic">residual</text>
+<rect x="288" y="108" width="24" height="24" rx="7" fill="#fff" stroke="#2B3A55" stroke-width="1.5"/>
+<path d="M294 120H306M300 114V126" stroke="#2B3A55" stroke-width="1.6"/>
+<path d="M300 462V440" class="ln" fill="none"/>
+<path d="M95 440H472" class="ln" fill="none"/>
+<line x1="95" y1="440" x2="95" y2="347" class="ln" marker-end="url(#arr)"/>
+<line x1="240" y1="440" x2="240" y2="423" class="ln" marker-end="url(#arr)"/>
+<line x1="472" y1="440" x2="472" y2="423" class="ln" marker-end="url(#arr)"/>
+<rect x="52" y="205" width="288" height="227" rx="8" class="grp"/>
+<text x="60" y="222" text-anchor="start" font-size="11" fill="#222" font-weight="700">Routed experts</text>
+<rect x="60" y="305" width="70" height="40" rx="10" class="op"/>
+<text x="95.0" y="322.2" text-anchor="middle" font-size="11">Router</text>
+<text x="95.0" y="335.8" text-anchor="middle" font-size="11">top-k</text>
+<rect x="150" y="385" width="180" height="36" rx="10" class="lin"/>
+<text x="240.0" y="400.2" text-anchor="middle" font-size="11">Latent down-proj + RMSNorm</text>
+<text x="240.0" y="413.8" text-anchor="middle" font-size="11">2688 → d_lat</text>
+<rect x="158" y="303" width="38" height="38" rx="10" class="moe"/>
+<text x="177.0" y="326.0" text-anchor="middle" font-size="11">E1</text>
+<rect x="202" y="303" width="38" height="38" rx="10" class="norm"/>
+<text x="221.0" y="326.0" text-anchor="middle" font-size="11">E2</text>
+<rect x="284" y="303" width="38" height="38" rx="10" class="moe"/>
+<text x="303.0" y="326.0" text-anchor="middle" font-size="11">EN</text>
+<text x="262" y="327" text-anchor="middle" font-size="14" fill="#222" font-weight="400">···</text>
+<line x1="130" y1="325" x2="156" y2="322" class="ln" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+<text x="143" y="314" text-anchor="middle" font-size="9" fill="#222" font-weight="400" font-style="italic">gates</text>
+<line x1="240" y1="385" x2="240" y2="343" class="ln" marker-end="url(#arr)"/>
+<text x="190" y="360" text-anchor="middle" font-size="10" fill="#222" font-weight="400" font-style="italic">top-k active</text>
+<rect x="150" y="235" width="180" height="38" rx="10" class="lin"/>
+<text x="240.0" y="251.2" text-anchor="middle" font-size="11">RMSNorm + Latent up-proj</text>
+<text x="240.0" y="264.8" text-anchor="middle" font-size="11">d_lat → 2688</text>
+<line x1="240" y1="303" x2="240" y2="275" class="ln" marker-end="url(#arr)"/>
+<text x="248" y="292" text-anchor="start" font-size="10" fill="#222" font-weight="400" font-style="italic">gated sum</text>
+<rect x="385" y="205" width="180" height="227" rx="8" class="grp"/>
+<text x="393" y="222" text-anchor="start" font-size="10.5" fill="#222" font-weight="700">Shared expert</text>
+<rect x="395" y="243" width="155" height="36" rx="10" class="lin"/>
+<text x="472.5" y="258.2" text-anchor="middle" font-size="11">Linear</text>
+<text x="472.5" y="271.8" text-anchor="middle" font-size="11">3712 → 2688</text>
+<rect x="395" y="310" width="155" height="36" rx="10" class="op"/>
+<text x="472.5" y="325.2" text-anchor="middle" font-size="11">Gated activation</text>
+<text x="472.5" y="338.8" text-anchor="middle" font-size="11">7424 → 3712</text>
+<rect x="395" y="385" width="155" height="36" rx="10" class="lin"/>
+<text x="472.5" y="400.2" text-anchor="middle" font-size="11">Linear</text>
+<text x="472.5" y="413.8" text-anchor="middle" font-size="11">2688 → 7424</text>
+<line x1="472" y1="385" x2="472" y2="348" class="ln" marker-end="url(#arr)"/>
+<line x1="472" y1="310" x2="472" y2="281" class="ln" marker-end="url(#arr)"/>
+<path d="M240 235V165H300V134" class="ln" fill="none" marker-end="url(#arr)"/>
+<path d="M472 243V165H300" class="ln" fill="none"/>
+<circle cx="300" cy="165" r="2.8" fill="#333"/>
+<line x1="300" y1="108" x2="300" y2="67" class="ln" marker-end="url(#arr)"/>
+<text x="300" y="640" text-anchor="middle" font-size="10" fill="#666" font-weight="400" font-style="italic">E1…EN: N routed experts (grouped MLP); rose = selected by router</text>
+</g>
+<g transform="translate(450,670)">
+<rect x="3" y="4" width="580" height="610" rx="14" fill="#000" opacity="0.06"/>
+<rect x="0" y="0" width="580" height="610" rx="14" fill="#fff" stroke="#6B4FC8" stroke-width="1.6"/>
+<path d="M0 14a14 14 0 0 1 14-14H566a14 14 0 0 1 14 14V34H0z" fill="#6B4FC8" fill-opacity="0.14"/>
+<rect x="0" y="0" width="9" height="610" rx="4" fill="#6B4FC8"/>
+<text x="22" y="23" text-anchor="start" font-size="14.5" fill="#222" font-weight="700">(c) Low-rank KV attention block (MLA)  ×6</text>
+<rect x="389.0" y="10.0" width="32" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="401.0" y="19.0" width="8" height="10" rx="2" fill="#F2B24C" stroke="#9C6A12" stroke-width="1"/>
+<text x="429" y="28" text-anchor="start" font-size="11" fill="#444" font-weight="400">Kept in cache (inference)</text>
+<g transform="translate(0,20)">
+<rect x="236.0" y="506.0" width="128" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="248.0" y="515.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="270.0" y="511.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="300.0" y="524" text-anchor="middle" font-size="13">···</text>
+<rect x="322.0" y="516.0" width="8" height="8" rx="2" fill="#4B7BD0"/>
+<rect x="344.0" y="513.0" width="8" height="14" rx="2" fill="#4B7BD0"/>
+<text x="228.0" y="525" text-anchor="end" font-size="13"><tspan font-size="13.0">Layer input </tspan><tspan font-size="13.0" font-style="italic" font-weight="700">x</tspan><tspan font-size="9.1" dy="4" font-style="italic">t</tspan></text>
+<rect x="236.0" y="46.0" width="128" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="248.0" y="55.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="270.0" y="51.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="300.0" y="64" text-anchor="middle" font-size="13">···</text>
+<rect x="322.0" y="56.0" width="8" height="8" rx="2" fill="#4B7BD0"/>
+<rect x="344.0" y="53.0" width="8" height="14" rx="2" fill="#4B7BD0"/>
+<text x="228.0" y="65" text-anchor="end" font-size="13"><tspan font-size="13.0">Layer output </tspan><tspan font-size="13.0" font-style="italic" font-weight="700">y</tspan><tspan font-size="9.1" dy="4" font-style="italic">t</tspan></text>
+<rect x="240" y="462" width="120" height="24" rx="10" class="norm"/>
+<text x="300.0" y="478.0" text-anchor="middle" font-size="11.5">RMSNorm</text>
+<line x1="300" y1="507" x2="300" y2="488" class="ln" marker-end="url(#arr)"/>
+<circle cx="300" cy="498" r="2.8" fill="#333"/>
+<path d="M300 498H18V104H288" class="ln" fill="none" marker-end="url(#arr)"/>
+<rect x="10" y="277" width="16" height="48" fill="#fff"/>
+<text transform="translate(21.5,301) rotate(-90)" text-anchor="middle" font-size="10.5" fill="#666" font-style="italic">residual</text>
+<rect x="288" y="92" width="24" height="24" rx="7" fill="#fff" stroke="#2B3A55" stroke-width="1.5"/>
+<path d="M294 104H306M300 98V110" stroke="#2B3A55" stroke-width="1.6"/>
+<path d="M300 462V440" class="ln" fill="none"/>
+<path d="M120 440H480" class="ln" fill="none"/>
+<line x1="120" y1="440" x2="120" y2="415" class="ln" marker-end="url(#arr)"/>
+<line x1="480" y1="440" x2="480" y2="415" class="ln" marker-end="url(#arr)"/>
+<line x1="300" y1="440" x2="300" y2="345" class="ln" marker-end="url(#arr)"/>
+<text x="114" y="432" text-anchor="end" font-size="10" fill="#222" font-weight="400" font-style="italic">compress</text>
+<text x="486" y="432" text-anchor="start" font-size="10" fill="#222" font-weight="400" font-style="italic">compress</text>
+<rect x="67.0" y="386.0" width="106" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="79.0" y="395.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="101.0" y="391.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="131.0" y="404" text-anchor="middle" font-size="13">···</text>
+<rect x="153.0" y="396.0" width="8" height="8" rx="2" fill="#4B7BD0"/>
+<text x="182" y="404" text-anchor="start" font-size="12"><tspan font-size="12.0" font-style="italic" font-weight="700">z</tspan><tspan font-size="8.4" dy="-5" font-style="italic">Q</tspan><tspan font-size="12.0" dy="5">  (rank 512)</tspan></text>
+<rect x="438.0" y="386.0" width="84" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="450.0" y="395.0" width="8" height="10" rx="2" fill="#F2B24C" stroke="#9C6A12" stroke-width="1"/>
+<text x="480.0" y="404" text-anchor="middle" font-size="13">···</text>
+<rect x="502.0" y="391.5" width="8" height="17" rx="2" fill="#F2B24C" stroke="#9C6A12" stroke-width="1"/>
+<text x="432" y="404" text-anchor="end" font-size="12"><tspan font-size="12.0" font-style="italic" font-weight="700">z</tspan><tspan font-size="8.4" dy="-5" font-style="italic">KV</tspan><tspan font-size="12.0" dy="5">  (rank 256)</tspan></text>
+<path d="M120 387V365" class="ln" fill="none"/>
+<path d="M120 365H215" class="ln" fill="none"/>
+<line x1="120" y1="365" x2="120" y2="345" class="ln" marker-end="url(#arr)"/>
+<line x1="215" y1="365" x2="215" y2="345" class="ln" marker-end="url(#arr)"/>
+<path d="M480 387V365" class="ln" fill="none"/>
+<path d="M400 365H515" class="ln" fill="none"/>
+<line x1="400" y1="365" x2="400" y2="345" class="ln" marker-end="url(#arr)"/>
+<line x1="515" y1="365" x2="515" y2="345" class="ln" marker-end="url(#arr)"/>
+<text x="128" y="380" text-anchor="start" font-size="10" fill="#222" font-weight="400" font-style="italic">expand</text>
+<text x="488" y="380" text-anchor="start" font-size="10" fill="#222" font-weight="400" font-style="italic">expand</text>
+<text x="308" y="368" text-anchor="start" font-size="10.5" fill="#222" font-weight="400" font-style="italic">rotary (RoPE)</text>
+<text x="222" y="360" text-anchor="start" font-size="10.5" fill="#222" font-weight="400" font-style="italic">rotary (RoPE)</text>
+<rect x="99.0" y="310.0" width="54" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.1"/>
+<rect x="96.0" y="313.0" width="54" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.1"/>
+<rect x="93.0" y="316.0" width="54" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="105.0" y="325.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="127.0" y="321.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="86" y="335" text-anchor="end" font-size="13"><tspan font-size="13.0" font-style="italic" font-weight="700">q</tspan><tspan font-size="9.1" dy="4" font-style="italic">c</tspan></text>
+<rect x="205.0" y="310.0" width="32" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.1"/>
+<rect x="202.0" y="313.0" width="32" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.1"/>
+<rect x="199.0" y="316.0" width="32" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="211.0" y="325.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<text x="194" y="335" text-anchor="end" font-size="13"><tspan font-size="13.0" font-style="italic" font-weight="700">q</tspan><tspan font-size="9.1" dy="4" font-style="italic">r</tspan></text>
+<rect x="284.0" y="316.0" width="32" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="296.0" y="325.0" width="8" height="10" rx="2" fill="#F2B24C" stroke="#9C6A12" stroke-width="1"/>
+<text x="281" y="335" text-anchor="end" font-size="13"><tspan font-size="13.0" font-style="italic" font-weight="700">k</tspan><tspan font-size="9.1" dy="4" font-style="italic">r</tspan></text>
+<rect x="379.0" y="310.0" width="54" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.1"/>
+<rect x="376.0" y="313.0" width="54" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.1"/>
+<rect x="373.0" y="316.0" width="54" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="385.0" y="325.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="407.0" y="321.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="366" y="335" text-anchor="end" font-size="13"><tspan font-size="13.0" font-style="italic" font-weight="700">k</tspan><tspan font-size="9.1" dy="4" font-style="italic">c</tspan></text>
+<rect x="494.0" y="310.0" width="54" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.1"/>
+<rect x="491.0" y="313.0" width="54" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.1"/>
+<rect x="488.0" y="316.0" width="54" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="500.0" y="325.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="522.0" y="321.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="480" y="335" text-anchor="end" font-size="13"><tspan font-size="13.0" font-style="italic" font-weight="700">v</tspan><tspan font-size="9.1" dy="4" font-style="italic">h</tspan></text>
+<path d="M120 317V297" class="ln" fill="none"/>
+<path d="M215 317V297" class="ln" fill="none"/>
+<path d="M300 317V297" class="ln" fill="none"/>
+<path d="M400 317V297" class="ln" fill="none"/>
+<path d="M120 297H215" class="ln" fill="none"/>
+<path d="M300 297H420" class="ln" fill="none"/>
+<line x1="200" y1="297" x2="200" y2="270" class="ln" marker-end="url(#arr)"/>
+<line x1="420" y1="297" x2="420" y2="270" class="ln" marker-end="url(#arr)"/>
+<text x="207" y="290" text-anchor="start" font-size="10.5" fill="#222" font-weight="400" font-style="italic">join</text>
+<text x="427" y="290" text-anchor="start" font-size="10.5" fill="#222" font-weight="400" font-style="italic">join</text>
+<rect x="168.0" y="235.0" width="76" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.1"/>
+<rect x="165.0" y="238.0" width="76" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.1"/>
+<rect x="162.0" y="241.0" width="76" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="174.0" y="250.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="196.0" y="246.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<rect x="218.0" y="251.0" width="8" height="8" rx="2" fill="#4B7BD0"/>
+<text x="156" y="260" text-anchor="end" font-size="13"><tspan font-size="13.0">[</tspan><tspan font-size="13.0" font-style="italic" font-weight="700">q</tspan><tspan font-size="9.1" dy="4" font-style="italic">c</tspan><tspan font-size="13.0" dy="-4"> ‖ </tspan><tspan font-size="13.0" font-style="italic" font-weight="700">q</tspan><tspan font-size="9.1" dy="4" font-style="italic">r</tspan><tspan font-size="13.0" dy="-4">]</tspan></text>
+<rect x="388.0" y="235.0" width="76" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.1"/>
+<rect x="385.0" y="238.0" width="76" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.1"/>
+<rect x="382.0" y="241.0" width="76" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="394.0" y="250.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="416.0" y="246.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<rect x="438.0" y="251.0" width="8" height="8" rx="2" fill="#4B7BD0"/>
+<text x="376" y="260" text-anchor="end" font-size="13"><tspan font-size="13.0">[</tspan><tspan font-size="13.0" font-style="italic" font-weight="700">k</tspan><tspan font-size="9.1" dy="4" font-style="italic">c</tspan><tspan font-size="13.0" dy="-4"> ‖ </tspan><tspan font-size="13.0" font-style="italic" font-weight="700">k</tspan><tspan font-size="9.1" dy="4" font-style="italic">r</tspan><tspan font-size="13.0" dy="-4">]</tspan></text>
+<line x1="200" y1="238" x2="200" y2="214" class="ln" marker-end="url(#arr)"/>
+<line x1="420" y1="238" x2="420" y2="214" class="ln" marker-end="url(#arr)"/>
+<path d="M515 317V214" class="ln" fill="none" marker-end="url(#arr)"/>
+<rect x="60" y="182" width="480" height="32" rx="10" class="op"/>
+<text x="300.0" y="202.0" text-anchor="middle" font-size="12.5">Causal multi-head attention core</text>
+<rect x="220" y="128" width="160" height="32" rx="10" class="lin"/>
+<text x="300.0" y="141.2" text-anchor="middle" font-size="11">Merge heads · out-proj</text>
+<text x="300.0" y="154.8" text-anchor="middle" font-size="11">4096 → 2688</text>
+<line x1="300" y1="182" x2="300" y2="162" class="ln" marker-end="url(#arr)"/>
+<line x1="300" y1="128" x2="300" y2="118" class="ln" marker-end="url(#arr)"/>
+<line x1="300" y1="92" x2="300" y2="75" class="ln" marker-end="url(#arr)"/>
+</g>
+</g>
+<g transform="translate(1050,670)">
+<rect x="3" y="4" width="580" height="610" rx="14" fill="#000" opacity="0.06"/>
+<rect x="0" y="0" width="580" height="610" rx="14" fill="#fff" stroke="#4F6D9A" stroke-width="1.6"/>
+<path d="M0 14a14 14 0 0 1 14-14H566a14 14 0 0 1 14 14V34H0z" fill="#4F6D9A" fill-opacity="0.14"/>
+<rect x="0" y="0" width="9" height="610" rx="4" fill="#4F6D9A"/>
+<text x="22" y="23" text-anchor="start" font-size="14.5" fill="#222" font-weight="700">(d) MTP head · 1 layer · next-next token (t+2)</text>
+<rect x="236.0" y="38.0" width="128" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="248.0" y="47.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="270.0" y="43.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="300.0" y="56" text-anchor="middle" font-size="13">···</text>
+<rect x="322.0" y="48.0" width="8" height="8" rx="2" fill="#4B7BD0"/>
+<rect x="344.0" y="45.0" width="8" height="14" rx="2" fill="#4B7BD0"/>
+<text x="228.0" y="57" text-anchor="end" font-size="12"><tspan font-size="12.0">MTP logits (t+2)</tspan></text>
+<rect x="190" y="90" width="220" height="26" rx="10" class="lin"/>
+<text x="300.0" y="107.0" text-anchor="middle" font-size="11">Output layer (shared)  2688 → 256,000</text>
+<line x1="300" y1="90" x2="300" y2="67" class="ln" marker-end="url(#arr)"/>
+<rect x="240" y="134" width="120" height="24" rx="10" class="norm"/>
+<text x="300.0" y="150.0" text-anchor="middle" font-size="11.5">Final RMSNorm</text>
+<line x1="300" y1="134" x2="300" y2="118" class="ln" marker-end="url(#arr)"/>
+<rect x="44" y="172" width="512" height="222" rx="10" class="grp"/>
+<text x="548" y="190" text-anchor="end" font-size="11.5" fill="#222" font-weight="700">Transformer layer</text>
+<rect x="288" y="184" width="24" height="24" rx="7" fill="#fff" stroke="#2B3A55" stroke-width="1.5"/>
+<path d="M294 196H306M300 190V202" stroke="#2B3A55" stroke-width="1.6"/>
+<line x1="300" y1="184" x2="300" y2="160" class="ln" marker-end="url(#arr)"/>
+<rect x="190" y="224" width="220" height="34" rx="10" class="moe"/>
+<text x="300.0" y="238.2" text-anchor="middle" font-size="11">RMSNorm → Latent MoE</text>
+<text x="300.0" y="251.8" text-anchor="middle" font-size="11">(see panel b)</text>
+<line x1="300" y1="224" x2="300" y2="208" class="ln" marker-end="url(#arr)"/>
+<circle cx="300" cy="270" r="2.8" fill="#333"/>
+<path d="M300 270H64V196H288" class="ln" fill="none" marker-end="url(#arr)"/>
+<rect x="56" y="209" width="16" height="48" fill="#fff"/>
+<text transform="translate(67.5,233) rotate(-90)" text-anchor="middle" font-size="10.5" fill="#666" font-style="italic">residual</text>
+<rect x="288" y="280" width="24" height="24" rx="7" fill="#fff" stroke="#2B3A55" stroke-width="1.5"/>
+<path d="M294 292H306M300 286V298" stroke="#2B3A55" stroke-width="1.6"/>
+<line x1="300" y1="280" x2="300" y2="260" class="ln" marker-end="url(#arr)"/>
+<rect x="190" y="322" width="220" height="34" rx="10" class="attn"/>
+<text x="300.0" y="336.2" text-anchor="middle" font-size="11">RMSNorm → MLA attention</text>
+<text x="300.0" y="349.8" text-anchor="middle" font-size="11">(see panel c)</text>
+<line x1="300" y1="322" x2="300" y2="306" class="ln" marker-end="url(#arr)"/>
+<circle cx="300" cy="372" r="2.8" fill="#333"/>
+<path d="M300 372H64V292H288" class="ln" fill="none" marker-end="url(#arr)"/>
+<rect x="56" y="308" width="16" height="48" fill="#fff"/>
+<text transform="translate(67.5,332) rotate(-90)" text-anchor="middle" font-size="10.5" fill="#666" font-style="italic">residual</text>
+<rect x="210" y="410" width="180" height="34" rx="10" class="lin"/>
+<text x="300.0" y="424.2" text-anchor="middle" font-size="11">eh_proj  Linear</text>
+<text x="300.0" y="437.8" text-anchor="middle" font-size="11">5376 → 2688</text>
+<line x1="300" y1="410" x2="300" y2="358" class="ln" marker-end="url(#arr)"/>
+<rect x="236.0" y="464.0" width="128" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="248.0" y="473.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="270.0" y="469.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="300.0" y="482" text-anchor="middle" font-size="13">···</text>
+<rect x="322.0" y="474.0" width="8" height="8" rx="2" fill="#4B7BD0"/>
+<rect x="344.0" y="471.0" width="8" height="14" rx="2" fill="#4B7BD0"/>
+<text x="370" y="482" text-anchor="start" font-size="11" fill="#222" font-weight="400" font-style="italic">concat( h̃ ; ẽ )  ·  5376</text>
+<line x1="300" y1="465" x2="300" y2="446" class="ln" marker-end="url(#arr)"/>
+<rect x="100" y="515" width="100" height="30" rx="10" class="norm"/>
+<text x="150.0" y="527.2" text-anchor="middle" font-size="10.5">RMSNorm</text>
+<text x="150.0" y="540.8" text-anchor="middle" font-size="10.5">(hidden)</text>
+<rect x="400" y="515" width="100" height="30" rx="10" class="norm"/>
+<text x="450.0" y="527.2" text-anchor="middle" font-size="10.5">RMSNorm</text>
+<text x="450.0" y="540.8" text-anchor="middle" font-size="10.5">(embedding)</text>
+<path d="M150 515V503H300V493" class="ln" fill="none" marker-end="url(#arr)"/>
+<path d="M450 515V503H300" class="ln" fill="none"/>
+<circle cx="300" cy="503" r="2.8" fill="#333"/>
+<rect x="108.0" y="556.0" width="84" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="120.0" y="565.0" width="8" height="10" rx="2" fill="#4B7BD0"/>
+<rect x="142.0" y="561.5" width="8" height="17" rx="2" fill="#4B7BD0"/>
+<text x="172.0" y="574" text-anchor="middle" font-size="13">···</text>
+<line x1="150" y1="556" x2="150" y2="547" class="ln" marker-end="url(#arr)"/>
+<text x="150" y="600" text-anchor="middle" font-size="11"><tspan font-size="11.0">Decoder state </tspan><tspan font-size="11.0" font-style="italic" font-weight="700">h</tspan><tspan font-size="7.7" dy="4" font-style="italic">t</tspan></text>
+<rect x="408.0" y="556.0" width="84" height="28" rx="14" fill="#fff" stroke="#2B3A55" stroke-width="1.3"/>
+<rect x="420.0" y="565.0" width="8" height="10" rx="2" fill="#F2B24C" stroke="#9C6A12" stroke-width="1"/>
+<rect x="442.0" y="561.5" width="8" height="17" rx="2" fill="#F2B24C" stroke="#9C6A12" stroke-width="1"/>
+<text x="472.0" y="574" text-anchor="middle" font-size="13">···</text>
+<line x1="450" y1="556" x2="450" y2="547" class="ln" marker-end="url(#arr)"/>
+<text x="450" y="600" text-anchor="middle" font-size="11"><tspan font-size="11.0">Embedding of next token </tspan><tspan font-size="11.0" font-style="italic" font-weight="700">x</tspan><tspan font-size="7.7" dy="4" font-style="italic">t+1</tspan><tspan font-size="11.0" dy="-4"> (shared table)</tspan></text>
+</g>
+<text x="40" y="1305" text-anchor="start" font-size="10.5" fill="#666" font-weight="400" font-style="italic">Dims from the printed module tree; d_lat, expert count and top-k are not in the printout. Mamba heads/state inferred (conv ch 6144 = 4096 + 2×1024; in_proj 10304 = 2×4096 + 2×1024 + 64). Latent-norm placement in the MoE is inferred.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5NWMwYTk0NS01Yjc5LTQyMWYtOGYzMS1kZDRiYWZjOWExM2UAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEA+xPoIsm/NXK4yCzWe9BAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3ZGIzYTQwZC1hNGUwLTQ5YzEtOTZjYi1hNzU3ZmVjNmZjYTRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoxYvs1/vnXowFL4Ty5MOGtgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggfcv0zlQ3OaptQVyeD5pdfgEvpg70eiILHbuW2eoWgSmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaASljvskBLe8kXJoPUAdooEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIAXGrhuUur2XZlw7WdCJvfzpub82JlkAoR7uGvB0Vv4YZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GamzZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk1YzBhOTQ1LTViNzktNDIxZi04ZjMxLWRkNGJhZmM5YTEzZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE0NDFhNTFkLThhNjEtNDdhMS04NzNlLWU2NWI1MTE2NGU2OXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB9y/TOVDc5qm1BXJ4Pml1+AS+mDvR6Igsdu5bZ6haBKaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggIQ7ias16WIDi63EvKTOC0C9DxKc3ejHS03RS2wUEl26iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggZexjEFZemcf3eQGOsUs7dZG89BTd8evVV0FgMequmNN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDHmeLXnQ3tZStl7cXwNHTtC6XfCJbBQOn05IpKCv83/iKq09DR//5737GWAFZa3M5O0kalHvJF3/iJBR1mVF9w=</c2pa:manifest></metadata></svg>

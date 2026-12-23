@@ -114,6 +114,9 @@ sources:
 - [NeyroLearn · BEAUTY NSWF — LoRA для Krea 2: бьюти и гламур эстетика](nl-2250321.md)
 - [VK Tech · VK Tech выпустил новую версию платформы корпоративного ИИ VK AI Space](vk.md)
 - [ОМК · ОМК благодаря нейросетям стала прогнозировать поломки оборудования на производстве за 12 часов](omk.md)
+- [KeyDealer · DeepSeek: политика рисков по документу компании](ds-keydealer.md)
+- [Яндекс · Карточка модели AliceAI-Foundation-80B-A3B-Base](alice-card.md)
+- [Хабр · Яндекс рассказал, как обучал AliceAI-Foundation-80B-A3B-Base](alice-habr.md)
 
 ## Английский
 
@@ -189,6 +192,31 @@ sources:
 - [Mistral AI · Mistral открыла веса Mistral Large 4](ml4-weights.md)
 - [Meta Superintelligence Labs · Meta открыла веса Muse Spark](spark-open.md)
 - [Meta Superintelligence Labs · Карточка модели Muse Spark Open](spark-open-card.md)
+- [Yicai Global · Yicai Global: DeepSeek ввела проверку рисков перед выпуском моделей](ds-yicai.md)
+- [Perplexity Frontier Research · Perplexity перестроила обвязку агента: меньше инструментов, выше доля кеша](pplx-harness.md)
+- [OpenAI · OpenAI выпустила GPT-Live-1.2: голосовая модель смотрит видео во время разговора](gpt-live12.md)
+- [OpenAI · OpenAI выпустила GPT-6.3 Astra](gpt63.md)
+- [Google · Google встроила агента в приложение Gemini](gemini-agent.md)
+- [Soket AI Labs · Карточка модели EKA-1](eka1-card.md)
+- [BharatGen · Карточка модели Param2-Embedding-1.4B](param2-card.md)
+- [Black Forest Labs · Карточка модели FLUNG 8B](flung-card.md)
+- [Reflection · Reflection представила открытую модель Beam](beam-blog.md)
+- [Reflection · Карточка модели Beam 1.0](beam-card.md)
+- [Z.ai · Z.ai представила GLM-5.4: 28 слоёв проходят дважды](glm54-blog.md)
+- [Z.ai · Карточка модели GLM-5.4](glm54-card.md)
+- [Ai2 · Карточка модели DR-Tulu2-4B](tulu-card.md)
+- [OpenAI · OpenAI: инцидент с Hugging Face и другие последствия для чужих сервисов](oai-hf.md)
+- [The Decoder · The Decoder: FTC проверяет OpenAI, Anthropic и других](ftc-decoder.md)
+- [Cohere · Cohere выпустила North Code для закрытых контуров](north-code.md)
+- [Digital Trends · Digital Trends: жертвам взломов отказывают в помощи](ir-digt.md)
+- [InformationWeek · InformationWeek: как не остаться без помощи при взломе](ir-infow.md)
+- [AWS · Oldcastle APG: заказы из PDF разбирает модель](oldcastle.md)
+- [Black Forest Labs · FLUNG 8B: обучение языковой модели на потоках с нуля](flung-paper.md)
+- [Ai2 · DR Tulu 2: агента учат искать в придуманных интернет-средах](tulu-paper.md)
+- [Physion Labs · NexTron: движок для обучения крупных моделей](nextron.md)
+- [University of Cyprus · Из кода в веса: языковая модель собирает нейросхемы для управления облаком](neuro-code.md)
+- [Brown University · μ-TUNA: ответ нейросети за микросекунды на чипах AMD ACAP](mutuna.md)
+- [SBA Research · Как описывать взлом агента ИИ: предложение исследователей](agent-incidents.md)
 
 ## Китайский
 
@@ -198,6 +226,7 @@ sources:
 - [iThome · Исследователи MIT меняют архитектуру для снижения энергопотребления](not-tw.md)
 - [iThome · В Тайваньском университете разработали энергоэффективный чип для обучения трансформеров на устройствах](ntu-chip.md)
 - [北京日报 · Пекинская комиссия по науке и технологиям · Как компании превращают расходы на токены в производственный результат](cn.md)
+- [第一财经 · Yicai: американские модели ждёт «правоприменение по безопасности»](ftc-yicai.md)
 
 ## Немецкий
 
@@ -207,6 +236,9 @@ sources:
 - [Bundesamt für Sicherheit in der Informationstechnik · BSI: положение с кибербезопасностью в Германии от напряжённого до критического](bsi2026.md)
 - [Bundesamt für Sicherheit in der Informationstechnik · Полный отчёт BSI о положении с ИТ-безопасностью в Германии, 2026 год](bsi-pdf.md)
 - [Deutscher Bundestag · Правительство Германии о доказательствах применения ИИ в кибератаках](bt-hib959.md)
+- [DATEV · Верховный суд Германии спросил суд ЕС о фотографиях для обучения ИИ](bgh-laion.md)
+- [beck-aktuell · beck-aktuell: где кончается свобода собирать данные](laion-beck.md)
+- [IT Reseller · IT Reseller: у защитников кончились свободные руки](ir-itres.md)
 
 ## Итальянский
 
@@ -214,6 +246,8 @@ sources:
 - [Istat · отчёт · Статистический отчёт и методика наблюдения](italy.md)
 - [Rivista AI · В 62 из 72 инцидентов с ИИ-агентами не участвовали злоумышленники](rogue-it.md)
 - [UFCS · Швейцария · Швейцарский центр кибербезопасности призывает компании учитывать атаки с агентами](bacs.md)
+- [ACN · Италия: агенты ИИ ведут массовые взломы](acn-agents.md)
+- [IBM · IBM: инциденты с ИИ дошли до советов директоров](ibm-emea.md)
 
 ## Сербский
 
@@ -227,6 +261,7 @@ sources:
 - [Републички завод за статистику Србије · Использование ИКТ в Республике Сербия в 2026 году, раздел 2.3.6](srs-pdf.md)
 - [Републички завод за статистику Србије · Таблицы РЗС Сербии об ИКТ на предприятиях, 2006–2026](srs-data.md)
 - [Удружење новинара Србије · Презентация языковых моделей проекта TESLA в пресс-центре УНС](tesla.md)
+- [Blic Biznis · N Sport: планирование запасов сократили с двух дней до двух часов](nsport.md)
 
 ## Хинди
 
@@ -244,3 +279,7 @@ sources:
 [Civitai · версии за W51](civitai-w51.md)
 
 [CHARM · риск переноса навыков робота](charm.md)
+
+## Хорватский
+
+- [ICTbusiness · Хорватия подтвердила атаки с агентами ИИ](ncsc-hr.md)

@@ -145,3 +145,25 @@ SHA-256 `6fe449a36f8c7aed4e01cfec57dbfe44db8c964086d105595903874a56caffa1`
 | `ml4-weights/` | Mistral Large 4: код, защита, поиск, устойчивость агента | 9 | [оригинал](../_documents/originals/ml4-weights/ml4-weights.original.md) |
 
 Не сохранены обложки, логотипы, портреты и заставки роликов.
+
+## Графики к отложенным событиям, 23 декабря 2026
+
+Шестая партия: 72 файла к событиям сентября – декабря. Графики OpenAI и схемы Perplexity страница рисует сама, поэтому сохранены снимки, а числа записаны таблицами в оригиналах.
+
+| Файлы | Что показано | Файлов | Где вставлено |
+| --- | --- | ---: | --- |
+| `pplx/` | Perplexity: двенадцать схем обвязки агента, индекс и цена | 12 | [оригинал](../_documents/originals/pplx-harness/pplx-harness.original.md) |
+| `gpt-live12/` | GPT-Live-1.2: тесты с видео и голосом, показ экрана | 3 | [оригинал](../_documents/originals/gpt-live12/gpt-live12.original.md) |
+| `gpt63/` | GPT-6.3 Astra: результат и цена задачи, видео, долгая работа | 7 | [оригинал](../_documents/originals/gpt63/gpt63.original.md) |
+| `oai-hf/` | OpenAI: порядок проверки старых записей | 1 | [оригинал](../_documents/originals/oai-hf/oai-hf.original.md) |
+| `beam-blog/` | Beam: четыре таблицы тестов и рисунки 2–10 | 13 | [оригинал](../_documents/originals/beam-blog/beam-blog.original.md) |
+| `glm54/` | GLM-5.4: сравнение побед, схема петли, проверка на модели 30B | 3 | [оригинал](../_documents/originals/glm54-blog/glm54-blog.original.md) |
+| `alice/` | AliceAI-Foundation: сводка тестов, рисунки и формулы статьи | 21 | [оригинал](../_documents/originals/alice-habr/alice-habr.original.md), [карточка](../_documents/originals/alice-card/alice-card.original.md) |
+| `eka1/` | EKA-1: схема архитектуры | 1 | [оригинал](../_documents/originals/eka1-card/eka1-card.original.md) |
+| `flung/` | FLUNG 8B: ответ двумя блоками | 1 | [оригинал](../_documents/originals/flung-card/flung-card.original.md) |
+| `north-code/` | Cohere North Code: снимки экрана | 4 | [оригинал](../_documents/originals/north-code/north-code.original.md) |
+| `oldcastle/` | Oldcastle APG: от заказа в PDF до экрана проверки | 4 | [оригинал](../_documents/originals/oldcastle/oldcastle.original.md) |
+| `ibm-emea/` | IBM: 75% и 37% опрошенных | 1 | [оригинал](../_documents/originals/ibm-emea/ibm-emea.original.md) |
+| `acn-agents/` | ACN: команды для обвязки атакующего агента | 1 | [оригинал](../_documents/originals/acn-agents/acn-agents.original.md) |
+
+Не сохранены обложки, логотипы, портреты, ролики и фотографии из фотобанков.

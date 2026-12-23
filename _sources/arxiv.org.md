@@ -84,6 +84,12 @@ generated_by: domains.py
 | [doc-964fb0eadb7c / 2612.25075#page=6](https://arxiv.org/pdf/2612.25075#page=6) | [th-p06-fig5.png](../_media/doc-964fb0eadb7c/th-p06-fig5.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [doc-964fb0eadb7c / 2612.25075#page=7](https://arxiv.org/pdf/2612.25075#page=7) | [th-p07-fig6.png](../_media/doc-964fb0eadb7c/th-p07-fig6.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [doc-964fb0eadb7c / 2612.25075#page=8](https://arxiv.org/pdf/2612.25075#page=8) | [th-p08-fig7.png](../_media/doc-964fb0eadb7c/th-p08-fig7.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [FLUNG 8B: обучение языковой модели на потоках с нуля](https://arxiv.org/abs/2612.06003) · [файл у автора](https://arxiv.org/pdf/2612.06003) | [PDF](../_documents/originals/flung-paper/flung-paper.original.pdf) · [Markdown](../_documents/originals/flung-paper/flung-paper.text.md) | Нет | Полный текст | [flung-paper](flung-paper.md) | 2026-12-23 |
+| [NexTron: движок для обучения крупных моделей](https://arxiv.org/abs/2612.20313) · [файл у автора](https://arxiv.org/pdf/2612.20313) | [PDF](../_documents/originals/nextron/nextron.original.pdf) · [Markdown](../_documents/originals/nextron/nextron.text.md) | Нет | Полный текст | [nextron](nextron.md) | 2026-12-23 |
+| [μ-TUNA: ответ нейросети за микросекунды на чипах AMD ACAP](https://arxiv.org/abs/2612.06529) · [файл у автора](https://arxiv.org/pdf/2612.06529) | [PDF](../_documents/originals/mutuna/mutuna.original.pdf) · [Markdown](../_documents/originals/mutuna/mutuna.text.md) | Нет | Полный текст | [mutuna](mutuna.md) | 2026-12-23 |
+| [Из кода в веса: языковая модель собирает нейросхемы для управления облаком](https://arxiv.org/abs/2612.25465) · [файл у автора](https://arxiv.org/pdf/2612.25465) | [PDF](../_documents/originals/neuro-code/neuro-code.original.pdf) · [Markdown](../_documents/originals/neuro-code/neuro-code.text.md) | Нет | Полный текст | [neuro-code](neuro-code.md) | 2026-12-23 |
+| [Как описывать взлом агента ИИ: предложение исследователей](https://arxiv.org/abs/2609.24515) · [файл у автора](https://arxiv.org/pdf/2609.24515) | [PDF](../_documents/originals/agent-incidents/agent-incidents.original.pdf) · [Markdown](../_documents/originals/agent-incidents/agent-incidents.text.md) | Нет | Полный текст | [agent-incidents](agent-incidents.md) | 2026-12-23 |
+| [2611.26358](https://arxiv.org/abs/2611.26358) | Нет | Неизвестно | Ссылка на ресурс | [beam-blog](beam-blog.md) | — |
 
 ## Записи массового каталога
 

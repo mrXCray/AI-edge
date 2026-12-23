@@ -1,0 +1,31 @@
+---
+kind: source
+title: 'Perplexity перестроила обвязку агента: меньше инструментов, выше доля кеша'
+added: '2026-12-23'
+author: 'Perplexity Frontier Research'
+language: en
+original_title: 'Rearchitecting the Perplexity Harness'
+sources:
+- https://www.perplexity.ai/hub/blog/intelligence-architecture
+tags:
+- source
+date: '2026-12-17'
+---
+
+# Perplexity перестроила обвязку агента: меньше инструментов, выше доля кеша
+
+Perplexity Frontier Research · en · 2026-12-17
+
+[Оригинал · Rearchitecting the Perplexity Harness](https://www.perplexity.ai/hub/blog/intelligence-architecture)
+
+Подробный разбор устройства агента с двенадцатью интерактивными схемами.
+
+## Разборы
+
+Разбор готовится, перевод стоит в очереди.
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.perplexity.ai](www.perplexity.ai.md) · [Снимок · pplx-harness](../_documents/originals/pplx-harness/pplx-harness.original.md)
+<!-- /source-ledger -->
