@@ -17,5 +17,5 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Демонстрации интерактивной модели мира](https://deepmind.google/models/genie/) | [Частично](../_documents/originals/genie/genie.original.md) · [Перевод](../_documents/originals/genie/genie.ru.md) · [Редакция 2026-12-23](../_documents/originals/genie/genie.99ea5267ad24.original.md) | Нет | Полная страница с 23 декабря 2026, прежняя копия была неполной | [genie](genie.md) | 2026-12-23 |
-| [Руководство Google DeepMind по промптам для Genie 4](https://deepmind.google/models/genie/prompt-guide/) | [Снимок страницы](../_documents/originals/genie-guide/genie-guide.original.md) | Нет | Полный текст | [genie-guide](genie-guide.md) | 2026-12-23 |
+| [Демонстрации интерактивной модели мира](https://deepmind.google/models/genie/) | [Частично](../_documents/originals/genie/genie.original.md) · [Перевод](../_documents/originals/genie/genie.ru.md) · [Редакция 2026-12-23](../_documents/originals/genie/genie.99ea5267ad24.original.md) · [Перевод](../_documents/originals/genie/genie.99ea5267ad24.ru.md) | Нет | Полная страница с 23 декабря 2026, прежняя копия была неполной | [genie](genie.md) | 2026-12-23 |
+| [Руководство Google DeepMind по промптам для Genie 4](https://deepmind.google/models/genie/prompt-guide/) | [Снимок страницы](../_documents/originals/genie-guide/genie-guide.original.md) · [Перевод](../_documents/originals/genie-guide/genie-guide.ru.md) | Нет | Полный текст | [genie-guide](genie-guide.md) | 2026-12-23 |

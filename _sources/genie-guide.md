@@ -29,5 +29,5 @@ Google DeepMind · en · точный день отдельно не устан�
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deepmind.google](deepmind.google.md) · [Снимок · genie-guide](../_documents/originals/genie-guide/genie-guide.original.md)
+[deepmind.google](deepmind.google.md) · [Снимок · genie-guide](../_documents/originals/genie-guide/genie-guide.original.md) · [Перевод](../_documents/originals/genie-guide/genie-guide.ru.md)
 <!-- /source-ledger -->

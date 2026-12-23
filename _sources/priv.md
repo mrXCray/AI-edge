@@ -30,5 +30,5 @@ Google Research · en · 2026-10-02
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.research.google](www.research.google.md) · [Снимок · priv](../_documents/originals/priv/priv.original.md) · [Перевод](../_documents/originals/priv/priv.ru.md) · [Полная редакция 2026-12-23 · priv](../_documents/originals/priv/priv.8be53bae6d67.original.md)
+[www.research.google](www.research.google.md) · [Снимок · priv](../_documents/originals/priv/priv.original.md) · [Перевод](../_documents/originals/priv/priv.ru.md) · [Полная редакция 2026-12-23 · priv](../_documents/originals/priv/priv.8be53bae6d67.original.md) · [Перевод](../_documents/originals/priv/priv.8be53bae6d67.ru.md)
 <!-- /source-ledger -->

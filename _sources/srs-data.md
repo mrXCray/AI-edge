@@ -34,5 +34,5 @@ date: '2026-10-28'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[data.stat.gov.rs](data.stat.gov.rs.md) · [www.stat.gov.rs](www.stat.gov.rs.md) · [Снимок · Таблицы РЗС Сербии об ИКТ на предприятиях, 2006–2026](../_documents/originals/srs-data/srs-data.original.md)
+[data.stat.gov.rs](data.stat.gov.rs.md) · [www.stat.gov.rs](www.stat.gov.rs.md) · [Снимок · Таблицы РЗС Сербии об ИКТ на предприятиях, 2006–2026](../_documents/originals/srs-data/srs-data.original.md) · [Перевод](../_documents/originals/srs-data/srs-data.ru.md)
 <!-- /source-ledger -->

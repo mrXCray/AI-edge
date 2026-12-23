@@ -93,6 +93,7 @@ def known_copies(records, assets, jobs):
             for k in ('source_url', 'retrieved_from', 'resolved_url'):
                 if r.get(k):
                     have.add(r[k].split('#')[0])
+            have.update(u.split('#')[0] for u in r.get('also_from', []))  # several addresses in one file
             raw = r.get('retrieved_from', '')
             have.add(raw.replace('/raw/main/README.md', '/blob/main/README.md'))
     for a in assets:

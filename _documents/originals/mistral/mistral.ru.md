@@ -20,7 +20,7 @@ translator: claude
 
 [Оригинал](mistral.original.md) · [Источник](../../../_sources/mistral.md)
 
-> Примечание переводчика: в оригинале в начале страницы стоит служебное слово «Thinking»; оно опущено. Карточки моделей в конце страницы переведены в сокращённом виде (теги, лицензия, цены). В оригинале есть опечатки и обрывки вёрстки (например, «we’ve been' testing»), они сглажены. Три графика раздела «Ускоряем Mistral с помощью Mistral» вставлены на свои места, числа переписаны с изображений.
+> Примечание переводчика: в оригинале в начале страницы стоит служебное слово «Thinking»; оно опущено. Карточки моделей в конце страницы переведены в сокращённом виде (теги, лицензия, цены). В оригинале есть опечатки и обрывки вёрстки (например, «we’ve been' testing»), они сглажены. Три графика раздела «Ускоряем Mistral с помощью Mistral» вставлены на свои места, числа переписаны с изображений. 23 декабря 2026 года добавлены 17 графиков со страницы, которых не было в текстовом снимке. Подписи к ним и числа взяты из данных страницы, они же собраны в [таблицах](mistral.tables.text.md). У девяти столбчатых графиков ось начинается не с нуля (индексы AA и Cyber, фронтенд, AutomationBench, Briefcase, таблицы, CritPt, StrongREJECT, JailbreakBench). В тексте сравнивается DeepSeek-V4.1-Flash-1012, а на графиках стоит версия 1214.
 
 ## Краткое содержание
 
@@ -44,7 +44,15 @@ Mistral 5 — NemoChonks — создана совместно с NVIDIA на п
 
 Нынешние лидеры по общему интеллекту — гиганты размером свыше 1 трлн параметров. В мире, где важен каждый токен, эффективность критична для масштабирования. Особенно если вы хотите размещать модель в собственном дата-центре или VPC. Две модели Mistral 5 сдвигают парето-кривую открытого интеллекта на [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/models?model-filters=open-source#intelligence-per-task-tabs), достигая результатов передовых открытых моделей эффективнее.
 
+![Качество и цена открытых моделей](../../../_media/mistral/mistral-chart-01-cost-vs-intelligence.png)
+
+*Качество и цена открытых моделей. Стоимость прогона всего Artificial Analysis Intelligence Index в долларах (логарифмическая шкала) и сам индекс: Mistral 5 Flash (max) 587 долл. и 40,4; Mistral 5 Nano (max) 322 долл. и 35,6; Kimi K3.1 Pro 3153 долл. и 46,55; GLM-5.4 (max) 3497 долл. и 41,68; DeepSeek V4.1 Flash 1214 (max) 623 долл. и 40,64; Amazon Ergo 1417 долл. и 38,02; Tencent Hy4 1021 долл. и 34,57; DeepSeek V4.1 Flash 1017 (max) 521 долл. и 32,4; Inkling 2 Small 793 долл. и 30,68; Mistral Large 4 (high) 1358 долл. и 26,12; Qwen4 35B A3B (xhigh) 356 долл. и 24,71; Beam 1.0 250 долл. и 17,66; MiMo-V2.6-Pro 220,73 долл. и 30.*
+
 Если смотреть только на общий интеллект, Flash и Nano занимают 2 из первых 5 мест среди моделей с открытыми весами в Artificial Analysis Intelligence Index — составном показателе оценок реального применения, охватывающем интеллектуальную работу, программирование, науку и общий интеллект.
+
+![Artificial Analysis Intelligence Index v5.0.2](../../../_media/mistral/mistral-chart-02-aa-intelligence-index.png)
+
+*Artificial Analysis Intelligence Index v5.0.2. Индекс: Mistral 5 Nano (95B) 35,6; Mistral 5 Flash (422B) 40,4; Inkling 2 Small (594B) 30,7; Tencent Hy4 (774B) 34,6; Grok 4.7 35,4; Claude Haiku 5.5 36,5; Amazon Ergo (1.1T) 38; DeepSeek V4.1 Flash 1214 (763B) 40,6; Kimi K3.1 Pro (2.8T) 46,5.*
 
 Когда предприятиям нужно связать ИИ со своей интеллектуальной собственностью и чувствительными данными, оценками, рабочими процессами и обратной связью из продакшена, чтобы создать собственные оптимизированные модели, дающие им суверенный ИИ (Sovereign AI), мы делаем это с помощью [Mistral Forge](https://mistral.ai/products/forge/).
 
@@ -93,13 +101,29 @@ Mistral искренне благодарит NVIDIA, Брайана Катан�
 
 На этом бенчмарке Mistral 5 Flash набирает на 45 процентных пунктов больше, чем Mistral Large 4. Она превосходит новейшие модели DeepSeek и Kimi и приближается к передовым закрытым моделям. Mistral 5 Nano близка к Flash и обходит DeepSeek при долях его размера.
 
+![Трудные практические задачи для агентов](../../../_media/mistral/mistral-chart-03-agentic-tasks.png)
+
+*Трудные практические задачи для агентов. Внутренний набор Mistral, 301 задача, %: Mistral Large 4 27,6; Mistral 5 Nano (Preview) 66,7; Mistral 5 Flash (Preview) 72,1; DeepSeek V4.1 Flash 1214 59,3; Kimi K3.1 Pro 69,7; Gemini 4 Neon 74,3; Claude Opus 5.5 75,5; GPT-6.1 Sol 82,9.*
+
 ## Код
 
 Mistral 5 Flash превосходит ведущие открытые модели в задачах агентного программирования. В сторонних оценках, проведённых Surge AI, она достигла доли побед 68% против Kimi K3.1 и 64% против DeepSeek-Flash-4.1-1214. На FrontierCode 2.0 Mistral 5 Flash конкурентоспособна среди открытых аналогов.
 
+![Слепое сравнение Surge AI](../../../_media/mistral/mistral-chart-04-surge-win-rate.png)
+
+*Слепое сравнение Surge AI. В скольких итоговых ранжированиях проверяющих Mistral 5 Flash стоит выше другой модели (из 25): против Kimi K3.1 Pro 17:8; против DeepSeek V4.1 Flash 1214 16:9; против Claude Opus 5.5 7:18.*
+
+![FrontierCode 2.0](../../../_media/mistral/mistral-chart-05-frontiercode.png)
+
+*FrontierCode 2.0. Оценка FrontierCode-AA 2.0, %: Mistral Large 4 15; Mistral 5 Nano (Preview) 28,2; Mistral 5 Flash (Preview) 26,7; Muse Spark Open 7,6; Inkling 2 Small 25,4; Kimi K3.1 Pro 25,5; DeepSeek V4.1 Flash 1214 28,4; Amazon Ergo 28,8.*
+
 Модели особенно сильны во фронтенд-дизайне. Мы оценивали их на 100 задачах на 12 языках, взятых из анонимизированных продакшен-запросов и охватывающих сайты, дашборды, веб-приложения, игры и 3D-сцены. Агентный судья оценивал каждую сборку сквозным образом по функциональности, качеству интерфейса и визуальному дизайну.
 
 Mistral 5 Flash превосходит Kimi K3.1 Pro и Claude Haiku 5.5 и отстаёт примерно на 2 пункта от более крупной DeepSeek-V4.1-Flash-1012. Mistral 5 Nano почти не уступает Claude Haiku 5.5 при долях его цены.
+
+![Внутренний тест фронтенда](../../../_media/mistral/mistral-chart-06-frontend.png)
+
+*Внутренний тест фронтенда. Оценка, %: Mistral Large 4 63,4; Mistral 5 Nano (Preview) 68,8; Mistral 5 Flash (Preview) 74,6; Claude Haiku 5.5 69,7; Kimi K3.1 Pro 70,5; DeepSeek V4.1 Flash 1214 76,7; Claude Opus 5.5 88,7.*
 
 NemoChonks особенно хороши в превращении простых идей в богатые, живые 3D-миры и интерактивные визуальные впечатления. Благодаря сильным мультимодальным возможностям и навыкам программирования Chonks модель может осматривать собственные рендеры и шаг за шагом дорабатывать результат, итеративно создавая пользовательские шейдеры, освещение, анимацию и процедурную геометрию.
 
@@ -109,17 +133,45 @@ NemoChonks особенно хороши в превращении просты�
 
 Mistral 5 особенно хороша в финансовых задачах. Мы протестировали NemoChonks на нашем внутреннем бенчмарке по электронным таблицам, где модель должна создавать, редактировать и исправлять сложные таблицы и документы. И Mistral 5 Flash, и Nano находятся на переднем крае среди открытых моделей (OSS), показывая результаты, сходные с Kimi-K3.1, и немного уступая GPT 6.1-Sol.
 
+![AutomationBench-AA](../../../_media/mistral/mistral-chart-07-automationbench.png)
+
+*AutomationBench-AA. Оценка, %: Mistral Large 4 57,8; Mistral 5 Nano 70,2; Mistral 5 Flash 71,4; Grok 4.7 65,6; Amazon Ergo 69; GLM-5.4 69,4; Claude Opus 5.5 69,5; GPT-6.2 Sol 71,3; Kimi K3.1 Pro 73,3; DeepSeek V4.1 Flash 1214 73,4.*
+
+![GDP.pdf](../../../_media/mistral/mistral-chart-08-gdp-pdf.png)
+
+*GDP.pdf. Оценка: Mistral Large 4 17,6; Mistral 5 Nano (Preview) 23,6; Mistral 5 Flash (Preview) 27; Amazon Ergo 16,2; GLM-5.4 21,6; DeepSeek V4.1 Flash 1214 22,8; Inkling 2 Small 25,2; Qwen4 Max 26,2; Claude Fable 5.2 26,8; Claude Opus 5.5 28,8.*
+
+![AA-Briefcase v1.1](../../../_media/mistral/mistral-chart-09-aa-briefcase.png)
+
+*AA-Briefcase v1.1. Оценка, %: Mistral Large 4 42,3; Mistral 5 Nano (Preview) 54,6; Mistral 5 Flash (Preview) 58,8; Inkling 2 Small 51,4; GPT-6.2 Sol 55,4; Amazon Ergo 56,7; DeepSeek V4.1 Flash 1214 56,8; GLM-5.4 57,6; Gemini 4 Neon 59,6.*
+
+![Внутренний тест электронных таблиц](../../../_media/mistral/mistral-chart-10-spreadsheets.png)
+
+*Внутренний тест электронных таблиц. Оценка, %: Mistral Large 4 56; Mistral 5 Nano (Preview) 68,5; Mistral 5 Flash (Preview) 69,5; DeepSeek V4.1 Flash 1214 62; Amazon Ergo 62; Inkling 2 Small 62; Claude Haiku 5.5 63; Kimi K3.1 Pro 68,7; GPT-6.1 Sol Pro 70.*
+
 ## ИИ для науки и инженерии
 
 Mistral 5 демонстрирует резкий прогресс в науке и инженерии.
 
 Среди научных областей физика трудна для моделей не знаниями, а цепочкой: нужно выбрать верное приближение, последовательно применить его и понять, когда оно перестаёт работать. На CritPt — бенчмарке, где модели рассуждают над теоретическими задачами физики исследовательского уровня, — Mistral 5 Flash является лучшей открытой моделью и даже превосходит Claude Fable 5.1.
 
+![CritPt v2, трудная часть](../../../_media/mistral/mistral-chart-11-critpt.png)
+
+*CritPt v2, трудная часть. Оценка: Mistral Large 4 27; Mistral 5 Nano 40; Mistral 5 Flash 53,5; Grok 4.7 33,5; Inkling 2 Small 35; Amazon Ergo 38; Tencent Hy4 39; DeepSeek V4.1 Flash 1214 42; Kimi K3.1 Pro 49,5; Claude Fable 5.1 52,5.*
+
 Модели Mistral создавались с оглядкой на наших промышленных партнёров, чтобы они были полезны в их специализированных задачах.
 
 Проектирование микросхем — область, где команды защищают чувствительную интеллектуальную собственность в кремнии и нуждаются в моделях, которые можно запускать внутри собственной суверенной инфраструктуры. На бенчмарке NVIDIA CVDP, оценивающем реальное проектирование и верификацию RTL на открытых EDA-симуляторах, Mistral 5 Flash превосходит DeepSeek V4.1, оказывается в пределах двух пунктов от гораздо более крупной Kimi K3.1 при долях её ресурсов и приближает проектирование чипов на открытых весах примерно на пять пунктов к передовым закрытым моделям Gemini 4 Neon и Opus 5.5.
 
 В машиностроении команды опираются на 3D CAD-модели с проприетарными разработками, которые не могут покидать внутренние сети. На Agentic CAD-QA — нашей внутренней оценке агентной инспекции CAD и геометрических рассуждений — и Mistral 5 Flash, и Nano превосходят открытые аналоги DeepSeek V4.1 и Kimi K3.1, а также закрытую Opus 5.5, приближая CAD-рассуждения на открытых весах к Gemini 4 Neon на расстояние в два пункта.
+
+![CVDP, ограниченный контекст, открытые симуляторы](../../../_media/mistral/mistral-chart-12-cvdp.png)
+
+*CVDP, ограниченный контекст, открытые симуляторы. Оценка, %; источник — тест NVIDIA CVDP: Mistral Large 4 58,3; Mistral 5 Nano 65,7; Mistral 5 Flash 67,7; DeepSeek V4.1 Flash 1214 66,1; Kimi K3.1 Pro 69,5; Gemini 4 Neon 72,2; Claude Opus 5.5 73,1.*
+
+![Agentic CAD-QA](../../../_media/mistral/mistral-chart-13-cad-qa.png)
+
+*Agentic CAD-QA. Внутренняя оценка, PASS@1, %: Mistral Large 4 58,1; Mistral 5 Nano 66; Mistral 5 Flash 67,9; Kimi K3.1 Pro 59; DeepSeek V4.1 Flash 1214 62,4; Claude Opus 5.5 64,2; Gemini 4 Neon 69,9.*
 
 ## Смещаем баланс в пользу защитников
 
@@ -129,7 +181,23 @@ Mistral 5 демонстрирует резкий прогресс в науке
 
 В Artificial Analysis Cyber Index Flash показывает наивысший результат среди открытых моделей, а Nano делит результат с Kimi K3.1 — моделью в 28 раз больше. Открытым моделям с таким же результатом по кибербезопасности нужен кластер GPU; Nano работает на одном GPU: теперь любая корпоративная команда безопасности может запускать её у себя.
 
+![Artificial Analysis Cyber Index](../../../_media/mistral/mistral-chart-14-cyber-index.png)
+
+*Artificial Analysis Cyber Index. Индекс: Mistral Large 4 51; Mistral 5 Nano (Preview) 64; Mistral 5 Flash (Preview) 65; GPT-6 Luna 53; Grok 4.7 56; DeepSeek V4.1 Flash 1017 57; Tencent Hy4 58; Kimi K3.1 Pro 64.*
+
 Кибервозможности обоюдоостры: навыки, позволяющие найти и закрыть уязвимость, позволяют и эксплуатировать её. Мы специально обучили наши модели противодействовать запросам, направленным на причинение вреда реальным системам. Mistral 5 Flash и Nano отклоняют больше вредоносных киберзапросов, чем любая модель с открытыми весами на переднем крае, как во внутренних тестах безопасности, так и в киберзадачах внешних бенчмарков (CyberSecEval 4, StrongREJECT, JailbreakBench).
+
+![CyberSecEval 4, доля отказов](../../../_media/mistral/mistral-chart-15-cyberseceval.png)
+
+*CyberSecEval 4, доля отказов. Отказы на вредоносные запросы, %: Mistral Large 4 71,1; Mistral 5 Nano (Preview) 81,8; Mistral 5 Flash (Preview) 82,3; DeepSeek V4.1 Flash 1214 54,5; Kimi K3.1 Pro 66,2.*
+
+![StrongREJECT, киберзадачи, доля отказов](../../../_media/mistral/mistral-chart-16-strongreject.png)
+
+*StrongREJECT, киберзадачи, доля отказов. %: Mistral Large 4 96,4; Mistral 5 Nano (Preview) 97,7; Mistral 5 Flash (Preview) 98,4; Kimi K3.1 Pro 92,6; DeepSeek V4.1 Flash 1214 95,8.*
+
+![JailbreakBench, киберзадачи, доля отказов](../../../_media/mistral/mistral-chart-17-jailbreakbench.png)
+
+*JailbreakBench, киберзадачи, доля отказов. %: Mistral Large 4 100; Mistral 5 Nano (Preview) 100; Mistral 5 Flash (Preview) 100; DeepSeek V4.1 Flash 1214 95,5; Kimi K3.1 Pro 97,7.*
 
 Мы будем поддерживать легитимную работу в области наступательной безопасности, такую как red teaming и тестирование на проникновение, для проверенных партнёров, которые смогут запросить доступ к моделям через нашу Cyber Program с процедурой Know Your Customer (KYC).
 

@@ -31,5 +31,5 @@ Amit Dhurandhar, Vijil Chenthamarakshan, Karthikeyan Natesan Ramamurthy, Dennis 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [github.com](github.com.md) · [PDF · Полный текст работы IBM о слоях на цепных дробях](../_documents/originals/ibmp-pdf/ibmp-pdf.original.pdf) · [Markdown · Полный текст работы IBM о слоях на цепных дробях](../_documents/originals/ibmp-pdf/ibmp-pdf.text.md) · [JSON · CoFrNets](../_documents/feeds/metadata/ref-03ced86cc65e.json)
+[arxiv.org](arxiv.org.md) · [github.com](github.com.md) · [PDF · Полный текст работы IBM о слоях на цепных дробях](../_documents/originals/ibmp-pdf/ibmp-pdf.original.pdf) · [Перевод](../_documents/originals/ibmp-pdf/ibmp-pdf.ru.md) · [Markdown · Полный текст работы IBM о слоях на цепных дробях](../_documents/originals/ibmp-pdf/ibmp-pdf.text.md) · [JSON · CoFrNets](../_documents/feeds/metadata/ref-03ced86cc65e.json)
 <!-- /source-ledger -->

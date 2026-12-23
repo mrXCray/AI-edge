@@ -17,6 +17,7 @@ purpose: Интерактивное моделирование среды со �
 modalities:
   input:
   - text
+  - image
   output:
   - video
   - audio

@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Новые модели и инструменты TESLA для сербского языка](https://presscentar.uns.org.rs/info/7525/projekat-tesla-donosi-nove-jezicke-modele-i-alate-za-srpski.html) | [Снимок страницы](../_documents/originals/tsl/tsl.original.md) · [Перевод](../_documents/originals/tsl/tsl.ru.md) · [Редакция 2026-12-23](../_documents/originals/tsl/tsl.1a674c93fb5f.original.md) | Нет | Полнота не проверена | [tsl](tsl.md) | 2026-12-20 |
+| [Новые модели и инструменты TESLA для сербского языка](https://presscentar.uns.org.rs/info/7525/projekat-tesla-donosi-nove-jezicke-modele-i-alate-za-srpski.html) | [Снимок страницы](../_documents/originals/tsl/tsl.original.md) · [Перевод](../_documents/originals/tsl/tsl.ru.md) · [Редакция 2026-12-23](../_documents/originals/tsl/tsl.1a674c93fb5f.original.md) · [Перевод](../_documents/originals/tsl/tsl.1a674c93fb5f.ru.md) | Нет | Полнота не проверена | [tsl](tsl.md) | 2026-12-20 |

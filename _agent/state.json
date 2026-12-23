@@ -158,8 +158,7 @@
     "retry-attachments",
     "review-leads",
     "expand-arxiv",
-    "reconcile-kie-log",
-    "full-copies-of-fragments"
+    "reconcile-kie-log"
   ],
   "lead_review": {
     "log_rows": 1412,
@@ -196,7 +195,7 @@
     "provider_events": 149,
     "primary_search_queries": 216,
     "search_hits_before_deduplication": 2285,
-    "source_cards": 92,
+    "source_cards": 95,
     "unverified_search_links": 1185,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
@@ -213,14 +212,14 @@
     "markdown_cards": 322618,
     "carry_rows": 52
   },
-  "last_review": "2026-12-21",
+  "last_review": "2026-12-23",
   "source_registry": {
     "as_of": "2026-12-23",
     "index": "_sources/DOMAINS.md",
-    "domains": 55,
-    "addresses": 2333,
+    "domains": 59,
+    "addresses": 2475,
     "included_ghlists_csv": 2096,
-    "with_local_copy": 2325,
+    "with_local_copy": 2467,
     "failed": 8,
     "confirmed_paid": 0,
     "payment_unknown": 8,
@@ -232,7 +231,7 @@
     "local_catalog_files": 30,
     "metadata_only": 33,
     "rights_pending": 0,
-    "latest_capture_commit": "1a244420364e807a474c44226a9d3c48ea943cd2"
+    "latest_capture_commit": "b49a883f5e41ced1d1b9945ef81c76588a74dfef"
   },
   "civitai_w51": {
     "models": 3781,
@@ -249,12 +248,12 @@
   "archive": {
     "as_of": "2026-12-23",
     "tool": "_agent/tools/archive.py",
-    "cited_addresses": 159,
+    "cited_addresses": 166,
     "cited_without_copy": 8,
-    "pdf_text_versions": 13,
+    "pdf_text_versions": 14,
     "translations_index": "_translations/README.md",
     "translation_jobs": {
-      "translated": 70,
+      "translated": 73,
       "catalog": 10,
       "duplicate": 1,
       "russian": 5,
@@ -262,29 +261,25 @@
     },
     "accepted_2026_12_21": 68,
     "original_check": {
-      "complete": 66,
-      "fragment": 3,
+      "complete": 72,
       "boilerplate": 1
     },
     "held_for_rights": [],
     "next": [
-      "full-copies-of-fragments",
       "reconcile-kie-log",
       "translate-docs-and-readmes",
       "check-formulas",
-      "retry-8-missing"
+      "retry-8-missing",
+      "retry-4-unverified-pages"
     ],
     "translations_cover": {
-      "full": 64,
+      "full": 70,
       "partial": 1,
-      "flawed": 4,
+      "flawed": 1,
       "readme": 1,
       "abstract_kept_separately": 2
     },
     "incomplete_originals": [
-      "cofrhi",
-      "genie",
-      "ibmp",
       "srs"
     ]
   }

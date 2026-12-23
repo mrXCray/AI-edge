@@ -7,6 +7,7 @@ from urllib import request, parse, error
 from collections import defaultdict
 from lxml import html
 import trafilatura
+from page_gaps import missing
 
 root=Path('_documents/originals')
 plan=Path('_agent/translations/jobs.json')
@@ -65,6 +66,8 @@ def parse_document(b,mime,fmt,url):
         if len(txt.strip())<450 and 'stat.gov.rs' in url:
             txt='\n\n'.join(' '.join(t.itertext()).strip() for t in doc.xpath('//main//h1|//main//p|//main//li') if t.text_content().strip())
         if len(txt.strip())<450:raise ValueError('short_or_empty')
+        # Headings, captions and lists the extractor lost. See page_gaps.py for the list itself.
+        meta['gaps']=len(missing(html.tostring(doc,encoding='unicode'),txt))
     beginning=(meta.get('page_title','')+' '+txt[:300]).lower()
     if any(w in beginning for w in ['captcha','access denied','page not found','403 forbidden','just a moment...', 'enable javascript to continue','verify you are human','robot check','404 not found','checking your browser','you have been blocked']):raise ValueError('access_or_error_page')
     if '\x00' in txt:raise ValueError('invalid_text')

@@ -29,5 +29,5 @@ Google DeepMind · en · проверено 2026-12-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deepmind.google](deepmind.google.md) · [Снимок · genie](../_documents/originals/genie/genie.original.md) · [Перевод](../_documents/originals/genie/genie.ru.md) · [Полная редакция 2026-12-23 · genie](../_documents/originals/genie/genie.99ea5267ad24.original.md)
+[deepmind.google](deepmind.google.md) · [Снимок · genie](../_documents/originals/genie/genie.original.md) · [Перевод](../_documents/originals/genie/genie.ru.md) · [Полная редакция 2026-12-23 · genie](../_documents/originals/genie/genie.99ea5267ad24.original.md) · [Перевод](../_documents/originals/genie/genie.99ea5267ad24.ru.md)
 <!-- /source-ledger -->

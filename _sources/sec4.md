@@ -30,5 +30,5 @@ OpenAI · en · 2026-09-30
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · sec4](../_documents/originals/sec4/sec4.original.md) · [Перевод](../_documents/originals/sec4/sec4.ru.md) · [Полная редакция 2026-12-23 · sec4](../_documents/originals/sec4/sec4.c57d44ef1962.original.md)
+[openai.com](openai.com.md) · [Снимок · sec4](../_documents/originals/sec4/sec4.original.md) · [Перевод](../_documents/originals/sec4/sec4.ru.md) · [Полная редакция 2026-12-23 · sec4](../_documents/originals/sec4/sec4.c57d44ef1962.original.md) · [Перевод](../_documents/originals/sec4/sec4.c57d44ef1962.ru.md)
 <!-- /source-ledger -->

@@ -1009,7 +1009,7 @@
     },
     {
       "id": "cofrhi",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/cofrhi.md",
       "language": "hi",
       "original_title": "IBM ने ओपन-सोर्स किया CoFrNets AI आर्किटेक्चर",
@@ -1018,9 +1018,9 @@
       "original_path": "_documents/originals/cofrhi/cofrhi.865b98b6d910.original.md",
       "sha256": "865b98b6d910c1c5b68f1c1da1db58c5972304f9ab2a0cb6fa33a09140b30077",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/cofrhi.ru.md",
+      "existing_translation": "_documents/originals/cofrhi/cofrhi.865b98b6d910.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/cofrhi/cofrhi.865b98b6d910.ru.md",
       "articles": [
         "articles/2026/cofr.md"
@@ -1039,11 +1039,12 @@
           "retrieved_at": "2026-12-19T23:21:00+00:00",
           "translation": "_documents/originals/cofrhi/cofrhi.ru.md"
         }
-      ]
+      ],
+      "translated": "2026-12-23"
     },
     {
       "id": "genie",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/genie.md",
       "language": "en",
       "original_title": "Genie 4",
@@ -1052,9 +1053,9 @@
       "original_path": "_documents/originals/genie/genie.99ea5267ad24.original.md",
       "sha256": "99ea5267ad2455ca3bf50148dcc38333596c895eaf19e224d70198acad89211d",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/genie.ru.md",
+      "existing_translation": "_documents/originals/genie/genie.99ea5267ad24.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/genie/genie.99ea5267ad24.ru.md",
       "articles": [
         "articles/2026/genie.md"
@@ -1073,11 +1074,12 @@
           "retrieved_at": "2026-12-19T23:21:05+00:00",
           "translation": "_documents/originals/genie/genie.ru.md"
         }
-      ]
+      ],
+      "translated": "2026-12-23"
     },
     {
       "id": "ibmp",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ibmp.md",
       "language": "en",
       "original_title": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
@@ -1086,9 +1088,9 @@
       "original_path": "_documents/originals/ibmp/ibmp.8ca49b4016da.original.md",
       "sha256": "8ca49b4016da6853e9a2bc689e7b6f3c11caa01be26f7cac03aa037a58a9406c",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ibmp.ru.md",
+      "existing_translation": "_documents/originals/ibmp/ibmp.8ca49b4016da.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ibmp/ibmp.8ca49b4016da.ru.md",
       "articles": [
         "articles/2026/cofr.md"
@@ -1107,7 +1109,8 @@
           "retrieved_at": "2026-12-19T23:21:09+00:00",
           "translation": "_documents/originals/ibmp/ibmp.ru.md"
         }
-      ]
+      ],
+      "translated": "2026-12-23"
     },
     {
       "id": "aws",
@@ -1132,7 +1135,7 @@
       "translated": "2026-12-21",
       "original_check": {
         "verdict": "complete",
-        "note": "Раздел The launches at a glance пуст в оригинале, внутренние расхождения сроков отмечены в примечании",
+        "note": "Раздел The launches at a glance на странице состоит из рисунка, семь схем сохранены 23 декабря. Внутренние расхождения сроков отмечены в примечании",
         "checked": "2026-12-21"
       }
     },
@@ -1219,7 +1222,7 @@
     },
     {
       "id": "decision",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/decision.md",
       "language": "en",
       "original_title": "jina-decision-v1: A General Decision Model That Leads on Security",
@@ -1228,9 +1231,9 @@
       "original_path": "_documents/originals/decision/decision.0009ffd2ed92.original.md",
       "sha256": "0009ffd2ed92587c752eb5f8527ebf4a99a2080878a78ce7052f73e95e7c040d",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/decision.ru.md",
+      "existing_translation": "_documents/originals/decision/decision.0009ffd2ed92.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/decision/decision.0009ffd2ed92.ru.md",
       "articles": [
         "articles/2026/jina.md"
@@ -1249,7 +1252,8 @@
           "retrieved_at": "2026-12-19T23:21:00+00:00",
           "translation": "_documents/originals/decision/decision.ru.md"
         }
-      ]
+      ],
+      "translated": "2026-12-23"
     },
     {
       "id": "deep",
@@ -1687,7 +1691,7 @@
     },
     {
       "id": "priv",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/priv.md",
       "language": "en",
       "original_title": "Toward provably private learning from federated data",
@@ -1696,9 +1700,9 @@
       "original_path": "_documents/originals/priv/priv.8be53bae6d67.original.md",
       "sha256": "8be53bae6d672ba1a8d99e4245ff2b2efaff78987bbebcfaa5a0edf2581d9ec0",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/priv.ru.md",
+      "existing_translation": "_documents/originals/priv/priv.8be53bae6d67.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/priv/priv.8be53bae6d67.ru.md",
       "articles": [
         "articles/2026/federated.md"
@@ -1717,7 +1721,8 @@
           "retrieved_at": "2026-12-19T23:21:09+00:00",
           "translation": "_documents/originals/priv/priv.ru.md"
         }
-      ]
+      ],
+      "translated": "2026-12-23"
     },
     {
       "id": "qb",
@@ -1829,7 +1834,7 @@
     },
     {
       "id": "sec4",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/sec4.md",
       "language": "en",
       "original_title": "Disrupting a coordinated model-distillation campaign",
@@ -1838,9 +1843,9 @@
       "original_path": "_documents/originals/sec4/sec4.c57d44ef1962.original.md",
       "sha256": "c57d44ef19624853293bf98e4d30986e5f933f51e03f0418fcaac6b6cf536b81",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/sec4.ru.md",
+      "existing_translation": "_documents/originals/sec4/sec4.c57d44ef1962.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/sec4/sec4.c57d44ef1962.ru.md",
       "articles": [
         "articles/2026/distill.md"
@@ -1859,7 +1864,8 @@
           "retrieved_at": "2026-12-19T23:21:11+00:00",
           "translation": "_documents/originals/sec4/sec4.ru.md"
         }
-      ]
+      ],
+      "translated": "2026-12-23"
     },
     {
       "id": "sec5",
@@ -1890,7 +1896,7 @@
     },
     {
       "id": "siemens",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/siemens.md",
       "language": "en",
       "original_title": "Siemens bridges the AI governance gap, letting enterprises safely deploy agent-built apps",
@@ -1899,9 +1905,9 @@
       "original_path": "_documents/originals/siemens/siemens.933c71733655.original.md",
       "sha256": "933c71733655981692de9493a91eaf251b11701f01792d93760a9634effb65eb",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/siemens.ru.md",
+      "existing_translation": "_documents/originals/siemens/siemens.933c71733655.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/siemens/siemens.933c71733655.ru.md",
       "articles": [
         "articles/2026/mendix.md"
@@ -1920,7 +1926,8 @@
           "retrieved_at": "2026-12-19T23:21:12+00:00",
           "translation": "_documents/originals/siemens/siemens.ru.md"
         }
-      ]
+      ],
+      "translated": "2026-12-23"
     },
     {
       "id": "tcs-hi",
@@ -2032,7 +2039,7 @@
     },
     {
       "id": "tsl",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/tsl.md",
       "language": "sr-Latn",
       "original_title": "Projekat TESLA donosi nove jezičke modele i alate za srpski",
@@ -2041,9 +2048,9 @@
       "original_path": "_documents/originals/tsl/tsl.1a674c93fb5f.original.md",
       "sha256": "1a674c93fb5f5efe769726c37c5dc1eeb51450a23b200ad4f225d4a4a62753b4",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/tsl.ru.md",
+      "existing_translation": "_documents/originals/tsl/tsl.1a674c93fb5f.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/tsl/tsl.1a674c93fb5f.ru.md",
       "articles": [
         "articles/2026/tesla.md"
@@ -2062,7 +2069,8 @@
           "retrieved_at": "2026-12-19T23:21:15+00:00",
           "translation": "_documents/originals/tsl/tsl.ru.md"
         }
-      ]
+      ],
+      "translated": "2026-12-23"
     },
     {
       "id": "nl-2250321",
@@ -2326,7 +2334,7 @@
       "translated": "2026-12-21",
       "original_check": {
         "verdict": "boilerplate",
-        "note": "Страница портала статистики: заголовок, новость, три показателя и список наборов данных, без таблиц",
+        "note": "Страница портала статистики: заголовок, новость, три показателя и список наборов данных. Сами таблицы сохранены как srs-data",
         "checked": "2026-12-21"
       }
     },
@@ -2398,7 +2406,7 @@
     },
     {
       "id": "genie-guide",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/genie-guide.md",
       "language": "en",
       "original_title": "How to create effective prompts with Genie",
@@ -2412,19 +2420,20 @@
       "sha256": "49557ffa37f2a97691e02c2cca4179c237841f31dde62513ad077423497f7813",
       "retrieved_at": "2026-12-23T11:26:33+00:00",
       "retrieved_from": "https://deepmind.google/models/genie/prompt-guide/",
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/genie-guide.ru.md",
+      "existing_translation": "_documents/originals/genie-guide/genie-guide.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/genie-guide/genie-guide.ru.md",
       "original_check": {
         "verdict": "complete",
         "note": "Руководство по промптам целиком",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "srs-data",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/srs-data.md",
       "language": "sr-Cyrl",
       "original_title": "Употреба ИКТ у предузећима, подаци РЗС",
@@ -2438,19 +2447,20 @@
       "sha256": "1d54ce96849cf40124035f572519875642313421e3e214a49dde0db79e00ecf7",
       "retrieved_at": "2026-12-23T11:29:45+00:00",
       "retrieved_from": "https://opendata.stat.gov.rs/data/WcfJsonRestService.Service1.svc/dataset/270302IND01/1/json",
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/srs-data.ru.md",
+      "existing_translation": "_documents/originals/srs-data/srs-data.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/srs-data/srs-data.ru.md",
       "original_check": {
         "verdict": "complete",
         "note": "Десять показателей из открытых данных РЗС, 2006–2026, и новость от 23 октября",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     },
     {
       "id": "ibmp-pdf",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ibmp-pdf.md",
       "language": "en",
       "original_title": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
@@ -2459,9 +2469,9 @@
       "original_path": "_documents/originals/ibmp-pdf/ibmp-pdf.original.pdf",
       "sha256": "8205ce9b03670c0c04b8b5b0b609d58f1ced2e356bf16183fd6ea1c570270412",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ibmp-pdf.ru.md",
+      "existing_translation": "_documents/originals/ibmp-pdf/ibmp-pdf.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ibmp-pdf/ibmp-pdf.ru.md",
       "articles": [
         "articles/2026/cofr.md"
@@ -2473,7 +2483,8 @@
         "verdict": "complete",
         "note": "Полный препринт arXiv v2, 13 страниц, CC BY 4.0",
         "checked": "2026-12-23"
-      }
+      },
+      "translated": "2026-12-23"
     }
   ]
 }

@@ -2438,7 +2438,13 @@
     "bytes": 12782,
     "path": "_documents/originals/srs-data/srs-data.original.md",
     "retrieved_from": "https://opendata.stat.gov.rs/data/WcfJsonRestService.Service1.svc/dataset/270302IND01/1/json",
-    "retrieved_at": "2026-12-23T11:29:45+00:00"
+    "retrieved_at": "2026-12-23T11:29:45+00:00",
+    "also_from": [
+      "http://data.stat.gov.rs/Home/Result/270305?languageCode=sr-Cyrl",
+      "http://data.stat.gov.rs/Home/Result/270307?languageCode=sr-Cyrl",
+      "http://data.stat.gov.rs/Home/Result/270308?languageCode=sr-Cyrl",
+      "https://www.stat.gov.rs/vesti/20261023-upotreba-ikt-a-preduzeca-2026/?s=2703"
+    ]
   },
   {
     "id": "srs-pdf",

@@ -99,3 +99,17 @@ SHA-256 `6fe449a36f8c7aed4e01cfec57dbfe44db8c964086d105595903874a56caffa1`
 | `specpaper` | статья Spec-CoFrGeNet | 7 | [перевод](../_documents/originals/specpaper/specpaper.ru.md) |
 | `srs-pdf` | отчёт РЗС Сербии, график 2.9 | 1 | [перевод](../_documents/originals/srs-pdf/srs-pdf.ru.md) |
 | `tsec` | отчёт BACS, график уведомлений | 1 | [перевод](../_documents/originals/tsec/tsec.ru.md) |
+
+## Графики и рисунки к полным редакциям, 23 декабря 2026
+
+Третья партия, сохранена вместе с полными копиями статей. Графики Mistral сняты с отрисованной страницы, рисунки IBM вырезаны из PDF с разрешением 200 dpi, остальное — файлы издателя без изменений.
+
+| Папка | Что показано | Файлов | Где вставлено |
+| --- | --- | ---: | --- |
+| `mistral` | Mistral 5: 17 графиков бенчмарков, `mistral-chart-01` … `mistral-chart-17`. Числа в [таблицах](../_documents/originals/mistral/mistral.tables.text.md) | 17 | [перевод анонса Mistral](../_documents/originals/mistral/mistral.ru.md) |
+| `aws` | SageMaker Inference: пять этапов, разделение GPU, Dynamo, маршрутизация, шлюз, обновления | 7 | [перевод обзора AWS](../_documents/originals/aws/aws.ru.md) |
+| `genie` | Genie 4: первые кадры 18 демонстраций и ролик о робототехнике | 19 | [перевод страницы Genie 4](../_documents/originals/genie/genie.99ea5267ad24.ru.md) |
+| `decision` | jina-decision-v1: маркерная голова, конвейеры двух разборов, ранжирование, ролик с ценами | 5 | [перевод блога Jina](../_documents/originals/decision/decision.0009ffd2ed92.ru.md) |
+| `ibmp-pdf` | работа IBM о слоях на цепных дробях, рисунки 1–3 | 3 | [перевод](../_documents/originals/ibmp-pdf/ibmp-pdf.ru.md) |
+
+Все ролики страницы Genie 4 и руководства занимают около 190 МБ. Сохранён один, адреса остальных перечислены в конце перевода.

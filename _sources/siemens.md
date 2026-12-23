@@ -30,5 +30,5 @@ Siemens предлагает единый порядок выпуска прил
 <!-- source-ledger -->
 ## Копии и доступ
 
-[news.siemens.com](news.siemens.com.md) · [Снимок · siemens](../_documents/originals/siemens/siemens.original.md) · [Перевод](../_documents/originals/siemens/siemens.ru.md) · [Полная редакция 2026-12-23 · siemens](../_documents/originals/siemens/siemens.933c71733655.original.md)
+[news.siemens.com](news.siemens.com.md) · [Снимок · siemens](../_documents/originals/siemens/siemens.original.md) · [Перевод](../_documents/originals/siemens/siemens.ru.md) · [Полная редакция 2026-12-23 · siemens](../_documents/originals/siemens/siemens.933c71733655.original.md) · [Перевод](../_documents/originals/siemens/siemens.933c71733655.ru.md)
 <!-- /source-ledger -->
