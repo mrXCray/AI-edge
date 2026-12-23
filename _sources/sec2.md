@@ -30,5 +30,5 @@ Google Threat Intelligence Group · en · 2026-10-30
 <!-- source-ledger -->
 ## Копии и доступ
 
-[cloud.google.com](cloud.google.com.md) · [Снимок · sec2](../_documents/originals/sec2/sec2.original.md) · [Перевод](../_documents/originals/sec2/sec2.ru.md)
+[cloud.google.com](cloud.google.com.md) · [Снимок · sec2](../_documents/originals/sec2/sec2.original.md) · [Перевод](../_documents/originals/sec2/sec2.ru.md) · [Таблицы · sec2](../_documents/originals/sec2/sec2.tables.text.md)
 <!-- /source-ledger -->

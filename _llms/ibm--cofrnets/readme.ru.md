@@ -1,5 +1,7 @@
 ---
 kind: translation
+source_id: cofrrepo
+source_card: _sources/cofrrepo.md
 title: CoFrNets · русская версия README
 added: '2026-12-19'
 date: '2026-12-04'
@@ -8,6 +10,8 @@ languages:
 - en
 - ru
 translation_scope: readme
+original_path: _llms/ibm--cofrnets/readme.md
+original_sha256: 029593240fd99a877ad1bcb76fa1b457cecf080f1105d077171f60198379d4e5
 sources:
 - https://github.com/IBM/CoFrNets/blob/ccc2c4851176fb0686f8906351d6fbc8061774ab/README.md
 tags:

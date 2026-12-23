@@ -30,5 +30,5 @@ Mandiant · Google Cloud · en · 2026-11-02
 <!-- source-ledger -->
 ## Копии и доступ
 
-[cloud.google.com](cloud.google.com.md) · [Снимок · sec1](../_documents/originals/sec1/sec1.original.md) · [Перевод](../_documents/originals/sec1/sec1.ru.md)
+[cloud.google.com](cloud.google.com.md) · [Снимок · sec1](../_documents/originals/sec1/sec1.original.md) · [Перевод](../_documents/originals/sec1/sec1.ru.md) · [Таблицы · sec1](../_documents/originals/sec1/sec1.tables.text.md)
 <!-- /source-ledger -->

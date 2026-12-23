@@ -158,15 +158,17 @@
     "retry-attachments",
     "review-leads",
     "expand-arxiv",
-    "recapture-tables",
     "reconcile-kie-log",
-    "charm-rights-decision"
+    "full-copies-of-fragments"
   ],
   "lead_review": {
+    "log_rows": 1412,
+    "unique": 1213,
+    "open": 1185,
+    "linked": 28,
+    "retrieved": 743,
     "retry": 130,
-    "retrieved": 749,
-    "linked": 27,
-    "new_candidates": 337
+    "new_candidates": 312
   },
   "kie": {
     "events": 18,
@@ -195,7 +197,7 @@
     "primary_search_queries": 216,
     "search_hits_before_deduplication": 2285,
     "source_cards": 92,
-    "unverified_search_links": 1216,
+    "unverified_search_links": 1185,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
     "model_cards_in_git": 329771
@@ -213,12 +215,12 @@
   },
   "last_review": "2026-12-21",
   "source_registry": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-23",
     "index": "_sources/DOMAINS.md",
-    "domains": 52,
-    "addresses": 2300,
+    "domains": 55,
+    "addresses": 2333,
     "included_ghlists_csv": 2096,
-    "with_local_copy": 2291,
+    "with_local_copy": 2325,
     "failed": 8,
     "confirmed_paid": 0,
     "payment_unknown": 8,
@@ -229,7 +231,7 @@
     "local_hourly_csv": 2096,
     "local_catalog_files": 30,
     "metadata_only": 33,
-    "rights_pending": 1,
+    "rights_pending": 0,
     "latest_capture_commit": "1a244420364e807a474c44226a9d3c48ea943cd2"
   },
   "civitai_w51": {
@@ -245,36 +247,45 @@
     "2026-12-20"
   ],
   "archive": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-23",
     "tool": "_agent/tools/archive.py",
     "cited_addresses": 159,
     "cited_without_copy": 8,
-    "pdf_text_versions": 11,
+    "pdf_text_versions": 13,
     "translations_index": "_translations/README.md",
     "translation_jobs": {
-      "translated": 69,
-      "russian": 5,
+      "translated": 70,
       "catalog": 10,
-      "unavailable": 5,
       "duplicate": 1,
-      "pending": 1
+      "russian": 5,
+      "unavailable": 5
     },
     "accepted_2026_12_21": 68,
     "original_check": {
-      "complete": 61,
-      "truncated": 3,
+      "complete": 66,
       "fragment": 3,
       "boilerplate": 1
     },
-    "held_for_rights": [
-      "https://arxiv.org/abs/2612.30271"
-    ],
+    "held_for_rights": [],
     "next": [
-      "recapture-tables",
+      "full-copies-of-fragments",
       "reconcile-kie-log",
       "translate-docs-and-readmes",
       "check-formulas",
       "retry-8-missing"
+    ],
+    "translations_cover": {
+      "full": 64,
+      "partial": 1,
+      "flawed": 4,
+      "readme": 1,
+      "abstract_kept_separately": 2
+    },
+    "incomplete_originals": [
+      "cofrhi",
+      "genie",
+      "ibmp",
+      "srs"
     ]
   }
 }

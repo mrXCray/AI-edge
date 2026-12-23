@@ -109,7 +109,8 @@
     "text_sha256": "62f9c03f8c3cbc3d2b58deb560d81454d8e353701695bb16d505e323b812dc58",
     "text_bytes": 194381,
     "text_tool": "pymupdf4llm 2.3",
-    "checked": "2026-12-21"
+    "checked": "2026-12-21",
+    "pages": 56
   },
   {
     "id": "chipfull",

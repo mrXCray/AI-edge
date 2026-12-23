@@ -8,6 +8,7 @@ date: '2026-10-23'
 added: '2026-12-21'
 languages: [sr-Cyrl, ru]
 translation_scope: full
+original_scope: boilerplate
 original_path: _documents/originals/srs/srs.original.md
 original_sha256: 4554efeae901d5c9de3ee847d017b565be13df7a4a5d3343d86bad072000d765
 sources:

@@ -2129,7 +2129,12 @@
       "articles": [
         "articles/2026/cofr.md",
         "articles/2026/spec.md"
-      ]
+      ],
+      "original_check": {
+        "verdict": "complete",
+        "note": "README сохранён целиком. Перевод охватывает все разделы, код и библиографию, отдельные фразы сокращены",
+        "checked": "2026-12-23"
+      }
     },
     {
       "id": "asi",
