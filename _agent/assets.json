@@ -648,5 +648,1061 @@
     "text_sha256": "cd03ce6eb7ea0c2484391c8e0b812b852b233b5d47e3b8509086561a4e5136c6",
     "text_bytes": 5978,
     "text_tool": "извлечение таблиц из HTML (регулярные выражения, Python)"
+  },
+  {
+    "path": "_media/titan/titanium-benchmarks-table.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__benchmarks-table.gif",
+    "sha256": "db1b19aa6181bf25bff96cc5cf5dfe03b5a112c684d2b4f851e1ded2fb2a59f8",
+    "bytes": 88788,
+    "basis": "Google · статья о Gemini Titanium · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/titan/titanium-sec-bench-pro.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__sec-bench-pro.gif",
+    "sha256": "329fa07d95dab0c8217a03347c067ceb631d7b3900dd6d168cb975a6d3d4e0c7",
+    "bytes": 96329,
+    "basis": "Google · статья о Gemini Titanium · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/titan/titanium-exploitbench-plus.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__exploitbench-plus.gif",
+    "sha256": "d0d786be272d683f39cb251ef885a4d06b3b8011ca2397c90b5f4516343d1008",
+    "bytes": 69326,
+    "basis": "Google · статья о Gemini Titanium · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/titan/titanium-webexploitbench.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__webexploitbench-v-1-2.gif",
+    "sha256": "ed7a12d0d7f2d1f4d85f2ef2829f943628bde4139889077a5ca3bbb91c7dd5e4",
+    "bytes": 74705,
+    "basis": "Google · статья о Gemini Titanium · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/titan/titanium-wiz-pentesting.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__wiz-gdm-autonomous-pentesting.gif",
+    "sha256": "291ed4b5b5d581d35d955ca2a8b108bd83c48f462d76616e13ee035c652b701c",
+    "bytes": 60082,
+    "basis": "Google · статья о Gemini Titanium · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/titan/titanium-cwe-bench.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__cwe-bench-v2.gif",
+    "sha256": "05128332e371c74c0ff93db8d248609ed635cb98296a34441218ef3083271f34",
+    "bytes": 101149,
+    "basis": "Google · статья о Gemini Titanium · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/titan/titanium-sre-bench.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__sre-bench_2.gif",
+    "sha256": "8c56de2cee176a1daa4af1580fe5508a483ea92509cc9d7c242bd6522f84e263",
+    "bytes": 79721,
+    "basis": "Google · статья о Gemini Titanium · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/titan/titanium-postexploitbench.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__postexploitbench_1.gif",
+    "sha256": "1bfd4fc1853788777d333d66111e6f81c42a09d79a8b93bd890107525eb7a538",
+    "bytes": 89109,
+    "basis": "Google · статья о Gemini Titanium · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/titan/titanium-cyber-range.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__cyber-range-investigation_1.gif",
+    "sha256": "1376784b484d2927fe601377220ade7602afc24e542dc8f843923ff282ca5aeb",
+    "bytes": 76040,
+    "basis": "Google · статья о Gemini Titanium · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/titan/titanium-red-team.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__red-team.gif",
+    "sha256": "bdc82c9f4dc3892a6d8dac1b9d5fae2145d32b67b2703c9fa6d086b2b02addda",
+    "bytes": 106430,
+    "basis": "Google · статья о Gemini Titanium · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/titan/titanium-prompt-injection.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-titanium__evals__indirect-prompt-injection-benchmark-v2-0.gif",
+    "sha256": "a0c1ca007146fb5862ac83a54a5e60ef72653b72edfe94591afaa2eabbd85ffa",
+    "bytes": 107017,
+    "basis": "Google · статья о Gemini Titanium · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/deepoct/deepseek-1017-benchmarks.png",
+    "url": "https://api-docs.deepseek.com/img/v4.1_261017_benchmark_table_en.png",
+    "sha256": "52c22094008778b467230086bedb4faa4b846e70499307ee5da0c75fc3a15a01",
+    "bytes": 157379,
+    "basis": "DeepSeek · новость о DeepSeek-V4.1-Flash-1017 · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/deepoct/deepseek-1017-perf-cost.png",
+    "url": "https://api-docs.deepseek.com/img/v4.1_261017_perf_cost_en.png",
+    "sha256": "2f74bb8323c7163ad7ffe2726efbb02d5e97bdfe802a8a16d5315e50091dad5c",
+    "bytes": 513700,
+    "basis": "DeepSeek · новость о DeepSeek-V4.1-Flash-1017 · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/deepoct/deepseek-1017-case1-forbidden-city.gif",
+    "url": "https://api-docs.deepseek.com/img/v4.1_261017_case1.gif",
+    "sha256": "917dbd3f326178b1cab973abf0d5a98789dc4d6d3edc4ead7a29173bfd319cfe",
+    "bytes": 6228436,
+    "basis": "DeepSeek · новость о DeepSeek-V4.1-Flash-1017 · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/deepoct/deepseek-1017-case2-racing.gif",
+    "url": "https://api-docs.deepseek.com/img/v4.1_261017_case2.gif",
+    "sha256": "3e7c3220da584a33e066ce9d26a5bf11a6da0d36f5be106665091422913867a0",
+    "bytes": 10383069,
+    "basis": "DeepSeek · новость о DeepSeek-V4.1-Flash-1017 · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/deepoct/deepseek-1017-case3-portal.gif",
+    "url": "https://api-docs.deepseek.com/img/v4.1_261017_case3.gif",
+    "sha256": "41ced61a6b517c009299735b01f0ca70226ed01674c8f59a16303e5b55464db8",
+    "bytes": 7632761,
+    "basis": "DeepSeek · новость о DeepSeek-V4.1-Flash-1017 · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/deepoct/deepseek-1017-case4-valley.gif",
+    "url": "https://api-docs.deepseek.com/img/v4.1_261017_case4.gif",
+    "sha256": "e49b9bce3e0d9cd29a29a40b69f65fde59a0a6416d91f5cf8575cd4929b625b4",
+    "bytes": 6024859,
+    "basis": "DeepSeek · новость о DeepSeek-V4.1-Flash-1017 · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mistral/mistral-own-prs-timeline.webp",
+    "url": "https://mistral.ai/_astro/can-our-models-land-our-own-prs%201-2_1MI111.webp",
+    "sha256": "bf1d87a15c3a69876a6cd0ebb1789743febf1a7ea0e2b1bfbf6c38794564f24f",
+    "bytes": 84876,
+    "basis": "Mistral AI · анонс Mistral 5 · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mistral/mistral-monorepo-contributions.webp",
+    "url": "https://mistral.ai/_astro/contributions-on-our-mono-repo(1)%201-8_Z2iHOXT.webp",
+    "sha256": "b9d96517f01e58e8a3cb523c263a03995d17019c1e7421bf5d4c4b215d8b972d",
+    "bytes": 19260,
+    "basis": "Mistral AI · анонс Mistral 5 · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mistral/mistral-monorepo-prs.webp",
+    "url": "https://mistral.ai/_astro/mistral-monorepo-prs-pass-1%201-1_1EnuBr.webp",
+    "sha256": "a4231bcb155a4fc336644528bef4f675dc5a02c65adce3e4b6b9a26c4ed95b92",
+    "bytes": 34058,
+    "basis": "Mistral AI · анонс Mistral 5 · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/priv/confidential-fl-overview.png",
+    "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/ProvablyPrivateLearning2-Data_Overview.png",
+    "sha256": "3e1e77f5f31da796556ce20068dcbd3498f1837dfdd6a2275c8e5f8038cad39d",
+    "bytes": 443681,
+    "basis": "Google Research · блог о проверяемо приватном обучении · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/priv/privacy-utility-curves.png",
+    "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/ProvablyPrivateLearning2-Data_Curves.png",
+    "sha256": "64ede915f4ea546de09b452c3b7becf88042ae3e017bedd62c95a7b30a0e0123",
+    "bytes": 274461,
+    "basis": "Google Research · блог о проверяемо приватном обучении · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ntu-chip/gen1-architecture.png",
+    "url": "https://www.ithome.com.tw/sites/default/files/images/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202026-11-25%20174913.png",
+    "sha256": "fd4c882f0fb631f019e11905d2e0eb8d1fefa6eadf9831f0233ffcc7ccabc233",
+    "bytes": 216213,
+    "basis": "iThome · статья о чипах Тайваньского университета, слайды и фото команды Ян Цзясяна · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ntu-chip/gen1-results.png",
+    "url": "https://www.ithome.com.tw/sites/default/files/images/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202026-11-25%20174938.png",
+    "sha256": "90db58f62dfd88f066f99d09f3ad96401b3cb85c7c03ecf0530987f961600d67",
+    "bytes": 359909,
+    "basis": "iThome · статья о чипах Тайваньского университета, слайды и фото команды Ян Цзясяна · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ntu-chip/gen2-architecture.png",
+    "url": "https://www.ithome.com.tw/sites/default/files/images/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202026-11-25%20175146.png",
+    "sha256": "749b0efe3b3804c925cd9477f91400679fd5993201b4a0aa3a78b45a4a1484fd",
+    "bytes": 219361,
+    "basis": "iThome · статья о чипах Тайваньского университета, слайды и фото команды Ян Цзясяна · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ntu-chip/gen2-results.png",
+    "url": "https://www.ithome.com.tw/sites/default/files/images/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202026-11-25%20175201.png",
+    "sha256": "2bd7eed7d2d1da3f4961acf4b562bfe56dc0c093ea8ff9eac99c90f6951a8862",
+    "bytes": 295922,
+    "basis": "iThome · статья о чипах Тайваньского университета, слайды и фото команды Ян Цзясяна · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ntu-chip/demo-setup.jpg",
+    "url": "https://www.ithome.com.tw/sites/default/files/images/%E6%95%B4%E9%AB%94.JPG",
+    "sha256": "40ce815592ae9eb29ab39d481528378d5a9e7076cfa4bf5738d75a6dfdbbba08",
+    "bytes": 326622,
+    "basis": "iThome · статья о чипах Тайваньского университета, слайды и фото команды Ян Цзясяна · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/ntu-chip/chips.jpg",
+    "url": "https://www.ithome.com.tw/sites/default/files/images/%E6%99%B6%E7%89%87.JPG",
+    "sha256": "048ae846f9b201445e83933bae3b8c6c8dee146113d960fab4d775ce85435d64",
+    "bytes": 230670,
+    "basis": "iThome · статья о чипах Тайваньского университета, слайды и фото команды Ян Цзясяна · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/sec5/matrix-30-operations.png",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/Pcsh8Lr9zLvOWbTJIONYK/9ff3190c968a58f28b42fbed18c2cc21/disrupting-ai-enabled-false-front-operations-inline-01.png",
+    "sha256": "da2e75e65bbc603ef53de203c28e1d67cbfbc5ef7a8edb6e4a8c2e519d3e9f20",
+    "bytes": 114937,
+    "basis": "OpenAI · отчёт об операциях влияния, личные данные закрыты издателем · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/sec5/dark-clark-tiktok-audio.jpeg",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/6bEykQpgfP8r6ipjPHBlzv/5cacac1d650ed1b2278c2ebcd98570a4/disrupting-ai-enabled-false-front-operations-inline-02.jpeg",
+    "sha256": "1ad519d4018bf8c3dab0e98e1d221e1d59f7bde2b1c818ecb664bf13944bb835",
+    "bytes": 192454,
+    "basis": "OpenAI · отчёт об операциях влияния, личные данные закрыты издателем · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/sec5/research-center-accounts.png",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/1ALljToEmjKIuhx4tuES1g/4e5eb16d6f2a9aaef7336a94ba4d8bf2/disrupting-ai-enabled-false-front-operations-inline-03.png",
+    "sha256": "b46a0a8c4ebaa7b42be3f498983689f83089472b32365e74ed1bd53de5c23980",
+    "bytes": 270268,
+    "basis": "OpenAI · отчёт об операциях влияния, личные данные закрыты издателем · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/sec5/dark-clark-tiktok-letter.jpeg",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/3J0mkQiRxIrHPtf7zGNH86/5ae8c67825b08370291c8dd41567041b/disrupting-ai-enabled-false-front-operations-inline-04.jpeg",
+    "sha256": "176a8e6cdc66138f55558951d7d062d40a856f9fd3b461a26758eface7783f8b",
+    "bytes": 216028,
+    "basis": "OpenAI · отчёт об операциях влияния, личные данные закрыты издателем · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/sec5/ervin-hoskins-accounts.png",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/61VwzOeHXWRhwKD0abwTAj/118728d0184609281b833fc57f42469d/disrupting-ai-enabled-false-front-operations-inline-05.png",
+    "sha256": "42119c30901eab2665b7d8a8b810b6c8f72de23bb225a47efd3069542009e0b3",
+    "bytes": 263689,
+    "basis": "OpenAI · отчёт об операциях влияния, личные данные закрыты издателем · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/sec5/bogus-bylines-timeline.png",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/18eboNK2WwHkm1vMteymsU/873de61796fc1b9dba27d20610626775/disrupting-ai-enabled-false-front-operations-inline-06.png",
+    "sha256": "fd6f66ab95b1b31f704f4014ac1cb04399ff902da61373cdbe5b6b0ffcc9ad16",
+    "bytes": 320212,
+    "basis": "OpenAI · отчёт об операциях влияния, личные данные закрыты издателем · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/sec5/bogus-bylines-headlines.png",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/6OxWL2MKUey56t0gYJ6451/4550846e7f4a26e60fe5625c6864fa93/disrupting-ai-enabled-false-front-operations-inline-07.png",
+    "sha256": "0f69870a3c140f596796983f9210b3dff29e62881ae85dc46e7ebba330e767d5",
+    "bytes": 292759,
+    "basis": "OpenAI · отчёт об операциях влияния, личные данные закрыты издателем · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/sec5/tweets-en-fa.jpeg",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/2bd9W1nc5mpnoPcqeI1ExP/0310b7aac0ad8c36f5644ba30db1eede/disrupting-ai-enabled-false-front-operations-inline-08.jpeg",
+    "sha256": "86aec879ddceb35eafd97045ffeaaaf705f114d661644288ca32f807a82a310b",
+    "bytes": 181679,
+    "basis": "OpenAI · отчёт об операциях влияния, личные данные закрыты издателем · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/sec5/facebook-local-news.jpeg",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/2hSRhuUdOJxQO8n7GLJMhl/d258122b9790c8b942f1bac4d29ebe24/disrupting-ai-enabled-false-front-operations-inline-09.jpeg",
+    "sha256": "ca9d34288a1028323bc51273820de8cfc52b458b0c59b6768846c9880535504f",
+    "bytes": 182593,
+    "basis": "OpenAI · отчёт об операциях влияния, личные данные закрыты издателем · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/sec5/instagram-comments.jpeg",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/3cQlhBl7FdJJUZJCwEzruG/2358930c28a973fa79f3756f7a0bd5c0/disrupting-ai-enabled-false-front-operations-inline-10.jpeg",
+    "sha256": "4093c2550528f0ceb0a5c9d0c0a52b0de0edd61b4a266d64d029a133494ff751",
+    "bytes": 55239,
+    "basis": "OpenAI · отчёт об операциях влияния, личные данные закрыты издателем · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/sec5/instagram-accounts-iran.jpeg",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/4jzyNUR988ZCvNts4peAkA/e355f0b3840a1bf9eb81681ab0e19a71/disrupting-ai-enabled-false-front-operations-inline-11.jpeg",
+    "sha256": "b2e44f3d01b72f01257ab1d2e4773ca4937cc656d285a8ac351b537eff730ba8",
+    "bytes": 59634,
+    "basis": "OpenAI · отчёт об операциях влияния, личные данные закрыты издателем · лицензия не указана, права у издателя, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/apaper/fig01.png",
+    "url": "https://arxiv.org/pdf/2612.25636#page=2",
+    "sha256": "ec71eb51483f6985230f5bec880fe41394fb4b023cdbb880a1cfde09c2340704",
+    "bytes": 63362,
+    "basis": "ServiceNow · технический отчёт Apriel Agent, рисунок 1, стр. 2 PDF · вырезано из _documents/originals/apaper/apaper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/apaper/fig02.png",
+    "url": "https://arxiv.org/pdf/2612.25636#page=3",
+    "sha256": "8488f145968efde7fecaa6905a13852bcf1c9d0c944dd37749244dbb809fe638",
+    "bytes": 60803,
+    "basis": "ServiceNow · технический отчёт Apriel Agent, рисунок 2, стр. 3 PDF · вырезано из _documents/originals/apaper/apaper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/apaper/fig03.png",
+    "url": "https://arxiv.org/pdf/2612.25636#page=4",
+    "sha256": "ceaf9eae70ef76c683e4749bcdebf25cd55ae7d85e534fe04a42828793a01686",
+    "bytes": 154912,
+    "basis": "ServiceNow · технический отчёт Apriel Agent, рисунок 3, стр. 4 PDF · вырезано из _documents/originals/apaper/apaper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/apaper/fig04.png",
+    "url": "https://arxiv.org/pdf/2612.25636#page=10",
+    "sha256": "6d967df5cf54846dbb42e9e84538ba60ff82baaab7ac18df7e1286a33ea4ca0e",
+    "bytes": 115305,
+    "basis": "ServiceNow · технический отчёт Apriel Agent, рисунок 4, стр. 10 PDF · вырезано из _documents/originals/apaper/apaper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig01.png",
+    "url": "https://arxiv.org/pdf/2612.30271#page=2",
+    "sha256": "198c3eb0d1fd6e4f3410d4b6418dd9c7fbe36179519ee7ac7b42b742e45be3b2",
+    "bytes": 427547,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 1, стр. 2 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig02.png",
+    "url": "https://arxiv.org/pdf/2612.30271#page=5",
+    "sha256": "26fe7f412e3e6d7d5b8ea7942dbded6f6c171fa010e1b501f58ca4b15970e4be",
+    "bytes": 283658,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 2, стр. 5 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig03.png",
+    "url": "https://arxiv.org/pdf/2612.30271#page=8",
+    "sha256": "4b51d1b64eaf40e5df42ea597c04126b0958ca87fdac2ceaeb3a6fe1f912366b",
+    "bytes": 317646,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 3, стр. 8 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig05.png",
+    "url": "https://arxiv.org/pdf/2612.30271#page=9",
+    "sha256": "c0284757f9e6222a246060a2986c11e359dc81433e785be498cf07bf140e2749",
+    "bytes": 113831,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 5, стр. 9 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig06.png",
+    "url": "https://arxiv.org/pdf/2612.30271#page=10",
+    "sha256": "9afd5510f5edb386575133b0d7a1b64830cad2cedc0fee086952b0b89e73709e",
+    "bytes": 358278,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 6, стр. 10 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig07.webp",
+    "url": "https://arxiv.org/pdf/2612.30271#page=17",
+    "sha256": "d51d2c5a740b0e63ca18de0e7df74ea68dafacd4a5c13bf5afb97896dfb672e6",
+    "bytes": 322788,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 7, стр. 17 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig08.webp",
+    "url": "https://arxiv.org/pdf/2612.30271#page=18",
+    "sha256": "b5b9043dad9537322611ca4a8e40744c5122f4293964f2cb4e5d6b4c4bfeb038",
+    "bytes": 304608,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 8, стр. 18 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig09.webp",
+    "url": "https://arxiv.org/pdf/2612.30271#page=19",
+    "sha256": "9350e31ef121ed08c2fc2146e759b522586c293425e9d0770a5545da3caf22db",
+    "bytes": 326960,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 9, стр. 19 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig11.webp",
+    "url": "https://arxiv.org/pdf/2612.30271#page=23",
+    "sha256": "bb4487a80345eb13aa0425a473e59c0a726d7a625cbbfd2f498d0c9f562c322c",
+    "bytes": 202118,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 11, стр. 23 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig13.png",
+    "url": "https://arxiv.org/pdf/2612.30271#page=26",
+    "sha256": "27375611611bd4b5c4bfb463004da29c1b5e5d643cb2bd766bc607a4140ab778",
+    "bytes": 59578,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 13, стр. 26 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig15.webp",
+    "url": "https://arxiv.org/pdf/2612.30271#page=45",
+    "sha256": "b088c2a299be8c094267e39f19c281c72a09b9e0cfbde59196bb2d93bf649441",
+    "bytes": 216498,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 15, стр. 45 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig17.png",
+    "url": "https://arxiv.org/pdf/2612.30271#page=54",
+    "sha256": "eb605576cf31f1cb4e2a5531c0ada3733be290de23ff650e38c65a11d1c679e5",
+    "bytes": 354250,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 17, стр. 54 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig04.png",
+    "url": "https://arxiv.org/pdf/2612.30271#page=8",
+    "sha256": "02bca8e79b2d705858b68a49a0eafcbe5c5ebe11879acb7817fbf96f94346b43",
+    "bytes": 83443,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 4, стр. 8 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig10.png",
+    "url": "https://arxiv.org/pdf/2612.30271#page=21",
+    "sha256": "4997412cd0a97278259ea7c88e504f2447ae0a5b146768cdf1a38dbbabd7e415",
+    "bytes": 172957,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 10, стр. 21 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig12.png",
+    "url": "https://arxiv.org/pdf/2612.30271#page=24",
+    "sha256": "db89d4a52ed94c9f0a9db01a31c40049bba1b71f3223d877a323b774677efca3",
+    "bytes": 94219,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 12, стр. 24 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig14.png",
+    "url": "https://arxiv.org/pdf/2612.30271#page=26",
+    "sha256": "e28cff63862af6f66fdcacd18374ead8ae101c7761cdcf9cf58fa65782b52ade",
+    "bytes": 233596,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 14, стр. 26 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig16.png",
+    "url": "https://arxiv.org/pdf/2612.30271#page=46",
+    "sha256": "81a7c493c81ea070c407978a1a9d0561ee1e7e736a7afcb9bcc8b265a6a9d840",
+    "bytes": 92570,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 16, стр. 46 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/charm/fig18.png",
+    "url": "https://arxiv.org/pdf/2612.30271#page=54",
+    "sha256": "0b4973933b1845b676e7628dcf0a7d9e4a465bed133bc66fd2244f7f8fc30217",
+    "bytes": 225099,
+    "basis": "CHARM, arXiv 2612.30271, рисунок 18, стр. 54 PDF · вырезано из _documents/originals/charm/charm.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/italy/fig01.png",
+    "url": "https://www.istat.it/wp-content/uploads/2026/12/Statreport_ICT2026.pdf#page=3",
+    "sha256": "55d54eca77087dc4ef38110f207e155bb2a3a38f0a9520eb24e44000a6980843",
+    "bytes": 79872,
+    "basis": "Istat · Imprese e ICT 2026, рисунок 1, стр. 3 PDF · вырезано из _documents/originals/italy/italy.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/italy/fig02.png",
+    "url": "https://www.istat.it/wp-content/uploads/2026/12/Statreport_ICT2026.pdf#page=4",
+    "sha256": "4b9c947dabaadc0e6e5d2e1486846707345e264751bbf18557b92b1feabf28b5",
+    "bytes": 213772,
+    "basis": "Istat · Imprese e ICT 2026, рисунок 2, стр. 4 PDF · вырезано из _documents/originals/italy/italy.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/italy/fig03.png",
+    "url": "https://www.istat.it/wp-content/uploads/2026/12/Statreport_ICT2026.pdf#page=5",
+    "sha256": "7645bae4fc2e19ff44092345779eb0e760821b86580c2858370455b382782882",
+    "bytes": 77642,
+    "basis": "Istat · Imprese e ICT 2026, рисунок 3, стр. 5 PDF · вырезано из _documents/originals/italy/italy.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/italy/fig04.png",
+    "url": "https://www.istat.it/wp-content/uploads/2026/12/Statreport_ICT2026.pdf#page=6",
+    "sha256": "7a4a97c26ed8eab743cde2337258a62046fc018a9bbbc61c974bdae24a87b021",
+    "bytes": 114739,
+    "basis": "Istat · Imprese e ICT 2026, рисунок 4, стр. 6 PDF · вырезано из _documents/originals/italy/italy.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/italy/fig05.png",
+    "url": "https://www.istat.it/wp-content/uploads/2026/12/Statreport_ICT2026.pdf#page=7",
+    "sha256": "075419b56763b678d1bd7580e9a7f512191e9c881511aad61c87a26a6d23be24",
+    "bytes": 67475,
+    "basis": "Istat · Imprese e ICT 2026, рисунок 5, стр. 7 PDF · вырезано из _documents/originals/italy/italy.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/italy/fig06.png",
+    "url": "https://www.istat.it/wp-content/uploads/2026/12/Statreport_ICT2026.pdf#page=8",
+    "sha256": "dedaa217949ab96c43d0ee55f1706dd676d176fcd625316c660e727e1a7741af",
+    "bytes": 74140,
+    "basis": "Istat · Imprese e ICT 2026, рисунок 6, стр. 8 PDF · вырезано из _documents/originals/italy/italy.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/jpaper/fig01.png",
+    "url": "https://arxiv.org/pdf/2612.23866#page=2",
+    "sha256": "f75c1eeb61c774cc31c79e9c3421453b3ede3d8e2bf39ac1d7048361fde7a462",
+    "bytes": 42939,
+    "basis": "Jina · jina-decision-v1, arXiv 2612.23866, рисунок 1, стр. 2 PDF · вырезано из _documents/originals/jpaper/jpaper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/jpaper/fig02.png",
+    "url": "https://arxiv.org/pdf/2612.23866#page=5",
+    "sha256": "38a37dbc4b0bfac3186e2958604df17cf21c7d401b040d10848d035da9bb1d97",
+    "bytes": 56581,
+    "basis": "Jina · jina-decision-v1, arXiv 2612.23866, рисунок 2, стр. 5 PDF · вырезано из _documents/originals/jpaper/jpaper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mossreport/fig01.webp",
+    "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/paper/MOSS_Image_Technical_Report.pdf#page=2",
+    "sha256": "8c96eebda3a74bb0386ee1a66e942e27537fb3c9c59a28f51f6404349a3b3510",
+    "bytes": 191790,
+    "basis": "OpenMOSS · технический отчёт MOSS-Image, рисунок 1, стр. 2 PDF · вырезано из _documents/originals/mossreport/mossreport.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mossreport/fig02.png",
+    "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/paper/MOSS_Image_Technical_Report.pdf#page=4",
+    "sha256": "a0515042bc0afe8d61fdbafddfd3bf5801390fcfe7148ff06f8d53f3a96597ae",
+    "bytes": 291779,
+    "basis": "OpenMOSS · технический отчёт MOSS-Image, рисунок 2, стр. 4 PDF · вырезано из _documents/originals/mossreport/mossreport.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mossreport/fig03.png",
+    "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/paper/MOSS_Image_Technical_Report.pdf#page=5",
+    "sha256": "a31ab76925446b196cc1f69a651421b330cde323069ca77b09c72b61d7beb707",
+    "bytes": 296982,
+    "basis": "OpenMOSS · технический отчёт MOSS-Image, рисунок 3, стр. 5 PDF · вырезано из _documents/originals/mossreport/mossreport.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mossreport/fig04.png",
+    "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/paper/MOSS_Image_Technical_Report.pdf#page=9",
+    "sha256": "68704189644341720fdb217b146ce153c6fb3a6302430c86cbedbbaaacad47fd",
+    "bytes": 120301,
+    "basis": "OpenMOSS · технический отчёт MOSS-Image, рисунок 4, стр. 9 PDF · вырезано из _documents/originals/mossreport/mossreport.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mossreport/fig05.png",
+    "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/paper/MOSS_Image_Technical_Report.pdf#page=18",
+    "sha256": "6525b6336803b20f129b552060dbf72a0ec8c825431960c294d0ccdcd250627d",
+    "bytes": 186121,
+    "basis": "OpenMOSS · технический отчёт MOSS-Image, рисунок 5, стр. 18 PDF · вырезано из _documents/originals/mossreport/mossreport.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mossreport/fig07.png",
+    "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/paper/MOSS_Image_Technical_Report.pdf#page=22",
+    "sha256": "b183f3d9ee92e55d1b144d6744097a5f2e56eb0c48e18da1ff64a58724b54da2",
+    "bytes": 160877,
+    "basis": "OpenMOSS · технический отчёт MOSS-Image, рисунок 7, стр. 22 PDF · вырезано из _documents/originals/mossreport/mossreport.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mossreport/fig08.png",
+    "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/paper/MOSS_Image_Technical_Report.pdf#page=32",
+    "sha256": "bc4f483a50455930722889117b5856b0faf7cc6b71b05141cca886b9c19d41e6",
+    "bytes": 417866,
+    "basis": "OpenMOSS · технический отчёт MOSS-Image, рисунок 8, стр. 32 PDF · вырезано из _documents/originals/mossreport/mossreport.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mossreport/fig10.png",
+    "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/paper/MOSS_Image_Technical_Report.pdf#page=34",
+    "sha256": "92fe14c7079fd47a1512b4927dd34d27a16cd4cf8d14907725832e47d477bb62",
+    "bytes": 419524,
+    "basis": "OpenMOSS · технический отчёт MOSS-Image, рисунок 10, стр. 34 PDF · вырезано из _documents/originals/mossreport/mossreport.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mossreport/fig06.png",
+    "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/paper/MOSS_Image_Technical_Report.pdf#page=20",
+    "sha256": "54ba98f2941d858e9670b50e9f0777bc9611dfc005330e2c9dc1d4960e5ce4a4",
+    "bytes": 130129,
+    "basis": "OpenMOSS · технический отчёт MOSS-Image, рисунок 6, стр. 20 PDF · вырезано из _documents/originals/mossreport/mossreport.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/mossreport/fig09.png",
+    "url": "https://raw.githubusercontent.com/OpenMOSS/MOSS-Image/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/paper/MOSS_Image_Technical_Report.pdf#page=33",
+    "sha256": "5f16cae85256b58be2632f2792c5be64fbce8deae03b2dbf64c6c5c3db4b6cdd",
+    "bytes": 664328,
+    "basis": "OpenMOSS · технический отчёт MOSS-Image, рисунок 9, стр. 33 PDF · вырезано из _documents/originals/mossreport/mossreport.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/not-paper/fig01.png",
+    "url": "https://arxiv.org/pdf/2512.04198#page=3",
+    "sha256": "586c002562b2c03ac80f92195b601979e13dc7f5bbce74a1f62d4256d9fb2100",
+    "bytes": 111660,
+    "basis": "Network of Theseus, arXiv 2512.04198, рисунок 1, стр. 3 PDF · вырезано из _documents/originals/not-paper/not-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/not-paper/fig02.png",
+    "url": "https://arxiv.org/pdf/2512.04198#page=5",
+    "sha256": "a7ba7361703c6a002c4ffbe93b2efa11b519979d1ed14720095118dd7ed3cb94",
+    "bytes": 34328,
+    "basis": "Network of Theseus, arXiv 2512.04198, рисунок 2, стр. 5 PDF · вырезано из _documents/originals/not-paper/not-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/not-paper/fig03.png",
+    "url": "https://arxiv.org/pdf/2512.04198#page=6",
+    "sha256": "7dd2203a783912f9ce62dd3fb45f799ace53d73fa831d0e5428dd6dd9aa5e048",
+    "bytes": 51477,
+    "basis": "Network of Theseus, arXiv 2512.04198, рисунок 3, стр. 6 PDF · вырезано из _documents/originals/not-paper/not-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/not-paper/fig04.png",
+    "url": "https://arxiv.org/pdf/2512.04198#page=7",
+    "sha256": "ff0dc9b116a2b34affe0277247e3f5b56f1fa601d4f7cd88a441a1b5866e8b7e",
+    "bytes": 77463,
+    "basis": "Network of Theseus, arXiv 2512.04198, рисунок 4, стр. 7 PDF · вырезано из _documents/originals/not-paper/not-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/not-paper/fig05.png",
+    "url": "https://arxiv.org/pdf/2512.04198#page=9",
+    "sha256": "7f2eccab48cad15bf1a4403bfcee6e8c51b24583fcfe2877d437ed810032d279",
+    "bytes": 59154,
+    "basis": "Network of Theseus, arXiv 2512.04198, рисунок 5, стр. 9 PDF · вырезано из _documents/originals/not-paper/not-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/not-paper/fig07.png",
+    "url": "https://arxiv.org/pdf/2512.04198#page=18",
+    "sha256": "c93f49db443d1998db6175a68fa3ae0cac8f0368dce248524fc208f0815a28d0",
+    "bytes": 117156,
+    "basis": "Network of Theseus, arXiv 2512.04198, рисунок 7, стр. 18 PDF · вырезано из _documents/originals/not-paper/not-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/not-paper/fig08.png",
+    "url": "https://arxiv.org/pdf/2512.04198#page=18",
+    "sha256": "73aabde0b4bdf7f42607b8a9bac1f21dd768f6036bd9d4868d54bebd0a649ec2",
+    "bytes": 84533,
+    "basis": "Network of Theseus, arXiv 2512.04198, рисунок 8, стр. 18 PDF · вырезано из _documents/originals/not-paper/not-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/not-paper/fig09.png",
+    "url": "https://arxiv.org/pdf/2512.04198#page=20",
+    "sha256": "593ef52d67aeedd13f2c672ed2782ad6116dd3f4812e735f6b38d030fcad11a5",
+    "bytes": 235965,
+    "basis": "Network of Theseus, arXiv 2512.04198, рисунок 9, стр. 20 PDF · вырезано из _documents/originals/not-paper/not-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/not-paper/fig10.png",
+    "url": "https://arxiv.org/pdf/2512.04198#page=21",
+    "sha256": "672c8c6058f48dc4d0102d968918c3cd5e62fab579c71087b8ac06e252665200",
+    "bytes": 108589,
+    "basis": "Network of Theseus, arXiv 2512.04198, рисунок 10, стр. 21 PDF · вырезано из _documents/originals/not-paper/not-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/not-paper/fig06.png",
+    "url": "https://arxiv.org/pdf/2512.04198#page=9",
+    "sha256": "d00e0c08199a15f42717c25a1b0308c3caa24204d0967120a0ffb6882d5eaa76",
+    "bytes": 289934,
+    "basis": "Network of Theseus, arXiv 2512.04198, рисунок 6, стр. 9 PDF · вырезано из _documents/originals/not-paper/not-paper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/rogue/fig01.png",
+    "url": "https://arxiv.org/pdf/2611.26553#page=2",
+    "sha256": "7226cbbd44543c2b14f1d80413c500d4a95e19744f3f4b1b045a89fb5952bd03",
+    "bytes": 191586,
+    "basis": "ROGUE-AI, arXiv 2611.26553, рисунок 1, стр. 2 PDF · вырезано из _documents/originals/rogue/rogue.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/rogue/fig02.png",
+    "url": "https://arxiv.org/pdf/2611.26553#page=7",
+    "sha256": "97308b9678fd4369eacc8d5f7ee9ecb1a67e6cbcb3c7ecb25260b1c51ffdd368",
+    "bytes": 74017,
+    "basis": "ROGUE-AI, arXiv 2611.26553, рисунок 2, стр. 7 PDF · вырезано из _documents/originals/rogue/rogue.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/rogue/fig03.png",
+    "url": "https://arxiv.org/pdf/2611.26553#page=8",
+    "sha256": "9f544d37bab104919b2f3c534b41ed19769f28ba680121be5c82cd16ee6249f6",
+    "bytes": 55340,
+    "basis": "ROGUE-AI, arXiv 2611.26553, рисунок 3, стр. 8 PDF · вырезано из _documents/originals/rogue/rogue.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/rogue/fig04.png",
+    "url": "https://arxiv.org/pdf/2611.26553#page=9",
+    "sha256": "820c57dcf26a3504cdd5c81982875a34f2d2908dead544d7e9bacbbc941b202d",
+    "bytes": 44817,
+    "basis": "ROGUE-AI, arXiv 2611.26553, рисунок 4, стр. 9 PDF · вырезано из _documents/originals/rogue/rogue.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/rogue/fig05.png",
+    "url": "https://arxiv.org/pdf/2611.26553#page=10",
+    "sha256": "335c5514151b02ed87069500dcbc32e60e742140f8bc71bc1ae18a84393e09f3",
+    "bytes": 74267,
+    "basis": "ROGUE-AI, arXiv 2611.26553, рисунок 5, стр. 10 PDF · вырезано из _documents/originals/rogue/rogue.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/specpaper/fig01.png",
+    "url": "https://arxiv.org/pdf/2611.32041#page=2",
+    "sha256": "0dbcec6fed67809290fe0945044747b1d409626beb87825161e4b6938577f2fc",
+    "bytes": 43843,
+    "basis": "Spec-CoFrGeNet, arXiv 2611.32041, рисунок 1, стр. 2 PDF · вырезано из _documents/originals/specpaper/specpaper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/specpaper/fig02.png",
+    "url": "https://arxiv.org/pdf/2611.32041#page=3",
+    "sha256": "f7ca77a9e6d959032dd22e55fed089dbf2b83f16db03d7efecb8d8bbbe9b8969",
+    "bytes": 54271,
+    "basis": "Spec-CoFrGeNet, arXiv 2611.32041, рисунок 2, стр. 3 PDF · вырезано из _documents/originals/specpaper/specpaper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/specpaper/fig05.png",
+    "url": "https://arxiv.org/pdf/2611.32041#page=10",
+    "sha256": "25e0cb2b3a2a4b4c4fcdd4df31fcbb21a602d4d72c347366e7c5fe4038d87c1b",
+    "bytes": 38435,
+    "basis": "Spec-CoFrGeNet, arXiv 2611.32041, рисунок 5, стр. 10 PDF · вырезано из _documents/originals/specpaper/specpaper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/specpaper/figA1.png",
+    "url": "https://arxiv.org/pdf/2611.32041#page=16",
+    "sha256": "24e1b33bfd64e94662e3557e3ca73be00508bcb78ac24338e01f8451868b42fa",
+    "bytes": 139437,
+    "basis": "Spec-CoFrGeNet, arXiv 2611.32041, рисунок A.1, стр. 16 PDF · вырезано из _documents/originals/specpaper/specpaper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/specpaper/figC1.webp",
+    "url": "https://arxiv.org/pdf/2611.32041#page=18",
+    "sha256": "0f64761f5aa446cc22e7249975445d06c2df54166bcc1e7a67239904348a5892",
+    "bytes": 201186,
+    "basis": "Spec-CoFrGeNet, arXiv 2611.32041, рисунок C.1, стр. 18 PDF · вырезано из _documents/originals/specpaper/specpaper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/specpaper/fig03.png",
+    "url": "https://arxiv.org/pdf/2611.32041#page=6",
+    "sha256": "582f1c993b7af1cfbc450841b9ecefbb04f3d94e51b4903e82e807b8c3dad96f",
+    "bytes": 84038,
+    "basis": "Spec-CoFrGeNet, arXiv 2611.32041, рисунок 3, стр. 6 PDF · вырезано из _documents/originals/specpaper/specpaper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/specpaper/fig04.png",
+    "url": "https://arxiv.org/pdf/2611.32041#page=9",
+    "sha256": "933aa8d2e93a5e3532467edda783eedfcfd51152909646fc19fe5cc438b9b75b",
+    "bytes": 20926,
+    "basis": "Spec-CoFrGeNet, arXiv 2611.32041, рисунок 4, стр. 9 PDF · вырезано из _documents/originals/specpaper/specpaper.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/tsec/notifications-2026.png",
+    "url": "https://www.bacs.admin.ch/dam/de/sd-web/ZISQRQyrpXjS/20261216_Bericht_Cyberbedrohung-KI-DE.pdf#page=4",
+    "sha256": "8f6e4c3c04f3a46f5c31f9cab5e242e3066a84f45aa29d141ea078bdfd045d38",
+    "bytes": 101360,
+    "basis": "BACS · отчёт о киберугрозах во времена ИИ, график, стр. 4 PDF · вырезано из _documents/originals/tsec/tsec.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/srs-pdf/graf-2-9.png",
+    "url": "https://publikacije.stat.gov.rs/G2026/Pdf/G202616021.pdf#page=77",
+    "sha256": "b71fdb282b95c5dda6db7d6d7cc9dc1e59411b156f94800ca6eb85996d5273be",
+    "bytes": 31126,
+    "basis": "РЗС Сербии · ИКТ 2026, график 2.9, стр. 77 PDF · вырезано из _documents/originals/srs-pdf/srs-pdf.original.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig02.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=3",
+    "sha256": "9e1d4c2edab071157c1d8b3bc87174dc7ecfea093984b7b1b1ea8c7df9f7b2e5",
+    "bytes": 133051,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 2, стр. 3 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig03.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=5",
+    "sha256": "97bbfe9ee26d9b01b6cf0fca618fe445e2230c75fa4e0362e404fb210e87f088",
+    "bytes": 47872,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 3, стр. 5 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig04.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=7",
+    "sha256": "7f73d8d83aca60d22332b7506d4b97a0410e3238ff157e6b8999c48e82ce8047",
+    "bytes": 48333,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 4, стр. 7 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig05.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=8",
+    "sha256": "be8b6bd3a64f436fd037619803dcb098597895e59bab05baf0b8f2b8ab7aaa79",
+    "bytes": 75230,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 5, стр. 8 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig07.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=11",
+    "sha256": "47c8eec0fffd9159c54e105de42887533f99046b90c929d06056ba50410b1f34",
+    "bytes": 31757,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 7, стр. 11 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig08.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=13",
+    "sha256": "ad65a1d004eb35016f6a4293a467a3ac93971884fda231755d817e0aae073e74",
+    "bytes": 96878,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 8, стр. 13 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig09.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=15",
+    "sha256": "bc70ca80bbacd4c402e3cb2df0876155e815d005d63da32a33883fc800357e00",
+    "bytes": 146069,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 9, стр. 15 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig10.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=17",
+    "sha256": "6fb432e92837b65b09c50b42754abc70617642e9bfd3ccbda31e04efd22121bc",
+    "bytes": 42367,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 10, стр. 17 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig11.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=19",
+    "sha256": "e12db5f0a3d8479b0670a627550b3947d356fd272f454153ecf9c399af463c26",
+    "bytes": 73811,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 11, стр. 19 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig12.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=23",
+    "sha256": "7a19d786a35a56f103c24e4cc1ef7a17b49b83f9e4c31cf03e8bc3d6d324b1cd",
+    "bytes": 42786,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 12, стр. 23 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig13.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=32",
+    "sha256": "d5064330ed68939f73bb13d30880b4ec33ed1edaf9acb4db79c95ac88e8947b4",
+    "bytes": 157673,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 13, стр. 32 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig14.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=33",
+    "sha256": "984c9a0bc221d7a303a4cf126b9458af26758c6466bdccb8108e75773f07e34b",
+    "bytes": 78777,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 14, стр. 33 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig16.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=46",
+    "sha256": "1180620b59950ae27ff588c35531a6ae8910ad8f24e65c37972ffab097f769fc",
+    "bytes": 106661,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 16, стр. 46 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig01.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=1",
+    "sha256": "050260b0bda0d3f659f5f12b06f3538dac31d87fb4e9de6ea25f53894e74eed3",
+    "bytes": 133583,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 1, стр. 1 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig06.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=9",
+    "sha256": "5377fce89e1d38bedf4edf6de4d4d593cd56fef61176802f7a56602dfcbcb53b",
+    "bytes": 91390,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 6, стр. 9 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/kimipdf/fig15.png",
+    "url": "https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=34",
+    "sha256": "0220c395e71a03f2ee11f95b2d30b5dccd99d20383a2ccd180ba2ec11aa3619b",
+    "bytes": 245045,
+    "basis": "Moonshot AI · технический отчёт Kimi K3, рисунок 15, стр. 34 PDF · вырезано из _documents/kimi-k3-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwenpdf/fig01.png",
+    "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=2",
+    "sha256": "2dd3d28496887799e541236ee903e379cb563a19879cefbe5ea9b491e2ba661f",
+    "bytes": 128333,
+    "basis": "Qwen · технический отчёт Qwen3.8-Flash-Next, рисунок 1, стр. 2 PDF · вырезано из _documents/qwen38-next-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwenpdf/fig03.png",
+    "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=5",
+    "sha256": "f2d6050687114148e57f1ec78d2fe24baae13e2ec44cb7fce33adfac9f0707a4",
+    "bytes": 95762,
+    "basis": "Qwen · технический отчёт Qwen3.8-Flash-Next, рисунок 3, стр. 5 PDF · вырезано из _documents/qwen38-next-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwenpdf/fig04.png",
+    "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=7",
+    "sha256": "e0ecd5ab75957c1d0594a66e090ceddb9ad89620b0f7e72e4ebef1ee0c02d273",
+    "bytes": 108943,
+    "basis": "Qwen · технический отчёт Qwen3.8-Flash-Next, рисунок 4, стр. 7 PDF · вырезано из _documents/qwen38-next-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwenpdf/fig05.png",
+    "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=9",
+    "sha256": "4b42b08f6facc084aacdb2e4d1714ced685f9833fe503022e434ea7b8b999041",
+    "bytes": 67691,
+    "basis": "Qwen · технический отчёт Qwen3.8-Flash-Next, рисунок 5, стр. 9 PDF · вырезано из _documents/qwen38-next-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwenpdf/fig06.png",
+    "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=9",
+    "sha256": "d314c433ee5aa7fbf9779c3cd0f3547a5b4bc2e22b472c30ff9902fca061e419",
+    "bytes": 124290,
+    "basis": "Qwen · технический отчёт Qwen3.8-Flash-Next, рисунок 6, стр. 9 PDF · вырезано из _documents/qwen38-next-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwenpdf/fig07.png",
+    "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=13",
+    "sha256": "d5fdf99e7ebb50f738f75622c0cee16ef837df55b3b09bc43a1678a42a06d015",
+    "bytes": 84214,
+    "basis": "Qwen · технический отчёт Qwen3.8-Flash-Next, рисунок 7, стр. 13 PDF · вырезано из _documents/qwen38-next-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwenpdf/fig08.png",
+    "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=17",
+    "sha256": "889cc20f86b156884a03ed284643fc5b7766f1c37cb16b018d11c925c0bc6569",
+    "bytes": 143507,
+    "basis": "Qwen · технический отчёт Qwen3.8-Flash-Next, рисунок 8, стр. 17 PDF · вырезано из _documents/qwen38-next-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwenpdf/fig09.png",
+    "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=18",
+    "sha256": "7143944fc79405400e6c7c1118f252c74f34ce77fa48d5a51c59f3c5fe262481",
+    "bytes": 193443,
+    "basis": "Qwen · технический отчёт Qwen3.8-Flash-Next, рисунок 9, стр. 18 PDF · вырезано из _documents/qwen38-next-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwenpdf/fig10.png",
+    "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=19",
+    "sha256": "3be513862d5a3e65c1332c79a20fc8b0e35de030d175af2c07d4817c313e3018",
+    "bytes": 211518,
+    "basis": "Qwen · технический отчёт Qwen3.8-Flash-Next, рисунок 10, стр. 19 PDF · вырезано из _documents/qwen38-next-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwenpdf/fig11.png",
+    "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=20",
+    "sha256": "0d90873457b2263ad0b84603a52ee54d2ef9edc480cd98f3b373057a4adefcda",
+    "bytes": 211115,
+    "basis": "Qwen · технический отчёт Qwen3.8-Flash-Next, рисунок 11, стр. 20 PDF · вырезано из _documents/qwen38-next-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwenpdf/fig12.png",
+    "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=20",
+    "sha256": "15fcb0f4e9f67a61bf77aef0d596a95c831ed541757eef40c8e6a949c31137be",
+    "bytes": 174276,
+    "basis": "Qwen · технический отчёт Qwen3.8-Flash-Next, рисунок 12, стр. 20 PDF · вырезано из _documents/qwen38-next-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwenpdf/fig13.png",
+    "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=21",
+    "sha256": "482fef78aa4ec7c40a0e14f79b70c89f8c6f7bf3e5f49b1f5304db844bd4f912",
+    "bytes": 325017,
+    "basis": "Qwen · технический отчёт Qwen3.8-Flash-Next, рисунок 13, стр. 21 PDF · вырезано из _documents/qwen38-next-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
+  },
+  {
+    "path": "_media/qwenpdf/fig02.png",
+    "url": "https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf#page=3",
+    "sha256": "0d560ace7bf8c7957ebb70fc557e6604897fe15f650aa413b1c810fb7be41a54",
+    "bytes": 53890,
+    "basis": "Qwen · технический отчёт Qwen3.8-Flash-Next, рисунок 2, стр. 3 PDF · вырезано из _documents/qwen38-next-2026-08.pdf, 200 dpi · права у авторов, копия для личного архива",
+    "added": "2026-12-23"
   }
 ]
