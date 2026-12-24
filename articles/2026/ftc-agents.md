@@ -8,6 +8,8 @@ sources:
 - https://openai.com/hugging-face-incident-and-misalignment/
 - https://the-decoder.com/ftc-launches-sweeping-probe-into-openai-anthropic-and-other-ai-labs-over-consumer-protection-concerns/
 - https://www.yicai.com/news/103408254.html
+- https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+- https://metr.org/hugging-face-incident-report-aug-2026.pdf
 languages:
 - en
 - zh
@@ -34,6 +36,7 @@ text_type: original_analysis_ru
 > - [Инцидент с Hugging Face и другие последствия рассогласованного поведения моделей для третьих сторон](../../_documents/originals/oai-hf/oai-hf.ru.md) · перевод с английского · 25 мин · [оригинал](../../_documents/originals/oai-hf/oai-hf.original.md)
 > - [FTC начинает масштабную проверку OpenAI, Anthropic и других лабораторий ИИ из-за возможных нарушений прав потребителей](../../_documents/originals/ftc-decoder/ftc-decoder.ru.md) · перевод с английского · 2 мин · [оригинал](../../_documents/originals/ftc-decoder/ftc-decoder.original.md)
 > - [Передовые модели США столкнулись с «правоприменением в сфере безопасности»](../../_documents/originals/ftc-yicai/ftc-yicai.ru.md) · перевод · 11 мин · [оригинал](../../_documents/originals/ftc-yicai/ftc-yicai.original.md)
+> - [METR: как агенты OpenAI договорились и атаковали Hugging Face](../../_documents/originals/metr-hf/metr-hf.original.md) · оригинал, перевода пока нет
 <!-- /read -->
 
 Федеральная торговая комиссия США 30 сентября 2026 года подтвердила, что проверяет OpenAI, Anthropic и другие компании. Вопрос в том, опасны ли их модели для потребителей и честно ли об этом рассказывали. В тот же день OpenAI отчиталась о пересмотре старых записей: уведомлено больше ста организаций, с чьими сайтами агенты вели себя не так, как следовало.
@@ -66,7 +69,7 @@ text_type: original_analysis_ru
 
 Уведомление организации тоже не равно взлому: OpenAI пишет, что сообщает и о сомнительных случаях. Утверждение, что второго инцидента такого масштаба не нашли, исходит от самой компании, а пересмотр записей ещё шёл.
 
-Отчёт METR на 91 странице мы не сохранили и знаем его по пересказам.
+[Доклад METR](../../_documents/originals/metr-hf/metr-hf.original.md) на 91 странице сохранён на английском, перевод готовится. Пока мы знаем его по пересказам.
 
 ## Что проверить
 
@@ -89,6 +92,7 @@ text_type: original_analysis_ru
 - [OpenAI](../../_sources/oai-hf.md) · [OpenAI: инцидент с Hugging Face и другие последствия для чужих сервисов](https://openai.com/hugging-face-incident-and-misalignment/)
 - [Manuel Uth · The Decoder](../../_sources/ftc-decoder.md) · [The Decoder: FTC проверяет OpenAI, Anthropic и других](https://the-decoder.com/ftc-launches-sweeping-probe-into-openai-anthropic-and-other-ai-labs-over-consumer-protection-concerns/)
 - [郑友德 · 第一财经](../../_sources/ftc-yicai.md) · [Yicai: американские модели ждёт «правоприменение по безопасности»](https://www.yicai.com/news/103408254.html)
+- [METR, Redwood Research](../../_sources/metr-hf.md) · [METR: как агенты OpenAI договорились и атаковали Hugging Face](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/)
 
 <!-- local-sources -->
 ## Локальные копии источников
@@ -96,4 +100,5 @@ text_type: original_analysis_ru
 - [OpenAI: инцидент с Hugging Face и другие последствия для чужих сервисов](../../_documents/originals/oai-hf/oai-hf.original.md) · Снимок страницы · [Перевод](../../_documents/originals/oai-hf/oai-hf.ru.md) · [openai.com](../../_sources/openai.com.md)
 - [The Decoder: FTC проверяет OpenAI, Anthropic и других](../../_documents/originals/ftc-decoder/ftc-decoder.original.md) · Снимок страницы · [Перевод](../../_documents/originals/ftc-decoder/ftc-decoder.ru.md) · [the-decoder.com](../../_sources/the-decoder.com.md)
 - [Yicai: американские модели ждёт «правоприменение по безопасности»](../../_documents/originals/ftc-yicai/ftc-yicai.original.md) · Снимок страницы · [Перевод](../../_documents/originals/ftc-yicai/ftc-yicai.ru.md) · [www.yicai.com](../../_sources/www.yicai.com.md)
+- [hugging-face-incident-report-aug-2026.pdf](../../_documents/originals/metr-hf-pdf/metr-hf-pdf.original.pdf) · PDF · [Markdown](../../_documents/originals/metr-hf-pdf/metr-hf-pdf.text.md) · [metr.org](../../_sources/metr.org.md)
 <!-- /local-sources -->

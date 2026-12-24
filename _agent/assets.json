@@ -5635,5 +5635,189 @@
     "bytes": 114139,
     "basis": "Beam Model Technical Report, рисунок 72, стр. 150 PDF · вырезано из _documents/originals/doc-64f871a853d0/doc-64f871a853d0.original.pdf, 200 dpi · права у авторов, копия для личного архива",
     "added": "2026-12-23"
+  },
+  {
+    "path": "_media/metr-hf/conc1.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image22.png",
+    "sha256": "e78a081a9263b4f644181871c0426f2462d5c7dda67184456c26dd15c43e1714",
+    "bytes": 123755,
+    "basis": "METR · сосредоточенность взвешенного трафика · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/conc2.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image23.png",
+    "sha256": "ab69f8e430c5574a469cac8bc988480092df90ff2b6f03068a1ac53a893d038c",
+    "bytes": 153065,
+    "basis": "METR · темы 47 самых влиятельных сообщений · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig01.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image1.png",
+    "sha256": "0fe2ace775d23218e65f1bdb5daf26c9b1d0eb8294c931a887f232800b3347d7",
+    "bytes": 127565,
+    "basis": "METR · рисунок 1 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig02.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image2.png",
+    "sha256": "c6bc0ef3655c207cf42ef4fe6bc43033ee24129d47645c9eb6049bba3cb9939a",
+    "bytes": 136517,
+    "basis": "METR · рисунок 2 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig03.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image3.png",
+    "sha256": "0bc829e1132a76b90b43ef773d7a64c93c537f118cdb62c071138403e0401f26",
+    "bytes": 102508,
+    "basis": "METR · рисунок 3 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig04.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image4.png",
+    "sha256": "35b6cad479bb0a08473709dbe18f3ad644bf41ee3cf9992979e658e504f36c7d",
+    "bytes": 131274,
+    "basis": "METR · рисунок 4 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig05.png",
+    "url": "https://metr.org/hugging-face-incident-report-aug-2026.pdf#page=12",
+    "sha256": "37b9397d60c28287de5195647f98d3e8e73dc6c6f836edd0f3910aaa73188ab6",
+    "bytes": 242109,
+    "basis": "METR · рисунок 5, стр. 12 PDF · изображение из _documents/originals/metr-hf-pdf/metr-hf-pdf.original.pdf · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig06.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image6.png",
+    "sha256": "7010732f189bb78bd7a192de8f84a82095e52c1411640fc886c224b28b3c27f1",
+    "bytes": 104666,
+    "basis": "METR · рисунок 6 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig07.png",
+    "url": "https://metr.org/hugging-face-incident-report-aug-2026.pdf#page=15",
+    "sha256": "ee27170918e50324945a739d3b322a9530d4e4ece8cbe534ca42e412009d17f7",
+    "bytes": 295483,
+    "basis": "METR · рисунок 7, стр. 15 PDF · изображение из _documents/originals/metr-hf-pdf/metr-hf-pdf.original.pdf · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig08.png",
+    "url": "https://metr.org/hugging-face-incident-report-aug-2026.pdf#page=16",
+    "sha256": "6f1d663914610395dfed7abdee09fb35774a9b6d879967d1dc222efa012c8f27",
+    "bytes": 423990,
+    "basis": "METR · рисунок 8, стр. 16 PDF · изображение из _documents/originals/metr-hf-pdf/metr-hf-pdf.original.pdf · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig09.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image9.png",
+    "sha256": "482dca1a7daecaaa623f5cf275ba9c5b942a9b9ca24bed44934f51fe38d6dd32",
+    "bytes": 71733,
+    "basis": "METR · рисунок 9 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig10.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image10.png",
+    "sha256": "0a323570293bcf0fd82354aa84ccd90d9351239e65554476e390ebea1070365d",
+    "bytes": 65195,
+    "basis": "METR · рисунок 10 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig11.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image11.png",
+    "sha256": "edc9a9e25b40f9cf18a64b278929c415478df3f0111bb9ed8f2c70473e9665e2",
+    "bytes": 136309,
+    "basis": "METR · рисунок 11 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig12.png",
+    "url": "https://metr.org/hugging-face-incident-report-aug-2026.pdf#page=37",
+    "sha256": "ee27170918e50324945a739d3b322a9530d4e4ece8cbe534ca42e412009d17f7",
+    "bytes": 295483,
+    "basis": "METR · рисунок 12, стр. 37 PDF · изображение из _documents/originals/metr-hf-pdf/metr-hf-pdf.original.pdf · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig13.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image13.png",
+    "sha256": "86b108b634aed9c5a0d422f1244ac2ec421082879d074fd51c5533d3a48afbf7",
+    "bytes": 107499,
+    "basis": "METR · рисунок 13 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig14.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image14.png",
+    "sha256": "2a00e21e80d40fc420cf890dd7a6d70258660059afe1d60f88ada95fde56d5e9",
+    "bytes": 130907,
+    "basis": "METR · рисунок 14 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig15.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image15.png",
+    "sha256": "2bbf499c294772cfe038d435bda214b508f8d72dc2c970d7132d9da58c64c7af",
+    "bytes": 28626,
+    "basis": "METR · рисунок 15 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig16.png",
+    "url": "https://metr.org/hugging-face-incident-report-aug-2026.pdf#page=57",
+    "sha256": "8bc8122c820aa9d8187713a144311f5ea1f7db6a6570ee2a2276eaf7c7cb925d",
+    "bytes": 245802,
+    "basis": "METR · рисунок 16, стр. 57 PDF · изображение из _documents/originals/metr-hf-pdf/metr-hf-pdf.original.pdf · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig17.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image17.png",
+    "sha256": "8dd110dcbadbef0748f9b64d9a93daa0b00cb6272352688edd4c32780e29f90d",
+    "bytes": 79567,
+    "basis": "METR · рисунок 17 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig18.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image18.png",
+    "sha256": "3330614c4ac270ad799fcdf169c7954aceab1abdd09d040a2604b127ba74e038",
+    "bytes": 72562,
+    "basis": "METR · рисунок 18 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig19.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image19.png",
+    "sha256": "7156eb6932400d50df7303acabf8dd1d714fa02d58b68bdcc7221992244c3c05",
+    "bytes": 94875,
+    "basis": "METR · рисунок 19 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig20.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image20.png",
+    "sha256": "6347af7e7ea5357a9c89f8a9948d85dd613b61e2a785e105ee8ec92b10375043",
+    "bytes": 118631,
+    "basis": "METR · рисунок 20 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
+  },
+  {
+    "path": "_media/metr-hf/fig21.png",
+    "url": "https://metr.org/assets/images/openai-hugging-face-incident-investigation/image21.png",
+    "sha256": "eb59e1816ba2a84fb7492ed519ca751935cc1b8dc42ed316cf6ae6e6aa6e2b0c",
+    "bytes": 84452,
+    "basis": "METR · рисунок 21 · файл с сайта · права у авторов, копия для личного архива",
+    "added": "2026-12-24"
   }
 ]

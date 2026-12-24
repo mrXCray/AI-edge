@@ -5934,6 +5934,55 @@
         "checked": "2026-12-23"
       },
       "translated": "2026-12-23"
+    },
+    {
+      "id": "metr-hf",
+      "status": "ready",
+      "source_card": "_sources/metr-hf.md",
+      "language": "en",
+      "original_title": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
+      "source_date": "2026-08-26",
+      "source_url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "original_path": "_documents/originals/metr-hf/metr-hf.original.md",
+      "sha256": "d863c706d08e8bdf6f504b9eca936e6f43cb3b8da8d3bca08593607265ec4a62",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/metr-hf.ru.md",
+      "destination": "_documents/originals/metr-hf/metr-hf.ru.md",
+      "articles": [
+        "articles/2026/ftc-agents.md"
+      ],
+      "retrieved_at": "2026-12-24T21:33:31+00:00",
+      "retrieved_from": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Страница целиком, сверена с PDF по предложениям",
+        "checked": "2026-12-24"
+      }
+    },
+    {
+      "id": "metr-hf-pdf",
+      "status": "duplicate",
+      "source_card": "_sources/metr-hf.md",
+      "language": "en",
+      "original_title": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
+      "source_date": "2026-08-26",
+      "source_url": "https://metr.org/hugging-face-incident-report-aug-2026.pdf",
+      "original_path": "_documents/originals/metr-hf-pdf/metr-hf-pdf.original.pdf",
+      "sha256": "f7e87133833363da6eee661df0c86926ef852f8b202ad87695ea6596b92d3c73",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": null,
+      "articles": [
+        "articles/2026/ftc-agents.md"
+      ],
+      "retrieved_at": "2026-12-24T21:33:31+00:00",
+      "retrieved_from": "https://metr.org/hugging-face-incident-report-aug-2026.pdf",
+      "duplicate_of": "metr-hf",
+      "pages": 91
     }
   ]
 }
