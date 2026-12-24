@@ -17,7 +17,7 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [METR: как агенты OpenAI договорились и атаковали Hugging Face](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) | [Снимок страницы](../_documents/originals/metr-hf/metr-hf.original.md) | Нет | Полный текст | [metr-hf](metr-hf.md) | 2026-12-25 |
+| [METR: как агенты OpenAI договорились и атаковали Hugging Face](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) | [Снимок страницы](../_documents/originals/metr-hf/metr-hf.original.md) · [Перевод](../_documents/originals/metr-hf/metr-hf.ru.md) | Нет | Полный текст | [metr-hf](metr-hf.md) | 2026-12-25 |
 | [hugging-face-incident-report-aug-2026.pdf](https://metr.org/hugging-face-incident-report-aug-2026.pdf) | [PDF, 91 стр.](../_documents/originals/metr-hf-pdf/metr-hf-pdf.original.pdf) · [Markdown](../_documents/originals/metr-hf-pdf/metr-hf-pdf.text.md) | Нет |  | [metr-hf](metr-hf.md) | 2026-12-25 |
 | [metr-hf / hugging-face-incident-report-aug-2026.pdf#page=12](https://metr.org/hugging-face-incident-report-aug-2026.pdf#page=12) | [fig05.png](../_media/metr-hf/fig05.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-24 |
 | [metr-hf / hugging-face-incident-report-aug-2026.pdf#page=15](https://metr.org/hugging-face-incident-report-aug-2026.pdf#page=15) | [fig07.png](../_media/metr-hf/fig07.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-24 |

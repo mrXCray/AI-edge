@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "timezone": "Europe/Moscow",
   "archive_start": "2026-09-19",
   "archive_end_inclusive": "2026-12-20",
@@ -166,9 +166,7 @@
     "source_cards": 88,
     "unverified_search_links": 879
   },
-  "open_tasks": [
-    "translate-metr-hf"
-  ],
+  "open_tasks": [],
   "lead_review": {
     "log_rows": 2674,
     "unique": 1213,
@@ -253,7 +251,7 @@
     "new_distinct_snapshots": 91,
     "originals_commit": "3417990672e3f521c360907c29b55e9238fd0ec2",
     "translation_jobs": "_agent/translations/jobs.json",
-    "ready": 2,
+    "ready": 1,
     "local_hourly_csv": 2096,
     "local_catalog_files": 30,
     "metadata_only": 33,
@@ -273,33 +271,32 @@
     "2026-12-20"
   ],
   "archive": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "tool": "_agent/tools/archive.py",
     "cited_addresses": 287,
     "cited_without_copy": 4,
     "pdf_text_versions": 27,
     "translations_index": "_translations/README.md",
     "translation_jobs": {
-      "translated": 199,
+      "translated": 200,
       "catalog": 11,
       "duplicate": 3,
       "russian": 8,
       "unavailable": 4,
-      "ready": 2
+      "ready": 1
     },
     "accepted_2026_12_21": 68,
     "original_check": {
-      "complete": 198,
+      "complete": 199,
       "boilerplate": 1
     },
     "held_for_rights": [],
     "next": [
-      "translate-metr-hf",
       "retry-4-missing-monthly",
       "retry-4-unverified-pages"
     ],
     "translations_cover": {
-      "full": 197,
+      "full": 198,
       "flawed": 1,
       "readme": 1,
       "abstract_kept_separately": 2

@@ -170,6 +170,7 @@ SHA-256 `6fe449a36f8c7aed4e01cfec57dbfe44db8c964086d105595903874a56caffa1`
 | `neuro-code/` | Синтез весов языковой моделью: схема, успешность, скорость | 14 | [перевод](../_documents/originals/neuro-code/neuro-code.ru.md) |
 | `mutuna/` | µ-TUNA: устройство чипа, размещение слоёв, задержка | 18 | [перевод](../_documents/originals/mutuna/mutuna.ru.md) |
 | `agent-incidents/` | Рост числа инцидентов с ИИ по годам | 1 | [перевод](../_documents/originals/agent-incidents/agent-incidents.ru.md) |
+| `metr-hf/` | Доклад METR: доска сообщений, ход атаки, подделка записей, точность меток времени | 23 | [оригинал](../_documents/originals/metr-hf/metr-hf.original.md), [перевод](../_documents/originals/metr-hf/metr-hf.ru.md) |
 | `beam-report/` | Отчёт Beam: данные, обучение, инфраструктура, тесты, проверки безопасности | 72 | [перевод](../_documents/originals/doc-64f871a853d0/doc-64f871a853d0.ru.md) |
 
 Рисунки отчёта Beam вырезаны из PDF. Напечатанные на них значения выписаны таблицами в переводе.

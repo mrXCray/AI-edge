@@ -5937,7 +5937,7 @@
     },
     {
       "id": "metr-hf",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/metr-hf.md",
       "language": "en",
       "original_title": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
@@ -5946,9 +5946,9 @@
       "original_path": "_documents/originals/metr-hf/metr-hf.original.md",
       "sha256": "d863c706d08e8bdf6f504b9eca936e6f43cb3b8da8d3bca08593607265ec4a62",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/metr-hf.ru.md",
+      "existing_translation": "_documents/originals/metr-hf/metr-hf.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/metr-hf/metr-hf.ru.md",
       "articles": [
         "articles/2026/ftc-agents.md"
@@ -5957,9 +5957,10 @@
       "retrieved_from": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
       "original_check": {
         "verdict": "complete",
-        "note": "Страница целиком, сверена с PDF по предложениям",
-        "checked": "2026-12-24"
-      }
+        "note": "Страница целиком. Слова оригинала сверены с сайтом, структура, ссылки, сноски, числа, сообщения доски и регулярные выражения перевода — с оригиналом скриптом. Перевод прочитан, но не построчно рядом с оригиналом",
+        "checked": "2026-12-25"
+      },
+      "translated": "2026-12-25"
     },
     {
       "id": "metr-hf-pdf",
