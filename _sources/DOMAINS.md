@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-25 в реестре 3870 адресов по 127 доменам. Ссылок с локальным файлом, включая метаданные — 3863. Без файла — 7, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-25 в реестре 4033 адресов по 127 доменам. Ссылок с локальным файлом, включая метаданные — 4025. Без файла — 8, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -29,7 +29,7 @@ generated_by: domains.py
 | [assets.claude.com](assets.claude.com.md) | 20 | 20 | 0 | 0 | 0 |
 | [aws.amazon.com](aws.amazon.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [blog.github.com](blog.github.com.md) | 1 | 1 | 0 | 0 | 0 |
-| [blog.google](blog.google.md) | 3 | 3 | 0 | 0 | 0 |
+| [blog.google](blog.google.md) | 4 | 4 | 0 | 0 | 0 |
 | [blog.neurips.cc](blog.neurips.cc.md) | 1 | 1 | 0 | 0 | 0 |
 | [blog.trailofbits.com](blog.trailofbits.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [bsi-lagebericht.de](bsi-lagebericht.de.md) | 107 | 107 | 0 | 0 | 0 |
@@ -47,8 +47,8 @@ generated_by: domains.py
 | [d2908q01vomqb2.cloudfront.net](d2908q01vomqb2.cloudfront.net.md) | 11 | 11 | 0 | 0 | 0 |
 | [d3i6fh83elv35t.cloudfront.net](d3i6fh83elv35t.cloudfront.net.md) | 1 | 1 | 0 | 0 | 0 |
 | [data.stat.gov.rs](data.stat.gov.rs.md) | 4 | 4 | 0 | 0 | 0 |
-| [deepmind.google](deepmind.google.md) | 6 | 6 | 0 | 0 | 0 |
-| [deploymentsafety.openai.com](deploymentsafety.openai.com.md) | 258 | 258 | 0 | 0 | 0 |
+| [deepmind.google](deepmind.google.md) | 7 | 6 | 0 | 0 | 1 |
+| [deploymentsafety.openai.com](deploymentsafety.openai.com.md) | 303 | 303 | 0 | 0 | 0 |
 | [dev.meta.ai](dev.meta.ai.md) | 3 | 3 | 0 | 0 | 0 |
 | [digital-strategy.ec.europa.eu](digital-strategy.ec.europa.eu.md) | 2 | 2 | 0 | 0 | 0 |
 | [digital.ai](digital.ai.md) | 2 | 2 | 0 | 0 | 0 |
@@ -89,7 +89,7 @@ generated_by: domains.py
 | [nvlpubs.nist.gov](nvlpubs.nist.gov.md) | 1 | 1 | 0 | 0 | 0 |
 | [oaipmh.arxiv.org](oaipmh.arxiv.org.md) | 1 | 1 | 0 | 0 | 0 |
 | [omk.ru](omk.ru.md) | 1 | 1 | 0 | 0 | 0 |
-| [openai.com](openai.com.md) | 14 | 14 | 0 | 0 | 0 |
+| [openai.com](openai.com.md) | 15 | 15 | 0 | 0 | 0 |
 | [portal.tesla.rgf.bg.ac.rs](portal.tesla.rgf.bg.ac.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [presscentar.uns.org.rs](presscentar.uns.org.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [publikacije.stat.gov.rs](publikacije.stat.gov.rs.md) | 22 | 22 | 0 | 0 | 0 |
@@ -100,7 +100,7 @@ generated_by: domains.py
 | [research.ibm.com](research.ibm.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [research.meta.ai](research.meta.ai.md) | 2 | 2 | 0 | 0 | 0 |
 | [spicyapi.ai](spicyapi.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| [storage.googleapis.com](storage.googleapis.com.md) | 220 | 220 | 0 | 0 | 0 |
+| [storage.googleapis.com](storage.googleapis.com.md) | 268 | 268 | 0 | 0 | 0 |
 | [tesla.rgf.bg.ac.rs](tesla.rgf.bg.ac.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [the-decoder.com](the-decoder.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [thenextweb.com](thenextweb.com.md) | 1 | 1 | 0 | 0 | 0 |
@@ -109,7 +109,7 @@ generated_by: domains.py
 | [www.aboutamazon.com](www.aboutamazon.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.acn.gov.it](www.acn.gov.it.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.aisi.gov.uk](www.aisi.gov.uk.md) | 4 | 4 | 0 | 0 | 0 |
-| [www.anthropic.com](www.anthropic.com.md) | 189 | 189 | 0 | 0 | 0 |
+| [www.anthropic.com](www.anthropic.com.md) | 256 | 256 | 0 | 0 | 0 |
 | [www.bacs.admin.ch](www.bacs.admin.ch.md) | 3 | 3 | 0 | 0 | 0 |
 | [www.beck-aktuell.de](www.beck-aktuell.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.blic.rs](www.blic.rs.md) | 1 | 1 | 0 | 0 | 0 |
@@ -148,7 +148,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 3870 | 3863 | 4 | 0 | 7 |
+| **Всего** | 4033 | 4025 | 4 | 0 | 8 |
 
 ## Границы учёта
 

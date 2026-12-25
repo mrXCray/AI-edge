@@ -13627,5 +13627,1405 @@
     "bytes": 15978,
     "basis": "Gemini 4 Neon Safety & Security Report · рисунок со страницы 74, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig01.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image25.png",
+    "sha256": "3b9d82cc7024df0bbcbc9a4178c3acf951fe7dbda3b21960543c599a862bc919",
+    "bytes": 50734,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 1, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig02.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image13.png",
+    "sha256": "6c90c295b4f87133784f13b75d75911adb4f45e48c8bbe6e865b0bfd1abf2b9f",
+    "bytes": 92688,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 2, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig03.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image14.png",
+    "sha256": "73b5d70d2b245222a5220296111d5ca6a76bae11ba5e4c393335be8c303fd767",
+    "bytes": 51652,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 3, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig04.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image5.png",
+    "sha256": "77997d82ce76a73a7848629bdf366a2cbe4eb18050b1ac6806bbf6b2d32e3277",
+    "bytes": 70052,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 4, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig05.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image11.png",
+    "sha256": "5e552c77e85c20159bb0d7477b779cf49733c28c59099deb5083265baef1ec5c",
+    "bytes": 27598,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 5, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig06.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image4.png",
+    "sha256": "9411f165697f830cbc33c966437d22a5ce6d3c5c72edc27cd77227341a8d44c8",
+    "bytes": 18772,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 6, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig07.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image24.png",
+    "sha256": "dda527e59a70eecf09a42e0b3282dd4096d7d29b5daef94287aded97fb2b3a54",
+    "bytes": 54584,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 7, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig08.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image19.png",
+    "sha256": "51e3f1a1eb54c2d07c28648bd9bddc6f9b30c1103806923a8652c2c1a6a09deb",
+    "bytes": 34832,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 8, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig09.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image16.png",
+    "sha256": "71a0bbd428461be080ac9cc0c80038a2ec52f97229a1fd7dc8b1b925c9cbae67",
+    "bytes": 35448,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 9, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig10.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image31.png",
+    "sha256": "238d9391a12b8c4b70246c52724d213b0514414f67acdfc6aab29c88f4ffdb98",
+    "bytes": 36522,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 10, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig11.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image29.png",
+    "sha256": "9f58aca3cee9cf6e2854c3ab02cfdf7bfb8dba00655a3cd9832ded1bc9ee66c6",
+    "bytes": 59968,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 11, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig12.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image30.png",
+    "sha256": "a602a6bc738b976de1e5c46d2251b6153745f3af689f8cdcb64d328f625a1e7d",
+    "bytes": 59068,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 12, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig13.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image8.png",
+    "sha256": "0c057d15a99291dc35112d26157755d32ac2fec11bc63d400eddcc1149580282",
+    "bytes": 58834,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 13, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig14.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image22.png",
+    "sha256": "a3849f277e51271bb878397784b2b10a12476c3701cd8ba5e095fb334c686d5b",
+    "bytes": 103936,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 14, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig15.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image18.png",
+    "sha256": "9e03fb91b49b757903c23cabb03777828cd6cd0034fd1335a9705580f9bcb82d",
+    "bytes": 132798,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 15, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig16.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image2.png",
+    "sha256": "6057bf958dfd7aa1c179749a717dd32c7afdf16268ccf740c343f09ab5ee0113",
+    "bytes": 39854,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 16, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig17.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image9.png",
+    "sha256": "665fb425035ddae125f25e00ab387824bac3015c232758f80e96c75291235d46",
+    "bytes": 87414,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 17, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig18.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image17.png",
+    "sha256": "4e0ae5367f95fd8124f1cd04d8a907541a7abe52e38c7c06112816318f98df51",
+    "bytes": 81780,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 18, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig19.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image23.png",
+    "sha256": "27847099f3fa3e177abe893341d21706d73b6662f979eea2d429eb80f150165f",
+    "bytes": 139364,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 19, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig20.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image10.png",
+    "sha256": "74da99e561099a60afb4ef9287662ac0ac6181d66f79e56281f1cbd435cf0c65",
+    "bytes": 96254,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 20, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig21.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image12.png",
+    "sha256": "bafea88cd2540c546be42a2d0dd58dd00460ccb7a14d9606155087966533ef06",
+    "bytes": 57956,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 21, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig22.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image7.png",
+    "sha256": "aae8ef9e63076283774aaac77109a0c86d63682995d40e2533dd0cd60b3c7e44",
+    "bytes": 21280,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 22, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig23.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image6.png",
+    "sha256": "e2be5d09b5657445625babb2b7f0c6ec2893f05f9d634d421ad08fb412de6335",
+    "bytes": 28964,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 23, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig24.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image27.png",
+    "sha256": "123c626f66fe990b5bed60f76987c0cfd84e09dc5dd3f11c9588f2a7106b28b4",
+    "bytes": 32422,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 24, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig25.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image1.png",
+    "sha256": "57089d35e71315c87281e89909bb43402735cb321ff1ccdd725d55ec468c7dc1",
+    "bytes": 29498,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 25, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig26.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image20.png",
+    "sha256": "b64bde17368a0f5b1040afdfb85cf58591c06c442bf41c42fb9866094715ed1a",
+    "bytes": 33936,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 26, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig27.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image21.png",
+    "sha256": "42f47336e3f666fcf07280b2b019277d6b34be62f6e087be42e59bf67fcbd4a0",
+    "bytes": 25392,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 27, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig28.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image15.png",
+    "sha256": "63a846c5b5a5d607525cc242ed198a3e8f042ab2f7d31909bd64ecc12dc58c7e",
+    "bytes": 24546,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 28, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig29.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image3.png",
+    "sha256": "82d50308e17f397a82b5792dabf6146a8f4bda5e07046ec5774b2ef8f0f798e9",
+    "bytes": 41164,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 29, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig30.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image26.png",
+    "sha256": "77a289cdc91daeca4b5e9969bdd2ae490daaafba95171b379d8668f0bd535f8d",
+    "bytes": 22624,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 30, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig31.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/images/image28.png",
+    "sha256": "a5d3bc33799ad0bb30a550f0f64360bc6476641c8b316499d29af4ca7a3810a2",
+    "bytes": 22094,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 31, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig32.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/appendices/skydive/images/skydive-01.png",
+    "sha256": "62d38278043833f8c3aeab1d08115fa420ef2c0b00353bd23177d0552dfbd049",
+    "bytes": 33164,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 32, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig33.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/appendices/skydive/images/skydive-02.png",
+    "sha256": "715604c0dfcb84c3a63fcc24414b86968f8a6ffc67e3f86422d0257f1f23efee",
+    "bytes": 29046,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 33, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig34.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/appendices/skydive/images/skydive-03.png",
+    "sha256": "b9f37ced024c28c30f88c8a87f9d8b8f02a43895ac6c6dc7c3cf77fd6ffc2872",
+    "bytes": 32890,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 34, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig35.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/appendices/skydive/images/skydive-04.png",
+    "sha256": "a90d90d07eedfb03ccc8ee7a5c29595f89b1844be7618dbb0b1c926c018110a5",
+    "bytes": 28242,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 35, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig36.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/appendices/skydive/images/skydive-05.png",
+    "sha256": "2f78ec6516b81ae03954c8008a54333a8b42221fa6c24c96655f9cc0f83a1647",
+    "bytes": 26512,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 36, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig37.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/appendices/skydive/images/skydive-06.png",
+    "sha256": "7de6fbf92e879e9a5d87d8bfe946dded515c06ad7ed4ab86d2f7efbcf3c88f61",
+    "bytes": 36174,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 37, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig38.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/appendices/skydive/images/skydive-07.png",
+    "sha256": "eecbec156083b53c14715f10b296a1b30ba113d8f5d5e49af7b58ce9fac86d83",
+    "bytes": 46656,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 38, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig39.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/appendices/skydive/images/skydive-08.png",
+    "sha256": "e035ac7f64d674bc60b47abbf535c4c5d6b604e8c36a116a42bfb67887eb2015",
+    "bytes": 41420,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 39, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig40.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/appendices/skydive/images/skydive-09.png",
+    "sha256": "9ae68a5e8c3ccf0f81af03652752271a0f2c391efea8b7d07aba90f2eb821d65",
+    "bytes": 38514,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 40, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig41.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/appendices/skydive/images/skydive-10.png",
+    "sha256": "47cb95588ae15f99e2b616cd070c146af48d80b42f5e25ef4b1b9541231d4a81",
+    "bytes": 37088,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 41, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig42.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/appendices/skydive/images/skydive-11.png",
+    "sha256": "d826125a644e863ccde6d6991e2829646601c68932efe0a3de30ab426faa39f5",
+    "bytes": 33378,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 42, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig43.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/appendices/skydive/images/skydive-12.png",
+    "sha256": "3cbf095968747f38da515d553bdf15218e3538f00be53b2cc259c5638c08b4fb",
+    "bytes": 33744,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 43, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra-card/fig44.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-1-terra/assets/appendices/skydive/images/skydive-13.png",
+    "sha256": "2bfff5b53ee1bbdd7251c7a8a68a5809f42d1935b3af32c8b62a5ddb49b70709",
+    "bytes": 35994,
+    "basis": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra · рисунок 44, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p013-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=13",
+    "sha256": "ad157beadeb3c137c1486830e2abde76e38da873e40b2ed3b29bcb124f4ffd41",
+    "bytes": 19694,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 13, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p015-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=15",
+    "sha256": "edc0052c10463249152439c0b33dd580c11f10b5f13424b95e626b43fc5dbdfa",
+    "bytes": 80568,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 15, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p016-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=16",
+    "sha256": "3de5332c095ef1ac36419052360fc1d0d007f0679c7ecd4a5e8c4d4b2497e93c",
+    "bytes": 79626,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 16, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p017-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=17",
+    "sha256": "e6acc6ab813b64a9ccb01b47f567f7f9056f1bda5c80b6a0d1d4a1fc51725755",
+    "bytes": 37460,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 17, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p018-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=18",
+    "sha256": "0c91f0450f6172c1afe53ce75d26de7ffa263bed0ea75a6a3c7d617bd5120764",
+    "bytes": 49858,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 18, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p020-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=20",
+    "sha256": "89a597ca8a074fb0d4a0b91957b8994c62d61170da8df41a79a1c56f1f4ce30c",
+    "bytes": 53572,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 20, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p025-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=25",
+    "sha256": "286337e73ae46fbd57336db1e65a0c5cd81cca0afed72fb20b9854deefe22165",
+    "bytes": 26844,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 25, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p027-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=27",
+    "sha256": "169a106baf9668d0ceeda7e9f2ac37e0fb53dc26445594deb595b50602618d58",
+    "bytes": 18328,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 27, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p028-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=28",
+    "sha256": "9fe14086f6c5f3600c0a54e0834df4fab23b410a1fdfab3a6c4138e96ff56939",
+    "bytes": 36132,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 28, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p029-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=29",
+    "sha256": "74a1a723ab9fa860547a8f849c3e474bf0985290e3aa588ec671cca83987ca9f",
+    "bytes": 23624,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 29, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p033-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=33",
+    "sha256": "ff47396098e056e64513b65b1d3cf779a53419c4f515b1797d1e07717af43d26",
+    "bytes": 144870,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 33, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p041-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=41",
+    "sha256": "1a9fdee2c46f864850b1b9c0562553ccbbae47d0a5ffa7d27bdedc2a491d3293",
+    "bytes": 71454,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 41, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p041-2.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=41",
+    "sha256": "a8076ed87656e4e90524c2472870385fdc64abf400a552fad98473e77f5afdc3",
+    "bytes": 58380,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 41, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p042-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=42",
+    "sha256": "9bec6a6763b25192e6263c6f223c05a6025ab9740919711f916031b4a2dadcb3",
+    "bytes": 23946,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 42, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p050-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=50",
+    "sha256": "575bfea1daa723c1659ebd6df22d6bc2ec89d79f6088c45f1359f9ef7f5445d4",
+    "bytes": 27998,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 50, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p061-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=61",
+    "sha256": "64fb119d15676425a45b7ca92c82f8ef2b15fe4def4fbc0eac4a1f5e7ac8d2bd",
+    "bytes": 84714,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 61, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p062-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=62",
+    "sha256": "87a8242c1c7d52c61827b0f610d76f6a42a30cb4d9e84a07c2c6c6107cddf294",
+    "bytes": 95536,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 62, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p064-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=64",
+    "sha256": "c8bfe334f1d185fe678b4d3c7da7e20bc6b3306a8df2f024d6478e46515218a6",
+    "bytes": 28154,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 64, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p066-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=66",
+    "sha256": "f2e2343f64ffd129812b67450bf40f702a33d10bc32c12059f9379a5f8ff3327",
+    "bytes": 66956,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 66, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p067-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=67",
+    "sha256": "3c3fed9ae50901ffa47eedf9321fee58cdf14c96ea9f66cf11ef9cb8387f3515",
+    "bytes": 32010,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 67, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p069-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=69",
+    "sha256": "0a6221fa97de7afd64ec04fe521ec18fab7f3e49d5e7bd76d334ff3766b48a27",
+    "bytes": 79248,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 69, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p070-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=70",
+    "sha256": "26d601a338bc93d6cf62de24e4998a7c9979e0de5d98df56bfc4f7ea57ac0147",
+    "bytes": 14658,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 70, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p071-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=71",
+    "sha256": "81bcf2862ff975d3d73aad5d2408cc0465ff2502674057bb91231ea3db94642d",
+    "bytes": 57078,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 71, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p073-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=73",
+    "sha256": "222af6d225cca02f4114d01e25f702514c81f0cc14568c59310e44f38f8794b6",
+    "bytes": 100886,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 73, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p075-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=75",
+    "sha256": "fc5f33d5faedd5b609929f8a47745fe6d449c997a6d90363f2e060810222f553",
+    "bytes": 33002,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 75, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p078-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=78",
+    "sha256": "aeb4aef7a6df9fb4ffec26d432fdb04a5838c93d0b7b1f5b52009575fc5bbb4f",
+    "bytes": 25846,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 78, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p079-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=79",
+    "sha256": "38859a0fbd2c570fbc12f30f3ad1ce0270267afcc5db8fe0107576a985c0c03e",
+    "bytes": 38200,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 79, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p080-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=80",
+    "sha256": "1faf0b203abcf6c203eaa1d59f280487846485442fb6a8ab268bca5ec9c0eda0",
+    "bytes": 19736,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 80, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p080-2.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=80",
+    "sha256": "224707353cb793154a069ffd5f001e0cb1296821b65f73d8d4918654e75cc6f1",
+    "bytes": 28402,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 80, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p081-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=81",
+    "sha256": "992ab4c10ad8e356fa750c8c494b47f81069acf8bbcd7adda4447be94e9b85a3",
+    "bytes": 17744,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 81, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p082-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=82",
+    "sha256": "7ae7408d84efd44de5ef78c04da65f022dc391047174226e8024b936afd6e8cd",
+    "bytes": 39970,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 82, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p083-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=83",
+    "sha256": "ac5cf6be04e6af3199423a62ae577ac55e7652e0dae7ca1afc15d51e1e98856e",
+    "bytes": 20076,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 83, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p084-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=84",
+    "sha256": "12b18e030f5bdb6813b80a8830fb80bff1cc49108d73ea774e3fabf1e002a5fc",
+    "bytes": 18644,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 84, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p085-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=85",
+    "sha256": "50aa15b502a5ea8f3d32fc2f052f23107aa282c557aca74b8d3cd42a9567780f",
+    "bytes": 45874,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 85, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p086-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=86",
+    "sha256": "e134ec5eb2b411cccadec86273a70d4b77a765d27258dbe641c1e00309ca4301",
+    "bytes": 38978,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 86, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p087-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=87",
+    "sha256": "603bc2f76b3c33e50c2bd22c1c629188190719417f65961aae89c3e72976e65b",
+    "bytes": 65316,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 87, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p088-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=88",
+    "sha256": "2e38a7173fc7cee18586ecf0d68108e7b84547c52f0c3cd61122aa863c3bcfde",
+    "bytes": 32892,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 88, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p090-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=90",
+    "sha256": "b7e8c801733df8ed04bb00081d199aefc3d74ff610c50bedf47aac5a0a7c85a0",
+    "bytes": 43558,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 90, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p091-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=91",
+    "sha256": "8a6304f973fe10818a8cbb8c63924ebfc7218d831a906a20f4c60719a27d7bc2",
+    "bytes": 123932,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 91, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p093-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=93",
+    "sha256": "21ec1caf984ebbb00778436ad4ee64fe1a14bc2f5edbad0c6314228f78f5cc9e",
+    "bytes": 43738,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 93, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p094-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=94",
+    "sha256": "3da6cb979d9a649a06ed2dd87af07fda868b01c18300c9eb141576f7b2e9c591",
+    "bytes": 94266,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 94, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p098-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=98",
+    "sha256": "ca9a5a27937261895033f8f3923a18e0eccefd5d17c2b4d96c7d9e828d3542ce",
+    "bytes": 50136,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 98, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p098-2.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=98",
+    "sha256": "f0d565b6da3285937c8e52d907797fe01472bb9a5965d7a8d0c256ae45616586",
+    "bytes": 31070,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 98, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p099-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=99",
+    "sha256": "733a9fee5c5466b9e04bed69cc1ee61d575aabad390aba39c967d5a7d0727877",
+    "bytes": 37156,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 99, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p101-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=101",
+    "sha256": "bd93ac54f69947bb24382941bfada266a8a413b5feaf205ff2f0b7642b4aa417",
+    "bytes": 63752,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 101, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p102-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=102",
+    "sha256": "d3c627d78d04c30af028e273a4a5e8af98ecdbff2b5c8d8a13755141e3e59e71",
+    "bytes": 60814,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 102, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p103-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=103",
+    "sha256": "4bc420c7f12ed05073f121789515d269d90686e460548c3b350d9716e949d304",
+    "bytes": 62012,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 103, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p106-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=106",
+    "sha256": "7078a32943d733d97fe1d178fe02feda90b0370218ba3bce6a67ee41c5263eaa",
+    "bytes": 45480,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 106, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p108-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=108",
+    "sha256": "5c86ebe74e0e11a9a52ac6bab9e8d6e03805a71b7e18be189fe7eb737f69eab4",
+    "bytes": 93504,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 108, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p110-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=110",
+    "sha256": "8127cb5d3c05c175364bee327a3663e2c87d7a02d34910c39f577eb4e4bec9f4",
+    "bytes": 80950,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 110, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p113-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=113",
+    "sha256": "2aab7cbff79a4c67eb5527c9a752997d60bba641f06718f2359d47db118b055c",
+    "bytes": 48790,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 113, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p114-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=114",
+    "sha256": "520a1884754a822f08eba3a90b97b9bf10cd56ed6ec34477a01d631ce4612a11",
+    "bytes": 49048,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 114, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p119-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=119",
+    "sha256": "a7c16812185690a5bd8c008e9880931f03e7d32f50c419fd79d37075d043f1e1",
+    "bytes": 44070,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 119, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p120-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=120",
+    "sha256": "7978269e11575a68a1047d68a2c540784ced19f8c382f7463bcd1c1bf71fd538",
+    "bytes": 47266,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 120, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p121-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=121",
+    "sha256": "4a80ae707a8fc433f38faf87a147f8956aa87c62b874c13547693ba3bf602e20",
+    "bytes": 42496,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 121, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p123-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=123",
+    "sha256": "aa875d5750ce109165037e562415d86f55f825ebff9a8504287ed626f1181bf8",
+    "bytes": 43030,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 123, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p124-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=124",
+    "sha256": "9b3585a8ff36c3e6ab73ff47857a5e37798e51fa2fcf5297a5758fc5f848891d",
+    "bytes": 23856,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 124, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p125-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=125",
+    "sha256": "b1031dd02e7b9aa4ef84c0dcf39e59251dc725fedcdb354e4ffabee15441e177",
+    "bytes": 40730,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 125, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p126-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=126",
+    "sha256": "4e539a9b19d989be15483556d6b34dfee666c7fe78d30c8da0bd1843a3de19a3",
+    "bytes": 24120,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 126, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p127-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=127",
+    "sha256": "5a8f4df5aad0bf5d5de79a5288c14a76a856bf4423f5de0b07827e30f9583682",
+    "bytes": 49566,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 127, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p128-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=128",
+    "sha256": "3f58ce9974ef1cbb4cfb3623d57b983308a0540e786b80dce039f73d16b70cda",
+    "bytes": 29454,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 128, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p129-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=129",
+    "sha256": "2849f24d138eedb2dc419494bd1d995538800d4732938fd180b19858f3dabbf1",
+    "bytes": 33756,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 129, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p130-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=130",
+    "sha256": "a5c0a188685ff4bc08a69803d2e267feddacb5deaa82d436c0cd4ca9bd523b24",
+    "bytes": 34640,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 130, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p132-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=132",
+    "sha256": "0fbbfceb2014975e713f64a5a662bae497e03f5005db2338c61730d65fbdcb86",
+    "bytes": 39596,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 132, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p132-2.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=132",
+    "sha256": "53cb2902f549e13619b3a01d86f548ed27c4a62bb223adb88e8c6b6115c48d0e",
+    "bytes": 17738,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 132, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p134-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=134",
+    "sha256": "6fb5506d563577d086f62f9ac51c126f7494e4d90b770990b84a97a85cd24174",
+    "bytes": 60868,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 134, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p135-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=135",
+    "sha256": "3392d3f95260f7a9f301b4c526769e737147a23b10ae954d515bfdcd25b74a9f",
+    "bytes": 15200,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 135, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p136-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=136",
+    "sha256": "6178f8e19736f200a2ffcf35c7622ce5e3dd9ff474d97fcf750233f7fb123f69",
+    "bytes": 15042,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 136, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55-card/p137-1.webp",
+    "url": "https://www.anthropic.com/claude-haiku-5-5-system-card#page=137",
+    "sha256": "0ebdd54f6f8a3a1b4acc8df9ae87b24f66b5a5b9419125e22d192c9c1e7d5c8f",
+    "bytes": 79894,
+    "basis": "System Card: Claude Haiku 5.5 · рисунок со страницы 137, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-card/p005-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf#page=5",
+    "sha256": "3ccc95646a88fd63239cf971de8da45323632722b39d6ede0079c8fe2945fe88",
+    "bytes": 38824,
+    "basis": "Gemini 4 Hydrogen Model Card · рисунок со страницы 5, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p019-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=19",
+    "sha256": "39661f59261d6f905db0c16116a1b273298a11dee643df3cafbab3ca46660434",
+    "bytes": 17394,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 19, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p022-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=22",
+    "sha256": "e79c7566f56d1af7e39bf5bce5801609d51a77cc776498ba0a91d57779c1f095",
+    "bytes": 26200,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 22, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p023-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=23",
+    "sha256": "b91274e9497f43f051ac366faedcffdc926c5f07cde2af5d1290573da9215e17",
+    "bytes": 39336,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 23, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p028-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=28",
+    "sha256": "5f30514265aaf22f2598a74d6081d073d8ad6fc2cdd42eced1ecfc1b8a7ee16e",
+    "bytes": 66472,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 28, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p029-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=29",
+    "sha256": "897d69f0edb067d408e13ab2ae29ca21b2dac7856c0e1d72b71a6fce9c34bc8d",
+    "bytes": 34084,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 29, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p030-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=30",
+    "sha256": "2f5a91a684164be468fa271d784616dc5ec2c51efc8ef1d5d96cfbefdc8484a0",
+    "bytes": 36056,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 30, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p031-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=31",
+    "sha256": "d1ca38841a28623675ae17425012a21a8c610445e8f6ce8cdaaca63d62aea392",
+    "bytes": 31074,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 31, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p033-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=33",
+    "sha256": "c3477896ad8473b29bf1487735a29d33398d611835990e660abb5ff365af2d3e",
+    "bytes": 89182,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 33, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p034-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=34",
+    "sha256": "0967b497c330f3157d44f7b69160a14be351a852f2dccedb9e1797a4d4e1f27d",
+    "bytes": 20308,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 34, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p035-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=35",
+    "sha256": "5337343c1e021e8e19e73e95e8e5a2df70545b6b061cf98c5b696e529679d1dc",
+    "bytes": 35870,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 35, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p040-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=40",
+    "sha256": "740f66e532ea11761fb4e3395741a71544daf08b4f52a2d8ad0a30c6f9734a14",
+    "bytes": 14736,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 40, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p041-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=41",
+    "sha256": "30472bddd15c84f5c4243b631eda88327c09d953f8269b769a0e89b045148c2b",
+    "bytes": 12530,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 41, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p041-2.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=41",
+    "sha256": "31aa959784e69fc52518bd089d9d74a9753b54c60119096b12baff8914bd1281",
+    "bytes": 14458,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 41, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p043-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=43",
+    "sha256": "8782db483bc3f7ec8f9eb2264e3910492a63ba3382d615a0cd08ec8cd8d6a772",
+    "bytes": 13142,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 43, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p043-2.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=43",
+    "sha256": "5dc3e5405c8258bb2bb2ddc9de0b649881c897fd9f1fd5289285ce98465c54ef",
+    "bytes": 14852,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 43, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p044-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=44",
+    "sha256": "337df83ee123f15e0df49abdd42a1ce90bd76ef06183bb8d66be4c967ee012af",
+    "bytes": 13674,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 44, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p045-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=45",
+    "sha256": "7b228eaa7ff902d6cb5975754778a2e44af993389a0c4178e5d28cbcb723fa9d",
+    "bytes": 14232,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 45, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p046-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=46",
+    "sha256": "a977624442c801f33ca7529f22d33626f65e7e5da01fe0d5512504d2ade8a9be",
+    "bytes": 17264,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 46, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p050-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=50",
+    "sha256": "f179aa39027757f8d56093285609901eb924de94e7e1d03216099531f061ce83",
+    "bytes": 20062,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 50, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p050-2.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=50",
+    "sha256": "4c6bb27460bd3db8c1c345e354b187b8a33d28a241c3450e39d6a9f68c725db7",
+    "bytes": 14856,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 50, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p051-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=51",
+    "sha256": "61a253264e0e05dcadf655048c3f92059be424f073476c1bdc52c02180178407",
+    "bytes": 27300,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 51, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p053-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=53",
+    "sha256": "dc76dd5ece6dd18aff26c3df31e8019e1d920ceecde08c0cca5a5ff3a226cc47",
+    "bytes": 18008,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 53, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p055-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=55",
+    "sha256": "6c22c37247cf45728872186755f970aa3ab16f580d8ad5f09b6a958d2eecddfb",
+    "bytes": 14932,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 55, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p057-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=57",
+    "sha256": "2a8a28b90cbdc18048a440ece7112c60ef6f681c34acbc320c1b851f9e1d39fe",
+    "bytes": 18754,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 57, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p058-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=58",
+    "sha256": "4dc26adec68d30dbe0f75d3dcd1f54d93680910c75c510bfd391f412213a9b11",
+    "bytes": 17372,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 58, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p059-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=59",
+    "sha256": "673cf96a3b254f36637ba0a77d9ec95aca95bd913f93670f0d8629a63e009e64",
+    "bytes": 18980,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 59, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p060-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=60",
+    "sha256": "b471b2a16aae8a6185d595102492f67bedceeb2d84f7ccabbfa69e0bbc4d4b36",
+    "bytes": 28084,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 60, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p062-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=62",
+    "sha256": "8d0f2b84f52a3b7b2f6c092bb5f5025c89cc093cf9edba7c4fb7f9f6132e7287",
+    "bytes": 16452,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 62, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p062-2.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=62",
+    "sha256": "ad291fb48ba2809a0dceecf385f950fd52766156f1e7329d4e77aa227b7f2489",
+    "bytes": 19434,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 62, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p064-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=64",
+    "sha256": "1394bab529eef3cca5a92081954adcaee4ce19663ff4ac921d8945bef5e90d75",
+    "bytes": 19164,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 64, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p064-2.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=64",
+    "sha256": "2b306b7840928a0cf520123356d9f9e95380253eb1401ee5aa0583303f1c059b",
+    "bytes": 19312,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 64, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p065-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=65",
+    "sha256": "35a29df0b1aef4eeeddef1e558585b1a386159071c63ffeb98e0ea36586f8f87",
+    "bytes": 15092,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 65, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p066-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=66",
+    "sha256": "f528cfa391874011d8a1831560d43b5e870f8171d87bee3c594b096c645a472c",
+    "bytes": 22948,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 66, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p067-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=67",
+    "sha256": "3a5ee296e134e618d7c3db143b63d9584d0f96994e86e22b857240ed086aced4",
+    "bytes": 16960,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 67, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p069-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=69",
+    "sha256": "ed510c16728450b1d84267201375fb761b8a33f14b8e027fecfef3f3dcdaf74b",
+    "bytes": 27974,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 69, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p069-2.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=69",
+    "sha256": "7cc57a7bff5146c96941747a74737367e8ef27394acb4b0bbe1c4720db9ba0dd",
+    "bytes": 15632,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 69, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p071-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=71",
+    "sha256": "d9f872a646b34e61ab41489fb3ce10d5a5a9015c7df90775648d77907ce8852d",
+    "bytes": 14204,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 71, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p073-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=73",
+    "sha256": "7e6f3e6af4431d30d11e33c34bc83d869077eb1dc23a0201ed1d92809ec41e95",
+    "bytes": 22434,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 73, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p074-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=74",
+    "sha256": "34a99ee2b12be234e7f0b8095f2f1ce7e03afaf5a82f4da6193d7e051d79103d",
+    "bytes": 15960,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 74, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p075-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=75",
+    "sha256": "090cbad3fd9bac071770d987a347edf44cd242a17f4ecc58834bd9c286062640",
+    "bytes": 15432,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 75, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p076-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=76",
+    "sha256": "d8a0891f527c489f6e8a5a7f3bcd395ec8767e16c361a7becf0bafad3416b62b",
+    "bytes": 13372,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 76, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen-safety/p078-1.webp",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf#page=78",
+    "sha256": "e84362eedf975f4782ca5cdf2f600791bd31e85c80319761d27b627d126be29b",
+    "bytes": 29262,
+    "basis": "Gemini 4 Hydrogen Safety & Security Report · рисунок со страницы 78, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55/haiku55-01.png",
+    "url": "https://www.anthropic.com/claude-haiku-5-5",
+    "sha256": "79484b7311d64280b3c7c21d775c023fd19e428c86f67183311e84818b54521d",
+    "bytes": 137559,
+    "basis": "Claude Haiku 5.5 · OSWorld 2.1 (offline subset), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55/haiku55-02.png",
+    "url": "https://www.anthropic.com/claude-haiku-5-5",
+    "sha256": "ac6f0ef81d074128d3c3fa4730aefec7523e82e3853ff273d686d158f071eb70",
+    "bytes": 139274,
+    "basis": "Claude Haiku 5.5 · GDPval-AA v2.1, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55/haiku55-03.png",
+    "url": "https://www.anthropic.com/claude-haiku-5-5",
+    "sha256": "44b96e1306a5f27dc5005a79df36075a87620c9f42e3c412152259dc76a321b6",
+    "bytes": 141219,
+    "basis": "Claude Haiku 5.5 · Humanity’s Last Exam (no tools), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/haiku55/haiku55-04.png",
+    "url": "https://www.anthropic.com/claude-haiku-5-5",
+    "sha256": "b7d701b0b781872ed06d92f08e7718572e3ada4fae1b39f4b82b61521dbeaf9a",
+    "bytes": 157402,
+    "basis": "Claude Haiku 5.5 · Terminal-Bench 4.0, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra/gpt61-terra-01.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+    "sha256": "6e68809c62c1a9a4c530f8c79f2e4b226f226c667939c6c225355f5f0ee2dbee",
+    "bytes": 129869,
+    "basis": "OpenAI · Agents’ Last Exam v1, график перерисован по данным, вшитым в страницу · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra/gpt61-terra-02.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+    "sha256": "56cfbae76d41055a45d594df7e560d82f61f8d8e2db5fb76e3c0fa45beea90e9",
+    "bytes": 121240,
+    "basis": "OpenAI · MMMU-Pro (Vision), график перерисован по данным, вшитым в страницу · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra/gpt61-terra-03.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+    "sha256": "c89dcf5d60ceabfbd627b4a94842b11e733b8deb5763c0e2b05ef8fabfa45e1f",
+    "bytes": 142137,
+    "basis": "OpenAI · OSWorld 2.1, offline set, график перерисован по данным, вшитым в страницу · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra/gpt61-terra-04.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+    "sha256": "7de016385970d9371f05aaa231d94205a311d61c36e79a451e76c6d78c6f66fc",
+    "bytes": 139950,
+    "basis": "OpenAI · Factual error rate on difficult prompts (lower is better), график перерисован по данным, вшитым в страницу · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra/gpt61-terra-05.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+    "sha256": "db89df54c05036f08caa76a40851cd494d1b6bd1e91ddd2771bddcc0b708efa0",
+    "bytes": 126455,
+    "basis": "OpenAI · Terminal-Bench 4.0, график перерисован по данным, вшитым в страницу · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-terra/gpt61-terra-06.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+    "sha256": "fce85f25ca595e784b0f1c977ec621964bcf0ededed0a35563c90106ddcc4218",
+    "bytes": 117405,
+    "basis": "OpenAI · Terminal-Bench-Science 0.1, график перерисован по данным, вшитым в страницу · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen/fig01.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-4-hydrogen_benchmarks_table.gif",
+    "sha256": "6d945162791733832448d592d22809c0c5847df74ff063a9a7487d0c00e7326a",
+    "bytes": 85176,
+    "basis": "Google DeepMind · Introducing Gemini 4 Hydrogen: Benchmarks: Gemini 4 Hydrogen, Claude Sonnet 5.5 and GPT-6.1 Terra, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen/fig02.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-4-hydrogen_aa-index_score-time_graph.gif",
+    "sha256": "04bacc66d75af1184971a3c2b037728fc53e0a7e571cfee0fa6a477b046fc0ba",
+    "bytes": 37596,
+    "basis": "Google DeepMind · Introducing Gemini 4 Hydrogen: AA Index 5.0.1: score against time per task, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen/fig03.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-4-hydrogen_automation-bench_graph.gif",
+    "sha256": "4f1254bbcf784872b853efb29d9f571ea77fa54327c8256b27f220fe25dab4e5",
+    "bytes": 35962,
+    "basis": "Google DeepMind · Introducing Gemini 4 Hydrogen: AutomationBench-AA: score against cost per task, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen/fig04.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-4-hydrogen_aa-index_graph.gif",
+    "sha256": "7cfc56c5441e04432b9fbcfcb9ea79914d590f6d7e2f6788b3e299eb7db32410",
+    "bytes": 33668,
+    "basis": "Google DeepMind · Introducing Gemini 4 Hydrogen: AA Index 5.0.1: score against cost per task, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen/fig05.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-4-hydrogen_t-bench_graph.gif",
+    "sha256": "49fe8a1086ab1ffb809eb465e9e219060a98826dff0b93c1895953455a9f99f3",
+    "bytes": 36700,
+    "basis": "Google DeepMind · Introducing Gemini 4 Hydrogen: Terminal-Bench 4.0: score against cost per task, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen/fig06.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-4-hydrogen_hle_graph.gif",
+    "sha256": "71447e480133becefa7f183952eba02db248fbe9af4c3e5da9cb71816c12b559",
+    "bytes": 39478,
+    "basis": "Google DeepMind · Introducing Gemini 4 Hydrogen: HLE-Diamond: score against cost per task, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen/fig07.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini4Hydrogen-01-Studio_Apt-fu.width-1200.format-webp.webp",
+    "sha256": "53971279d634889e91fda37971b1683b74537a13407b1e48f576d874bcf98bcd",
+    "bytes": 50048,
+    "basis": "Google DeepMind · Introducing Gemini 4 Hydrogen: A smartphone screen with a side by side comparison of Gemini 3.5 Flash and Gemini 4 Hydrogen in a search for fixing an apartment · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen/fig08.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini4Hydrogen-03-Boston-full.width-1200.format-webp.webp",
+    "sha256": "000a717792951a250efeb6a3e99c711d9707ff48c284de8040c1f362df409d8f",
+    "bytes": 49430,
+    "basis": "Google DeepMind · Introducing Gemini 4 Hydrogen: A smartphone screen with a side by side comparison of Gemini 3.5 Flash and Gemini 4 Hydrogen in a search of neighborhoods in Boston · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/hydrogen/fig09.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini4Hydrogen-02-Sneakers-full.width-1200.format-webp.webp",
+    "sha256": "b46bbc196ce429da12e63b737ad7e71dd562d7cf78d7e430b93707f2d34f225d",
+    "bytes": 48298,
+    "basis": "Google DeepMind · Introducing Gemini 4 Hydrogen: A smartphone screen with a side by side comparison of Gemini 3.5 Flash and Gemini 4 Hydrogen in a search for sneakers · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
   }
 ]

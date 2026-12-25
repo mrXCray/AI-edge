@@ -7759,6 +7759,180 @@
         "checked": "2026-12-25"
       },
       "translated": "2026-12-25"
+    },
+    {
+      "id": "gpt61-terra-card",
+      "status": "ready",
+      "source_card": "_sources/gpt61-terra-card.md",
+      "language": "en",
+      "original_title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra",
+      "source_date": "2026-10-26",
+      "source_url": "https://deploymentsafety.openai.com/gpt-6-1-terra",
+      "original_path": "_documents/originals/gpt61-terra-card/gpt61-terra-card.original.pdf",
+      "sha256": "86e05a0ce1cf9006ba107b4433b484ce9979adc765aa8eac165f28d55b23ed84",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/gpt61-terra-card.ru.md",
+      "destination": "_documents/originals/gpt61-terra-card/gpt61-terra-card.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-25T19:31:26+00:00",
+      "retrieved_from": "https://deploymentsafety.openai.com/gpt-6-1-terra/gpt-6-1-terra.pdf",
+      "original_check": {
+        "verdict": "complete",
+        "note": "PDF целиком, 54 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно",
+        "checked": "2026-12-25"
+      },
+      "pages": 54
+    },
+    {
+      "id": "haiku55-card",
+      "status": "ready",
+      "source_card": "_sources/haiku55-card.md",
+      "language": "en",
+      "original_title": "System Card: Claude Haiku 5.5",
+      "source_date": "2026-10-07",
+      "source_url": "https://www.anthropic.com/claude-haiku-5-5-system-card",
+      "original_path": "_documents/originals/haiku55-card/haiku55-card.original.pdf",
+      "sha256": "d5dbaab6996c02ad6ff28b032ce5a9c7582e59af09b5d1bc0975cf0235535da9",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/haiku55-card.ru.md",
+      "destination": "_documents/originals/haiku55-card/haiku55-card.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-25T19:31:24+00:00",
+      "retrieved_from": "https://www.anthropic.com/claude-haiku-5-5-system-card",
+      "original_check": {
+        "verdict": "complete",
+        "note": "PDF целиком, 144 страниц. Текстовая версия сделана скриптом, разрывы таблиц и абзацев исправлены. Рисунки сохранены отдельно",
+        "checked": "2026-12-25"
+      },
+      "pages": 144
+    },
+    {
+      "id": "hydrogen-card",
+      "status": "ready",
+      "source_card": "_sources/hydrogen-card.md",
+      "language": "en",
+      "original_title": "Gemini 4 Hydrogen Model Card",
+      "source_date": "2026-11-12",
+      "source_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf",
+      "original_path": "_documents/originals/hydrogen-card/hydrogen-card.original.pdf",
+      "sha256": "08fb5c681301f8b2e45ee468ca059c28bc0262cdc102cc8a072a1c93fd1e2a03",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/hydrogen-card.ru.md",
+      "destination": "_documents/originals/hydrogen-card/hydrogen-card.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-25T19:31:24+00:00",
+      "retrieved_from": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf",
+      "original_check": {
+        "verdict": "complete",
+        "note": "PDF целиком, 10 страниц. Текстовая версия сделана скриптом, разрывы таблиц и абзацев исправлены. Рисунки сохранены отдельно",
+        "checked": "2026-12-25"
+      },
+      "pages": 10
+    },
+    {
+      "id": "hydrogen-safety",
+      "status": "ready",
+      "source_card": "_sources/hydrogen-safety.md",
+      "language": "en",
+      "original_title": "Gemini 4 Hydrogen Safety & Security Report",
+      "source_date": "2026-11-12",
+      "source_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf",
+      "original_path": "_documents/originals/hydrogen-safety/hydrogen-safety.original.pdf",
+      "sha256": "531e8ff0603a0013117e17887df14a08ea1994bf81b70c3c3e8a46654881ab7b",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/hydrogen-safety.ru.md",
+      "destination": "_documents/originals/hydrogen-safety/hydrogen-safety.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-25T19:31:24+00:00",
+      "retrieved_from": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf",
+      "original_check": {
+        "verdict": "complete",
+        "note": "PDF целиком, 78 страниц. Текстовая версия сделана скриптом, разрывы таблиц и абзацев исправлены. Рисунки сохранены отдельно",
+        "checked": "2026-12-25"
+      },
+      "pages": 78
+    },
+    {
+      "id": "haiku55",
+      "status": "ready",
+      "source_card": "_sources/haiku55.md",
+      "language": "en",
+      "original_title": "Claude Haiku 5.5",
+      "source_date": "2026-10-07",
+      "source_url": "https://www.anthropic.com/claude-haiku-5-5",
+      "original_path": "_documents/originals/haiku55/haiku55.original.md",
+      "sha256": "53e7fcf266ad595967225fa932bb018f4ff890945782dd382e34384b01b5c085",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/haiku55.ru.md",
+      "destination": "_documents/originals/haiku55/haiku55.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-25T19:30:51+00:00",
+      "retrieved_from": "https://www.anthropic.com/claude-haiku-5-5",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Текст целиком. Данные четырёх графиков сведены в таблицы, сами графики сохранены снимками. Меню и список других новостей опущены",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "gpt61-terra",
+      "status": "ready",
+      "source_card": "_sources/gpt61-terra.md",
+      "language": "en",
+      "original_title": "GPT-6.1 Terra",
+      "source_date": "2026-10-26",
+      "source_url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+      "original_path": "_documents/originals/gpt61-terra/gpt61-terra.original.md",
+      "sha256": "aebe4ba0f92d8d4caa04c1e1ecdde4903c2c00080411344a3fd34317ce5f0c1f",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/gpt61-terra.ru.md",
+      "destination": "_documents/originals/gpt61-terra/gpt61-terra.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-25T19:33:00+00:00",
+      "retrieved_from": "https://openai.com/index/introducing-gpt-6-1-terra/",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Текст целиком. Шесть графиков перерисованы по данным, вшитым в страницу, и сведены в таблицы: браузеру сайт отвечает HTTP 403. Список других новостей опущен",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "hydrogen",
+      "status": "ready",
+      "source_card": "_sources/hydrogen.md",
+      "language": "en",
+      "original_title": "Introducing Gemini 4 Hydrogen",
+      "source_date": "2026-11-12",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "original_path": "_documents/originals/hydrogen/hydrogen.original.md",
+      "sha256": "8579eba77735708fa2c7827176a2122c943ff1fc8b55b1d0c3af5f7e26a74f94",
+      "also_at": [
+        "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/hydrogen.ru.md",
+      "destination": "_documents/originals/hydrogen/hydrogen.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-25T19:30:51+00:00",
+      "retrieved_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Текст целиком. Числа с картинок вынесены в таблицы, значения точек на пяти графиках сняты приблизительно. Аудиоверсия, ролики и портрет опущены",
+        "checked": "2026-12-25"
+      }
     }
   ]
 }
