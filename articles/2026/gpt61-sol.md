@@ -22,6 +22,7 @@ related:
 - articles/2026/gpt62.md
 - articles/2026/sonnet55.md
 - articles/2026/gpt63.md
+- articles/2026/gpt61-terra.md
 text_type: original_analysis_ru
 ---
 
@@ -95,6 +96,7 @@ OpenAI повторила реальные внутренние задачи Cod
 - [GPT-6.2 Astra подешевела и впервые отнесена к моделям, которые заметно ускоряют разработку ИИ](gpt62.md)
 - [Claude Sonnet 5.5 обгоняет Opus, но только на самом дорогом уровне рассуждений](sonnet55.md)
 - [GPT-6.3 Astra работает часами и чаще идёт дальше, чем её просили](gpt63.md)
+- [GPT-6.1 Terra вдвое дешевле Sol за токен, но сложный код у Sol выходит дешевле](gpt61-terra.md)
 
 ## Источники
 

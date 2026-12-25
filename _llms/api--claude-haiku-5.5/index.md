@@ -6,7 +6,8 @@ id: api--claude-haiku-5.5
 name: Claude Haiku 5.5
 author: Anthropic
 info_url: https://spicyapi.ai/changelog
-research: []
+research:
+- articles/2026/haiku55.md
 repositories: []
 parameters:
   total_b: null
@@ -27,6 +28,9 @@ history:
   event: provider_update
   provider: Kie.ai
   detail: 'Быстрая модель для массовых задач: контекст в миллион токенов, до 128 тысяч токенов ответа.'
+- date: '2026-10-07'
+  event: related_publication
+  note: articles/2026/haiku55.md
 sources:
 - https://spicyapi.ai/changelog
 - https://kie.ai/changelog
@@ -49,3 +53,7 @@ providers:
 
 - [2026-10-08](../../catalog/services/2026-W41.md) · [SpicyAPI](../../_sources/spicy.md) · Пополнение языковых моделей.
 - [2026-10-08](../../catalog/services/2026-W41.md) · [Kie.ai](../../_sources/kie-log.md) · Быстрая модель для массовых задач: контекст в миллион токенов, до 128 тысяч токенов ответа. [Документация по анонсу](https://docs.kie.ai/market/claude/claude-haiku-5-5)
+
+## Упоминания и исследования
+
+- 2026-10-07 · [Claude Haiku 5.5 берёт за короткие запросы вдесятеро меньше, но для сложного кода Sonnet выгоднее](../../articles/2026/haiku55.md)

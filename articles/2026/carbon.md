@@ -21,6 +21,7 @@ related:
 - articles/2026/neon.md
 - articles/2026/gpt6-cyber.md
 - articles/2026/aisi-cyber.md
+- articles/2026/hydrogen.md
 text_type: original_analysis_ru
 ---
 
@@ -105,6 +106,7 @@ Google прямо пишет, что продолжает усиливать з�
 - [Gemini 4 Neon почти догнала старшую модель за меньшую цену, но половину успеха делает обвязка](neon.md)
 - [GPT-6 Cyber ищет и проверяет уязвимости лучше прежней модели, доступ дают только защитникам](gpt6-cyber.md)
 - [GPT-6 Astra взломала учебную сеть, куда британцы не закладывали ни одного пути взлома](aisi-cyber.md)
+- [Gemini 4 Hydrogen обошла старшую Argon в сводном индексе и открыта всем, но чаще отказывает без причины](hydrogen.md)
 
 ## Источники
 

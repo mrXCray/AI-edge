@@ -23,6 +23,7 @@ related:
 - articles/2026/neon.md
 - articles/2026/aisi-monitor.md
 - articles/2026/opus55.md
+- articles/2026/hydrogen.md
 text_type: original_analysis_ru
 ---
 
@@ -101,6 +102,7 @@ Google показала тесты, где Argon первая, и один, гд
 - [Gemini 4 Neon почти догнала старшую модель за меньшую цену, но половину успеха делает обвязка](neon.md)
 - [AISI: новые модели реже показывают ход рассуждений и лучше скрывают действия от наблюдателя](aisi-monitor.md)
 - [Claude Opus 5.5 дешевле на 40% и лучше отчитывается о работе, но за опасными темами стоит другая модель](opus55.md)
+- [Gemini 4 Hydrogen обошла старшую Argon в сводном индексе и открыта всем, но чаще отказывает без причины](hydrogen.md)
 
 ## Источники
 

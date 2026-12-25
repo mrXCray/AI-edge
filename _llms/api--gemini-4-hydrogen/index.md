@@ -6,7 +6,8 @@ id: api--gemini-4-hydrogen
 name: Gemini 4 Hydrogen
 author: Google
 info_url: https://kie.ai/changelog
-research: []
+research:
+- articles/2026/hydrogen.md
 repositories: []
 parameters:
   total_b: null
@@ -24,6 +25,9 @@ history:
   event: provider_update
   provider: Kie.ai
   detail: Мультимодальный диалог с четырьмя уровнями рассуждения.
+- date: '2026-11-12'
+  event: related_publication
+  note: articles/2026/hydrogen.md
 sources:
 - https://kie.ai/changelog
 - https://docs.kie.ai/market/gemini/gemini-4-hydrogen
@@ -39,3 +43,7 @@ tags:
 [Реестр недели](../../catalog/models/2026-W46.md)
 
 - [2026-11-13](../../catalog/services/2026-W46.md) · [Kie.ai](../../_sources/kie-log.md) · Мультимодальный диалог с четырьмя уровнями рассуждения. [Документация по анонсу](https://docs.kie.ai/market/gemini/gemini-4-hydrogen)
+
+## Упоминания и исследования
+
+- 2026-11-12 · [Gemini 4 Hydrogen обошла старшую Argon в сводном индексе и открыта всем, но чаще отказывает без причины](../../articles/2026/hydrogen.md)

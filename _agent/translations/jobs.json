@@ -7724,7 +7724,8 @@
       "delivery": null,
       "destination": "_documents/originals/neon-safety/neon-safety.ru.md",
       "articles": [
-        "articles/2026/neon.md"
+        "articles/2026/neon.md",
+        "articles/2026/hydrogen.md"
       ],
       "retrieved_at": "2026-12-25T18:38:01+00:00",
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf",
@@ -7778,7 +7779,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/gpt61-terra-card/gpt61-terra-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/gpt61-terra.md"
+      ],
       "retrieved_at": "2026-12-25T19:31:26+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-6-1-terra/gpt-6-1-terra.pdf",
       "original_check": {
@@ -7804,7 +7807,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/haiku55-card/haiku55-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/haiku55.md"
+      ],
       "retrieved_at": "2026-12-25T19:31:24+00:00",
       "retrieved_from": "https://www.anthropic.com/claude-haiku-5-5-system-card",
       "original_check": {
@@ -7830,7 +7835,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/hydrogen-card/hydrogen-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/hydrogen.md"
+      ],
       "retrieved_at": "2026-12-25T19:31:24+00:00",
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf",
       "original_check": {
@@ -7856,7 +7863,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/hydrogen-safety/hydrogen-safety.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/hydrogen.md"
+      ],
       "retrieved_at": "2026-12-25T19:31:24+00:00",
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf",
       "original_check": {
@@ -7882,7 +7891,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/haiku55/haiku55.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/haiku55.md"
+      ],
       "retrieved_at": "2026-12-25T19:30:51+00:00",
       "retrieved_from": "https://www.anthropic.com/claude-haiku-5-5",
       "original_check": {
@@ -7907,7 +7918,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/gpt61-terra/gpt61-terra.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/gpt61-terra.md"
+      ],
       "retrieved_at": "2026-12-25T19:33:00+00:00",
       "retrieved_from": "https://openai.com/index/introducing-gpt-6-1-terra/",
       "original_check": {
@@ -7934,7 +7947,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/hydrogen/hydrogen.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/hydrogen.md"
+      ],
       "retrieved_at": "2026-12-25T19:30:51+00:00",
       "retrieved_from": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
       "original_check": {

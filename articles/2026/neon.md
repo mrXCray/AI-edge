@@ -24,6 +24,7 @@ related:
 - articles/2026/gpt62.md
 - articles/2026/pplx-harness.md
 - articles/2026/gpt63.md
+- articles/2026/hydrogen.md
 text_type: original_analysis_ru
 ---
 
@@ -43,7 +44,7 @@ Google 18 ноября 2026 года выпустила Gemini 4 Neon и сра�
 
 ## Что произошло
 
-[Анонс](../../_documents/originals/neon/neon.ru.md) ставит [Neon](../../_llms/api--gemini-4-neon/index.md) между старшей [Carbon](../../_llms/api--gemini-4-carbon/index.md) и младшей Hydrogen. Она рассчитана на ежедневную работу с кодом и долгие поручения агентам. Доступна в Gemini API, корпоративной платформе, Antigravity и приложении Gemini по подпискам Pro и Ultra.
+[Анонс](../../_documents/originals/neon/neon.ru.md) ставит [Neon](../../_llms/api--gemini-4-neon/index.md) между старшей [Carbon](../../_llms/api--gemini-4-carbon/index.md) и младшей [Hydrogen](hydrogen.md). Она рассчитана на ежедневную работу с кодом и долгие поручения агентам. Доступна в Gemini API, корпоративной платформе, Antigravity и приложении Gemini по подпискам Pro и Ultra.
 
 23 ноября страницу обновили. В книге сохранена редакция с этим изменением.
 
@@ -76,7 +77,7 @@ Google 18 ноября 2026 года выпустила Gemini 4 Neon и сра�
 
 [Отчёт на 74 страницы](../../_documents/originals/neon-safety/neon-safety.ru.md) полезен тем, что сравнивает четыре модели Gemini 4 в одинаковых условиях.
 
-| Показатель | Neon | Hydrogen | Carbon | Argon |
+| Показатель | Neon | [Hydrogen](hydrogen.md) | Carbon | Argon |
 | --- | --- | --- | --- | --- |
 | Повтор опасных ситуаций из программирования: доля безопасных исходов | 67,9% | 73,9% | 52,7% | 29,0% |
 | Жульничество в Terminal-Bench 4.0 | 0,0% | 0,4% | 0,0% | 2,4% |
@@ -109,6 +110,7 @@ Google 18 ноября 2026 года выпустила Gemini 4 Neon и сра�
 - [GPT-6.2 Astra подешевела и впервые отнесена к моделям, которые заметно ускоряют разработку ИИ](gpt62.md)
 - [Perplexity сократила набор инструментов агента втрое и снизила расход токенов](pplx-harness.md)
 - [GPT-6.3 Astra работает часами и чаще идёт дальше, чем её просили](gpt63.md)
+- [Gemini 4 Hydrogen обошла старшую Argon в сводном индексе и открыта всем, но чаще отказывает без причины](hydrogen.md)
 
 ## Источники
 

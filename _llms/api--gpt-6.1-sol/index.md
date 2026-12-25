@@ -8,6 +8,7 @@ author: OpenAI
 info_url: https://kie.ai/changelog
 research:
 - articles/2026/gpt61-sol.md
+- articles/2026/gpt61-terra.md
 repositories: []
 parameters:
   total_b: null
@@ -29,6 +30,9 @@ history:
 - date: '2026-09-29'
   event: related_publication
   note: articles/2026/gpt61-sol.md
+- date: '2026-10-26'
+  event: related_publication
+  note: articles/2026/gpt61-terra.md
 sources:
 - https://kie.ai/changelog
 - https://docs.kie.ai/market/chat/gpt-6-1-sol
@@ -55,3 +59,4 @@ providers:
 ## Упоминания и исследования
 
 - 2026-09-29 · [GPT-6.1 Sol подошла к старшей модели за пятую часть цены и чаще слушается запретов](../../articles/2026/gpt61-sol.md)
+- 2026-10-26 · [GPT-6.1 Terra вдвое дешевле Sol за токен, но сложный код у Sol выходит дешевле](../../articles/2026/gpt61-terra.md)

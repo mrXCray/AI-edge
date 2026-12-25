@@ -52,7 +52,7 @@
       "kie_new_routes": 1
     },
     "2026-W41": {
-      "articles": 3,
+      "articles": 4,
       "models": 169,
       "papers": 2381,
       "events": 9,
@@ -78,7 +78,7 @@
       "additional_hf": 24797
     },
     "2026-W44": {
-      "articles": 6,
+      "articles": 7,
       "models": 244,
       "papers": 2009,
       "events": 11,
@@ -96,7 +96,7 @@
       "additional_hf": 23593
     },
     "2026-W46": {
-      "articles": 5,
+      "articles": 6,
       "models": 255,
       "papers": 1568,
       "events": 10,
@@ -204,7 +204,7 @@
     "next_week_entries": 2
   },
   "current_totals": {
-    "articles": 125,
+    "articles": 128,
     "week_indexes": 14,
     "models_and_routes": 3384,
     "arxiv_ids": 31908,
@@ -212,7 +212,7 @@
     "provider_events": 192,
     "primary_search_queries": 216,
     "search_hits_before_deduplication": 2285,
-    "source_cards": 226,
+    "source_cards": 233,
     "unverified_search_links": 47,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
@@ -251,12 +251,12 @@
     "new_distinct_snapshots": 91,
     "originals_commit": "f141906f1fee9c61980d6c1982c1a58693d3519f",
     "translation_jobs": "_agent/translations/jobs.json",
-    "ready": 3,
+    "ready": 0,
     "local_hourly_csv": 2096,
     "local_catalog_files": 30,
     "metadata_only": 33,
     "rights_pending": 0,
-    "latest_capture_commit": "ed312c083b205b50434009e2b2a375e80d18d238"
+    "latest_capture_commit": "f84cfcebed9d94985807a9d40feb84fbab644190"
   },
   "civitai_w51": {
     "models": 3799,
@@ -275,20 +275,20 @@
     "tool": "_agent/tools/archive.py",
     "cited_addresses": 338,
     "cited_without_copy": 4,
-    "pdf_text_versions": 46,
+    "pdf_text_versions": 54,
     "translations_index": "_translations/README.md",
     "translation_jobs": {
-      "translated": 262,
+      "translated": 272,
       "catalog": 11,
       "duplicate": 3,
       "russian": 8,
       "unavailable": 4,
       "stopped": 1,
-      "ready": 3
+      "ready": 0
     },
     "accepted_2026_12_21": 68,
     "original_check": {
-      "complete": 261,
+      "complete": 271,
       "boilerplate": 1
     },
     "held_for_rights": [],
@@ -297,7 +297,7 @@
       "retry-4-unverified-pages"
     ],
     "translations_cover": {
-      "full": 261,
+      "full": 271,
       "flawed": 1,
       "readme": 1,
       "abstract_kept_separately": 2
@@ -307,10 +307,7 @@
     ],
     "openapi_memory": "_agent/translations/openapi-ru.json",
     "untranslated": {
-      "flung-paper": "перевод остановлен фильтром безопасности 23 декабря 2026 года",
-      "argon-safety": "сохранён оригинал, перевод не заказан, 217 стр.",
-      "carbon-safety": "сохранён оригинал, перевод не заказан, 94 стр.",
-      "neon-safety": "сохранён оригинал, перевод не заказан, 74 стр."
+      "flung-paper": "перевод остановлен фильтром безопасности 23 декабря 2026 года"
     }
   }
 }
