@@ -28,5 +28,5 @@ OpenAI · en · 2026-11-05
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · cyber-card](../_documents/originals/cyber-card/cyber-card.original.pdf) · [Markdown · cyber-card](../_documents/originals/cyber-card/cyber-card.text.md)
+[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · cyber-card](../_documents/originals/cyber-card/cyber-card.original.pdf) · [Перевод](../_documents/originals/cyber-card/cyber-card.ru.md) · [Markdown · cyber-card](../_documents/originals/cyber-card/cyber-card.text.md)
 <!-- /source-ledger -->

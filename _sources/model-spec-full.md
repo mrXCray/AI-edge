@@ -28,5 +28,5 @@ OpenAI · en · 2026-10-29
 <!-- source-ledger -->
 ## Копии и доступ
 
-[model-spec.openai.com](model-spec.openai.com.md) · [Снимок · model-spec-full](../_documents/originals/model-spec-full/model-spec-full.original.md)
+[model-spec.openai.com](model-spec.openai.com.md) · [Снимок · model-spec-full](../_documents/originals/model-spec-full/model-spec-full.original.md) · [Перевод](../_documents/originals/model-spec-full/model-spec-full.ru.md)
 <!-- /source-ledger -->

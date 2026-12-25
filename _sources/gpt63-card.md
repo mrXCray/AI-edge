@@ -28,5 +28,5 @@ OpenAI · en · 2026-12-11
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · gpt63-card](../_documents/originals/gpt63-card/gpt63-card.original.pdf) · [Markdown · gpt63-card](../_documents/originals/gpt63-card/gpt63-card.text.md)
+[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · gpt63-card](../_documents/originals/gpt63-card/gpt63-card.original.pdf) · [Перевод](../_documents/originals/gpt63-card/gpt63-card.ru.md) · [Markdown · gpt63-card](../_documents/originals/gpt63-card/gpt63-card.text.md)
 <!-- /source-ledger -->

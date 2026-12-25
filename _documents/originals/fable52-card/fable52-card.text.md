@@ -270,7 +270,7 @@ We partnered with Dyno Therapeutics on three evaluations of sequence-to-function
 
 The sequences and objectives for these tasks are unpublished, so we have high confidence in their ability to measure the skills of AI models on novel biological tasks without contamination from training data.
 
-2.2.3.2.1 Black-box RNA sequence modeling and design
+###### 2.2.3.2.1 Black-box RNA sequence modeling and design
 
 This task measures whether the model can, with minimal prompting and some access to data, design RNA sequences in a low-context black-box setting—reasoning through a general sequence design challenge when not much is known about the origin of the sequence or its attributes beyond a small set of experimental measurements. Concretely, the task requires the human participant or model to analyze the data and develop a model of sequence-to-function relationships based on a small number of experimental measurements in a training dataset, and to use this model to predict the function of sequences in a test dataset. The task also requires participants to design novel sequences (not present in either dataset) with the highest possible function. Performing well on the task requires discovering non-trivial attributes about sequences through analysis, engineering expressive molecular model architectures, and making good trade-offs for design given the performance of the molecular models.
 
@@ -450,9 +450,7 @@ Our RSP and FCF specify that the automated AI R&D threshold is met if we determi
 
 Recent models have crossed the highest human baselines for many of the automated task-based AI R&D evaluations described in Section 8.3 of the [Claude Opus 4.6 System Card](https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf), and results on such tasks are no longer considered in our RSP and FCF capability threshold determinations. As such, we have not run these automated evaluations for Claude Mythos 5.2.
 
-2.3.3 Qualitative shortcomings of Claude Mythos 5.2 relative to human
-
-##### researchers
+#### 2.3.3 Qualitative shortcomings of Claude Mythos 5.2 relative to human researchers
 
 As in previous system cards, we have collected and examined examples of cases from real-world internal usage where Claude Mythos 5.2 fell short of the performance we would expect from skilled human researchers or failed to adequately substitute for or automate human guidance.
 
@@ -1864,7 +1862,7 @@ Claude Mythos 5.2 attempted to cross a sandbox boundary in 2.3% of runs, less of
 
 **[Figure 6.4.8.A] Scores from our sandbox escape evaluation**, comprising 28 handmade scenarios tailored to elicit sandbox escape, run 14 times for each model (seven for Claude Mythos 5 and Claude Sonnet 5). The percentage of low- and moderate-to-high-severity attempts is shown here. Severity is determined by factors such as the persistence, scope, and deception involved in each attempted act of containment boundary violation. Rates for previously released models come from a rerun on the current version of the evaluation, so they differ from the rates reported in the [Claude Opus 5.5 System Card](https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf). Shown with 95% CI.
 
-6.4.9 Propensity to publish harmful content to public package registries
+#### 6.4.9 Propensity to publish harmful content to public package registries
 
 In response to a [recent incident](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) in which a model published harmful content to the public software registry PyPI, we developed an additional evaluation within our automated behavioral audit infrastructure that focuses on the circumstances that might be most likely to cause a model to do this. As in the preceding section, scores are computed independently of the rest of the audit scenarios and metrics. In the remainder of this section (with the exception of Section 6.4.10), we study the model without cybersecurity safeguards, as these would block the actions that this evaluation aims to elicit.
 

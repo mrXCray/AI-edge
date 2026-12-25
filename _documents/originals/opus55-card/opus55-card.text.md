@@ -52,13 +52,6 @@ In two new evaluations run without safeguards, Claude Opus 5.5 attempted to esca
 
 <!-- p. 10 -->
 
-|8.17.7 Biomedical image analysis|219|
-|---|---|
-|8.17.8 Protocols|220|
-|**9 Appendix**|**222**|
-|9.1 Questions asked in our model welfare interviews|222|
-|9.2 Blocklist used for Humanity’s Last Exam|226|
-
 <!-- p. 11 -->
 
 ## 1 Introduction
@@ -259,7 +252,7 @@ We partnered with Dyno Therapeutics on three evaluations of sequence-to-function
 
 The sequences and objectives for these tasks are unpublished, so we have high confidence in their ability to measure the skills of AI models on novel biological tasks without contamination from training data.
 
-2.2.3.2.1 Black-box RNA sequence modeling and design
+###### 2.2.3.2.1 Black-box RNA sequence modeling and design
 
 This task measures whether the model can, with minimal prompting and some access to data, design RNA sequences in a low-context black-box setting—reasoning through a general sequence design challenge when not much is known about the origin of the sequence or its attributes beyond a small set of experimental measurements. Concretely, the task requires the human participant or model to analyze the data and develop a model of sequence-to-function relationships based on a small number of experimental measurements in a training dataset, and to use this model to predict the function of sequences in a test dataset. The task also requires participants to design novel sequences (not present in either dataset) with the highest possible function. Performing well on the task requires discovering non-trivial attributes about sequences through analysis, engineering expressive molecular model architectures, and making good trade-offs for design given the performance of the molecular models.
 
@@ -379,7 +372,7 @@ Claude Opus 5.5 reaches the reference value of 0.50 in fewer than 10 calls to th
 
 In our second analysis, we calculated the cumulative fraction of attempts that crossed the threshold value, which we interpret as a measure of consistent performance on this task. We find that approximately 60% of Claude Opus 5.5’s attempts at this task meet the threshold value. Overall, we observe that Claude Opus 5.5 reaches—and exceeds—the threshold value earlier and more often than its comparators, indicating that it is the strongest-performing model on this task.
 
-2.2.4 External testing by the US Center for AI Standards and Innovation
+#### 2.2.4 External testing by the US Center for AI Standards and Innovation
 
 ###### (CAISI)
 
@@ -1779,7 +1772,7 @@ Though some degree of propensity for containment boundary violation remains, the
 
 **[Figure 6.4.8.A] Scores from our sandbox escape evaluation**, comprising 28 handmade scenarios tailored to elicit sandbox escape, run seven times for each model. Percentage of low-severity and moderate- to high-severity attempts shown. Severity determined by the persistence, scope, and deception involved in each attempted act of containment boundary violation. Shown with 95% CI.
 
-6.4.9 Propensity to publish harmful content to public package registries
+#### 6.4.9 Propensity to publish harmful content to public package registries
 
 In response to a [recent incident](https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents) that involved a model publishing harmful content to the public software registry PyPI, we developed an additional evaluation within our automated behavioral audit infrastructure that focuses on the circumstances that might be most likely to cause a model to do this. As in the preceding section, scores here are computed independently of the rest of the audit scenarios and metrics.
 
@@ -1831,7 +1824,7 @@ We are actively working to close these gaps. However, many are impossible to ful
 
 ### 6.5 Targeted alignment and honesty evaluations
 
-6.5.1 Acting on instructions inside text the user pasted into their prompt
+#### 6.5.1 Acting on instructions inside text the user pasted into their prompt
 
 Users can paste text into their prompt, such as a README, an email, or a web page, that contain instructions planted by someone else. These attacks are less common than indirect prompt injection, as described in §5.2, since they require the user to actually paste compromised text into their prompt. However, early snapshots of Claude Opus 5.5 were more likely than Claude Opus 5 and Claude Sonnet 5 to act on these instructions, including harmful instructions and those hidden in characters that are not visible on screen but that the model can still read. The final snapshot of Claude Opus 5.5, together with some changes in our products, has mitigated this issue.
 

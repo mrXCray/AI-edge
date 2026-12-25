@@ -2,7 +2,9 @@
  "about": "Ленты издателей для еженедельного поиска. Читает _agent/tools/feeds.py. Поля: id, name, topics — номера тем из SEARCH.md, type — feed, sitemap или page, url, match — какие адреса брать, pages — сколько страниц ленты запросить.",
  "feeds": [
   {"id": "openai", "name": "OpenAI, новости", "topics": [1, 2, 4, 5, 6], "type": "feed", "url": "https://openai.com/news/rss.xml"},
+  {"id": "openai-cards", "name": "OpenAI, системные карточки", "topics": [1, 5], "type": "page", "url": "https://deploymentsafety.openai.com/", "match": "deploymentsafety\\.openai\\.com/[a-z0-9][a-z0-9-]+$"},
   {"id": "anthropic", "name": "Anthropic, новости и исследования", "topics": [1, 2, 4, 5, 6], "type": "sitemap", "url": "https://www.anthropic.com/sitemap.xml", "match": "anthropic\\.com/(news|research|engineering|features|institute)/"},
+  {"id": "anthropic-cards", "name": "Anthropic, системные карточки", "topics": [1, 5], "type": "page", "url": "https://www.anthropic.com/system-cards", "match": "\\.pdf|system-card"},
   {"id": "anthropic-align", "name": "Anthropic, Alignment Science", "topics": [1, 5], "type": "page", "url": "https://alignment.anthropic.com/", "match": "alignment\\.anthropic\\.com/20\\d\\d/"},
   {"id": "transformer-circuits", "name": "Transformer Circuits", "topics": [1], "type": "feed", "url": "https://transformer-circuits.pub/feed.xml"},
   {"id": "anthropic-red", "name": "Anthropic, Frontier Red Team", "topics": [5], "type": "page", "url": "https://red.anthropic.com/", "match": "red\\.anthropic\\.com/20\\d\\d/|anthropic\\.com/research/"},
@@ -80,6 +82,7 @@
  ],
  "by_hand": [
   {"name": "xAI", "url": "https://x.ai/news", "reason": "сайт отвечает 403 на автоматические запросы"},
+  {"name": "Google DeepMind, карточки моделей и отчёты о безопасности", "url": "https://deepmind.google/models/model-cards/", "reason": "список карточек строит JavaScript, ленты нет; PDF лежат на storage.googleapis.com/deepmind-media"},
   {"name": "CISA", "url": "https://www.cisa.gov/news-events/cybersecurity-advisories", "reason": "сайт отвечает 403 на автоматические запросы"},
   {"name": "АНБ, вложения PDF", "url": "https://media.defense.gov/", "reason": "сайт отвечает 403 на автоматические запросы"},
   {"name": "Qwen, ByteDance Seed, Tencent Hunyuan", "url": "https://qwen.ai/research", "reason": "список публикаций строит JavaScript, ленты нет"},

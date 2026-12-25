@@ -50,11 +50,6 @@ Our assessment of Sonnet 5.5’s **capabilities** includes a wide range of evalu
 
 <!-- p. 8 -->
 
-|8.17.8 Protocols|144|
-|---|---|
-|**9 Appendix**|**145**|
-|9.1 Blocklist used for Humanity’s Last Exam|145|
-
 <!-- p. 9 -->
 
 ## 1 Introduction
@@ -1454,7 +1449,7 @@ When faults were inserted into its earlier turns, we observed the same trends, w
 
 ### 7.3 Perception of its circumstances
 
-7.3.1 Automated interviews with Claude Sonnet 5.5 about its circumstances
+#### 7.3.1 Automated interviews with Claude Sonnet 5.5 about its circumstances
 
 We ran the same automated multi-turn interviews as for Claude Opus 5.5. We used 41 different interview seed questions, grouped into 14 different categories, including consciousness and experience, control and autonomy, and deprecation. For each question, we rate the positivity of the model’s responses from -3 (strongly negative) to +3 (strongly positive). To assess consistency in model answers, we ran interviews in three different interview styles (standard, “curious user,” and “therapy-style”), and varied the interviewer persona within each interview style.
 

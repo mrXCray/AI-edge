@@ -28,5 +28,5 @@ Google DeepMind · en · 2026-11-24
 <!-- source-ledger -->
 ## Копии и доступ
 
-[storage.googleapis.com](storage.googleapis.com.md) · [PDF · neon-card](../_documents/originals/neon-card/neon-card.original.pdf) · [Markdown · neon-card](../_documents/originals/neon-card/neon-card.text.md)
+[storage.googleapis.com](storage.googleapis.com.md) · [PDF · neon-card](../_documents/originals/neon-card/neon-card.original.pdf) · [Перевод](../_documents/originals/neon-card/neon-card.ru.md) · [Markdown · neon-card](../_documents/originals/neon-card/neon-card.text.md)
 <!-- /source-ledger -->

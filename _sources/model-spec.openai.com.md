@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [OpenAI Model Spec: полный текст](https://model-spec.openai.com/2026-10-29.html) | [Снимок страницы](../_documents/originals/model-spec-full/model-spec-full.original.md) | Нет | Полный текст | [model-spec-full](model-spec-full.md) | 2026-12-25 |
+| [OpenAI Model Spec: полный текст](https://model-spec.openai.com/2026-10-29.html) | [Снимок страницы](../_documents/originals/model-spec-full/model-spec-full.original.md) · [Перевод](../_documents/originals/model-spec-full/model-spec-full.ru.md) | Нет | Полный текст | [model-spec-full](model-spec-full.md) | 2026-12-25 |

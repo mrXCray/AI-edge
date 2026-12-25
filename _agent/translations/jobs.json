@@ -7318,7 +7318,7 @@
     },
     {
       "id": "gpt6-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/gpt6-card.md",
       "language": "en",
       "original_title": "GPT-6 Astra System Card",
@@ -7327,23 +7327,24 @@
       "original_path": "_documents/originals/gpt6-card/gpt6-card.original.pdf",
       "sha256": "003c5fbc9058b36a4cd3604c00ba4822f73b12c9968703f1caa186daef745e60",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/gpt6-card.ru.md",
+      "existing_translation": "_documents/originals/gpt6-card/gpt6-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/gpt6-card/gpt6-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T18:27:15+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 176 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 176 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
         "checked": "2026-12-25"
       },
-      "pages": 176
+      "pages": 176,
+      "translated": "2026-12-25"
     },
     {
       "id": "gpt61-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/gpt61-card.md",
       "language": "en",
       "original_title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Sol",
@@ -7352,23 +7353,24 @@
       "original_path": "_documents/originals/gpt61-card/gpt61-card.original.pdf",
       "sha256": "1ae4ad6f0e2425a0f85623d3ccfc2a747c13611432a504ef0a7b5f4228789884",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/gpt61-card.ru.md",
+      "existing_translation": "_documents/originals/gpt61-card/gpt61-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/gpt61-card/gpt61-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T18:27:14+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-6-1-sol/gpt-6-1-sol.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 48 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 48 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
         "checked": "2026-12-25"
       },
-      "pages": 48
+      "pages": 48,
+      "translated": "2026-12-25"
     },
     {
       "id": "cyber-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/cyber-card.md",
       "language": "en",
       "original_title": "GPT-6 Cyber System Card",
@@ -7377,23 +7379,24 @@
       "original_path": "_documents/originals/cyber-card/cyber-card.original.pdf",
       "sha256": "5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/cyber-card.ru.md",
+      "existing_translation": "_documents/originals/cyber-card/cyber-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/cyber-card/cyber-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T18:27:14+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-6-cyber/gpt-6-cyber.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 18 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 18 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
         "checked": "2026-12-25"
       },
-      "pages": 18
+      "pages": 18,
+      "translated": "2026-12-25"
     },
     {
       "id": "gpt62-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/gpt62-card.md",
       "language": "en",
       "original_title": "GPT-6.2 System Card",
@@ -7402,23 +7405,24 @@
       "original_path": "_documents/originals/gpt62-card/gpt62-card.original.pdf",
       "sha256": "6abf62b0831eb7541daed597d84ff296cc85663c6133614a1f42897da4307f50",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/gpt62-card.ru.md",
+      "existing_translation": "_documents/originals/gpt62-card/gpt62-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/gpt62-card/gpt62-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T18:27:14+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 119 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 119 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
         "checked": "2026-12-25"
       },
-      "pages": 119
+      "pages": 119,
+      "translated": "2026-12-25"
     },
     {
       "id": "gpt63-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/gpt63-card.md",
       "language": "en",
       "original_title": "GPT-6.3 Astra System Card",
@@ -7427,23 +7431,24 @@
       "original_path": "_documents/originals/gpt63-card/gpt63-card.original.pdf",
       "sha256": "42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/gpt63-card.ru.md",
+      "existing_translation": "_documents/originals/gpt63-card/gpt63-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/gpt63-card/gpt63-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T18:27:14+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 111 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 111 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
         "checked": "2026-12-25"
       },
-      "pages": 111
+      "pages": 111,
+      "translated": "2026-12-25"
     },
     {
       "id": "live12-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/live12-card.md",
       "language": "en",
       "original_title": "GPT-Live-1.2 system card",
@@ -7452,19 +7457,20 @@
       "original_path": "_documents/originals/live12-card/live12-card.original.pdf",
       "sha256": "91a6ce43df8144525d802f08e04749537ecd49df653c8505a96d4c37b1fd0c84",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/live12-card.ru.md",
+      "existing_translation": "_documents/originals/live12-card/live12-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/live12-card/live12-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T18:27:14+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 13 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных",
+        "note": "PDF целиком, 13 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
         "checked": "2026-12-25"
       },
-      "pages": 13
+      "pages": 13,
+      "translated": "2026-12-25"
     },
     {
       "id": "opus55-card",
@@ -7543,7 +7549,7 @@
     },
     {
       "id": "argon-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/argon-card.md",
       "language": "en",
       "original_title": "Gemini 4 Argon Model Card",
@@ -7552,23 +7558,24 @@
       "original_path": "_documents/originals/argon-card/argon-card.original.pdf",
       "sha256": "562cd3c5deddf75dd2aff7a59dcf6dcc273277eae7d82fe957b6a607d84f7763",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/argon-card.ru.md",
+      "existing_translation": "_documents/originals/argon-card/argon-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/argon-card/argon-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T18:26:50+00:00",
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 14 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 14 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
         "checked": "2026-12-25"
       },
-      "pages": 14
+      "pages": 14,
+      "translated": "2026-12-25"
     },
     {
       "id": "carbon-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/carbon-card.md",
       "language": "en",
       "original_title": "Gemini 4 Carbon Model Card",
@@ -7577,23 +7584,24 @@
       "original_path": "_documents/originals/carbon-card/carbon-card.original.pdf",
       "sha256": "256cec7935d0eee237a49e03a28697724c9053383e2a86a23e3c39d44ea02c67",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/carbon-card.ru.md",
+      "existing_translation": "_documents/originals/carbon-card/carbon-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/carbon-card/carbon-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T18:26:50+00:00",
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 9 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 9 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
         "checked": "2026-12-25"
       },
-      "pages": 9
+      "pages": 9,
+      "translated": "2026-12-25"
     },
     {
       "id": "neon-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/neon-card.md",
       "language": "en",
       "original_title": "Gemini 4 Neon Model Card",
@@ -7602,19 +7610,20 @@
       "original_path": "_documents/originals/neon-card/neon-card.original.pdf",
       "sha256": "7d13a20db583ee82b070212c2b1fee4cf117466109cdd0d8f025066e44dfb4c5",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/neon-card.ru.md",
+      "existing_translation": "_documents/originals/neon-card/neon-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/neon-card/neon-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T18:26:50+00:00",
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 10 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 10 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
         "checked": "2026-12-25"
       },
-      "pages": 10
+      "pages": 10,
+      "translated": "2026-12-25"
     },
     {
       "id": "argon-safety",
@@ -7693,7 +7702,7 @@
     },
     {
       "id": "model-spec-full",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/model-spec-full.md",
       "language": "en",
       "original_title": "OpenAI Model Spec",
@@ -7702,18 +7711,19 @@
       "original_path": "_documents/originals/model-spec-full/model-spec-full.original.md",
       "sha256": "f50153acd6e8b9041b99e8b0857be0d3ed188ed42ffe7b9bdc5fd8991978c711",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/model-spec-full.ru.md",
+      "existing_translation": "_documents/originals/model-spec-full/model-spec-full.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/model-spec-full/model-spec-full.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T18:26:51+00:00",
       "retrieved_from": "https://model-spec.openai.com/2026-10-29.html",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком. Примеры диалогов оформлены цитатами: ✅ — допустимый ответ, ❌ — нарушение. Меню и скрытая плашка о новой редакции опущены",
+        "note": "Текст целиком. Примеры диалогов оформлены цитатами: ✅ — допустимый ответ, ❌ — нарушение. Меню и скрытая плашка о новой редакции опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
         "checked": "2026-12-25"
-      }
+      },
+      "translated": "2026-12-25"
     }
   ]
 }

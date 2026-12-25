@@ -28,5 +28,5 @@ Google DeepMind · en · 2026-10-13
 <!-- source-ledger -->
 ## Копии и доступ
 
-[storage.googleapis.com](storage.googleapis.com.md) · [PDF · argon-card](../_documents/originals/argon-card/argon-card.original.pdf) · [Markdown · argon-card](../_documents/originals/argon-card/argon-card.text.md)
+[storage.googleapis.com](storage.googleapis.com.md) · [PDF · argon-card](../_documents/originals/argon-card/argon-card.original.pdf) · [Перевод](../_documents/originals/argon-card/argon-card.ru.md) · [Markdown · argon-card](../_documents/originals/argon-card/argon-card.text.md)
 <!-- /source-ledger -->

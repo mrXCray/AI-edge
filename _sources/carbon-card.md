@@ -28,5 +28,5 @@ Google DeepMind · en · 2026-11-10
 <!-- source-ledger -->
 ## Копии и доступ
 
-[storage.googleapis.com](storage.googleapis.com.md) · [PDF · carbon-card](../_documents/originals/carbon-card/carbon-card.original.pdf) · [Markdown · carbon-card](../_documents/originals/carbon-card/carbon-card.text.md)
+[storage.googleapis.com](storage.googleapis.com.md) · [PDF · carbon-card](../_documents/originals/carbon-card/carbon-card.original.pdf) · [Перевод](../_documents/originals/carbon-card/carbon-card.ru.md) · [Markdown · carbon-card](../_documents/originals/carbon-card/carbon-card.text.md)
 <!-- /source-ledger -->

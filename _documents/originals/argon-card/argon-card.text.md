@@ -227,9 +227,10 @@ We continually work to improve the coverage and robustness of our frontier safet
 
 <!-- p. 14 -->
 
-![Figure](../../../_media/argon-card/p014-1.webp)
-
-undermining human control. ML R&D acceleration We use an internal CCL not level 1: Has been used to benchmark to assess reached accelerate AI performance on complex development, resulting research engineering tasks. in AI progress Gemini 4 Argon's substantially performance remains below accelerating from our CCL threshold. historical rates. ML R&D automation CCL not level 1: Can fully reached automate the work of any team of researchers at Google focused on improving AI capabilities, with approximately comparable all-inclusive costs.
+||undermining human control.|||
+|---|---|---|---|
+||ML R&D acceleration level 1: Has been used to accelerate AI development, resulting in AI progress substantially accelerating from historical rates.|We use an internal benchmark to assess performance on complex research engineering tasks. Gemini 4 Argon's performance remains below our CCL threshold.|CCL not reached|
+||ML R&D automation level 1: Can fully automate the work of any team of researchers at Google focused on improving AI capabilities, with approximately comparable all-inclusive costs.||CCL not reached|
 
 ### Risks and Mitigations
 

@@ -28,5 +28,5 @@ OpenAI · en · 2026-09-29
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · gpt61-card](../_documents/originals/gpt61-card/gpt61-card.original.pdf) · [Markdown · gpt61-card](../_documents/originals/gpt61-card/gpt61-card.text.md)
+[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · gpt61-card](../_documents/originals/gpt61-card/gpt61-card.original.pdf) · [Перевод](../_documents/originals/gpt61-card/gpt61-card.ru.md) · [Markdown · gpt61-card](../_documents/originals/gpt61-card/gpt61-card.text.md)
 <!-- /source-ledger -->

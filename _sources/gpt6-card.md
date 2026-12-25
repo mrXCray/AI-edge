@@ -28,5 +28,5 @@ OpenAI · en · 2026-09-03
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · gpt6-card](../_documents/originals/gpt6-card/gpt6-card.original.pdf) · [Markdown · gpt6-card](../_documents/originals/gpt6-card/gpt6-card.text.md)
+[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · gpt6-card](../_documents/originals/gpt6-card/gpt6-card.original.pdf) · [Перевод](../_documents/originals/gpt6-card/gpt6-card.ru.md) · [Markdown · gpt6-card](../_documents/originals/gpt6-card/gpt6-card.text.md)
 <!-- /source-ledger -->

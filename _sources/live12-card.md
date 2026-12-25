@@ -28,5 +28,5 @@ OpenAI · en · 2026-12-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · live12-card](../_documents/originals/live12-card/live12-card.original.pdf) · [Markdown · live12-card](../_documents/originals/live12-card/live12-card.text.md)
+[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · live12-card](../_documents/originals/live12-card/live12-card.original.pdf) · [Перевод](../_documents/originals/live12-card/live12-card.ru.md) · [Markdown · live12-card](../_documents/originals/live12-card/live12-card.text.md)
 <!-- /source-ledger -->

@@ -12189,14 +12189,6 @@
     "added": "2026-12-25"
   },
   {
-    "path": "_media/argon-card/p014-1.webp",
-    "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf#page=14",
-    "sha256": "788db0ead7cf33dd0d3a54ad4db3070995c31a9612f9af36ff915e550fca7206",
-    "bytes": 454,
-    "basis": "Gemini 4 Argon Model Card · рисунок со страницы 14, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
     "path": "_media/carbon-card/p005-1.webp",
     "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf#page=5",
     "sha256": "195338df45114f115f3349aae4a0a69cf0d633e9978d2ff6b8705d2c73c5bc22",
