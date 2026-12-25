@@ -24,5 +24,5 @@ Google DeepMind · en · 2026-11-12
 <!-- source-ledger -->
 ## Копии и доступ
 
-[storage.googleapis.com](storage.googleapis.com.md) · [PDF · hydrogen-card](../_documents/originals/hydrogen-card/hydrogen-card.original.pdf) · [Markdown · hydrogen-card](../_documents/originals/hydrogen-card/hydrogen-card.text.md)
+[storage.googleapis.com](storage.googleapis.com.md) · [PDF · hydrogen-card](../_documents/originals/hydrogen-card/hydrogen-card.original.pdf) · [Перевод](../_documents/originals/hydrogen-card/hydrogen-card.ru.md) · [Markdown · hydrogen-card](../_documents/originals/hydrogen-card/hydrogen-card.text.md)
 <!-- /source-ledger -->

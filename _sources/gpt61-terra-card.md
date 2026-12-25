@@ -24,5 +24,5 @@ OpenAI · en · 2026-10-26
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · gpt61-terra-card](../_documents/originals/gpt61-terra-card/gpt61-terra-card.original.pdf) · [Markdown · gpt61-terra-card](../_documents/originals/gpt61-terra-card/gpt61-terra-card.text.md)
+[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · gpt61-terra-card](../_documents/originals/gpt61-terra-card/gpt61-terra-card.original.pdf) · [Перевод](../_documents/originals/gpt61-terra-card/gpt61-terra-card.ru.md) · [Markdown · gpt61-terra-card](../_documents/originals/gpt61-terra-card/gpt61-terra-card.text.md)
 <!-- /source-ledger -->

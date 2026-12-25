@@ -24,5 +24,5 @@ Google DeepMind · en · 2026-11-12
 <!-- source-ledger -->
 ## Копии и доступ
 
-[storage.googleapis.com](storage.googleapis.com.md) · [PDF · hydrogen-safety](../_documents/originals/hydrogen-safety/hydrogen-safety.original.pdf) · [Markdown · hydrogen-safety](../_documents/originals/hydrogen-safety/hydrogen-safety.text.md)
+[storage.googleapis.com](storage.googleapis.com.md) · [PDF · hydrogen-safety](../_documents/originals/hydrogen-safety/hydrogen-safety.original.pdf) · [Перевод](../_documents/originals/hydrogen-safety/hydrogen-safety.ru.md) · [Markdown · hydrogen-safety](../_documents/originals/hydrogen-safety/hydrogen-safety.text.md)
 <!-- /source-ledger -->

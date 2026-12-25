@@ -23,5 +23,5 @@ OpenAI · en · 2026-10-26
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · gpt61-terra](../_documents/originals/gpt61-terra/gpt61-terra.original.md)
+[openai.com](openai.com.md) · [Снимок · gpt61-terra](../_documents/originals/gpt61-terra/gpt61-terra.original.md) · [Перевод](../_documents/originals/gpt61-terra/gpt61-terra.ru.md)
 <!-- /source-ledger -->

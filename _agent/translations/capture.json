@@ -339,8 +339,8 @@
     "retrieved_at": "2026-12-25T18:38:23+00:00",
     "note": "PDF целиком, 217 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
     "text_path": "_documents/originals/argon-safety/argon-safety.text.md",
-    "text_sha256": "312f1a1cc0483066ff6df80e0a07835ba6b87ef4f850c5a2e13a6ff9c4a48663",
-    "text_bytes": 448756,
+    "text_sha256": "a0a3c6645120e6a718030dc87c0f2b6f8678cbfed53b34002ae782c4cf23e61d",
+    "text_bytes": 448768,
     "text_tool": "pymupdf4llm 2.3; ссылки, лигатуры, заголовки, разорванные таблицы и абзацы исправлены скриптом по PDF"
   },
   {
@@ -2872,8 +2872,8 @@
     "retrieved_at": "2026-12-25T19:31:24+00:00",
     "note": "PDF целиком, 78 страниц. Текстовая версия сделана скриптом, разрывы таблиц и абзацев исправлены. Рисунки сохранены отдельно",
     "text_path": "_documents/originals/hydrogen-safety/hydrogen-safety.text.md",
-    "text_sha256": "f6cce049feca74ca4db70043fe54a89b30fe646bff8fdd50b4cbb918ce1329ba",
-    "text_bytes": 135607,
+    "text_sha256": "a79950621bd400db1570e2e9698a75ac1402694d6ae93774bbf6305b77eb7cb6",
+    "text_bytes": 135692,
     "text_tool": "pymupdf4llm 2.3, ссылки, лигатуры, заголовки и разрывы исправлены скриптом"
   },
   {

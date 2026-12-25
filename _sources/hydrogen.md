@@ -24,5 +24,5 @@ Koray Kavukcuoglu · Google DeepMind · en · 2026-11-12
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.google](blog.google.md) · [deepmind.google](deepmind.google.md) · [Снимок · Google выпустила Gemini 4 Hydrogen](../_documents/originals/hydrogen/hydrogen.original.md)
+[blog.google](blog.google.md) · [deepmind.google](deepmind.google.md) · [Снимок · Google выпустила Gemini 4 Hydrogen](../_documents/originals/hydrogen/hydrogen.original.md) · [Перевод](../_documents/originals/hydrogen/hydrogen.ru.md)
 <!-- /source-ledger -->

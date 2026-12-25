@@ -24,5 +24,5 @@ Anthropic · en · 2026-10-07
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [PDF · haiku55-card](../_documents/originals/haiku55-card/haiku55-card.original.pdf) · [Markdown · haiku55-card](../_documents/originals/haiku55-card/haiku55-card.text.md)
+[www.anthropic.com](www.anthropic.com.md) · [PDF · haiku55-card](../_documents/originals/haiku55-card/haiku55-card.original.pdf) · [Перевод](../_documents/originals/haiku55-card/haiku55-card.ru.md) · [Markdown · haiku55-card](../_documents/originals/haiku55-card/haiku55-card.text.md)
 <!-- /source-ledger -->
