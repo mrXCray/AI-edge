@@ -7654,7 +7654,7 @@
     },
     {
       "id": "argon-safety",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/argon-safety.md",
       "language": "en",
       "original_title": "Gemini 4 Argon Safety & Security Report",
@@ -7663,9 +7663,9 @@
       "original_path": "_documents/originals/argon-safety/argon-safety.original.pdf",
       "sha256": "8124f1900313b733df6329433a1376ca28285c4bd8f9a276a87328ceca956adb",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/argon-safety.ru.md",
+      "existing_translation": "_documents/originals/argon-safety/argon-safety.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/argon-safety/argon-safety.ru.md",
       "articles": [
         "articles/2026/argon.md"
@@ -7674,14 +7674,15 @@
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 217 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 217 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
-      "pages": 217
+      "pages": 217,
+      "translated": "2026-12-25"
     },
     {
       "id": "carbon-safety",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/carbon-safety.md",
       "language": "en",
       "original_title": "Gemini 4 Carbon Safety & Security Report",
@@ -7690,9 +7691,9 @@
       "original_path": "_documents/originals/carbon-safety/carbon-safety.original.pdf",
       "sha256": "78179c76c34e3f6f57cbc36fc672c8fb5d15afb0209bd98a46adacebb43774eb",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/carbon-safety.ru.md",
+      "existing_translation": "_documents/originals/carbon-safety/carbon-safety.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/carbon-safety/carbon-safety.ru.md",
       "articles": [
         "articles/2026/carbon.md"
@@ -7701,14 +7702,15 @@
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 94 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 94 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
-      "pages": 94
+      "pages": 94,
+      "translated": "2026-12-25"
     },
     {
       "id": "neon-safety",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/neon-safety.md",
       "language": "en",
       "original_title": "Gemini 4 Neon Safety & Security Report",
@@ -7717,9 +7719,9 @@
       "original_path": "_documents/originals/neon-safety/neon-safety.original.pdf",
       "sha256": "f5e879d5883f44857c32b151fc7dda7c2577f5b33b71eb66adf0a043013b115b",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/neon-safety.ru.md",
+      "existing_translation": "_documents/originals/neon-safety/neon-safety.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/neon-safety/neon-safety.ru.md",
       "articles": [
         "articles/2026/neon.md"
@@ -7728,10 +7730,11 @@
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 74 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 74 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
-      "pages": 74
+      "pages": 74,
+      "translated": "2026-12-25"
     },
     {
       "id": "model-spec-full",

@@ -20,9 +20,9 @@ generated_by: pages.py
 | --- | ---: | --- |
 | Разборы | 125 | 14 недель, последняя [2026-W51](weeks/2026-W51.md) закрыта |
 | Цитируемые адреса | 362 | с копией 357, без копии 5, отложено по правам 0 |
-| Переводы на русский | 262 | По объёму: полные публикации — 260, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 1 397 000 слов |
+| Переводы на русский | 265 | По объёму: полные публикации — 263, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 1 512 000 слов |
 | Источники на русском | 8 | перевод не нужен |
-| Ждут перевода | 10 | сохранены, перевода пока нет |
+| Ждут перевода | 7 | сохранены, перевода пока нет |
 | Перевод остановлен | 1 | сохранены на языке оригинала, в работу не берутся |
 | Неполные копии | 1 | перевод сделан с того, что сохранено, в число полных не входит |
 | Кандидаты в новости | 0 | адреса из поиска без окончательного решения. Всего найдено 1 213, взято в книгу 40 |
@@ -66,12 +66,10 @@ generated_by: pages.py
 | --- | --- | --- |
 | [Использование ИКТ на предприятиях Сербии](_sources/srs.md) | служебная страница: Страница портала статистики: заголовок, новость, три показателя и список наборов данных. Сами таблицы сохранены как srs-data | [перевод](_documents/originals/srs/srs.ru.md) |
 
-## Ждут перевода · 10
+## Ждут перевода · 7
 
 | Оригинал | Где используется | Слов |
 | --- | --- | ---: |
-| [Gemini 4 Argon Safety & Security Report](_documents/originals/argon-safety/argon-safety.original.pdf) | [Отчёт о безопасности Gemini 4 Argon](_sources/argon-safety.md) | 66 094 |
-| [Gemini 4 Carbon Safety & Security Report](_documents/originals/carbon-safety/carbon-safety.original.pdf) | [Отчёт о безопасности Gemini 4 Carbon](_sources/carbon-safety.md) | 25 153 |
 | [Addendum to GPT-6 Astra System Card: GPT-6.1 Terra](_documents/originals/gpt61-terra-card/gpt61-terra-card.original.pdf) | [Дополнение к карточке GPT-6 Astra: GPT-6.1 Terra](_sources/gpt61-terra-card.md) | 10 590 |
 | [GPT-6.1 Terra](_documents/originals/gpt61-terra/gpt61-terra.original.md) | [OpenAI выпустила GPT-6.1 Terra](_sources/gpt61-terra.md) | 2 276 |
 | [System Card: Claude Haiku 5.5](_documents/originals/haiku55-card/haiku55-card.original.pdf) | [Системная карточка Claude Haiku 5.5](_sources/haiku55-card.md) | 38 228 |
@@ -79,7 +77,6 @@ generated_by: pages.py
 | [Gemini 4 Hydrogen Model Card](_documents/originals/hydrogen-card/hydrogen-card.original.pdf) | [Карточка модели Gemini 4 Hydrogen](_sources/hydrogen-card.md) | 2 160 |
 | [Gemini 4 Hydrogen Safety & Security Report](_documents/originals/hydrogen-safety/hydrogen-safety.original.pdf) | [Отчёт о безопасности Gemini 4 Hydrogen](_sources/hydrogen-safety.md) | 19 693 |
 | [Introducing Gemini 4 Hydrogen](_documents/originals/hydrogen/hydrogen.original.md) | [Google выпустила Gemini 4 Hydrogen](_sources/hydrogen.md) | 3 786 |
-| [Gemini 4 Neon Safety & Security Report](_documents/originals/neon-safety/neon-safety.original.pdf) | [Отчёт о безопасности Gemini 4 Neon](_sources/neon-safety.md) | 18 069 |
 
 ## Перевод остановлен · 1
 

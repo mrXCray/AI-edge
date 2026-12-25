@@ -28,5 +28,5 @@ Google DeepMind · en · 2026-10-20
 <!-- source-ledger -->
 ## Копии и доступ
 
-[storage.googleapis.com](storage.googleapis.com.md) · [PDF · argon-safety](../_documents/originals/argon-safety/argon-safety.original.pdf) · [Markdown · argon-safety](../_documents/originals/argon-safety/argon-safety.text.md)
+[storage.googleapis.com](storage.googleapis.com.md) · [PDF · argon-safety](../_documents/originals/argon-safety/argon-safety.original.pdf) · [Перевод](../_documents/originals/argon-safety/argon-safety.ru.md) · [Markdown · argon-safety](../_documents/originals/argon-safety/argon-safety.text.md)
 <!-- /source-ledger -->

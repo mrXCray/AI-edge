@@ -28,5 +28,5 @@ Google DeepMind · en · 2026-11-24
 <!-- source-ledger -->
 ## Копии и доступ
 
-[storage.googleapis.com](storage.googleapis.com.md) · [PDF · neon-safety](../_documents/originals/neon-safety/neon-safety.original.pdf) · [Markdown · neon-safety](../_documents/originals/neon-safety/neon-safety.text.md)
+[storage.googleapis.com](storage.googleapis.com.md) · [PDF · neon-safety](../_documents/originals/neon-safety/neon-safety.original.pdf) · [Перевод](../_documents/originals/neon-safety/neon-safety.ru.md) · [Markdown · neon-safety](../_documents/originals/neon-safety/neon-safety.text.md)
 <!-- /source-ledger -->

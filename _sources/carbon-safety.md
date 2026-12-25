@@ -28,5 +28,5 @@ Google DeepMind · en · 2026-11-10
 <!-- source-ledger -->
 ## Копии и доступ
 
-[storage.googleapis.com](storage.googleapis.com.md) · [PDF · carbon-safety](../_documents/originals/carbon-safety/carbon-safety.original.pdf) · [Markdown · carbon-safety](../_documents/originals/carbon-safety/carbon-safety.text.md)
+[storage.googleapis.com](storage.googleapis.com.md) · [PDF · carbon-safety](../_documents/originals/carbon-safety/carbon-safety.original.pdf) · [Перевод](../_documents/originals/carbon-safety/carbon-safety.ru.md) · [Markdown · carbon-safety](../_documents/originals/carbon-safety/carbon-safety.text.md)
 <!-- /source-ledger -->
