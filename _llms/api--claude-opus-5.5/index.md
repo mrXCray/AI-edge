@@ -6,7 +6,12 @@ id: api--claude-opus-5.5
 name: Claude Opus 5.5
 author: Anthropic
 info_url: https://spicyapi.ai/changelog
-research: []
+research:
+- articles/2026/opus55.md
+- articles/2026/sonnet55.md
+- articles/2026/fable52.md
+- articles/2026/aisi-monitor.md
+- articles/2026/metr-q4.md
 repositories: []
 parameters:
   total_b: null
@@ -32,6 +37,21 @@ history:
   event: provider_update
   provider: Kie.ai
   detail: 'Длительные агентные задачи: контекст в миллион токенов, до 128 тысяч токенов ответа.'
+- date: '2026-09-22'
+  event: related_publication
+  note: articles/2026/opus55.md
+- date: '2026-09-28'
+  event: related_publication
+  note: articles/2026/sonnet55.md
+- date: '2026-11-09'
+  event: related_publication
+  note: articles/2026/fable52.md
+- date: '2026-12-02'
+  event: related_publication
+  note: articles/2026/aisi-monitor.md
+- date: '2026-11-20'
+  event: related_publication
+  note: articles/2026/metr-q4.md
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
@@ -57,3 +77,11 @@ providers:
 - [2026-09-28](../../catalog/services/2026-W40.md) · [SpicyAPI](../../_sources/spicy.md) · Новая языковая модель.
 - [2026-09-28](../../catalog/services/2026-W40.md) · [Kie.ai](../../_sources/kie-log.md) · Длительные агентные задачи: контекст в миллион токенов, до 128 тысяч токенов ответа. [Документация по анонсу](https://docs.kie.ai/market/claude/claude-opus-5-5)
 - [2026-10-04](../../catalog/services/2026-W40.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
+
+## Упоминания и исследования
+
+- 2026-09-22 · [Claude Opus 5.5 дешевле на 40% и лучше отчитывается о работе, но за опасными темами стоит другая модель](../../articles/2026/opus55.md)
+- 2026-09-28 · [Claude Sonnet 5.5 обгоняет Opus, но только на самом дорогом уровне рассуждений](../../articles/2026/sonnet55.md)
+- 2026-11-09 · [Claude Fable 5.2 сутками ведёт большие проекты, но для начала Anthropic советует Opus](../../articles/2026/fable52.md)
+- 2026-12-02 · [AISI: новые модели реже показывают ход рассуждений и лучше скрывают действия от наблюдателя](../../articles/2026/aisi-monitor.md)
+- 2026-11-20 · [METR: длина задач, с которыми справляется ИИ, удваивается примерно за 3,6 месяца](../../articles/2026/metr-q4.md)

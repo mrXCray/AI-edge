@@ -6,7 +6,8 @@ id: api--gemini-4-neon
 name: Gemini 4 Neon
 author: Google
 info_url: https://spicyapi.ai/changelog
-research: []
+research:
+- articles/2026/neon.md
 repositories: []
 parameters:
   total_b: null
@@ -27,6 +28,9 @@ history:
   event: provider_update
   provider: Kie.ai
   detail: Заявлен контекст в миллион токенов.
+- date: '2026-11-18'
+  event: related_publication
+  note: articles/2026/neon.md
 sources:
 - https://spicyapi.ai/changelog
 - https://kie.ai/changelog
@@ -50,3 +54,7 @@ providers:
 - [2026-11-19](../../catalog/services/2026-W47.md) · [SpicyAPI](../../_sources/spicy.md) · Новые модели диалога, аватаров и видео.
 
 - [2026-11-19](../../catalog/services/2026-W47.md) · [Kie.ai](../../_sources/kie-log.md) · Заявлен контекст в миллион токенов. [Документация по анонсу](https://docs.kie.ai/market/gemini/gemini-4-neon)
+
+## Упоминания и исследования
+
+- 2026-11-18 · [Gemini 4 Neon почти догнала старшую модель за меньшую цену, но половину успеха делает обвязка](../../articles/2026/neon.md)

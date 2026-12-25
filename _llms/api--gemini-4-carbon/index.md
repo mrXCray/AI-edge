@@ -8,6 +8,8 @@ author: Google
 info_url: https://kie.ai/changelog
 research:
 - articles/2026/pplx-harness.md
+- articles/2026/carbon.md
+- articles/2026/neon.md
 repositories: []
 parameters:
   total_b: null
@@ -31,6 +33,12 @@ history:
 - date: '2026-12-17'
   event: related_publication
   note: articles/2026/pplx-harness.md
+- date: '2026-10-28'
+  event: related_publication
+  note: articles/2026/carbon.md
+- date: '2026-11-18'
+  event: related_publication
+  note: articles/2026/neon.md
 sources:
 - https://kie.ai/changelog
 - https://docs.kie.ai/market/gemini/gemini-4-carbon
@@ -57,3 +65,5 @@ providers:
 ## Упоминания и исследования
 
 - 2026-12-17 · [Perplexity сократила набор инструментов агента втрое и снизила расход токенов](../../articles/2026/pplx-harness.md)
+- 2026-10-28 · [Gemini 4 Carbon стала сильнее в поиске уязвимостей, и Google снова начала с защитников](../../articles/2026/carbon.md)
+- 2026-11-18 · [Gemini 4 Neon почти догнала старшую модель за меньшую цену, но половину успеха делает обвязка](../../articles/2026/neon.md)

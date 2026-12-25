@@ -20,6 +20,7 @@ related:
 - articles/2026/copilot.md
 - articles/2026/federated.md
 - articles/2026/istat.md
+- articles/2026/ai-economy.md
 text_type: original_analysis_ru
 revised: '2026-12-21'
 ---
@@ -77,6 +78,7 @@ revised: '2026-12-21'
 - [Как Kimi K3.1 Pro дошла до GitHub Copilot](copilot.md)
 - [Федеративное обучение с проверяемой обработкой на сервере](federated.md)
 - [В Италии ИИ применяют 29,5% предприятий с десятью и более занятыми](istat.md)
+- [Производительность в отраслях с ИИ растёт быстрее, а разрыв между компаниями превысил восьмикратный](ai-economy.md)
 
 ## Источники
 

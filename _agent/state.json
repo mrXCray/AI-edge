@@ -34,7 +34,7 @@
       "events": 1
     },
     "2026-W39": {
-      "articles": 5,
+      "articles": 7,
       "models": 395,
       "papers": 2104,
       "events": 11,
@@ -43,7 +43,7 @@
       "kie_new_routes": 2
     },
     "2026-W40": {
-      "articles": 3,
+      "articles": 9,
       "models": 141,
       "papers": 3017,
       "events": 13,
@@ -60,7 +60,7 @@
       "kie_events": 2
     },
     "2026-W42": {
-      "articles": 4,
+      "articles": 5,
       "models": 233,
       "papers": 2364,
       "events": 10,
@@ -78,7 +78,7 @@
       "additional_hf": 24797
     },
     "2026-W44": {
-      "articles": 4,
+      "articles": 6,
       "models": 244,
       "papers": 2009,
       "events": 11,
@@ -87,7 +87,7 @@
       "kie_new_routes": 1
     },
     "2026-W45": {
-      "articles": 4,
+      "articles": 5,
       "models": 222,
       "papers": 2051,
       "events": 13,
@@ -96,7 +96,7 @@
       "additional_hf": 23593
     },
     "2026-W46": {
-      "articles": 4,
+      "articles": 5,
       "models": 255,
       "papers": 1568,
       "events": 10,
@@ -105,7 +105,7 @@
       "additional_hf": 24087
     },
     "2026-W47": {
-      "articles": 5,
+      "articles": 10,
       "models": 276,
       "papers": 2053,
       "events": 9,
@@ -124,7 +124,7 @@
       "additional_hf": 32524
     },
     "2026-W49": {
-      "articles": 11,
+      "articles": 16,
       "models": 280,
       "papers": 2659,
       "events": 5,
@@ -133,7 +133,7 @@
       "additional_hf": 25383
     },
     "2026-W50": {
-      "articles": 8,
+      "articles": 12,
       "models": 339,
       "papers": 2248,
       "events": 6,
@@ -143,7 +143,7 @@
       "kie_new_routes": 1
     },
     "2026-W51": {
-      "articles": 30,
+      "articles": 33,
       "models": 375,
       "papers": 4750,
       "events": 14,
@@ -204,7 +204,7 @@
     "next_week_entries": 2
   },
   "current_totals": {
-    "articles": 95,
+    "articles": 125,
     "week_indexes": 14,
     "models_and_routes": 3384,
     "arxiv_ids": 31908,
@@ -212,7 +212,7 @@
     "provider_events": 192,
     "primary_search_queries": 216,
     "search_hits_before_deduplication": 2285,
-    "source_cards": 159,
+    "source_cards": 210,
     "unverified_search_links": 47,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
@@ -237,26 +237,26 @@
       "late_rows_before_2026_12_20T21_00Z": 0
     }
   },
-  "last_review": "2026-12-23",
+  "last_review": "2026-12-25",
   "source_registry": {
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-25",
     "index": "_sources/DOMAINS.md",
-    "domains": 107,
-    "addresses": 2923,
+    "domains": 124,
+    "addresses": 3165,
     "included_ghlists_csv": 2096,
-    "with_local_copy": 2916,
+    "with_local_copy": 3158,
     "failed": 4,
     "confirmed_paid": 0,
     "payment_unknown": 7,
     "new_distinct_snapshots": 91,
-    "originals_commit": "3417990672e3f521c360907c29b55e9238fd0ec2",
+    "originals_commit": "f141906f1fee9c61980d6c1982c1a58693d3519f",
     "translation_jobs": "_agent/translations/jobs.json",
     "ready": 1,
     "local_hourly_csv": 2096,
     "local_catalog_files": 30,
     "metadata_only": 33,
     "rights_pending": 0,
-    "latest_capture_commit": "0a1bb2192c2af780d4754575f6bca372627e52e5"
+    "latest_capture_commit": "f141906f1fee9c61980d6c1982c1a58693d3519f"
   },
   "civitai_w51": {
     "models": 3799,
@@ -273,21 +273,22 @@
   "archive": {
     "as_of": "2026-12-25",
     "tool": "_agent/tools/archive.py",
-    "cited_addresses": 287,
+    "cited_addresses": 338,
     "cited_without_copy": 4,
-    "pdf_text_versions": 27,
+    "pdf_text_versions": 31,
     "translations_index": "_translations/README.md",
     "translation_jobs": {
-      "translated": 200,
+      "translated": 248,
       "catalog": 11,
       "duplicate": 3,
       "russian": 8,
       "unavailable": 4,
-      "stopped": 1
+      "stopped": 1,
+      "ready": 1
     },
     "accepted_2026_12_21": 68,
     "original_check": {
-      "complete": 199,
+      "complete": 247,
       "boilerplate": 1
     },
     "held_for_rights": [],
@@ -296,7 +297,7 @@
       "retry-4-unverified-pages"
     ],
     "translations_cover": {
-      "full": 198,
+      "full": 247,
       "flawed": 1,
       "readme": 1,
       "abstract_kept_separately": 2

@@ -22,7 +22,7 @@ Koray Kavukcuoglu · Google DeepMind · en · 2026-09-30
 
 ## Разборы
 
-Разбор готовится.
+- [Google открыла Gemini 4 Argon сначала защитникам и только через две недели остальным](../articles/2026/argon.md)
 
 <!-- source-ledger -->
 ## Копии и доступ

@@ -17,6 +17,7 @@ related:
 - articles/2026/bacs.md
 - articles/2026/ncsc-hr.md
 - articles/2026/agent-attacks.md
+- articles/2026/ncsc-step.md
 text_type: original_analysis_ru
 ---
 
@@ -82,6 +83,7 @@ text_type: original_analysis_ru
 - [Швейцария подтвердила применение ИИ-агентов в атаках](bacs.md)
 - [Хорватия подтвердила атаки с ИИ-агентами: приёмы старые, времени меньше](ncsc-hr.md)
 - [Что меняется в реагировании на атаки с автономными агентами](agent-attacks.md)
+- [NCSC просит пересмотреть все оценки киберрисков, сделанные в 2025 году и раньше](ncsc-step.md)
 
 ## Источники
 

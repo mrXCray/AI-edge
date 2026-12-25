@@ -23,6 +23,7 @@ related:
 - articles/2026/monitoring.md
 - articles/2026/rogue-ai.md
 - articles/2026/agent-incident-reports.md
+- articles/2026/si-incident-practices.md
 text_type: original_analysis_ru
 ---
 
@@ -97,6 +98,7 @@ text_type: original_analysis_ru
 - [OpenAI сразу замечает около 80% реальных инцидентов со своими агентами](monitoring.md)
 - [Почему агенту для инцидента достаточно штатных прав](rogue-ai.md)
 - [Что записывать об агенте, чтобы потом разобраться в инциденте](agent-incident-reports.md)
+- [NIST, АНБ и CISA описали, что делать, если агент сам нарушил границы задания](si-incident-practices.md)
 
 ## Источники
 

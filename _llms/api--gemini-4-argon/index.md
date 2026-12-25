@@ -6,7 +6,9 @@ id: api--gemini-4-argon
 name: Gemini 4 Argon
 author: Google
 info_url: https://kovapi.com/new
-research: []
+research:
+- articles/2026/argon.md
+- articles/2026/aisi-monitor.md
 repositories: []
 parameters:
   total_b: null
@@ -27,6 +29,12 @@ history:
   event: provider_update
   provider: Kie.ai
   detail: 'Контекст в миллион токенов, вход с текстом, изображениями, видео, звуком и PDF.'
+- date: '2026-09-30'
+  event: related_publication
+  note: articles/2026/argon.md
+- date: '2026-12-02'
+  event: related_publication
+  note: articles/2026/aisi-monitor.md
 sources:
 - https://kovapi.com/new
 - https://kie.ai/changelog
@@ -49,3 +57,8 @@ providers:
 
 - [2026-10-14](../../catalog/services/2026-W42.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
 - [2026-10-14](../../catalog/services/2026-W42.md) · [Kie.ai](../../_sources/kie-log.md) · Контекст в миллион токенов, вход с текстом, изображениями, видео, звуком и PDF. [Документация по анонсу](https://docs.kie.ai/market/gemini/gemini-4-argon)
+
+## Упоминания и исследования
+
+- 2026-09-30 · [Google открыла Gemini 4 Argon сначала защитникам и только через две недели остальным](../../articles/2026/argon.md)
+- 2026-12-02 · [AISI: новые модели реже показывают ход рассуждений и лучше скрывают действия от наблюдателя](../../articles/2026/aisi-monitor.md)

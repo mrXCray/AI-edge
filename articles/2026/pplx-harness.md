@@ -19,6 +19,7 @@ related:
 - articles/2026/shadow-flow.md
 - articles/2026/budget.md
 - articles/2026/ergo.md
+- articles/2026/neon.md
 text_type: original_analysis_ru
 ---
 
@@ -84,6 +85,7 @@ Perplexity 17 декабря 2026 года выпустила новую вер�
 - [Как найти неучтённые цепочки действий агентов](shadow-flow.md)
 - [Бюджет отдельного агента в q.beyond AI Operating Suite](budget.md)
 - [Amazon открыла веса Ergo: быстрая и недорогая модель, но только для текста](ergo.md)
+- [Gemini 4 Neon почти догнала старшую модель за меньшую цену, но половину успеха делает обвязка](neon.md)
 
 ## Источники
 

@@ -22,7 +22,7 @@ Google Threat Intelligence Group · en · 2026-09-30
 
 ## Разборы
 
-Разбор готовится.
+- [Google: уязвимостей стало вдвое больше, а в атаках используют примерно одну из 431](../articles/2026/gtig-vuln.md)
 
 <!-- source-ledger -->
 ## Копии и доступ

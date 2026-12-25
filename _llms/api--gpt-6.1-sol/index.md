@@ -6,7 +6,8 @@ id: api--gpt-6.1-sol
 name: GPT-6.1 Sol
 author: OpenAI
 info_url: https://kie.ai/changelog
-research: []
+research:
+- articles/2026/gpt61-sol.md
 repositories: []
 parameters:
   total_b: null
@@ -25,6 +26,9 @@ history:
   event: provider_update
   provider: Kie.ai
   detail: 'Сложная разработка и профессиональные задачи, контекст 1 050 000 токенов.'
+- date: '2026-09-29'
+  event: related_publication
+  note: articles/2026/gpt61-sol.md
 sources:
 - https://kie.ai/changelog
 - https://docs.kie.ai/market/chat/gpt-6-1-sol
@@ -47,3 +51,7 @@ providers:
 ## История
 
 - [2026-09-30](../../catalog/services/2026-W40.md) · [Kie.ai](../../_sources/kie-log.md) · Сложная разработка и профессиональные задачи, контекст 1 050 000 токенов. [Документация по анонсу](https://docs.kie.ai/market/chat/gpt-6-1-sol)
+
+## Упоминания и исследования
+
+- 2026-09-29 · [GPT-6.1 Sol подошла к старшей модели за пятую часть цены и чаще слушается запретов](../../articles/2026/gpt61-sol.md)

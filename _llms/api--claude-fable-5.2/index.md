@@ -6,7 +6,8 @@ id: api--claude-fable-5.2
 name: Claude Fable 5.2
 author: Anthropic
 info_url: https://spicyapi.ai/changelog
-research: []
+research:
+- articles/2026/fable52.md
 repositories: []
 parameters:
   total_b: null
@@ -28,6 +29,9 @@ history:
   provider: KovAPI
   version: null
   detail: Позиция в календаре запусков платформы
+- date: '2026-11-09'
+  event: related_publication
+  note: articles/2026/fable52.md
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
@@ -50,3 +54,7 @@ providers:
 
 - [2026-11-19](../../catalog/services/2026-W47.md) · [SpicyAPI](../../_sources/spicy.md) · Новые модели диалога, аватаров и видео.
 - [2026-11-22](../../catalog/services/2026-W47.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
+
+## Упоминания и исследования
+
+- 2026-11-09 · [Claude Fable 5.2 сутками ведёт большие проекты, но для начала Anthropic советует Opus](../../articles/2026/fable52.md)

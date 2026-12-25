@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-25 в реестре 3136 адресов по 123 доменам. Ссылок с локальным файлом, включая метаданные — 3129. Без файла — 7, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-25 в реестре 3165 адресов по 124 доменам. Ссылок с локальным файлом, включая метаданные — 3158. Без файла — 7, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -32,9 +32,9 @@ generated_by: domains.py
 | [blog.neurips.cc](blog.neurips.cc.md) | 1 | 1 | 0 | 0 | 0 |
 | [blog.trailofbits.com](blog.trailofbits.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [bsi-lagebericht.de](bsi-lagebericht.de.md) | 107 | 107 | 0 | 0 | 0 |
-| [cdn-dynmedia-1.microsoft.com](cdn-dynmedia-1.microsoft.com.md) | 2 | 2 | 0 | 0 | 0 |
+| [cdn-dynmedia-1.microsoft.com](cdn-dynmedia-1.microsoft.com.md) | 26 | 26 | 0 | 0 | 0 |
 | [cdn.bigmodel.cn](cdn.bigmodel.cn.md) | 1 | 1 | 0 | 0 | 0 |
-| [cdn.prod.website-files.com](cdn.prod.website-files.com.md) | 7 | 7 | 0 | 0 | 0 |
+| [cdn.prod.website-files.com](cdn.prod.website-files.com.md) | 11 | 11 | 0 | 0 | 0 |
 | [cdn.sanity.io](cdn.sanity.io.md) | 17 | 17 | 0 | 0 | 0 |
 | [civarchive.com](civarchive.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [civitai.com](civitai.com.md) | 5 | 5 | 0 | 0 | 0 |
@@ -56,6 +56,7 @@ generated_by: domains.py
 | [dserver.bundestag.de](dserver.bundestag.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [ec.europa.eu](ec.europa.eu.md) | 14 | 14 | 0 | 0 | 0 |
 | [fairs.pks.rs](fairs.pks.rs.md) | 1 | 1 | 0 | 0 | 0 |
+| [fieldeffect.com](fieldeffect.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [github.com](github.com.md) | 2184 | 2184 | 0 | 0 | 0 |
 | [habr.com](habr.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [habrastorage.org](habrastorage.org.md) | 20 | 20 | 0 | 0 | 0 |
@@ -144,7 +145,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 3136 | 3129 | 4 | 0 | 7 |
+| **Всего** | 3165 | 3158 | 4 | 0 | 7 |
 
 ## Границы учёта
 

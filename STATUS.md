@@ -18,11 +18,11 @@ generated_by: pages.py
 
 | | Сейчас | Пояснение |
 | --- | ---: | --- |
-| Разборы | 95 | 14 недель, последняя [2026-W51](weeks/2026-W51.md) закрыта |
-| Цитируемые адреса | 337 | с копией 333, без копии 4, отложено по правам 0 |
+| Разборы | 125 | 14 недель, последняя [2026-W51](weeks/2026-W51.md) закрыта |
+| Цитируемые адреса | 338 | с копией 334, без копии 4, отложено по правам 0 |
 | Переводы на русский | 248 | По объёму: полные публикации — 246, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 1 014 000 слов |
 | Источники на русском | 8 | перевод не нужен |
-| Ждут перевода | 0 | сохранены, перевода пока нет |
+| Ждут перевода | 1 | сохранены, перевода пока нет |
 | Перевод остановлен | 1 | сохранены на языке оригинала, в работу не берутся |
 | Неполные копии | 1 | перевод сделан с того, что сохранено, в число полных не входит |
 | Кандидаты в новости | 0 | адреса из поиска без окончательного решения. Всего найдено 1 213, взято в книгу 40 |
@@ -33,19 +33,19 @@ generated_by: pages.py
 
 | Неделя | Дайджест | Разборы | Источники | Переведено или на русском | Только оригинал | Без копии |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [2026-W51](weeks/2026-W51.md) | [Дайджест 14–20 декабря 2026](digest/2026-W51.md) | 30 | 51 | 44 | 3 | 3 |
-| [2026-W50](weeks/2026-W50.md) | [Дайджест 7–13 декабря 2026](digest/2026-W50.md) | 8 | 15 | 15 | 0 | 0 |
-| [2026-W49](weeks/2026-W49.md) | [Дайджест 30 ноября — 6 декабря 2026](digest/2026-W49.md) | 11 | 25 | 24 | 1 | 0 |
+| [2026-W51](weeks/2026-W51.md) | [Дайджест 14–20 декабря 2026](digest/2026-W51.md) | 33 | 56 | 48 | 4 | 3 |
+| [2026-W50](weeks/2026-W50.md) | [Дайджест 7–13 декабря 2026](digest/2026-W50.md) | 12 | 23 | 23 | 0 | 0 |
+| [2026-W49](weeks/2026-W49.md) | [Дайджест 30 ноября — 6 декабря 2026](digest/2026-W49.md) | 16 | 38 | 37 | 1 | 0 |
 | [2026-W48](weeks/2026-W48.md) | [Дайджест 23–29 ноября 2026](digest/2026-W48.md) | 9 | 27 | 21 | 6 | 0 |
-| [2026-W47](weeks/2026-W47.md) | [Дайджест 16–22 ноября 2026](digest/2026-W47.md) | 5 | 11 | 10 | 1 | 0 |
-| [2026-W46](weeks/2026-W46.md) | [Дайджест 9–15 ноября 2026](digest/2026-W46.md) | 4 | 7 | 5 | 1 | 1 |
-| [2026-W45](weeks/2026-W45.md) | [Дайджест 2–8 ноября 2026](digest/2026-W45.md) | 4 | 8 | 8 | 0 | 0 |
-| [2026-W44](weeks/2026-W44.md) | [Дайджест 26 октября — 1 ноября 2026](digest/2026-W44.md) | 4 | 7 | 7 | 0 | 0 |
+| [2026-W47](weeks/2026-W47.md) | [Дайджест 16–22 ноября 2026](digest/2026-W47.md) | 10 | 16 | 15 | 1 | 0 |
+| [2026-W46](weeks/2026-W46.md) | [Дайджест 9–15 ноября 2026](digest/2026-W46.md) | 5 | 8 | 6 | 1 | 1 |
+| [2026-W45](weeks/2026-W45.md) | [Дайджест 2–8 ноября 2026](digest/2026-W45.md) | 5 | 9 | 9 | 0 | 0 |
+| [2026-W44](weeks/2026-W44.md) | [Дайджест 26 октября — 1 ноября 2026](digest/2026-W44.md) | 6 | 9 | 9 | 0 | 0 |
 | [2026-W43](weeks/2026-W43.md) | [Дайджест 19–25 октября 2026](digest/2026-W43.md) | 4 | 7 | 6 | 1 | 0 |
-| [2026-W42](weeks/2026-W42.md) | [Дайджест 12–18 октября 2026](digest/2026-W42.md) | 4 | 8 | 8 | 0 | 0 |
+| [2026-W42](weeks/2026-W42.md) | [Дайджест 12–18 октября 2026](digest/2026-W42.md) | 5 | 10 | 10 | 0 | 0 |
 | [2026-W41](weeks/2026-W41.md) | [Дайджест 5–11 октября 2026](digest/2026-W41.md) | 3 | 5 | 4 | 1 | 0 |
-| [2026-W40](weeks/2026-W40.md) | [Дайджест 28 сентября — 4 октября 2026](digest/2026-W40.md) | 3 | 6 | 6 | 0 | 0 |
-| [2026-W39](weeks/2026-W39.md) | [Дайджест 21–27 сентября 2026](digest/2026-W39.md) | 5 | 5 | 4 | 1 | 0 |
+| [2026-W40](weeks/2026-W40.md) | [Дайджест 28 сентября — 4 октября 2026](digest/2026-W40.md) | 9 | 16 | 16 | 0 | 0 |
+| [2026-W39](weeks/2026-W39.md) | [Дайджест 21–27 сентября 2026](digest/2026-W39.md) | 7 | 7 | 6 | 1 | 0 |
 | [2026-W38](weeks/2026-W38.md) | [Дайджест 19–20 сентября 2026](digest/2026-W38.md) | 1 | 1 | 0 | 1 | 0 |
 
 «Источники» считаются по разборам недели. Каталоги и описания репозиториев не учитываются. Переводы с неполных копий входят в столбец «Переведено», их список ниже.
@@ -54,10 +54,10 @@ generated_by: pages.py
 
 | Адрес | Где цитируется | Причина | Проверено |
 | --- | --- | --- | --- |
-| [dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-](https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/) | [Каждое третье предприятие ЕС использовало ИИ в 2026 году](_sources/eu-dis.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-23 |
-| [dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upr](https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/) | [Сербский стартап Intrascope разработал платформу управления ИИ](_sources/serb.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-23 |
-| [www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manuf](https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf) | [Исследование готовности промышленности к будущему, 2026](_sources/tcs-study.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-23 |
-| [www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufact](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains) | [Рост маржи у 86% опрошенных производителей с ИИ в производстве](_sources/tcs.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-23 |
+| [dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-](https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/) | [Каждое третье предприятие ЕС использовало ИИ в 2026 году](_sources/eu-dis.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-25 |
+| [dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upr](https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/) | [Сербский стартап Intrascope разработал платформу управления ИИ](_sources/serb.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-25 |
+| [www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manuf](https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf) | [Исследование готовности промышленности к будущему, 2026](_sources/tcs-study.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-25 |
+| [www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufact](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains) | [Рост маржи у 86% опрошенных производителей с ИИ в производстве](_sources/tcs.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-25 |
 
 ## Неполные копии · 1
 
@@ -65,10 +65,11 @@ generated_by: pages.py
 | --- | --- | --- |
 | [Использование ИКТ на предприятиях Сербии](_sources/srs.md) | служебная страница: Страница портала статистики: заголовок, новость, три показателя и список наборов данных. Сами таблицы сохранены как srs-data | [перевод](_documents/originals/srs/srs.ru.md) |
 
-## Ждут перевода · 0
+## Ждут перевода · 1
 
 | Оригинал | Где используется | Слов |
 | --- | --- | ---: |
+| [Credential-stealing VBS malware references DEUTZ](_documents/originals/serdia-field/serdia-field.original.md) | [Field Effect: похититель паролей с отсылками к DEUTZ](_sources/serdia-field.md) | 955 |
 
 ## Перевод остановлен · 1
 

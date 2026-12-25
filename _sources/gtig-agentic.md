@@ -22,7 +22,7 @@ Google Threat Intelligence Group · en · 2026-11-16
 
 ## Разборы
 
-Разбор готовится.
+- [Google впервые увидела взлом, где агенты ищут и используют уязвимости без человека](../articles/2026/gtig-agentic.md)
 
 <!-- source-ledger -->
 ## Копии и доступ

@@ -18,6 +18,7 @@ related:
 - articles/2026/rogue-ai.md
 - articles/2026/agent-attacks.md
 - articles/2026/shadow-flow.md
+- articles/2026/aisi-monitor.md
 text_type: original_analysis_ru
 ---
 
@@ -78,6 +79,7 @@ METR и Redwood Research три недели искали обходы и наш
 - [Почему агенту для инцидента достаточно штатных прав](rogue-ai.md)
 - [Что меняется в реагировании на атаки с автономными агентами](agent-attacks.md)
 - [Как найти неучтённые цепочки действий агентов](shadow-flow.md)
+- [AISI: новые модели реже показывают ход рассуждений и лучше скрывают действия от наблюдателя](aisi-monitor.md)
 
 ## Источники
 

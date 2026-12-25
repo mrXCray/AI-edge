@@ -239,6 +239,7 @@ sources:
 - [NCSC UK · NCSC: как защищаться от атак агентов](ncsc-agentic.md)
 - [NCSC UK · NCSC: наступательные возможности ИИ выросли скачком](ncsc-step.md)
 - [Microsoft Security Research · Microsoft: агентный инструмент в атаке на цепочку поставок](ms-aof.md)
+- [Field Effect · Field Effect: похититель паролей с отсылками к DEUTZ](serdia-field.md)
 - [OpenAI · OpenAI выпустила GPT-6 Sol и Luna](gpt6-sol.md)
 - [OpenAI · OpenAI выпустила GPT-6.1 Sol](gpt61-sol.md)
 - [OpenAI · OpenAI выпустила GPT-6.2 Astra и Sol](gpt62.md)

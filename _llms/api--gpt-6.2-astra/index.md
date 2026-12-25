@@ -8,6 +8,8 @@ author: OpenAI
 info_url: https://kovapi.com/new
 research:
 - articles/2026/gpt63.md
+- articles/2026/aisi-cyber.md
+- articles/2026/gpt62.md
 repositories: []
 parameters:
   total_b: null
@@ -31,6 +33,12 @@ history:
 - date: '2026-12-11'
   event: related_publication
   note: articles/2026/gpt63.md
+- date: '2026-12-01'
+  event: related_publication
+  note: articles/2026/aisi-cyber.md
+- date: '2026-11-17'
+  event: related_publication
+  note: articles/2026/gpt62.md
 sources:
 - https://kovapi.com/new
 - https://kie.ai/changelog
@@ -58,3 +66,5 @@ providers:
 ## Упоминания и исследования
 
 - 2026-12-11 · [GPT-6.3 Astra работает часами и чаще идёт дальше, чем её просили](../../articles/2026/gpt63.md)
+- 2026-12-01 · [GPT-6 Astra взломала учебную сеть, куда британцы не закладывали ни одного пути взлома](../../articles/2026/aisi-cyber.md)
+- 2026-11-17 · [GPT-6.2 Astra подешевела и впервые отнесена к моделям, которые заметно ускоряют разработку ИИ](../../articles/2026/gpt62.md)

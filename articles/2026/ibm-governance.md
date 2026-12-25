@@ -18,6 +18,7 @@ related:
 - articles/2026/shadow-flow.md
 - articles/2026/titanium.md
 - articles/2026/agent-incident-reports.md
+- articles/2026/si-rmf.md
 text_type: original_analysis_ru
 ---
 
@@ -80,6 +81,7 @@ IBM продаёт системы управления ИИ, и вывод пр�
 - [Как найти неучтённые цепочки действий агентов](shadow-flow.md)
 - [Как Google оценивает результат применения ИИ в защитной разработке](titanium.md)
 - [Что записывать об агенте, чтобы потом разобраться в инциденте](agent-incident-reports.md)
+- [NIST переписывает рамку управления рисками ИИ: новые риски агентов, четыре прежние функции](si-rmf.md)
 
 ## Источники
 

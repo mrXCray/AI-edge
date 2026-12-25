@@ -24,6 +24,7 @@ related:
 - articles/2026/qwen.md
 - articles/2026/sagemaker.md
 - articles/2026/mistral.md
+- articles/2026/aisi-cyber.md
 text_type: original_analysis_ru
 revised: '2026-12-21'
 ---
@@ -77,6 +78,7 @@ vLLM описывает изменения движка: единый KV-кэш 
 - [Qwen4-35B-A3B и память за пределами активных экспертов](qwen.md)
 - [Как подбирать конфигурацию инференса для нескольких LoRA](sagemaker.md)
 - [Mistral 5 Nano и Flash требуют разной инфраструктуры](mistral.md)
+- [GPT-6 Astra взломала учебную сеть, куда британцы не закладывали ни одного пути взлома](aisi-cyber.md)
 
 ## Источники
 

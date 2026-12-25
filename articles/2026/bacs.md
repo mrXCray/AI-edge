@@ -21,6 +21,7 @@ related:
 - articles/2026/llmjacking.md
 - articles/2026/influence.md
 - articles/2026/titanium.md
+- articles/2026/serdia.md
 text_type: original_analysis_ru
 revised: '2026-12-21'
 ---
@@ -79,6 +80,7 @@ revised: '2026-12-21'
 - [Как заметить расход токенов за чужой счёт](llmjacking.md)
 - [Проверка происхождения обращений от внешних организаций](influence.md)
 - [Как Google оценивает результат применения ИИ в защитной разработке](titanium.md)
+- [Атака через обновления DEUTZ: семь версий вредоносного сценария меньше чем за два часа](serdia.md)
 
 ## Источники
 

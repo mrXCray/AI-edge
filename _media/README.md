@@ -176,3 +176,38 @@ SHA-256 `6fe449a36f8c7aed4e01cfec57dbfe44db8c964086d105595903874a56caffa1`
 Рисунки отчёта Beam вырезаны из PDF. Напечатанные на них значения выписаны таблицами в переводе.
 
 Не сохранены обложки, логотипы, портреты, ролики и фотографии из фотобанков.
+
+## Графики к пропущенным источникам, 25 декабря 2026
+
+| Папка | Что внутри | Файлов | Где стоят |
+| --- | --- | ---: | --- |
+| `ncsc-pqc/` | NCSC: переход на постквантовую криптографию нельзя откладывать | 1 | [оригинал](../_documents/originals/ncsc-pqc/ncsc-pqc.original.md), [перевод](../_documents/originals/ncsc-pqc/ncsc-pqc.ru.md) |
+| `nist-rmf2-news/` | NIST начал обсуждение SI RMF 2.0 | 1 | [оригинал](../_documents/originals/nist-rmf2-news/nist-rmf2-news.original.md), [перевод](../_documents/originals/nist-rmf2-news/nist-rmf2-news.ru.md) |
+| `gtig-vuln/` | Google: раскрытых уязвимостей за полгода стало вдвое больше | 7 | [оригинал](../_documents/originals/gtig-vuln/gtig-vuln.original.md), [перевод](../_documents/originals/gtig-vuln/gtig-vuln.ru.md) |
+| `gtig-agentic/` | Google: агентные атаки перешли значимый порог | 5 | [оригинал](../_documents/originals/gtig-agentic/gtig-agentic.original.md), [перевод](../_documents/originals/gtig-agentic/gtig-agentic.ru.md) |
+| `ms-aof/` | Microsoft: агентный инструмент в атаке на цепочку поставок | 4 | [оригинал](../_documents/originals/ms-aof/ms-aof.original.md), [перевод](../_documents/originals/ms-aof/ms-aof.ru.md) |
+| `gpt6-sol/` | OpenAI выпустила GPT-6 Sol и Luna | 11 | [оригинал](../_documents/originals/gpt6-sol/gpt6-sol.original.md), [перевод](../_documents/originals/gpt6-sol/gpt6-sol.ru.md) |
+| `gpt61-sol/` | OpenAI выпустила GPT-6.1 Sol | 10 | [оригинал](../_documents/originals/gpt61-sol/gpt61-sol.original.md), [перевод](../_documents/originals/gpt61-sol/gpt61-sol.ru.md) |
+| `gpt62/` | OpenAI выпустила GPT-6.2 Astra и Sol | 24 | [оригинал](../_documents/originals/gpt62/gpt62.original.md), [перевод](../_documents/originals/gpt62/gpt62.ru.md) |
+| `gpt6-cyber/` | OpenAI выпустила GPT-6 Cyber для проверенных защитников | 8 | [оригинал](../_documents/originals/gpt6-cyber/gpt6-cyber.original.md), [перевод](../_documents/originals/gpt6-cyber/gpt6-cyber.ru.md) |
+| `opus55/` | Anthropic выпустила Claude Opus 5.5 | 6 | [оригинал](../_documents/originals/opus55/opus55.original.md), [перевод](../_documents/originals/opus55/opus55.ru.md) |
+| `sonnet55/` | Anthropic выпустила Claude Sonnet 5.5 | 10 | [оригинал](../_documents/originals/sonnet55/sonnet55.original.md), [перевод](../_documents/originals/sonnet55/sonnet55.ru.md) |
+| `fable52/` | Anthropic выпустила Claude Fable 5.2 и Mythos 5.2 | 9 | [оригинал](../_documents/originals/fable52/fable52.original.md), [перевод](../_documents/originals/fable52/fable52.ru.md) |
+| `argon/` | Google показала Gemini 4 Argon проверенным защитникам | 9 | [оригинал](../_documents/originals/argon/argon.original.md), [перевод](../_documents/originals/argon/argon.ru.md) |
+| `carbon/` | Google анонсировала Gemini 4 Carbon | 5 | [оригинал](../_documents/originals/carbon/carbon.original.md), [перевод](../_documents/originals/carbon/carbon.ru.md) |
+| `neon/` | Google выпустила Gemini 4 Neon | 9 | [оригинал](../_documents/originals/neon/neon.original.md), [перевод](../_documents/originals/neon/neon.ru.md) |
+| `aisi-monitor/` | AISI: следить за ИИ-системами становится труднее | 3 | [оригинал](../_documents/originals/aisi-monitor/aisi-monitor.original.md), [перевод](../_documents/originals/aisi-monitor/aisi-monitor.ru.md) |
+| `aisi-zero/` | AISI: GPT-6 Astra и GPT-6.2 Astra прошли самый трудный полигон | 1 | [оригинал](../_documents/originals/aisi-zero/aisi-zero.original.md), [перевод](../_documents/originals/aisi-zero/aisi-zero.ru.md) |
+| `aisi-kimi/` | AISI: открытая Kimi K3.1 Pro сравнялась с Claude Mythos 5 на киберполигонах | 2 | [оригинал](../_documents/originals/aisi-kimi/aisi-kimi.original.md), [перевод](../_documents/originals/aisi-kimi/aisi-kimi.ru.md) |
+| `metr-q4/` | METR: возможности моделей, обзор за IV квартал 2026 года | 75 | [оригинал](../_documents/originals/metr-q4/metr-q4.original.md), [перевод](../_documents/originals/metr-q4/metr-q4.ru.md) |
+| `metr-hide/` | METR: могут ли агенты скрыть побочную задачу от контроля | 2 | [оригинал](../_documents/originals/metr-hide/metr-hide.original.md), [перевод](../_documents/originals/metr-hide/metr-hide.ru.md) |
+| `aei-dec/` | Anthropic Economic Index: «Подводные течения» | 12 | [оригинал](../_documents/originals/aei-dec/aei-dec.original.md), [перевод](../_documents/originals/aei-dec/aei-dec.ru.md) |
+| `oai-gap/` | OpenAI: разрыв между компаниями в использовании ИИ растёт | 3 | [оригинал](../_documents/originals/oai-gap/oai-gap.original.md), [перевод](../_documents/originals/oai-gap/oai-gap.ru.md) |
+| `si-rmf2/` | NIST SI RMF 2.0: проект системы управления рисками | 3 | [перевод](../_documents/originals/si-rmf2/si-rmf2.ru.md) |
+| `mddr-exec/` | Microsoft Digital Defense Report 2026: резюме | 1 | [перевод](../_documents/originals/mddr-exec/mddr-exec.ru.md) |
+| `mddr-full/` | Microsoft Digital Defense Report 2026: полный отчёт | 33 | [перевод](../_documents/originals/mddr-full/mddr-full.ru.md) |
+| `aisi-bp-monitor/` | AISI: практика контроля передовых ИИ-систем | 2 | [перевод](../_documents/originals/aisi-bp-monitor/aisi-bp-monitor.ru.md) |
+| `aisi-bp-rd/` | AISI: прозрачность автоматизации исследований ИИ | 1 | [перевод](../_documents/originals/aisi-bp-rd/aisi-bp-rd.ru.md) |
+| `aisi-bp-risk/` | AISI: описание рисков перед опасными работами | 1 | [перевод](../_documents/originals/aisi-bp-risk/aisi-bp-risk.ru.md) |
+
+Рисунки `si-rmf2`, `mddr-exec`, `mddr-full` и трёх документов AISI вырезаны из PDF. Значения с графиков выписаны таблицами в переводах.

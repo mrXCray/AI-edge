@@ -20,6 +20,7 @@ related:
 - articles/2026/bacs.md
 - articles/2026/railway.md
 - articles/2026/agent-attacks.md
+- articles/2026/gtig-agentic.md
 text_type: original_analysis_ru
 revised: '2026-12-21'
 ---
@@ -75,6 +76,7 @@ Mandiant расследовала несколько инцидентов у о�
 - [Швейцария подтвердила применение ИИ-агентов в атаках](bacs.md)
 - [Смена инфраструктуры API после двух сбоев Railway](railway.md)
 - [Что меняется в реагировании на атаки с автономными агентами](agent-attacks.md)
+- [Google впервые увидела взлом, где агенты ищут и используют уязвимости без человека](gtig-agentic.md)
 
 ## Источники
 

@@ -6,7 +6,8 @@ id: api--gpt-6.2-sol
 name: GPT-6.2 Sol
 author: OpenAI
 info_url: https://kie.ai/changelog
-research: []
+research:
+- articles/2026/gpt62.md
 repositories: []
 parameters:
   total_b: null
@@ -24,6 +25,9 @@ history:
   event: provider_update
   provider: Kie.ai
   detail: Два варианта сервиса для задач разной сложности. Для интеграции заявлен совместимый с Responses интерфейс.
+- date: '2026-11-17'
+  event: related_publication
+  note: articles/2026/gpt62.md
 sources:
 - https://kie.ai/changelog
 - https://docs.kie.ai/market/chat/gpt-6-2-sol
@@ -39,3 +43,7 @@ tags:
 [Реестр недели](../../catalog/models/2026-W47.md)
 
 - [2026-11-18](../../catalog/services/2026-W47.md) · [Kie.ai](../../_sources/kie-log.md) · Два варианта сервиса для задач разной сложности. Для интеграции заявлен совместимый с Responses интерфейс. [Документация по анонсу](https://docs.kie.ai/market/chat/gpt-6-2-sol)
+
+## Упоминания и исследования
+
+- 2026-11-17 · [GPT-6.2 Astra подешевела и впервые отнесена к моделям, которые заметно ускоряют разработку ИИ](../../articles/2026/gpt62.md)

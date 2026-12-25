@@ -6,7 +6,8 @@ id: api--claude-sonnet-5.5
 name: Claude Sonnet 5.5
 author: Anthropic
 info_url: https://spicyapi.ai/changelog
-research: []
+research:
+- articles/2026/sonnet55.md
 repositories: []
 parameters:
   total_b: null
@@ -27,6 +28,9 @@ history:
   event: provider_update
   provider: Kie.ai
   detail: 'Разработка, тексты и рабочие документы, вход с текстом и изображениями.'
+- date: '2026-09-28'
+  event: related_publication
+  note: articles/2026/sonnet55.md
 sources:
 - https://spicyapi.ai/changelog
 - https://kie.ai/changelog
@@ -49,3 +53,7 @@ providers:
 
 - [2026-09-30](../../catalog/services/2026-W40.md) · [Kie.ai](../../_sources/kie-log.md) · Разработка, тексты и рабочие документы, вход с текстом и изображениями. [Документация по анонсу](https://docs.kie.ai/market/claude/claude-sonnet-5-5)
 - [2026-10-01](../../catalog/services/2026-W40.md) · [SpicyAPI](../../_sources/spicy.md) · Добавлена модель для диалога и разработки.
+
+## Упоминания и исследования
+
+- 2026-09-28 · [Claude Sonnet 5.5 обгоняет Opus, но только на самом дорогом уровне рассуждений](../../articles/2026/sonnet55.md)

@@ -1272,6 +1272,22 @@
     "retrieved_at": "2026-12-19T23:26:59+00:00"
   },
   {
+    "id": "serdia-field",
+    "source_url": "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz",
+    "status": "verified",
+    "attempts": [],
+    "page_title": "Credential-stealing VBS malware references DEUTZ",
+    "format": "web_text",
+    "characters": 6590,
+    "response_sha256": "d2e0d8b71c87f6dd6c7b3aa22f7b39704e70605cf6d87633bf7b9f5827e9f3ff",
+    "sha256": "08f29df78ae09f0c55e072f12459defe9692a3fbb9cf180309b211e3e7e6c38b",
+    "bytes": 6592,
+    "path": "_documents/originals/serdia-field/serdia-field.original.md",
+    "retrieved_from": "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz",
+    "retrieved_at": "2026-12-25T16:33:14+00:00",
+    "note": "Текст целиком. Меню, оглавление и блоки с другими новостями опущены"
+  },
+  {
     "id": "doc-64a75e10449d",
     "source_url": "https://docs.kie.ai/market/flux3/klein-text-to-image",
     "status": "review",
@@ -2066,9 +2082,13 @@
       {
         "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
         "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-23"
+    "checked": "2026-12-25"
   },
   {
     "id": "eu-nudify",
@@ -4866,9 +4886,13 @@
       {
         "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
         "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-23"
+    "checked": "2026-12-25"
   },
   {
     "id": "si-accord",
@@ -5162,9 +5186,13 @@
       {
         "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
         "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-23"
+    "checked": "2026-12-25"
   },
   {
     "id": "tcs-cxo",
@@ -5253,9 +5281,13 @@
       {
         "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
         "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
+        "result": "http_403"
       }
     ],
-    "checked": "2026-12-23"
+    "checked": "2026-12-25"
   },
   {
     "id": "te-sla-models",
