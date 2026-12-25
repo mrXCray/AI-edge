@@ -330,7 +330,7 @@
     "attempts": [],
     "page_title": "Gemini 4 Argon Safety & Security Report",
     "format": "pdf",
-    "characters": 448673,
+    "characters": 447710,
     "response_sha256": "8124f1900313b733df6329433a1376ca28285c4bd8f9a276a87328ceca956adb",
     "sha256": "8124f1900313b733df6329433a1376ca28285c4bd8f9a276a87328ceca956adb",
     "bytes": 17378918,
@@ -339,9 +339,9 @@
     "retrieved_at": "2026-12-25T18:38:23+00:00",
     "note": "PDF целиком, 217 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
     "text_path": "_documents/originals/argon-safety/argon-safety.text.md",
-    "text_sha256": "ca4ef59fdac90674c17f51d255aa20d42db996256818f6287e61a2afef373c7c",
-    "text_bytes": 449972,
-    "text_tool": "pymupdf4llm 2.3, ссылки и лигатуры исправлены скриптом"
+    "text_sha256": "312f1a1cc0483066ff6df80e0a07835ba6b87ef4f850c5a2e13a6ff9c4a48663",
+    "text_bytes": 448756,
+    "text_tool": "pymupdf4llm 2.3; ссылки, лигатуры, заголовки, разорванные таблицы и абзацы исправлены скриптом по PDF"
   },
   {
     "id": "asi",
@@ -570,7 +570,7 @@
     "attempts": [],
     "page_title": "Gemini 4 Carbon Safety & Security Report",
     "format": "pdf",
-    "characters": 178571,
+    "characters": 177508,
     "response_sha256": "78179c76c34e3f6f57cbc36fc672c8fb5d15afb0209bd98a46adacebb43774eb",
     "sha256": "78179c76c34e3f6f57cbc36fc672c8fb5d15afb0209bd98a46adacebb43774eb",
     "bytes": 7351721,
@@ -579,9 +579,9 @@
     "retrieved_at": "2026-12-25T18:38:01+00:00",
     "note": "PDF целиком, 94 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
     "text_path": "_documents/originals/carbon-safety/carbon-safety.text.md",
-    "text_sha256": "65b708ae404052472c30fc5ba7a4bc8fbb4f7b6ed2b0993d4160d1544ea4025f",
-    "text_bytes": 179153,
-    "text_tool": "pymupdf4llm 2.3, ссылки и лигатуры исправлены скриптом"
+    "text_sha256": "78ff0b6b4152baac50b00e45a40bf72f9b1d808493720006ad02149947c7308a",
+    "text_bytes": 177825,
+    "text_tool": "pymupdf4llm 2.3; ссылки, лигатуры, заголовки, разорванные таблицы и абзацы исправлены скриптом по PDF"
   },
   {
     "id": "charm",
@@ -3635,7 +3635,7 @@
     "attempts": [],
     "page_title": "Gemini 4 Neon Safety & Security Report",
     "format": "pdf",
-    "characters": 125876,
+    "characters": 125407,
     "response_sha256": "f5e879d5883f44857c32b151fc7dda7c2577f5b33b71eb66adf0a043013b115b",
     "sha256": "f5e879d5883f44857c32b151fc7dda7c2577f5b33b71eb66adf0a043013b115b",
     "bytes": 8372169,
@@ -3644,9 +3644,9 @@
     "retrieved_at": "2026-12-25T18:38:01+00:00",
     "note": "PDF целиком, 74 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
     "text_path": "_documents/originals/neon-safety/neon-safety.text.md",
-    "text_sha256": "71fc497beb258805ff9570108e413e90dfb4bcb5cef1ade6e883368e89960735",
-    "text_bytes": 126379,
-    "text_tool": "pymupdf4llm 2.3, ссылки и лигатуры исправлены скриптом"
+    "text_sha256": "434335392f043792e5913dfea81b2333c5d3348a53975d9758236578e4abf360",
+    "text_bytes": 125649,
+    "text_tool": "pymupdf4llm 2.3; ссылки, лигатуры, заголовки, разорванные таблицы и абзацы исправлены скриптом по PDF"
   },
   {
     "id": "neto",
