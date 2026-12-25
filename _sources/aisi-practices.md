@@ -1,0 +1,31 @@
+---
+kind: source
+title: 'AISI выпустил первые технические практики для разработчиков моделей'
+added: '2026-12-25'
+author: 'UK AI Security Institute'
+language: en
+original_title: 'Towards safer frontier AI development: our first technical best practices'
+sources:
+- https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices
+tags:
+- source
+date: '2026-12-10'
+---
+
+# AISI выпустил первые технические практики для разработчиков моделей
+
+UK AI Security Institute · en · 2026-12-10
+
+[Оригинал · Towards safer frontier AI development: our first technical best practices](https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices)
+
+Объявление о трёх документах: контроль моделей, описание рисков, прозрачность автоматизации исследований.
+
+## Разборы
+
+Разбор готовится, перевод стоит в очереди.
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.aisi.gov.uk](www.aisi.gov.uk.md) · [Снимок · aisi-practices](../_documents/originals/aisi-practices/aisi-practices.original.md)
+<!-- /source-ledger -->

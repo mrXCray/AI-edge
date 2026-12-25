@@ -1,0 +1,31 @@
+---
+kind: source
+title: 'AISI: следить за ИИ-системами становится труднее'
+added: '2026-12-25'
+author: 'UK AI Security Institute'
+language: en
+original_title: 'How AI systems are becoming harder to monitor'
+sources:
+- https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor
+tags:
+- source
+date: '2026-12-02'
+---
+
+# AISI: следить за ИИ-системами становится труднее
+
+UK AI Security Institute · en · 2026-12-02
+
+[Оригинал · How AI systems are becoming harder to monitor](https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor)
+
+Измерения института: решение задач без видимых рассуждений, управление рассуждениями и уход от контроля. Данные трёх графиков сведены в таблицы.
+
+## Разборы
+
+Разбор готовится, перевод стоит в очереди.
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[www.aisi.gov.uk](www.aisi.gov.uk.md) · [Снимок · aisi-monitor](../_documents/originals/aisi-monitor/aisi-monitor.original.md)
+<!-- /source-ledger -->

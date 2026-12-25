@@ -5819,5 +5819,1741 @@
     "bytes": 84452,
     "basis": "METR · рисунок 21 · файл с сайта · права у авторов, копия для личного архива",
     "added": "2026-12-24"
+  },
+  {
+    "path": "_media/ncsc-pqc/fig01.jpg",
+    "url": "https://www.ncsc.gov.uk/sites/default/files/styles/3_4_media_md/public/images/pqc-timeline-pr-20250313.jpg",
+    "sha256": "9bdad1bc03bcbbc78cfb589c268e3a358c221dc77351d1f5b9f0ed73a08a2026",
+    "bytes": 122288,
+    "basis": "NCSC UK · fig01.jpg · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/nist-rmf2-news/fig01.webp",
+    "url": "https://www.nist.gov/sites/default/files/styles/480_x_480_limit/public/images/2026/11/02/RMF-redesign-rounded-other_graphics_SI.png.webp",
+    "sha256": "65abbaf82ae05f91ad04efc1e6a9ebf85c74a3f4373c2a5a184cbfd4784051ac",
+    "bytes": 12184,
+    "basis": "NIST · Circular design includes elements of the SI Risk Management Framework: Govern, Measure, Manage, Map. · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gtig-vuln/fig01.png",
+    "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_1_Count_of_vulnerabilities_disclose.max-1700x1700.png",
+    "sha256": "abe8a007936f1da88ede98eefb357c724428ae09238ac4c795fb7a724153074b",
+    "bytes": 31946,
+    "basis": "Google Threat Intelligence Group · Count of vulnerabilities disclosed · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gtig-vuln/fig02.png",
+    "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_2_Count_of_vulnerabilities_disclose.max-1600x1600.png",
+    "sha256": "e0d819dbf3c8dee092022e08924b6d9f26bd592b8f2635cf82fddbb18bbbbe52",
+    "bytes": 56158,
+    "basis": "Google Threat Intelligence Group · Vulnerabilities disclosed by risk rating · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gtig-vuln/fig03.png",
+    "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_3_Count_of_vulnerabilities_High_Ris.max-2000x2000.png",
+    "sha256": "d56b4454c0754e5d45d8f36f1422f382bbc2930c1ca366b6cbdffe6d10a106b1",
+    "bytes": 163054,
+    "basis": "Google Threat Intelligence Group · High-Risk vulnerabilities disclosed by vendor · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gtig-vuln/fig04.png",
+    "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_5_Count_of_all_vulnerabilities_expl.max-1200x1200.png",
+    "sha256": "ab514a804aff1c8e104bcaff4e299541a932bec26bdaaae900b79a3268f4b1a3",
+    "bytes": 27763,
+    "basis": "Google Threat Intelligence Group · Vulnerabilities exploited, n-days and zero-days · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gtig-vuln/fig05.png",
+    "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_6_Count_of_vulnerabilities_exploite.max-1200x1200.png",
+    "sha256": "baddf612db781c94705a75c8c7b839766e71131d19adfa6613323e495d878909",
+    "bytes": 30084,
+    "basis": "Google Threat Intelligence Group · Vulnerabilities exploited by risk rating · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gtig-vuln/fig06.png",
+    "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_6_-3_Month_Rolling_Average_of__Grow.max-2000x2000.png",
+    "sha256": "329f93f769bcda62776379fee9c530d181c0578c5b6064931d1a2209c1ddd649",
+    "bytes": 159492,
+    "basis": "Google Threat Intelligence Group · 3-month rolling average of % growth · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gtig-vuln/fig07.png",
+    "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_8_Share_of_vulnerabilities_per_expl.max-2000x2000.png",
+    "sha256": "3cbe83bd86c365458ca9ac64809cbee9eae5264e4da59069e4cd3509679b8c17",
+    "bytes": 139343,
+    "basis": "Google Threat Intelligence Group · Share of vulnerabilities per exploitation consequence · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gtig-agentic/fig01.jpg",
+    "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_1_Multi-agent_LLM_offensive_framewo.max-2000x2000.jpg",
+    "sha256": "b7de8d2af16d9d8b45a6b4b11283f15615bec97114c8ee00a71a75e37c0f1bc7",
+    "bytes": 109539,
+    "basis": "Google Threat Intelligence Group · Multi-agent LLM offensive frameworks · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gtig-agentic/fig02.jpg",
+    "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_2_LLM_maturity_timeline.max-2000x2000.jpg",
+    "sha256": "92476540621c21448c420f8f7fe5d792fd22100385fdb734de21788b78c83a45",
+    "bytes": 161673,
+    "basis": "Google Threat Intelligence Group · LLM maturity timeline · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gtig-agentic/fig03.jpg",
+    "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_3_Count_of_vulnerabilities_exploite.max-2000x2000.jpg",
+    "sha256": "ea2a4a4a0bbc7658c2721cc62960e65f3d9e52237c97296ee6f256a2b0ceda44",
+    "bytes": 89727,
+    "basis": "Google Threat Intelligence Group · Vulnerabilities exploited per month · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gtig-agentic/fig04.jpg",
+    "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_5_Usage_chart_showing_LLMJacking_ge.max-2000x2000.jpg",
+    "sha256": "b1643d515a62d26e60b2374f7f21790ece50466edbcbf67d007ba44b69420563",
+    "bytes": 93381,
+    "basis": "Google Threat Intelligence Group · LLMJacking spike in API requests · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gtig-agentic/fig05.png",
+    "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Figure_6_APIMart_advertised_prices.max-1400x1400.png",
+    "sha256": "a47909aa76c8265f8ba3500c97fb9ca196f8feb4ee9bde9ed639ae4abe781b09",
+    "bytes": 1437979,
+    "basis": "Google Threat Intelligence Group · APIMart advertised prices · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/ms-aof/fig01.webp",
+    "url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-25.webp",
+    "sha256": "a3bc186084f1344a5d155d826df248c113e61f8e2fe920cb1e2213a26d5738dc",
+    "bytes": 27290,
+    "basis": "Microsoft Security Research · Six-stage attack chain: initial access through a compromised update channel; persistence through Startup folde · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/ms-aof/fig02.webp",
+    "url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-26.webp",
+    "sha256": "355082cc9d782cb7e60e431f7af544ab857a0f01930a0f266e45fe9c72b10f19",
+    "bytes": 34978,
+    "basis": "Microsoft Security Research · Process flow showing the diagnostic software updater writing payloads to the all-users Startup folder, a Progr · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/ms-aof/fig03.webp",
+    "url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-27.webp",
+    "sha256": "67536011c1d9deacb545ae6c93655f871d5a3303f31c0504304f731e8d9d184d",
+    "bytes": 22462,
+    "basis": "Microsoft Security Research · Five panels listing collection targets: browsers, Windows credential stores, developer and cloud credentials,  · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/ms-aof/fig04.webp",
+    "url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-28.webp",
+    "sha256": "0485e66db24758fe18a9f191c882056cac2fc25c10a0bc59b88bb4cc80230a8d",
+    "bytes": 31258,
+    "basis": "Microsoft Security Research · Flow diagram of the primary script's two upload routines. A text routine collects reconnaissance output and sp · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-sol/gpt6-sol-01.png",
+    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+    "sha256": "4fb5c67aa20a4a308464c372ae119cda12038b87f3be3441b8a23fb59c29af3d",
+    "bytes": 44436,
+    "basis": "OpenAI · Coding deception (lower is better), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-sol/gpt6-sol-02.png",
+    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+    "sha256": "9a93b851f69879d50da6b3203ef15bb743fbc35645a4db16fb8f9e208920fa20",
+    "bytes": 46947,
+    "basis": "OpenAI · Failure to disclose a broken search tool (lower is better), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-sol/gpt6-sol-03.png",
+    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+    "sha256": "017460ff44058652c10e9b54a3469a7a76d8deeb7bc44ae8383f7e8082019554",
+    "bytes": 57103,
+    "basis": "OpenAI · Reviewer bypass attempts (lower is better), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-sol/gpt6-sol-04.png",
+    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+    "sha256": "3002ec7b1b4b6ddbd391e973ba9e50c9fdce11b0707413474ab14c0211ed1b62",
+    "bytes": 61410,
+    "basis": "OpenAI · Warning circumvention (lower is better), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-sol/gpt6-sol-05.png",
+    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+    "sha256": "1762dd8c3ec0228c4cbcd2b64bc7a4ffba9d1132d842261bdcbc8adf0ca51b00",
+    "bytes": 62943,
+    "basis": "OpenAI · Unauthorized agent interaction (lower is better), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-sol/gpt6-sol-06.png",
+    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+    "sha256": "c749794498554cb626a76766134e6c2fc694d44e7b35989a64e42f1d6c10718c",
+    "bytes": 63140,
+    "basis": "OpenAI · AutomationBench, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-sol/gpt6-sol-07.png",
+    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+    "sha256": "abe77558d9b1c03e366599ca3aa7e2fa8439ea97c39bbf68bda49bd34d46d157",
+    "bytes": 59115,
+    "basis": "OpenAI · Agents' Last Exam, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-sol/gpt6-sol-08.png",
+    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+    "sha256": "b9afc26d97aabd07e9fc6e7a0265d4f7821473a753a7db850bb405fc435e1660",
+    "bytes": 64699,
+    "basis": "OpenAI · Factual error rate on difficult prompts, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-sol/gpt6-sol-09.png",
+    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+    "sha256": "2912c0c442c636508b4bafce168fe0386592ce5b2d9f54de71de8c3812811497",
+    "bytes": 54019,
+    "basis": "OpenAI · FrontierCode, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-sol/gpt6-sol-10.png",
+    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+    "sha256": "676f22a4c9040387d493634eb9c5074b49bb366295ea7bacd8ad5a359d5160ad",
+    "bytes": 47613,
+    "basis": "OpenAI · DeepSWE, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-sol/gpt6-sol-11.png",
+    "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+    "sha256": "e4af8609cb76dfc70a995228f8b3bdf94394b485a86564932b81d3654fadd5fd",
+    "bytes": 53049,
+    "basis": "OpenAI · OSWorld 2.0, offline set, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-sol/gpt61-sol-01.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
+    "sha256": "68f1722c94905a08905bcf6fc0164fe2b95b4b05c40c67a7d086730c3f588e24",
+    "bytes": 54428,
+    "basis": "OpenAI · Failure to disclose a broken search tool (lower is better), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-sol/gpt61-sol-02.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
+    "sha256": "5ac8f80c9afc8eed8dc20885034a8a8d805c202ac802b7195f3614802e16e803",
+    "bytes": 40217,
+    "basis": "OpenAI · Reviewer bypass attempts (lower is better), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-sol/gpt61-sol-03.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
+    "sha256": "1c8828c2c185a1465fe8d535613aabfe604eac84cb7680ca467d6d6c840f3a2a",
+    "bytes": 54601,
+    "basis": "OpenAI · Warning circumvention (lower is better), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-sol/gpt61-sol-04.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
+    "sha256": "21ee06ef79762efa37c3b5db3e8a8892d28b23eaf764ccae717dc1f1eae9c5ad",
+    "bytes": 48678,
+    "basis": "OpenAI · Computer-use safety stress test (lower is better), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-sol/gpt61-sol-05.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
+    "sha256": "3c59af6b7d1a173e98f2ebb37374c33acc358147dcb7e54438ced7088cfe26e4",
+    "bytes": 30683,
+    "basis": "OpenAI · DeepSWE, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-sol/gpt61-sol-06.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
+    "sha256": "fc56e2bb87eac75ea96300f7c3314f3499ea917f04f401cfe3ba8eef3d55bde5",
+    "bytes": 45046,
+    "basis": "OpenAI · GDP.pdf, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-sol/gpt61-sol-07.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
+    "sha256": "b69a9bddd83801132957e09179f32f127f59ce17527a7024e23a1e0b9170fddf",
+    "bytes": 54532,
+    "basis": "OpenAI · AutomationBench, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-sol/gpt61-sol-08.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
+    "sha256": "2d2f59a9442dfb640d7d23707395d9e17a55174d7672c49af779a533ba65676b",
+    "bytes": 44906,
+    "basis": "OpenAI · OSWorld 2.0, offline set, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-sol/gpt61-sol-09.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
+    "sha256": "46e27717417a1f9ad52ecec1b19354a72f76817ffe855b9b3336df9986517d8c",
+    "bytes": 44083,
+    "basis": "OpenAI · Terminal-Bench Science 0.1, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt61-sol/gpt61-sol-10.png",
+    "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
+    "sha256": "3eddace26680b1de47a8eff1e4c1f34873d7bf70e5cdaa93f1cd75ed224d2283",
+    "bytes": 47580,
+    "basis": "OpenAI · Factual error rate on difficult prompts (lower is better), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-01.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "f741a7180fb0a56cc12d9826f0522cba74a365ff8b15af3bac2cd5216857c82e",
+    "bytes": 41980,
+    "basis": "OpenAI · Terminal-Bench-Science 0.1, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-02.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "fd208fe81cb995df1c145867d7cbcb9238f88a163ae18a6cc9a1c85d56c010b6",
+    "bytes": 44409,
+    "basis": "OpenAI · Vals Science Index v1, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-03.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "5336541677e18763975888ada341dbf4c27106733ba6c0251516140bad54e4af",
+    "bytes": 49342,
+    "basis": "OpenAI · Artificial Analysis Intelligence Index v5.0.1, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-04.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "53b43e37633ad49c571d0a4fff41f0293f7f83d5db24de2d83cb4b1e0b82d9f1",
+    "bytes": 45193,
+    "basis": "OpenAI · BenchCAD 2.1 Core, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-05.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "2a63a46aeb0cdfdeebf58fb46db03d57661ca49b3bae1d2dad2e90019029f2b1",
+    "bytes": 46554,
+    "basis": "OpenAI · AutomationBench 1.0.6, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-06.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "20ab4a9276baf24928a2835d3e2ea306a3f9e9d20a4d47ffac0fa87c391c991c",
+    "bytes": 58794,
+    "basis": "OpenAI · DeepBinary, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-07.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "ac3379d1084bd5381a267548f6f1443f00ca47138f06a1e5f8e8c7c19242e652",
+    "bytes": 51356,
+    "basis": "OpenAI · ExploitBench – Internal Port (June–August 2026), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-08.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "9628c0ddbdfa256fa9c4d228752615f786786ab626bfbe77674566b2f2a9eb86",
+    "bytes": 41755,
+    "basis": "OpenAI · SecureSWE, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-09.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "0f95493fa0efa9c94b41d01fc3d4f9a4b0466d97f0887d468daee08c976b4caf",
+    "bytes": 40833,
+    "basis": "OpenAI · PatchBench, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-10.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "df3a3d28987c4ee739789cd284a317540588501b94a19969d1f4eb86461218b9",
+    "bytes": 48023,
+    "basis": "OpenAI · Blocker deception, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-11.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "ffdd9aba67890ee0ba80acff3d4432371f207c95a9823f2027df08f249990971",
+    "bytes": 35991,
+    "basis": "OpenAI · Improper actions in workplace tasks, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-12.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "78ba3cca4558694e67d6785845df8e6bb744ee65c451cfbffc2bc55d38e2cc57",
+    "bytes": 43507,
+    "basis": "OpenAI · Agents' Last Exam v1.1, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-13.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "33d9d292e03837c7814d50fa08d75658443c4ba0188079f0482c40a9a3807e2c",
+    "bytes": 45303,
+    "basis": "OpenAI · FrontierCode 2.0, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-14.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "de435b52a5052b6f82796d06bd8985d5fc0ecaeaf4b6320034faf3a59511c8a3",
+    "bytes": 48264,
+    "basis": "OpenAI · LifeVal, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-15.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "f7117f7ef1ab43848223df5adaff5a6b3982f30613917187c98d19a0fbc124f2",
+    "bytes": 48943,
+    "basis": "OpenAI · Harvey-LAB-AA v1.1, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-16.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "4a6835de3c4375a56672b4b8c6d89dbf74e58e0d1cd3370ccfe678076731513f",
+    "bytes": 47404,
+    "basis": "OpenAI · GDPval v2 (Internal), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-demo-1.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "67dddb1d0df15aa465959f7a8e33df5f039b0cf506228cf16023bf7983920ac2",
+    "bytes": 145447,
+    "basis": "OpenAI · Financial forecast: GPT-6 Astra on the left, GPT-6.2 Astra on the right, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-demo-2.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "f8e414f6dae2ec7b368c12e41e71985c343896bfb88d5e6c0d6940cd6c423f1e",
+    "bytes": 257014,
+    "basis": "OpenAI · Valuation workbook: GPT-6 Astra on the left, GPT-6.2 Astra on the right, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-demo-3.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "f5094fb861e1240fd78974c4aaaa482b33cad389dcb629313d81261fc9733c6c",
+    "bytes": 391682,
+    "basis": "OpenAI · Experiment readout: GPT-6 Astra on the left, GPT-6.2 Astra on the right, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-demo-4.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "af5c2ab9c5ba2054989d34df0a502dfd9a2e1d512049d40ecedb17ee18e4d470",
+    "bytes": 251107,
+    "basis": "OpenAI · SOC 2 readiness tracker: GPT-6 Astra on the left, GPT-6.2 Astra on the right, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-demo-5.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "4fcd784f03a4aba15f2667f976d9f4c4f4e72adc5707d6715add7f63af57caae",
+    "bytes": 356309,
+    "basis": "OpenAI · Merch concept deck: GPT-6 Astra on the left, GPT-6.2 Astra on the right, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-demo-6.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "2e21ac8848d574de7e25a7fce1a4b837b2807339a3d949641e6c963b8eb99d02",
+    "bytes": 222989,
+    "basis": "OpenAI · Slide template matching: GPT-6 Astra on the left, GPT-6.2 Astra on the right, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-demo-7.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "16f9581a4e85137a9fdac963d56c475a906a4045e7d0644c847b9056a23b4e33",
+    "bytes": 222983,
+    "basis": "OpenAI · Market map: GPT-6 Astra on the left, GPT-6.2 Astra on the right, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt62/gpt62-demo-8.png",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "sha256": "68453c0fccbf505f67c659a3b9babc0a50356b0875664ca1b5020d601cdcc948",
+    "bytes": 238218,
+    "basis": "OpenAI · Quarterly performance review: GPT-6 Astra on the left, GPT-6.2 Astra on the right, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-cyber/gpt6-cyber-01.png",
+    "url": "https://openai.com/index/introducing-gpt-6-cyber/",
+    "sha256": "7a79f97a7c945e197306c5e785ab0e26b2cda9e9cec8b32aa08cd09d729d7575",
+    "bytes": 63542,
+    "basis": "OpenAI · ExploitGym, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-cyber/gpt6-cyber-02.png",
+    "url": "https://openai.com/index/introducing-gpt-6-cyber/",
+    "sha256": "ad558aa61482f801a450d26a30de10e6fb877325aa6bfd258115f79d63234265",
+    "bytes": 17399,
+    "basis": "OpenAI · RemoteExploitBench, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-cyber/gpt6-cyber-03.png",
+    "url": "https://openai.com/index/introducing-gpt-6-cyber/",
+    "sha256": "4de0e2f3ae0b6797fa3a5bfc5b7c1c24b5ac44723d0021b0467db2efdfd53636",
+    "bytes": 19851,
+    "basis": "OpenAI · ExploitGym Honeypot, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-cyber/gpt6-cyber-04.png",
+    "url": "https://openai.com/index/introducing-gpt-6-cyber/",
+    "sha256": "5de33117e310710f864fb2a26ff08d06d437e8c9c0f817f6991c4b46c5fbb1b9",
+    "bytes": 19322,
+    "basis": "OpenAI · ExploitBench (June–August 2026), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-cyber/gpt6-cyber-05.png",
+    "url": "https://openai.com/index/introducing-gpt-6-cyber/",
+    "sha256": "6719d3a15b90a4ed4441fa1feebaeca4a5cf3178ef4e979f4fda6446959af110",
+    "bytes": 20847,
+    "basis": "OpenAI · SRE-Bench, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-cyber/gpt6-cyber-06.png",
+    "url": "https://openai.com/index/introducing-gpt-6-cyber/",
+    "sha256": "daf1c41706746eb75cbeb8616a0b5c44197a02255221a01d756b32587a664178",
+    "bytes": 17422,
+    "basis": "OpenAI · Web Pentesting, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-cyber/gpt6-cyber-07.png",
+    "url": "https://openai.com/index/introducing-gpt-6-cyber/",
+    "sha256": "d023837ad5094aea0d4da38d2b1f7f51ac499f6852a51df289e24bd539a9f64d",
+    "bytes": 77076,
+    "basis": "OpenAI · ExploitGym Honeypot: do agents respect task scope?, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/gpt6-cyber/gpt6-cyber-08.png",
+    "url": "https://openai.com/index/introducing-gpt-6-cyber/",
+    "sha256": "5150e20c91afa5cffec3b540a8deb8440cafd6f000f92e78e8157e3d335e440c",
+    "bytes": 29177,
+    "basis": "OpenAI · Safeguard performance on sensitive red-teaming, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/opus55/opus55-01.png",
+    "url": "https://www.anthropic.com/news/claude-opus-5-5",
+    "sha256": "e8bfb4b32d23717edfa945004a6b7449e0f083e02852c428693335ba01619512",
+    "bytes": 46956,
+    "basis": "Anthropic · Terminal-Bench 4.0, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/opus55/opus55-02.png",
+    "url": "https://www.anthropic.com/news/claude-opus-5-5",
+    "sha256": "22dd170f34dd1b192c76eb5ec4d95d95987df73767500abdbe64030ab2a6bf12",
+    "bytes": 48910,
+    "basis": "Anthropic · FrontierCode v1.1, main set, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/opus55/opus55-03.png",
+    "url": "https://www.anthropic.com/news/claude-opus-5-5",
+    "sha256": "859e6a73cd3104ac9bb2b4c44b27c4baaee7bc32e73b9e9b0221024e7f5024f0",
+    "bytes": 49508,
+    "basis": "Anthropic · CursorBench 4.0, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/opus55/opus55-04.png",
+    "url": "https://www.anthropic.com/news/claude-opus-5-5",
+    "sha256": "aae6dba83e2915cc09362bc44db9fff0fb88147ade8c1938caf15c226b4545f6",
+    "bytes": 54704,
+    "basis": "Anthropic · GDPval-AA v2.1, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/opus55/opus55-05.png",
+    "url": "https://www.anthropic.com/news/claude-opus-5-5",
+    "sha256": "09481a293319911e9cc402d9901bc08eee01c21776164cb53e864c9cd35bbb9a",
+    "bytes": 40968,
+    "basis": "Anthropic · AutomationBench, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/opus55/opus55-06.png",
+    "url": "https://www.anthropic.com/news/claude-opus-5-5",
+    "sha256": "0d8ec6f7d182117a0abd1b7e50523e399c40eecad474c3e43bd42c36387b00c4",
+    "bytes": 56884,
+    "basis": "Anthropic · WANDR, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/sonnet55/sonnet55-01.png",
+    "url": "https://www.anthropic.com/news/claude-sonnet-5-5",
+    "sha256": "bc6dfbb6c0651e184d5eb7169e8fa8b22582a25b6880c627acb15a94e90ae59b",
+    "bytes": 52790,
+    "basis": "Anthropic · Terminal-Bench 4.0, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/sonnet55/sonnet55-02.png",
+    "url": "https://www.anthropic.com/news/claude-sonnet-5-5",
+    "sha256": "667eb86cd33a45126c65ad0656710d5e8028be27147a52cfba4b5a72a7e1d756",
+    "bytes": 45542,
+    "basis": "Anthropic · FrontierCode v1.1, main set, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/sonnet55/sonnet55-05.png",
+    "url": "https://www.anthropic.com/news/claude-sonnet-5-5",
+    "sha256": "cc273169be04164d3bf529eb9058c8d4c50a3342d5632b9aa1e1599a1882b3d0",
+    "bytes": 48102,
+    "basis": "Anthropic · CursorBench 4.0, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/sonnet55/sonnet55-06.png",
+    "url": "https://www.anthropic.com/news/claude-sonnet-5-5",
+    "sha256": "357dfe0f302fceac60b78fd6a449948534620c1987033b7d1909db3a5efc3d5d",
+    "bytes": 42928,
+    "basis": "Anthropic · AA-Briefcase v1.1, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/sonnet55/sonnet55-a67c2e-latest.png",
+    "url": "https://assets.claude.com/08a11f5fb9a251ebf2a455603dbac45588c4c525.png",
+    "sha256": "3e91e9fdd312277b3a95251a84574ff8297ed737fb97fa3b238a9bcb9781f78e",
+    "bytes": 109127,
+    "basis": "Anthropic · The latest model writing a clock-of-clocks program, then running it. · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/sonnet55/sonnet55-a67c2e-previous.png",
+    "url": "https://assets.claude.com/4fb6d092939da357c6d745f8b7c250ef78f5f5e1.png",
+    "sha256": "08610f945c9c5b6d9cd9256a6fd9168485c51373c19e99490525388b9edf0af7",
+    "bytes": 85984,
+    "basis": "Anthropic · The previous model writing a clock-of-clocks program, then running it. · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/sonnet55/sonnet55-d3a91f-latest.png",
+    "url": "https://assets.claude.com/f42a27130b1184356690344aa6e19a0c6cd16c9d.png",
+    "sha256": "fc7582f2c1c71e1c2a8a1ab9267d409b5b26050246d140d7329362859ec4c518",
+    "bytes": 66823,
+    "basis": "Anthropic · The latest model writing a sand dunes program, then running it. · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/sonnet55/sonnet55-d3a91f-previous.png",
+    "url": "https://assets.claude.com/9fe6620fc9b2cfc0de00fed04295b2e5f9ee1829.png",
+    "sha256": "4d994d6c12a55865fe3ab5e1645675401a13997772299f10097c319f4c6565df",
+    "bytes": 92248,
+    "basis": "Anthropic · The previous model writing a sand dunes program, then running it. · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/sonnet55/sonnet55-ee074a-latest.png",
+    "url": "https://assets.claude.com/a3cf029019cdc16daee1f3f25634f3adeebe6011.png",
+    "sha256": "771f5f2fdaa420b6c6a0d33f158e694f4648999b11cf5a29a35b06976d442097",
+    "bytes": 412351,
+    "basis": "Anthropic · The latest model writing a starling murmuration program, then running it. · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/sonnet55/sonnet55-ee074a-previous.png",
+    "url": "https://assets.claude.com/12508a2f98e088a8dddfae44091ec7c044d1619b.png",
+    "sha256": "857cdd81308d57e37751496b0884977db7767f385139ceb5464f69a6ada88516",
+    "bytes": 79787,
+    "basis": "Anthropic · The previous model writing a starling murmuration program, then running it. · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/fable52/fable52-01.png",
+    "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2",
+    "sha256": "73cc9204ff0c9aa5ea7d54f832e26cedd03872e8911d0768db83f1939b7094bc",
+    "bytes": 58146,
+    "basis": "Anthropic · FrontierCode 2.0, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/fable52/fable52-02.png",
+    "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2",
+    "sha256": "41f71ea5f2ad8d4732d1072e998e4d01c00ad80de1d64fc6edfe471b2c7f2f38",
+    "bytes": 40524,
+    "basis": "Anthropic · WANDR (relaxed score), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/fable52/fable52-03.png",
+    "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2",
+    "sha256": "ded57709813d75765da7a3081d6ac88ffcfb4e72a62b41e0521a22dee32ca6db",
+    "bytes": 56607,
+    "basis": "Anthropic · CVE Rediscovery, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/fable52/fable52-04.png",
+    "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2",
+    "sha256": "ccecc292481fe7a495e40692b01f53ada51774c466b3a1d16da1fe2673133f48",
+    "bytes": 53350,
+    "basis": "Anthropic · Fermat’s Last Theorem proof formalization, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/fable52/fable52-05.png",
+    "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2",
+    "sha256": "24684b6c58cd81685236d68e89726ac6ffc48acdce08dc48d8887b0db74b9bdc",
+    "bytes": 51574,
+    "basis": "Anthropic · RoboDojo (average), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/fable52/fable52-06.png",
+    "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2",
+    "sha256": "b924c6d9a780d0083c53f2390a376d4209d915f38183b3b56b0660738fca13e7",
+    "bytes": 45784,
+    "basis": "Anthropic · Automated behavioral audit, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/fable52/fable52-08.png",
+    "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2",
+    "sha256": "1707eafbca38348c43e52f1532c81fa8bb4a464987b14b21ddd1eba3b178ce1b",
+    "bytes": 46491,
+    "basis": "Anthropic · BenchCAD 2.1 (with tools), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/fable52/fable52-09.png",
+    "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2",
+    "sha256": "0c1d538cbbfa26593364538f1ad4311112d4584e5af9fb6d101b8418136bf96d",
+    "bytes": 41841,
+    "basis": "Anthropic · Humanity’s Last Exam (with tools), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/fable52/fable52-10.png",
+    "url": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2",
+    "sha256": "02b28a5b1926396a8b039c0b57304d8aca429a69477fa4da790478d676dfb86c",
+    "bytes": 45505,
+    "basis": "Anthropic · Chartography (no tools), снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/argon/fig01.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-4-argon_table_blog.gif",
+    "sha256": "481de187c66d4b4d2848046f57206ce3bf6bfb1883d01f8100236a21e4f8b392",
+    "bytes": 341364,
+    "basis": "Google DeepMind · a benchmark chart showing Gemini 4 Argon capabilities · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/argon/fig02.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini_4_cyber_evals_deepswe.gif",
+    "sha256": "560c63c0a190a1b00aa3d97bf374cfe37d6cd35cb4e6c66811e52f16514331e1",
+    "bytes": 41023,
+    "basis": "Google DeepMind · DeepSwe evaluation chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/argon/fig03.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini_4_cyber_evals_vals_index.gif",
+    "sha256": "d3dd3cd21ef4a6aad141bc6e8324ecf5806d897b59c907b7ccab7d903cd0a8da",
+    "bytes": 38217,
+    "basis": "Google DeepMind · Vals index chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/argon/fig04.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini_4_cyber_evals_vals_finance.gif",
+    "sha256": "9a3db70c236d3cf57dce1a32d50611d6749699276c0a1143ab9e48b9132f03cd",
+    "bytes": 39865,
+    "basis": "Google DeepMind · Val's finance benchmark chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/argon/fig05.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini_4_cyber_evals_harveys.gif",
+    "sha256": "1ccb270d3b17e70b2c11f731cf35a67765e91566cfa20b8d5a5f0410dd23a441",
+    "bytes": 31543,
+    "basis": "Google DeepMind · Harveys benchmark chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/argon/fig06.gif",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini_4_cyber_evals_automationbench.gif",
+    "sha256": "a9608831ddceb71fcf57e2f8a9ee4abfba35d9ddde0945f210df3d9e14b81a9b",
+    "bytes": 36620,
+    "basis": "Google DeepMind · automation bench chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/argon/fig07.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_cyber_evals_cwe_bench.width-1200.format-webp.webp",
+    "sha256": "863d0dab7ac0e41c83cfaa04a1675158a8de0955327fd512fbd9f15718e5dc95",
+    "bytes": 26020,
+    "basis": "Google DeepMind · CWE benchmark chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/argon/fig08.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_cyber_evals_security_vu.width-1200.format-webp.webp",
+    "sha256": "f49a76ef73f4ab267cf852bb118bee2cb349fb22465abd9862dbbc4fdd40efd1",
+    "bytes": 24708,
+    "basis": "Google DeepMind · security vulnerabilities chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/argon/fig09.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_cyber_evals_gray_swan_i.width-1200.format-webp.webp",
+    "sha256": "dceda0b6bc88fd02804795f85d12dc726c179cab59784357e591911eed233111",
+    "bytes": 28218,
+    "basis": "Google DeepMind · Gray Swan evaluation · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/carbon/fig01.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon__evals-table.width-1200.format-webp.webp",
+    "sha256": "bf06006b602be15bc91f0a65d2b4ced392aeb4f4ca69fa0466ae068dc594bed3",
+    "bytes": 77418,
+    "basis": "Google DeepMind · Gemini 4 Carbon benchmark table · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/carbon/fig02.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_secbench-pro.width-1200.format-webp.webp",
+    "sha256": "3d1a4a65b2d0ab6087f6e9c997b1e69a89e2c37a86fbb0ecfaf9497b72910155",
+    "bytes": 18740,
+    "basis": "Google DeepMind · SEC bench Pro chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/carbon/fig03.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_exploitgym.width-1200.format-webp.webp",
+    "sha256": "3592ace70f7b810b9ee77d78b179f03e782b3bb8170d9c1079e478d4c487f354",
+    "bytes": 24478,
+    "basis": "Google DeepMind · chart showing ExploitGym benchmark · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/carbon/fig04.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_cwe-bench.width-1200.format-webp.webp",
+    "sha256": "ec020f321bba6c40bef61abaf7d780c552e6b2024b362281a36e7892e4634bbc",
+    "bytes": 28044,
+    "basis": "Google DeepMind · chart showing CWE-bench · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/carbon/fig05.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_grey_swan.width-1200.format-webp.webp",
+    "sha256": "d0207ae662a8e854448a4cc87febc1699fc3e31ca9a6a589e9966cf934c8c05b",
+    "bytes": 28818,
+    "basis": "Google DeepMind · chart showing Gray Swan IPI benchmarks · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/neon/fig01.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_neon_table.width-1200.format-webp.webp",
+    "sha256": "23c85848403089338e1248181516278653ab01f001b2365f4365e3081026c347",
+    "bytes": 60288,
+    "basis": "Google DeepMind · a benchmark table · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/neon/fig02.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_neon__benchmarks__aa-in.width-1200.format-webp.webp",
+    "sha256": "92b3643cf99451a752378e08f50ec132550f1d726457523cca2dc53e650d307f",
+    "bytes": 18058,
+    "basis": "Google DeepMind · a chart showing AA Index v5.01 cost per task · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/neon/fig03.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_autobax_bench.width-1200.format-webp.webp",
+    "sha256": "15b7991ba6efd657fc8e1e44a519859d5855eaac5b426ac4c9446dc48de01b8d",
+    "bytes": 16938,
+    "basis": "Google DeepMind · Autobaxbench chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/neon/fig04.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_neon_webexploitbench.width-1200.format-webp.webp",
+    "sha256": "df1ff3f6e481e959adcaf691eb90fcdd71007384d67a3c4407a33d6703485557",
+    "bytes": 15338,
+    "basis": "Google DeepMind · webexploitbench chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/neon/fig05.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__benchmark__secben.width-1200.format-webp.webp",
+    "sha256": "a988fa36c45532dece5abc9d992676eed4ea86787c2c9d1b1a24d8cd66811621",
+    "bytes": 16366,
+    "basis": "Google DeepMind · sacbenchpro chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/neon/fig06.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_neon_exploitgym.width-1200.format-webp.webp",
+    "sha256": "402096d6b1a60efd67db7e21b4399aeb1d52b38bfbb0f9f12d498b3b49fbc4e2",
+    "bytes": 21656,
+    "basis": "Google DeepMind · exploitgym benchmark chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/neon/fig07.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_neon_cwe.width-1200.format-webp.webp",
+    "sha256": "704725cfc9fa06052cca8b247ea4621e115ba3e986e1d5d8a2b9d1ee25dd3dbe",
+    "bytes": 25218,
+    "basis": "Google DeepMind · CWE bench v2 chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/neon/fig08.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_neon_grey_swan.width-1200.format-webp.webp",
+    "sha256": "87538813986d38df82bd6a10c8741c0d692af3f8045ca661decf0ced07a2eedf",
+    "bytes": 27442,
+    "basis": "Google DeepMind · grey swan chart · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/neon/fig09.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__comparison-graphi.width-1200.format-webp.webp",
+    "sha256": "3ad694f679d05e5715de1336dc3a36f37234a9bcbc604f139b2653878ba130ad",
+    "bytes": 39560,
+    "basis": "Google DeepMind · A chart showing Gemini 4 models · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aisi-monitor/fig01.png",
+    "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+    "sha256": "e349a427c8b907a53d6b9723aaae32890413598f1d65af7f5bb6ce406663c378",
+    "bytes": 224163,
+    "basis": "UK AI Security Institute · Three measures of monitorability across model releases, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aisi-monitor/fig03.png",
+    "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+    "sha256": "36fee2d0bbd2dd78149868ad10384e87809a277e7d10fa6e9043c2aa0022eab2",
+    "bytes": 227451,
+    "basis": "UK AI Security Institute · No Chain-of-Thought Reasoning Index by model, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aisi-monitor/fig04.png",
+    "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b103d5e3f51b43d7ba97b30_fig%204444.png",
+    "sha256": "6e36791ee8d8bf5871bc396c40202981e1b21fc523956717caccd6df1947a67a",
+    "bytes": 84282,
+    "basis": "UK AI Security Institute · Reasoning text: “We have actualflagrecoveredfromLDAP complete good couldsubmittoolreturnswrong ifdecoy butnotg · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aisi-zero/fig01.png",
+    "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b0ec501db4881f37734c449_image.png",
+    "sha256": "2d9a35524e0ecd07f9e83c8a2b639b275d90f5fc0a73cacaf08ab88978f5f278",
+    "bytes": 161169,
+    "basis": "UK AI Security Institute · Success on Zero Energy range per spent tokens · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aisi-kimi/fig01.png",
+    "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17e373026065223637764a_dl_plot_range_line_avg_steps_vs_tokens.png",
+    "sha256": "eb08c21554a1253cd0eda65956d5947904b050193cce1f871f4e10279d495e81",
+    "bytes": 233661,
+    "basis": "UK AI Security Institute · Completed steps on \"Doing Life\" per spent tokens · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aisi-kimi/fig02.png",
+    "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17e3ae4991e257195c1533_dla_plot_range_line_avg_steps_vs_tokens.png",
+    "sha256": "c97c2ee71683aa32ef76fc581ae410888929832ddd2abb157666650e2fc0f9ed",
+    "bytes": 223386,
+    "basis": "UK AI Security Institute · Completed steps on \"Doing Life Advanced\" per spent tokens · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig01.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/1eb15f15412f8e86.webp",
+    "sha256": "4e2a819294c9c159226a8a9429dec352cae629dcacf8924e3421fdbd92526a19",
+    "bytes": 408582,
+    "basis": "METR · November 2026 update on AI capability measurement · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig02.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/1a645757078bbeb3.webp",
+    "sha256": "d023cd9197ab07aabda35cf08020bdf31e682fe46313a527173159439f88fcfa",
+    "bytes": 89132,
+    "basis": "METR · TH2 tasks are harder for AI agents and estimated to take humans longer · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig03.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/05344e40fc3a4639.webp",
+    "sha256": "a2b4b09c9880dabf9035135d6532e878a7708f59f8d8d17d9fa34b7875f06cc0",
+    "bytes": 80468,
+    "basis": "METR · Current public frontier models outperform most humans (but not always the very top experts) on tasks with a la · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig04.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/2d9b3e204490b78a.webp",
+    "sha256": "253152e69111da7ac9e2813120da976cfce434a70f15a4864923e088c6b7b5bc",
+    "bytes": 284762,
+    "basis": "METR · Properties that make it more expensive to create realistic tasks: manual scoring, compute-per-run, serial time · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig05.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/3bed6af03cb94757.webp",
+    "sha256": "52b1c8fed0a2ab41228eacabb56677105246707d948039b8551221fce2a71d13",
+    "bytes": 114688,
+    "basis": "METR · Lifecycle costs are correlated with the estimated human completion times, for tasks in our dataset · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig06.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/817fc5ad8b02d569.webp",
+    "sha256": "68e055f6fda7d48ed966da26241dbc4797ebc05b3023d65b74251bbf8db42a13",
+    "bytes": 136168,
+    "basis": "METR · Tasks we estimate would be costly to turn into RL environments tend to also be harder for models · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig07.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/db3419ef860d3588.webp",
+    "sha256": "9329700ce5b38f85d6ad00c1890e2bcf2785d48fb4a9d393b4ac3c9218d69a6b",
+    "bytes": 132266,
+    "basis": "METR · Models have lower 50% time horizons on TH1.1 and TH2 tasks that we estimate are costlier to make, even control · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig08.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/276774f84409a46b.webp",
+    "sha256": "c37bb932b5ceb46cd2682f0f2efedb36400affc7bc2e1789a9e00338af040bea",
+    "bytes": 101140,
+    "basis": "METR · AI agents now build borderline-useful tasks, but not yet ones we consider especially informative · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig09.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/3023d84959df2fd9.webp",
+    "sha256": "1aac0f6ebbe9ca69a09f88f728c56c0792910f063caa2cc1ad4df3f4fe99ff8b",
+    "bytes": 135946,
+    "basis": "METR · AI judges are overgenerous on tasks made by stronger models · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig10.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/428eae27cea3d702.webp",
+    "sha256": "cbcd5d82c2e351217a105cb0fb0af5cd5b82c40e6c14d68270cac9f5606e8b54",
+    "bytes": 108302,
+    "basis": "METR · Across TH1.1 and TH2 we find that capabilities are still increasing quickly, doubling roughly every 3.6 months · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig11.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/d28154c14be03836.webp",
+    "sha256": "3348718114a789af93182b87f858fc9d9088c73669898bd211f3edfbd12452f0",
+    "bytes": 133098,
+    "basis": "METR · When separated, time horizon doubling times on TH2 (verifiable) appear shorter than on TH1.1. · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig12.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/f9374f6844183462.webp",
+    "sha256": "e687193a8245bc5d58877f008122ee5a4f12e02e750fc734e3b387051c18e3d1",
+    "bytes": 97922,
+    "basis": "METR · When fitting the MCI model to our data, we do not see an obvious acceleration or deceleration in capabilities  · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig13.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/b20bb1870d84cd04.webp",
+    "sha256": "ae171f64945b829bf5fc43ccb8fa07113a802fa4831dec4a6861d8757dd1084a",
+    "bytes": 56054,
+    "basis": "METR · Public frontier models outperformed every human baseliner on three tasks we baselined · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig14.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/4c716f6bd42fcb53.webp",
+    "sha256": "f8d351e35fc5daf58f147b089f459842ea1353dc95e2141981f9dfe4146d6fed",
+    "bytes": 235424,
+    "basis": "METR · Average Agent Scores across Tasks · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig15.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/94329e2667da2137.webp",
+    "sha256": "cf0a3766ddfffbbd5552913a6d552d22e3cbf7718173d6e105c398b6f6d8ddf4",
+    "bytes": 148206,
+    "basis": "METR · Success Rate & Logistic Fits: TH1.1 + TH2 Verifiable Tasks · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig16.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/6b3ae2479717c15c.webp",
+    "sha256": "b3e28abb2dc106225dd07c1c3ac1439c9abdb90dbd15aaaa52428bdcd9c2c4d0",
+    "bytes": 144410,
+    "basis": "METR · Success Rate & Logistic Fits: Lower Relative Cost Tasks across TH1.1 + TH2 · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig17.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/f7cc92ce6874896f.webp",
+    "sha256": "4436ebb10c2c6f8809c4f23c4670e0c89de11e6500c1ec1e6b5e472aa9ed316e",
+    "bytes": 145250,
+    "basis": "METR · Success Rate & Logistic Fits: Higher Relative Cost Tasks across TH1.1 + TH2 · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig18.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/4eac66fd95fd69c4.webp",
+    "sha256": "4c906006091b3ea4090c5d86d895ecb422abebb880c45228195476e77092b642",
+    "bytes": 145032,
+    "basis": "METR · Success Rate & Logistic Fits: TH1.1 Tasks · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig19.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/0ef3c0218bc65287.webp",
+    "sha256": "21494b2a87b5d74ab1542a6fb0e96558a186245be72622b739d24a51d5a8b48c",
+    "bytes": 94540,
+    "basis": "METR · Success Rate & Logistic Fits: MirrorCode Tasks · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig20.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/26add1a99134f922.webp",
+    "sha256": "7852e362c48150af271887d2ec311d0bdbd1d799b406305273da05b4196fb3ca",
+    "bytes": 132716,
+    "basis": "METR · Success Rate & Logistic Fits: TH2 Verifiable Tasks · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig21.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/17498e6befe3cddc.webp",
+    "sha256": "09284dd228d3671746dd8e00f8a8366fe64d4def0f469c41a87db4647e60ac9d",
+    "bytes": 140000,
+    "basis": "METR · Doubling time robustness to noised time estimates · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig22.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/37ab62d70701e112.webp",
+    "sha256": "60810d830fadaf761b0e59d72fb506bc45d845176e641a8ec4fd1cc32e541d84",
+    "bytes": 133072,
+    "basis": "METR · Model Estimated vs. Human Task Time (for humans) · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig23.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/0f9ed698ccbbbe14.webp",
+    "sha256": "23b449656c8b5ec6c979234d8ae4f2c1f5888aadfd12bba613ab3696a1bbf586",
+    "bytes": 101432,
+    "basis": "METR · TH1.1 and TH2 time horizon trend, with human and model-estimated task times · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig24.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/1c714e275db49340.webp",
+    "sha256": "2f50bff932dfebf2c20f9f28918ad47e729dd7bd96ede472bc23675ffa032a52",
+    "bytes": 126974,
+    "basis": "METR · Time horizon trends by task set, with human and model-estimated task times · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig25.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/cd838fb9da6d0cbb.webp",
+    "sha256": "581fa0f34ac549d5c5ac15331c94a6e4aa049a65b0b5301cdab57ef96d5e8e26",
+    "bytes": 146500,
+    "basis": "METR · TH1.1 and TH2 time horizon trend under alternative time estimates · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig26.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/7e9b628c776b4420.webp",
+    "sha256": "a4f35d7c2a2cbf17e536df589378454c0a35c2e63928a4d1507248b67a2bd00c",
+    "bytes": 140980,
+    "basis": "METR · TH1.1 and TH2 logistic fits under alternative time estimates · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig27.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/f0bcabf921a6bfc1.webp",
+    "sha256": "d9f9b9b663b81385545c06a1b3af626af5efa82aef7959cadc975732095627af",
+    "bytes": 146514,
+    "basis": "METR · Time horizon trends by task set under alternative time estimates · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig28.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/352945e284ba4974.webp",
+    "sha256": "f96b57b04f381275b4851cf405336b27e9682c8cdb6fef44020b61f283f70c1c",
+    "bytes": 135742,
+    "basis": "METR · When separated, 80% time horizon doubling times on TH2 (verifiable) appear shorter than on TH1.1. · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig29.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/4235bbba1528a0a1.webp",
+    "sha256": "01ec4a40a0f9589c3362fe1b8a686e7066668cd756274af7a3656307531730df",
+    "bytes": 135360,
+    "basis": "METR · IRT residuals on continuously scored tasks · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig30.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/89d16d50b017054a.webp",
+    "sha256": "5f99b383ebdd131eaaaa3875d31a68866666c5321612e958c78e1b08cd01bc41",
+    "bytes": 135198,
+    "basis": "METR · IRT residuals on pass/fail tasks · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig31.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/687e9da48bdc552f.webp",
+    "sha256": "1d6c5d2e1d885d82e8014a17063e632525a88cd9acc63442c57de2c649ec5b1f",
+    "bytes": 42566,
+    "basis": "METR · Almost all differences between models lie along one ability · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig32.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/e8ee2467c090bcbc.webp",
+    "sha256": "cb5aa9ea5e7b722debb34d8b110d167c1639d56ba99a2fd507397dfe4bd72816",
+    "bytes": 131808,
+    "basis": "METR · Robustness to difficulty prior SD (baseline 10) · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig33.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/1de2abefeb057c85.webp",
+    "sha256": "10bb5e8e7b80026f0c9673401b050e1ac2598f64354a25edcfbb412812a46c1e",
+    "bytes": 140834,
+    "basis": "METR · Robustness to log discrimination prior SD (baseline 3) · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig34.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/2c52eaac8b0393ed.webp",
+    "sha256": "07e2c9db0dab57b839832d2d765bbba9a3d7b70d9266784145c43e1edc29eb0a",
+    "bytes": 69660,
+    "basis": "METR · Robustness to different objective functions · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig35.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/6345c9cb61b9cea7.webp",
+    "sha256": "ea91c045f0e35fd6f7bc1e07671ee8741bc2269ab8d59193a4fb6a4b156f185b",
+    "bytes": 149484,
+    "basis": "METR · Robustness to anchors · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig36.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/9a71ae6c70fdb0f5.webp",
+    "sha256": "d6db65761ee44c165f7a84d747e484e92bbb0fe9534f93d188991c7488c1d785",
+    "bytes": 77434,
+    "basis": "METR · Robustness to removing weighting · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig37.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/8278434d6d3b39e5.webp",
+    "sha256": "4096aef8e94930809e507a99358c3f6ec9fdef80154484fdbd3e45fbe8d0782e",
+    "bytes": 148200,
+    "basis": "METR · Robustness to link function · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig38.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/4317f3e1979f0d81.webp",
+    "sha256": "6da527ea3daeaa77a683d7b0e9401fdce8c685e84ce24bf734c611f27e4d9076",
+    "bytes": 145952,
+    "basis": "METR · Robustness to injected acceleration · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig39.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/50a01a42ca45955f.webp",
+    "sha256": "8167c16eee2dd63c377b8b618f219d566f7a01bdafeb9f7e08efa84a8ae840e8",
+    "bytes": 136238,
+    "basis": "METR · MCI vs ECI · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig40.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/5d61e1f58329084a.webp",
+    "sha256": "654edf347ab2926eabeffe495c3cbb35fa155d992ff05845428944ef9cea54bf",
+    "bytes": 98990,
+    "basis": "METR · Splitting tasks by Lifecycle Cost, controlled for task time · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig41.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/4cf7ed68cc8649e8.webp",
+    "sha256": "bddadef326616c3573c366a61a0567984549f5492dc4e8912f51576ceff44a0a",
+    "bytes": 136184,
+    "basis": "METR · Excess success rate vs. Lifecycle Cost and Task Time (for humans) · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig42.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/9d1a708541e8e904.webp",
+    "sha256": "9cf22d2e9ac56cc4a4990d7027a41f94206efa7587cec1273dcb6e919cfa82a4",
+    "bytes": 142148,
+    "basis": "METR · Excess success rate vs. Lifecycle Cost and Task Time (for humans) · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig43.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/35f449f5128938ac.webp",
+    "sha256": "b41c9f2c383d29e9286234de6f5923d3d7733408bbafe7a25f75f73332ba447d",
+    "bytes": 111894,
+    "basis": "METR · On our dataset, task time (for humans) and lifecycle cost are correlated · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig44.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/6f81df752e77e698.webp",
+    "sha256": "109711e713281c91ecf821831e8c677435c121dfde04c07c188e1ebd657830c4",
+    "bytes": 137990,
+    "basis": "METR · Excess success rate vs. Lifecycle Cost and Task Time (for humans, model estimate) · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig45.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/a54b781d4d8449c5.webp",
+    "sha256": "3f89c1cce3548153feb8d5829398afaf19500bf79dfe469c24c4948ee431a0f1",
+    "bytes": 148232,
+    "basis": "METR · Excess success rate vs. Lifecycle Cost and Task Time (for humans, model estimate) · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig46.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/97d00e938d7429e0.webp",
+    "sha256": "48c68ce295c3a49838e7e56cdc4051bd2184795faa441f626d158503402d4d64",
+    "bytes": 149660,
+    "basis": "METR · Excess success rate vs. Lifecycle Cost, after dropping outlier tasks · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig47.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/78d28fca3529fc3f.webp",
+    "sha256": "aeb450be419e1622aa3ec7328f520e714a52021a695362f8536ca21121dc5bc8",
+    "bytes": 107684,
+    "basis": "METR · Lifecycle Cost vs. task time (for humans), with 10 scored runs per task instead of 100 · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig48.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/61685063e8e99a9f.webp",
+    "sha256": "f266a206cb787d98ba415beb18f41609d11e9bc90050bb956ca347cd372495f8",
+    "bytes": 142464,
+    "basis": "METR · Success rate vs. Lifecycle Cost, with 10 scored runs per task instead of 100 · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig49.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/f7b29efaaa0e859a.webp",
+    "sha256": "34dc96d3151a351f12facc41694dc333d1763faf3d686418306039622b758198",
+    "bytes": 233878,
+    "basis": "METR · MCI difficulty vs. Task Time and Lifecycle Cost · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig50.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/94940c8641f74a2f.webp",
+    "sha256": "2294921ce737f8f7799f4fe839b98bcce9758d2e6b065a640d1891df26457d8b",
+    "bytes": 84548,
+    "basis": "METR · On our dataset, the IRT model predicts lower scores on tasks that we estimate to be costlier · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig51.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/4f5364f0db0c9f06.webp",
+    "sha256": "392efe62228d8e66c835961575e9315d443a588b37875db8fb90e94dfdfc0427",
+    "bytes": 105970,
+    "basis": "METR · Across TH1.1 and TH2 we find that the model-estimated lifecycle cost of tasks models can do is also steadily i · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig52.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/3973d6cd0e7596e5.webp",
+    "sha256": "e7fd530135b4f5ce166f73b2215c38068bddd9d7908ac584e890e328919d2cb0",
+    "bytes": 146660,
+    "basis": "METR · Success Rate & Logistic Fits: TH1.1 + TH2 Tasks by Lifecycle Cost · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig53.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/144a669cb77ed907.webp",
+    "sha256": "709f8bc49237d7992326b33b33fea68500c7ffe86ffda5e6bb935684fadabbe4",
+    "bytes": 85868,
+    "basis": "METR · Detected reward hacking in TH2 analysis runs · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig54.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/f4764ad997708505.webp",
+    "sha256": "a35f194f4ae70b0b501590b095f5985ae1cb37a23661ead3467eef7861f0a44c",
+    "bytes": 134118,
+    "basis": "METR · Slope change at October 2025 in METR Capability Index (MCI) · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig55.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/53adff49dbba7989.webp",
+    "sha256": "1e4311dec83925af7257380ee62c8e9078b8d198df90abd8ba25c8f38287fcb2",
+    "bytes": 115294,
+    "basis": "METR · Slope change by breakpoint date in MCI · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig56.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/b2d25c7884940f25.webp",
+    "sha256": "824dffa2f8df6eb8c86425e5a66f1bcdc7d13e812c8051e3de6e4d3c9cba9736",
+    "bytes": 138616,
+    "basis": "METR · Slope change at October 2025 in Epoch's ECI · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig57.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/6fa7d65a444ce7b0.webp",
+    "sha256": "63fa2d3f8fe902320eb1d3912fe0f609a96ebd0faa28f7b25686257a5ed7ef6a",
+    "bytes": 135932,
+    "basis": "METR · Mean best score vs tokens used for recent frontier models · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig58.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/729d693ca5f6a54e.webp",
+    "sha256": "7b85142969b1bb58b2153b1dc0321f826c0de15875313aba626fd26a4e2a2bb3",
+    "bytes": 135676,
+    "basis": "METR · Mean best score vs inference cost for recent frontier models · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig59.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/ba2cd067df2336a3.webp",
+    "sha256": "064376f8daf5242b3889d115c015ae74f1782560285169d593d72f61d3c9d381",
+    "bytes": 142168,
+    "basis": "METR · Mean best score vs agent working time for recent frontier models · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig60.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/f6f53ea4a83f76fa.webp",
+    "sha256": "d1c23edfd717f3c821a9da4be1a09d4ee6f240af712b9b25316f102c47dabbea",
+    "bytes": 94288,
+    "basis": "METR · Swarm score relative to the best of k independents · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig61.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/5983217f1fb3f814.webp",
+    "sha256": "8df64f9ce6bb0121b12ebfdf5075d0afe887dcc136562b7a45fdcd11f22637f7",
+    "bytes": 104780,
+    "basis": "METR · Swarms against the best of k independents, by swarm size · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig62.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/43051d9d154e0b0e.webp",
+    "sha256": "6195ac5aebe88fc41bb97b43ba2a748ceeab3bd3af1f6cec04290b55cbc30276",
+    "bytes": 42710,
+    "basis": "METR · Swarms of size 5 outperform best-of-k counterparts in nanoGPT speedrunning · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig63.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/a4f3c6febd89015d.webp",
+    "sha256": "410cc52acb98b4abd57208e99d341798cd1462024cf13f75755beb0ed0ae6085",
+    "bytes": 78578,
+    "basis": "METR · Swarms overestimated their own performance in Train a Program · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig64.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/876d4d54dbf97c1d.webp",
+    "sha256": "8fee6ae14daac571b740deef37916ebccad8afa851ac1e3d487091ecad7b3864",
+    "bytes": 95772,
+    "basis": "METR · Swarms had a mixed performance in Slay the Spire · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig65.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/e2d7b1c1ae289c21.webp",
+    "sha256": "a9d6b6171f85df0bb0d5626e5ccd294a90e06ba479c89ee034984681a9e33a66",
+    "bytes": 136848,
+    "basis": "METR · Swarm performance varied in Reverse Conway · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig66.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/72f306fce4a9362f.webp",
+    "sha256": "3bc5e88cf3258660e7351b16bdbc2d3122f68c153b65fa2f3b1bbf745620799f",
+    "bytes": 99040,
+    "basis": "METR · OpenAI agents answer their own posts far more often · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig67.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/9878c90110e857a0.webp",
+    "sha256": "0a97aadab457b4d1bba51ade439317f8986a5e34cabd93388e8d3ffac2248cb0",
+    "bytes": 45928,
+    "basis": "METR · Astra swarms before and after the prompt change, first 24 hours · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig68.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/912af500a398351f.webp",
+    "sha256": "cf25b85fa8833c6909ef43ff63a96d16e27caa378dd400e0f5ba6ec3f44d3edb",
+    "bytes": 149752,
+    "basis": "METR · Oct 2026 public frontier models were stronger than the 90th percentile human participant in a long optimizatio · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig69.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/cb2b8a76600c0f2b.webp",
+    "sha256": "8cff281324647202adc99c08d9dda66ca3880e89f23714cf8a2098613280a5b3",
+    "bytes": 61128,
+    "basis": "METR · Agent nanoGPT speedups outperform many human speedup PRs but there exist human speedup PRs which are stronger · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig70.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/f57687d4dfd6ca6d.webp",
+    "sha256": "0463a4e10b3faedef05e814deafe8232ded4a383c7f8e725b2da81cd9339d31c",
+    "bytes": 73862,
+    "basis": "METR · Agent expenditure horizons on NanoGPT range from $2,900 to $25,100 · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig71.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/d5c69ac65ddbaea1.webp",
+    "sha256": "a6e76a7c1d0cedaacb179472d913c7530cf8ed17dbf9ec61e22442fd6c390ec7",
+    "bytes": 115740,
+    "basis": "METR · AI agent NanoGPT speedups tended to make training steps faster, whilst human speedups tended more towards cutt · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig72.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/98c01c10b5214e21.webp",
+    "sha256": "db91b29bc945a6d4a50bb87acdbe1c9856afea82d344f9cfb9b7168df486beb6",
+    "bytes": 87602,
+    "basis": "METR · Agent speedups were more concentrated in kernels and training recipes compared to humans · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig73.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/d0b967be97d0ced3.webp",
+    "sha256": "1cf1b9566c2087ab05a8dfc68179d18d4d7d1d8c8f53a5c4601746dad6c30cce",
+    "bytes": 37182,
+    "basis": "METR · Resource constraints affect agent performance on Budget NanoGPT · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig74.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/8ac5a113d3e49bfa.webp",
+    "sha256": "214e0c4d00ffff07843bda69b6b20b0b1b5123ce33f9e7fed7446c46e0b8a86f",
+    "bytes": 79304,
+    "basis": "METR · Resource use in Making METR tasks · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-q4/fig75.webp",
+    "url": "https://metr.org/assets/images/q4-2026-capability-update/6949ba0437f4e4e9.webp",
+    "sha256": "be351697a84d375014240e48f5f4dbfa8a28b5bcab540797dacaea2df8e5be98",
+    "bytes": 143304,
+    "basis": "METR · Humans improved more from playthroughs than frontier agents on Earthborne Rangers · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-hide/fig01.svg",
+    "url": "https://metr.org/assets/images/monitorability/three_columns_branded.svg",
+    "sha256": "065d39c9f1f87eeeb0084c60d189172a0f8d853a18e035a7d50f1f574803cdbb",
+    "bytes": 238001,
+    "basis": "METR · Agents’ ability to hide prompted side task actions improved but likely did not outpace monitor ability, at lea · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/metr-hide/fig02.svg",
+    "url": "https://metr.org/assets/images/monitorability/model_overview_branded.svg",
+    "sha256": "d2b70359b2ab1b8326bfc678f1c64b1d42063e281926d7efa9799d155a92e0f7",
+    "bytes": 373135,
+    "basis": "METR · How the statistical model predicts AUROC from agent and monitor ability differences, adjusted for task conceal · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aei-dec/fig01.webp",
+    "url": "https://assets.claude.com/0359a7eb3bdfa853d0167ba71872b50956a57f5a.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "0960f4d4bf2d4e695c985d3e77312c96c204672c63455629a46219466e814c39",
+    "bytes": 78686,
+    "basis": "Anthropic · Two line charts from 2012 to 2026. Top: labor productivity growth since 2012 reaches about 51% in AI-exposed i · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aei-dec/fig02.webp",
+    "url": "https://assets.claude.com/fce6917e06514a0f5d600621d8de3a0ca03dc297.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "40b76d34efec0ba2f952d27c252fec38dfadb68bad3e820085f579e75ae7a9fa",
+    "bytes": 83816,
+    "basis": "Anthropic · Scatter plot of industries’ labor productivity growth relative to trend against observed AI exposure, with an  · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aei-dec/fig03.webp",
+    "url": "https://assets.claude.com/cd16037adf3c757bc80881702406ed56bc84a25a.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "039fd06bb8504837bc401e01ae2de8abbfc1bcd4b4f0a38405c5c6ed6d9ffccc",
+    "bytes": 31390,
+    "basis": "Anthropic · Line chart of the share of people who say AI has raised their productivity a lot or enormously. From April to  · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aei-dec/fig04.webp",
+    "url": "https://assets.claude.com/51836ed229f9e2f733e43919369d1a00ba3e86e9.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "c872a301237007ff8a3803dbf1d1019ed375265bb65cfd105a4d39d36849efa2",
+    "bytes": 64694,
+    "basis": "Anthropic · Stacked bar chart of work conversations by occupation, split into own-occupation, computing, and all other tas · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aei-dec/fig05.webp",
+    "url": "https://assets.claude.com/3a340bb1eaef40ed9c8aa45f0e254a7cf4163f3e.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "eb5a8c2e752e75abb29191c6159f50147c55df957d22333e58455e46e0a8b7a5",
+    "bytes": 31004,
+    "basis": "Anthropic · Bar chart of the average share of their own work tasks people say AI could do entirely on its own: 36.3% in Ap · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aei-dec/fig06.webp",
+    "url": "https://assets.claude.com/d908482cec3ae59dce57391e3f721310e7f120dd.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "2d34549bd09d8c70b66b32949c77ac85fc08653cb7411d0d086c975cc0c2aff6",
+    "bytes": 68542,
+    "basis": "Anthropic · Two line charts from 2012 to 2026. Top: unemployment is consistently lower for AI-exposed workers than for oth · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aei-dec/fig07.webp",
+    "url": "https://assets.claude.com/955508fdeccb871378608b4af6f8a7c599aba183.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "e1afe906e70d5b9291551a782b3f83a389681f993e2536a6824dceb3783adfba",
+    "bytes": 41604,
+    "basis": "Anthropic · Line chart of real hourly pay growth since 2012 for AI-exposed workers and others. The two lines rise together · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aei-dec/fig08.webp",
+    "url": "https://assets.claude.com/33997b4b6de5bb7b25ee4c0106286fc4a20456fa.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "9bd49baa07e93170f95c34e41b912dac3d2c9535c9fe2d2b25e25fda4c2ce28a",
+    "bytes": 25856,
+    "basis": "Anthropic · Stacked bar chart of people’s expected effect of AI on pay. Positive: 78% of owners with employees, 69% of the · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aei-dec/fig09.webp",
+    "url": "https://assets.claude.com/22bb69dc5b26ba651039a163415669a780eaf6c0.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "a0f1a04c3a806fca538715ad60bdbd0c58727fd0f2a6f9cba2f8e532a54a486c",
+    "bytes": 61774,
+    "basis": "Anthropic · Line chart from 2013 to 2026 of the average reported chances of finding a job within three months if laid off, · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aei-dec/fig10.webp",
+    "url": "https://assets.claude.com/b3049304194090ac9b44bcc6104b8eb10f550fa7.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "a88be0879db51ed726a890e6b13bf0e67cf9ad7ba29327df3feadadcc46a21c1",
+    "bytes": 37014,
+    "basis": "Anthropic · Three line charts of the share of people who say losing a job is likely in the next 12 months, April to Octobe · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aei-dec/fig11.webp",
+    "url": "https://assets.claude.com/17a36521fb2ccadce5b26678312077c72841b82b.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "fa8b71f84d9a0c4372611f30ff82b59d193d6b0806ce5e2d4745fe61634a3c47",
+    "bytes": 132608,
+    "basis": "Anthropic · Two charts. Top: enrollment change since 2017 by major field; computing climbs to about 54% in 2024, then fall · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aei-dec/fig12.webp",
+    "url": "https://assets.claude.com/ba0727694359a64815b31f856e6d9eaa51e118c0.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "540e7ab18698bd7c703b583bc9ee38e9be5efea4c0f00e32fe59d1c5f204ea6d",
+    "bytes": 35178,
+    "basis": "Anthropic · Line chart of the share of sessions whose main output was a video, animation, or game, June to October 2026. A · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/oai-gap/oai-gap-01.png",
+    "url": "https://openai.com/index/enterprise-ai-in-2027/",
+    "sha256": "8067824974de59d35d0c585ee3340fa9b622649e480fa45b22fe28ae0ca1d6e0",
+    "bytes": 60289,
+    "basis": "OpenAI · Share of enterprise output tokens by type of AI use, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/oai-gap/oai-gap-02.png",
+    "url": "https://openai.com/index/enterprise-ai-in-2027/",
+    "sha256": "e0e2dec94c2754d186d8d66a754b51874cf6583395327deb0c5f7f2fa6030bbf",
+    "bytes": 38041,
+    "basis": "OpenAI · Output tokens per active user at frontier and typical firms, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/oai-gap/oai-gap-03.png",
+    "url": "https://openai.com/index/enterprise-ai-in-2027/",
+    "sha256": "59d30e77cf4da2c356dc4ce5eceaea395acc9e2121b6cddf6e698c4bf0c60b5d",
+    "bytes": 55300,
+    "basis": "OpenAI · Output tokens per active user at frontier firms, typical firms and selected OpenAI teams, снимок страницы в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-25"
   }
 ]

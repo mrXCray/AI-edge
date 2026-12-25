@@ -1,0 +1,31 @@
+---
+kind: source
+title: 'Microsoft Digital Defense Report 2026: полный отчёт'
+added: '2026-12-25'
+author: 'Microsoft'
+language: en
+original_title: 'Microsoft Digital Defense Report 2026'
+sources:
+- https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf
+tags:
+- source
+date: '2026-10-01'
+---
+
+# Microsoft Digital Defense Report 2026: полный отчёт
+
+Microsoft · en · 2026-10-01
+
+[Оригинал · Microsoft Digital Defense Report 2026](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf)
+
+Полный отчёт на 103 страницах, редакция 1.1.
+
+## Разборы
+
+Разбор готовится, перевод стоит в очереди.
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[cdn-dynmedia-1.microsoft.com](cdn-dynmedia-1.microsoft.com.md) · [PDF · mddr-full](../_documents/originals/mddr-full/mddr-full.original.pdf) · [Markdown · mddr-full](../_documents/originals/mddr-full/mddr-full.text.md)
+<!-- /source-ledger -->
