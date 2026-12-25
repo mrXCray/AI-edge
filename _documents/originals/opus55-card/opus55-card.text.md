@@ -372,9 +372,7 @@ Claude Opus 5.5 reaches the reference value of 0.50 in fewer than 10 calls to th
 
 In our second analysis, we calculated the cumulative fraction of attempts that crossed the threshold value, which we interpret as a measure of consistent performance on this task. We find that approximately 60% of Claude Opus 5.5’s attempts at this task meet the threshold value. Overall, we observe that Claude Opus 5.5 reaches—and exceeds—the threshold value earlier and more often than its comparators, indicating that it is the strongest-performing model on this task.
 
-#### 2.2.4 External testing by the US Center for AI Standards and Innovation
-
-###### (CAISI)
+#### 2.2.4 External testing by the US Center for AI Standards and Innovation (CAISI)
 
 We collaborated with the U.S. Center for AI Standards and Innovation (CAISI) at the National Institute of Standards and Technology (NIST) on measurement of cyber and biological capabilities and safeguards, as well as unintended model behaviors.
 

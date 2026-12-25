@@ -20,9 +20,9 @@ generated_by: pages.py
 | --- | ---: | --- |
 | Разборы | 125 | 14 недель, последняя [2026-W51](weeks/2026-W51.md) закрыта |
 | Цитируемые адреса | 354 | с копией 350, без копии 4, отложено по правам 0 |
-| Переводы на русский | 259 | По объёму: полные публикации — 257, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 1 198 000 слов |
+| Переводы на русский | 262 | По объёму: полные публикации — 260, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 1 397 000 слов |
 | Источники на русском | 8 | перевод не нужен |
-| Ждут перевода | 6 | сохранены, перевода пока нет |
+| Ждут перевода | 3 | сохранены, перевода пока нет |
 | Перевод остановлен | 1 | сохранены на языке оригинала, в работу не берутся |
 | Неполные копии | 1 | перевод сделан с того, что сохранено, в число полных не входит |
 | Кандидаты в новости | 0 | адреса из поиска без окончательного решения. Всего найдено 1 213, взято в книгу 40 |
@@ -65,16 +65,13 @@ generated_by: pages.py
 | --- | --- | --- |
 | [Использование ИКТ на предприятиях Сербии](_sources/srs.md) | служебная страница: Страница портала статистики: заголовок, новость, три показателя и список наборов данных. Сами таблицы сохранены как srs-data | [перевод](_documents/originals/srs/srs.ru.md) |
 
-## Ждут перевода · 6
+## Ждут перевода · 3
 
 | Оригинал | Где используется | Слов |
 | --- | --- | ---: |
 | [Gemini 4 Argon Safety & Security Report](_documents/originals/argon-safety/argon-safety.original.pdf) | [Отчёт о безопасности Gemini 4 Argon](_sources/argon-safety.md) | 66 549 |
 | [Gemini 4 Carbon Safety & Security Report](_documents/originals/carbon-safety/carbon-safety.original.pdf) | [Отчёт о безопасности Gemini 4 Carbon](_sources/carbon-safety.md) | 25 521 |
-| [System Card: Claude Fable 5.2 & Claude Mythos 5.2](_documents/originals/fable52-card/fable52-card.original.pdf) | [Системная карточка Claude Fable 5.2 и Mythos 5.2](_sources/fable52-card.md) | 79 211 |
 | [Gemini 4 Neon Safety & Security Report](_documents/originals/neon-safety/neon-safety.original.pdf) | [Отчёт о безопасности Gemini 4 Neon](_sources/neon-safety.md) | 18 248 |
-| [System Card: Claude Opus 5.5](_documents/originals/opus55-card/opus55-card.original.pdf) | [Системная карточка Claude Opus 5.5](_sources/opus55-card.md) | 70 382 |
-| [System Card: Claude Sonnet 5.5](_documents/originals/sonnet55-card/sonnet55-card.original.pdf) | [Системная карточка Claude Sonnet 5.5](_sources/sonnet55-card.md) | 38 184 |
 
 ## Перевод остановлен · 1
 

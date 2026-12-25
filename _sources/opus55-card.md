@@ -28,5 +28,5 @@ Anthropic · en · 2026-09-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[anthropic.com](anthropic.com.md) · [PDF · opus55-card](../_documents/originals/opus55-card/opus55-card.original.pdf) · [Markdown · opus55-card](../_documents/originals/opus55-card/opus55-card.text.md)
+[anthropic.com](anthropic.com.md) · [PDF · opus55-card](../_documents/originals/opus55-card/opus55-card.original.pdf) · [Перевод](../_documents/originals/opus55-card/opus55-card.ru.md) · [Markdown · opus55-card](../_documents/originals/opus55-card/opus55-card.text.md)
 <!-- /source-ledger -->

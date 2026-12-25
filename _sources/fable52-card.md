@@ -28,5 +28,5 @@ Anthropic · en · 2026-11-09
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [PDF · fable52-card](../_documents/originals/fable52-card/fable52-card.original.pdf) · [Markdown · fable52-card](../_documents/originals/fable52-card/fable52-card.text.md)
+[www.anthropic.com](www.anthropic.com.md) · [PDF · fable52-card](../_documents/originals/fable52-card/fable52-card.original.pdf) · [Перевод](../_documents/originals/fable52-card/fable52-card.ru.md) · [Markdown · fable52-card](../_documents/originals/fable52-card/fable52-card.text.md)
 <!-- /source-ledger -->

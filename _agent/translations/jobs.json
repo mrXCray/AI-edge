@@ -7474,7 +7474,7 @@
     },
     {
       "id": "opus55-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/opus55-card.md",
       "language": "en",
       "original_title": "System Card: Claude Opus 5.5",
@@ -7483,23 +7483,24 @@
       "original_path": "_documents/originals/opus55-card/opus55-card.original.pdf",
       "sha256": "7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/opus55-card.ru.md",
+      "existing_translation": "_documents/originals/opus55-card/opus55-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/opus55-card/opus55-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T18:26:51+00:00",
       "retrieved_from": "https://anthropic.com/claude-opus-5-5-system-card",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 230 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 230 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
         "checked": "2026-12-25"
       },
-      "pages": 230
+      "pages": 230,
+      "translated": "2026-12-25"
     },
     {
       "id": "sonnet55-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/sonnet55-card.md",
       "language": "en",
       "original_title": "System Card: Claude Sonnet 5.5",
@@ -7508,23 +7509,24 @@
       "original_path": "_documents/originals/sonnet55-card/sonnet55-card.original.pdf",
       "sha256": "89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/sonnet55-card.ru.md",
+      "existing_translation": "_documents/originals/sonnet55-card/sonnet55-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/sonnet55-card/sonnet55-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T18:26:51+00:00",
       "retrieved_from": "https://www.anthropic.com/claude-sonnet-5-5-system-card",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 148 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 148 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
         "checked": "2026-12-25"
       },
-      "pages": 148
+      "pages": 148,
+      "translated": "2026-12-25"
     },
     {
       "id": "fable52-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/fable52-card.md",
       "language": "en",
       "original_title": "System Card: Claude Fable 5.2 & Claude Mythos 5.2",
@@ -7533,19 +7535,20 @@
       "original_path": "_documents/originals/fable52-card/fable52-card.original.pdf",
       "sha256": "bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/fable52-card.ru.md",
+      "existing_translation": "_documents/originals/fable52-card/fable52-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/fable52-card/fable52-card.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T18:26:52+00:00",
       "retrieved_from": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 264 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
+        "note": "PDF целиком, 264 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
         "checked": "2026-12-25"
       },
-      "pages": 264
+      "pages": 264,
+      "translated": "2026-12-25"
     },
     {
       "id": "argon-card",

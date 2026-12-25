@@ -28,5 +28,5 @@ Anthropic · en · 2026-09-28
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [PDF · sonnet55-card](../_documents/originals/sonnet55-card/sonnet55-card.original.pdf) · [Markdown · sonnet55-card](../_documents/originals/sonnet55-card/sonnet55-card.text.md)
+[www.anthropic.com](www.anthropic.com.md) · [PDF · sonnet55-card](../_documents/originals/sonnet55-card/sonnet55-card.original.pdf) · [Перевод](../_documents/originals/sonnet55-card/sonnet55-card.ru.md) · [Markdown · sonnet55-card](../_documents/originals/sonnet55-card/sonnet55-card.text.md)
 <!-- /source-ledger -->

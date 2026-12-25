@@ -2246,7 +2246,7 @@
     "attempts": [],
     "page_title": "System Card: Claude Fable 5.2 & Claude Mythos 5.2",
     "format": "pdf",
-    "characters": 479661,
+    "characters": 479648,
     "response_sha256": "bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259",
     "sha256": "bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259",
     "bytes": 23887562,
@@ -2255,8 +2255,8 @@
     "retrieved_at": "2026-12-25T18:26:52+00:00",
     "note": "PDF целиком, 264 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
     "text_path": "_documents/originals/fable52-card/fable52-card.text.md",
-    "text_sha256": "b0bd4786b127d13b7c48e6a87acc10bb977b2a67719d3c2ba2a27f22b2c91c18",
-    "text_bytes": 481956,
+    "text_sha256": "8d1357955bd54a2859bb9c094e7f11ee9272e9e4b38affc66e2c278533368157",
+    "text_bytes": 481941,
     "text_tool": "pymupdf4llm 2.3, ссылки и лигатуры исправлены скриптом"
   },
   {
@@ -4091,7 +4091,7 @@
     "attempts": [],
     "page_title": "System Card: Claude Opus 5.5",
     "format": "pdf",
-    "characters": 430723,
+    "characters": 430715,
     "response_sha256": "7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378",
     "sha256": "7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378",
     "bytes": 17795106,
@@ -4100,8 +4100,8 @@
     "retrieved_at": "2026-12-25T18:26:51+00:00",
     "note": "PDF целиком, 230 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
     "text_path": "_documents/originals/opus55-card/opus55-card.text.md",
-    "text_sha256": "d803b77db394634a417adb112229359756af7412d40abf94cbfa79e615ee3eab",
-    "text_bytes": 432473,
+    "text_sha256": "bde21dd51de45d75ea053e1f98f8868c9c413cf630b9acaa938c5afb7c841bcc",
+    "text_bytes": 432465,
     "text_tool": "pymupdf4llm 2.3, ссылки и лигатуры исправлены скриптом"
   },
   {
