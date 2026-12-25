@@ -146,7 +146,7 @@ def row(u):
         else:label=Path(saved[0]).name
         if status=='partial':label='Частично'
         repo=' · '.join([link(label if not i else 'копия '+str(i+1),'../'+p) for i,p in enumerate(saved)]+[link(a,'../'+b) for a,b in companions(u)])
-        if status in ('ready','translated'):note='Полный текст' if status=='ready' else 'Есть перевод'
+        if status in ('ready','translated','stopped'):note='Есть перевод' if status=='translated' else 'Полный текст'
         elif status=='catalog':note='Каталог'
         elif c.get('format')=='markdown':note='Документация'
         elif c.get('format')=='source_data':note='Исходные данные'

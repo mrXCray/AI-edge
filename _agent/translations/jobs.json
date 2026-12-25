@@ -5662,7 +5662,7 @@
     },
     {
       "id": "flung-paper",
-      "status": "ready",
+      "status": "stopped",
       "source_card": "_sources/flung-paper.md",
       "language": "en",
       "original_title": "Towards Training Your Language Flow Model from Scratch",
@@ -5673,7 +5673,7 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": "_translations/inbox/flung-paper.ru.md",
+      "delivery": null,
       "destination": "_documents/originals/flung-paper/flung-paper.ru.md",
       "articles": [
         "articles/2026/flung.md"
@@ -5686,7 +5686,7 @@
         "checked": "2026-12-23"
       },
       "pages": 21,
-      "note": "Перевод не сделан: фильтр безопасности остановил работу над этим текстом 23 декабря 2026 года. Статья хранится на английском, карточка модели flung-card переведена."
+      "note": "Перевод остановил фильтр безопасности 23 декабря 2026 года с указанием не воспроизводить этот текст. Статья хранится на английском, есть аннотация и перевод карточки модели"
     },
     {
       "id": "tulu-paper",

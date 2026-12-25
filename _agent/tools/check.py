@@ -169,7 +169,11 @@ check(len(jobs)==len({j['id'] for j in jobs}), 'повтор ID')
 for job in jobs:
     key=job['id']
     check((ROOT/job['source_card']).is_file(),key+' — нет карточки')
-    if job['status']=='ready':
+    if job['status']=='stopped':
+        doc=ROOT/(job.get('original_path') or '')
+        check(doc.is_file() and sha256(doc.read_bytes()).hexdigest()==job.get('sha256'),key+' — проверьте оригинал')
+        check(not job.get('delivery') and job.get('note'),key+' — у остановленного перевода нужна причина и пустой delivery')
+    elif job['status']=='ready':
         doc=ROOT/(job.get('original_path') or '')
         check(doc.is_file() and sha256(doc.read_bytes()).hexdigest()==job.get('sha256'),key+' — проверьте оригинал')
         check(job.get('delivery')=='_translations/inbox/'+key+'.ru.md' and job.get('destination'),key+' — проверьте назначение')

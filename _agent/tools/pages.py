@@ -267,7 +267,8 @@ def line(e, base):
     elif k == 'ru':
         s = f"[{e['title']}]({L(e['path'])}) · оригинал на русском"
     elif k == 'orig':
-        s = f"[{e['title']}]({L(e['path'])}) · оригинал{', PDF' if pdf else ''}, перевода пока нет"
+        s = f"[{e['title']}]({L(e['path'])}) · оригинал{', PDF' if pdf else ''}, "
+        s += 'перевод остановлен' if e['job'].get('status') == 'stopped' else 'перевода пока нет'
         s += f" · [Markdown]({L(e['text'])})" if e['text'] else ''
     elif k == 'catalog':
         s = f"[{e['title']}]({L(e['path'])}) · снимок ленты или каталога"
@@ -603,7 +604,7 @@ for r in records:
     if not p or not (ROOT / p).is_file() or r['id'] in done or r.get('format') in META_FORMATS:
         continue
     j = same_job(r)
-    if j and j['status'] in ('translated', 'russian', 'catalog', 'duplicate', 'unavailable'):
+    if j and j['status'] in ('translated', 'russian', 'catalog', 'duplicate', 'unavailable', 'stopped'):
         continue
     if p.startswith('_documents/feeds/') or p.endswith(('.json', '.csv')):
         continue
@@ -617,6 +618,7 @@ for r in records:
                        for o in translated_texts()):
         continue  # another copy of a text that is already translated, e.g. a README on the Hub and on GitHub
     waiting.append((r, words(content) if content else None, cited.get(r['source_url'].split('#')[0])))
+stopped = [j for j in plan if j['status'] == 'stopped']  # saved, but must not be offered for translation again
 flawed = [j for j in plan if (j.get('original_check') or {}).get('verdict') in BAD]
 CLOSED = {'linked', 'rejected', 'duplicate', 'closed'}
 PROGRESS = ['linked', 'rejected', 'duplicate', 'closed', 'later', 'retrieved', 'retry', 'candidate']  # the furthest state counts
@@ -673,6 +675,7 @@ body = ['# Статус архива', '',
         f'{num(round(tr_words, -3))} слов |',
         f'| Источники на русском | {st["russian"]} | перевод не нужен |',
         f'| Ждут перевода | {len(waiting)} | сохранены, перевода пока нет |',
+        f'| Перевод остановлен | {len(stopped)} | сохранены на языке оригинала, в работу не берутся |',
         f'| Неполные копии | {len(flawed)} | перевод сделан с того, что сохранено, в число полных не входит |',
         f'| Кандидаты в новости | {num(lead_open)} | адреса из поиска без окончательного решения. Всего найдено '
         f'{num(len(lead_urls))}, взято в книгу {num(lead_state["linked"])} |',
@@ -708,6 +711,10 @@ body += ['', f'## Ждут перевода · {len(waiting)}', '', '| Ориг�
 for r, n, w in sorted(waiting, key=lambda x: (x[2] or '', x[0]['id'])):
     t = clean(r.get('page_title') or r['source_url'].split('//')[-1])[:90]
     body.append(f'| [{t}]({r["path"]}) | {where(w)} | {num(n) if n is not None else "—"} |')
+if stopped:
+    body += ['', f'## Перевод остановлен · {len(stopped)}', '', '| Оригинал | Где используется | Причина |', '| --- | --- | --- |']
+    body += [f'| [{clean(j["original_title"])}]({j["original_path"]}) | {where(j["source_card"])} | {clean(j["note"])} |'
+             for j in sorted(stopped, key=lambda j: j['id'])]
 body += ['', f'## Кандидаты в новости · {num(lead_open)}', '',
          f'В журналах {num(lead_rows)} {plural(lead_rows, "строка", "строки", "строк")} и {num(len(lead_urls))} разных '
          f'{plural(len(lead_urls), "адрес", "адреса", "адресов")}: один адрес попадает в несколько журналов, если его '

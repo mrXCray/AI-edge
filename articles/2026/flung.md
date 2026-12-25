@@ -31,7 +31,7 @@ text_type: original_analysis_ru
 > **Читать полностью**
 >
 > - [FLUNG 8B](../../_documents/originals/flung-card/flung-card.ru.md) · перевод с английского · 5 мин · [оригинал](../../_documents/originals/flung-card/flung-card.original.md)
-> - [FLUNG 8B: обучение языковой модели на потоках с нуля](../../_documents/originals/flung-paper/flung-paper.original.pdf) · оригинал, PDF, перевода пока нет · [Markdown](../../_documents/originals/flung-paper/flung-paper.text.md)
+> - [FLUNG 8B: обучение языковой модели на потоках с нуля](../../_documents/originals/flung-paper/flung-paper.original.pdf) · оригинал, PDF, перевод остановлен · [Markdown](../../_documents/originals/flung-paper/flung-paper.text.md)
 <!-- /read -->
 
 Black Forest Labs, создатели генератора картинок FLUX, 4 декабря 2026 года выложили FLUNG 8B. Модель пишет текст так, как FLUX рисует: берёт шум на 128 токенов и за несколько десятков шагов превращает его в связный фрагмент. За один проход выходит от 2 до 6,5 токена вместо одного. Это исследовательский образец, а не замена обычным языковым моделям.
