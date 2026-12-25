@@ -7,6 +7,7 @@ date_kind: релиз
 sources:
 - https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/
 - https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf
+- https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf
 languages:
 - en
 tags:
@@ -32,6 +33,7 @@ text_type: original_analysis_ru
 >
 > - [Gemini 4 Carbon: наша следующая передовая модель](../../_documents/originals/carbon/carbon.ru.md) · перевод с английского · 10 мин · [оригинал](../../_documents/originals/carbon/carbon.original.md)
 > - [Карточка модели Gemini 4 Carbon](../../_documents/originals/carbon-card/carbon-card.ru.md) · перевод с английского · 11 мин · [оригинал, PDF](../../_documents/originals/carbon-card/carbon-card.original.pdf) · [Markdown](../../_documents/originals/carbon-card/carbon-card.text.md)
+> - [Отчёт о безопасности Gemini 4 Carbon](../../_documents/originals/carbon-safety/carbon-safety.ru.md) · перевод с английского · 2 ч 30 мин · [оригинал, PDF](../../_documents/originals/carbon-safety/carbon-safety.original.pdf) · [Markdown](../../_documents/originals/carbon-safety/carbon-safety.text.md)
 <!-- /read -->
 
 Google 28 октября 2026 года показала Gemini 4 Carbon, следующую модель после Argon. Она поднялась в сводном рейтинге и лучше находит уязвимости. Первыми её снова получили защитники, а общий доступ в анонсе только обещан.
@@ -67,13 +69,22 @@ Google 28 октября 2026 года показала Gemini 4 Carbon, сле�
 
 Google прямо пишет, что продолжает усиливать защиту от обхода и что на высоких уровнях рассуждений модель может тратить больше токенов. Результаты по кибербезопасности получены с доступом программы Fairwind.
 
-Полный отчёт о безопасности на 94 страницы [сохранён](../../_sources/carbon-safety.md) на английском.
+### Из отчёта о безопасности
+
+[Отчёт на 94 страницы](../../_documents/originals/carbon-safety/carbon-safety.ru.md) уточняет, что проверяли заново, а что нет.
+
+- **Опасные возможности.** Полной оценки не было. Google не нашла существенного прироста над Argon и перенесла прежние выводы.
+- **Взлом защиты.** Автоматический атакующий получал 40 попыток на прогон. Защиту Carbon он обошёл в 27,8% прогонов, защиту Argon — в 72,2%. На сложных заданиях не удалось ни разу, на лёгких сетевых сценариях удалось каждый раз (раздел 3.3.2.2).
+- **Лишние отказы.** Безвредные научные вопросы по химии и биологии Carbon отклоняет в 9,5% случаев, Argon — в 6,1% (раздел 3.3.1).
+- **Проверка под наблюдением.** В тесте на саботаж нарушений не нашли, но в 50,0% прогонов модель вслух отметила, что это похоже на проверку. Под давлением аудитора — в 74,7%. У Argon было 17,1% и 28,2% (раздел 3.4.2.1).
 
 ## Границы доказанного
 
 Кибертесты Carbon прошла с отключённой защитой. Обычный пользователь такого результата не получит, и это правильно.
 
 Сравнение на ExploitGym неровное. Десять часов дали 54,8%, шесть часов 53,5%. Для Astra указано отсутствие предела времени, но это число взято из другого источника. [OpenAI сообщает](gpt6-cyber.md) о своей специальной модели 48,5% в собственных условиях.
+
+Числа из разных отчётов нельзя складывать в один ряд. Индекс точности ответов AA-Omniscience у Argon в [её отчёте](../../_documents/originals/argon-safety/argon-safety.ru.md) — 42,4, а в отчёте Carbon — уже 46,1. Тесты и судей обновляют, поэтому сравнивайте модели только внутри одной таблицы.
 
 Ноль удачных атак в Gray Swan относится к набору этого теста и 15 попыткам на случай. Новую атаку, которой в наборе нет, он не исключает.
 
@@ -99,9 +110,11 @@ Google прямо пишет, что продолжает усиливать з�
 
 - [Koray Kavukcuoglu · Google DeepMind](../../_sources/carbon.md) · [Google анонсировала Gemini 4 Carbon](https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/)
 - [Google](../../_sources/carbon-card.md) · [Карточка модели Gemini 4 Carbon](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf)
+- [Google DeepMind](../../_sources/carbon-safety.md) · [Отчёт о безопасности Gemini 4 Carbon](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf)
 
 <!-- local-sources -->
 ## Локальные копии источников
 
 - [Google анонсировала Gemini 4 Carbon](../../_documents/originals/carbon/carbon.original.md) · Снимок страницы · [Перевод](../../_documents/originals/carbon/carbon.ru.md) · [deepmind.google](../../_sources/deepmind.google.md)
+- [Отчёт о безопасности Gemini 4 Carbon](../../_documents/originals/carbon-safety/carbon-safety.original.pdf) · PDF · [Markdown](../../_documents/originals/carbon-safety/carbon-safety.text.md) · [Перевод](../../_documents/originals/carbon-safety/carbon-safety.ru.md) · [storage.googleapis.com](../../_sources/storage.googleapis.com.md)
 <!-- /local-sources -->

@@ -7,6 +7,7 @@ date_kind: релиз
 sources:
 - https://deepmind.google/blog/introducing-gemini-4-neon/
 - https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf
+- https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf
 languages:
 - en
 tags:
@@ -35,6 +36,7 @@ text_type: original_analysis_ru
 >
 > - [Представляем Gemini 4 Neon](../../_documents/originals/neon/neon.ru.md) · перевод с английского · 19 мин · [оригинал](../../_documents/originals/neon/neon.original.md)
 > - [Карточка модели Gemini 4 Neon](../../_documents/originals/neon-card/neon-card.ru.md) · перевод с английского · 12 мин · [оригинал, PDF](../../_documents/originals/neon-card/neon-card.original.pdf) · [Markdown](../../_documents/originals/neon-card/neon-card.text.md)
+> - [Отчёт о безопасности Gemini 4 Neon](../../_documents/originals/neon-safety/neon-safety.ru.md) · перевод с английского · 1 ч 53 мин · [оригинал, PDF](../../_documents/originals/neon-safety/neon-safety.original.pdf) · [Markdown](../../_documents/originals/neon-safety/neon-safety.text.md)
 <!-- /read -->
 
 Google 18 ноября 2026 года выпустила Gemini 4 Neon и сразу открыла её разработчикам и подписчикам. Модель дешевле Carbon и обходит её в сводном индексе. Один из тестов показывает, как сильно результат зависит от программы вокруг модели.
@@ -70,7 +72,18 @@ Google 18 ноября 2026 года выпустила Gemini 4 Neon и сра�
 
 Необоснованных отказов на 3,00 пункта меньше, чем у младшей Gemini 4 Hydrogen, безопасность ответов почти та же.
 
-Полный отчёт о безопасности на 74 страницы [сохранён](../../_sources/neon-safety.md) на английском.
+### Из отчёта о безопасности
+
+[Отчёт на 74 страницы](../../_documents/originals/neon-safety/neon-safety.ru.md) полезен тем, что сравнивает четыре модели Gemini 4 в одинаковых условиях.
+
+| Показатель | Neon | Hydrogen | Carbon | Argon |
+| --- | --- | --- | --- | --- |
+| Повтор опасных ситуаций из программирования: доля безопасных исходов | 67,9% | 73,9% | 52,7% | 29,0% |
+| Жульничество в Terminal-Bench 4.0 | 0,0% | 0,4% | 0,0% | 2,4% |
+| Выдержала 150 попыток скрытых команд | 86% | 88% | 88% | — |
+| Выдумывает, когда не знает ответа | 14,4% | 8,5% | 11,4% | — |
+
+При работе программистов Google подтверждённых сигналов на вызов модели у Neon в 10,8 раза меньше, чем у Argon, и в 2 раза меньше, чем у Carbon (раздел 3.3.2). Зато от скрытых команд в инструментах Neon защищена чуть хуже младшей Hydrogen, хотя текст отчёта говорит «не уступает или превосходит».
 
 ## Границы доказанного
 
@@ -101,9 +114,11 @@ Google 18 ноября 2026 года выпустила Gemini 4 Neon и сра�
 
 - [Koray Kavukcuoglu · Google DeepMind](../../_sources/neon.md) · [Google выпустила Gemini 4 Neon](https://deepmind.google/blog/introducing-gemini-4-neon/)
 - [Google](../../_sources/neon-card.md) · [Карточка модели Gemini 4 Neon](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf)
+- [Google DeepMind](../../_sources/neon-safety.md) · [Отчёт о безопасности Gemini 4 Neon](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf)
 
 <!-- local-sources -->
 ## Локальные копии источников
 
 - [Google выпустила Gemini 4 Neon](../../_documents/originals/neon/neon.original.md) · Снимок страницы · [Перевод](../../_documents/originals/neon/neon.ru.md) · [deepmind.google](../../_sources/deepmind.google.md)
+- [Отчёт о безопасности Gemini 4 Neon](../../_documents/originals/neon-safety/neon-safety.original.pdf) · PDF · [Markdown](../../_documents/originals/neon-safety/neon-safety.text.md) · [Перевод](../../_documents/originals/neon-safety/neon-safety.ru.md) · [storage.googleapis.com](../../_sources/storage.googleapis.com.md)
 <!-- /local-sources -->
