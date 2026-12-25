@@ -40,7 +40,7 @@ OpenAI 26 октября 2026 года выпустила GPT-6.1 Terra для �
 
 ## Что произошло
 
-[Анонс](../../_documents/originals/gpt61-terra/gpt61-terra.ru.md) ставит [Terra](../../_llms/api--gpt-6.1-terra/index.md) вдвое дешевле [GPT-6.1 Sol](../../_llms/api--gpt-6.1-sol/index.md) и называет быстрой и экономной. Она читает чертежи, заполняет формы, монтирует видео и управляет программами на компьютере. Модель открыта в ChatGPT Work, Codex и API.
+По [анонсу](../../_documents/originals/gpt61-terra/gpt61-terra.ru.md), [Terra](../../_llms/api--gpt-6.1-terra/index.md) — быстрая и экономная модель, вдвое дешевле [GPT-6.1 Sol](../../_llms/api--gpt-6.1-sol/index.md). Она читает чертежи, заполняет формы, монтирует видео и управляет программами на компьютере. Модель открыта в ChatGPT Work, Codex и API.
 
 14 декабря OpenAI добавила в [карточку](../../_documents/originals/gpt61-terra-card/gpt61-terra-card.ru.md) приложение о Skydive. Это режим ChatGPT, в котором Terra управляет компьютером по голосу или тексту, по словам компании, более чем в десять раз быстрее прежнего.
 
