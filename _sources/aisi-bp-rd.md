@@ -22,10 +22,10 @@ UK AI Security Institute · en · 2026-12-10
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[cdn.prod.website-files.com](cdn.prod.website-files.com.md) · [PDF · aisi-bp-rd](../_documents/originals/aisi-bp-rd/aisi-bp-rd.original.pdf) · [Markdown · aisi-bp-rd](../_documents/originals/aisi-bp-rd/aisi-bp-rd.text.md)
+[cdn.prod.website-files.com](cdn.prod.website-files.com.md) · [PDF · aisi-bp-rd](../_documents/originals/aisi-bp-rd/aisi-bp-rd.original.pdf) · [Перевод](../_documents/originals/aisi-bp-rd/aisi-bp-rd.ru.md) · [Markdown · aisi-bp-rd](../_documents/originals/aisi-bp-rd/aisi-bp-rd.text.md)
 <!-- /source-ledger -->

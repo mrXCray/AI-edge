@@ -7587,5 +7587,301 @@
     "bytes": 101073,
     "basis": "Microsoft Digital Defense Report 2026 – Executive Summary, рисунок 1 · вырезано из PDF · копия для личного архива",
     "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig101.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=10",
+    "sha256": "7523ae2cd8507d7b96fc2d5a8301439ce086466d023a72f0246a562621fa1988",
+    "bytes": 84842,
+    "basis": "Microsoft Digital Defense Report 2026, страница 10 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig221.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=22",
+    "sha256": "e69ae5030db4c9cf4d7b1273053df139cb743e99740a21eb5735146083957c74",
+    "bytes": 50845,
+    "basis": "Microsoft Digital Defense Report 2026, страница 22 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig231.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=23",
+    "sha256": "4ba20e4b8617a5b16c225d4345e97ad78dbaf795ede8c30dedafd6abb9f3368f",
+    "bytes": 51221,
+    "basis": "Microsoft Digital Defense Report 2026, страница 23 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig321.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=32",
+    "sha256": "54a20e65170684226f7055b608f33727b0aedab49de56664b1868f6e29fe31d5",
+    "bytes": 262079,
+    "basis": "Microsoft Digital Defense Report 2026, страница 32 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig331.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=33",
+    "sha256": "060b6aeac2f17850963ae6a0507f3a78226ce4417605195069eee596f787b901",
+    "bytes": 55165,
+    "basis": "Microsoft Digital Defense Report 2026, страница 33 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig332.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=33",
+    "sha256": "94f3367f04af2e88d52da9562c12e0322171aa3083270baec9d4b61d30fb4ad9",
+    "bytes": 67567,
+    "basis": "Microsoft Digital Defense Report 2026, страница 33 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig341.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=34",
+    "sha256": "ac784192a868210e5b2f47a40efc2341d7832fac9be747ef9e0249d722b958e8",
+    "bytes": 45688,
+    "basis": "Microsoft Digital Defense Report 2026, страница 34 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig351.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=35",
+    "sha256": "851262cd25a1ff903b586e4583cff1e4556d3830e71483aedce2556790e90c2c",
+    "bytes": 56301,
+    "basis": "Microsoft Digital Defense Report 2026, страница 35 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig352.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=35",
+    "sha256": "f1466d9cbb16ad4a7a3219479ff9f4c84946f6fe0c10d0f114e9aef33b7778f1",
+    "bytes": 55797,
+    "basis": "Microsoft Digital Defense Report 2026, страница 35 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig381.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=38",
+    "sha256": "ef209ff9d389e2c2bad3bef11ff0d1af9a35623140888468cbd1a29a256f3e9f",
+    "bytes": 289134,
+    "basis": "Microsoft Digital Defense Report 2026, страница 38 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig391.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=39",
+    "sha256": "e9358e8bdf2bb66f9a8bf28c0ea966380dcc242f9e8cd1a4148d438e8dd9e824",
+    "bytes": 58150,
+    "basis": "Microsoft Digital Defense Report 2026, страница 39 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig401.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=40",
+    "sha256": "b9fb5b3e75d695c57727678f16a7827b29741a6049e24c508870f9928c56f056",
+    "bytes": 60692,
+    "basis": "Microsoft Digital Defense Report 2026, страница 40 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig402.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=40",
+    "sha256": "562d504ddf3cf7fa0317c42d6835fb268ba8d5824ee15b3c30bc645ebb0a4d04",
+    "bytes": 66503,
+    "basis": "Microsoft Digital Defense Report 2026, страница 40 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig411.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=41",
+    "sha256": "5dd627c6e633b0ddce4795a1f397519a49c87f7cbcf623f64d0e99035928b49c",
+    "bytes": 62455,
+    "basis": "Microsoft Digital Defense Report 2026, страница 41 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig412.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=41",
+    "sha256": "41faf6ba9733cb96ddc98bd8e793c62a2db8944699908eee721d152d0926742d",
+    "bytes": 65056,
+    "basis": "Microsoft Digital Defense Report 2026, страница 41 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig421.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=42",
+    "sha256": "e3e10dbbb6a118532c24307312bce5e0334d98dcf109322d4895cc9ea9acdea6",
+    "bytes": 62018,
+    "basis": "Microsoft Digital Defense Report 2026, страница 42 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig422.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=42",
+    "sha256": "fb1e09688514c5a4eae412b87d80ec8745a866c4af5ed933359b21f7bbb94d08",
+    "bytes": 66572,
+    "basis": "Microsoft Digital Defense Report 2026, страница 42 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig431.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=43",
+    "sha256": "b538a77e33dd0a182adfb7bdd50365199d6d1c177504f757f60ae14eaa344bbc",
+    "bytes": 62815,
+    "basis": "Microsoft Digital Defense Report 2026, страница 43 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig432.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=43",
+    "sha256": "7c61247f01af8ff0ef660d4baf239bbc533c7d1ed5897926f29329244497e169",
+    "bytes": 66916,
+    "basis": "Microsoft Digital Defense Report 2026, страница 43 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig441.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=44",
+    "sha256": "b7bd87d028985cec1c4929bd432cd9e9a5e2a3a5b3719c8ab5e3a2f782bb7f60",
+    "bytes": 59818,
+    "basis": "Microsoft Digital Defense Report 2026, страница 44 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig451.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=45",
+    "sha256": "4e606133afa4033c0e4ca24faa5278a147f4f73b17734eadff9bb9f1cdc3ba2a",
+    "bytes": 42229,
+    "basis": "Microsoft Digital Defense Report 2026, страница 45 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig452.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=45",
+    "sha256": "b2bec6ead8ac8ed1f1e6438e0501aaa6de0bb4efe72bb35a704ad6cc0859b2b6",
+    "bytes": 67557,
+    "basis": "Microsoft Digital Defense Report 2026, страница 45 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig461.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=46",
+    "sha256": "095b94762f356e7029163c55d1b33898e79208e415777b0c5ee64075e6405cbd",
+    "bytes": 58545,
+    "basis": "Microsoft Digital Defense Report 2026, страница 46 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig521.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=52",
+    "sha256": "72d19390b3a471352aca063f06e9327326bcd5e9ed4fa78199c20334be9c318d",
+    "bytes": 56721,
+    "basis": "Microsoft Digital Defense Report 2026, страница 52 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig581.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=58",
+    "sha256": "3253c826e073ae930198fa20265691c6e2ebb5a477a98bc9556874ea3e1282e9",
+    "bytes": 70027,
+    "basis": "Microsoft Digital Defense Report 2026, страница 58 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig731.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=73",
+    "sha256": "4152009121a1ae649db7f2576935f23f918f074830ac8c2c5c4fe7b0fd21a949",
+    "bytes": 58373,
+    "basis": "Microsoft Digital Defense Report 2026, страница 73 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig751.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=75",
+    "sha256": "0c613b1c1f304f88dc442f1297463db1894848e8aa4da517d7ff4804fc4d690f",
+    "bytes": 34490,
+    "basis": "Microsoft Digital Defense Report 2026, страница 75 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig761.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=76",
+    "sha256": "c5fd134aef0d21fcce284b52925eaa71ee72698ff3206b0acd86b880adb1d06f",
+    "bytes": 24852,
+    "basis": "Microsoft Digital Defense Report 2026, страница 76 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig771.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=77",
+    "sha256": "44a85654a519725f7dd5cde71b58a24732898c201e913afb6e404f2ac1465626",
+    "bytes": 26059,
+    "basis": "Microsoft Digital Defense Report 2026, страница 77 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig851.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=85",
+    "sha256": "fb692251b8d393dce4d22b4732cf3973cedf5ae8c2f64f19683c654001fad443",
+    "bytes": 64280,
+    "basis": "Microsoft Digital Defense Report 2026, страница 85 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig861.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=86",
+    "sha256": "b7e202f130593c056c63c3f8dac207bfa1af9abd2ecaf69554d46c909638b621",
+    "bytes": 28362,
+    "basis": "Microsoft Digital Defense Report 2026, страница 86 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig862.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=86",
+    "sha256": "b2b96d8dbf5923955993e6579212c0cad44ad5656cd52e92355a2dcf79be8397",
+    "bytes": 42740,
+    "basis": "Microsoft Digital Defense Report 2026, страница 86 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-full/fig863.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf#page=86",
+    "sha256": "87b4dd3c2aad9bc6dc958f11a9114151518dddf370b0d9484c6927d8969378e3",
+    "bytes": 40928,
+    "basis": "Microsoft Digital Defense Report 2026, страница 86 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aisi-bp-monitor/fig061.png",
+    "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e7d6b797ca98761b3_Technical_Best_Practice_for_Monitoring_of_Frontier_AI_Systems.pdf#page=6",
+    "sha256": "54633a09f625d7dc6ac8c6154ff3b837d011fb9e29923359c9d8be0f5bd2a000",
+    "bytes": 88645,
+    "basis": "Technical Best Practice for Monitoring of Frontier AI Systems, страница 6 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aisi-bp-monitor/fig071.png",
+    "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e7d6b797ca98761b3_Technical_Best_Practice_for_Monitoring_of_Frontier_AI_Systems.pdf#page=7",
+    "sha256": "afb2f9d0b86fdae6c780ff5038ef94b1728f5c50e2b38cb7f118852366ef236c",
+    "bytes": 56219,
+    "basis": "Technical Best Practice for Monitoring of Frontier AI Systems, страница 7 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aisi-bp-risk/fig051.png",
+    "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e162c7ab68174a9b1_Technical_Best_Practice_for_Risk_Documentation_of_High_Stakes_Frontier_AI_Activities.pdf#page=5",
+    "sha256": "a5339c62db7f6d5736c2a5c9a0cab5a61db169c9fca670009310996ec939b6eb",
+    "bytes": 68237,
+    "basis": "Technical Best Practice for Risk Documentation of High-Stakes Frontier AI Activities, страница 5 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/aisi-bp-rd/fig051.png",
+    "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e77a06ee974ed4f01_Technical_Best_Practice_for_Transparency_into_AI_RD_Automation.pdf#page=5",
+    "sha256": "bc935c730a6830b48f1745900c57adf0a84359e72f26af09d81a999e859bf45f",
+    "bytes": 49269,
+    "basis": "Technical Best Practice for Transparency into AI R&D Automation, страница 5 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
   }
 ]

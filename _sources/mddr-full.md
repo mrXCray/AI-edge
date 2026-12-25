@@ -22,10 +22,10 @@ Microsoft · en · 2026-10-01
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[cdn-dynmedia-1.microsoft.com](cdn-dynmedia-1.microsoft.com.md) · [PDF · mddr-full](../_documents/originals/mddr-full/mddr-full.original.pdf) · [Markdown · mddr-full](../_documents/originals/mddr-full/mddr-full.text.md)
+[cdn-dynmedia-1.microsoft.com](cdn-dynmedia-1.microsoft.com.md) · [PDF · mddr-full](../_documents/originals/mddr-full/mddr-full.original.pdf) · [Перевод](../_documents/originals/mddr-full/mddr-full.ru.md) · [Markdown · mddr-full](../_documents/originals/mddr-full/mddr-full.text.md)
 <!-- /source-ledger -->

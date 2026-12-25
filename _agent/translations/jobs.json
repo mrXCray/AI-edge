@@ -7091,7 +7091,7 @@
     },
     {
       "id": "mddr-full",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/mddr-full.md",
       "language": "en",
       "original_title": "Microsoft Digital Defense Report 2026",
@@ -7100,23 +7100,24 @@
       "original_path": "_documents/originals/mddr-full/mddr-full.original.pdf",
       "sha256": "efc4b495a087653c483841100c92c88e27c0b03c56394008016b0c9ba4d09b57",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/mddr-full.ru.md",
+      "existing_translation": "_documents/originals/mddr-full/mddr-full.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/mddr-full/mddr-full.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T15:46:29+00:00",
       "retrieved_from": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Microsoft-Digital-Defense-Report-2026-v1.1.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 103 страниц. Текстовая копия сделана для поиска, рисунки и вёрстку смотрите в PDF",
+        "note": "Текст, числа, таблицы и ссылки сверены с PDF, рисунки вырезаны из PDF.",
         "checked": "2026-12-25"
       },
-      "pages": 103
+      "pages": 103,
+      "translated": "2026-12-25"
     },
     {
       "id": "aisi-bp-monitor",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/aisi-bp-monitor.md",
       "language": "en",
       "original_title": "Technical Best Practice for Monitoring of Frontier AI Systems",
@@ -7125,23 +7126,24 @@
       "original_path": "_documents/originals/aisi-bp-monitor/aisi-bp-monitor.original.pdf",
       "sha256": "afec2d236c3f3b290e8962c7676b6ddb6b32ce1e1b3905700ceb9d0cb514ef4b",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/aisi-bp-monitor.ru.md",
+      "existing_translation": "_documents/originals/aisi-bp-monitor/aisi-bp-monitor.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/aisi-bp-monitor/aisi-bp-monitor.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T15:48:16+00:00",
       "retrieved_from": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e7d6b797ca98761b3_Technical_Best_Practice_for_Monitoring_of_Frontier_AI_Systems.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 54 страниц. Текстовая копия сделана для поиска, рисунки и вёрстку смотрите в PDF",
+        "note": "Текст, числа, таблицы и ссылки сверены с PDF, рисунки вырезаны из PDF.",
         "checked": "2026-12-25"
       },
-      "pages": 54
+      "pages": 54,
+      "translated": "2026-12-25"
     },
     {
       "id": "aisi-bp-rd",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/aisi-bp-rd.md",
       "language": "en",
       "original_title": "Technical Best Practice for Transparency into AI R&D Automation",
@@ -7150,23 +7152,24 @@
       "original_path": "_documents/originals/aisi-bp-rd/aisi-bp-rd.original.pdf",
       "sha256": "f0824e0ac2f0a03c919dc1fb4aab890e5f87430723b16712a9a7af32e28fff4a",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/aisi-bp-rd.ru.md",
+      "existing_translation": "_documents/originals/aisi-bp-rd/aisi-bp-rd.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/aisi-bp-rd/aisi-bp-rd.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T15:48:16+00:00",
       "retrieved_from": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e77a06ee974ed4f01_Technical_Best_Practice_for_Transparency_into_AI_RD_Automation.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 16 страниц. Текстовая копия сделана для поиска, рисунки и вёрстку смотрите в PDF",
+        "note": "Текст, числа, таблицы и ссылки сверены с PDF, рисунки вырезаны из PDF.",
         "checked": "2026-12-25"
       },
-      "pages": 16
+      "pages": 16,
+      "translated": "2026-12-25"
     },
     {
       "id": "aisi-bp-risk",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/aisi-bp-risk.md",
       "language": "en",
       "original_title": "Technical Best Practice for Risk Documentation of High-Stakes Frontier AI Activities",
@@ -7175,19 +7178,20 @@
       "original_path": "_documents/originals/aisi-bp-risk/aisi-bp-risk.original.pdf",
       "sha256": "fe3b837717917a8ca077f5ef554fda81f3d6cdf56261f866ae2b9692f062b42d",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/aisi-bp-risk.ru.md",
+      "existing_translation": "_documents/originals/aisi-bp-risk/aisi-bp-risk.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/aisi-bp-risk/aisi-bp-risk.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-25T15:48:16+00:00",
       "retrieved_from": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e162c7ab68174a9b1_Technical_Best_Practice_for_Risk_Documentation_of_High_Stakes_Frontier_AI_Activities.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 23 страниц. Текстовая копия сделана для поиска, рисунки и вёрстку смотрите в PDF",
+        "note": "Текст, числа, таблицы и ссылки сверены с PDF, рисунки вырезаны из PDF.",
         "checked": "2026-12-25"
       },
-      "pages": 23
+      "pages": 23,
+      "translated": "2026-12-25"
     }
   ]
 }

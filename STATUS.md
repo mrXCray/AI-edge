@@ -20,9 +20,9 @@ generated_by: pages.py
 | --- | ---: | --- |
 | Разборы | 95 | 14 недель, последняя [2026-W51](weeks/2026-W51.md) закрыта |
 | Цитируемые адреса | 337 | с копией 333, без копии 4, отложено по правам 0 |
-| Переводы на русский | 244 | По объёму: полные публикации — 242, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 940 000 слов |
+| Переводы на русский | 248 | По объёму: полные публикации — 246, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 1 014 000 слов |
 | Источники на русском | 8 | перевод не нужен |
-| Ждут перевода | 4 | сохранены, перевода пока нет |
+| Ждут перевода | 0 | сохранены, перевода пока нет |
 | Перевод остановлен | 1 | сохранены на языке оригинала, в работу не берутся |
 | Неполные копии | 1 | перевод сделан с того, что сохранено, в число полных не входит |
 | Кандидаты в новости | 0 | адреса из поиска без окончательного решения. Всего найдено 1 213, взято в книгу 40 |
@@ -65,14 +65,10 @@ generated_by: pages.py
 | --- | --- | --- |
 | [Использование ИКТ на предприятиях Сербии](_sources/srs.md) | служебная страница: Страница портала статистики: заголовок, новость, три показателя и список наборов данных. Сами таблицы сохранены как srs-data | [перевод](_documents/originals/srs/srs.ru.md) |
 
-## Ждут перевода · 4
+## Ждут перевода · 0
 
 | Оригинал | Где используется | Слов |
 | --- | --- | ---: |
-| [Technical Best Practice for Monitoring of Frontier AI Systems](_documents/originals/aisi-bp-monitor/aisi-bp-monitor.original.pdf) | [AISI: практика контроля передовых ИИ-систем](_sources/aisi-bp-monitor.md) | 19 394 |
-| [Technical Best Practice for Transparency into AI R&D Automation](_documents/originals/aisi-bp-rd/aisi-bp-rd.original.pdf) | [AISI: прозрачность автоматизации исследований ИИ](_sources/aisi-bp-rd.md) | 4 344 |
-| [Technical Best Practice for Risk Documentation of High-Stakes Frontier AI Activities](_documents/originals/aisi-bp-risk/aisi-bp-risk.original.pdf) | [AISI: описание рисков перед опасными работами](_sources/aisi-bp-risk.md) | 7 004 |
-| [Microsoft Digital Defense Report 2026](_documents/originals/mddr-full/mddr-full.original.pdf) | [Microsoft Digital Defense Report 2026: полный отчёт](_sources/mddr-full.md) | 50 028 |
 
 ## Перевод остановлен · 1
 

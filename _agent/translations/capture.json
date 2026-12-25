@@ -2995,7 +2995,7 @@
     "attempts": [],
     "page_title": "Microsoft Digital Defense Report 2026",
     "format": "pdf",
-    "characters": 360010,
+    "characters": 359913,
     "response_sha256": "efc4b495a087653c483841100c92c88e27c0b03c56394008016b0c9ba4d09b57",
     "sha256": "efc4b495a087653c483841100c92c88e27c0b03c56394008016b0c9ba4d09b57",
     "bytes": 15202087,
@@ -3004,8 +3004,8 @@
     "retrieved_at": "2026-12-25T15:46:29+00:00",
     "note": "PDF целиком, 103 страниц. Текстовая копия сделана для поиска, рисунки и вёрстку смотрите в PDF",
     "text_path": "_documents/originals/mddr-full/mddr-full.text.md",
-    "text_sha256": "8c2c602e65003bbfedcfdfb2de8da9574e6de87ddf4ffbf998e7e71e7b26fb05",
-    "text_bytes": 361290,
+    "text_sha256": "5e724b6558b46c0c1ee02edd26d89637cf392adb341508328408070e762359ff",
+    "text_bytes": 360883,
     "text_tool": "pymupdf4llm 2.3"
   },
   {
