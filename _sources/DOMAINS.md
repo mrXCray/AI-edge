@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-25 в реестре 3165 адресов по 124 доменам. Ссылок с локальным файлом, включая метаданные — 3158. Без файла — 7, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-25 в реестре 3871 адресов по 127 доменам. Ссылок с локальным файлом, включая метаданные — 3864. Без файла — 7, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -23,6 +23,7 @@ generated_by: domains.py
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [about.fb.com](about.fb.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [allenai.org](allenai.org.md) | 10 | 10 | 0 | 0 | 0 |
+| [anthropic.com](anthropic.com.md) | 93 | 93 | 0 | 0 | 0 |
 | [api-docs.deepseek.com](api-docs.deepseek.com.md) | 15 | 15 | 0 | 0 | 0 |
 | [arxiv.org](arxiv.org.md) | 173 | 173 | 0 | 0 | 0 |
 | [assets.claude.com](assets.claude.com.md) | 20 | 20 | 0 | 0 | 0 |
@@ -47,6 +48,7 @@ generated_by: domains.py
 | [d3i6fh83elv35t.cloudfront.net](d3i6fh83elv35t.cloudfront.net.md) | 1 | 1 | 0 | 0 | 0 |
 | [data.stat.gov.rs](data.stat.gov.rs.md) | 4 | 4 | 0 | 0 | 0 |
 | [deepmind.google](deepmind.google.md) | 6 | 6 | 0 | 0 | 0 |
+| [deploymentsafety.openai.com](deploymentsafety.openai.com.md) | 258 | 258 | 0 | 0 | 0 |
 | [dev.meta.ai](dev.meta.ai.md) | 3 | 3 | 0 | 0 | 0 |
 | [digital-strategy.ec.europa.eu](digital-strategy.ec.europa.eu.md) | 2 | 2 | 0 | 0 | 0 |
 | [digital.ai](digital.ai.md) | 2 | 2 | 0 | 0 | 0 |
@@ -79,6 +81,7 @@ generated_by: domains.py
 | [metr.org](metr.org.md) | 104 | 104 | 0 | 0 | 0 |
 | [mistral.ai](mistral.ai.md) | 5 | 5 | 0 | 0 | 0 |
 | [mlcommons.org](mlcommons.org.md) | 1 | 1 | 0 | 0 | 0 |
+| [model-spec.openai.com](model-spec.openai.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [modelscope.cn](modelscope.cn.md) | 2 | 2 | 0 | 0 | 0 |
 | [news.mit.edu](news.mit.edu.md) | 1 | 1 | 0 | 0 | 0 |
 | [news.siemens.com](news.siemens.com.md) | 1 | 1 | 0 | 0 | 0 |
@@ -97,7 +100,7 @@ generated_by: domains.py
 | [research.ibm.com](research.ibm.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [research.meta.ai](research.meta.ai.md) | 2 | 2 | 0 | 0 | 0 |
 | [spicyapi.ai](spicyapi.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| [storage.googleapis.com](storage.googleapis.com.md) | 51 | 51 | 0 | 0 | 0 |
+| [storage.googleapis.com](storage.googleapis.com.md) | 221 | 221 | 0 | 0 | 0 |
 | [tesla.rgf.bg.ac.rs](tesla.rgf.bg.ac.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [the-decoder.com](the-decoder.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [thenextweb.com](thenextweb.com.md) | 1 | 1 | 0 | 0 | 0 |
@@ -106,7 +109,7 @@ generated_by: domains.py
 | [www.aboutamazon.com](www.aboutamazon.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.acn.gov.it](www.acn.gov.it.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.aisi.gov.uk](www.aisi.gov.uk.md) | 4 | 4 | 0 | 0 | 0 |
-| [www.anthropic.com](www.anthropic.com.md) | 5 | 5 | 0 | 0 | 0 |
+| [www.anthropic.com](www.anthropic.com.md) | 189 | 189 | 0 | 0 | 0 |
 | [www.bacs.admin.ch](www.bacs.admin.ch.md) | 3 | 3 | 0 | 0 | 0 |
 | [www.beck-aktuell.de](www.beck-aktuell.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.blic.rs](www.blic.rs.md) | 1 | 1 | 0 | 0 | 0 |
@@ -145,7 +148,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 3165 | 3158 | 4 | 0 | 7 |
+| **Всего** | 3871 | 3864 | 4 | 0 | 7 |
 
 ## Границы учёта
 
