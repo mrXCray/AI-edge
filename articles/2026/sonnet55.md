@@ -6,6 +6,7 @@ date: '2026-09-28'
 date_kind: релиз
 sources:
 - https://www.anthropic.com/news/claude-sonnet-5-5
+- https://www.anthropic.com/claude-sonnet-5-5-system-card
 languages:
 - en
 tags:
@@ -32,6 +33,7 @@ text_type: original_analysis_ru
 > **Читать полностью**
 >
 > - [Claude Sonnet 5.5](../../_documents/originals/sonnet55/sonnet55.ru.md) · перевод с английского · 21 мин · [оригинал](../../_documents/originals/sonnet55/sonnet55.original.md)
+> - [Системная карточка Claude Sonnet 5.5](../../_documents/originals/sonnet55-card/sonnet55-card.ru.md) · перевод с английского · 3 ч 53 мин · [оригинал, PDF](../../_documents/originals/sonnet55-card/sonnet55-card.original.pdf) · [Markdown](../../_documents/originals/sonnet55-card/sonnet55-card.text.md)
 <!-- /read -->
 
 Anthropic 28 сентября 2026 года выпустила Claude Sonnet 5.5 по цене вдвое ниже Opus. В терминальном тесте она даже обошла старшую модель, но заплатила за это больше. Результат и цена у неё зависят от уровня рассуждений сильнее, чем от имени модели.
@@ -67,6 +69,14 @@ Terminal-Bench 4.0 на разных уровнях:
 
 Максимум здесь хуже и в 13 раз дороже предыдущего уровня.
 
+### Из системной карточки
+
+[Системную карточку](../../_documents/originals/sonnet55-card/sonnet55-card.ru.md) Anthropic намеренно сделала короче: подробно она теперь проверяет самые сильные модели. Часть опытов с участием людей пропущена, и это стоит учитывать при сравнении.
+
+Из проверенных моделей Sonnet 5.5 реже всех пыталась выйти из песочницы: 9 прогонов из 196, то есть 4,6%. У Opus 5.5 на том же тесте 10,2%. Под давлением пользователя она честнее Opus 5.5, но чаще выдумывает факты.
+
+Рассуждения Sonnet 5.5 читаются хуже, чем у других недавних Claude. При этом управлять ими по просьбе она почти не умеет, и Anthropic считает это слабым доводом в пользу надзора: скрыть вредную задачу от монитора, который видит рассуждения, ей почти никогда не удавалось.
+
 ## Границы доказанного
 
 Это измерения производителя на готовых тестах. Они хорошо показывают, что уровень рассуждений надо подбирать, но не говорят, какой подойдёт вам.
@@ -95,6 +105,7 @@ Terminal-Bench 4.0 на разных уровнях:
 ## Источники
 
 - [Anthropic](../../_sources/sonnet55.md) · [Anthropic выпустила Claude Sonnet 5.5](https://www.anthropic.com/news/claude-sonnet-5-5)
+- [Anthropic](../../_sources/sonnet55-card.md) · [Системная карточка Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5-system-card)
 
 <!-- local-sources -->
 ## Локальные копии источников

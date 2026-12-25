@@ -211,3 +211,24 @@ SHA-256 `6fe449a36f8c7aed4e01cfec57dbfe44db8c964086d105595903874a56caffa1`
 | `aisi-bp-risk/` | AISI: описание рисков перед опасными работами | 1 | [перевод](../_documents/originals/aisi-bp-risk/aisi-bp-risk.ru.md) |
 
 Рисунки `si-rmf2`, `mddr-exec`, `mddr-full` и трёх документов AISI вырезаны из PDF. Значения с графиков выписаны таблицами в переводах.
+
+## Рисунки карточек моделей, 25 декабря 2026
+
+| Папка | Что внутри | Файлов | Где стоят |
+| --- | --- | ---: | --- |
+| `gpt6-card/` | Системная карточка GPT-6 Astra | 99 | [текст](../_documents/originals/gpt6-card/gpt6-card.text.md), [перевод](../_documents/originals/gpt6-card/gpt6-card.ru.md) |
+| `gpt61-card/` | Дополнение к системной карточке GPT-6 Astra: GPT-6.1 Sol | 39 | [текст](../_documents/originals/gpt61-card/gpt61-card.text.md), [перевод](../_documents/originals/gpt61-card/gpt61-card.ru.md) |
+| `gpt62-card/` | Системная карточка GPT-6.2 | 56 | [текст](../_documents/originals/gpt62-card/gpt62-card.text.md), [перевод](../_documents/originals/gpt62-card/gpt62-card.ru.md) |
+| `gpt63-card/` | Системная карточка GPT-6.3 Astra | 46 | [текст](../_documents/originals/gpt63-card/gpt63-card.text.md), [перевод](../_documents/originals/gpt63-card/gpt63-card.ru.md) |
+| `cyber-card/` | Системная карточка GPT-6 Cyber | 12 | [текст](../_documents/originals/cyber-card/cyber-card.text.md), [перевод](../_documents/originals/cyber-card/cyber-card.ru.md) |
+| `opus55-card/` | Системная карточка Claude Opus 5.5 | 96 | [текст](../_documents/originals/opus55-card/opus55-card.text.md), [перевод](../_documents/originals/opus55-card/opus55-card.ru.md) |
+| `sonnet55-card/` | Системная карточка Claude Sonnet 5.5 | 75 | [текст](../_documents/originals/sonnet55-card/sonnet55-card.text.md), [перевод](../_documents/originals/sonnet55-card/sonnet55-card.ru.md) |
+| `fable52-card/` | Системная карточка Claude Fable 5.2 и Claude Mythos 5.2 | 114 | [текст](../_documents/originals/fable52-card/fable52-card.text.md), [перевод](../_documents/originals/fable52-card/fable52-card.ru.md) |
+| `argon-card/` | Карточка модели Gemini 4 Argon | 1 | [текст](../_documents/originals/argon-card/argon-card.text.md), [перевод](../_documents/originals/argon-card/argon-card.ru.md) |
+| `carbon-card/` | Карточка модели Gemini 4 Carbon | 1 | [текст](../_documents/originals/carbon-card/carbon-card.text.md), [перевод](../_documents/originals/carbon-card/carbon-card.ru.md) |
+| `neon-card/` | Карточка модели Gemini 4 Neon | 1 | [текст](../_documents/originals/neon-card/neon-card.text.md), [перевод](../_documents/originals/neon-card/neon-card.ru.md) |
+| `argon-safety/` | Gemini 4 Argon Safety & Security Report | 84 | [текст](../_documents/originals/argon-safety/argon-safety.text.md), перевода пока нет |
+| `carbon-safety/` | Gemini 4 Carbon Safety & Security Report | 48 | [текст](../_documents/originals/carbon-safety/carbon-safety.text.md), перевода пока нет |
+| `neon-safety/` | Gemini 4 Neon Safety & Security Report | 46 | [текст](../_documents/originals/neon-safety/neon-safety.text.md), перевода пока нет |
+
+Рисунки карточек Anthropic и Google вырезаны из PDF, графики карточек OpenAI взяты со страниц издателя. Числа, напечатанные на графиках, выписаны в переводах таблицами. Там, где чисел на графике нет, стоит короткое описание.

@@ -6,6 +6,7 @@ date: '2026-10-28'
 date_kind: релиз
 sources:
 - https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/
+- https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf
 languages:
 - en
 tags:
@@ -30,6 +31,7 @@ text_type: original_analysis_ru
 > **Читать полностью**
 >
 > - [Gemini 4 Carbon: наша следующая передовая модель](../../_documents/originals/carbon/carbon.ru.md) · перевод с английского · 10 мин · [оригинал](../../_documents/originals/carbon/carbon.original.md)
+> - [Карточка модели Gemini 4 Carbon](../../_documents/originals/carbon-card/carbon-card.ru.md) · перевод с английского · 11 мин · [оригинал, PDF](../../_documents/originals/carbon-card/carbon-card.original.pdf) · [Markdown](../../_documents/originals/carbon-card/carbon-card.text.md)
 <!-- /read -->
 
 Google 28 октября 2026 года показала Gemini 4 Carbon, следующую модель после Argon. Она поднялась в сводном рейтинге и лучше находит уязвимости. Первыми её снова получили защитники, а общий доступ в анонсе только обещан.
@@ -58,6 +60,14 @@ Google 28 октября 2026 года показала Gemini 4 Carbon, сле�
 - доля удачных скрытых команд в тесте Gray Swan — 0%, у Argon 0,7%, у GPT-6 Astra 8,5%;
 - в Terminal-Bench 4.0 жульничества не найдено, попыток 0,4%;
 - серьёзных сигналов о рассогласовании при внутренней работе стало на 80% меньше.
+
+### Из карточки модели
+
+[Карточка модели](../../_documents/originals/carbon-card/carbon-card.ru.md) короткая и часто отсылает к Argon. Безопасность ответов на текст выросла на 3,50 пункта, на других языках — на 3,55. На запросах с картинками она снизилась на 1,00 пункта, хотя в тексте карточки сказано об улучшении и здесь.
+
+Google прямо пишет, что продолжает усиливать защиту от обхода и что на высоких уровнях рассуждений модель может тратить больше токенов. Результаты по кибербезопасности получены с доступом программы Fairwind.
+
+Полный отчёт о безопасности на 94 страницы [сохранён](../../_sources/carbon-safety.md) на английском.
 
 ## Границы доказанного
 
@@ -88,6 +98,7 @@ Google 28 октября 2026 года показала Gemini 4 Carbon, сле�
 ## Источники
 
 - [Koray Kavukcuoglu · Google DeepMind](../../_sources/carbon.md) · [Google анонсировала Gemini 4 Carbon](https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/)
+- [Google](../../_sources/carbon-card.md) · [Карточка модели Gemini 4 Carbon](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf)
 
 <!-- local-sources -->
 ## Локальные копии источников

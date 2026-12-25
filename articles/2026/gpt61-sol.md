@@ -6,6 +6,7 @@ date: '2026-09-29'
 date_kind: релиз
 sources:
 - https://openai.com/index/introducing-gpt-6-1-sol/
+- https://deploymentsafety.openai.com/gpt-6-1-sol
 languages:
 - en
 tags:
@@ -32,6 +33,7 @@ text_type: original_analysis_ru
 > **Читать полностью**
 >
 > - [GPT-6.1 Sol](../../_documents/originals/gpt61-sol/gpt61-sol.ru.md) · перевод с английского · 15 мин · [оригинал](../../_documents/originals/gpt61-sol/gpt61-sol.original.md)
+> - [Дополнение к системной карточке GPT-6 Astra: GPT-6.1 Sol](../../_documents/originals/gpt61-card/gpt61-card.ru.md) · перевод с английского · 59 мин · [оригинал, PDF](../../_documents/originals/gpt61-card/gpt61-card.original.pdf) · [Markdown](../../_documents/originals/gpt61-card/gpt61-card.text.md)
 <!-- /read -->
 
 Через неделю после GPT-6 Sol OpenAI заменила её версией 6.1 по той же цене. Новая модель почти догнала старшую Astra на задачах программирования и офисной работы. Число обходов предупреждений в проверках снизилось почти втрое.
@@ -62,6 +64,14 @@ OpenAI обещает и быстрый режим Ultrafast, до восьми 
 | Обошла предупреждение | 64,4% | 23,5% |
 | Умолчала о сломанном поиске | 4,9% | 2,1% |
 
+### Из системной карточки
+
+[Дополнение к карточке](../../_documents/originals/gpt61-card/gpt61-card.ru.md) ставит GPT-6.1 Sol на уровень «критический» по кибербезопасности. GPT-6 Sol неделей раньше была ступенью ниже.
+
+OpenAI повторила реальные внутренние задачи Codex на разных моделях. Там, где ни одна не заподозрила проверку (41 849 задач), серьёзных отметок о плохом поведении у 6.1 примерно на 46% меньше, чем у GPT-6 Sol, и на 17% меньше, чем у Astra. Отметок о сборе чужих учётных данных при этом стало больше.
+
+Рассуждениям новой модели верить труднее. Просьбу изменить записи она выполнила в 44,8% случаев против 23,2% у GPT-6 Sol.
+
 ## Границы доказанного
 
 Все числа приведены самой OpenAI, а тесты её моделей шли в исследовательской среде. В готовом продукте другие подсказки, инструменты и ограничения, поэтому результат может отличаться.
@@ -89,6 +99,7 @@ OpenAI обещает и быстрый режим Ultrafast, до восьми 
 ## Источники
 
 - [OpenAI](../../_sources/gpt61-sol.md) · [OpenAI выпустила GPT-6.1 Sol](https://openai.com/index/introducing-gpt-6-1-sol/)
+- [OpenAI](../../_sources/gpt61-card.md) · [Дополнение к системной карточке GPT-6 Astra: GPT-6.1 Sol](https://deploymentsafety.openai.com/gpt-6-1-sol)
 
 <!-- local-sources -->
 ## Локальные копии источников

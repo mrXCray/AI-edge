@@ -6,6 +6,7 @@ date: '2026-11-18'
 date_kind: релиз
 sources:
 - https://deepmind.google/blog/introducing-gemini-4-neon/
+- https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf
 languages:
 - en
 tags:
@@ -33,6 +34,7 @@ text_type: original_analysis_ru
 > **Читать полностью**
 >
 > - [Представляем Gemini 4 Neon](../../_documents/originals/neon/neon.ru.md) · перевод с английского · 19 мин · [оригинал](../../_documents/originals/neon/neon.original.md)
+> - [Карточка модели Gemini 4 Neon](../../_documents/originals/neon-card/neon-card.ru.md) · перевод с английского · 12 мин · [оригинал, PDF](../../_documents/originals/neon-card/neon-card.original.pdf) · [Markdown](../../_documents/originals/neon-card/neon-card.text.md)
 <!-- /read -->
 
 Google 18 ноября 2026 года выпустила Gemini 4 Neon и сразу открыла её разработчикам и подписчикам. Модель дешевле Carbon и обходит её в сводном индексе. Один из тестов показывает, как сильно результат зависит от программы вокруг модели.
@@ -62,6 +64,14 @@ Google 18 ноября 2026 года выпустила Gemini 4 Neon и сра�
 
 Клиент Glean сообщает, что Neon работает втрое быстрее Carbon и стоит 60% её цены.
 
+### Из карточки модели
+
+Из [карточки модели](../../_documents/originals/neon-card/neon-card.ru.md) видно, что полную проверку опасных возможностей Neon не проходила. Google сочла прирост над Argon недостаточным и перенесла прежние выводы. По биологии и кибербезопасности критический уровень по-прежнему не исключён.
+
+Необоснованных отказов на 3,00 пункта меньше, чем у младшей Gemini 4 Hydrogen, безопасность ответов почти та же.
+
+Полный отчёт о безопасности на 74 страницы [сохранён](../../_sources/neon-safety.md) на английском.
+
 ## Границы доказанного
 
 Результат 39,0% получила не модель сама по себе, а модель вместе с Antigravity. Если вы подключаете Neon к своей программе, ближе к вам может оказаться 12,8%. То же верно для конкурентов: сравнивать стоит одинаковые обвязки. Похожий вывод дал [опыт Perplexity](pplx-harness.md).
@@ -90,6 +100,7 @@ Google 18 ноября 2026 года выпустила Gemini 4 Neon и сра�
 ## Источники
 
 - [Koray Kavukcuoglu · Google DeepMind](../../_sources/neon.md) · [Google выпустила Gemini 4 Neon](https://deepmind.google/blog/introducing-gemini-4-neon/)
+- [Google](../../_sources/neon-card.md) · [Карточка модели Gemini 4 Neon](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf)
 
 <!-- local-sources -->
 ## Локальные копии источников

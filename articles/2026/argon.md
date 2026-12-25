@@ -7,6 +7,7 @@ date_kind: релиз
 sources:
 - https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/
 - https://deepmind.google/blog/introducing-gemini-4-argon/
+- https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf
 languages:
 - en
 tags:
@@ -33,6 +34,7 @@ text_type: original_analysis_ru
 >
 > - [Gemini 4 Argon: новая эра передового интеллекта](../../_documents/originals/argon/argon.ru.md) · перевод с английского · 12 мин · [оригинал](../../_documents/originals/argon/argon.original.md)
 > - [Gemini 4 Argon: создана для самых трудных задач](../../_documents/originals/argon-ga/argon-ga.ru.md) · перевод с английского · 22 мин · [оригинал](../../_documents/originals/argon-ga/argon-ga.original.md)
+> - [Карточка модели Gemini 4 Argon](../../_documents/originals/argon-card/argon-card.ru.md) · перевод с английского · 18 мин · [оригинал, PDF](../../_documents/originals/argon-card/argon-card.original.pdf) · [Markdown](../../_documents/originals/argon-card/argon-card.text.md)
 <!-- /read -->
 
 Google 30 сентября 2026 года представила Gemini 4 Argon и сначала дала её защитникам критической инфраструктуры и правительству США. Для всех модель открылась 13 октября. Она сильна в исправлении кода и бизнес-задачах, но в больших инженерных проектах уступила GPT-6 Astra.
@@ -56,6 +58,14 @@ Google 30 сентября 2026 года представила Gemini 4 Argon �
 | CWE-bench v1, исправление уязвимостей | 68% | столько же у GPT-6 Astra и Grok 4.7 |
 
 Внутри Google число изменений от агентов выросло на 35%, а откатов стало на треть меньше. В одном примере модель ускорила работу vLLM с Gemma 4 E2B с 37 900 до 108 000 токенов в секунду, то есть в 2,85 раза.
+
+### Из карточки модели
+
+[Карточка модели](../../_documents/originals/argon-card/argon-card.ru.md) показывает, почему Google начала с защитников. Компания не смогла исключить, что Argon достигла критического уровня по биологии и по кибербезопасности, и ввела дополнительную защиту. На скрытность и понимание обстановки модель прошла 14 проверок из 15.
+
+По сравнению с Gemini 3.1 Pro необоснованных отказов стало на 9,60 пункта меньше. Доля небезопасных ответов на текст выросла на 1,57 пункта, Google считает это разбросом измерений.
+
+Полный отчёт о безопасности на 217 страниц [сохранён](../../_sources/argon-safety.md) на английском.
 
 ## Границы доказанного
 
@@ -85,6 +95,7 @@ Google показала тесты, где Argon первая, и один, гд
 
 - [Koray Kavukcuoglu · Google DeepMind](../../_sources/argon.md) · [Google показала Gemini 4 Argon проверенным защитникам](https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/)
 - [Koray Kavukcuoglu · Google DeepMind](../../_sources/argon-ga.md) · [Google открыла Gemini 4 Argon для всех](https://deepmind.google/blog/introducing-gemini-4-argon/)
+- [Google](../../_sources/argon-card.md) · [Карточка модели Gemini 4 Argon](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf)
 
 <!-- local-sources -->
 ## Локальные копии источников

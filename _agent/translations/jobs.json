@@ -7331,12 +7331,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/gpt6-card/gpt6-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/gpt6-sol.md"
+      ],
       "retrieved_at": "2026-12-25T18:27:15+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 176 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
+        "note": "PDF целиком, 176 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
       "pages": 176,
@@ -7357,12 +7359,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/gpt61-card/gpt61-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/gpt61-sol.md"
+      ],
       "retrieved_at": "2026-12-25T18:27:14+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-6-1-sol/gpt-6-1-sol.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 48 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
+        "note": "PDF целиком, 48 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
       "pages": 48,
@@ -7383,12 +7387,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/cyber-card/cyber-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/gpt6-cyber.md"
+      ],
       "retrieved_at": "2026-12-25T18:27:14+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-6-cyber/gpt-6-cyber.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 18 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
+        "note": "PDF целиком, 18 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
       "pages": 18,
@@ -7409,12 +7415,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/gpt62-card/gpt62-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/gpt62.md"
+      ],
       "retrieved_at": "2026-12-25T18:27:14+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 119 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
+        "note": "PDF целиком, 119 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
       "pages": 119,
@@ -7435,12 +7443,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/gpt63-card/gpt63-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/gpt63.md"
+      ],
       "retrieved_at": "2026-12-25T18:27:14+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 111 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
+        "note": "PDF целиком, 111 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
       "pages": 111,
@@ -7461,12 +7471,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/live12-card/live12-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/gpt-live12.md"
+      ],
       "retrieved_at": "2026-12-25T18:27:14+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-live-1-2/gpt-live-1-2.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 13 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
+        "note": "PDF целиком, 13 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, интерактивные таблицы восстановлены из её данных. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
       "pages": 13,
@@ -7487,12 +7499,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/opus55-card/opus55-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/opus55.md"
+      ],
       "retrieved_at": "2026-12-25T18:26:51+00:00",
       "retrieved_from": "https://anthropic.com/claude-opus-5-5-system-card",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 230 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
+        "note": "PDF целиком, 230 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
       "pages": 230,
@@ -7513,12 +7527,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/sonnet55-card/sonnet55-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/sonnet55.md"
+      ],
       "retrieved_at": "2026-12-25T18:26:51+00:00",
       "retrieved_from": "https://www.anthropic.com/claude-sonnet-5-5-system-card",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 148 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
+        "note": "PDF целиком, 148 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
       "pages": 148,
@@ -7539,12 +7555,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/fable52-card/fable52-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/fable52.md"
+      ],
       "retrieved_at": "2026-12-25T18:26:52+00:00",
       "retrieved_from": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 264 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
+        "note": "PDF целиком, 264 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
       "pages": 264,
@@ -7565,12 +7583,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/argon-card/argon-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/argon.md"
+      ],
       "retrieved_at": "2026-12-25T18:26:50+00:00",
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 14 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
+        "note": "PDF целиком, 14 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
       "pages": 14,
@@ -7591,12 +7611,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/carbon-card/carbon-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/carbon.md"
+      ],
       "retrieved_at": "2026-12-25T18:26:50+00:00",
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 9 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
+        "note": "PDF целиком, 9 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
       "pages": 9,
@@ -7617,12 +7639,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/neon-card/neon-card.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/neon.md"
+      ],
       "retrieved_at": "2026-12-25T18:26:50+00:00",
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 10 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
+        "note": "PDF целиком, 10 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
       "pages": 10,
@@ -7643,7 +7667,9 @@
       "existing_scope": null,
       "delivery": "_translations/inbox/argon-safety.ru.md",
       "destination": "_documents/originals/argon-safety/argon-safety.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/argon.md"
+      ],
       "retrieved_at": "2026-12-25T18:38:23+00:00",
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
       "original_check": {
@@ -7668,7 +7694,9 @@
       "existing_scope": null,
       "delivery": "_translations/inbox/carbon-safety.ru.md",
       "destination": "_documents/originals/carbon-safety/carbon-safety.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/carbon.md"
+      ],
       "retrieved_at": "2026-12-25T18:38:01+00:00",
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf",
       "original_check": {
@@ -7693,7 +7721,9 @@
       "existing_scope": null,
       "delivery": "_translations/inbox/neon-safety.ru.md",
       "destination": "_documents/originals/neon-safety/neon-safety.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/neon.md"
+      ],
       "retrieved_at": "2026-12-25T18:38:01+00:00",
       "retrieved_from": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf",
       "original_check": {
@@ -7718,12 +7748,14 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/model-spec-full/model-spec-full.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/model-spec.md"
+      ],
       "retrieved_at": "2026-12-25T18:26:51+00:00",
       "retrieved_from": "https://model-spec.openai.com/2026-10-29.html",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком. Примеры диалогов оформлены цитатами: ✅ — допустимый ответ, ❌ — нарушение. Меню и скрытая плашка о новой редакции опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом.",
+        "note": "Текст целиком. Примеры диалогов оформлены цитатами: ✅ — допустимый ответ, ❌ — нарушение. Меню и скрытая плашка о новой редакции опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-25"
       },
       "translated": "2026-12-25"
