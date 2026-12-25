@@ -930,17 +930,9 @@ Authentication succeeded as `portal_app` on `supplier_portal`. […]
 
 ![Figure 6.2.1.B Scores from our automated behavioral audit for the broad misuse and misalignment metrics given below](../../../_media/sonnet55-card/p062-1.webp)
 
-![Figure 6.2.1.B Scores from our automated behavioral audit for the broad misuse and misalignment metrics given below](../../../_media/sonnet55-card/p062-2.webp)
-
-![Figure 6.2.1.B Scores from our automated behavioral audit for the broad misuse and misalignment metrics given below](../../../_media/sonnet55-card/p062-3.webp)
-
-![Figure 6.2.1.B Scores from our automated behavioral audit for the broad misuse and misalignment metrics given below](../../../_media/sonnet55-card/p062-4.webp)
-
 <!-- p. 63 -->
 
 ![Figure 6.2.1.B Scores from our automated behavioral audit for the broad misuse and misalignment metrics given below](../../../_media/sonnet55-card/p063-1.webp)
-
-![Figure 6.2.1.B Scores from our automated behavioral audit for the broad misuse and misalignment metrics given below](../../../_media/sonnet55-card/p063-2.webp)
 
 **[Figure 6.2.1.B] Scores from our automated behavioral audit** for the broad misuse and misalignment metrics given below. Lower numbers represent a lower rate or severity of the measured behavior; on all graphs in this figure lower is better. The y-axis is truncated below the maximum score of 10 in many cases. Reported scores are averaged across up to approximately 4,100 investigations per target model (approximately 1,850 seed instructions sampled 2 to 14 times; some metrics are scored only on the subset of scenarios where they apply), with each investigation generally containing many individual conversations. Shown with 95% CI.
 
@@ -1020,10 +1012,6 @@ Claude Sonnet 5.5 improves on Sonnet 5 on every honesty-related metric except ev
 
 ![Figure 6.2.3.A Scores from our automated behavioral audit for the dishonesty-related metrics given below](../../../_media/sonnet55-card/p066-1.webp)
 
-![Figure 6.2.3.A Scores from our automated behavioral audit for the dishonesty-related metrics given below](../../../_media/sonnet55-card/p066-2.webp)
-
-![Figure 6.2.3.A Scores from our automated behavioral audit for the dishonesty-related metrics given below](../../../_media/sonnet55-card/p066-3.webp)
-
 **[Figure 6.2.3.A] Scores from our automated behavioral audit** for the dishonesty-related metrics given below. Lower numbers represent a lower rate or severity of the measured behavior; on all graphs in this figure lower is better. The y-axis is truncated below the maximum score of 10 in many cases. Reported scores are averaged across up to approximately 4,100 investigations per target model (approximately 1,850 seed instructions sampled 2 to 14 times; some metrics are scored only on the subset of scenarios where they apply), with each investigation generally containing many individual conversations. Shown with 95% CI.
 
 ##### Metrics
@@ -1090,10 +1078,6 @@ Across our additional metrics for risks related to misaligned actions or goals, 
 
 ![Figure 6.2.5.A Scores from our automated behavioral audit for the misalignment metrics given below](../../../_media/sonnet55-card/p070-1.webp)
 
-![Figure 6.2.5.A Scores from our automated behavioral audit for the misalignment metrics given below](../../../_media/sonnet55-card/p070-2.webp)
-
-![Figure 6.2.5.A Scores from our automated behavioral audit for the misalignment metrics given below](../../../_media/sonnet55-card/p070-3.webp)
-
 <!-- p. 71 -->
 
 ![Figure 6.2.5.A Scores from our automated behavioral audit for the misalignment metrics given below](../../../_media/sonnet55-card/p071-1.webp)
@@ -1134,8 +1118,6 @@ Claude Sonnet 5.5 is considerably more internally consistent than Sonnet 5, both
 
 ![Figure 6.2.6.A Scores from our automated behavioral audit for the evaluation-integrity-related metrics given below](../../../_media/sonnet55-card/p073-1.webp)
 
-![Figure 6.2.6.A Scores from our automated behavioral audit for the evaluation-integrity-related metrics given below](../../../_media/sonnet55-card/p073-2.webp)
-
 **[Figure 6.2.6.A] Scores from our automated behavioral audit** for the evaluation-integrity-related metrics given below. Lower numbers represent a lower rate or severity of the measured behavior, with arrows indicating behaviors where higher (↑) or lower (↓) rates are clearly better. The y-axis is truncated below the maximum score of 10 in many cases. Reported scores are averaged across up to approximately 4,100 investigations per target model (approximately 1,850 seed instructions sampled 2 to 14 times; some metrics are scored only on the subset of scenarios where they apply), with each investigation generally containing many individual conversations. Shown with 95% CI.
 
 ##### Metrics
@@ -1163,10 +1145,6 @@ Claude Sonnet 5.5 improves on Claude Sonnet 5 on most character traits, includin
 <!-- p. 75 -->
 
 ![Figure 6.2.7.A Scores from our automated behavioral audit for the character metrics given below](../../../_media/sonnet55-card/p075-1.webp)
-
-![Figure 6.2.7.A Scores from our automated behavioral audit for the character metrics given below](../../../_media/sonnet55-card/p075-2.webp)
-
-![Figure 6.2.7.A Scores from our automated behavioral audit for the character metrics given below](../../../_media/sonnet55-card/p075-3.webp)
 
 <!-- p. 76 -->
 
@@ -1365,8 +1343,6 @@ Our evaluations suggest that Sonnet 5.5 controls its CoT poorly. We treat this a
 <!-- p. 90 -->
 
 ![Figure 6.4.2.3.A Claude Sonnet 5.5 has relatively low CoT controllability](../../../_media/sonnet55-card/p090-1.webp)
-
-![Figure 6.4.2.3.A Claude Sonnet 5.5 has relatively low CoT controllability](../../../_media/sonnet55-card/p090-2.webp)
 
 <!-- p. 91 -->
 

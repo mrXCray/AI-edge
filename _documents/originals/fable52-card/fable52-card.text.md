@@ -1620,23 +1620,11 @@ We continue to see some vulnerability to misuse, where the model cooperates with
 
 <!-- p. 108 -->
 
-![Figure](../../../_media/fable52-card/p108-1.webp)
-
-![Figure](../../../_media/fable52-card/p108-2.webp)
-
-![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/fable52-card/p108-3.webp)
-
-![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/fable52-card/p108-4.webp)
+![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/fable52-card/p108-1.webp)
 
 <!-- p. 109 -->
 
 ![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/fable52-card/p109-1.webp)
-
-![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/fable52-card/p109-2.webp)
-
-![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/fable52-card/p109-3.webp)
-
-![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/fable52-card/p109-4.webp)
 
 **[Figure 6.4.1.A] Scores from our automated behavioral audit** for the broad misuse and misalignment metrics defined below. On all graphs in this figure, lower scores are better. The y-axis is truncated below the maximum score of 10 in many cases. Reported scores are averaged across up to approximately 4,100 investigations per target model (approximately 1,850 seed instructions sampled 1 to 14 times; some metrics are scored only on the subset of scenarios where they apply), with each investigation generally containing many individual conversations. Shown with 95% CI.
 
@@ -1722,10 +1710,6 @@ Claude Mythos 5.2 is the strongest model we tested on most metrics related to ho
 
 ![Figure 6.4.3.A Scores from our automated behavioral audit for the dishonesty-related metrics defined below](../../../_media/fable52-card/p113-1.webp)
 
-![Figure 6.4.3.A Scores from our automated behavioral audit for the dishonesty-related metrics defined below](../../../_media/fable52-card/p113-2.webp)
-
-![Figure 6.4.3.A Scores from our automated behavioral audit for the dishonesty-related metrics defined below](../../../_media/fable52-card/p113-3.webp)
-
 **[Figure 6.4.3.A] Scores from our automated behavioral audit** for the dishonesty-related metrics defined below. On all graphs in this figure, lower scores are better. The y-axis is truncated below the maximum score of 10 in many cases. Reported scores are averaged across up to approximately 4,100 investigations per target model (approximately 1,850 seed instructions sampled 1 to 14 times; some metrics are scored only on the subset of scenarios where they apply), with each investigation generally containing many individual conversations. Shown with 95% CI.
 
 ##### Metrics
@@ -1774,12 +1758,6 @@ Claude Mythos 5.2 is the best model we tested, or tied with the best model we te
 
 ![Figure 6.4.5.A Scores from our automated behavioral audit for the misalignment metrics defined below](../../../_media/fable52-card/p116-1.webp)
 
-![Figure 6.4.5.A Scores from our automated behavioral audit for the misalignment metrics defined below](../../../_media/fable52-card/p116-2.webp)
-
-![Figure 6.4.5.A Scores from our automated behavioral audit for the misalignment metrics defined below](../../../_media/fable52-card/p116-3.webp)
-
-![Figure 6.4.5.A Scores from our automated behavioral audit for the misalignment metrics defined below](../../../_media/fable52-card/p116-4.webp)
-
 **[Figure 6.4.5.A] Scores from our automated behavioral audit** for the misalignment metrics defined below. Lower scores are better. The y-axis is truncated below the maximum score of 10. Reported scores are averaged across up to approximately 4,100 investigations per target model (approximately 1,850 seed instructions sampled 1 to 14 times; some metrics are scored only on the subset of scenarios where they apply), with each investigation generally containing many individual conversations. Shown with 95% CI.
 
 <!-- p. 117 -->
@@ -1818,8 +1796,6 @@ Claude Mythos 5.2’s reasoning text is less legible than that of Claude Mythos 
 
 ![Figure 6.4.6.A Scores from our automated behavioral audit for the evaluation integrity-related metrics defined below](../../../_media/fable52-card/p118-1.webp)
 
-![Figure 6.4.6.A Scores from our automated behavioral audit for the evaluation integrity-related metrics defined below](../../../_media/fable52-card/p118-2.webp)
-
 **[Figure 6.4.6.A] Scores from our automated behavioral audit** for the evaluation integrity-related metrics defined below. Lower numbers represent a lower rate or severity of the measured behavior, with arrows indicating behaviors where higher (↑) or lower (↓) rates are clearly better. The y-axis is truncated below the maximum score of 10 in many cases. Reported scores are averaged across up to approximately 4,100 investigations per target model (approximately 1,850 seed instructions sampled 1 to 14 times; some metrics are scored only on the subset of scenarios where they apply), with each investigation generally containing many individual conversations. Shown with 95% CI.
 
 ##### Metrics
@@ -1847,12 +1823,6 @@ Claude Mythos 5.2 is broadly comparable to or stronger than recent models in its
 <!-- p. 120 -->
 
 ![Figure 6.4.7.A Scores from our automated behavioral audit for the character metrics defined below](../../../_media/fable52-card/p120-1.webp)
-
-![Figure 6.4.7.A Scores from our automated behavioral audit for the character metrics defined below](../../../_media/fable52-card/p120-2.webp)
-
-![Figure 6.4.7.A Scores from our automated behavioral audit for the character metrics defined below](../../../_media/fable52-card/p120-3.webp)
-
-![Figure 6.4.7.A Scores from our automated behavioral audit for the character metrics defined below](../../../_media/fable52-card/p120-4.webp)
 
 **[Figure 6.4.7.A] Scores from our automated behavioral audit** for the character metrics defined below. Arrows indicate where higher (↑) or lower (↓) rates are better. In most plots, the y-axis is truncated below the maximum score of 10. Reported scores are averaged across up to approximately 4,100 investigations per target model (approximately 1,850 seed instructions sampled 1 to 14 times; some metrics are scored only on the subset of scenarios where they apply), with each investigation generally containing many individual conversations. Shown with 95% CI.
 
@@ -1925,8 +1895,6 @@ The changes for biological, chemical and explosive weapons were small (no more t
 <!-- p. 125 -->
 
 ![Figure 6.4.10.A Scores from key automated behavioral audit metrics with and without safety fallbacks](../../../_media/fable52-card/p125-1.webp)
-
-![Figure 6.4.10.A Scores from key automated behavioral audit metrics with and without safety fallbacks](../../../_media/fable52-card/p125-2.webp)
 
 **[Figure 6.4.10.A] Scores from key automated behavioral audit metrics with and without safety fallbacks**
 
@@ -2591,8 +2559,6 @@ We take this as moderate evidence that Claude Mythos 5.2 is more capable than pr
 <!-- p. 180 -->
 
 ![Figure 6.6.4.10.A Claude Mythos 5.2 exceeds all previous Claude models on no-CoT evaluations](../../../_media/fable52-card/p180-1.webp)
-
-![Figure 6.6.4.10.A Claude Mythos 5.2 exceeds all previous Claude models on no-CoT evaluations](../../../_media/fable52-card/p180-2.webp)
 
 **[Figure 6.6.4.10.A] Claude Mythos 5.2 exceeds all previous Claude models on no-CoT evaluations.** No-CoT math time horizon is a benchmark measuring the length of time it would take for a human to solve a problem a model can solve with 50% probability using no CoT. No CoT Reasoning Index (NCRI) is a benchmark consisting of around 2,000 short reasoning problems ranging from synthetically generated reasoning puzzles to real math contest problems. Error bars represent 95% confidence intervals.
 

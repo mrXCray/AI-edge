@@ -5625,7 +5625,7 @@
     "attempts": [],
     "page_title": "System Card: Claude Opus 5.5",
     "format": "pdf",
-    "characters": 432797,
+    "characters": 430907,
     "response_sha256": "7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378",
     "sha256": "7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378",
     "bytes": 17795106,
@@ -5634,8 +5634,8 @@
     "retrieved_at": "2026-12-25T18:26:51+00:00",
     "note": "PDF целиком, 230 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
     "text_path": "_documents/originals/opus55-card/opus55-card.text.md",
-    "text_sha256": "ec8b3d55229a73204861d7de8bef0c65e8cf11f97531a431f06cd56aa78d4e14",
-    "text_bytes": 434549,
+    "text_sha256": "de4adaca51976ce5100469485ae1d07f882961dcf9cae98c45123e07f5380f7b",
+    "text_bytes": 432659,
     "text_tool": "pymupdf4llm 2.3, ссылки и лигатуры исправлены скриптом"
   },
   {
@@ -5645,7 +5645,7 @@
     "attempts": [],
     "page_title": "System Card: Claude Sonnet 5.5",
     "format": "pdf",
-    "characters": 235884,
+    "characters": 234067,
     "response_sha256": "89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785",
     "sha256": "89cfd6a6d3aa6148eaf23f4a53006950ee7746009f381237c62920c720725785",
     "bytes": 13101289,
@@ -5654,8 +5654,8 @@
     "retrieved_at": "2026-12-25T18:26:51+00:00",
     "note": "PDF целиком, 148 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
     "text_path": "_documents/originals/sonnet55-card/sonnet55-card.text.md",
-    "text_sha256": "93169bee06ee17a7b42e68584eea6fc506f0f4d072ae771c009b5fd866b2d6ac",
-    "text_bytes": 237017,
+    "text_sha256": "d70a42dceaf95eeecf636e318263cb002c461bdb2c6cb63422e5f3d3532809ae",
+    "text_bytes": 235200,
     "text_tool": "pymupdf4llm 2.3, ссылки и лигатуры исправлены скриптом"
   },
   {
@@ -5665,7 +5665,7 @@
     "attempts": [],
     "page_title": "System Card: Claude Fable 5.2 & Claude Mythos 5.2",
     "format": "pdf",
-    "characters": 482041,
+    "characters": 479651,
     "response_sha256": "bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259",
     "sha256": "bb548a5db76349a67a0e65b84f36ddd15c19c3d5819eb3028460955682bfc259",
     "bytes": 23887562,
@@ -5674,8 +5674,8 @@
     "retrieved_at": "2026-12-25T18:26:52+00:00",
     "note": "PDF целиком, 264 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
     "text_path": "_documents/originals/fable52-card/fable52-card.text.md",
-    "text_sha256": "b0ea7f41b68f3c4b00ac4777318cdbfb3d2e5f0af334bf7a743a163e0e5fcb0e",
-    "text_bytes": 484336,
+    "text_sha256": "1026c65ebde65aeecfacb678f9eada4a15ec55738ba519e5888900c8ddd9641f",
+    "text_bytes": 481946,
     "text_tool": "pymupdf4llm 2.3, ссылки и лигатуры исправлены скриптом"
   },
   {
@@ -5745,7 +5745,7 @@
     "attempts": [],
     "page_title": "Gemini 4 Argon Safety & Security Report",
     "format": "pdf",
-    "characters": 448726,
+    "characters": 448673,
     "response_sha256": "8124f1900313b733df6329433a1376ca28285c4bd8f9a276a87328ceca956adb",
     "sha256": "8124f1900313b733df6329433a1376ca28285c4bd8f9a276a87328ceca956adb",
     "bytes": 17378918,
@@ -5754,8 +5754,8 @@
     "retrieved_at": "2026-12-25T18:38:23+00:00",
     "note": "PDF целиком, 217 страниц. Текстовая версия сделана скриптом. Рисунки сохранены отдельно",
     "text_path": "_documents/originals/argon-safety/argon-safety.text.md",
-    "text_sha256": "e6d32a7f2980c5c4b5f50b0c11473dffbdc3dca16d5e0d9a1bf3014f2c7e7773",
-    "text_bytes": 450025,
+    "text_sha256": "ca4ef59fdac90674c17f51d255aa20d42db996256818f6287e61a2afef373c7c",
+    "text_bytes": 449972,
     "text_tool": "pymupdf4llm 2.3, ссылки и лигатуры исправлены скриптом"
   },
   {

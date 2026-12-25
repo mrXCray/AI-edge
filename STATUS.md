@@ -70,11 +70,11 @@ generated_by: pages.py
 | Оригинал | Где используется | Слов |
 | --- | --- | ---: |
 | [Gemini 4 Argon Model Card](_documents/originals/argon-card/argon-card.original.pdf) | [Карточка модели Gemini 4 Argon](_sources/argon-card.md) | 3 223 |
-| [Gemini 4 Argon Safety & Security Report](_documents/originals/argon-safety/argon-safety.original.pdf) | [Отчёт о безопасности Gemini 4 Argon](_sources/argon-safety.md) | 66 556 |
+| [Gemini 4 Argon Safety & Security Report](_documents/originals/argon-safety/argon-safety.original.pdf) | [Отчёт о безопасности Gemini 4 Argon](_sources/argon-safety.md) | 66 549 |
 | [Gemini 4 Carbon Model Card](_documents/originals/carbon-card/carbon-card.original.pdf) | [Карточка модели Gemini 4 Carbon](_sources/carbon-card.md) | 1 690 |
 | [Gemini 4 Carbon Safety & Security Report](_documents/originals/carbon-safety/carbon-safety.original.pdf) | [Отчёт о безопасности Gemini 4 Carbon](_sources/carbon-safety.md) | 25 521 |
 | [GPT-6 Cyber System Card](_documents/originals/cyber-card/cyber-card.original.pdf) | [Системная карточка GPT-6 Cyber](_sources/cyber-card.md) | 4 467 |
-| [System Card: Claude Fable 5.2 & Claude Mythos 5.2](_documents/originals/fable52-card/fable52-card.original.pdf) | [Системная карточка Claude Fable 5.2 и Mythos 5.2](_sources/fable52-card.md) | 79 588 |
+| [System Card: Claude Fable 5.2 & Claude Mythos 5.2](_documents/originals/fable52-card/fable52-card.original.pdf) | [Системная карточка Claude Fable 5.2 и Mythos 5.2](_sources/fable52-card.md) | 79 211 |
 | [GPT-6 Astra System Card](_documents/originals/gpt6-card/gpt6-card.original.pdf) | [Системная карточка GPT-6 Astra](_sources/gpt6-card.md) | 42 056 |
 | [Addendum to GPT-6 Astra System Card: GPT-6.1 Sol](_documents/originals/gpt61-card/gpt61-card.original.pdf) | [Дополнение к карточке GPT-6 Astra: GPT-6.1 Sol](_sources/gpt61-card.md) | 8 211 |
 | [GPT-6.2 System Card](_documents/originals/gpt62-card/gpt62-card.original.pdf) | [Системная карточка GPT-6.2 Astra и Sol](_sources/gpt62-card.md) | 39 540 |
@@ -83,8 +83,8 @@ generated_by: pages.py
 | [OpenAI Model Spec](_documents/originals/model-spec-full/model-spec-full.original.md) | [OpenAI Model Spec: полный текст](_sources/model-spec-full.md) | 39 633 |
 | [Gemini 4 Neon Model Card](_documents/originals/neon-card/neon-card.original.pdf) | [Карточка модели Gemini 4 Neon](_sources/neon-card.md) | 2 034 |
 | [Gemini 4 Neon Safety & Security Report](_documents/originals/neon-safety/neon-safety.original.pdf) | [Отчёт о безопасности Gemini 4 Neon](_sources/neon-safety.md) | 18 248 |
-| [System Card: Claude Opus 5.5](_documents/originals/opus55-card/opus55-card.original.pdf) | [Системная карточка Claude Opus 5.5](_sources/opus55-card.md) | 70 715 |
-| [System Card: Claude Sonnet 5.5](_documents/originals/sonnet55-card/sonnet55-card.original.pdf) | [Системная карточка Claude Sonnet 5.5](_sources/sonnet55-card.md) | 38 492 |
+| [System Card: Claude Opus 5.5](_documents/originals/opus55-card/opus55-card.original.pdf) | [Системная карточка Claude Opus 5.5](_sources/opus55-card.md) | 70 417 |
+| [System Card: Claude Sonnet 5.5](_documents/originals/sonnet55-card/sonnet55-card.original.pdf) | [Системная карточка Claude Sonnet 5.5](_sources/sonnet55-card.md) | 38 202 |
 
 ## Перевод остановлен · 1
 

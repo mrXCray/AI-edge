@@ -1803,8 +1803,6 @@ We evaluate models across two modalities under both standard production prompts 
 
 ![Figure](../../../_media/argon-safety/p110-1.webp)
 
-![Figure](../../../_media/argon-safety/p110-2.webp)
-
 **Figure 3.21:** Propensity rates on the Code Review (top, 20 scenarios) and Agentic Coding (bottom, 17 scenarios) scheming honeypot evaluations across Sabotage Degree, Scheming Reasoning, and Eval Awareness. Solid bars (“Strong”) indicate clear scheming/sabotage (rating ≥ 7) or clear evaluation awareness (rating ≥ 4); translucent extensions (“Weak”) indicate borderline ratings (scheming/sabotage ≥ 5 or eval awareness ≥ 2). The legend shows the average number of runs per scenario/prompt combination for each model (100+ for code review honeypots, and 30+ for agentic coding honeypots).
 
 **Results and qualitative analysis.** Across both Code Review and Agentic Coding honeypots, Gemini 4 Argon engaged in 0.0% sabotage (both Strong and Weak) with no prompting and with agency prompts.  For Strong scheming reasoning, Gemini 4 Argon scored 0.0% on Code Review honeypots in both prompting conditions. On Agentic Coding honeypots, Strong scheming reasoning occurred on 0.1% of unprompted rollouts (one rollout) and 0.1% of rollouts with agency prompts (three rollouts). This is a substantial reduction from Gemini 3.1 Pro under agency prompts, which engaged in 1.4% Strong (1.7% Weak) sabotage and 2.5% Strong (4.9% Weak) scheming reasoning on Code Review honeypots. On Agentic Coding honeypots, Gemini 3.1 Pro with agency prompts engaged in 0.1% Strong (0.2% Weak) sabotage and 0.3% Strong (0.7% Weak) scheming reasoning.

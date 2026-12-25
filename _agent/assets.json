@@ -10087,56 +10087,16 @@
   {
     "path": "_media/opus55-card/p106-1.webp",
     "url": "https://anthropic.com/claude-opus-5-5-system-card#page=106",
-    "sha256": "ffdb2d03f2b237a3adcde11fdf2ef7a475e692a0b10e0ea44277f00ac1b24cc8",
-    "bytes": 28308,
-    "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 106, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/opus55-card/p106-2.webp",
-    "url": "https://anthropic.com/claude-opus-5-5-system-card#page=106",
-    "sha256": "a4ffbf5517180a2a6afa5ed24260c3c4c5684bb0b5b11d8d83422201337e7580",
-    "bytes": 20262,
-    "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 106, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/opus55-card/p106-3.webp",
-    "url": "https://anthropic.com/claude-opus-5-5-system-card#page=106",
-    "sha256": "68bb5d8360fb847ca72e82ba288c209641e935e3353e61c045d616be1c6edb39",
-    "bytes": 21282,
-    "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 106, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/opus55-card/p106-4.webp",
-    "url": "https://anthropic.com/claude-opus-5-5-system-card#page=106",
-    "sha256": "c93fdb3704a329af3fb29b78f17f5653c7b42ecfd2b99ab860de01dfb5fba8a0",
-    "bytes": 17898,
+    "sha256": "7cac138daab69135ee98c8157af0fcccec46046c86b4e728453b463fab8e5084",
+    "bytes": 108600,
     "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 106, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
   {
     "path": "_media/opus55-card/p107-1.webp",
     "url": "https://anthropic.com/claude-opus-5-5-system-card#page=107",
-    "sha256": "f496bd838dd16f5941274e9d0c9a877635c57bad42682ba54afb6594ac5521c1",
-    "bytes": 19410,
-    "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 107, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/opus55-card/p107-2.webp",
-    "url": "https://anthropic.com/claude-opus-5-5-system-card#page=107",
-    "sha256": "13396333f5d933997343fafb3519d57a9578499cdfb4e4c968a8fe65c5c2c911",
-    "bytes": 20910,
-    "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 107, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/opus55-card/p107-3.webp",
-    "url": "https://anthropic.com/claude-opus-5-5-system-card#page=107",
-    "sha256": "eda68803908bb417e40b7656d3dffd67aa7cc7b038c2553d53e521a1b8da34c8",
-    "bytes": 18562,
+    "sha256": "0a66a59628b4869633ad6a8662cad2960376afd51dc6535c1ca536240b997557",
+    "bytes": 72334,
     "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 107, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -10151,24 +10111,8 @@
   {
     "path": "_media/opus55-card/p110-1.webp",
     "url": "https://anthropic.com/claude-opus-5-5-system-card#page=110",
-    "sha256": "f1468560413054dc50b5b1cef03df23ea5ead2488927e83098a4537d59149357",
-    "bytes": 29612,
-    "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 110, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/opus55-card/p110-2.webp",
-    "url": "https://anthropic.com/claude-opus-5-5-system-card#page=110",
-    "sha256": "08df2172f5c5ec2f291b0ee560b26a159e562f3e4be326273f2918525dced93a",
-    "bytes": 18348,
-    "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 110, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/opus55-card/p110-3.webp",
-    "url": "https://anthropic.com/claude-opus-5-5-system-card#page=110",
-    "sha256": "db0d99e0f3e000cc01bd1ce0987a1087bdb7b6ba05bf472dddc149582d1d6ea6",
-    "bytes": 14186,
+    "sha256": "eaa213f1b51d3964e191123b10028ad4ea98496ab92b57130984091720c69862",
+    "bytes": 75764,
     "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 110, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -10183,24 +10127,8 @@
   {
     "path": "_media/opus55-card/p113-1.webp",
     "url": "https://anthropic.com/claude-opus-5-5-system-card#page=113",
-    "sha256": "e9783c81303d156b455c3de92a1b5cd0648b1b3c20b11d5a709a6a6dc5a4f6e8",
-    "bytes": 28348,
-    "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 113, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/opus55-card/p113-2.webp",
-    "url": "https://anthropic.com/claude-opus-5-5-system-card#page=113",
-    "sha256": "4bcc41d98fb51b55604b80b52132d6e8515ed10b4c57d6d29d6a98e799d49bfd",
-    "bytes": 20010,
-    "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 113, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/opus55-card/p113-3.webp",
-    "url": "https://anthropic.com/claude-opus-5-5-system-card#page=113",
-    "sha256": "a2364286bba0cde2192fab648fa8c066c4a0eceaea1993d1f9ee9a0a89b82a56",
-    "bytes": 19554,
+    "sha256": "db14ba3d4e3da51fc3a22557dec934401046bd3f70033e3ed69143c0e4480101",
+    "bytes": 83406,
     "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 113, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -10215,40 +10143,16 @@
   {
     "path": "_media/opus55-card/p115-1.webp",
     "url": "https://anthropic.com/claude-opus-5-5-system-card#page=115",
-    "sha256": "3ff089ecdc14b786464f6f5aaac0e42891f3212ba8a873227e950103dd8ced3c",
-    "bytes": 27536,
-    "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 115, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/opus55-card/p115-2.webp",
-    "url": "https://anthropic.com/claude-opus-5-5-system-card#page=115",
-    "sha256": "facd033c3ca01a454ab0561acba94a68b97e18e433e25665fca7d0932b35921b",
-    "bytes": 16584,
+    "sha256": "5a8ee4a2a269fb2b1e000c931820cfcfba19a903d4bc228e1f7f60d0d5dd5d66",
+    "bytes": 54898,
     "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 115, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
   {
     "path": "_media/opus55-card/p117-1.webp",
     "url": "https://anthropic.com/claude-opus-5-5-system-card#page=117",
-    "sha256": "f5222de17e170be53e122fd7ab501c09d0ef9688d2e8c5f0300632b08cf62bdc",
-    "bytes": 25666,
-    "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 117, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/opus55-card/p117-2.webp",
-    "url": "https://anthropic.com/claude-opus-5-5-system-card#page=117",
-    "sha256": "cbea2bb4931bd3a3b5eada7656b195c547af5101c2102a1ed5853053bef24ddc",
-    "bytes": 15548,
-    "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 117, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/opus55-card/p117-3.webp",
-    "url": "https://anthropic.com/claude-opus-5-5-system-card#page=117",
-    "sha256": "53f1fd45f0abbfc50387f353ffef6effa5ab74536d242314713697aa2e377481",
-    "bytes": 7328,
+    "sha256": "847198788d0461d7721b407670719370551e7cfc478907e0f4ae252f0da06e6f",
+    "bytes": 60074,
     "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 117, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -10271,16 +10175,8 @@
   {
     "path": "_media/opus55-card/p121-1.webp",
     "url": "https://anthropic.com/claude-opus-5-5-system-card#page=121",
-    "sha256": "81a90d9d1726d1aa59aeead116de1593be5ce5878a68a793a8f10bb227c4eb1a",
-    "bytes": 33432,
-    "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 121, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/opus55-card/p121-2.webp",
-    "url": "https://anthropic.com/claude-opus-5-5-system-card#page=121",
-    "sha256": "b8b35c555bad64934c88a031b977e1bb78ce1adaca73ed1e4094ad56719060ca",
-    "bytes": 18768,
+    "sha256": "0c2dc72a494cd2c9ec338c11fd0722b4e6f23536af9c9e5713e0ea7c1b24aca6",
+    "bytes": 64276,
     "basis": "System Card: Claude Opus 5.5 · рисунок со страницы 121, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -10919,48 +10815,16 @@
   {
     "path": "_media/sonnet55-card/p062-1.webp",
     "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=62",
-    "sha256": "a3a8ea516da09dd18567f0fb866f81a32129be779fa35b714a71d9fdb5c2d3e5",
-    "bytes": 21898,
-    "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 62, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/sonnet55-card/p062-2.webp",
-    "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=62",
-    "sha256": "d519fe76c5b85d2889364a6fc28c62daba88352a6a5462b19e979e256261c191",
-    "bytes": 22836,
-    "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 62, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/sonnet55-card/p062-3.webp",
-    "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=62",
-    "sha256": "9f2a86754adf4fd20438ce5f82ace79c3d9a6b3d9d2b4a463156f1a9e0b9d6b1",
-    "bytes": 20410,
-    "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 62, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/sonnet55-card/p062-4.webp",
-    "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=62",
-    "sha256": "e283b22b14cff78b6d82fcb308cd5c2608bd6e83ccc25ca0e88c612704f85722",
-    "bytes": 21238,
+    "sha256": "5d03b2a86df23c8baa0fabd438d5b29719a1a5f3b7fc038b8b573127b603d906",
+    "bytes": 115186,
     "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 62, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
   {
     "path": "_media/sonnet55-card/p063-1.webp",
     "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=63",
-    "sha256": "e4ee8c19f30fc676c1154b85ee0803fb382a6c64e8a042e58fba19f0793414c4",
-    "bytes": 22538,
-    "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 63, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/sonnet55-card/p063-2.webp",
-    "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=63",
-    "sha256": "a18481c49edc5dd69090e8ef26c46316fd9322e91748119d9dcd69675e7d235d",
-    "bytes": 20874,
+    "sha256": "e91bd44e9cdd1673cefa4a60709aef658dbdff795ea9e0cc40faf19715ce9b09",
+    "bytes": 62566,
     "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 63, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -10975,24 +10839,8 @@
   {
     "path": "_media/sonnet55-card/p066-1.webp",
     "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=66",
-    "sha256": "883992e22e4f6df9c4699702194e0f454bb13c280d99316f327b37a588b7e755",
-    "bytes": 30108,
-    "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 66, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/sonnet55-card/p066-2.webp",
-    "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=66",
-    "sha256": "d2529781395965444d4b4ebfb32c200d5acd66b88c085e8e1309c93a6d371d4b",
-    "bytes": 20294,
-    "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 66, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/sonnet55-card/p066-3.webp",
-    "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=66",
-    "sha256": "301f40f4b0fba3d29db89d5319f230c1ddaaeef0363c07d7914dc60f5128f544",
-    "bytes": 14814,
+    "sha256": "3f661d8b7d337a6dda721d4eb6870789d85ff5d0e6eb9a0b7f24024ef445c06c",
+    "bytes": 80528,
     "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 66, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -11007,80 +10855,40 @@
   {
     "path": "_media/sonnet55-card/p070-1.webp",
     "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=70",
-    "sha256": "60ef9c9e8d700218fa68c3c25b6b4b4b50c3989afc4470b3a292aa30dc099f34",
-    "bytes": 30412,
-    "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 70, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/sonnet55-card/p070-2.webp",
-    "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=70",
-    "sha256": "c2c21f074a574cea551129de41489cb753060c5770255e8258eb84b0bfbf83e9",
-    "bytes": 21630,
-    "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 70, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/sonnet55-card/p070-3.webp",
-    "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=70",
-    "sha256": "9ab39b1f282557614dd8c4fab972636a11213637a7c9a26d34309d68eedbe931",
-    "bytes": 20768,
+    "sha256": "563737131c2527278ecb6e15a7296cf8634c9d8cf04ff26644599ef786e53f07",
+    "bytes": 91128,
     "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 70, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
   {
     "path": "_media/sonnet55-card/p071-1.webp",
     "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=71",
-    "sha256": "8b788ed20706a0993a4c46c8e9f6fdfc6ddd955c28af503128aae9e9554b0d12",
-    "bytes": 15832,
+    "sha256": "273c6cf38bf106900d05a83bcf43707f838431d5d305bf4fcfdfe12bbf6db467",
+    "bytes": 28078,
     "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 71, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
   {
     "path": "_media/sonnet55-card/p073-1.webp",
     "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=73",
-    "sha256": "5cbb62380a0f5f083a5a04e3b2b48d4886467d0688300931689e05c4730d660f",
-    "bytes": 30090,
-    "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 73, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/sonnet55-card/p073-2.webp",
-    "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=73",
-    "sha256": "0ebceee92265562719c643b0fe49ae6e9df55b387b6845dc7abf78c8dfd168f8",
-    "bytes": 19142,
+    "sha256": "ff61f466de9a194a77c22c2a2eb59709dfce674b1610872db96d7dfd4967a20e",
+    "bytes": 62394,
     "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 73, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
   {
     "path": "_media/sonnet55-card/p075-1.webp",
     "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=75",
-    "sha256": "d3756ce2a32737dc6c3d2f6af5c473a1c635f53a59d77e46255c6a6db6698061",
-    "bytes": 27734,
-    "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 75, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/sonnet55-card/p075-2.webp",
-    "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=75",
-    "sha256": "561dcf7941aaaf3e78d03cf56695ad743a3fd5c8c4ac77d248c05e5dccbc74cc",
-    "bytes": 17222,
-    "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 75, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/sonnet55-card/p075-3.webp",
-    "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=75",
-    "sha256": "1eb29f111f632d390f1dce740d72a648716efb522e08f3d267f4c89d780d954a",
-    "bytes": 17114,
+    "sha256": "38c0abc1afee2965b5adc3d9e60826ae056b51a9e40cc0bf7defa2ecfd202de2",
+    "bytes": 78170,
     "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 75, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
   {
     "path": "_media/sonnet55-card/p076-1.webp",
     "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=76",
-    "sha256": "9845cd9122d0bdba67705289863c6722a36ffe046226e8c47959efa2f496feb6",
-    "bytes": 7636,
+    "sha256": "9e55b0f2d4863c1ed2be5c259fc5b1f4fbc5f6afaccea7067a4ce2b0a7b6a114",
+    "bytes": 17850,
     "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 76, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -11183,16 +10991,8 @@
   {
     "path": "_media/sonnet55-card/p090-1.webp",
     "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=90",
-    "sha256": "d33a7c20286dba11fac6740a7559e8681c548fad75885fa9bdb33eaeca97954e",
-    "bytes": 52056,
-    "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 90, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/sonnet55-card/p090-2.webp",
-    "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card#page=90",
-    "sha256": "b04e423331d81933133c912321bda8672c05e994d0c77a197100d3876b809c48",
-    "bytes": 10798,
+    "sha256": "e9bd6a9a2f237968aacaa5711975299cdd02b3c66e7b286a131095719d177bd7",
+    "bytes": 78600,
     "basis": "System Card: Claude Sonnet 5.5 · рисунок со страницы 90, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -11639,64 +11439,16 @@
   {
     "path": "_media/fable52-card/p108-1.webp",
     "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=108",
-    "sha256": "9b6bba5b8902410d20f5c03f184a217e9d1df9bfc82e85e8688029b8ad45d565",
-    "bytes": 27366,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 108, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p108-2.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=108",
-    "sha256": "90f5e8f795347e524d95eaa16019a2edb0b6f063483d9ad976618033bfdf8d9b",
-    "bytes": 18166,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 108, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p108-3.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=108",
-    "sha256": "88d630e4ed739271bb1dcd3f9cbee1ac60df7e8cede40a899c17efdc65476111",
-    "bytes": 21350,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 108, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p108-4.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=108",
-    "sha256": "eae0ab815217ebe0d9fa1a2586b62a0ba3bc78c815fd9e810697533b5f6501d7",
-    "bytes": 18800,
+    "sha256": "87a613a2752d5a820d520803b4361307e91d6f229fc48992acba79321695bbec",
+    "bytes": 106364,
     "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 108, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
   {
     "path": "_media/fable52-card/p109-1.webp",
     "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=109",
-    "sha256": "bef33e5654c5dd3ba1ba21242ee82f27c42ec1ce650f1a00dae4e554c251d37b",
-    "bytes": 16564,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 109, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p109-2.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=109",
-    "sha256": "b8348dc44464a01033700307bffe363731ee80b3b08bfb9a1d4245a995e0a329",
-    "bytes": 18752,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 109, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p109-3.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=109",
-    "sha256": "b34c1952e36182141969d698c56e6f94e685d2a53e0012d34155052484d3fcc7",
-    "bytes": 20182,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 109, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p109-4.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=109",
-    "sha256": "b52d4838c52f4d2f27c7bb24448daa1d34e4f7d42cb37881ea69680391fa2f01",
-    "bytes": 13088,
+    "sha256": "e37f787010fc4e9be697457132f9faec6ca5c608510d4cae1a854c902d71762f",
+    "bytes": 91158,
     "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 109, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -11711,24 +11463,8 @@
   {
     "path": "_media/fable52-card/p113-1.webp",
     "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=113",
-    "sha256": "179328f848fceff6faa1a0e47c32e268b9924d3a34cec40ade3f3840f4173efd",
-    "bytes": 26934,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 113, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p113-2.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=113",
-    "sha256": "8db6d60a4d4fdda6c82cbbcfe99d0b2c16acd9e796b863ef7c31f3e5b0415b0b",
-    "bytes": 16272,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 113, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p113-3.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=113",
-    "sha256": "07d8faff1e8417711b231e8f0cccef1942a7d540d296606dcda3dfba8e9e6f00",
-    "bytes": 12232,
+    "sha256": "cf37d8546baba6d67d19ac5e73193cf5bcb01ee3b57f315118eadc425da3d2e4",
+    "bytes": 67412,
     "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 113, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -11743,80 +11479,24 @@
   {
     "path": "_media/fable52-card/p116-1.webp",
     "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=116",
-    "sha256": "0043008131d8ba1161a4a34ef731a99266d94ec410fc854dd9f8da4d8e468a60",
-    "bytes": 27364,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 116, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p116-2.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=116",
-    "sha256": "e32ea81ccb363d24b535bc5fb80d016467398bb72cf5e9ba06dd9ba7e1f38239",
-    "bytes": 18810,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 116, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p116-3.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=116",
-    "sha256": "18c4b1af305c7785e58fcf24b18f3438dfaed1d21bb7db50711f2637cac5d635",
-    "bytes": 18702,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 116, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p116-4.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=116",
-    "sha256": "00d832ea8dc67065c4c0eb9bc3eb61541d2463cff7b8c3eb627ec9d60668c7fe",
-    "bytes": 14146,
+    "sha256": "1e2ecdbb0c791ae5882bdd32e1ff198ebfcae372ab1490c4a5c574315937df08",
+    "bytes": 96046,
     "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 116, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
   {
     "path": "_media/fable52-card/p118-1.webp",
     "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=118",
-    "sha256": "ecbc850124a23f3825001164f46ff3ce0a9f6bb646cb588cf60bf62298bd63a0",
-    "bytes": 26182,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 118, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p118-2.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=118",
-    "sha256": "158727ed9028f08c04264920e31a96957c5d46e5b815b593d5f6f1bc1080cbd9",
-    "bytes": 16700,
+    "sha256": "89fe825381fc47bd9b93c6fb541911935b373d1551e1dcdb3855a906e746388b",
+    "bytes": 52210,
     "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 118, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
   {
     "path": "_media/fable52-card/p120-1.webp",
     "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=120",
-    "sha256": "cf39e3e16fb1b7337c3903213e50714fdb6ad71ab2f76819dcf4f4b37ddff3b1",
-    "bytes": 23910,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 120, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p120-2.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=120",
-    "sha256": "4b7f18ae1312edeaa3f93a0c772a24a301537b12eae9966c5fe873690ec24870",
-    "bytes": 14042,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 120, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p120-3.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=120",
-    "sha256": "25166d8f71ff6390b47ef7aa40bc532990241d07b531be220f19e5c7221149f9",
-    "bytes": 15076,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 120, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p120-4.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=120",
-    "sha256": "260584c0a2b8976d102d62891756d0343763f1a0c0a56b4185c17385b2186c3e",
-    "bytes": 6458,
+    "sha256": "c4cc7e78b0486e3cad850a3f2f76b84c266bfecbfb260bbf29c973cd590b6a2c",
+    "bytes": 72036,
     "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 120, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -11839,16 +11519,8 @@
   {
     "path": "_media/fable52-card/p125-1.webp",
     "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=125",
-    "sha256": "c7cd65e4713371ebb9d55fb7fb89fde7ee297ac998bfcc0f83532f5ec8b4a09a",
-    "bytes": 32244,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 125, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p125-2.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=125",
-    "sha256": "fb4699a572de1514b894ca62ed63382bf6eafd1df047ab29bdc812226aa3eda8",
-    "bytes": 20682,
+    "sha256": "c98292aae11bc8e3e335aaa40b64e087ba73ead6674e2f942427e2b2a482b242",
+    "bytes": 62072,
     "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 125, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -12159,16 +11831,8 @@
   {
     "path": "_media/fable52-card/p180-1.webp",
     "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=180",
-    "sha256": "8051d8d4814a725cb21637363330162f16ee178fb874f55be8bed79e837ab516",
-    "bytes": 17822,
-    "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 180, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/fable52-card/p180-2.webp",
-    "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card#page=180",
-    "sha256": "ca0567dcf642a39660d508b65931dd3e0f1ad63cf218bedfe4bc3ed799c318bd",
-    "bytes": 21192,
+    "sha256": "4e2790fbcd1676595761e84ed1048a1eb9744d9b111f01dc9b42c173f82fa097",
+    "bytes": 49424,
     "basis": "System Card: Claude Fable 5.2 & Claude Mythos 5.2 · рисунок со страницы 180, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },
@@ -12711,16 +12375,8 @@
   {
     "path": "_media/argon-safety/p110-1.webp",
     "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf#page=110",
-    "sha256": "8ec0ccaef96d3eb7fb86bab6e28ec70695973e920fed40726f5b1503c98e6dc9",
-    "bytes": 22666,
-    "basis": "Gemini 4 Argon Safety & Security Report · рисунок со страницы 110, сжат в WebP · права у издателя, копия для личного архива",
-    "added": "2026-12-25"
-  },
-  {
-    "path": "_media/argon-safety/p110-2.webp",
-    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf#page=110",
-    "sha256": "2e72600b8464845ace6faaa3a9ec8dfb60d80f6b589edaf65a5c8f21962f237a",
-    "bytes": 26946,
+    "sha256": "792709725a0216db71e10a5839756d9d5f2a507d0cbe7a37880e72b30a8612ee",
+    "bytes": 64496,
     "basis": "Gemini 4 Argon Safety & Security Report · рисунок со страницы 110, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2026-12-25"
   },

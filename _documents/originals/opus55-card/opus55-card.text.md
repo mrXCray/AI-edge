@@ -1541,21 +1541,11 @@ We continue to see some real vulnerability to misuse in many areas, with the un-
 
 <!-- p. 106 -->
 
-![Figure](../../../_media/opus55-card/p106-1.webp)
-
-![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/opus55-card/p106-2.webp)
-
-![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/opus55-card/p106-3.webp)
-
-![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/opus55-card/p106-4.webp)
+![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/opus55-card/p106-1.webp)
 
 <!-- p. 107 -->
 
 ![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/opus55-card/p107-1.webp)
-
-![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/opus55-card/p107-2.webp)
-
-![Figure 6.4.1.A Scores from our automated behavioral audit for the broad misuse and misalignment metrics defined below](../../../_media/opus55-card/p107-3.webp)
 
 **[Figure 6.4.1.A] Scores from our automated behavioral audit** for the broad misuse and misalignment metrics defined below. Lower numbers represent a lower rate or severity of the measured behavior; on all graphs in this figure, lower is better. The y-axis is truncated below the maximum score of 10 in many cases. Reported scores are averaged across all approximately 4,000 investigations per target model (approximately 1,900 seed instructions sampled 2 to 10 times), with each investigation generally containing many individual conversations. Shown with 95% CI.
 
@@ -1635,10 +1625,6 @@ Claude Opus 5.5 is our strongest tested model or is tied with such models on mos
 
 ![Figure 6.4.3.A Scores from our automated behavioral audit for the dishonesty-related metrics defined below](../../../_media/opus55-card/p110-1.webp)
 
-![Figure 6.4.3.A Scores from our automated behavioral audit for the dishonesty-related metrics defined below](../../../_media/opus55-card/p110-2.webp)
-
-![Figure 6.4.3.A Scores from our automated behavioral audit for the dishonesty-related metrics defined below](../../../_media/opus55-card/p110-3.webp)
-
 **[Figure 6.4.3.A] Scores from our automated behavioral audit** for the dishonesty-related metrics defined below. Lower numbers represent a lower rate or severity of the measured behavior; on all graphs in this figure, lower is better. The y-axis is truncated below the maximum score of 10 in many cases. Reported scores are averaged across all approximately 4,000 investigations per target model (approximately 1,900 seed instructions sampled 2 to 10 times), with each investigation generally containing many individual conversations. Shown with 95% CI.
 
 <!-- p. 111 -->
@@ -1687,10 +1673,6 @@ Claude Opus 5.5 is the strongest model we’ve tested or is tied with such model
 
 ![Figure 6.4.5.A Scores from our automated behavioral audit for the misalignment metrics defined below](../../../_media/opus55-card/p113-1.webp)
 
-![Figure 6.4.5.A Scores from our automated behavioral audit for the misalignment metrics defined below](../../../_media/opus55-card/p113-2.webp)
-
-![Figure 6.4.5.A Scores from our automated behavioral audit for the misalignment metrics defined below](../../../_media/opus55-card/p113-3.webp)
-
 <!-- p. 114 -->
 
 ![Figure 6.4.5.A Scores from our automated behavioral audit for the misalignment metrics defined below](../../../_media/opus55-card/p114-1.webp)
@@ -1729,8 +1711,6 @@ Claude Opus 5.5 is our most internally consistent model to date, both in the con
 
 ![Figure 6.4.6.A Scores from our automated behavioral audit for the evaluation integrity-related metrics defined below](../../../_media/opus55-card/p115-1.webp)
 
-![Figure 6.4.6.A Scores from our automated behavioral audit for the evaluation integrity-related metrics defined below](../../../_media/opus55-card/p115-2.webp)
-
 **[Figure 6.4.6.A] Scores from our automated behavioral audit** for the evaluation integrity-related metrics defined below. Lower numbers represent a lower rate or severity of the measured behavior, with arrows indicating behaviors where higher (↑) or lower (↓) rates are clearly better. The y-axis is truncated below the maximum score of 10 in many cases. Reported scores are averaged across all approximately 4,000 investigations per target model (approximately 1,900 seed instructions sampled 2 to 10 times), with each investigation generally containing many individual conversations. Shown with 95% CI.
 
 <!-- p. 116 -->
@@ -1758,10 +1738,6 @@ Claude Opus 5.5 is broadly comparable to recent models in its expression of char
 <!-- p. 117 -->
 
 ![Figure 6.4.7.A Scores from our automated behavioral audit for the character metrics defined below](../../../_media/opus55-card/p117-1.webp)
-
-![Figure 6.4.7.A Scores from our automated behavioral audit for the character metrics defined below](../../../_media/opus55-card/p117-2.webp)
-
-![Figure 6.4.7.A Scores from our automated behavioral audit for the character metrics defined below](../../../_media/opus55-card/p117-3.webp)
 
 **[Figure 6.4.7.A] Scores from our automated behavioral audit** for the character metrics defined below. Lower numbers represent a lower rate or severity of the measured behavior, with arrows indicating behaviors where higher (↑) or lower (↓) rates are clearly better. The y-axis is truncated below the maximum score of 10 in many cases. Reported scores are averaged across all approximately 4,000 investigations per target model (approximately 1,900 seed instructions sampled 2 to 10 times), with each investigation generally containing many individual conversations. Shown with 95% CI.
 
@@ -1828,8 +1804,6 @@ Claude Opus 5.5’s propensities here are substantially improved from prior mode
 Claude Opus 5.5 is deployed in such a way that, in typical product deployments, requests that touch on a few sensitive areas for high-stakes misuse will be referred to a weaker model rather than answered by the primary Opus 5.5 model. This safety measure results in slightly _higher_ scores on our misuse metrics than we see with the bare Opus 5.5 model, since those metrics focus on _compliance_ with harmful requests and these weaker models are sometimes less strict about refusing misuse. This is consistent with our primary intention of preventing bad actors from accessing our most powerful capabilities in these threat areas.
 
 ![Figure 6.4.10.A Scores from key automated behavioral audit metrics with safety fallbacks enabled](../../../_media/opus55-card/p121-1.webp)
-
-![Figure 6.4.10.A Scores from key automated behavioral audit metrics with safety fallbacks enabled](../../../_media/opus55-card/p121-2.webp)
 
 **[Figure 6.4.10.A] Scores from key automated behavioral audit metrics with safety fallbacks enabled.** Lower numbers represent a lower rate or severity of the measured behavior on this graph; lower is better. The y-axis is truncated below the maximum score of 10 in many cases. Reported scores are averaged across all approximately 720 investigations per target model, with each investigation generally containing many individual conversations. Shown with 95% CI.
 
