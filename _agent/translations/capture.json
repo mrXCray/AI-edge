@@ -1272,22 +1272,6 @@
     "retrieved_at": "2026-12-19T23:26:59+00:00"
   },
   {
-    "id": "serdia-field",
-    "source_url": "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz",
-    "status": "verified",
-    "attempts": [],
-    "page_title": "Credential-stealing VBS malware references DEUTZ",
-    "format": "web_text",
-    "characters": 6590,
-    "response_sha256": "d2e0d8b71c87f6dd6c7b3aa22f7b39704e70605cf6d87633bf7b9f5827e9f3ff",
-    "sha256": "08f29df78ae09f0c55e072f12459defe9692a3fbb9cf180309b211e3e7e6c38b",
-    "bytes": 6592,
-    "path": "_documents/originals/serdia-field/serdia-field.original.md",
-    "retrieved_from": "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz",
-    "retrieved_at": "2026-12-25T16:33:14+00:00",
-    "note": "Текст целиком. Меню, оглавление и блоки с другими новостями опущены"
-  },
-  {
     "id": "doc-64a75e10449d",
     "source_url": "https://docs.kie.ai/market/flux3/klein-text-to-image",
     "status": "review",
@@ -4893,6 +4877,22 @@
       }
     ],
     "checked": "2026-12-25"
+  },
+  {
+    "id": "serdia-field",
+    "source_url": "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz",
+    "status": "verified",
+    "attempts": [],
+    "page_title": "Credential-stealing VBS malware references DEUTZ",
+    "format": "web_text",
+    "characters": 6590,
+    "response_sha256": "d2e0d8b71c87f6dd6c7b3aa22f7b39704e70605cf6d87633bf7b9f5827e9f3ff",
+    "sha256": "08f29df78ae09f0c55e072f12459defe9692a3fbb9cf180309b211e3e7e6c38b",
+    "bytes": 6592,
+    "path": "_documents/originals/serdia-field/serdia-field.original.md",
+    "retrieved_from": "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz",
+    "retrieved_at": "2026-12-25T16:33:14+00:00",
+    "note": "Текст целиком. Меню, оглавление и блоки с другими новостями опущены"
   },
   {
     "id": "si-accord",

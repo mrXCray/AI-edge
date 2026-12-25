@@ -7291,7 +7291,7 @@
     },
     {
       "id": "serdia-field",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/serdia-field.md",
       "language": "en",
       "original_title": "Credential-stealing VBS malware references DEUTZ",
@@ -7300,9 +7300,9 @@
       "original_path": "_documents/originals/serdia-field/serdia-field.original.md",
       "sha256": "08f29df78ae09f0c55e072f12459defe9692a3fbb9cf180309b211e3e7e6c38b",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/serdia-field.ru.md",
+      "existing_translation": "_documents/originals/serdia-field/serdia-field.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/serdia-field/serdia-field.ru.md",
       "articles": [
         "articles/2026/serdia.md"
@@ -7311,9 +7311,10 @@
       "retrieved_from": "https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст целиком. Меню, оглавление и блоки с другими новостями опущены",
+        "note": "Структура, индикаторы, адреса и коды техник сверены с оригиналом скриптом, перевод сделан по полному тексту.",
         "checked": "2026-12-25"
-      }
+      },
+      "translated": "2026-12-25"
     }
   ]
 }

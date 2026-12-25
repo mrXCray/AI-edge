@@ -251,7 +251,7 @@
     "new_distinct_snapshots": 91,
     "originals_commit": "f141906f1fee9c61980d6c1982c1a58693d3519f",
     "translation_jobs": "_agent/translations/jobs.json",
-    "ready": 1,
+    "ready": 0,
     "local_hourly_csv": 2096,
     "local_catalog_files": 30,
     "metadata_only": 33,
@@ -278,17 +278,16 @@
     "pdf_text_versions": 31,
     "translations_index": "_translations/README.md",
     "translation_jobs": {
-      "translated": 248,
+      "translated": 249,
       "catalog": 11,
       "duplicate": 3,
       "russian": 8,
       "unavailable": 4,
-      "stopped": 1,
-      "ready": 1
+      "stopped": 1
     },
     "accepted_2026_12_21": 68,
     "original_check": {
-      "complete": 247,
+      "complete": 248,
       "boilerplate": 1
     },
     "held_for_rights": [],

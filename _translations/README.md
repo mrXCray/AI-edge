@@ -13,7 +13,7 @@ generated_by: accept.py
 
 [Книга](../README.md) · [Порядок перевода и приёмки](../_agent/TRANSLATIONS.md) · [Реестр заданий](../_agent/translations/jobs.json) · [Документы](../_documents/README.md)
 
-Принято переводов: 248. По объёму: полные публикации — 246, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Каждый перевод лежит рядом с сохранённым оригиналом и сверен с ним по SHA-256. Перевод сделан с локальной копии, а не с текущей версии страницы. Код, команды, идентификаторы и список литературы оставлены как в оригинале.
+Принято переводов: 249. По объёму: полные публикации — 247, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Каждый перевод лежит рядом с сохранённым оригиналом и сверен с ним по SHA-256. Перевод сделан с локальной копии, а не с текущей версии страницы. Код, команды, идентификаторы и список литературы оставлены как в оригинале.
 
 Пометка «неполная копия» означает, что сохранён не весь документ и переведено только то, что есть. Такие переводы не входят в число полных, их источники ждут повторного получения.
 
@@ -80,6 +80,7 @@ generated_by: accept.py
 | 2026-12-06 | [Слои прямого распространения языковой модели на основе цепных дробей с затвором без расширения размерности](../_documents/originals/ibmp/ibmp.8ca49b4016da.ru.md) | Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models | английский | полный | [оригинал](../_documents/originals/ibmp/ibmp.8ca49b4016da.original.md) · [карточка](../_sources/ibmp.md) |
 | 2026-12-05 | [Совместное заявление OpenAI и Anthropic о последних достижениях в криптографии](../_documents/originals/joint-crypto/joint-crypto.ru.md) | Joint statement from OpenAI and Anthropic on recent advances in cryptography | английский | полный | [оригинал](../_documents/originals/joint-crypto/joint-crypto.original.md) · [карточка](../_sources/joint-crypto.md) |
 | 2026-12-05 | [IBM открыла исходный код архитектуры ИИ CoFrNets: заявлена лучшая производительность при числе параметров на 30–50% меньше](../_documents/originals/cofrhi/cofrhi.865b98b6d910.ru.md) | IBM ने ओपन-सोर्स किया CoFrNets AI आर्किटेक्चर | хинди | полный | [оригинал](../_documents/originals/cofrhi/cofrhi.865b98b6d910.original.md) · [карточка](../_sources/cofrhi.md) |
+| 2026-12-04 | [Похититель учётных данных на VBS с отсылками к DEUTZ](../_documents/originals/serdia-field/serdia-field.ru.md) | Credential-stealing VBS malware references DEUTZ | английский | полный | [оригинал](../_documents/originals/serdia-field/serdia-field.original.md) · [карточка](../_sources/serdia-field.md) |
 | 2026-12-04 | [Qwen4](../_llms/qwen--qwen4-35b-a3b/readme.ru.md) | Qwen4 | английский | полный | [оригинал](../_llms/qwen--qwen4-35b-a3b/readme.md) · [карточка](../_sources/qwenrepo.md) |
 | 2026-12-04 | [IBM открывает код нейронных сетей на основе цепных дробей](../_documents/originals/ibm/ibm.ru.md) | IBM is open sourcing CoFrNets | английский | полный | [оригинал](../_documents/originals/ibm/ibm.original.md) · [карточка](../_sources/ibm.md) |
 | 2026-12-04 | [FLUNG 8B](../_documents/originals/flung-card/flung-card.ru.md) | FLUNG 8B | английский | полный | [оригинал](../_documents/originals/flung-card/flung-card.original.md) · [карточка](../_sources/flung-card.md) |

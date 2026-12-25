@@ -27,5 +27,5 @@ Field Effect · en · 2026-12-04
 <!-- source-ledger -->
 ## Копии и доступ
 
-[fieldeffect.com](fieldeffect.com.md) · [Снимок · serdia-field](../_documents/originals/serdia-field/serdia-field.original.md)
+[fieldeffect.com](fieldeffect.com.md) · [Снимок · serdia-field](../_documents/originals/serdia-field/serdia-field.original.md) · [Перевод](../_documents/originals/serdia-field/serdia-field.ru.md)
 <!-- /source-ledger -->
