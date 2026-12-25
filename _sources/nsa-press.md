@@ -22,10 +22,10 @@ NSA · en · 2026-12-02
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.nsa.gov](www.nsa.gov.md) · [Снимок · nsa-press](../_documents/originals/nsa-press/nsa-press.original.md)
+[www.nsa.gov](www.nsa.gov.md) · [Снимок · nsa-press](../_documents/originals/nsa-press/nsa-press.original.md) · [Перевод](../_documents/originals/nsa-press/nsa-press.ru.md)
 <!-- /source-ledger -->

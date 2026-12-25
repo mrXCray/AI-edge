@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [NIST SI RMF 2.0: проект системы управления рисками](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf) | [PDF](../_documents/originals/si-rmf2/si-rmf2.original.pdf) · [Markdown](../_documents/originals/si-rmf2/si-rmf2.text.md) | Нет | Полный текст | [si-rmf2](si-rmf2.md) | 2026-12-25 |
+| [NIST SI RMF 2.0: проект системы управления рисками](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf) | [PDF](../_documents/originals/si-rmf2/si-rmf2.original.pdf) · [Перевод](../_documents/originals/si-rmf2/si-rmf2.ru.md) · [Markdown](../_documents/originals/si-rmf2/si-rmf2.text.md) | Нет | Полный текст | [si-rmf2](si-rmf2.md) | 2026-12-25 |

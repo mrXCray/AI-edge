@@ -22,10 +22,10 @@ Anthropic · en · 2026-09-22
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [Снимок · opus55](../_documents/originals/opus55/opus55.original.md)
+[www.anthropic.com](www.anthropic.com.md) · [Снимок · opus55](../_documents/originals/opus55/opus55.original.md) · [Перевод](../_documents/originals/opus55/opus55.ru.md)
 <!-- /source-ledger -->

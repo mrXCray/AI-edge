@@ -22,10 +22,10 @@ Anthropic · en · 2026-09-28
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [Снимок · sonnet55](../_documents/originals/sonnet55/sonnet55.original.md)
+[www.anthropic.com](www.anthropic.com.md) · [Снимок · sonnet55](../_documents/originals/sonnet55/sonnet55.original.md) · [Перевод](../_documents/originals/sonnet55/sonnet55.ru.md)
 <!-- /source-ledger -->

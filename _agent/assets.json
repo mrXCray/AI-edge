@@ -7555,5 +7555,37 @@
     "bytes": 55300,
     "basis": "OpenAI · Output tokens per active user at frontier firms, typical firms and selected OpenAI teams, снимок страницы в браузере · права у издателя, копия для личного архива",
     "added": "2026-12-25"
+  },
+  {
+    "path": "_media/si-rmf2/fig01.png",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf",
+    "sha256": "b988b90e104380f12e55b519b65827aae1f58ba99f1680e56e4156450d84adff",
+    "bytes": 162738,
+    "basis": "NIST SP 2400-101 ipd. Super Intelligence Risk Management Framework (SI RMF 2.0), Initial P, рисунок 1 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/si-rmf2/fig02.png",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf",
+    "sha256": "a2f6e9cc995dd39f05d8ba8241c2d4e4edae0ba85b8f5e20c08aaf979b7049d0",
+    "bytes": 69427,
+    "basis": "NIST SP 2400-101 ipd. Super Intelligence Risk Management Framework (SI RMF 2.0), Initial P, рисунок 2 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/si-rmf2/fig03.png",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf",
+    "sha256": "5cdf8634cd121c3ecd49025835c817dd80994e64a17d1c10c22a2192cfee485e",
+    "bytes": 129554,
+    "basis": "NIST SP 2400-101 ipd. Super Intelligence Risk Management Framework (SI RMF 2.0), Initial P, рисунок 3 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
+  },
+  {
+    "path": "_media/mddr-exec/fig01.png",
+    "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-DDR-Exec-Summary.pdf",
+    "sha256": "4639562dccda910eef9635496ba30c16608e61d593f91c9b66280ad0aca3635f",
+    "bytes": 101073,
+    "basis": "Microsoft Digital Defense Report 2026 – Executive Summary, рисунок 1 · вырезано из PDF · копия для личного архива",
+    "added": "2026-12-25"
   }
 ]

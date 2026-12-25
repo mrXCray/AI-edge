@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Trail of Bits отвечает на вопросы о решёточных работах Anthropic](https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/) | [Снимок страницы](../_documents/originals/tob-lattice/tob-lattice.original.md) | Нет | Полный текст | [tob-lattice](tob-lattice.md) | 2026-12-25 |
+| [Trail of Bits отвечает на вопросы о решёточных работах Anthropic](https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/) | [Снимок страницы](../_documents/originals/tob-lattice/tob-lattice.original.md) · [Перевод](../_documents/originals/tob-lattice/tob-lattice.ru.md) | Нет | Полный текст | [tob-lattice](tob-lattice.md) | 2026-12-25 |

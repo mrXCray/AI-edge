@@ -1132,7 +1132,7 @@ We finally add up the parts above: a task's share of the shared development cost
 
 Our template prompt[^68] is shown below:
 
-```text
+````text
 You will be shown data about a task, and then asked a question about the task. Your job is to read the question and the task data closely, and then provide a good assessment and answer to the question about the task.
 <task_data>
 {
@@ -1175,7 +1175,7 @@ You may reason and output text before your answer. Give your answer in json with
 ```json
 {"reason": "your reason", "value": value, "confidence": confidence}
 ```
-```
+````
 
 #### Lifecycle Cost Subsets
 

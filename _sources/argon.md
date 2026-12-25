@@ -22,10 +22,10 @@ Koray Kavukcuoglu · Google DeepMind · en · 2026-09-30
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deepmind.google](deepmind.google.md) · [Снимок · argon](../_documents/originals/argon/argon.original.md)
+[deepmind.google](deepmind.google.md) · [Снимок · argon](../_documents/originals/argon/argon.original.md) · [Перевод](../_documents/originals/argon/argon.ru.md)
 <!-- /source-ledger -->

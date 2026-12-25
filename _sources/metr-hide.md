@@ -22,10 +22,10 @@ METR · en · 2026-12-15
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[metr.org](metr.org.md) · [Снимок · metr-hide](../_documents/originals/metr-hide/metr-hide.original.md)
+[metr.org](metr.org.md) · [Снимок · metr-hide](../_documents/originals/metr-hide/metr-hide.original.md) · [Перевод](../_documents/originals/metr-hide/metr-hide.ru.md)
 <!-- /source-ledger -->

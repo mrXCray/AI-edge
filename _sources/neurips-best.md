@@ -22,10 +22,10 @@ NeurIPS · en · 2026-12-08
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.neurips.cc](blog.neurips.cc.md) · [Снимок · neurips-best](../_documents/originals/neurips-best/neurips-best.original.md)
+[blog.neurips.cc](blog.neurips.cc.md) · [Снимок · neurips-best](../_documents/originals/neurips-best/neurips-best.original.md) · [Перевод](../_documents/originals/neurips-best/neurips-best.ru.md)
 <!-- /source-ledger -->

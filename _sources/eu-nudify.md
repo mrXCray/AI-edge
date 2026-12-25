@@ -22,10 +22,10 @@ European Commission · en · 2026-12-02
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[digital-strategy.ec.europa.eu](digital-strategy.ec.europa.eu.md) · [Снимок · eu-nudify](../_documents/originals/eu-nudify/eu-nudify.original.md)
+[digital-strategy.ec.europa.eu](digital-strategy.ec.europa.eu.md) · [Снимок · eu-nudify](../_documents/originals/eu-nudify/eu-nudify.original.md) · [Перевод](../_documents/originals/eu-nudify/eu-nudify.ru.md)
 <!-- /source-ledger -->

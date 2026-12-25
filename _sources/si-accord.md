@@ -22,10 +22,10 @@ The White House · копия PBS News · en · 2026-09-29
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[d3i6fh83elv35t.cloudfront.net](d3i6fh83elv35t.cloudfront.net.md) · [PDF · si-accord](../_documents/originals/si-accord/si-accord.original.pdf) · [Markdown · si-accord](../_documents/originals/si-accord/si-accord.text.md)
+[d3i6fh83elv35t.cloudfront.net](d3i6fh83elv35t.cloudfront.net.md) · [PDF · si-accord](../_documents/originals/si-accord/si-accord.original.pdf) · [Перевод](../_documents/originals/si-accord/si-accord.ru.md) · [Markdown · si-accord](../_documents/originals/si-accord/si-accord.text.md)
 <!-- /source-ledger -->

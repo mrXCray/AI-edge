@@ -22,10 +22,10 @@ Google Threat Intelligence Group · en · 2026-11-16
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[cloud.google.com](cloud.google.com.md) · [Снимок · gtig-agentic](../_documents/originals/gtig-agentic/gtig-agentic.original.md)
+[cloud.google.com](cloud.google.com.md) · [Снимок · gtig-agentic](../_documents/originals/gtig-agentic/gtig-agentic.original.md) · [Перевод](../_documents/originals/gtig-agentic/gtig-agentic.ru.md)
 <!-- /source-ledger -->

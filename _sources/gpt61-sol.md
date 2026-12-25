@@ -22,10 +22,10 @@ OpenAI · en · 2026-09-29
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · gpt61-sol](../_documents/originals/gpt61-sol/gpt61-sol.original.md)
+[openai.com](openai.com.md) · [Снимок · gpt61-sol](../_documents/originals/gpt61-sol/gpt61-sol.original.md) · [Перевод](../_documents/originals/gpt61-sol/gpt61-sol.ru.md)
 <!-- /source-ledger -->

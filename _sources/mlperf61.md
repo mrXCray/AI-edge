@@ -22,10 +22,10 @@ MLCommons · en · 2026-11-16
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[mlcommons.org](mlcommons.org.md) · [Снимок · mlperf61](../_documents/originals/mlperf61/mlperf61.original.md)
+[mlcommons.org](mlcommons.org.md) · [Снимок · mlperf61](../_documents/originals/mlperf61/mlperf61.original.md) · [Перевод](../_documents/originals/mlperf61/mlperf61.ru.md)
 <!-- /source-ledger -->

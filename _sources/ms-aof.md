@@ -22,10 +22,10 @@ Microsoft Security Research · en · 2026-12-14
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.microsoft.com](www.microsoft.com.md) · [Снимок · ms-aof](../_documents/originals/ms-aof/ms-aof.original.md)
+[www.microsoft.com](www.microsoft.com.md) · [Снимок · ms-aof](../_documents/originals/ms-aof/ms-aof.original.md) · [Перевод](../_documents/originals/ms-aof/ms-aof.ru.md)
 <!-- /source-ledger -->

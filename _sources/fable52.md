@@ -22,10 +22,10 @@ Anthropic · en · 2026-11-09
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [Снимок · fable52](../_documents/originals/fable52/fable52.original.md)
+[www.anthropic.com](www.anthropic.com.md) · [Снимок · fable52](../_documents/originals/fable52/fable52.original.md) · [Перевод](../_documents/originals/fable52/fable52.ru.md)
 <!-- /source-ledger -->

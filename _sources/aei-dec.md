@@ -22,10 +22,10 @@ Anthropic · en · 2026-12-15
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [Снимок · aei-dec](../_documents/originals/aei-dec/aei-dec.original.md)
+[www.anthropic.com](www.anthropic.com.md) · [Снимок · aei-dec](../_documents/originals/aei-dec/aei-dec.original.md) · [Перевод](../_documents/originals/aei-dec/aei-dec.ru.md)
 <!-- /source-ledger -->

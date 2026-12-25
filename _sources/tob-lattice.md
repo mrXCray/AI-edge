@@ -22,10 +22,10 @@ Trail of Bits · en · 2026-12-01
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.trailofbits.com](blog.trailofbits.com.md) · [Снимок · tob-lattice](../_documents/originals/tob-lattice/tob-lattice.original.md)
+[blog.trailofbits.com](blog.trailofbits.com.md) · [Снимок · tob-lattice](../_documents/originals/tob-lattice/tob-lattice.original.md) · [Перевод](../_documents/originals/tob-lattice/tob-lattice.ru.md)
 <!-- /source-ledger -->

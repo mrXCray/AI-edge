@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [MLCommons опубликовал результаты MLPerf Training v6.1](https://mlcommons.org/2026/11/mlperf-training-v6-1-results/) | [Снимок страницы](../_documents/originals/mlperf61/mlperf61.original.md) | Нет | Полный текст | [mlperf61](mlperf61.md) | 2026-12-25 |
+| [MLCommons опубликовал результаты MLPerf Training v6.1](https://mlcommons.org/2026/11/mlperf-training-v6-1-results/) | [Снимок страницы](../_documents/originals/mlperf61/mlperf61.original.md) · [Перевод](../_documents/originals/mlperf61/mlperf61.ru.md) | Нет | Полный текст | [mlperf61](mlperf61.md) | 2026-12-25 |

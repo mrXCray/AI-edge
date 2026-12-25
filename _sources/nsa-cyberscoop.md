@@ -22,10 +22,10 @@ Greg Otto · CyberScoop · en · 2026-12-02
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[cyberscoop.com](cyberscoop.com.md) · [Снимок · nsa-cyberscoop](../_documents/originals/nsa-cyberscoop/nsa-cyberscoop.original.md)
+[cyberscoop.com](cyberscoop.com.md) · [Снимок · nsa-cyberscoop](../_documents/originals/nsa-cyberscoop/nsa-cyberscoop.original.md) · [Перевод](../_documents/originals/nsa-cyberscoop/nsa-cyberscoop.ru.md)
 <!-- /source-ledger -->

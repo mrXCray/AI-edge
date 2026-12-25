@@ -22,10 +22,10 @@ OpenAI · en · 2026-11-05
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · gpt6-cyber](../_documents/originals/gpt6-cyber/gpt6-cyber.original.md)
+[openai.com](openai.com.md) · [Снимок · gpt6-cyber](../_documents/originals/gpt6-cyber/gpt6-cyber.original.md) · [Перевод](../_documents/originals/gpt6-cyber/gpt6-cyber.ru.md)
 <!-- /source-ledger -->

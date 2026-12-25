@@ -22,10 +22,10 @@ NIST, NSA, CISA · en · 2026-10-16
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.nist.gov](www.nist.gov.md) · [PDF · nist-practices](../_documents/originals/nist-practices/nist-practices.original.pdf) · [Markdown · nist-practices](../_documents/originals/nist-practices/nist-practices.text.md)
+[www.nist.gov](www.nist.gov.md) · [PDF · nist-practices](../_documents/originals/nist-practices/nist-practices.original.pdf) · [Перевод](../_documents/originals/nist-practices/nist-practices.ru.md) · [Markdown · nist-practices](../_documents/originals/nist-practices/nist-practices.text.md)
 <!-- /source-ledger -->

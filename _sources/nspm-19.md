@@ -22,10 +22,10 @@ The White House · en · 2026-12-11
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.whitehouse.gov](www.whitehouse.gov.md) · [Снимок · nspm-19](../_documents/originals/nspm-19/nspm-19.original.md)
+[www.whitehouse.gov](www.whitehouse.gov.md) · [Снимок · nspm-19](../_documents/originals/nspm-19/nspm-19.original.md) · [Перевод](../_documents/originals/nspm-19/nspm-19.ru.md)
 <!-- /source-ledger -->

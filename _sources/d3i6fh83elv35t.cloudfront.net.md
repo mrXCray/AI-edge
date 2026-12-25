@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Соглашение Белого дома о сверхинтеллекте](https://d3i6fh83elv35t.cloudfront.net/static/2026/09/accord.pdf) | [PDF](../_documents/originals/si-accord/si-accord.original.pdf) · [Markdown](../_documents/originals/si-accord/si-accord.text.md) | Нет | Полный текст | [si-accord](si-accord.md) | 2026-12-25 |
+| [Соглашение Белого дома о сверхинтеллекте](https://d3i6fh83elv35t.cloudfront.net/static/2026/09/accord.pdf) | [PDF](../_documents/originals/si-accord/si-accord.original.pdf) · [Перевод](../_documents/originals/si-accord/si-accord.ru.md) · [Markdown](../_documents/originals/si-accord/si-accord.text.md) | Нет | Полный текст | [si-accord](si-accord.md) | 2026-12-25 |

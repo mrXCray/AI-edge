@@ -22,10 +22,10 @@ NCSC UK · en · 2026-12-02
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.ncsc.gov.uk](www.ncsc.gov.uk.md) · [Снимок · ncsc-pqc](../_documents/originals/ncsc-pqc/ncsc-pqc.original.md)
+[www.ncsc.gov.uk](www.ncsc.gov.uk.md) · [Снимок · ncsc-pqc](../_documents/originals/ncsc-pqc/ncsc-pqc.original.md) · [Перевод](../_documents/originals/ncsc-pqc/ncsc-pqc.ru.md)
 <!-- /source-ledger -->

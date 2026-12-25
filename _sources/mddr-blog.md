@@ -22,10 +22,10 @@ Terrell Cox · Microsoft · en · 2026-10-01
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.microsoft.com](www.microsoft.com.md) · [Снимок · mddr-blog](../_documents/originals/mddr-blog/mddr-blog.original.md)
+[www.microsoft.com](www.microsoft.com.md) · [Снимок · mddr-blog](../_documents/originals/mddr-blog/mddr-blog.original.md) · [Перевод](../_documents/originals/mddr-blog/mddr-blog.ru.md)
 <!-- /source-ledger -->

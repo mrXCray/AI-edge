@@ -22,10 +22,10 @@ Koray Kavukcuoglu · Google DeepMind · en · 2026-10-28
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deepmind.google](deepmind.google.md) · [Снимок · carbon](../_documents/originals/carbon/carbon.original.md)
+[deepmind.google](deepmind.google.md) · [Снимок · carbon](../_documents/originals/carbon/carbon.original.md) · [Перевод](../_documents/originals/carbon/carbon.ru.md)
 <!-- /source-ledger -->

@@ -22,10 +22,10 @@ NIST · en · 2026-12-09
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.nist.gov](www.nist.gov.md) · [Снимок · nist-rmf2-news](../_documents/originals/nist-rmf2-news/nist-rmf2-news.original.md)
+[www.nist.gov](www.nist.gov.md) · [Снимок · nist-rmf2-news](../_documents/originals/nist-rmf2-news/nist-rmf2-news.original.md) · [Перевод](../_documents/originals/nist-rmf2-news/nist-rmf2-news.ru.md)
 <!-- /source-ledger -->

@@ -22,10 +22,10 @@ NIST · en · 2026-12-09
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[nvlpubs.nist.gov](nvlpubs.nist.gov.md) · [PDF · si-rmf2](../_documents/originals/si-rmf2/si-rmf2.original.pdf) · [Markdown · si-rmf2](../_documents/originals/si-rmf2/si-rmf2.text.md)
+[nvlpubs.nist.gov](nvlpubs.nist.gov.md) · [PDF · si-rmf2](../_documents/originals/si-rmf2/si-rmf2.original.pdf) · [Перевод](../_documents/originals/si-rmf2/si-rmf2.ru.md) · [Markdown · si-rmf2](../_documents/originals/si-rmf2/si-rmf2.text.md)
 <!-- /source-ledger -->

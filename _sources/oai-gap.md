@@ -22,10 +22,10 @@ OpenAI · en · 2026-12-15
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · oai-gap](../_documents/originals/oai-gap/oai-gap.original.md)
+[openai.com](openai.com.md) · [Снимок · oai-gap](../_documents/originals/oai-gap/oai-gap.original.md) · [Перевод](../_documents/originals/oai-gap/oai-gap.ru.md)
 <!-- /source-ledger -->

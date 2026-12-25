@@ -22,10 +22,10 @@ OpenAI · en · 2026-10-29
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · model-spec](../_documents/originals/model-spec/model-spec.original.md)
+[openai.com](openai.com.md) · [Снимок · model-spec](../_documents/originals/model-spec/model-spec.original.md) · [Перевод](../_documents/originals/model-spec/model-spec.ru.md)
 <!-- /source-ledger -->

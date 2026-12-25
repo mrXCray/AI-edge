@@ -22,10 +22,10 @@ OpenAI, Anthropic · en · 2026-12-05
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · joint-crypto](../_documents/originals/joint-crypto/joint-crypto.original.md)
+[openai.com](openai.com.md) · [Снимок · joint-crypto](../_documents/originals/joint-crypto/joint-crypto.original.md) · [Перевод](../_documents/originals/joint-crypto/joint-crypto.ru.md)
 <!-- /source-ledger -->

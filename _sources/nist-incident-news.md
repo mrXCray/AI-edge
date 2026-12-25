@@ -22,10 +22,10 @@ NIST · en · 2026-10-16
 
 ## Разборы
 
-Разбор готовится, перевод стоит в очереди.
+Разбор готовится.
 
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.nist.gov](www.nist.gov.md) · [Снимок · nist-incident-news](../_documents/originals/nist-incident-news/nist-incident-news.original.md)
+[www.nist.gov](www.nist.gov.md) · [Снимок · nist-incident-news](../_documents/originals/nist-incident-news/nist-incident-news.original.md) · [Перевод](../_documents/originals/nist-incident-news/nist-incident-news.ru.md)
 <!-- /source-ledger -->
