@@ -183,4 +183,4 @@ Starting today, Helium is rolling out globally across our developer, enterprise,
 
 ## Notes
 
-1. In the Gemini app, free users will get access to Gemini Helium via auto model selection when it’s the appropriate model for the prompt. [Learn more](https://support.google.com/gemini/answer/18648722?&ref_topic=13194540#:~:text=*If%20auto%20model%20selection%20is%20turned%20on,%20Gemini%20will%20choose%20the%20appropriate%20model%20for%20each%20prompt.%20Most%20prompts%20will%20use%20Flash-Lite%20for%20quick%20answers.%20Prompts%20that%20require%20more%20reasoning%20may%20use%20Flash%20or%20Pro%2E)*.*
+1. In the Gemini app, free users will get access to Gemini Helium via auto model selection when it’s the appropriate model for the prompt. [Learn more](https://support.google.com/gemini/answer/18648722?&ref_topic=13194540#:~:text=*If%20auto%20model%20selection%20is%20turned%20on,%20Gemini%20will%20choose%20the%20appropriate%20model%20for%20each%20prompt.%20Most%20prompts%20will%20use%20Flash-Lite%20for%20quick%20answers.%20Prompts%20that%20require%20more%20reasoning%20may%20use%20Flash%20or%20Pro%2E).

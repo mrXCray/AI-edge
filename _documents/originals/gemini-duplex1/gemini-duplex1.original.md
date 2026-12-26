@@ -146,7 +146,7 @@ LiveAV-Bench results measuring conversational naturalness, response speed, and v
 
 Beyond Gemini Live Duplex 1, we’re also introducing Gemini Live 1, built for voice agents running in production at global scale. The model addresses the most pressing developer feedback: better voice quality, caching for more scalable pricing, and stronger task completion across languages.
 
-- **Higher voice quality:** Similar to Gemini Live Duplex 1, Gemini Live 1 brings real-time dialogue voice quality comparable to our text-to-speech models, delivering warmer, clearer, and more consistent speech through long conversations. The model is also able to maintain naturalness of voice and conversational fluency as seen in Hume’s Real-World VoiceEQ eval**.**
+- **Higher voice quality:** Similar to Gemini Live Duplex 1, Gemini Live 1 brings real-time dialogue voice quality comparable to our text-to-speech models, delivering warmer, clearer, and more consistent speech through long conversations. The model is also able to maintain naturalness of voice and conversational fluency as seen in Hume’s Real-World VoiceEQ eval.
 - **Smoother narration while reasoning:** Gemini Live 1 speaks more naturally and keeps the conversation moving forward while executing multi-step function calls, avoiding repetitive phrases like “Let me look that up for you.”
 - **Stronger multilingual task completion:** Gemini Live 1 lifts [Tau-Bench 3.0 Voice](https://taubench.com/leaderboard?benchmark=voice) task completion rate to 88.0% (up from 79.2% for our previous model).
 

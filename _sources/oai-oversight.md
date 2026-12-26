@@ -24,5 +24,5 @@ OpenAI · en · 2026-12-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · oai-oversight](../_documents/originals/oai-oversight/oai-oversight.original.md)
+[openai.com](openai.com.md) · [Снимок · oai-oversight](../_documents/originals/oai-oversight/oai-oversight.original.md) · [Перевод](../_documents/originals/oai-oversight/oai-oversight.ru.md)
 <!-- /source-ledger -->

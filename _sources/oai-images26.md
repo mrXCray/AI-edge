@@ -23,5 +23,5 @@ OpenAI · en · 2026-11-04
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · oai-images26](../_documents/originals/oai-images26/oai-images26.original.md)
+[openai.com](openai.com.md) · [Снимок · oai-images26](../_documents/originals/oai-images26/oai-images26.original.md) · [Перевод](../_documents/originals/oai-images26/oai-images26.ru.md)
 <!-- /source-ledger -->

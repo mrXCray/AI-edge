@@ -23,5 +23,5 @@ Google DeepMind · en · 2026-12-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.google](blog.google.md) · [Снимок · helium](../_documents/originals/helium/helium.original.md)
+[blog.google](blog.google.md) · [Снимок · helium](../_documents/originals/helium/helium.original.md) · [Перевод](../_documents/originals/helium/helium.ru.md)
 <!-- /source-ledger -->

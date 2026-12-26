@@ -23,5 +23,5 @@ Google DeepMind · en · 2026-11-11
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deepmind.google](deepmind.google.md) · [Снимок · alphagenome2](../_documents/originals/alphagenome2/alphagenome2.original.md)
+[deepmind.google](deepmind.google.md) · [Снимок · alphagenome2](../_documents/originals/alphagenome2/alphagenome2.original.md) · [Перевод](../_documents/originals/alphagenome2/alphagenome2.ru.md)
 <!-- /source-ledger -->

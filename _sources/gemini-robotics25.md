@@ -23,5 +23,5 @@ Google DeepMind · en · 2026-11-10
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deepmind.google](deepmind.google.md) · [Снимок · gemini-robotics25](../_documents/originals/gemini-robotics25/gemini-robotics25.original.md)
+[deepmind.google](deepmind.google.md) · [Снимок · gemini-robotics25](../_documents/originals/gemini-robotics25/gemini-robotics25.original.md) · [Перевод](../_documents/originals/gemini-robotics25/gemini-robotics25.ru.md)
 <!-- /source-ledger -->

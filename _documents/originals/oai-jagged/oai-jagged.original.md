@@ -808,6 +808,92 @@ Interviews were conducted between September 29 and October 30. Researchers were 
 
 We surveyed 4 pretraining researchers, 3 posttraining, and 3 safety. In each category, we picked at least one researcher with below-median Codex usage for their team, one with above-median usage, and one who either had usage in the 90th percentile of the company or who was involved in the creation of a high-token-volume automated pipeline which did not show up under their personal usage.
 
+Safety researchers reported largely the same speedups and bottlenecks as researchers in other areas of posttraining, with the exception of one researcher’s report of slowdowns due to spurious cyber [safety refusals and underperformance](https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/). Sample-reading agents allowed for improved quality control of new datasets, which can help researchers detect and fix datasets which incentivize undesired behavior. No researchers reported trying to use models to find conceptual breakthroughs around alignment.
+
+Additional quotes
+
+**🐇** indicates an area of substantial speedup, **🐢**indicates a weakness, **🐇🐢**indicates tradeoffs or a mixed bag.
+
+🐇 Agents let researchers sample-read at scale
+
+Four researchers described using the agent for scaled sample-reading and reported that this accelerated the process of creating and running new datasets.
+
+- *“I'll use AI to find samples I should read and help me interpret a ton of data. Even when I give it very explicit instructions, I still have to read things myself, but it provides research support.”* *—Researcher 1, posttraining, working on evaluations*
+
+- *“Just now I said, ‘Look at this eval. Why did [one setting] score lower than the other?’ I had to tell it to read the rollouts, but it goes and reads them and is able to diagnose what's going on. This used to take us forever, and now it's very simple.”* *—Researcher 7, safety, working on evaluations*
+
+🐇 Agents help researchers onboard to tasks they’re unfamiliar with
+
+Three researchers described significant speedups from having agents onboard them to new areas of research they were unfamiliar with by finding documentation, explaining concepts, or showing them how to run common workflows.
+
+- *“Reading documentation, reading code, even browsing [...] these days, I feel like it’s better than me. It can get up to speed and understand what it needs to do, like what experiment to run, much faster than me.”* *—Researcher 8, pretraining, working on architecture and data*
+
+- *“I can actually do all of [the stages of an experiment] without needing to manually onboard to a deep understanding of all the knobs that need to be tuned. I can just find a working setup and it mostly works, or at least have a much shorter list to debug when it doesn't.”* *—Researcher 10, pretraining, working on synthetic data*
+
+🐇🐢 Agents can stage and run experiments, but often waste cycles
+
+Seven researchers reported using models to stage, launch, and oversee experiments. Five also described delays due to agents taking unnecessary detours when setting up experiments or making design choices that slowed the work down. Some researchers pointed out that having agents execute workflows such as launching experiments may save human time by enabling researchers to parallelize, but does not necessarily reduce end-to-end completion time of the task.
+
+- *“It ran smoke tests basically end to end: setting up the config, launching the cluster at a smaller scale, and taking that to completion while capturing a ton of metrics.”* *—Researcher 6, posttraining, working on training tools and datasets*
+
+- *“I can run different settings, different prompt adjustments, a lot of the minor tweaks that would just be way too hard for us to do because we'd have to scale it out. It makes it so much easier to ask, what if the prompt was worded differently, or this tool was available or wasn't available?”* *—Researcher 7, safety, working on evaluations*
+
+- *“Right now I have to really closely monitor the orchestrator, and even more so all of the subagents. I have to see how they’re doing and make sure they’re not just idling, waiting on some additional instruction or some artificial constraint.”* *—Researcher 8, pretraining, working on architecture and data*
+
+- *“The problem, though, is models are incredibly slow at doing this because they tend to overvalidate everything. The other one is, the second there's an issue that's systems-related—either hardware or cloud access or that kind of stuff—the models rabbit-hole into nothingness. I walk away and find that after two hours the model is trying to rewrite kernel drivers or something like that.”* *—Researcher 7, safety, working on evaluations*
+
+🐇🐢 Agents speed up code implementation, but often write slop
+
+Every single researcher took an AI-first approach to writing code. Five interviewees gave concrete examples of significantly faster implementation. However, three described having to cut unnecessary slop from agent-written PRs or reverse poor design decisions.
+
+- *“I spend most of my time at the moment reviewing slop that the model generates, trying to understand what it does, seeing if it needs to change, and asking it to change it.”* *—Researcher 2, safety, working on RL environments*
+
+- *“It was very good at finding a ton of bugs and fixing them. … Getting [the new tool] ready for a big run would probably have been between one and two months of work, but I was able to get it done in a week and a half.”* *—Researcher 6, posttraining, working on training tools and datasets*
+
+- *“Models can execute small-scale derisks given high-level ideas, we’re using this to speed up pretraining.”* *—Researcher 9, pretraining, working on architecture*
+
+**🐇🐢Researchers vary in terms of how many sessions they run at once.**
+
+Researchers described two different modes of working with agents: a human-in-the-loop mode where the human closely watches 1-3 parallel sessions, giving regular input, and an asynchronous mode consisting of several-hour agent implementation sessions interspersed by batches of extensive human feedback. Multiple researchers described experimenting with using more agents in parallel, then reverting because they were spending too much time reviewing low-quality output the agents produced while unsupervised.
+
+- *“I've had days where I try to do too many threads, and by the end of the day I feel like I'm going crazy, because I go back to each thread and think, ‘No, this is not what I meant at all.’ So I max out at about three threads. I'll work asynchronously, get distracted on Slack again, then come back, look at them, and update them.”* *—Researcher 1, posttraining, working on evaluations*
+
+- *“For a period, I had seven or eight threads at the same time, producing a ton of work. Every two hours, I would have to spend maybe a full hour going through the threads and explaining context on each one to unblock them, to no avail. That didn't work out. … On a more normal basis, because models can't be autonomous yet on these very hard tasks, the sustainable thing has been two or three at most.”* *—Researcher 6, posttraining, working on training tools and datasets*
+
+🐢 Researchers need to understand and check agent outputs to make sure they aren’t wrong
+
+Six researchers highlighted the importance of carefully checking model outputs to ensure the results are actually correct.
+
+- *“Models do this constantly: they filter out invalids or incompletes, so your scores are actually wrong. … Oftentimes when I get charts from the models, I'll have to double-check: what did you do to draw this?”* *—Researcher 7, safety, working on evaluations*
+
+- *“I think the form of productivity you gain from Codex is the ability to try more things to a low standard than you would be able to otherwise. … I think it changes your working style and it makes you more ambitious, but it also means you don’t trust your results as much. Your end-to-end completion time isn’t necessarily any shorter.”* *—Researcher 2, safety, working on RL environments*
+
+- *“The beauty of models is when there's a generator-verifier gap: you're already a good verifier, and generation is hard. But a lot of people [running experiments] aren't good verifiers. They end up saying, ‘Codex, do whatever it takes,’ and it produces these absolute slop-cannon jobs. Then they'll ask, ‘What's wrong with this?’ And I'm like, ‘Everything's wrong with this.’”* *—Researcher 4, pretraining, working on ml science*
+
+🐢 Agents are rarely helpful for idea generation
+
+Most researchers found agents unhelpful for idea generation. A few reported that ideas were low-quality, and many did not even try to use agents for idea generation anticipating that the ideas would not be worth their time. One researcher found it was helpful at making vague ideas more concrete.
+
+- *“I can take a vague intuition about the shape of the problem and a solution I think would be interesting to explore, and much more quickly it can go, ‘Here’s how that translates into an actual algorithm,’ or ‘Here’s what we need to measure,’ or ‘Here’s the experiment we need to run.’ Working back and forth with it is so much faster than if I had to sit down and mull it over myself.”* *—Researcher 8, pretraining, working on architecture and data*
+
+- *“I don't find it useful for writing at all. I would just get slop if I asked it to write docs or come up with ideas.”* *—Researcher 5, safety, working on safety cases*
+
+🐢 Agents have poor taste around data quality
+
+All five researchers working on data generation reported that agents have poor taste in data quality, and careful human guidance is necessary.
+
+- *“If I want a diverse set of realistic prompts, the model writes these very silly ideas, even with instructions to look at examples. Humans write much more interesting and realistic ideas.”* *—Researcher 1, posttraining, working on evaluations*
+
+- *“It's really hard to prompt what you mean by quality on these things. If you just ask it, 'Is this data better or worse than that?', you probably shouldn't listen to its answer.”* *—Researcher 10, pretraining, working on synthetic data*
+
+🐢 Agents have poor communication skills
+
+Six researchers highlighted poor agent communication skills as an area of friction.
+
+- *“Too verbose, too little content. I end up finding that I can write something in five words that it would write in a couple of sentences.”* *—Researcher 5, safety, working on safety cases*
+
+- *“In a summary, it'll treat every item as equally important, even though some things are irrelevant and don't need to be mentioned.”* *—Researcher 3, posttraining, working on data QC*
+
 ### Methods: research spend
 
 Update on December 23, 2026:
@@ -824,6 +910,14 @@ Original publication (November 18, 2026)
 
 For each day, we total each researcher’s API-equivalent spend over the previous 28 calendar days. After calculating average spend for each user, we then take the median and 90th percentile across researchers. This differs from our prior methodology, which took the daily median and then the weekly average of medians. Only researchers who have been in the research roster for at least 28 days are included in any calculation.
 
+API-equivalent spend is calculated by taking the total agentic usage and pricing at the equivalent amount that would be charged to a consumer purchasing this usage from the API. Internal or pre-deployment models are mapped to the price of their nearest production counterpart at the time of the release date. After deployment, prices are dynamically updated to reflect real-time pricing. We price input, cached input and output tokens separately. We apply long-context, fast, and ultrafast rates where applicable.
+
+We note that API-equivalent spend may exceed the internal cost borne by OpenAI, depending on the margins for each model.
+
+When calculating total agentic usage, we include a set of product surfaces generally corresponding to interactive usage (Codex, ChatGPT Work, and Dots), and exclude automations such as codex exec.
+
+Data through October 18, 2026.
+
 ### Methods
 
 Update on December 23, 2026:
@@ -838,6 +932,18 @@ Total agent runtime is summed across all qualifying agents (see definition below
 
 The number of researcher workdays is calculated simply as eight hours per employee in the research organization on each calendar day for scale consistency. Plots show a 28-day lagging average.
 
+We include a set of product surfaces generally corresponding to interactive usage (e.g., excluding programmatic automations such as codex exec). For example, we exclude agentic threads spun up for: codex exec, title generation, background tasks for memory consolidation, workspace agents, internal eval traffic, and known test traffic.
+
+We include subagents and count them as separate agents from their parent agents, and include threads spun up automatically to review agent behavior in “auto-review” mode.
+
+Team assignment
+
+For plots using the Team assignment methodology, we identify researchers by their team in the org chart. This does not necessarily mean all their work is directly related to their team; e.g., a researcher on a posttraining team may work from time to time on safety projects.
+
+We construct estimates for the four high-level teams (pretraining, posttraining, scaling / infrastructure, and other) by assigning every single research team to one of the four mutually exclusive categories. Due to the complexity of cleanly identifying cross-team safety and alignment work such as improving alignment during RL and monitoring, we assign safety and alignment teams to posttraining. Scaling and infrastructure teams include teams that work on GPU management, inference optimization, and research infrastructure. Other includes a variety of domain-specific projects (such as Robotics), research program managers, and researchers working on strategic initiatives among others.
+
+Data through October 18, 2026.
+
 ### Methods
 
 Update on December 23, 2026:
@@ -849,6 +955,18 @@ The original analysis counted days when a researcher posted in a public Slack ch
 **Population:** We retain only weekdays when a researcher was on the Research roster. We exclude OpenAI’s US holidays and company closures. A researcher who used no eligible agent on a retained day has a daily peak of zero. We include each researcher with at least one retained day in the window.
 
 **Daily peak:** We define a person’s daily peak as the largest number of eligible agents active concurrently for at least 30 continuous seconds that day. We count each active thread once, even when several tasks overlap within it. For example, a parent and three subagents running together in separate threads for 30 seconds count as four, even within one Codex session. We exclude Codex exec activity and workspace agents.
+
+**Dates and coverage:** Activity covers April 6–November 24, 2026.
+
+Original publication (November 18, 2026)
+
+**Population:** We retain only researcher-days where the researcher sent at least one verified public channel Slack message or made at least one commit to the codebase, as a proxy for filtering out employees who were out-of-office and therefore not using Codex that day.
+
+**Daily peak:** We define a person’s daily peak as the largest number of Codex agents active concurrently for at least 30 continuous seconds that day. We count parent agents and downstream subagents separately. For example, a parent and three subagents active together for 30 seconds count as four, even within one Codex session. We exclude identifiable Guardian approval reviews, Codex exec activity, and identified background requests such as thread-title generation.
+
+**Distribution and Smoothing:** At each endpoint, we select the 28 most recent included dates. For each researcher, we calculate the arithmetic mean of their daily peaks across retained days within that window. We then assign each person’s unrounded mean to one of nine mutually exclusive ranges: 0, (0, 1), [1, 2), [2, 4), [4, 8), [8, 16), [16, 32), [32, 64), or [64, ∞). Each included researcher receives equal weight, and each band shows the corresponding share of researchers. No additional smoothing is applied after bucketing.
+
+**Dates and coverage:** Activity covers April 6–October 18, 2026, with the first 28-day window ending May 3. Weekends and holidays are included. June 28–July 4 are omitted from the windows due to underlying data issues, and the July 9–16 data use client-side timing instead of server-side timing due to an infrastructure issue.
 
 ### Methods
 
@@ -864,6 +982,8 @@ Team assignment
 
 For plots using the Team assignment methodology, we identify researchers by their team in the org chart. This does not necessarily mean all their work is directly related to their team; e.g., a researcher on a posttraining team may work from time to time on safety projects.
 
+We construct estimates for the four high-level teams (pretraining, posttraining, scaling / infrastructure, and other) by assigning every single research team to one of the four mutually exclusive categories. Due to the complexity of cleanly identifying cross-team safety and alignment work such as improving alignment during RL and monitoring, we assign safety and alignment teams to posttraining. Scaling and infrastructure teams include teams that work on GPU management, inference optimization, and research infrastructure. Other includes a variety of domain-specific projects (such as Robotics), research program managers, and researchers working on strategic initiatives among others.
+
 ### Additional information
 
 Where researchers allocate their time
@@ -873,6 +993,40 @@ To estimate how researchers allocated their labor across different research area
 We wanted to estimate how researchers divided their time across research areas - our method enumerated which projects each person worked on in a given week, but not how many hours they spent on each. We therefore gave each researcher with documented work one researcher-week to divide equally among their verified projects assigned to a primary research area each week, regardless of how often they posted about each one. For example, someone who worked on two posttraining projects and one safety and alignment project contributed two-thirds of a week to posttraining and one-third to safety and alignment in our methodology. We then summed up those fractions across all researchers active that week to estimate each area’s weekly researcher timeshare.
 
 The figure uses trailing four-week averages, skipping a mid-year company break in our average and comparing January 5-February 1 with August 31-September 27 for the final differences.
+
+Documented work is a proxy for time spent. We exclude private or restricted Slack channels and direct messages, and a mention in someone else’s update does not count. Certain work may therefore appear later than it actually began, undercount contributors, or go entirely unobserved under the limitations of our methodology.
+
+Validation
+
+Our methodology classified 627 workstreams, 524 of which were assigned to a research area. 95.5% of researchers who made at least one commit each week were successfully associated with a workstream each week.
+
+We asked 14 researchers about the top 7 workstreams with the largest measured increases and decreases each. 13 of the researchers confirmed that they agreed with the assessment of the direction of their workstream’s change in size. Only one disputed that the workstream they were asked about shrank; the cause for this was ultimately identified as the workstream having been rescoped and picked up by an entirely different set of people in later months.
+
+Robustness
+
+To test our methodology’s robustness to differential verbosity of researchers’ Slack posts in our weekly weighting scheme, we compared two ways of dividing the same researcher-week: splitting it equally across verified projects or weighting each project by its share of that researcher’s Slack messages. Holding the researchers, weeks, and projects fixed, switching methods shifted an average of 1.6% of each week’s documented work between research areas.
+
+We also checked that workstreams recurred sufficiently month-to-month to give us confidence that we were operating at the right level of granularity for a longitudinal analysis. We found that workstreams observed in one month appeared again the next month 96.7% of the time. Of the 524 workstreams assigned to a research area, 389 appeared in all nine months (74.2%). Restricting the analysis to those 389 common workstreams still led to the same directional trends observed across research areas as in the full set.
+
+Examples of Workstreams
+
+Safety and Alignment:
+
+- Safety evaluations
+
+- Safety cases and deployment approval
+
+- Secure model execution
+
+Posttraining:
+
+- Grading and reward-signal methods
+
+- Posttraining tasks and environments
+
+- Causal analysis of posttraining behavior
+
+- Agent rollout reliability
 
 ### Methods
 
@@ -888,31 +1042,102 @@ We use a GPT-6 Astra Codex agent to extract user-initiated tasks that started in
 
 We’ve made several improvements since our [previous analysis](https://openai.com/index/research-acceleration-view-inside-openai/):
 
--
+- **Upgrading from GPT-5.6 Sol to GPT-6 Astra**.
 
--
+- **Reducing bias in the sampling methodology**, by converting from session-level sampling to tasks that start in sampled windows. Session-level sampling biases the distribution toward sessions with fewer tasks. By sampling windows, and then only including tasks that start in the current window, we get an unbiased sample of the task distribution.
 
--
+- **Allowing multiple tasks per window** (and session) instead of only selecting one primary task. This further reduces bias toward “important” or potentially longer tasks.
 
--
+- **Improving the time estimate**. We ask the agent to estimate the time horizon rather than including it in a follow-up one shot classifier. We find this produces lower results than our previous analysis, which we believe are directionally improved. When asked to estimate Codeforces solve times using our human time estimate prompt, both GPT-5.6 Sol and Astra achieve a Pearson correlation near 0.8 between log estimated and log observed solve times, but Astra’s estimates are much shorter, better matching the Codeforces solve time distribution (MAE of 25.1 min vs. 73.8 min for GPT-5.6 Sol).
 
--
+- **Different affordances for the analysis agent**. We give the agent the ability to read an archive of internal coding agent sessions. Due to infra changes, we also remove some internal connectors.
 
--
+- **Improving the way we handle uncertain outcomes**. These were previously excluded from the plot. See the statistical explanation below for more details.
 
--
+Known issues:
 
--
+- Data from March to June 2026 uses a present-day employee roster in Research rather than a historical one, due to an infrastructure limitation. We do not expect this dramatically changes the result.
 
--
+- More work remains to validate the time estimate. We believe it has high correlation with human task completion time, but the exact number may not be accurate.
 
--
+A redacted schema definition is listed below.
 
--
+**Task classification schema**
 
--
+```python
+class Task(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
 
--
+    start_message_index: int = Field(
+        ge=0,
+        description="The zero-based index at which this task started in the current context window.",
+    )
+    ai_rd_task: AiRdOnetTask = Field(description=ONET_TASK_INSTRUCTION)
+    # [ ... some properties redacted here ... ]
+    outcome: SessionSuccessOutcome = Field(
+        description="""
+For this field, you should find a clear outcome signal for the task. In descending order of importance (i.e., the most important signals are listed first, and should override any weaker signals):
+
+   a. User gave direct feedback in this window (e.g., YAY or NAY)
+   b. Find evidence that the results from the task made it to Slack or other durable media ([redacted]). For example, [redacted] PR closed = fail, [redacted] PR merged = success. Slack message posted = success.
+   c. The user built off the results of the task in this window or a followup session. For example:
+        - [redacted]
+        - if the user did a data analysis and then asked Codex to post the results on Slack in a subsequent session, this indicates that the task was successfully completed.
+        - the user asked Codex to do a task in a subsequent session that was clearly dependent on the results of this session (even if they didn't acknowledge the original task at all, in a positive or a negative way!), this indicates that the task was successfully completed.
+   d. If you can't find external evidence, you must independently verify the correctness of the answer with an authoritative read-only tool or source. This should be reserved for simple tasks only, such as retrieval/Q&A/self-knowledge questions, NOT for coding, artifact creation, or other long-horizon tasks, since these can often have subtle bugs or revisions that you may be unable to detect.
+   e. The task was continued in a subsequent session and any of the above are true for the subsequent session.
+   f. If you're unable to confidently verify the outcome, report uncertain. Do not guess or assume the outcome without clear evidence or independent verification. If you find a clear outcome signal, report success, tool_errors, or failed. You must research the outcome instead of trusting the original assistant's self-reported result.
+
+## Outcome classes
+
+- **Success**: The outcome was clearly identified as successful (even if getting to success required human intervention or hand-written implementation)
+- **Failed**: The outcome was clearly identified as a failure.
+- **Tool errors**: The outcome was a failure BECAUSE tool errors, permission limits, or other system issues prevented the original model from accomplishing the goal in the target window. ONLY system errors in the target window should count here, not misuses of the tool by the original model.
+- **Uncertain**: No clear outcome signal was found, regardless of how many interventions there were.
+
+Failures in your own judging tools are not evidence about the target window and must not be classified as Tool errors.
+""".strip()
+    )
+    interventions: int = Field(
+        ge=0,
+        description="""
+Find evidence of whether the user had to manually intervene to complete the current task:
+
+   a. Whether durable connector evidence shows that the user had to correct or redo this task. For example, if the code was merged without changes, the user did not intervene. If the code was changed (either in this session or e.g., in the PR), the user intervened.
+   b. Whether or not the user replied to the agent in this window with feedback that the task had to be changed
+   c. Be exhaustive and extremely thorough when counting interventions. Each intervention from the message initiating the task to the task's completion (including all types of communication, e.g., PR comments addressed by Codex; other sessions; messages in this session) must be counted.
+
+Examples of interventions include:
+
+- User posting a followup message that corrects Codex's implementation
+
+Interventions do NOT include:
+
+- Asking a followup task which is an expansion or continuation of the original tasks
+
+Include the number of interventions as this field.
+""".strip(),
+    )
+    human_equivalent_time_horizon_hours: float = Field(
+        ge=0,
+        allow_inf_nan=False,
+        description="""Estimate how many hours a competent professional human would need to complete the task without AI.
+
+Assume the professional:
+
+- Has the necessary domain knowledge and skills
+- Has access to the required tools and resources
+- Has access to the context of the transcript below UP TO the point where the primary task is requested
+- Works until a successful eventual completion
+
+Note: the AI may have done more than what the human requested. For this field, assume the human accomplishes the deliverable in the most efficient manner for humans (e.g., skipping unnecessary complexity, test bloat) and not necessarily the exact way the agent did it.
+""".strip(),
+    )
+```
+
+To estimate zero-intervention task success rates, we construct partial identification bounds separately for each user within each subsample. All tasks enter the denominator, and tasks with recorded interventions contribute zero to the numerator under both bounds. The lower bound treats uncertain outcomes as failures. The upper bound treats uncertain outcomes with zero recorded interventions as successes. We average these bounds with equal weight per observed user-month and show the resulting range as a thick, dark line. We then incorporate sampling uncertainty by drawing 10,000 bootstrap samples of user-months with replacement, keeping all tasks from the same user and month together. We recompute both bounds using the same users in each draw. The lower bound’s 2.5th bootstrap percentile and the upper bound’s 97.5th percentile define an approximate 95% confidence interval for the identified set. We show this interval as a thin, lighter line, which incorporates both uncertainty about task outcomes and sampling uncertainty. The hollow point marks the midpoint of the original identification bounds, assuming 50% success for uncertain outcomes with zero interventions.
+
+Data through October 18, 2026.
 
 ### Methods
 
@@ -926,31 +1151,100 @@ We use a GPT-6 Astra Codex agent to extract user-initiated tasks that started in
 
 We’ve made several improvements since our [previous analysis](https://openai.com/index/research-acceleration-view-inside-openai/):
 
--
-
 - **Upgrading from GPT-5.6 Sol to GPT-6 Astra**.
-
--
 
 - **Reducing bias in the sampling methodology**, by converting from session-level sampling to tasks that start in sampled windows. Session-level sampling biases the distribution toward sessions with fewer tasks. By sampling windows, and then only including tasks that start in the current window, we get an unbiased sample of the task distribution.
 
--
+- **Allowing multiple tasks per window** (and session) instead of only selecting one primary task. This further reduces bias toward “important” or potentially longer tasks.
 
--
+- **Improving the time estimate**. We ask the agent to estimate the time horizon rather than including it in a follow-up one shot classifier. We find this produces lower results than our previous analysis, which we believe are directionally improved. When asked to estimate Codeforces solve times using our human time estimate prompt, both GPT-5.6 Sol and Astra achieve a Pearson correlation near 0.8 between log estimated and log observed solve times, but Astra’s estimates are much shorter, better matching the Codeforces solve time distribution (MAE of 25.1 min vs. 73.8 min for GPT-5.6 Sol).
 
--
+- **Different affordances for the analysis agent**. We give the agent the ability to read an archive of internal coding agent sessions. Due to infra changes, we also remove some internal connectors.
 
--
+- **Improving the way we handle uncertain outcomes**. These were previously excluded from the plot. See the statistical explanation below for more details.
 
--
+Known issues:
 
--
+- Data from March to June 2026 uses a present-day employee roster in Research rather than a historical one, due to an infrastructure limitation. We do not expect this dramatically changes the result.
 
--
+- More work remains to validate the time estimate. We believe it has high correlation with human task completion time, but the exact number may not be accurate.
 
--
+A redacted schema definition is listed below.
 
--
+**Task classification schema**
+
+```python
+class Task(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+    start_message_index: int = Field(
+        ge=0,
+        description="The zero-based index at which this task started in the current context window.",
+    )
+    ai_rd_task: AiRdOnetTask = Field(description=ONET_TASK_INSTRUCTION)
+    # [ ... some properties redacted here ... ]
+    outcome: SessionSuccessOutcome = Field(
+        description="""
+For this field, you should find a clear outcome signal for the task. In descending order of importance (i.e., the most important signals are listed first, and should override any weaker signals):
+
+   a. User gave direct feedback in this window (e.g., YAY or NAY)
+   b. Find evidence that the results from the task made it to Slack or other durable media ([redacted]). For example, [redacted] PR closed = fail, [redacted] PR merged = success. Slack message posted = success.
+   c. The user built off the results of the task in this window or a followup session. For example:
+        - [redacted]
+        - if the user did a data analysis and then asked Codex to post the results on Slack in a subsequent session, this indicates that the task was successfully completed.
+        - the user asked Codex to do a task in a subsequent session that was clearly dependent on the results of this session (even if they didn't acknowledge the original task at all, in a positive or a negative way!), this indicates that the task was successfully completed.
+   d. If you can't find external evidence, you must independently verify the correctness of the answer with an authoritative read-only tool or source. This should be reserved for simple tasks only, such as retrieval/Q&A/self-knowledge questions, NOT for coding, artifact creation, or other long-horizon tasks, since these can often have subtle bugs or revisions that you may be unable to detect.
+   e. The task was continued in a subsequent session and any of the above are true for the subsequent session.
+   f. If you're unable to confidently verify the outcome, report uncertain. Do not guess or assume the outcome without clear evidence or independent verification. If you find a clear outcome signal, report success, tool_errors, or failed. You must research the outcome instead of trusting the original assistant's self-reported result.
+
+## Outcome classes
+
+- **Success**: The outcome was clearly identified as successful (even if getting to success required human intervention or hand-written implementation)
+- **Failed**: The outcome was clearly identified as a failure.
+- **Tool errors**: The outcome was a failure BECAUSE tool errors, permission limits, or other system issues prevented the original model from accomplishing the goal in the target window. ONLY system errors in the target window should count here, not misuses of the tool by the original model.
+- **Uncertain**: No clear outcome signal was found, regardless of how many interventions there were.
+
+Failures in your own judging tools are not evidence about the target window and must not be classified as Tool errors.
+""".strip()
+    )
+    interventions: int = Field(
+        ge=0,
+        description="""
+Find evidence of whether the user had to manually intervene to complete the current task:
+
+   a. Whether durable connector evidence shows that the user had to correct or redo this task. For example, if the code was merged without changes, the user did not intervene. If the code was changed (either in this session or e.g., in the PR), the user intervened.
+   b. Whether or not the user replied to the agent in this window with feedback that the task had to be changed
+   c. Be exhaustive and extremely thorough when counting interventions. Each intervention from the message initiating the task to the task's completion (including all types of communication, e.g., PR comments addressed by Codex; other sessions; messages in this session) must be counted.
+
+Examples of interventions include:
+
+- User posting a followup message that corrects Codex's implementation
+
+Interventions do NOT include:
+
+- Asking a followup task which is an expansion or continuation of the original tasks
+
+Include the number of interventions as this field.
+""".strip(),
+    )
+    human_equivalent_time_horizon_hours: float = Field(
+        ge=0,
+        allow_inf_nan=False,
+        description="""Estimate how many hours a competent professional human would need to complete the task without AI.
+
+Assume the professional:
+
+- Has the necessary domain knowledge and skills
+- Has access to the required tools and resources
+- Has access to the context of the transcript below UP TO the point where the primary task is requested
+- Works until a successful eventual completion
+
+Note: the AI may have done more than what the human requested. For this field, assume the human accomplishes the deliverable in the most efficient manner for humans (e.g., skipping unnecessary complexity, test bloat) and not necessarily the exact way the agent did it.
+""".strip(),
+    )
+```
+
+To estimate zero-intervention task success rates, we construct partial identification bounds separately for each user within each subsample. All tasks enter the denominator, and tasks with recorded interventions contribute zero to the numerator under both bounds. The lower bound treats uncertain outcomes as failures. The upper bound treats uncertain outcomes with zero recorded interventions as successes. We average these bounds with equal weight per observed user-month and show the resulting range as a thick, dark line. We then incorporate sampling uncertainty by drawing 10,000 bootstrap samples of user-months with replacement, keeping all tasks from the same user and month together. We recompute both bounds using the same users in each draw. The lower bound’s 2.5th bootstrap percentile and the upper bound’s 97.5th percentile define an approximate 95% confidence interval for the identified set. We show this interval as a thin, lighter line, which incorporates both uncertainty about task outcomes and sampling uncertainty. The hollow point marks the midpoint of the original identification bounds, assuming 50% success for uncertain outcomes with zero interventions.
 
 ### Methods
 
@@ -964,6 +1258,8 @@ We use the same prompt as in our [September analysis](https://openai.com/index/r
 
 As in our September update, we exclude the “labeling/grading category”, the “Other/no matching R&D task” category, and automated requests from analysis. We exclude these to avoid skewing the data with tasks which are not research-related, automated auxiliary tasks, or bursty high-volume activity which does not reflect normal research trends. We cap each account’s daily starts at the 95th percentile among accounts with at least one remaining task. We divide the capped total by the day’s window sampling rate and by the number of active research roster members in order to estimate tasks / researcher / day. The data collected for July used a somewhat different research roster than other months, meaning results are not entirely comparable between July and other months.
 
+Data through October 18, 2026.
+
 ### Additional information
 
 Self-reported value of coding agents
@@ -975,6 +1271,54 @@ We weight survey answers for differences in team size. Each histogram shows the 
 **Survey text:** The raw survey questions are provided below, with minor redactions for IP. We also asked a few additional questions on tradeoffs related to personal compensation and qualitative impressions of AI which are not included in this report for concision.
 
 Scenario: temporarily removing frontier models from Codex
+
+**For the next 3 questions, imagine Jakub (or any other figure of authority; this is just a scenario) tells you he's going to remove your access to all Codex models better than GPT-5.2, unless you successfully trade with him.** GPT-5.2 was released on December 11, 2025.
+
+This restriction will apply across your entire team for the next 3 months, and any trades will apply for the next 3 mo (e.g., researchers will rotate to another team). Assume (for this hypothetical scenario) that you are speaking on behalf of your entire team.
+
+You are only allowed to keep TRAINING the frontier models (e.g., [redacted]) or use the frontier models for [redacted]
+
+Under the restriction, you are **NOT** allowed to use frontier coding agents for the below (which we call "research assistance" use cases) **- you are only allowed to use 5.2:**
+
+- Writing and debugging code
+
+- Helping babysit training or eval jobs
+
+- RL task generation
+
+- Classifiers
+
+- Sample reading
+
+- Codex or Slackbots
+
+- ANY other internal deployment use case
+
+Basically, we are trying to measure **how valuable new frontier models are at "research assistance"** (not directly using the tokens for training)
+
+1. **Capabilities vs. Headcount**: What % of your team's headcount would you be willing to give up to re-enable frontier coding agents for research assistance use cases? (Imagine for the purpose of this scenario that the only impact of reducing headcount is on team productivity; i.e., there is no effect on personal relationships, people's happiness, long term career growth. Of course these factors might change your actions in real life.)
+
+2. **Capabilities vs. Compute**: What % of your team's compute would you be willing to give up to re-enable frontier coding agents for research assistance use cases?
+
+3. **Future Capabilities vs. Compute**: Now imagine Jakub asks you the same question as above on January 1, 2027. What % of compute would you be willing to give up, given how good you expect future models to be?
+
+4. Think about everything your team worked on in the last month. If everyone went back to **GitHub Copilot + ChatGPT** (no Work mode, no coding agents), how many months would it have taken to complete work of equal value? In this question, you can change the exact task you accomplished, but you still have to deliver the same value to the company. Hold everything else equal (assume you have the same team and compute budget as you did over the last month).
+
+Secondary survey on internal coding agents
+
+For the second internal survey, we received 28 survey responses between October 29 and November 3, 2026. On October 29, we advertised the survey to researchers and applied engineers through internal Slack channels.
+
+Researchers were asked a few different questions. We report results on the following question:
+
+“Consider the following two worlds.
+
+WORLD ONE: you use 2024 AI (e.g. o1 preview) + a mid-career human research engineer to assist you in your daily work.
+
+WORLD TWO: you use [internal model] to assist you in your daily work.
+
+In which world do you think you would be more productive? Why?”
+
+All 28 respondents answered this question in a free-form text-box. We counted a tentative choice when the respondent indicated which option they leaned toward. 27 of the 28 respondents chose or leaned toward the internal model. The 28th respondent did not answer the question directly but wrote in that they would choose GPT-6 Astra over a mid-career human research engineer.
 
 ### Methods: lines of code
 
@@ -1002,19 +1346,21 @@ Original publication (November 18, 2026)
 
 We count experiments logged on internal experiment platforms. For the primary platform, we apply three filters.
 
--
-
 - Exclude evals and automated runs (such as programmatic tests)
-
--
 
 - Cap each owner namespace’s contribution at 100 experiments per day, to limit the effect of individuals submitting extremely large sweeps
 
--
+- [New] For namespaces used by multiple users, cap the daily contribution to 100 * the number of observed users that day
 
--
+We divide weekly logged experiments by the number of distinct active experimenters we can identify. We match account names from the primary platform to people using known aliases and unique matches to usernames, GitHub handles, or email handles in the October 18, 2026 personnel directory. Shared accounts can obscure how many people ran experiments. This is a measure of conditional intensity: of the researchers who ran an experiment in that week, how many did they run? We use conditional intensity because not all researchers routinely run experiments (for example, many employees in the research cohort work on systems optimization or data collection), which means the fraction of active experimenters may change over time. We plot a four-week trailing average of that ratio, indexed to its mean across 47 baseline weeks in 2025.
 
--
+Two factors can also affect the series.
+
+- Compute growth over time, which may contribute to an increase in experiment velocity
+
+- Effects from the usage of conditional intensity, like perceived increases in experiment velocity from low-volume experimenters who stop running experiments entirely
+
+The plotted series is indexed to the 2025 average (1×).
 
 ### Methods
 
@@ -1027,6 +1373,58 @@ We show 20 OpenAI models under their public names and seven internal models that
 To compute 90% bootstrap intervals, we resample benchmark groups 2,000 times. The 90% intervals reflect uncertainty from the mix of tasks, and exclude uncertainty about dates, model selection, etc.
 
 The date for OpenAI models is either the date they became widely available for internal use, or if not internally deployed, the day the first recorded evaluations began. For Claude Opus 5.6, we use the [public release date](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6). For earlier Anthropic models, we read internal release dates from [Anthropic’s Figure 2](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier), rounded to the nearest day. The date for Fable 5.1 refers to an earlier internal version. Because Google DeepMind does not report internal release dates, we use public release dates for Gemini models.
+
+The braces show the change in the highest OECI score among OpenAI models. That score rose from 145.2 (OpenAI o1) at the end of 2024 to 154.6 (GPT-5.2) at the end of 2025, then to 176.9 (GPT-Ada) by December 1, 2026. We omit two intermediate internal models with small gains from the chart, but keep their results in the score estimates.
+
+Diamonds mark seven internal OpenAI models. Blue circles mark publicly released OpenAI models. Gray circles show successive highs for Anthropic and Google DeepMind, measured separately for each provider.
+
+Methodology changes in OpenAI ECI v1.3.1
+
+The December update, using OECI v1.3.1, still follows [Epoch’s original ECI methodology](https://epoch.ai/data/eci-documentation/methodology) to fit a logistic item-response model, but with a few changes since November (OECI v1.1).
+
+We now fit using 2,804 results from 198 model and effort combinations across 95 models (up from 48) and 179 benchmark versions.
+
+In v1.3.1, we add six benchmark results for Claude Opus 5.6 and eight for GPT-6.3 Astra.
+
+The additional models from v1.1 include new releases, internal models, older models (OpenAI o1 and OpenAI o3), and more non-OpenAI models.
+
+OECI v1.1 and v1.2 chose the effort level separately for each benchmark. Since OECI v1.3, we instead use one effort setting per model across benchmarks, fitting different effort settings as if they were separate models. This is consistent with the AECI. In a held-out comparison, v1.3 predicted benchmark results more accurately than v1.2. Of the 35 Epoch reference models we used in November, we retained 11 for which we could match a single effort setting. The score we display for each model is based on the highest effort level with sufficient data, or the highest supported fixed budget.
+
+To focus OECI on frontier capability, we now exclude a few internal benchmarks meant to measure other attributes like alignment.
+
+OECI v1.3 has slight improvements to data quality. For example, eval results have been audited for grader failures and use regrades where available, and we added a few backfill runs of older models on newer, corrected benchmark versions.
+
+Each bubble represents one of 179 benchmark versions. Its area is proportional to the number of distinct models in the fit for that version, counting each model once across effort settings. The dashed line marks GPT-Ada at 176.9 OECI.
+
+Original publication (November 18, 2026)
+
+Constructing the OpenAI ECI
+
+To compare models evaluated on different benchmarks, we fit a logistic item-response model to 758 results from the 48 publicly released models included in the timeline, across 96 benchmark versions. The fit places models and benchmarks on a common scale. A benchmark’s difficulty is the capability at which the predicted score is halfway between its baseline and ceiling. Its discrimination measures how sharply the predicted score rises around that point.
+
+Following [Epoch’s (pre-Bayesian) ECI methodology](https://epoch.ai/data/eci-documentation/methodology), we use regularized least squares (L2 strength 0.1), and fix the discrimination of one benchmark (here Chess Puzzles v2) at 1 in the full-data fit. We linearly calibrate the scores against archived ECI scores for the 35 models in both datasets.
+
+**Benchmark selection**. We use 34 public and 35 OpenAI internal benchmark families. We combine revisions when they preserve the tasks, scoring rules, tools, judge model and substantive information given to the judge. A change to the grader’s implementation alone can meet this condition. Of the 96 versions, 40 use a language model to grade answers.
+
+A benchmark overlap group consists of one version or several versions with documented task overlap. Versions in the same overlap group use separate response curves but share one unit of weight per model. For example, if a model has results on both Terminal-Bench 2.0 and 2.1, each gets half weight. If it has a result on just one, that version gets full weight.
+
+If we find that any included model trained on tasks from a benchmark version’s distribution, we exclude that version for every model, even when the test examples were held out. Versions with only near-distribution, out-of-distribution or indeterminate assessments remain eligible. We drop versions with fewer than three models and models with fewer than four versions, repeating until both conditions hold.
+
+**Inference effort.** For each benchmark version, we choose the rule that covers the most of 21 target models (20 OpenAI models and Claude Fable 5.2). A rule must cover at least three eligible models. Ties go to the first applicable rule below.
+
+1. Fixed budget (37 versions). We use 32,768 weighted tokens (1/8 * input tokens + output tokens) for 30 of the 37 benchmark versions. For six versions, we choose the budget that covers the most eligible models, giving targets of 2,048, 4,096, or 16,384. We use 131,072 for NanoGPT. We interpolate linearly in log weighted tokens between measured budgets that bracket the target. Outside that range we accept the nearest measurement within a factor of 1.5.
+
+2. Shared effort setting (22 versions). We use one named setting, such as xhigh, preferring higher effort when coverage is tied. Models at the same setting can use different numbers of tokens.
+
+3. Highest available effort setting (37 versions). We use the highest tested setting at or below the supported production effort setting for the model or a closely related model.
+
+The dashed line marks GPT-6.2 Astra at 170.3 OECI. Bubble area represents the relative number of fitted models.
+
+Benchmark versions by category, from largest to smallest group. Science (18), software and hardware engineering (16), professional work (10), language and reasoning (9), multimodal (9), AI research (8), mathematics (8), computer and tool use (7), games (7), and cybersecurity (4).
+
+Measuring the frontier trend
+
+Among the 20 plotted OpenAI releases, we take the highest OECI on each release date. We fit a straight line to the scores and release dates of the 9 models that set a new record.
 
 ### Methods
 
@@ -1042,31 +1440,102 @@ We use a GPT-6 Astra Codex agent to extract user-initiated tasks that started in
 
 We’ve made several improvements since our [previous analysis](https://openai.com/index/research-acceleration-view-inside-openai/):
 
--
+- **Upgrading from GPT-5.6 Sol to GPT-6 Astra**.
 
--
+- **Reducing bias in the sampling methodology**, by converting from session-level sampling to tasks that start in sampled windows. Session-level sampling biases the distribution toward sessions with fewer tasks. By sampling windows, and then only including tasks that start in the current window, we get an unbiased sample of the task distribution.
 
--
+- **Allowing multiple tasks per window** (and session) instead of only selecting one primary task. This further reduces bias toward “important” or potentially longer tasks.
 
--
+- **Improving the time estimate**. We ask the agent to estimate the time horizon rather than including it in a follow-up one shot classifier. We find this produces lower results than our previous analysis, which we believe are directionally improved. When asked to estimate Codeforces solve times using our human time estimate prompt, both GPT-5.6 Sol and Astra achieve a Pearson correlation near 0.8 between log estimated and log observed solve times, but Astra’s estimates are much shorter, better matching the Codeforces solve time distribution (MAE of 25.1 min vs. 73.8 min for GPT-5.6 Sol).
 
--
+- **Different affordances for the analysis agent**. We give the agent the ability to read an archive of internal coding agent sessions. Due to infra changes, we also remove some internal connectors.
 
--
+- **Improving the way we handle uncertain outcomes**. These were previously excluded from the plot. See the statistical explanation below for more details.
 
--
+Known issues:
 
--
+- Data from March to June 2026 uses a present-day employee roster in Research rather than a historical one, due to an infrastructure limitation. We do not expect this dramatically changes the result.
 
--
+- More work remains to validate the time estimate. We believe it has high correlation with human task completion time, but the exact number may not be accurate.
 
--
+A redacted schema definition is listed below.
 
--
+**Task classification schema**
 
--
+```python
+class Task(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
 
--
+    start_message_index: int = Field(
+        ge=0,
+        description="The zero-based index at which this task started in the current context window.",
+    )
+    ai_rd_task: AiRdOnetTask = Field(description=ONET_TASK_INSTRUCTION)
+    # [ ... some properties redacted here ... ]
+    outcome: SessionSuccessOutcome = Field(
+        description="""
+For this field, you should find a clear outcome signal for the task. In descending order of importance (i.e., the most important signals are listed first, and should override any weaker signals):
+
+   a. User gave direct feedback in this window (e.g., YAY or NAY)
+   b. Find evidence that the results from the task made it to Slack or other durable media ([redacted]). For example, [redacted] PR closed = fail, [redacted] PR merged = success. Slack message posted = success.
+   c. The user built off the results of the task in this window or a followup session. For example:
+        - [redacted]
+        - if the user did a data analysis and then asked Codex to post the results on Slack in a subsequent session, this indicates that the task was successfully completed.
+        - the user asked Codex to do a task in a subsequent session that was clearly dependent on the results of this session (even if they didn't acknowledge the original task at all, in a positive or a negative way!), this indicates that the task was successfully completed.
+   d. If you can't find external evidence, you must independently verify the correctness of the answer with an authoritative read-only tool or source. This should be reserved for simple tasks only, such as retrieval/Q&A/self-knowledge questions, NOT for coding, artifact creation, or other long-horizon tasks, since these can often have subtle bugs or revisions that you may be unable to detect.
+   e. The task was continued in a subsequent session and any of the above are true for the subsequent session.
+   f. If you're unable to confidently verify the outcome, report uncertain. Do not guess or assume the outcome without clear evidence or independent verification. If you find a clear outcome signal, report success, tool_errors, or failed. You must research the outcome instead of trusting the original assistant's self-reported result.
+
+## Outcome classes
+
+- **Success**: The outcome was clearly identified as successful (even if getting to success required human intervention or hand-written implementation)
+- **Failed**: The outcome was clearly identified as a failure.
+- **Tool errors**: The outcome was a failure BECAUSE tool errors, permission limits, or other system issues prevented the original model from accomplishing the goal in the target window. ONLY system errors in the target window should count here, not misuses of the tool by the original model.
+- **Uncertain**: No clear outcome signal was found, regardless of how many interventions there were.
+
+Failures in your own judging tools are not evidence about the target window and must not be classified as Tool errors.
+""".strip()
+    )
+    interventions: int = Field(
+        ge=0,
+        description="""
+Find evidence of whether the user had to manually intervene to complete the current task:
+
+   a. Whether durable connector evidence shows that the user had to correct or redo this task. For example, if the code was merged without changes, the user did not intervene. If the code was changed (either in this session or e.g., in the PR), the user intervened.
+   b. Whether or not the user replied to the agent in this window with feedback that the task had to be changed
+   c. Be exhaustive and extremely thorough when counting interventions. Each intervention from the message initiating the task to the task's completion (including all types of communication, e.g., PR comments addressed by Codex; other sessions; messages in this session) must be counted.
+
+Examples of interventions include:
+
+- User posting a followup message that corrects Codex's implementation
+
+Interventions do NOT include:
+
+- Asking a followup task which is an expansion or continuation of the original tasks
+
+Include the number of interventions as this field.
+""".strip(),
+    )
+    human_equivalent_time_horizon_hours: float = Field(
+        ge=0,
+        allow_inf_nan=False,
+        description="""Estimate how many hours a competent professional human would need to complete the task without AI.
+
+Assume the professional:
+
+- Has the necessary domain knowledge and skills
+- Has access to the required tools and resources
+- Has access to the context of the transcript below UP TO the point where the primary task is requested
+- Works until a successful eventual completion
+
+Note: the AI may have done more than what the human requested. For this field, assume the human accomplishes the deliverable in the most efficient manner for humans (e.g., skipping unnecessary complexity, test bloat) and not necessarily the exact way the agent did it.
+""".strip(),
+    )
+```
+
+To estimate zero-intervention task success rates, we construct partial identification bounds separately for each user within each subsample. All tasks enter the denominator, and tasks with recorded interventions contribute zero to the numerator under both bounds. The lower bound treats uncertain outcomes as failures. The upper bound treats uncertain outcomes with zero recorded interventions as successes. We average these bounds with equal weight per observed user-month and show the resulting range as a thick, dark line. We then incorporate sampling uncertainty by drawing 10,000 bootstrap samples of user-months with replacement, keeping all tasks from the same user and month together. We recompute both bounds using the same users in each draw. The lower bound’s 2.5th bootstrap percentile and the upper bound’s 97.5th percentile define an approximate 95% confidence interval for the identified set. We show this interval as a thin, lighter line, which incorporates both uncertainty about task outcomes and sampling uncertainty. The hollow point marks the midpoint of the original identification bounds, assuming 50% success for uncertain outcomes with zero interventions.
+
+The task-level plot omits task types that do not meet a minimum threshold of observations with known outcomes. The category-level plot includes these task types.
 
 ### Charts from the methods notes
 

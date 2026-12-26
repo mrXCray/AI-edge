@@ -54,7 +54,7 @@ Skydive is the fastest way for AI to operate a computer, and it maintains the hi
 
 To understand how well Skydive performs at getting real work done, we evaluated it on [OSWorld 2.1](https://osworld-v2.xlang.ai/), a benchmark that asks AI to complete tasks in desktop software. We looked at both how long a task takes and whether the task was completed successfully.
 
-While accuracy was similar to that of the same model (GPT-6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before—meaning it completed these tasks over 5× faster**.** For context, the reported median human time is 1.6 hours per task.
+While accuracy was similar to that of the same model (GPT-6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before—meaning it completed these tasks over 5× faster. For context, the reported median human time is 1.6 hours per task.
 
 ## How we built this
 

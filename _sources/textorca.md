@@ -24,5 +24,5 @@ Mistral AI · en · 2026-12-02
 <!-- source-ledger -->
 ## Копии и доступ
 
-[mistral.ai](mistral.ai.md) · [Снимок · textorca](../_documents/originals/textorca/textorca.original.md)
+[mistral.ai](mistral.ai.md) · [Снимок · textorca](../_documents/originals/textorca/textorca.original.md) · [Перевод](../_documents/originals/textorca/textorca.ru.md)
 <!-- /source-ledger -->

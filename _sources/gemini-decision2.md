@@ -23,5 +23,5 @@ Google DeepMind · en · 2026-12-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.google](blog.google.md) · [Снимок · gemini-decision2](../_documents/originals/gemini-decision2/gemini-decision2.original.md)
+[blog.google](blog.google.md) · [Снимок · gemini-decision2](../_documents/originals/gemini-decision2/gemini-decision2.original.md) · [Перевод](../_documents/originals/gemini-decision2/gemini-decision2.ru.md)
 <!-- /source-ledger -->

@@ -23,5 +23,5 @@ OpenAI · en · 2026-09-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · mhbench](../_documents/originals/mhbench/mhbench.original.md)
+[openai.com](openai.com.md) · [Снимок · mhbench](../_documents/originals/mhbench/mhbench.original.md) · [Перевод](../_documents/originals/mhbench/mhbench.ru.md)
 <!-- /source-ledger -->

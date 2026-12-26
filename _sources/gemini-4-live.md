@@ -23,5 +23,5 @@ Google DeepMind · en · 2026-12-02
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.google](blog.google.md) · [Снимок · gemini-4-live](../_documents/originals/gemini-4-live/gemini-4-live.original.md)
+[blog.google](blog.google.md) · [Снимок · gemini-4-live](../_documents/originals/gemini-4-live/gemini-4-live.original.md) · [Перевод](../_documents/originals/gemini-4-live/gemini-4-live.ru.md)
 <!-- /source-ledger -->

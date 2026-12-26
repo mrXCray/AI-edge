@@ -24,5 +24,5 @@ Google DeepMind · en · 2026-10-13
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.google](blog.google.md) · [Снимок · argon-responsible](../_documents/originals/argon-responsible/argon-responsible.original.md)
+[blog.google](blog.google.md) · [Снимок · argon-responsible](../_documents/originals/argon-responsible/argon-responsible.original.md) · [Перевод](../_documents/originals/argon-responsible/argon-responsible.ru.md)
 <!-- /source-ledger -->

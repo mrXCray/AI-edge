@@ -23,5 +23,5 @@ Google DeepMind · en · 2026-10-06
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.google](blog.google.md) · [Снимок · embeddinggemma2](../_documents/originals/embeddinggemma2/embeddinggemma2.original.md)
+[blog.google](blog.google.md) · [Снимок · embeddinggemma2](../_documents/originals/embeddinggemma2/embeddinggemma2.original.md) · [Перевод](../_documents/originals/embeddinggemma2/embeddinggemma2.ru.md)
 <!-- /source-ledger -->

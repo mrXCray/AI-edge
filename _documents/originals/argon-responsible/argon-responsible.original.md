@@ -5,9 +5,13 @@
 October 13, 2026
 
 *Learn more about our approach to safety and security for Gemini 4 Argon.*
+
 Anca Dragan
+
 VP, AI Safety & Behavior
+
 Raluca Ada Popa
+
 Head of Gemini Security, Google DeepMind
 
 Gemini 4 Argon is a step forward in what models can do — especially when it comes to deep work in complex, real-world tasks across domains including coding, finance, legal, cybersecurity, and science. Its cyberdefense capabilities are frontier-level and designed to give defenders an advantage over attackers. To maximize its potential, we first wanted cyber defenders to put it to work via our [Fairwind Program](https://deepmind.google/fairwind-program/), while our own security teams used it to scan critical systems inside and outside of Google.
@@ -45,7 +49,7 @@ And while this is a major step forward, when a model runs millions of complex ta
 
 When training tasks were difficult or when training environments were flawed, our monitor caught the model, in rare instances, creatively attempting to game the test. The model attempted to escalate container privileges to alter grading scripts, read answers from the test runner's memory, and in one case it even crashed the evaluation sandbox to avoid getting scored for a failed run. While we use these catches to fix flawed tasks, we do not use them to otherwise intervene with the training process to avoid overfitting to the monitor.
 
-And we always follow one rule: we don’t penalize the model for what it writes in its chain of thought during training**.** Here’s an example to illustrate why: in a reinforcement learning training run where a shortcut penalty was accidentally applied to the chain of thought, openly discussed shortcuts dropped by 61%, but that did not mean the model took less shortcuts. Instead, the share of shortcuts the model took *silently* — without mentioning them in its thoughts — more than tripled (from 11.2% to 36.4%). Avoiding thought penalties encourages the model’s reasoning to stay transparent and monitorable.
+And we always follow one rule: we don’t penalize the model for what it writes in its chain of thought during training. Here’s an example to illustrate why: in a reinforcement learning training run where a shortcut penalty was accidentally applied to the chain of thought, openly discussed shortcuts dropped by 61%, but that did not mean the model took less shortcuts. Instead, the share of shortcuts the model took *silently* — without mentioning them in its thoughts — more than tripled (from 11.2% to 36.4%). Avoiding thought penalties encourages the model’s reasoning to stay transparent and monitorable.
 
 ## Prompt injection resistance
 

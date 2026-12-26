@@ -10,7 +10,7 @@ By Michael Bolin, Member of Technical Staff
 
 At OpenAI, we take a [defense in depth](https://en.wikipedia.org/wiki/Defense_in_depth_(computing)) approach when it comes to safeguarding agents. While our investments in training and alignment are fundamental to this effort, we also implement features in our agentic harness, [Codex](https://github.com/openai/codex), to provide additional protections. Because one of the most common (and potentially risky) things Codex does is run commands on your computer, we built the *Codex sandbox* so Codex can work in your existing environment within filesystem and network limits you control.
 
-A [*sandbox*](https://en.wikipedia.org/wiki/Sandbox_(computer_security)) limits what a program can access while it runs. For a photo-organizing task, you might configure the Codex sandbox to let commands read and modify files in `~/Pictures` while blocking network access to prevent uploads. For code review, you might allow access to online documentation while keeping source files read-only. Users configure the Codex sandbox through[](https://learn.chatgpt.com/docs/permissions) [*permission profiles*](https://learn.chatgpt.com/docs/permissions), which define the filesystem and network restrictions for a Codex session.
+A [*sandbox*](https://en.wikipedia.org/wiki/Sandbox_(computer_security)) limits what a program can access while it runs. For a photo-organizing task, you might configure the Codex sandbox to let commands read and modify files in `~/Pictures` while blocking network access to prevent uploads. For code review, you might allow access to online documentation while keeping source files read-only. Users configure the Codex sandbox through [*permission profiles*](https://learn.chatgpt.com/docs/permissions), which define the filesystem and network restrictions for a Codex session.
 
 In this article, we’ll start with the tradeoffs behind Codex’s sandbox defaults, then explain the sandbox’s design and how the harness uses it to run commands. We’ll show how end users and enterprises can tailor its permissions to their needs and how developers can reuse the sandbox in their own tools. Finally, we’ll examine how these restrictions are enforced on macOS, Linux, and Windows.
 
@@ -18,7 +18,7 @@ In this article, we’ll start with the tradeoffs behind Codex’s sandbox defau
 
 In Codex, our philosophy is to specify conservative defaults for the sandbox that still enable meaningful work. For example, with a Git repository as the workspace root, the built-in `:workspace` permission profile:
 
-- **Allows writes within the workspace, while keeping directories such as** `**.git**` **and** `**.codex**` **read-only.** This lets Codex edit source code without seeking permission for every change, while preventing direct changes to `.codex/config.toml` or Git hooks under `.git/hooks`.
+- **Allows writes within the workspace, while keeping directories such as** `.git` **and** `.codex` **read-only.** This lets Codex edit source code without seeking permission for every change, while preventing direct changes to `.codex/config.toml` or Git hooks under `.git/hooks`.
 - **Allows broad filesystem reads, subject to the user’s existing OS permissions.** Compilers, runtimes, and build tools depend on SDKs, libraries, and configuration outside the repository. Restricting reads to the workspace would break many ordinary workflows. The tradeoff is that sensitive files elsewhere on the machine may also remain readable (such as config files containing API keys).
 - **Disables network access.** This blocks direct uploads to external services, including attempts to exfiltrate data the command can read. It also prevents legitimate operations such as downloading dependencies, which require additional access.
 
@@ -584,3 +584,7 @@ Across macOS, Linux, and Windows, the harness uses the same sandbox API to launc
 Writing and executing code gives agents a flexible way to solve problems beyond software development. The Codex sandbox lets them use that capability in the user’s existing environment with explicit limits on filesystem and network access. It is a reusable primitive within the harness, and the `codex sandbox` command makes it available to tools you build yourself.
 
 As agents take on more tasks, we want to make sandboxing practical for more tools and environments. That means making permissions easier to configure and taking advantage of better operating system protections as they become available. Our goal is to expand what agents can do while keeping people in control of what they can access.
+
+## Acknowledgments
+
+Special thanks to David Wiesen, Charlie Weems, Viyat Bhalodia, and Fotis Chantzis for contributing to this post.

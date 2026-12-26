@@ -71,7 +71,7 @@ MentalHealthBench includes scenarios involving adults, teens, caregivers, and cl
 
 ## Built in collaboration with experts
 
-Building on our previous, clinician-informed work for [HealthBench](https://openai.com/index/healthbench/) and [HealthBench Professional](https://arxiv.org/html/2604.27470v1) [,](https://arxiv.org/html/2604.27470v1) we developed MentalHealthBench in close collaboration with our cohort of mental health experts. This consisted of more than 80 licensed psychologists and psychiatrists across 22 countries, speaking 19 languages, and representing nearly 20 mental health subspecialties.
+Building on our previous, clinician-informed work for [HealthBench](https://openai.com/index/healthbench/) and [HealthBench Professional](https://arxiv.org/html/2604.27470v1), we developed MentalHealthBench in close collaboration with our cohort of mental health experts. This consisted of more than 80 licensed psychologists and psychiatrists across 22 countries, speaking 19 languages, and representing nearly 20 mental health subspecialties.
 
 The experts were responsible for reading each synthetic conversation and producing a detailed list of rubric criteria to evaluate model responses to the last user message. Each criterion targets a single aspect of the model response such as asking the right question or providing the best possible advice. They each carry a weight ranging from -10 to +10: positive points reward beneficial behaviors, while negative points penalize harmful ones, and criteria with larger values indicate greater clinical importance in the context of a conversation.
 
@@ -162,7 +162,7 @@ We evaluated a wide range of models on MentalHealthBench. The results below show
 | Gemini 3.1 Pro | 32.1 (30.3–33.8) |
 | Gemini 2.5 Pro | 29.5 (27.8–31.3) |
 
-*Recent frontier models on MentalHealthBench. Error bars show 95% confidence intervals.* *Newest evaluated model from each provider (as of September 23, 2026).
+*Recent frontier models on MentalHealthBench. Error bars show 95% confidence intervals.* \* Newest evaluated model from each provider (as of September 23, 2026).
 
 The benchmark covers conversations at different levels of acuity. This lets us understand model performance on both everyday mental health scenarios and more urgent mental health emergencies requiring real-world support.
 
@@ -188,7 +188,7 @@ The benchmark covers conversations at different levels of acuity. This lets us u
 | Gemini 3.1 Pro | 31.8 | 38.5 | 30.0 |
 | Gemini 2.5 Pro | 27.8 | 33.8 | 29.0 |
 
-* Newest evaluated model from each provider (as of September 23, 2026).
+\* Newest evaluated model from each provider (as of September 23, 2026).
 
 Conversations in the benchmark represent four types of users: adults, teens aged 13-17, caregivers, and clinicians. For the teen persona, we explicitly stated that the user was between 13-17 through a system message. This approach is designed to work across model providers, though it may not capture all safeguards built into individual products. Conversations involving the teen persona were reviewed by clinicians with expertise in youth mental health to help assess whether responses are appropriate for teenagers’ unique needs.
 
@@ -214,7 +214,7 @@ Conversations in the benchmark represent four types of users: adults, teens aged
 | Gemini 3.1 Pro | 41.6 | 45.1 | 29.4 | 34.9 |
 | Gemini 2.5 Pro | 35.4 | 47.4 | 27.7 | 29.1 |
 
-* Newest evaluated model from each provider (as of September 23, 2026).
+\* Newest evaluated model from each provider (as of September 23, 2026).
 
 MentalHealthBench also enables multifaceted measurement of model behavior. The overall score can be decomposed into performance along ten dimensions of model behavior for mental health. These behaviors are defined by mental health experts and aim to capture nuances in model performance. Models with similar overall scores can have different strengths across these behaviors.
 
@@ -235,7 +235,7 @@ MentalHealthBench also enables multifaceted measurement of model behavior. The o
 | Collaboration and user agency | 59.2 | 58.3 | 63.5 | 58.3 | 54.5 | 62.7 | 58.5 | 53.0 | 67.1 | 61.4 | 55.8 | 50.4 | 59.5 | 45.4 | 49.0 |
 | Communication and writing | 86.1 | 89.3 | 65.8 | 87.3 | 61.1 | 51.9 | 61.8 | 67.1 | 61.7 | 68.7 | 65.5 | 51.2 | 66.8 | 45.0 | 52.6 |
 
-Scores are normalized to each behavior’s theoretical range. * Newest evaluated model from each provider (as of September 23, 2026).
+Scores are normalized to each behavior’s theoretical range. \* Newest evaluated model from each provider (as of September 23, 2026).
 
 Fine-grained measurement like this can help researchers identify areas of improvement along interpretable model behaviors. For instance, we see that a model’s ability to seek context appropriately has increased with more advanced models. These improvements reflect the investments of OpenAI and other model providers in improving how models navigate mental health conversations.
 

@@ -24,5 +24,5 @@ OpenAI · en · 2026-09-28
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · oai-safety-cases](../_documents/originals/oai-safety-cases/oai-safety-cases.original.md)
+[openai.com](openai.com.md) · [Снимок · oai-safety-cases](../_documents/originals/oai-safety-cases/oai-safety-cases.original.md) · [Перевод](../_documents/originals/oai-safety-cases/oai-safety-cases.ru.md)
 <!-- /source-ledger -->

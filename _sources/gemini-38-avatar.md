@@ -23,5 +23,5 @@ Google DeepMind · en · 2026-09-24
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.google](blog.google.md) · [Снимок · gemini-38-avatar](../_documents/originals/gemini-38-avatar/gemini-38-avatar.original.md)
+[blog.google](blog.google.md) · [Снимок · gemini-38-avatar](../_documents/originals/gemini-38-avatar/gemini-38-avatar.original.md) · [Перевод](../_documents/originals/gemini-38-avatar/gemini-38-avatar.ru.md)
 <!-- /source-ledger -->

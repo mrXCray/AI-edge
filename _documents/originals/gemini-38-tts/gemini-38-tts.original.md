@@ -46,7 +46,7 @@ Watch and hear how Gemini 3.8 Flash TTS uses granular script control to build a 
 
 - **Long-form generation:** Maintain high voice quality, natural pacing, and character timbre across hours of continuous audio with minimal speaker drift — ideal for podcasts and audiobooks.
 - **Native two-speaker scene staging:** Direct multi-turn conversations seamlessly from a single script —whether for a podcast or dramatic storytelling—while keeping both voices distinctly separated with natural conversational turn-taking.
-- **Scripted vocal bursts & backchanneling:** Add realistic conversational texture using non verbal cues (like <laughs>, <sigh>, <gasp> and active-listening interjections (like |mhm| or|yeah|) for precise comedic timing and reaction beats.
+- **Scripted vocal bursts & backchanneling:** Add realistic conversational texture using non verbal cues (like `<laughs>`, `<sigh>`, `<gasp>`) and active-listening interjections (like `|mhm|` or `|yeah|`) for precise comedic timing and reaction beats.
 
 *See how Gemini 3.8 Flash TTS turns natural language prompts into bespoke vocal personas from scratch.*
 

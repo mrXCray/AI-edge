@@ -23,5 +23,5 @@ Mistral AI · en · 2026-10-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[mistral.ai](mistral.ai.md) · [Снимок · voxtral3](../_documents/originals/voxtral3/voxtral3.original.md)
+[mistral.ai](mistral.ai.md) · [Снимок · voxtral3](../_documents/originals/voxtral3/voxtral3.original.md) · [Перевод](../_documents/originals/voxtral3/voxtral3.ru.md)
 <!-- /source-ledger -->

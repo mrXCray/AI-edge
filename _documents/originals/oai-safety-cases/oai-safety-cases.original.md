@@ -54,7 +54,7 @@ These represent our current recommendations and are in the process of being impl
 
 ## 3. Investigations of misalignment incidents
 
-We also have been developing some best practices for investigating severe AI misalignment incidents**.** Labs should seek to learn as much as possible from individual incidents (similar to [investigation practices](https://www.ntsb.gov/Advocacy/Activities/Pages/homendy-20210930.aspx) in other high-stakes industries) to be able to prevent such instances from happening in the future. Some examples of such actions could include:
+We also have been developing some best practices for investigating severe AI misalignment incidents. Labs should seek to learn as much as possible from individual incidents (similar to [investigation practices](https://www.ntsb.gov/Advocacy/Activities/Pages/homendy-20210930.aspx) in other high-stakes industries) to be able to prevent such instances from happening in the future. Some examples of such actions could include:
 
 - **Internal transparency**: As an investigation may take significant time to complete, incident investigations should have periodic updates presented internally (e.g., daily updates for ongoing investigations). Employees should have defined pathways to get more access, including raw transcripts and sampling from misaligned models, if it is safe and relevant for their work.
 - **Misalignment root-cause**: Researchers should root-cause training dynamics (e.g., via targeted ablations or resampling experiments) to understand how misaligned behaviors were introduced to better understand the science of misalignment and better prevent it in the future.

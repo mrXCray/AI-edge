@@ -10,7 +10,7 @@ generated_by: pages.py
 
 # Статус архива
 
-[Книга](README.md) · [Что нового](updates/2026-12-25.md) · [Дайджест 14–20 декабря 2026](digest/2026-W51.md) · [Переводы](_translations/README.md) · [Копии по доменам](_sources/DOMAINS.md) · [Журнал и очередь](_agent/QUEUE.md)
+[Книга](README.md) · [Что нового](updates/2026-12-26.md) · [Дайджест 14–20 декабря 2026](digest/2026-W51.md) · [Переводы](_translations/README.md) · [Копии по доменам](_sources/DOMAINS.md) · [Журнал и очередь](_agent/QUEUE.md)
 
 На 26 декабря 2026. Следующее обновление: понедельник, 28 декабря 2026. Сначала агент новостей закрывает неделю, затем агент архива скачивает новые источники и переводит их. Страница собирается скриптом из реестров.
 
@@ -20,9 +20,9 @@ generated_by: pages.py
 | --- | ---: | --- |
 | Разборы | 128 | 14 недель, последняя [2026-W51](weeks/2026-W51.md) закрыта |
 | Цитируемые адреса | 388 | с копией 383, без копии 5, отложено по правам 0 |
-| Переводы на русский | 272 | По объёму: полные публикации — 270, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 1 600 000 слов |
+| Переводы на русский | 298 | По объёму: полные публикации — 296, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 1 678 000 слов |
 | Источники на русском | 8 | перевод не нужен |
-| Ждут перевода | 26 | сохранены, перевода пока нет |
+| Ждут перевода | 0 | сохранены, перевода пока нет |
 | Перевод остановлен | 1 | сохранены на языке оригинала, в работу не берутся |
 | Неполные копии | 1 | перевод сделан с того, что сохранено, в число полных не входит |
 | Кандидаты в новости | 0 | адреса из поиска без окончательного решения. Всего найдено 1 213, взято в книгу 40 |
@@ -66,36 +66,10 @@ generated_by: pages.py
 | --- | --- | --- |
 | [Использование ИКТ на предприятиях Сербии](_sources/srs.md) | служебная страница: Страница портала статистики: заголовок, новость, три показателя и список наборов данных. Сами таблицы сохранены как srs-data | [перевод](_documents/originals/srs/srs.ru.md) |
 
-## Ждут перевода · 26
+## Ждут перевода · 0
 
 | Оригинал | Где используется | Слов |
 | --- | --- | ---: |
-| [AlphaGenome 2: Deciphering how cells read DNA to better understand disease](_documents/originals/alphagenome2/alphagenome2.original.md) | [AlphaGenome 2: предсказания для отдельных типов клеток](_sources/alphagenome2.md) | 2 277 |
-| [Introducing AlphaProof Code: a breakthrough in verifying complex software at depth](_documents/originals/alphaproof-code/alphaproof-code.original.md) | [AlphaProof Code: формальная проверка протокола Signal](_sources/alphaproof-code.md) | 1 086 |
-| [Developing Gemini 4 Argon responsibly and safely](_documents/originals/argon-responsible/argon-responsible.original.md) | [Google: как готовили Gemini 4 Argon к выпуску](_sources/argon-responsible.md) | 1 397 |
-| [Inside the Codex sandbox](_documents/originals/codex-sandbox/codex-sandbox.original.md) | [Как устроена песочница Codex](_sources/codex-sandbox.md) | 5 699 |
-| [EmbeddingGemma 2: an open, lightweight multimodal embedding model](_documents/originals/embeddinggemma2/embeddinggemma2.original.md) | [EmbeddingGemma 2: открытая мультимодальная модель эмбеддингов](_sources/embeddinggemma2.md) | 1 273 |
-| [Introducing Gemini 3.8 Live with Live Avatar](_documents/originals/gemini-38-avatar/gemini-38-avatar.original.md) | [Google добавила видеоаватар к Gemini 3.8 Live](_sources/gemini-38-avatar.md) | 701 |
-| [Gemini 3.8 text-to-speech says hello](_documents/originals/gemini-38-tts/gemini-38-tts.original.md) | [Google выпустила Gemini 3.8 Flash TTS и Flash-Lite TTS](_sources/gemini-38-tts.md) | 2 400 |
-| [Introducing Gemini 4 Live and Gemini 4 Live Translate](_documents/originals/gemini-4-live/gemini-4-live.original.md) | [Google выпустила Gemini 4 Live и Gemini 4 Live Translate](_sources/gemini-4-live.md) | 2 845 |
-| [Gemini Decision 2: A frontier decision model](_documents/originals/gemini-decision2/gemini-decision2.original.md) | [Google выпустила Gemini Decision 2](_sources/gemini-decision2.md) | 1 448 |
-| [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](_documents/originals/gemini-duplex1/gemini-duplex1.original.md) | [Google показала Gemini Live 1 и Gemini Live Duplex 1](_sources/gemini-duplex1.md) | 2 438 |
-| [Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips](_documents/originals/gemini-omni12/gemini-omni12.original.md) | [Google выпустила Gemini Omni 1.2 Flash](_sources/gemini-omni12.md) | 1 318 |
-| [Gemini Robotics 2.5 accelerates real-world general dexterity](_documents/originals/gemini-robotics25/gemini-robotics25.original.md) | [Gemini Robotics 2.5: ловкость роботов и проверка на заводе](_sources/gemini-robotics25.md) | 1 651 |
-| [Introducing Gemini Helium](_documents/originals/helium/helium.original.md) | [Google выпустила Gemini Helium](_sources/helium.md) | 3 508 |
-| [Lyria 4: Evolving music generation into co-production](_documents/originals/lyria4/lyria4.original.md) | [Google выпустила Lyria 4](_sources/lyria4.md) | 1 525 |
-| [Introducing MentalHealthBench](_documents/originals/mhbench/mhbench.original.md) | [MentalHealthBench: открытый тест ответов ИИ о психическом здоровье](_sources/mhbench.md) | 3 389 |
-| [Content authenticity and detection tools for generative AI transparency](_documents/originals/mistral-authenticity/mistral-authenticity.original.md) | [Mistral маркирует ответы своих моделей](_sources/mistral-authenticity.md) | 1 045 |
-| [Introducing Mistral Large 4](_documents/originals/mistral-large4/mistral-large4.original.md) | [Mistral выпустила предварительную версию Mistral Large 4](_sources/mistral-large4.md) | 3 851 |
-| [Nano Banana 3 brings precise creative control to your images](_documents/originals/nano-banana3/nano-banana3.original.md) | [Google выпустила Nano Banana 3](_sources/nano-banana3.md) | 1 406 |
-| [Introducing Images 2.6](_documents/originals/oai-images26/oai-images26.original.md) | [OpenAI выпустила Images 2.6](_sources/oai-images26.md) | 1 035 |
-| [Research acceleration: The jagged frontier](_documents/originals/oai-jagged/oai-jagged.original.md) | [OpenAI: ускорение исследований и неровная граница возможностей](_sources/oai-jagged.md) | 12 207 |
-| [Staying in the loop: Measuring human oversight of agent-mediated AI research](_documents/originals/oai-oversight/oai-oversight.original.md) | [OpenAI: понимают ли исследователи решения своих агентов](_sources/oai-oversight.md) | 2 904 |
-| [Towards safety cases for frontier AI training](_documents/originals/oai-safety-cases/oai-safety-cases.original.md) | [OpenAI: какими должны быть обоснования безопасности для обучения передовых моделей](_sources/oai-safety-cases.md) | 1 616 |
-| [Meet Skydive](_documents/originals/oai-skydive/oai-skydive.original.md) | [OpenAI показала Skydive: управление компьютером голосом](_sources/oai-skydive.md) | 1 647 |
-| [Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger de](_documents/originals/textorca/textorca.original.md) | [Keyrings и TextOrca: водяной знак текста, который не меняет распределение](_sources/textorca.md) | 7 174 |
-| [Introducing Timestral](_documents/originals/timestral/timestral.original.md) | [Mistral выпустила Timestral — модели прогнозов временных рядов](_sources/timestral.md) | 1 964 |
-| [Voxtral 3](_documents/originals/voxtral3/voxtral3.original.md) | [Mistral выпустила Voxtral 3](_sources/voxtral3.md) | 3 802 |
 
 ## Перевод остановлен · 1
 

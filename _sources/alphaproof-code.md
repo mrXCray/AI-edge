@@ -24,5 +24,5 @@ Google DeepMind · en · 2026-11-10
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deepmind.google](deepmind.google.md) · [Снимок · alphaproof-code](../_documents/originals/alphaproof-code/alphaproof-code.original.md)
+[deepmind.google](deepmind.google.md) · [Снимок · alphaproof-code](../_documents/originals/alphaproof-code/alphaproof-code.original.md) · [Перевод](../_documents/originals/alphaproof-code/alphaproof-code.ru.md)
 <!-- /source-ledger -->

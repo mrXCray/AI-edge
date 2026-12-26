@@ -23,5 +23,5 @@ OpenAI · en · 2026-12-14
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · oai-skydive](../_documents/originals/oai-skydive/oai-skydive.original.md)
+[openai.com](openai.com.md) · [Снимок · oai-skydive](../_documents/originals/oai-skydive/oai-skydive.original.md) · [Перевод](../_documents/originals/oai-skydive/oai-skydive.ru.md)
 <!-- /source-ledger -->

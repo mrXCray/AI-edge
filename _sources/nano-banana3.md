@@ -23,5 +23,5 @@ Google DeepMind · en · 2026-12-08
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.google](blog.google.md) · [Снимок · nano-banana3](../_documents/originals/nano-banana3/nano-banana3.original.md)
+[blog.google](blog.google.md) · [Снимок · nano-banana3](../_documents/originals/nano-banana3/nano-banana3.original.md) · [Перевод](../_documents/originals/nano-banana3/nano-banana3.ru.md)
 <!-- /source-ledger -->

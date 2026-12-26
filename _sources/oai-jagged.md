@@ -23,5 +23,5 @@ OpenAI · en · 2026-11-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · oai-jagged](../_documents/originals/oai-jagged/oai-jagged.original.md)
+[openai.com](openai.com.md) · [Снимок · oai-jagged](../_documents/originals/oai-jagged/oai-jagged.original.md) · [Перевод](../_documents/originals/oai-jagged/oai-jagged.ru.md)
 <!-- /source-ledger -->

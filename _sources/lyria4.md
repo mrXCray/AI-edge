@@ -23,5 +23,5 @@ Google DeepMind · en · 2026-12-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.google](blog.google.md) · [Снимок · lyria4](../_documents/originals/lyria4/lyria4.original.md)
+[blog.google](blog.google.md) · [Снимок · lyria4](../_documents/originals/lyria4/lyria4.original.md) · [Перевод](../_documents/originals/lyria4/lyria4.ru.md)
 <!-- /source-ledger -->

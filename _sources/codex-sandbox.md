@@ -24,5 +24,5 @@ Michael Bolin · OpenAI · en · 2026-11-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · codex-sandbox](../_documents/originals/codex-sandbox/codex-sandbox.original.md)
+[openai.com](openai.com.md) · [Снимок · codex-sandbox](../_documents/originals/codex-sandbox/codex-sandbox.original.md) · [Перевод](../_documents/originals/codex-sandbox/codex-sandbox.ru.md)
 <!-- /source-ledger -->
