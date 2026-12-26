@@ -190,6 +190,7 @@ generated_by: domains.py
 | [beam-report / 2611.26358#page=98](https://arxiv.org/pdf/2611.26358#page=98) | [fig48.png](../_media/beam-report/fig48.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [beam-report / 2611.26358#page=99](https://arxiv.org/pdf/2611.26358#page=99) | [fig49.png](../_media/beam-report/fig49.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [beam-report / 2611.26358#page=9](https://arxiv.org/pdf/2611.26358#page=9) | [fig02.png](../_media/beam-report/fig02.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
+| [GVS5H: пять копий открытой модели догоняют Fable 5 на задачах LiveCodeBench](https://arxiv.org/abs/2608.26480) · [файл у автора](https://arxiv.org/pdf/2608.26480v2) | [PDF](../_documents/originals/gvs5h/gvs5h.original.pdf) · [Markdown](../_documents/originals/gvs5h/gvs5h.text.md) | Нет | Полный текст | [gvs5h](gvs5h.md) | 2026-12-26 |
 
 ## Записи массового каталога
 

@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Площадки  
 **Страна или язык** · США  
-**Сайты** · [github.com](../_sources/github.com.md) · [raw.githubusercontent.com](../_sources/raw.githubusercontent.com.md) · [blog.github.com](../_sources/blog.github.com.md)
+**Сайты** · [github.com](../_sources/github.com.md) · [raw.githubusercontent.com](../_sources/raw.githubusercontent.com.md) · [blog.github.com](../_sources/blog.github.com.md) · [gist.github.com](../_sources/gist.github.com.md)
 
 ## Как читать
 

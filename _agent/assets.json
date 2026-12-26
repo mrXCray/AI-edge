@@ -16459,5 +16459,397 @@
     "bytes": 362573,
     "basis": "файл со страницы издателя · права у автора, копия для личного архива",
     "added": "2026-12-26"
+  },
+  {
+    "path": "_media/needle/fig1.png",
+    "url": "https://cactuscompute.com/needle",
+    "sha256": "e0dce1fc0bf9e8ddcb96494e88cbc3975ffa94ec135ff12e15d3372efbc21962",
+    "bytes": 354245,
+    "basis": "снимок графика на странице автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/needle/fig2.png",
+    "url": "https://cactuscompute.com/needle",
+    "sha256": "6e5f87d7e01eb6981df414580beff610aa2e8da94299b8dcdab9b626f2eb0352",
+    "bytes": 362705,
+    "basis": "снимок графика на странице автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/needle/fig3.png",
+    "url": "https://cactuscompute.com/needle",
+    "sha256": "93624097cd7e964a2ff62c33d535e22aaca74c8029474be85c89577086355a94",
+    "bytes": 187422,
+    "basis": "снимок графика на странице автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/esp32-cluster-press/esp32-s3-bitnet-llm-cluster-banner.webp",
+    "url": "https://pinggy.io/images/esp32_s3_bitnet_llm_cluster/esp32_s3_bitnet_llm_cluster_banner.webp",
+    "sha256": "9fd543a4c78039021d1c0a4704aca0c295b0959828e0e36032173ea53c8db4e5",
+    "bytes": 55174,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/esp32-cluster-press/esp32-llm-pipeline.webp",
+    "url": "https://pinggy.io/images/esp32_s3_bitnet_llm_cluster/esp32_llm_pipeline.webp",
+    "sha256": "1657c96d2e62c0c4304873650535b9b26756e4b66ddf1271ed22fc5f0a6e1fc0",
+    "bytes": 58604,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/esp32-cluster-press/esp32-llm-bytes-moved.webp",
+    "url": "https://pinggy.io/images/esp32_s3_bitnet_llm_cluster/esp32_llm_bytes_moved.webp",
+    "sha256": "2577066c7b4882d8f090b8c0d3de86c48c97b26655721d167c2c0fb832ca1e5c",
+    "bytes": 35408,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/sphinx-hook/demo.gif",
+    "url": "https://sphinx-six-theta.vercel.app/demo.gif",
+    "sha256": "5d780aad71e5131f4161552d43e92380fa026b1b0cfd65424d4e075390d22c8d",
+    "bytes": 1370202,
+    "basis": "файл со страницы · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gvs5h/fig1.png",
+    "url": "https://arxiv.org/pdf/2608.26480v2",
+    "sha256": "9a09c2166d8ec22adc5cc2179baea541c32b7949545bbce9be518050a387ff81",
+    "bytes": 126460,
+    "basis": "вырезано из PDF, CC BY 4.0",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gvs5h/fig2.png",
+    "url": "https://arxiv.org/pdf/2608.26480v2",
+    "sha256": "386bd6152c914d2dc253d9ce4a2ebbe78c2c8d81dffa7b9b9bd012c9ed726fe7",
+    "bytes": 51701,
+    "basis": "вырезано из PDF, CC BY 4.0",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gvs5h/fig3.png",
+    "url": "https://arxiv.org/pdf/2608.26480v2",
+    "sha256": "08fc38c124d43ca13eddcc333cb2cac72dd0b1ca8ba9b5a1d1d2082026a7a030",
+    "bytes": 67835,
+    "basis": "вырезано из PDF, CC BY 4.0",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gvs5h/fig4.png",
+    "url": "https://arxiv.org/pdf/2608.26480v2",
+    "sha256": "ac4d2fba631f6466f28a407c03a43213198c960ba7b63502379c28737df63ac5",
+    "bytes": 70806,
+    "basis": "вырезано из PDF, CC BY 4.0",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gvs5h/fig5.png",
+    "url": "https://arxiv.org/pdf/2608.26480v2",
+    "sha256": "2390387f9075a7053dec67983e3dc52455b19bc29eeffb1de8098c281d8daebc",
+    "bytes": 67911,
+    "basis": "вырезано из PDF, CC BY 4.0",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gvs5h/fig6.png",
+    "url": "https://arxiv.org/pdf/2608.26480v2",
+    "sha256": "207f7ed7b898e4fcb08a89e7ea63b5a91542e3cecff9465706aacaa8f59ad6aa",
+    "bytes": 64110,
+    "basis": "вырезано из PDF, CC BY 4.0",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gvs5h/fig7.png",
+    "url": "https://arxiv.org/pdf/2608.26480v2",
+    "sha256": "7b55976ceb828e9fdf3290d8ad2d8e7a8735903de6550f7f7fad994a11b4ed44",
+    "bytes": 68644,
+    "basis": "вырезано из PDF, CC BY 4.0",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gvs5h/fig8.png",
+    "url": "https://arxiv.org/pdf/2608.26480v2",
+    "sha256": "3492816b84a50edd3622a3d334b545c4e665138d78f84fca9c097f5df749ef6b",
+    "bytes": 62180,
+    "basis": "вырезано из PDF, CC BY 4.0",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/books-1400.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/books-1400.webp",
+    "sha256": "bae3c14388bcda67b046d85f15029db231531d91b52d443a3414c6a6f4ee8cda",
+    "bytes": 17944,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/01-whole-model-clean-1800.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/01-whole-model-clean-1800.webp",
+    "sha256": "39168f713142a77db7c162fbe72160652beac9324b1b998f7169bc7a439f17a8",
+    "bytes": 95576,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/11-jax-on-mac-clean-1800.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/11-jax-on-mac-clean-1800.webp",
+    "sha256": "ce0e028ef493807111095e70567a1220ed97bad19cf7f5b87c8648242b13b5c6",
+    "bytes": 67842,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/smoke-metal-1800.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/smoke_metal-1800.webp",
+    "sha256": "6244f14db2697cb1188a8425d43450b1b9331d303f1ce17a2e09b182c4e0f315",
+    "bytes": 52656,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/02-data-pipeline-clean-1800.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/02-data-pipeline-clean-1800.webp",
+    "sha256": "a83c7278c6c196fe2b286d154a3143a6c06e8611c167f1117bbf11bce2f1ace6",
+    "bytes": 82800,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/03-block-clean-1800.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/03-block-clean-1800.webp",
+    "sha256": "6151e4710516078fca73303ef5db1b652a688c096b416f90c3d17fe71644f527",
+    "bytes": 55844,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/04-rope-clean-1800.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/04-rope-clean-1800.webp",
+    "sha256": "c6fbdd064ebc55ade76c49a178742db57231b95794c19cb6e6ef8553944d7a75",
+    "bytes": 70264,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/05-mla-clean-1800.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/05-mla-clean-1800.webp",
+    "sha256": "eb4f64c9f5fec5c54d6602778cb6d806314139497610f0d2ebabf1e9d285ce7e",
+    "bytes": 68654,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/router-scores-1400.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/router_scores-1400.webp",
+    "sha256": "331978b2da4092425bfcbf60a81a794766c6e84913540140c83483dbf2b7fcb9",
+    "bytes": 30818,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/expert-load-final-1400.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/expert_load_final-1400.webp",
+    "sha256": "81a2f5071247d53db8fa155debdac189be61593737109dffc427275ea4751213",
+    "bytes": 31380,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/08-mtp-clean-1800.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/08-mtp-clean-1800.webp",
+    "sha256": "71e0b5749ff2cb03676a53f53f6bd24cb1c612962ec48aaf0d6f9d6926e7d0a3",
+    "bytes": 58734,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/09-training-step-clean-1800.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/09-training-step-clean-1800.webp",
+    "sha256": "82db27356eff1bbeb658e5d6ae78588009523c5cfb1e3b3f8e7e78d9ccddda6f",
+    "bytes": 63866,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/matmul-1400.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/matmul-1400.webp",
+    "sha256": "134b93f4e06e36120c8897ebcd80bc2cee653bec9ed6b85a0be34f8577195cb9",
+    "bytes": 14366,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/lr-1400.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/lr-1400.webp",
+    "sha256": "d9433e6a8ecec21b068b4c2674bfa2f98df5a62d3e87db7cb6f347b5f18502d4",
+    "bytes": 22958,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/throughput-1400.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/throughput-1400.webp",
+    "sha256": "1d2d796f91f201623e40554c876ff67bd1bb7cb80dda78c545f02c95f34edda8",
+    "bytes": 25762,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/10-generation-clean-1800.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/10-generation-clean-1800.webp",
+    "sha256": "133619afc6e3139cddbf8e0aa0c20826cc047c38a23e2cfd30d8ec4492445b26",
+    "bytes": 70140,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/next-word-1400.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/next_word-1400.webp",
+    "sha256": "40c73cd9335f4ba6fd435ab9dd6e1abc170e3e70c4a44b07f0bd39f92ac4dad0",
+    "bytes": 27532,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/loss-1400.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/loss-1400.webp",
+    "sha256": "d195ec6342393755708ffa53f2836f88aa126d9842cd34a268a968229c4f5a49",
+    "bytes": 46318,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/jax-deepseek/samples-1800.webp",
+    "url": "https://vaibhaav.in/writing/deepseek-v3-jax/img/samples-1800.webp",
+    "sha256": "40edc94146a1f962fb968d80f6b1ba71c70c05c720f93b805e31acbcbae453cd",
+    "bytes": 118526,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/bare-qwen-press/haiku.jpg",
+    "url": "https://www.starryhope.com/i/blog/linux/llm-asm-bare-metal-llm/haiku.d4913ef74299.jpg?s=z3mrYPk2pcdx&w=1100",
+    "sha256": "e981291f460cded3aaadb0338c5474f04bf811350e9dbe46cc5928b463185286",
+    "bytes": 80628,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/bare-qwen-press/sizes.jpg",
+    "url": "https://www.starryhope.com/i/blog/linux/llm-asm-bare-metal-llm/sizes.218f21103990.jpg?s=1dhanLAitw7b&w=1880",
+    "sha256": "fada0f38a8b83428a77fe19774fef7b6ec72cf92a9e0662cd5b677c7476b6018",
+    "bytes": 50868,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/bare-qwen-press/chat.jpg",
+    "url": "https://www.starryhope.com/i/blog/linux/llm-asm-bare-metal-llm/chat.00b06f5d0659.jpg?s=i4G6iN3jPxET&w=1100",
+    "sha256": "620076efd59ad4677cec095d04d815b22cfd5064dca78c43e992feae23cd9287",
+    "bytes": 115943,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/bare-qwen-press/flappy-stream.jpg",
+    "url": "https://www.starryhope.com/i/blog/linux/llm-asm-bare-metal-llm/flappy-stream.395bdbd02f45.jpg?s=8ZvkxAfOQdYE&w=1536",
+    "sha256": "59cbcf0526feb558135065f4621ba73c58313284042a74fd69c1afa24cf91c8e",
+    "bytes": 166861,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/bare-qwen-press/flappy-game.jpg",
+    "url": "https://www.starryhope.com/i/blog/linux/llm-asm-bare-metal-llm/flappy-game.343d06a97d94.jpg?s=KOj_BVJLM1xk&w=1536",
+    "sha256": "ede78a2af14f740332d4b9d9d70746f028cbe912fbe1b037ce2d3c41249b3f1f",
+    "bytes": 163382,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/artexpot-press/deployed.png",
+    "url": "https://www.bleepstatic.com/images/news/u/1100723/ArtexPot_deployed.png",
+    "sha256": "5f3f1b4b4c23021e3dbd44634226ca3425c9d0f51bd061198bde916087e19d8d",
+    "bytes": 59491,
+    "basis": "файл со страницы · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/no-slop-ui/after-1280.png",
+    "url": "https://no-slop-ui.dev/after-1280.png?v=5",
+    "sha256": "d500a6f440744c14d533d0bc745c1a4053bed22fbd93148c7c9c180e4be81ddc",
+    "bytes": 101377,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/no-slop-ui/before-1280.png",
+    "url": "https://no-slop-ui.dev/before-1280.png?v=5",
+    "sha256": "f3526437c0ec9c1d260660f74862e09ebd3cf90e33afe826e630d68ec5bc95db",
+    "bytes": 528762,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/no-slop-ui/wiki.jpg",
+    "url": "https://no-slop-ui.dev/wiki.jpg",
+    "sha256": "a3935120c3c6ab379d9fa05f03abd169f4f4e7cafffd45d42513b79251ec364a",
+    "bytes": 60652,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/no-slop-ui/pool.png",
+    "url": "https://no-slop-ui.dev/pool.png",
+    "sha256": "f802771c63882bfb6d78d7ef2a87db02556e7bf5bfc15e7194a88c52e9b73cdb",
+    "bytes": 176979,
+    "basis": "файл со страницы автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/divemakeup-press/tutor.png",
+    "url": "https://www.notebookcheck.net/fileadmin/_processed_/6/a/csm_OoenAI-Skydive-alternative_4475efd3ac.png",
+    "sha256": "d8ff42074ed6dacfbc15a6d631d83e43721479c3e4edb065bdd00e5a47fc5f71",
+    "bytes": 29424,
+    "basis": "файл со страницы · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/divemakeup-press/desktop.png",
+    "url": "https://www.notebookcheck.net/fileadmin/_processed_/d/8/csm_macos-real-desktop_237317ba21.png",
+    "sha256": "83311f61f2741f62375866761b5299fc288ef2ac51fa163c4e42146ea3b57fab",
+    "bytes": 278082,
+    "basis": "файл со страницы · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/hn-sentiment/labs.png",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "sha256": "9c2430acd2f854fec144c42cd14581e7363a5ec698600a27be77afa1d4a54ce1",
+    "bytes": 520255,
+    "basis": "снимок графика на странице автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/hn-sentiment/models.png",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "sha256": "ed1d065a23ea02a6f8aad9d690324def49fa0dd80e2e58aca0d2dbd7e498ef8e",
+    "bytes": 632393,
+    "basis": "снимок графика на странице автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/hn-sentiment/launch.png",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "sha256": "da38b379e5b82648b94fb8904e805e44c4e3d0aaeb3e33e7b3042dd16b80baa8",
+    "bytes": 452890,
+    "basis": "снимок графика на странице автора · права у автора, копия для личного архива",
+    "added": "2026-12-26"
   }
 ]

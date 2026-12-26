@@ -117,6 +117,39 @@ generated_by: domains.py
 | [source-separation](https://github.com/crimeacs/source-separation) | Нет | Неизвестно | Ссылка на ресурс | [sedenoss](sedenoss.md) | — |
 | [starskirmish-hillclimb](https://github.com/llmskirmish/starskirmish-hillclimb) | Нет | Неизвестно | Ссылка на ресурс | [starskirmish](starskirmish.md) | — |
 | [zigzag](https://github.com/simpsoka/zigzag) | Нет | Неизвестно | Ссылка на ресурс | [zigzag](zigzag.md) | — |
+| [11SquaresFormalized](https://github.com/Queuingtheorydotcom/11SquaresFormalized) | Нет | Неизвестно | Ссылка на ресурс | [eleven-squares-press](eleven-squares-press.md) · [eleven-squares](eleven-squares.md) | — |
+| [387](https://github.com/qgis/QGIS-Enhancement-Proposals/pull/387) | Нет | Неизвестно | Ссылка на ресурс | [qgis-ai-talk](qgis-ai-talk.md) · [qgis-ai](qgis-ai.md) | — |
+| [ArtexPot](https://github.com/NebuSec/ArtexPot) | Нет | Неизвестно | Ссылка на ресурс | [artexpot-press](artexpot-press.md) · [artexpot](artexpot.md) | — |
+| [ESP32s3-LLM-Cluster](https://github.com/Low-Zi-Hong/ESP32s3-LLM-Cluster) | Нет | Неизвестно | Ссылка на ресурс | [esp32-cluster-press](esp32-cluster-press.md) · [esp32-cluster](esp32-cluster.md) | — |
+| [GVS5H](https://github.com/slee-persis/GVS5H) | Нет | Неизвестно | Ссылка на ресурс | [gvs5h-talk](gvs5h-talk.md) · [gvs5h](gvs5h.md) | — |
+| [OpenDLSS-NR](https://github.com/maanHimself/OpenDLSS-NR) | Нет | Неизвестно | Ссылка на ресурс | [opendlss-press](opendlss-press.md) · [opendlss](opendlss.md) | — |
+| [PS5LM](https://github.com/cobanov/PS5LM) | Нет | Неизвестно | Ссылка на ресурс | [ps5lm-press](ps5lm-press.md) · [ps5lm](ps5lm.md) | — |
+| [SCM](https://github.com/allenv0/SCM) | Нет | Неизвестно | Ссылка на ресурс | [scm](scm.md) | — |
+| [Strata](https://github.com/Niko1221/Strata) | Нет | Неизвестно | Ссылка на ресурс | [strata-press](strata-press.md) · [strata](strata.md) | — |
+| [advanced-context-engineering-for-coding-agents](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents) | Нет | Неизвестно | Ссылка на ресурс | [slopcode-oct-press](slopcode-oct-press.md) · [slopcode-oct](slopcode-oct.md) | — |
+| [amda](https://github.com/cleett/amda) | Нет | Неизвестно | Ссылка на ресурс | [amda](amda.md) | — |
+| [big-arrow-on-the-screen](https://github.com/franzenzenhofer/big-arrow-on-the-screen) | Нет | Неизвестно | Ссылка на ресурс | [big-arrow](big-arrow.md) | — |
+| [bootgpt](https://github.com/kerlenton/bootgpt) | Нет | Неизвестно | Ссылка на ресурс | [bootgpt](bootgpt.md) | — |
+| [deepseek-v3-jax](https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax) | Нет | Неизвестно | Ссылка на ресурс | [jax-deepseek](jax-deepseek.md) | — |
+| [divemakeup](https://github.com/web-casa/divemakeup) | Нет | Неизвестно | Ссылка на ресурс | [divemakeup-press](divemakeup-press.md) · [divemakeup](divemakeup.md) | — |
+| [doomformer](https://github.com/mottopanikeiku/doomformer) | Нет | Неизвестно | Ссылка на ресурс | [doomformer](doomformer.md) | — |
+| [grad](https://github.com/gradiated/grad) | Нет | Неизвестно | Ссылка на ресурс | [grad](grad.md) | — |
+| [hob](https://github.com/FrigadeHQ/hob) | Нет | Неизвестно | Ссылка на ресурс | [hob](hob.md) | — |
+| [janas](https://github.com/prabanta-dev/janas) | Нет | Неизвестно | Ссылка на ресурс | [janas-press](janas-press.md) · [janas](janas.md) | — |
+| [kev](https://github.com/jaredpalmer/kev) | Нет | Неизвестно | Ссылка на ресурс | [kev-talk](kev-talk.md) · [kev](kev.md) | — |
+| [ldraw-nova](https://github.com/anteloc/ldraw-nova) | Нет | Неизвестно | Ссылка на ресурс | [ldraw-nova](ldraw-nova.md) | — |
+| [llama-modchip](https://github.com/synchopate/llama-modchip) | Нет | Неизвестно | Ссылка на ресурс | [llama-modchip-press](llama-modchip-press.md) · [llama-modchip](llama-modchip.md) | — |
+| [llm.asm](https://github.com/alesha-pro/llm.asm) | Нет | Неизвестно | Ссылка на ресурс | [bare-qwen-press](bare-qwen-press.md) · [bare-qwen](bare-qwen.md) | — |
+| [memdoor](https://github.com/guregodevo/memdoor) | Нет | Неизвестно | Ссылка на ресурс | [memdoor](memdoor.md) | — |
+| [mitnc](https://github.com/the-shop/mitnc) | Нет | Неизвестно | Ссылка на ресурс | [mitnc-press](mitnc-press.md) · [mitnc](mitnc.md) | — |
+| [onkey](https://github.com/dsmurrell/onkey) | Нет | Неизвестно | Ссылка на ресурс | [onkey](onkey.md) | — |
+| [opensky](https://github.com/saadkamal/opensky) | Нет | Неизвестно | Ссылка на ресурс | [opensky-press](opensky-press.md) · [opensky](opensky.md) | — |
+| [robotic](https://github.com/LEXUGE/robotic) | Нет | Неизвестно | Ссылка на ресурс | [robotic-docs](robotic-docs.md) · [robotic](robotic.md) | — |
+| [sphinx](https://github.com/parthh01/sphinx) | Нет | Неизвестно | Ссылка на ресурс | [sphinx-hook](sphinx-hook.md) | — |
+| [talorys](https://github.com/rociiu/talorys) | Нет | Неизвестно | Ссылка на ресурс | [talorys-press](talorys-press.md) · [talorys](talorys.md) | — |
+| [whatsapp-mcp](https://github.com/finereli/whatsapp-mcp) | Нет | Неизвестно | Ссылка на ресурс | [whatsapp-mcp](whatsapp-mcp.md) | — |
+| [worker755](https://github.com/gulivan/worker755) | Нет | Неизвестно | Ссылка на ресурс | [worker755](worker755.md) | — |
+| [yogurt](https://github.com/FrigadeHQ/yogurt) | Нет | Неизвестно | Ссылка на ресурс | [yogurt](yogurt.md) | — |
 
 ## Исходные CSV из GHLists
 

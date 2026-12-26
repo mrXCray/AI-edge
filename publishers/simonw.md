@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Авторские блоги и обзоры  
 **Страна или язык** · США  
-**Сайты** · [simonwillison.net](https://simonwillison.net)
+**Сайты** · [simonwillison.net](../_sources/simonwillison.net.md)
 
 ## Как читать
 
@@ -29,6 +29,8 @@ generated_by: publishers.py
 | --- | --- | --- |
 | [Simon Willison](https://simonwillison.net/atom/everything/) | модели, безопасность | — |
 
-## В книге · 0
+## В книге · 1
 
-Отдельных карточек пока нет. Издатель подключён к еженедельному поиску.
+| Дата | Источник | Разборы |
+| --- | --- | --- |
+| 2026-12-07 | [Саймон Уиллисон о приметах интерфейсов, сделанных моделью](../_sources/ui-smells-press.md) | — |
