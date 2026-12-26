@@ -1,5 +1,16 @@
 # How fast will your local model feel?
 
+Pick hardware and a model. Feel the real speed before you buy.
+
+*Archive note: this is the top of the page at the time of capture, with the default choices of the interactive panel.*
+
+- Conversation: Short chat, ~42 tok
+- Hardware: NVIDIA RTX 4090 24GB
+- Model: Llama 3.1 8B, Q4_K_M
+- Speed: 86–129 tok/s
+- TTFT: 0.31 s
+- Source of the numbers: Measured
+
 ## Browse by hardware
 
 - [NVIDIA RTX 3090 24GB](https://llmspeed.dev/hardware/rtx-3090/)
@@ -55,7 +66,7 @@ Estimates for a short prompt on a single device. Measured numbers come from comm
 
 # Discussion on Hacker News
 
-<https://news.ycombinator.com/item?id=50127979> · 331 points and 86 comments at the time of capture.
+<https://news.ycombinator.com/item?id=50127979> · “Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware”, posted by albinstman · 331 points and 86 comments at the time of capture.
 
 ## Author's comments
 

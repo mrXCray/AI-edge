@@ -9,7 +9,7 @@ added: '2026-12-26'
 languages: [en, ru]
 translation_scope: full
 original_path: _documents/originals/llmspeed/llmspeed.original.md
-original_sha256: d4d524ef1faae5cecbcd23aff137dffe11cf04ae74b57a60dcc534255bc30f7a
+original_sha256: 2b769c9221ff1626da37b619a1ddcdd2f268d9761aee1d3d03188554199b7033
 sources:
   - https://llmspeed.dev/
 tags: [source, community, inference, hardware]
@@ -21,6 +21,17 @@ translator: claude
 [Оригинал](llmspeed.original.md) · [Источник](../../../_sources/llmspeed.md)
 
 > Примечание переводчика: переведён текст целиком.
+
+Выберите оборудование и модель. Почувствуйте настоящую скорость, прежде чем покупать.
+
+*Примечание архива: это верх страницы на момент сохранения, со значениями интерактивной панели по умолчанию.*
+
+- Разговор: короткий чат, ~42 токена
+- Оборудование: NVIDIA RTX 4090 24 ГБ
+- Модель: Llama 3.1 8B, Q4_K_M
+- Скорость: 86–129 токенов в секунду
+- Время до первого токена (TTFT): 0,31 с
+- Откуда числа: измерено
 
 ## По оборудованию
 
@@ -77,7 +88,7 @@ translator: claude
 
 # Обсуждение на Hacker News
 
-<https://news.ycombinator.com/item?id=50127979> · 331 балл и 86 комментариев на момент сохранения.
+<https://news.ycombinator.com/item?id=50127979> · «Show HN: Llmspeed — почувствуйте, как быстро работает локальная модель, прежде чем покупать оборудование», выложил участник albinstman · 331 балл и 86 комментариев на момент сохранения.
 
 ## Ответы автора
 

@@ -110,7 +110,7 @@ class Book:
             stem = r['id'].rsplit('-', 1)[0]  # a dated edition of a saved feed
             j = self.jobs[stem] if self.jobs.get(stem, {}).get('status') == 'catalog' else None
             j = j or self.job_file.get(r.get('path')) or self.job_file.get(r.get('sha256'))
-        j = j or self.job_url.get(u) or self.job_file.get(a.get('path')) or {}
+        j = j or self.job_url.get(u) or self.job_file.get(u) or self.job_file.get(a.get('path')) or {}
         if j.get('status') == 'duplicate':
             j = self.jobs.get(j.get('duplicate_of')) or j
         card = j.get('source_card') if j.get('source_card') in self.cards else self.card_url.get(u)

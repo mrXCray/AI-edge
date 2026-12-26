@@ -29,7 +29,7 @@ tags: [catalog, community]
 | Разбор | Обсуждали | Что это | Где |
 | --- | --- | --- | --- |
 | [Кластер ESP32-S3](../../articles/2026/esp32-cluster.md) | 28 сентября | Языковая модель BitNet с весами по 1,58 бита на нескольких дешёвых микроконтроллерах. | [страница](https://github.com/Low-Zi-Hong/ESP32s3-LLM-Cluster) · 150 баллов |
-| [Strata](../../articles/2026/strata.md) | 4 октября | Qwen 3.8 Flash Next на 125 млрд параметров на одной RTX 4090. Автор записи получил 124 токена в секунду при 128 ГБ оперативной памяти. | [страница](https://github.com/Niko1221/Strata) · [940 баллов](https://news.ycombinator.com/item?id=49953495) |
+| [Strata](../../articles/2026/strata.md) | 4 октября | Qwen 3.8 Flash Next на 125 млрд параметров дома, в сильно сжатом виде. Автор намерил до 94 токенов в секунду на RTX 5070. | [страница](https://github.com/Niko1221/Strata) · [940 баллов](https://news.ycombinator.com/item?id=49953495) |
 | [Janas](../../articles/2026/janas.md) | 12 октября | Модели больше оперативной памяти: «эксперты» читаются с диска по мере надобности. | [страница](https://github.com/prabanta-dev/janas) · 221 балл |
 | [PS5LM](../../articles/2026/ps5lm.md) | 16 октября | llama.cpp прямо на взломанной PlayStation 5. | [страница](https://github.com/cobanov/PS5LM) · [375 баллов](https://news.ycombinator.com/item?id=50122431) |
 | [Llmspeed](../../articles/2026/llmspeed.md) | 17 октября | Показывает, с какой скоростью модель будет отвечать на выбранном железе. Полезно до покупки. | [страница](https://llmspeed.dev/) · [331 балл](https://news.ycombinator.com/item?id=50127979) |
@@ -47,8 +47,8 @@ tags: [catalog, community]
 | [TinyBrains](../../articles/2026/tinybrains.md) | 20 сентября | Соревнование маленьких нейросетей в стратегических играх. | [страница](https://tinybrains.dev) · 116 баллов |
 | [Kev](../../articles/2026/kev.md) | 21 сентября | Семейство маленьких моделей решений на основе Qwen3.5, похожих на Jev. | [страница](https://github.com/jaredpalmer/kev/tree/main) · [463 балла](https://news.ycombinator.com/item?id=49783999) |
 | [JevBench](../../articles/2026/jevbench.md) | 22 сентября | Сравнение моделей решений по точности, задержке и цене. | [страница](https://benchmarkheaven.com/jev-models) · [154 балла](https://news.ycombinator.com/item?id=49800574) |
-| [Doomformer](../../articles/2026/doomformer.md) | 29 октября | Маленькая нейросеть, которая считает внутри тысяч игр DOOM. Родственник [NESformer](../../articles/2026/nesformer.md). | [страница](https://github.com/mottopanikeiku/doomformer) · 132 балла |
-| [BootGPT](../../articles/2026/bootgpt.md) | 31 октября | Языковая модель, которая помещается в загрузочный сектор диска. | [страница](https://github.com/kerlenton/bootgpt) · 109 баллов |
+| [Doomformer](../../articles/2026/doomformer.md) | 29 октября | Маленькая нейросеть, которая считает внутри игры DOOM. Родственник [NESformer](../../articles/2026/nesformer.md). | [страница](https://github.com/mottopanikeiku/doomformer) · 132 балла |
+| [BootGPT](../../articles/2026/bootgpt.md) | 31 октября | Код запуска языковой модели поместился в загрузочный сектор диска. Веса лежат рядом. | [страница](https://github.com/kerlenton/bootgpt) · 109 баллов |
 | [DeepSeek V3 на JAX](../../articles/2026/jax-deepseek.md) | 14 ноября | Три главные идеи DeepSeek V3 примерно в 190 строках. Учебная версия на 36,2 млн параметров обучена на MacBook Air на 207 старых детективах. | [страница](https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax) · [276 баллов](https://news.ycombinator.com/item?id=50497589) |
 | [Grad](../../articles/2026/grad.md) | 14 декабря | Открытый набор для дообучения маленьких моделей на обезличенных записях из рабочих систем. | [страница](https://github.com/gradiated/grad) · [234 балла](https://news.ycombinator.com/item?id=50893397) |
 

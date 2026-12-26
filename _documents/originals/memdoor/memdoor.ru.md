@@ -9,7 +9,7 @@ added: '2026-12-26'
 languages: [en, ru]
 translation_scope: full
 original_path: _documents/originals/memdoor/memdoor.original.md
-original_sha256: c900c01b8755c8f4d98ecab2ca2ea688f249ddf1dd0b3f47dd8fab1f23e5188a
+original_sha256: 94469dc187b0fe72311d135007b8a9ee92ea3a187ec406ad62cbcb239545dd2a
 sources:
   - https://memdoor.ai/docs/team-solve
 tags: [source, community, agents, evaluation]
@@ -84,7 +84,7 @@ plan ──┬── ideate-a ──┬── solve ── test ── review �
 
 # Обсуждение на Hacker News
 
-<https://news.ycombinator.com/item?id=50320995> · 465 баллов и 233 комментария на момент сохранения.
+<https://news.ycombinator.com/item?id=50320995> · «Memdoor: команда из 5 моделей Qwen3.8-27B обходит Fable 5 на LiveCodeBench Hard» · 465 баллов и 233 комментария на момент сохранения.
 
 ## Ответы автора
 

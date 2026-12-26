@@ -103,7 +103,7 @@ The team on a ledger: a planner, two ideators in parallel, a solver, the samples
 
 # Discussion on Hacker News
 
-<https://news.ycombinator.com/item?id=50320995> · 465 points and 233 comments at the time of capture.
+<https://news.ycombinator.com/item?id=50320995> · “Memdoor: A team of 5 Qwen3.8-27B models beats Fable 5 on LiveCodeBench Hard” · 465 points and 233 comments at the time of capture.
 
 ## Author's comments
 

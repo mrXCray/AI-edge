@@ -12,7 +12,7 @@ generated_by: pages.py
 
 [Книга](README.md) · [Что нового](updates/2026-12-26.md) · [Дайджест 21–27 декабря 2026](digest/2026-W52.md) · [Переводы](_translations/README.md) · [Копии по доменам](_sources/DOMAINS.md) · [Журнал и очередь](_agent/QUEUE.md)
 
-На 26 декабря 2026. Следующее обновление: понедельник, 28 декабря 2026. Сначала агент новостей закрывает неделю, затем агент архива скачивает новые источники и переводит их. Страница собирается скриптом из реестров.
+На 27 декабря 2026. Следующее обновление: понедельник, 28 декабря 2026. Сначала агент новостей закрывает неделю, затем агент архива скачивает новые источники и переводит их. Страница собирается скриптом из реестров.
 
 ## Сводка
 
@@ -43,7 +43,7 @@ generated_by: pages.py
 | [2026-W45](weeks/2026-W45.md) | [Дайджест 2–8 ноября 2026](digest/2026-W45.md) | 9 | 15 | 15 | 0 | 0 |
 | [2026-W44](weeks/2026-W44.md) | [Дайджест 26 октября — 1 ноября 2026](digest/2026-W44.md) | 12 | 19 | 19 | 0 | 0 |
 | [2026-W43](weeks/2026-W43.md) | [Дайджест 19–25 октября 2026](digest/2026-W43.md) | 7 | 10 | 9 | 1 | 0 |
-| [2026-W42](weeks/2026-W42.md) | [Дайджест 12–18 октября 2026](digest/2026-W42.md) | 14 | 23 | 23 | 0 | 0 |
+| [2026-W42](weeks/2026-W42.md) | [Дайджест 12–18 октября 2026](digest/2026-W42.md) | 14 | 26 | 23 | 0 | 3 |
 | [2026-W41](weeks/2026-W41.md) | [Дайджест 5–11 октября 2026](digest/2026-W41.md) | 11 | 16 | 15 | 1 | 0 |
 | [2026-W40](weeks/2026-W40.md) | [Дайджест 28 сентября — 4 октября 2026](digest/2026-W40.md) | 15 | 29 | 29 | 0 | 0 |
 | [2026-W39](weeks/2026-W39.md) | [Дайджест 21–27 сентября 2026](digest/2026-W39.md) | 15 | 21 | 20 | 1 | 0 |
@@ -142,8 +142,8 @@ generated_by: pages.py
 | [news.ycombinator.com/](https://news.ycombinator.com/) | [2026-W52 · Неделя ещё не закрыта](weeks/2026-W52.md) | адрес не сохранялся | — |
 | [huggingface.co/google/embeddinggemma-2](https://huggingface.co/google/embeddinggemma-2) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
 | [huggingface.co/google/embeddinggemma-2/tree/main](https://huggingface.co/google/embeddinggemma-2/tree/main) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
-| [huggingface.co/mistralai/Timestral-209M/tree/main](https://huggingface.co/mistralai/Timestral-209M/tree/main) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
 | [huggingface.co/mistralai/Timestral-209M](https://huggingface.co/mistralai/Timestral-209M) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
+| [huggingface.co/mistralai/Timestral-209M/tree/main](https://huggingface.co/mistralai/Timestral-209M/tree/main) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
 
 ## Неполные копии · 1
 
