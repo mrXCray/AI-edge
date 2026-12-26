@@ -197,6 +197,10 @@ for card in (ROOT/'_sources').glob('*.md'):
             tables[domain]=(ROOT/'_sources'/(domain+'.md')).read_text(encoding='utf-8')
         escaped=url.replace('(','%28').replace(')','%29').replace('|','%7C').replace(' ','%20')
         check(']('+escaped+')' in tables[domain],card.name+' — отсутствует в таблице '+domain)
+import newsfeed
+name=newsfeed.OUT
+for problem in newsfeed.problems():
+    check(False,problem)
 print(dict(counts), 'errors',len(errors))
 for error in errors[:30]:
     print(error,file=sys.stderr)
