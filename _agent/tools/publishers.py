@@ -51,6 +51,11 @@ def front(text):
     return yaml.load(text[4:text.index('\n---\n', 3)], Loader=LOADER) if text.startswith('---\n') else {}
 
 
+def plural(n, one, few, many):
+    word = many if n % 100 in range(11, 15) else one if n % 10 == 1 else few if n % 10 in (2, 3, 4) else many
+    return f'{n} {word}'
+
+
 def cell(s):
     return str(s).replace('|', '\\|')
 
@@ -151,8 +156,9 @@ def main():
     count = Counter(p['kind'] for p in pubs)
     t = head('Издатели и авторы', ['source', 'catalog'])
     t += '[Книга](../README.md) · [Карточки источников](../_sources/README.md) · [Все домены](../_sources/DOMAINS.md)\n\n'
-    t += (f'Кто пишет то, на что опирается книга: {len(pubs)} издателей и авторов, {sum(map(len, cards.values()))} карточек '
-          f'источников и {len(feed)} лент. На странице издателя сказано, кто это, насколько ему можно доверять и что из '
+    t += (f'Кто пишет то, на что опирается книга: {plural(len(pubs), "издатель или автор", "издателя и автора", "издателей и авторов")}, '
+          f'{plural(sum(map(len, cards.values())), "карточка", "карточки", "карточек")} источников и '
+          f'{plural(len(feed), "лента", "ленты", "лент")}. На странице издателя сказано, кто это, насколько ему можно доверять и что из '
           'его публикаций разобрано.\n\n')
     t += '**Как пользоваться.** Издатель отвечает за свои слова, но не всегда за независимую проверку. Утверждение ' \
          'разработчика о своей модели сверяйте с оценщиком, новость из прессы — с первоисточником.\n\n'
