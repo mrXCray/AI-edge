@@ -8660,6 +8660,380 @@
         "checked": "2026-12-26"
       },
       "translated": "2026-12-26"
+    },
+    {
+      "id": "nesformer",
+      "status": "ready",
+      "source_card": "_sources/nesformer.md",
+      "language": "en",
+      "original_title": "Show HN: A working Nintendo in ~1GB of Qwen weights",
+      "source_date": "2026-10-30",
+      "source_url": "https://news.ycombinator.com/item?id=50306442",
+      "original_path": "_documents/originals/nesformer/nesformer.original.md",
+      "sha256": "4300e405cae54f5504a9a24896d9fa52cb7b432b31dd00ab66e003b90ee6d63a",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/nesformer.ru.md",
+      "destination": "_documents/originals/nesformer/nesformer.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:17:29+00:00",
+      "retrieved_from": "https://hn.algolia.com/api/v1/items/50306442",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "chonk-cpp",
+      "status": "ready",
+      "source_card": "_sources/chonk-cpp.md",
+      "language": "en",
+      "original_title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "source_date": "2026-12-18",
+      "source_url": "https://news.ycombinator.com/item?id=50956530",
+      "original_path": "_documents/originals/chonk-cpp/chonk-cpp.original.md",
+      "sha256": "b22fdd640363c07d7a88a96e0314a7b62fbe4b58bff4d73ef9e3d7df38ebb40a",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/chonk-cpp.ru.md",
+      "destination": "_documents/originals/chonk-cpp/chonk-cpp.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:17:28+00:00",
+      "retrieved_from": "https://hn.algolia.com/api/v1/items/50956530",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "inferrax",
+      "status": "ready",
+      "source_card": "_sources/inferrax.md",
+      "language": "en",
+      "original_title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "source_date": "2026-12-23",
+      "source_url": "https://news.ycombinator.com/item?id=51022963",
+      "original_path": "_documents/originals/inferrax/inferrax.original.md",
+      "sha256": "d765f58d01fb8fd1602bbbd39dfc868fc8ffd9d97aa7ac643712750cc7874027",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/inferrax.ru.md",
+      "destination": "_documents/originals/inferrax/inferrax.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:17:27+00:00",
+      "retrieved_from": "https://hn.algolia.com/api/v1/items/51022963",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "dettato",
+      "status": "ready",
+      "source_card": "_sources/dettato.md",
+      "language": "en",
+      "original_title": "introducing dettato",
+      "source_date": "2026-11-16",
+      "source_url": "https://kobi.music/research/dettato",
+      "original_path": "_documents/originals/dettato/dettato.original.md",
+      "sha256": "06c92e324064e598ee13ef31000b05e287ad59ac31c308910f6a534b5fda24c4",
+      "also_at": [
+        "https://news.ycombinator.com/item?id=50526023"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/dettato.ru.md",
+      "destination": "_documents/originals/dettato/dettato.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:41:03+00:00",
+      "retrieved_from": "https://kobi.music/research/dettato",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Текст страницы автора целиком и его ответы в обсуждении на Hacker News. Чужие ответы и имена опущены. Проигрыватель с примерами не сохранён.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "linum-21k",
+      "status": "ready",
+      "source_card": "_sources/linum-21k.md",
+      "language": "en",
+      "original_title": "Training a Text-to-Image Model for $21K",
+      "source_date": "2026-11-04",
+      "source_url": "https://www.linum.ai/field-notes/pjit-21k",
+      "original_path": "_documents/originals/linum-21k/linum-21k.original.md",
+      "sha256": "f5424dd5c851e8e534967803e50f6631e8f706ed44a9e1fecc0140c4faaab928",
+      "also_at": [
+        "https://news.ycombinator.com/item?id=50368208"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/linum-21k.ru.md",
+      "destination": "_documents/originals/linum-21k/linum-21k.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:41:03+00:00",
+      "retrieved_from": "https://www.linum.ai/field-notes/pjit-21k",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Текст страницы автора целиком и его ответы в обсуждении на Hacker News. Чужие ответы и имена опущены. Галерея из 249 изображений не сохранена.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "deslop",
+      "status": "ready",
+      "source_card": "_sources/deslop.md",
+      "language": "en",
+      "original_title": "Qwen3-4B with the AI writing tics trained out",
+      "source_date": "2026-10-19",
+      "source_url": "https://100toolkit.com/blog/deslop-model/",
+      "original_path": "_documents/originals/deslop/deslop.original.md",
+      "sha256": "2e4fd5bbcaf77dd8caa3dd13c9bdbed1c8ba8e10313bc991ec1c28b98f656afe",
+      "also_at": [
+        "https://news.ycombinator.com/item?id=50151928"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/deslop.ru.md",
+      "destination": "_documents/originals/deslop/deslop.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:41:03+00:00",
+      "retrieved_from": "https://100toolkit.com/blog/deslop-model/",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Текст страницы автора целиком и его ответы в обсуждении на Hacker News. Чужие ответы и имена опущены. Интерактивная таблица с 40 парами ответов не сохранена.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "mini-agi",
+      "status": "ready",
+      "source_card": "_sources/mini-agi.md",
+      "language": "en",
+      "original_title": "Show HN: Mini-AGI – Dynamic continual learning model trained on 8GB VRAM",
+      "source_date": "2026-09-21",
+      "source_url": "https://news.ycombinator.com/item?id=49783133",
+      "original_path": "_documents/originals/mini-agi/mini-agi.original.md",
+      "sha256": "95d22598b3de39b32649802ae3870115e25cdfa68dd46c124e34f6a6c73f54df",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/mini-agi.ru.md",
+      "destination": "_documents/originals/mini-agi/mini-agi.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:17:29+00:00",
+      "retrieved_from": "https://hn.algolia.com/api/v1/items/49783133",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "wisdom-table",
+      "status": "ready",
+      "source_card": "_sources/wisdom-table.md",
+      "language": "en",
+      "original_title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "source_date": "2026-12-16",
+      "source_url": "https://news.ycombinator.com/item?id=50927560",
+      "original_path": "_documents/originals/wisdom-table/wisdom-table.original.md",
+      "sha256": "0847471da441c405289992e90a65a615d8f65d83af5b492cd528424833602639",
+      "also_at": [
+        "https://wisdomtable.ai/"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/wisdom-table.ru.md",
+      "destination": "_documents/originals/wisdom-table/wisdom-table.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:17:27+00:00",
+      "retrieved_from": "https://hn.algolia.com/api/v1/items/50927560",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "zigzag",
+      "status": "ready",
+      "source_card": "_sources/zigzag.md",
+      "language": "en",
+      "original_title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
+      "source_date": "2026-11-12",
+      "source_url": "https://news.ycombinator.com/item?id=50470488",
+      "original_path": "_documents/originals/zigzag/zigzag.original.md",
+      "sha256": "fcef7da07d0c31f4e3ca889e860e74fc9a16fc8e0f79087f3ac340c52f9683a4",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/zigzag.ru.md",
+      "destination": "_documents/originals/zigzag/zigzag.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:17:31+00:00",
+      "retrieved_from": "https://hn.algolia.com/api/v1/items/50470488",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "starskirmish",
+      "status": "ready",
+      "source_card": "_sources/starskirmish.md",
+      "language": "en",
+      "original_title": "StarSkirmish Bench v0.2",
+      "source_date": "2026-10-15",
+      "source_url": "https://starskirmish.com/bench/v0-2/",
+      "original_path": "_documents/originals/starskirmish/starskirmish.original.md",
+      "sha256": "4e14c290a9f6e982d92d0702cc8f6065cd0ccf7395aa656234dc8fafe80be687",
+      "also_at": [
+        "https://news.ycombinator.com/item?id=50118688"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/starskirmish.ru.md",
+      "destination": "_documents/originals/starskirmish/starskirmish.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:41:03+00:00",
+      "retrieved_from": "https://starskirmish.com/bench/v0-2/",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Текст страницы автора целиком и его ответы в обсуждении на Hacker News. Чужие ответы и имена опущены. Видеозаписи матчей не сохранены. Два графика сняты приблизительно, по положению точек.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "jev-pokemon",
+      "status": "ready",
+      "source_card": "_sources/jev-pokemon.md",
+      "language": "en",
+      "original_title": "Show HN: Jev Plays Pokémon Red",
+      "source_date": "2026-09-25",
+      "source_url": "https://news.ycombinator.com/item?id=49845172",
+      "original_path": "_documents/originals/jev-pokemon/jev-pokemon.original.md",
+      "sha256": "c1bde36ca9af3ba0f1902ceb46ea486d3c0bbe1c5b9d402619f4af88a86fce51",
+      "also_at": [
+        "https://jev-pokemon.vercel.app/"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/jev-pokemon.ru.md",
+      "destination": "_documents/originals/jev-pokemon/jev-pokemon.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:17:30+00:00",
+      "retrieved_from": "https://hn.algolia.com/api/v1/items/49845172",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении. Итоговые числа взяты с сайта проекта.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "smolmaxxing",
+      "status": "ready",
+      "source_card": "_sources/smolmaxxing.md",
+      "language": "en",
+      "original_title": "I'm making LLMs work on small and old devices",
+      "source_date": "2026-11-12",
+      "source_url": "https://news.ycombinator.com/item?id=50468888",
+      "original_path": "_documents/originals/smolmaxxing/smolmaxxing.original.md",
+      "sha256": "c83584ef6ebebd7e70b9f4bd93e72b5e34494e5020e8427c1eae83d05139e0e3",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/smolmaxxing.ru.md",
+      "destination": "_documents/originals/smolmaxxing/smolmaxxing.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:40:58+00:00",
+      "retrieved_from": "https://hn.algolia.com/api/v1/items/50468888",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "sedenoss",
+      "status": "ready",
+      "source_card": "_sources/sedenoss.md",
+      "language": "en",
+      "original_title": "An AI model rebuilt my PhD paper in 28 hours",
+      "source_date": "2026-12-19",
+      "source_url": "https://crimeacs.github.io/writing/sedenoss-rebuilt/",
+      "original_path": "_documents/originals/sedenoss/sedenoss.original.md",
+      "sha256": "55a02dedb421dbb6f9750fe68b2b2a214ad1d9445966f0bbf277499c4422f15c",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/sedenoss.ru.md",
+      "destination": "_documents/originals/sedenoss/sedenoss.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:41:03+00:00",
+      "retrieved_from": "https://crimeacs.github.io/writing/sedenoss-rebuilt/",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Текст страницы автора целиком. Интерактивная демонстрация не сохранена.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "opentpu",
+      "status": "ready",
+      "source_card": "_sources/opentpu.md",
+      "language": "en",
+      "original_title": "OpenTPU – An open-source AI accelerator, developed by AI",
+      "source_date": "2026-10-06",
+      "source_url": "https://news.ycombinator.com/item?id=49980715",
+      "original_path": "_documents/originals/opentpu/opentpu.original.md",
+      "sha256": "7baab8fcde7492093a952fa6d74d5fd7e4750aedfbc9c063918df72d6b27c782",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/opentpu.ru.md",
+      "destination": "_documents/originals/opentpu/opentpu.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:41:02+00:00",
+      "retrieved_from": "https://hn.algolia.com/api/v1/items/49980715",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении.",
+        "checked": "2026-12-26"
+      }
+    },
+    {
+      "id": "mesmer-tts",
+      "status": "ready",
+      "source_card": "_sources/mesmer-tts.md",
+      "language": "en",
+      "original_title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "source_date": "2026-12-22",
+      "source_url": "https://news.ycombinator.com/item?id=51000025",
+      "original_path": "_documents/originals/mesmer-tts/mesmer-tts.original.md",
+      "sha256": "d75415727566dbb7566b4113e9c0317dae6aa258639047ce14aa0ee5201c117d",
+      "also_at": [
+        "https://mesmer.tools/free-tools/tts-generator"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/mesmer-tts.ru.md",
+      "destination": "_documents/originals/mesmer-tts/mesmer-tts.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-26T12:17:30+00:00",
+      "retrieved_from": "https://hn.algolia.com/api/v1/items/51000025",
+      "original_check": {
+        "verdict": "complete",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении.",
+        "checked": "2026-12-26"
+      }
     }
   ]
 }

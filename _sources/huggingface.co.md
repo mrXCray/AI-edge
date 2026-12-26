@@ -115,6 +115,8 @@ generated_by: domains.py
 | [Timestral 209M · main](https://huggingface.co/mistralai/Timestral-209M/tree/main) | Нет | Неизвестно | Ссылка на ресурс | [в книге](../_llms/mistralai--timestral-209m/index.md) | — |
 | [Timestral-209M](https://huggingface.co/mistralai/Timestral-209M) | Нет | Нет | Данные импортированы | [в книге](../catalog/models/2026-W42.md) | 2026-12-19 |
 | [embeddinggemma-2](https://huggingface.co/google/embeddinggemma-2) | Нет | Нет | Данные импортированы | [в книге](../catalog/models/2026-W41.md) | 2026-12-19 |
+| [mesm-tts](https://huggingface.co/mesmertech/mesm-tts) | Нет | Неизвестно | Ссылка на ресурс | [mesmer-tts](mesmer-tts.md) | — |
+| [qwen3-4b-deslop-v4](https://huggingface.co/erikkannike/qwen3-4b-deslop-v4) | Нет | Неизвестно | Ссылка на ресурс | [deslop](deslop.md) | — |
 
 ## Записи массового каталога
 

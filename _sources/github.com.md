@@ -105,6 +105,18 @@ generated_by: domains.py
 | [_media / teaser.webp](https://github.com/OpenMOSS/MOSS-Image/blob/a8b4ca1e2b4b6e863fb9ba054addf084fa5a4484/assets/teaser.webp) | [moss-teaser.webp](../_media/moss-teaser.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [kimipdf / k3_tech_report.pdf#page=18](https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf#page=18) | [eq17.png](../_media/kimipdf/eq17.png) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-23 |
 | [nlp-arxiv-daily-web.json](https://github.com/monologg/nlp-arxiv-daily/blob/8f689f52a8c53e4dd956726326879a7fbada10bb/docs/nlp-arxiv-daily-web.json) | [nlp-arxiv-daily-web.json](../_documents/feeds/catalogs/8f689f52a8c5/nlp-arxiv-daily-web.json) | Нет |  | [nlp](nlp.md) | 2026-12-23 |
+| [chonk.cpp](https://github.com/V3sr/chonk.cpp) | Нет | Неизвестно | Ссылка на ресурс | [chonk-cpp](chonk-cpp.md) | — |
+| [dettato](https://github.com/kobimusic/dettato) | Нет | Неизвестно | Ссылка на ресурс | [dettato](dettato.md) | — |
+| [github.com](https://github.com/hyperionaidev/smolmaxxing/) | Нет | Неизвестно | Ссылка на ресурс | [smolmaxxing](smolmaxxing.md) | — |
+| [github.com](https://github.com/volotat/mini-AGI/) | Нет | Неизвестно | Ссылка на ресурс | [mini-agi](mini-agi.md) | — |
+| [inferrex](https://github.com/erfanzar/inferrex) | Нет | Неизвестно | Ссылка на ресурс | [inferrax](inferrax.md) | — |
+| [jev-pokemon](https://github.com/christianmat/jev-pokemon) | Нет | Неизвестно | Ссылка на ресурс | [jev-pokemon](jev-pokemon.md) | — |
+| [nesformer](https://github.com/dbreunig/nesformer) | Нет | Неизвестно | Ссылка на ресурс | [nesformer](nesformer.md) | — |
+| [openTPU](https://github.com/FeSens/openTPU) | Нет | Неизвестно | Ссылка на ресурс | [opentpu](opentpu.md) | — |
+| [pjit-21k](https://github.com/Linum-AI/pjit-21k) | Нет | Неизвестно | Ссылка на ресурс | [linum-21k](linum-21k.md) | — |
+| [source-separation](https://github.com/crimeacs/source-separation) | Нет | Неизвестно | Ссылка на ресурс | [sedenoss](sedenoss.md) | — |
+| [starskirmish-hillclimb](https://github.com/llmskirmish/starskirmish-hillclimb) | Нет | Неизвестно | Ссылка на ресурс | [starskirmish](starskirmish.md) | — |
+| [zigzag](https://github.com/simpsoka/zigzag) | Нет | Неизвестно | Ссылка на ресурс | [zigzag](zigzag.md) | — |
 
 ## Исходные CSV из GHLists
 

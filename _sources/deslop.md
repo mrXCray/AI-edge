@@ -1,0 +1,29 @@
+---
+kind: source
+title: 'Deslop: из Qwen3-4B убрали приметы машинного текста'
+added: '2026-12-26'
+author: 'Erik Markus Kannike'
+language: en
+original_title: 'Qwen3-4B with the AI writing tics trained out'
+sources:
+- https://100toolkit.com/blog/deslop-model/
+- https://news.ycombinator.com/item?id=50151928
+tags:
+- source
+- community
+date: '2026-10-19'
+---
+
+# Deslop: из Qwen3-4B убрали приметы машинного текста
+
+Erik Markus Kannike · en · 2026-10-19
+
+[Оригинал · Qwen3-4B with the AI writing tics trained out](https://100toolkit.com/blog/deslop-model/) · [Проект](https://huggingface.co/erikkannike/qwen3-4b-deslop-v4)
+
+Автор дообучил модель на ноутбуке и показал, где улучшение оценки испортило сами ответы.
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[100toolkit.com](100toolkit.com.md) · [huggingface.co](huggingface.co.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Deslop: из Qwen3-4B убрали приметы машинного текста](../_documents/originals/deslop/deslop.original.md)
+<!-- /source-ledger -->

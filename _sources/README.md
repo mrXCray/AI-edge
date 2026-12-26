@@ -320,6 +320,26 @@ sources:
 - [UK AI Security Institute · AISI: прозрачность автоматизации исследований ИИ](aisi-bp-rd.md)
 - [UK AI Security Institute · AISI: описание рисков перед опасными работами](aisi-bp-risk.md)
 
+### Проекты сообщества
+
+Тексты авторов, которые делают проекты сами: сайты, блоги и ответы в обсуждениях.
+
+- [dbreunig · NESformer: приставка NES, собранная из весов Qwen](nesformer.md)
+- [V3sr · chonk.cpp: Mistral 5 Nano на 95 млрд параметров на одной RTX 3090](chonk-cpp.md)
+- [erfanzar · Inferrax: движок на Rust и Metal запускает модель на 95 млрд параметров в 23 ГиБ](inferrax.md)
+- [kobimusic · Dettato: открытая модель записывает музыку нотами MIDI](dettato.md)
+- [Linum · Linum: модель изображений обучена за 21 тысячу долларов](linum-21k.md)
+- [Erik Markus Kannike · Deslop: из Qwen3-4B убрали приметы машинного текста](deslop.md)
+- [volotat · Mini-AGI: модель учится непрерывно на видеокарте с 8 ГБ памяти](mini-agi.md)
+- [Paul Mandelstein · «Стол мудрости»: сайт, который 80-летний автор собрал с Claude на планшете](wisdom-table.md)
+- [simpsoka · ZigZag: своя программа для вышивальной машины вместо подписки](zigzag.md)
+- [Kai McPheeters · StarSkirmish: девять моделей пишут ботов для StarCraft](starskirmish.md)
+- [pancomplex · Jev прошёл Pokémon Red примерно за 1,65 доллара](jev-pokemon.md)
+- [mrashad74 · smolmaxxing: языковые модели на старом iPad и телевизионной приставке](smolmaxxing.md)
+- [Artemii Novoselov · Модель за 28 часов переделала статью из диссертации о землетрясениях](sedenoss.md)
+- [fsbonetto · openTPU: открытый ускоритель, который разработал ИИ](opentpu.md)
+- [mesmertech · Mesmer: синтез речи в 0,7 МБ прямо в браузере](mesmer-tts.md)
+
 ## Китайский
 
 - [Digital.ai · Включение ИИ-агентов в управляемую поставку ПО](digital-tw.md)

@@ -16243,5 +16243,221 @@
     "bytes": 81250,
     "basis": "иллюстрация публикации: Serving cost · права у издателя, копия для личного архива",
     "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/architecture.png",
+    "url": "https://www.linum.ai/field-notes/pjit-21k",
+    "sha256": "0ad8be6da4f2d7d4bc8b0a97f40df7ff47af8ec842f6e1ad5bfbfe2befb9f876",
+    "bytes": 100856,
+    "basis": "снимок графика на странице издателя · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/dit-block.png",
+    "url": "https://www.linum.ai/field-notes/pjit-21k",
+    "sha256": "460a89ca8af29263be3898df1a933f59cef6153966dd61b4b7f1943dd78a5c9b",
+    "bytes": 53940,
+    "basis": "снимок графика на странице издателя · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/training.png",
+    "url": "https://www.linum.ai/field-notes/pjit-21k",
+    "sha256": "6a4a5e275a415d27e8af89b4212e87e90e88fe8e9b43c15b97d0c4ae70ddec87",
+    "bytes": 123532,
+    "basis": "снимок графика на странице издателя · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/cost.png",
+    "url": "https://www.linum.ai/field-notes/pjit-21k",
+    "sha256": "918d4073320825f41d87af12203130ad1f1f5d2eba3fe5be4baf66666fc1a583",
+    "bytes": 59512,
+    "basis": "снимок графика на странице издателя · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/schedule.png",
+    "url": "https://www.linum.ai/field-notes/pjit-21k",
+    "sha256": "9737c659ba02d7f9d4fb3682eb0720e489126b06f6e8375f8b89d60b9e8ee8d3",
+    "bytes": 86228,
+    "basis": "снимок графика на странице издателя · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/full-body-beach-kick.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/full-body-beach-kick.avif",
+    "sha256": "8ae34aedc4ddfaa9d17f5dbbcc0cce8f758dadc899fefd71a399bf3a8f528c70",
+    "bytes": 53622,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/full-body-beach-plank.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/full-body-beach-plank.avif",
+    "sha256": "3aa37bec7c4b45dcba1390f165a7caf64a5d55b09a28e74e14be46ce6ba7bc25",
+    "bytes": 68090,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/full-body-handstand.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/full-body-handstand.avif",
+    "sha256": "4dd46429cae9bd066bf8146947835ee650c73f19d59a337469f7c62eff84f71c",
+    "bytes": 232068,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/full-body-sprint-start.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/full-body-sprint-start.avif",
+    "sha256": "5e9b8f95401434c2bd81850fed1885dcbc3a64b666c823355e64e1d632ca0dfe",
+    "bytes": 104614,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/many-entities-farmyard-vehicles.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/many-entities-farmyard-vehicles.avif",
+    "sha256": "a0698f48801ce29d78e6159d25f78337cd599318d842c9111ac0db389aefb40b",
+    "bytes": 215178,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/many-entities-llamas.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/many-entities-llamas.avif",
+    "sha256": "df9c1aabc286c68675c7400aa01016c6c9ce08bf3378f7a3754e18aaf0fea61e",
+    "bytes": 208768,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/many-entities-screwdrivers.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/many-entities-screwdrivers.avif",
+    "sha256": "cef3d19bc513e9cf25153e63aa1d1515e8db102c2527788566fc697a3a1f5f44",
+    "bytes": 35430,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/many-entities-seagulls.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/many-entities-seagulls.avif",
+    "sha256": "234ebc2e1ada7dcdfd597957e79ea82367d74c5d0e22fdccc150352d250fc74d",
+    "bytes": 150462,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/multi-person-crowd-crossing.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/multi-person-crowd-crossing.avif",
+    "sha256": "fe3572d56b1a9f2a4dd75df8c978d7e7d5c8fbd2f85c962d02f82b765e75dfa0",
+    "bytes": 184896,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/multi-person-piggyback.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/multi-person-piggyback.avif",
+    "sha256": "5fee704faafa0b08d2cb05236745b84c343b8bca9bf9c3f6cccb6b99d6234313",
+    "bytes": 67510,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/multi-person-skateboarding.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/multi-person-skateboarding.avif",
+    "sha256": "8ecba912e82a6dcd61d57c916bd7874a60fc7d2d271b1652944806392790419c",
+    "bytes": 60272,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/multi-person-sofa-stairs.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/multi-person-sofa-stairs.avif",
+    "sha256": "b8b075c79ff3125b4a2682ea1d3d392941363770d46340c4eba49ed80d011914",
+    "bytes": 66134,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/world-knowledge-die.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/world-knowledge-die.avif",
+    "sha256": "8dd8f09b5d3db6351d11624b03ea942d7db07175ed3dbed768b4f0e7af4e5234",
+    "bytes": 25428,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/linum-21k/world-knowledge-saxophones.webp",
+    "url": "https://www.linum.ai/pjit-21k/limitations/v1/world-knowledge-saxophones.avif",
+    "sha256": "b90b5d318ee8235112c3d04cc5057ede805de81b1d34c59f41aa41a0833402ca",
+    "bytes": 69592,
+    "basis": "файл со страницы издателя, пересохранён из AVIF в WebP · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/deslop/slop-score.png",
+    "url": "https://100toolkit.com/blog/deslop-model/",
+    "sha256": "b849ae892ad6f7865e4123e197b131c9bbea27451cfdef231f4516dc71137de2",
+    "bytes": 77391,
+    "basis": "снимок графика на странице издателя · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/deslop/habits.png",
+    "url": "https://100toolkit.com/blog/deslop-model/",
+    "sha256": "95ea90b11a834e4e78b131eb359157b4392e536600fdd071bbda7f25ee9f7b07",
+    "bytes": 65537,
+    "basis": "снимок графика на странице издателя · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/starskirmish/score.png",
+    "url": "https://starskirmish.com/bench/v0-2/",
+    "sha256": "af150ac8da94e8385b46c3bb25a89e47734505a78cd823a432264f3facba4dd5",
+    "bytes": 24449,
+    "basis": "снимок графика на странице издателя · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/starskirmish/cost.png",
+    "url": "https://starskirmish.com/bench/v0-2/",
+    "sha256": "cf357ec3143a4f0f9521e0c0809200b5e317e4487b57695ecc124d56afaa4585",
+    "bytes": 83013,
+    "basis": "снимок графика на странице издателя · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/starskirmish/top-bots.png",
+    "url": "https://starskirmish.com/bench/v0-2/",
+    "sha256": "b41168c8a7e6c35f86c63ecf7ccd64c0bfaefebb676861cce9ec39ccd532ff06",
+    "bytes": 22592,
+    "basis": "снимок графика на странице издателя · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/starskirmish/practice.png",
+    "url": "https://starskirmish.com/bench/v0-2/",
+    "sha256": "d4022465fec9fb83c21bfb1f8d8aeff1b53bcc140f600681518da7d658eab61d",
+    "bytes": 79456,
+    "basis": "снимок графика на странице издателя · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/starskirmish/variance.png",
+    "url": "https://starskirmish.com/bench/v0-2/",
+    "sha256": "8cd3d00da57ac28355a51afd5d7fb7853d43c143d0a7213f6540782ed8d576c4",
+    "bytes": 38295,
+    "basis": "снимок графика на странице издателя · права у автора, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/sedenoss/visual-abstract.png",
+    "url": "https://crimeacs.github.io/assets/journal/sedenoss/visual-abstract.png",
+    "sha256": "c02fb875d3e61b38242761b3af439f4b67504576a1292f672533948c089a2ea3",
+    "bytes": 362573,
+    "basis": "файл со страницы издателя · права у автора, копия для личного архива",
+    "added": "2026-12-26"
   }
 ]
