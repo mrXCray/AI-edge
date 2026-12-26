@@ -40,6 +40,12 @@
 | LoRA | Лора | API | эй-пи-ай |
 | Microsoft | Майкрософт | Hacker News | Хакер Ньюс |
 | SpicyAPI, KovAPI, Kie.ai | Спайси-эй-пи-ай, Ков-эй-пи-ай, Кие-эй-ай | arXiv | Архайв |
+| SpicyAPI | Спайси-эй-пи-ай | KovAPI | Ков-эй-пи-ай |
+| Civitai | Сивитай | CivArchive | Сив-Аркайв |
+| Seedance | Сиданс | Midjourney | Миджорни |
+| MiniMax | МиниМакс | Kling | Клинг |
+| Cohere | Кохир | METR | Метр |
+| IBM | Ай-Би-Эм | GLM | Джи-эл-эм |
 
 ## Файл
 

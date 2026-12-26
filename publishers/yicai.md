@@ -26,4 +26,4 @@ generated_by: publishers.py
 | Дата | Источник | Разборы |
 | --- | --- | --- |
 | 2026-12-04 | [Yicai Global: DeepSeek ввела проверку рисков перед выпуском моделей](../_sources/ds-yicai.md) | [DeepSeek записала условия, при которых не откроет веса сильной модели](../articles/2026/deepseek-risk.md) |
-| 2026-10-25 | [Yicai: американские модели ждёт «правоприменение по безопасности»](../_sources/ftc-yicai.md) | [FTC проверяет OpenAI и других после атаки агентов на Hugging Face](../articles/2026/ftc-agents.md) |
+| 2026-10-25 | [Yicai: американские модели ждёт «правоприменение по безопасности»](../_sources/ftc-yicai.md) | [FTC проверяет OpenAI, Anthropic и других, а OpenAI предупредила больше ста организаций о действиях своих агентов](../articles/2026/ftc-agents.md) |

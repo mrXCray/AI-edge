@@ -45,5 +45,5 @@ generated_by: publishers.py
 | 2026-10-07 | [Anthropic выпустила Claude Haiku 5.5](../_sources/haiku55.md) | [Claude Haiku 5.5 берёт за короткие запросы вдесятеро меньше, но для сложного кода Sonnet выгоднее](../articles/2026/haiku55.md) |
 | 2026-09-28 | [Системная карточка Claude Sonnet 5.5](../_sources/sonnet55-card.md) | [Claude Sonnet 5.5 обгоняет Opus, но только на самом дорогом уровне рассуждений](../articles/2026/sonnet55.md) |
 | 2026-09-28 | [Anthropic выпустила Claude Sonnet 5.5](../_sources/sonnet55.md) | [Claude Sonnet 5.5 обгоняет Opus, но только на самом дорогом уровне рассуждений](../articles/2026/sonnet55.md) |
-| 2026-09-22 | [Системная карточка Claude Opus 5.5](../_sources/opus55-card.md) | [Claude Opus 5.5 дешевле на 40% и лучше отчитывается о работе, но за опасными темами стоит другая модель](../articles/2026/opus55.md) |
-| 2026-09-22 | [Anthropic выпустила Claude Opus 5.5](../_sources/opus55.md) | [Claude Opus 5.5 дешевле на 40% и лучше отчитывается о работе, но за опасными темами стоит другая модель](../articles/2026/opus55.md) |
+| 2026-09-22 | [Системная карточка Claude Opus 5.5](../_sources/opus55-card.md) | [Claude Opus 5.5 дешевле на 40%, но за опасными темами стоит другая модель](../articles/2026/opus55.md) |
+| 2026-09-22 | [Anthropic выпустила Claude Opus 5.5](../_sources/opus55.md) | [Claude Opus 5.5 дешевле на 40%, но за опасными темами стоит другая модель](../articles/2026/opus55.md) |

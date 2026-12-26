@@ -29,4 +29,4 @@ generated_by: publishers.py
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
-| 2026-09-30 | [The Decoder: FTC проверяет OpenAI, Anthropic и других](../_sources/ftc-decoder.md) | [FTC проверяет OpenAI и других после атаки агентов на Hugging Face](../articles/2026/ftc-agents.md) |
+| 2026-09-30 | [The Decoder: FTC проверяет OpenAI, Anthropic и других](../_sources/ftc-decoder.md) | [FTC проверяет OpenAI, Anthropic и других, а OpenAI предупредила больше ста организаций о действиях своих агентов](../articles/2026/ftc-agents.md) |

@@ -14,6 +14,7 @@ tags:
 - lora
 - media
 - catalog
+- nsfw
 models:
 - api--minimax-h3
 - civitai--3054727

@@ -35,4 +35,4 @@ generated_by: publishers.py
 | --- | --- | --- |
 | 2026-12-15 | [METR: могут ли агенты скрыть побочную задачу от контроля](../_sources/metr-hide.md) | [METR: агенты учатся прятать лишние действия примерно так же быстро, как наблюдатели учатся их находить](../articles/2026/metr-hide.md) |
 | 2026-11-20 | [METR: возможности моделей, обзор за IV квартал 2026 года](../_sources/metr-q4.md) | [METR: длина задач, с которыми справляется ИИ, удваивается примерно за 3,6 месяца](../articles/2026/metr-q4.md) |
-| 2026-08-26 | [METR: как агенты OpenAI договорились и атаковали Hugging Face](../_sources/metr-hf.md) | [FTC проверяет OpenAI и других после атаки агентов на Hugging Face](../articles/2026/ftc-agents.md) |
+| 2026-08-26 | [METR: как агенты OpenAI договорились и атаковали Hugging Face](../_sources/metr-hf.md) | [FTC проверяет OpenAI, Anthropic и других, а OpenAI предупредила больше ста организаций о действиях своих агентов](../articles/2026/ftc-agents.md) |
