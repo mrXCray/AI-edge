@@ -29,5 +29,5 @@ zoozla · en · 2026-10-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [whatsapp.finereli.com](whatsapp.finereli.com.md) · [Снимок · WhatsApp MCP: поиск по своей переписке через ассистента](../_documents/originals/whatsapp-mcp/whatsapp-mcp.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [whatsapp.finereli.com](whatsapp.finereli.com.md) · [Снимок · WhatsApp MCP: поиск по своей переписке через ассистента](../_documents/originals/whatsapp-mcp/whatsapp-mcp.original.md) · [Перевод](../_documents/originals/whatsapp-mcp/whatsapp-mcp.ru.md)
 <!-- /source-ledger -->

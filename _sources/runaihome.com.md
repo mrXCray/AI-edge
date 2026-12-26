@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Janas-LLM: 37 токенов в секунду на ноутбуке с 32 ГБ и честные пределы](https://runaihome.com/blog/janas-llm-ssd-streaming-moe-80b-laptop-guide-2026/) | [Снимок страницы](../_documents/originals/janas-press/janas-press.original.md) | Нет | Полный текст | [janas-press](janas-press.md) | 2026-12-26 |
+| [Janas-LLM: 37 токенов в секунду на ноутбуке с 32 ГБ и честные пределы](https://runaihome.com/blog/janas-llm-ssd-streaming-moe-80b-laptop-guide-2026/) | [Снимок страницы](../_documents/originals/janas-press/janas-press.original.md) · [Перевод](../_documents/originals/janas-press/janas-press.ru.md) | Нет | Полный текст | [janas-press](janas-press.md) | 2026-12-26 |

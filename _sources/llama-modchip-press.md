@@ -28,5 +28,5 @@ Thomas A. Anderson · Sesame Disk · en · 2026-11-11
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [sesamedisk.com](sesamedisk.com.md) · [Снимок · Модель на 284 млрд параметров на процессоре с 64 ГБ памяти](../_documents/originals/llama-modchip-press/llama-modchip-press.original.md)
+[github.com](github.com.md) · [sesamedisk.com](sesamedisk.com.md) · [Снимок · Модель на 284 млрд параметров на процессоре с 64 ГБ памяти](../_documents/originals/llama-modchip-press/llama-modchip-press.original.md) · [Перевод](../_documents/originals/llama-modchip-press/llama-modchip-press.ru.md)
 <!-- /source-ledger -->

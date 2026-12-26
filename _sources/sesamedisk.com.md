@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Модель на 284 млрд параметров на процессоре с 64 ГБ памяти](https://sesamedisk.com/284b-model-64gb-cpu-no-gpu/) | [Снимок страницы](../_documents/originals/llama-modchip-press/llama-modchip-press.original.md) | Нет | Полный текст | [llama-modchip-press](llama-modchip-press.md) | 2026-12-26 |
+| [Модель на 284 млрд параметров на процессоре с 64 ГБ памяти](https://sesamedisk.com/284b-model-64gb-cpu-no-gpu/) | [Снимок страницы](../_documents/originals/llama-modchip-press/llama-modchip-press.original.md) · [Перевод](../_documents/originals/llama-modchip-press/llama-modchip-press.ru.md) | Нет | Полный текст | [llama-modchip-press](llama-modchip-press.md) | 2026-12-26 |

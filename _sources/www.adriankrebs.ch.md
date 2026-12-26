@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Как на Hacker News относятся к лабораториям и моделям](https://www.adriankrebs.ch/hn-lab-sentiment/) | [Снимок страницы](../_documents/originals/hn-sentiment/hn-sentiment.original.md) · [копия 2](../_media/hn-sentiment/labs.png) · [копия 3](../_media/hn-sentiment/models.png) · [копия 4](../_media/hn-sentiment/launch.png) | Нет | Полный текст | [hn-sentiment](hn-sentiment.md) | 2026-12-26 |
+| [Как на Hacker News относятся к лабораториям и моделям](https://www.adriankrebs.ch/hn-lab-sentiment/) | [Снимок страницы](../_documents/originals/hn-sentiment/hn-sentiment.original.md) · [Перевод](../_documents/originals/hn-sentiment/hn-sentiment.ru.md) · [копия 2](../_media/hn-sentiment/labs.png) · [копия 3](../_media/hn-sentiment/models.png) · [копия 4](../_media/hn-sentiment/launch.png) | Нет | Полный текст | [hn-sentiment](hn-sentiment.md) | 2026-12-26 |

@@ -28,5 +28,5 @@ Sebastian Castellanos · Wccftech · en · 2026-09-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [wccftech.com](wccftech.com.md) · [Снимок · Нейросеть DLSS 5 повторили на Vulkan и запустили на RTX 40 и в браузере](../_documents/originals/opendlss-press/opendlss-press.original.md)
+[github.com](github.com.md) · [wccftech.com](wccftech.com.md) · [Снимок · Нейросеть DLSS 5 повторили на Vulkan и запустили на RTX 40 и в браузере](../_documents/originals/opendlss-press/opendlss-press.original.md) · [Перевод](../_documents/originals/opendlss-press/opendlss-press.ru.md)
 <!-- /source-ledger -->

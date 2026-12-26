@@ -28,5 +28,5 @@ gulivan · en · 2026-11-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · worker755: игра, где человек работает помощником у языковой модели](../_documents/originals/worker755/worker755.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · worker755: игра, где человек работает помощником у языковой модели](../_documents/originals/worker755/worker755.original.md) · [Перевод](../_documents/originals/worker755/worker755.ru.md)
 <!-- /source-ledger -->

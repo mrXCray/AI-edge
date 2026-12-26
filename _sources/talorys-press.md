@@ -28,5 +28,5 @@ Developers Digest · en · 2026-10-11
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [www.developersdigest.tech](www.developersdigest.tech.md) · [Снимок · Talorys и чего хватает на 10 000 нейронов Cloudflare](../_documents/originals/talorys-press/talorys-press.original.md)
+[github.com](github.com.md) · [www.developersdigest.tech](www.developersdigest.tech.md) · [Снимок · Talorys и чего хватает на 10 000 нейронов Cloudflare](../_documents/originals/talorys-press/talorys-press.original.md) · [Перевод](../_documents/originals/talorys-press/talorys-press.ru.md)
 <!-- /source-ledger -->

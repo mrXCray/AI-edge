@@ -16,5 +16,3 @@ Taylor Finley collected a bunch of these in this handy Gist. There are plenty th
 The Gist [is designed](https://news.ycombinator.com/item?id=50783703#50785494) to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out.
 
 Posted [7th December 2026](https://simonwillison.net/2026/Dec/7/) at 5:33 am
-
-##

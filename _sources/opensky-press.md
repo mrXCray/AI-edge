@@ -28,5 +28,5 @@ Lucy Donald · FOSS Post · en · 2026-12-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[fosspost.org](fosspost.org.md) · [github.com](github.com.md) · [Снимок · Opensky вышел под лицензией MIT как замена Skydive](../_documents/originals/opensky-press/opensky-press.original.md)
+[fosspost.org](fosspost.org.md) · [github.com](github.com.md) · [Снимок · Opensky вышел под лицензией MIT как замена Skydive](../_documents/originals/opensky-press/opensky-press.original.md) · [Перевод](../_documents/originals/opensky-press/opensky-press.ru.md)
 <!-- /source-ledger -->

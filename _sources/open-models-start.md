@@ -28,5 +28,5 @@ abalashov · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[gist.github.com](gist.github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · С чего начать работу с открытыми моделями: автор руководства отвечает на вопросы](../_documents/originals/open-models-start/open-models-start.original.md)
+[gist.github.com](gist.github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · С чего начать работу с открытыми моделями: автор руководства отвечает на вопросы](../_documents/originals/open-models-start/open-models-start.original.md) · [Перевод](../_documents/originals/open-models-start/open-models-start.ru.md)
 <!-- /source-ledger -->

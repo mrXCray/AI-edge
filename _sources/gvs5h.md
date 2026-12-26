@@ -28,5 +28,5 @@ Victor Gao, Vida Khosrowshahi, Ali Khosrowshahi и соавторы · Persis Ca
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [github.com](github.com.md) · [PDF · GVS5H: пять копий открытой модели догоняют Fable 5 на задачах LiveCodeBench](../_documents/originals/gvs5h/gvs5h.original.pdf) · [Markdown · GVS5H: пять копий открытой модели догоняют Fable 5 на задачах LiveCodeBench](../_documents/originals/gvs5h/gvs5h.text.md)
+[arxiv.org](arxiv.org.md) · [github.com](github.com.md) · [PDF · GVS5H: пять копий открытой модели догоняют Fable 5 на задачах LiveCodeBench](../_documents/originals/gvs5h/gvs5h.original.pdf) · [Перевод](../_documents/originals/gvs5h/gvs5h.ru.md) · [Markdown · GVS5H: пять копий открытой модели догоняют Fable 5 на задачах LiveCodeBench](../_documents/originals/gvs5h/gvs5h.text.md)
 <!-- /source-ledger -->

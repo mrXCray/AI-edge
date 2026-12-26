@@ -28,5 +28,5 @@ date: '2026-10-07'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Одиннадцать квадратов: что говорят о доказательстве, которое проверил Lean](../_documents/originals/eleven-squares/eleven-squares.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Одиннадцать квадратов: что говорят о доказательстве, которое проверил Lean](../_documents/originals/eleven-squares/eleven-squares.original.md) · [Перевод](../_documents/originals/eleven-squares/eleven-squares.ru.md)
 <!-- /source-ledger -->

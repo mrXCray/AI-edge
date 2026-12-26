@@ -29,5 +29,5 @@ LLMSpeed · en · 2026-10-17
 <!-- source-ledger -->
 ## Копии и доступ
 
-[llmspeed.dev](llmspeed.dev.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · LLMSpeed: справочник скорости локальных моделей](../_documents/originals/llmspeed/llmspeed.original.md)
+[llmspeed.dev](llmspeed.dev.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · LLMSpeed: справочник скорости локальных моделей](../_documents/originals/llmspeed/llmspeed.original.md) · [Перевод](../_documents/originals/llmspeed/llmspeed.ru.md)
 <!-- /source-ledger -->

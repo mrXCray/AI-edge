@@ -28,5 +28,5 @@ Ionut Ilascu · BleepingComputer · en · 2026-12-06
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [www.bleepingcomputer.com](www.bleepingcomputer.com.md) · [Снимок · Ловушка ArtexPot использует слабости ИИ-инструмента ARTEX против него самого](../_documents/originals/artexpot-press/artexpot-press.original.md)
+[github.com](github.com.md) · [www.bleepingcomputer.com](www.bleepingcomputer.com.md) · [Снимок · Ловушка ArtexPot использует слабости ИИ-инструмента ARTEX против него самого](../_documents/originals/artexpot-press/artexpot-press.original.md) · [Перевод](../_documents/originals/artexpot-press/artexpot-press.ru.md)
 <!-- /source-ledger -->

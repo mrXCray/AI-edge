@@ -28,5 +28,5 @@ franzenzenhofer · en · 2026-10-09
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · «Большая стрелка»: агент показывает, куда нажать](../_documents/originals/big-arrow/big-arrow.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · «Большая стрелка»: агент показывает, куда нажать](../_documents/originals/big-arrow/big-arrow.original.md) · [Перевод](../_documents/originals/big-arrow/big-arrow.ru.md)
 <!-- /source-ledger -->

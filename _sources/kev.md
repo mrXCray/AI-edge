@@ -28,5 +28,5 @@ Jared Palmer · en · 2026-09-24
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [huggingface.co](huggingface.co.md) · [Снимок · Kev-4B: открытая модель решений, совместимая с API Jev](../_documents/originals/kev/kev.original.md)
+[github.com](github.com.md) · [huggingface.co](huggingface.co.md) · [Снимок · Kev-4B: открытая модель решений, совместимая с API Jev](../_documents/originals/kev/kev.original.md) · [Перевод](../_documents/originals/kev/kev.ru.md)
 <!-- /source-ledger -->

@@ -30,5 +30,5 @@ dsmurrell · en · 2026-10-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [singonkey.app](singonkey.app.md) · [Снимок · Onkey: караоке с оценкой пения, которое работает на своём компьютере](../_documents/originals/onkey/onkey.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [singonkey.app](singonkey.app.md) · [Снимок · Onkey: караоке с оценкой пения, которое работает на своём компьютере](../_documents/originals/onkey/onkey.original.md) · [Перевод](../_documents/originals/onkey/onkey.ru.md)
 <!-- /source-ledger -->

@@ -350,7 +350,7 @@ ahh great. Recurring revenue when I come to it to build this as an enterprise of
 
 ### 32
 
-> You can give [<https://github.com/blue-idea/liorui>](<https://github.com/blue-idea/liorui>) a try. It directly generates UIs for React, Next.js, and React Native projects. You may consider it if it aligns with your technical solution.
+> You can give <https://github.com/blue-idea/liorui> a try. It directly generates UIs for React, Next.js, and React Native projects. You may consider it if it aligns with your technical solution.
 
 cheers for pointing me at this, I've had a quick glance and what caught my eye it supports importing external skills. Wondered whether I could run No Slop UI inside LiorUI. Have you tried anything similar?
 

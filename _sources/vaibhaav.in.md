@@ -17,7 +17,7 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [DeepSeek V3 в 190 строках чистого JAX](https://vaibhaav.in/writing/deepseek-v3-jax/) | [Снимок страницы](../_documents/originals/jax-deepseek/jax-deepseek.original.md) | Нет | Полный текст | [jax-deepseek](jax-deepseek.md) | 2026-12-26 |
+| [DeepSeek V3 в 190 строках чистого JAX](https://vaibhaav.in/writing/deepseek-v3-jax/) | [Снимок страницы](../_documents/originals/jax-deepseek/jax-deepseek.original.md) · [Перевод](../_documents/originals/jax-deepseek/jax-deepseek.ru.md) | Нет | Полный текст | [jax-deepseek](jax-deepseek.md) | 2026-12-26 |
 | [jax-deepseek / 01-whole-model-clean-1800.webp](https://vaibhaav.in/writing/deepseek-v3-jax/img/01-whole-model-clean-1800.webp) | [01-whole-model-clean-1800.webp](../_media/jax-deepseek/01-whole-model-clean-1800.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-26 |
 | [jax-deepseek / 02-data-pipeline-clean-1800.webp](https://vaibhaav.in/writing/deepseek-v3-jax/img/02-data-pipeline-clean-1800.webp) | [02-data-pipeline-clean-1800.webp](../_media/jax-deepseek/02-data-pipeline-clean-1800.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-26 |
 | [jax-deepseek / 03-block-clean-1800.webp](https://vaibhaav.in/writing/deepseek-v3-jax/img/03-block-clean-1800.webp) | [03-block-clean-1800.webp](../_media/jax-deepseek/03-block-clean-1800.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-26 |

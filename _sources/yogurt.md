@@ -28,5 +28,5 @@ Eric · Frigade · en · 2026-11-11
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Yogurt: расшифровка и пересказ встреч на своём компьютере](../_documents/originals/yogurt/yogurt.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Yogurt: расшифровка и пересказ встреч на своём компьютере](../_documents/originals/yogurt/yogurt.original.md) · [Перевод](../_documents/originals/yogurt/yogurt.ru.md)
 <!-- /source-ledger -->

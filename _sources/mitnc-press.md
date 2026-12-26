@@ -29,5 +29,5 @@ Ikesan · lilting · en · 2026-12-20
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [lilting.ch](lilting.ch.md) · [mitncpulse.dev](mitncpulse.dev.md) · [Снимок · Лицензия MITNC-1.0: как появилась и что запрещает](../_documents/originals/mitnc-press/mitnc-press.original.md)
+[github.com](github.com.md) · [lilting.ch](lilting.ch.md) · [mitncpulse.dev](mitncpulse.dev.md) · [Снимок · Лицензия MITNC-1.0: как появилась и что запрещает](../_documents/originals/mitnc-press/mitnc-press.original.md) · [Перевод](../_documents/originals/mitnc-press/mitnc-press.ru.md)
 <!-- /source-ledger -->

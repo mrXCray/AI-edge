@@ -28,5 +28,5 @@ date: '2026-10-04'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Strata: замеры и споры о модели на 125 млрд параметров на игровом компьютере](../_documents/originals/strata/strata.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Strata: замеры и споры о модели на 125 млрд параметров на игровом компьютере](../_documents/originals/strata/strata.original.md) · [Перевод](../_documents/originals/strata/strata.ru.md)
 <!-- /source-ledger -->

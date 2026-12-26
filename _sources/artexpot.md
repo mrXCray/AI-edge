@@ -28,5 +28,5 @@ date: '2026-12-03'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · ArtexPot: спор о ловушках, которые взламывают атакующего](../_documents/originals/artexpot/artexpot.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · ArtexPot: спор о ловушках, которые взламывают атакующего](../_documents/originals/artexpot/artexpot.original.md) · [Перевод](../_documents/originals/artexpot/artexpot.ru.md)
 <!-- /source-ledger -->

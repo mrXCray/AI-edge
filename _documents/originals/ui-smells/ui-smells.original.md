@@ -56,7 +56,7 @@ But the article missed the single biggest annoyance I have with AI UI: captions 
 
 Take or leave pangram AI flagging, but it does mark it as 100% AI generated [0]. That being said, I did actually find this a good read, and while I would have maybe appreciated a disclosure given the subject matter, it was still helpful, and I'll likely refer some of my coworkers to this.
 
-[0] <https://www.pangram.com/history/d08532d1-89f9-4f50-a8e0-2c1592c3b29f?ucc=dJXmWpDi4KA&utm_source=pangram_share&utm_medium=copy_link>
+[0] <https://www.pangram.com/history/d08532d1-89f9-4f50-a8e0-2c1592c3b29f>
 
 ### Reader 7
 

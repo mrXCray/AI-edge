@@ -28,5 +28,5 @@ date: '2026-09-21'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Kev: что говорят о модели решений на форуме](../_documents/originals/kev-talk/kev-talk.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Kev: что говорят о модели решений на форуме](../_documents/originals/kev-talk/kev-talk.original.md) · [Перевод](../_documents/originals/kev-talk/kev-talk.ru.md)
 <!-- /source-ledger -->

@@ -28,5 +28,5 @@ kerlenton · en · 2026-10-31
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · BootGPT: языковая модель в загрузочном секторе](../_documents/originals/bootgpt/bootgpt.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · BootGPT: языковая модель в загрузочном секторе](../_documents/originals/bootgpt/bootgpt.original.md) · [Перевод](../_documents/originals/bootgpt/bootgpt.ru.md)
 <!-- /source-ledger -->

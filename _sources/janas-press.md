@@ -28,5 +28,5 @@ Chany Chen · RunAIHome · en · 2026-10-14
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [runaihome.com](runaihome.com.md) · [Снимок · Janas-LLM: 37 токенов в секунду на ноутбуке с 32 ГБ и честные пределы](../_documents/originals/janas-press/janas-press.original.md)
+[github.com](github.com.md) · [runaihome.com](runaihome.com.md) · [Снимок · Janas-LLM: 37 токенов в секунду на ноутбуке с 32 ГБ и честные пределы](../_documents/originals/janas-press/janas-press.original.md) · [Перевод](../_documents/originals/janas-press/janas-press.ru.md)
 <!-- /source-ledger -->

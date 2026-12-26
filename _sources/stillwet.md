@@ -30,5 +30,5 @@ Still Wet · en · 2026-10-02
 <!-- source-ledger -->
 ## Копии и доступ
 
-[news.ycombinator.com](news.ycombinator.com.md) · [stillwet.art](stillwet.art.md) · [Снимок · Still Wet: языковые модели пишут картины в симуляторе масла](../_documents/originals/stillwet/stillwet.original.md)
+[news.ycombinator.com](news.ycombinator.com.md) · [stillwet.art](stillwet.art.md) · [Снимок · Still Wet: языковые модели пишут картины в симуляторе масла](../_documents/originals/stillwet/stillwet.original.md) · [Перевод](../_documents/originals/stillwet/stillwet.ru.md)
 <!-- /source-ledger -->

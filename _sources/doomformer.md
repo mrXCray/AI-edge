@@ -28,5 +28,5 @@ mottopanikeiku · en · 2026-10-29
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Doomformer: трансформер, который считает на игре DOOM](../_documents/originals/doomformer/doomformer.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Doomformer: трансформер, который считает на игре DOOM](../_documents/originals/doomformer/doomformer.original.md) · [Перевод](../_documents/originals/doomformer/doomformer.ru.md)
 <!-- /source-ledger -->

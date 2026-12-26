@@ -28,5 +28,5 @@ date: '2026-09-28'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Кластер ESP32: что говорят о языковой модели на семи микроконтроллерах](../_documents/originals/esp32-cluster/esp32-cluster.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Кластер ESP32: что говорят о языковой модели на семи микроконтроллерах](../_documents/originals/esp32-cluster/esp32-cluster.original.md) · [Перевод](../_documents/originals/esp32-cluster/esp32-cluster.ru.md)
 <!-- /source-ledger -->

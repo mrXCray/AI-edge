@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Needle 3: модель вызова функций на 121 млн параметров для телефонов и микроконтроллеров](https://cactuscompute.com/needle) | [Снимок страницы](../_documents/originals/needle/needle.original.md) · [копия 2](../_media/needle/fig1.png) · [копия 3](../_media/needle/fig2.png) · [копия 4](../_media/needle/fig3.png) | Нет | Полный текст | [needle](needle.md) | 2026-12-26 |
+| [Needle 3: модель вызова функций на 121 млн параметров для телефонов и микроконтроллеров](https://cactuscompute.com/needle) | [Снимок страницы](../_documents/originals/needle/needle.original.md) · [Перевод](../_documents/originals/needle/needle.ru.md) · [копия 2](../_media/needle/fig1.png) · [копия 3](../_media/needle/fig2.png) · [копия 4](../_media/needle/fig3.png) | Нет | Полный текст | [needle](needle.md) | 2026-12-26 |

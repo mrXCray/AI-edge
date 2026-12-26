@@ -28,5 +28,5 @@ date: '2026-11-25'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Qwen без операционной системы: что говорят читатели](../_documents/originals/bare-qwen/bare-qwen.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Qwen без операционной системы: что говорят читатели](../_documents/originals/bare-qwen/bare-qwen.original.md) · [Перевод](../_documents/originals/bare-qwen/bare-qwen.ru.md)
 <!-- /source-ledger -->

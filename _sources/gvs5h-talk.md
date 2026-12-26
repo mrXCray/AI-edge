@@ -28,5 +28,5 @@ date: '2026-10-25'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · GVS5H: вопросы читателей к препринту](../_documents/originals/gvs5h-talk/gvs5h-talk.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · GVS5H: вопросы читателей к препринту](../_documents/originals/gvs5h-talk/gvs5h-talk.original.md) · [Перевод](../_documents/originals/gvs5h-talk/gvs5h-talk.ru.md)
 <!-- /source-ledger -->

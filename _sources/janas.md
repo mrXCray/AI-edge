@@ -28,5 +28,5 @@ date: '2026-10-12'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Janas: что говорят о моделях, которые читают с SSD на ходу](../_documents/originals/janas/janas.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Janas: что говорят о моделях, которые читают с SSD на ходу](../_documents/originals/janas/janas.original.md) · [Перевод](../_documents/originals/janas/janas.ru.md)
 <!-- /source-ledger -->

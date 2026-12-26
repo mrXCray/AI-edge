@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [WhatsApp MCP: поиск по своей переписке через ассистента](https://whatsapp.finereli.com/) | [Снимок страницы](../_documents/originals/whatsapp-mcp/whatsapp-mcp.original.md) | Нет | Полный текст | [whatsapp-mcp](whatsapp-mcp.md) | 2026-12-26 |
+| [WhatsApp MCP: поиск по своей переписке через ассистента](https://whatsapp.finereli.com/) | [Снимок страницы](../_documents/originals/whatsapp-mcp/whatsapp-mcp.original.md) · [Перевод](../_documents/originals/whatsapp-mcp/whatsapp-mcp.ru.md) | Нет | Полный текст | [whatsapp-mcp](whatsapp-mcp.md) | 2026-12-26 |

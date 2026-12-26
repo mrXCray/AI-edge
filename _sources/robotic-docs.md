@@ -28,5 +28,5 @@ Anthropic · en · 2026-12-26
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [support.claude.com](support.claude.com.md) · [Снимок · Как работают сборщики Anthropic и как их ограничить](../_documents/originals/robotic-docs/robotic-docs.original.md)
+[github.com](github.com.md) · [support.claude.com](support.claude.com.md) · [Снимок · Как работают сборщики Anthropic и как их ограничить](../_documents/originals/robotic-docs/robotic-docs.original.md) · [Перевод](../_documents/originals/robotic-docs/robotic-docs.ru.md)
 <!-- /source-ledger -->

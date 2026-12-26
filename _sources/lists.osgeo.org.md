@@ -17,7 +17,7 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Разработчики QGIS обсуждают запрет на вклад, написанный ИИ](https://lists.osgeo.org/pipermail/qgis-developer/2026-September/068547.html) | [Снимок страницы](../_documents/originals/qgis-ai/qgis-ai.original.md) | Нет | Полный текст | [qgis-ai](qgis-ai.md) | 2026-12-26 |
+| [Разработчики QGIS обсуждают запрет на вклад, написанный ИИ](https://lists.osgeo.org/pipermail/qgis-developer/2026-September/068547.html) | [Снимок страницы](../_documents/originals/qgis-ai/qgis-ai.original.md) · [Перевод](../_documents/originals/qgis-ai/qgis-ai.ru.md) | Нет | Полный текст | [qgis-ai](qgis-ai.md) | 2026-12-26 |
 | [068576.html](https://lists.osgeo.org/pipermail/qgis-developer/2026-September/068576.html) | Нет | Неизвестно | Ссылка на ресурс | [qgis-ai](qgis-ai.md) | — |
 | [068582.html](https://lists.osgeo.org/pipermail/qgis-developer/2026-September/068582.html) | Нет | Неизвестно | Ссылка на ресурс | [qgis-ai](qgis-ai.md) | — |
 | [068668.html](https://lists.osgeo.org/pipermail/qgis-developer/2026-October/068668.html) | Нет | Неизвестно | Ссылка на ресурс | [qgis-ai](qgis-ai.md) | — |

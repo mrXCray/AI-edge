@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [JevBench: рейтинг моделей решений](https://benchmarkheaven.com/jev-models) | [Снимок страницы](../_documents/originals/jevbench/jevbench.original.md) | Нет | Полный текст | [jevbench](jevbench.md) | 2026-12-26 |
+| [JevBench: рейтинг моделей решений](https://benchmarkheaven.com/jev-models) | [Снимок страницы](../_documents/originals/jevbench/jevbench.original.md) · [Перевод](../_documents/originals/jevbench/jevbench.ru.md) | Нет | Полный текст | [jevbench](jevbench.md) | 2026-12-26 |

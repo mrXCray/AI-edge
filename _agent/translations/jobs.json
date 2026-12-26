@@ -9080,7 +9080,7 @@
     },
     {
       "id": "needle",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/needle.md",
       "language": "en",
       "original_title": "Needle 3",
@@ -9091,22 +9091,23 @@
       "also_at": [
         "https://news.ycombinator.com/item?id=49748553"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/needle.ru.md",
+      "existing_translation": "_documents/originals/needle/needle.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/needle/needle.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:14:47+00:00",
       "retrieved_from": "https://cactuscompute.com/needle",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены.",
+        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "tinybrains",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/tinybrains.md",
       "language": "en",
       "original_title": "TinyBrains: introduction",
@@ -9118,22 +9119,23 @@
         "https://tinybrains.dev/docs/models/weight-classes.html",
         "https://news.ycombinator.com/item?id=49776523"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/tinybrains.ru.md",
+      "existing_translation": "_documents/originals/tinybrains/tinybrains.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/tinybrains/tinybrains.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:05+00:00",
       "retrieved_from": "https://tinybrains.dev/docs/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены.",
+        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "kev",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/kev.md",
       "language": "en",
       "original_title": "Kev-4B",
@@ -9142,22 +9144,23 @@
       "original_path": "_documents/originals/kev/kev.original.md",
       "sha256": "6fb9c228964dd0af66626ae81dfcce44be0f675d025be9b3f096761d9ac5cb44",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/kev.ru.md",
+      "existing_translation": "_documents/originals/kev/kev.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/kev/kev.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:41+00:00",
       "retrieved_from": "https://huggingface.co/jaredpalmer/kev-4b",
       "original_check": {
         "verdict": "complete",
-        "note": "Карточка модели на Hugging Face целиком. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Карточка модели на Hugging Face целиком. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "kev-talk",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/kev-talk.md",
       "language": "en",
       "original_title": "Kev: Tiny Jev-like family of decision models built on top of Qwen3.5",
@@ -9166,22 +9169,23 @@
       "original_path": "_documents/originals/kev-talk/kev-talk.original.md",
       "sha256": "afcf093351d941220e54e0942f63059faf0666cf02734cf816ae8e11d24c0e0f",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/kev-talk.ru.md",
+      "existing_translation": "_documents/originals/kev-talk/kev-talk.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/kev-talk/kev-talk.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:26+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49783999",
       "original_check": {
         "verdict": "complete",
-        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал.",
+        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "jevbench",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/jevbench.md",
       "language": "en",
       "original_title": "JevBench: decision model benchmark and leaderboard",
@@ -9192,22 +9196,23 @@
       "also_at": [
         "https://news.ycombinator.com/item?id=49800574"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/jevbench.ru.md",
+      "existing_translation": "_documents/originals/jevbench/jevbench.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/jevbench/jevbench.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:14:49+00:00",
       "retrieved_from": "https://benchmarkheaven.com/jev-models",
       "original_check": {
         "verdict": "complete",
-        "note": "Выдержка: на странице около 56 тысяч слов примечаний к 549 системам, сохранены пояснения и начало таблиц. Обсуждение на Hacker News — ответы автора и отзывы.",
+        "note": "Выдержка: на странице около 56 тысяч слов примечаний к 549 системам, сохранены пояснения и начало таблиц. Обсуждение на Hacker News — ответы автора и отзывы. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "esp32-cluster",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/esp32-cluster.md",
       "language": "en",
       "original_title": "ESP32S3 cluster running 1.58-bit (BitNet) Language model",
@@ -9216,22 +9221,23 @@
       "original_path": "_documents/originals/esp32-cluster/esp32-cluster.original.md",
       "sha256": "f53df881f5f48404bc009df1555facb20315187bcd66ab43556a93129a55995e",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/esp32-cluster.ru.md",
+      "existing_translation": "_documents/originals/esp32-cluster/esp32-cluster.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/esp32-cluster/esp32-cluster.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:26+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49884625",
       "original_check": {
         "verdict": "complete",
-        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "esp32-cluster-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/esp32-cluster-press.md",
       "language": "en",
       "original_title": "Running a 0.5B LLM on Seven ESP32-S3 Boards",
@@ -9240,22 +9246,23 @@
       "original_path": "_documents/originals/esp32-cluster-press/esp32-cluster-press.original.md",
       "sha256": "29561ca1bf29fedf952126981b33fc1336ef8ac887f48ac95adf1f39016400b0",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/esp32-cluster-press.ru.md",
+      "existing_translation": "_documents/originals/esp32-cluster-press/esp32-cluster-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/esp32-cluster-press/esp32-cluster-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://pinggy.io/blog/esp32_s3_bitnet_llm_cluster/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "opendlss",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/opendlss.md",
       "language": "en",
       "original_title": "OpenDLSS: A Vulkan Reimplementation of Nvidia's DLSS 5 Neural Rendering Network",
@@ -9264,22 +9271,23 @@
       "original_path": "_documents/originals/opendlss/opendlss.original.md",
       "sha256": "a7866ec2a0bd1f3abd5457f75473ea88da6596810c480ebe64506106cd896244",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/opendlss.ru.md",
+      "existing_translation": "_documents/originals/opendlss/opendlss.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/opendlss/opendlss.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:27+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49906100",
       "original_check": {
         "verdict": "complete",
-        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "opendlss-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/opendlss-press.md",
       "language": "en",
       "original_title": "NVIDIA DLSS 5 Gets Open-Source Vulkan Reimplementation, Runs on RTX 40 GPUs and Even in Web Browsers",
@@ -9288,22 +9296,23 @@
       "original_path": "_documents/originals/opendlss-press/opendlss-press.original.md",
       "sha256": "c6904c7e60060cfc5b2270ff83521bff968341c79c9b19e3721f8439544ffe24",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/opendlss-press.ru.md",
+      "existing_translation": "_documents/originals/opendlss-press/opendlss-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/opendlss-press/opendlss-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:05+00:00",
       "retrieved_from": "https://wccftech.com/nvidia-dlss-5-gets-open-source-vulkan-reimplementation-runs-on-rtx-40-gpus-and-even-in-web-browsers/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "ldraw-nova",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ldraw-nova.md",
       "language": "en",
       "original_title": "Show HN: Made an open-source Lego AI generator",
@@ -9312,22 +9321,23 @@
       "original_path": "_documents/originals/ldraw-nova/ldraw-nova.original.md",
       "sha256": "134837174d4de3d5aeab5140a6f8a7360ccb46a7e095906150881b45bb81c418",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ldraw-nova.ru.md",
+      "existing_translation": "_documents/originals/ldraw-nova/ldraw-nova.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ldraw-nova/ldraw-nova.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:27+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49937916",
       "original_check": {
         "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Добавлен текст страницы с примерами.",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Добавлен текст страницы с примерами. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "stillwet",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/stillwet.md",
       "language": "en",
       "original_title": "About stillwet",
@@ -9339,22 +9349,23 @@
         "https://stillwet.art/experiments/",
         "https://news.ycombinator.com/item?id=49928566"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/stillwet.ru.md",
+      "existing_translation": "_documents/originals/stillwet/stillwet.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/stillwet/stillwet.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:06+00:00",
       "retrieved_from": "https://stillwet.art/about/",
       "original_check": {
         "verdict": "complete",
-        "note": "Тексты двух страниц сайта и отзывы читателей Hacker News. Картины не сохранены, их описания оставлены.",
+        "note": "Тексты двух страниц сайта и отзывы читателей Hacker News. Картины не сохранены, их описания оставлены. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "scm",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/scm.md",
       "language": "en",
       "original_title": "Show HN: AI search for every photo and every frame of video on macOS",
@@ -9363,22 +9374,23 @@
       "original_path": "_documents/originals/scm/scm.original.md",
       "sha256": "d7209070585e87a177557adef4b2527ea8602f4aeeca6197cfd89533d5a3783a",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/scm.ru.md",
+      "existing_translation": "_documents/originals/scm/scm.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/scm/scm.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:27+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49952111",
       "original_check": {
         "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "strata",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/strata.md",
       "language": "en",
       "original_title": "Run Qwen 3.8 Flash Next (125B) on consumer hardware (RTX 4090) at 100T/s",
@@ -9387,22 +9399,23 @@
       "original_path": "_documents/originals/strata/strata.original.md",
       "sha256": "fb1205f9f2475ced5dee528472cdc2f2f6a0f8e86bf9829acd124ec71d4b6415",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/strata.ru.md",
+      "existing_translation": "_documents/originals/strata/strata.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/strata/strata.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:27+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49953495",
       "original_check": {
         "verdict": "complete",
-        "note": "Ссылку выложил участник форума, а не автор проекта. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Ссылку выложил участник форума, а не автор проекта. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "strata-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/strata-press.md",
       "language": "en",
       "original_title": "Run Qwen3.8-Flash-Next on a Gaming PC With Strata",
@@ -9411,22 +9424,23 @@
       "original_path": "_documents/originals/strata-press/strata-press.original.md",
       "sha256": "2f391df950cf117f7816181172895fbaf71d22624ba5dcc143550c40094fd325",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/strata-press.ru.md",
+      "existing_translation": "_documents/originals/strata-press/strata-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/strata-press/strata-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:05+00:00",
       "retrieved_from": "https://www.developersdigest.tech/blog/qwen-3-8-flash-next-strata-run-locally-2026",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Последняя правка издания — 8 октября.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Последняя правка издания — 8 октября. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "eleven-squares",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/eleven-squares.md",
       "language": "en",
       "original_title": "AI-assisted proof of optimal packing for 11 squares",
@@ -9435,22 +9449,23 @@
       "original_path": "_documents/originals/eleven-squares/eleven-squares.original.md",
       "sha256": "896696d4936c6f2a63ae9237dbbbb80fe9edd6444cafc2f3d9644ed5d49dab73",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/eleven-squares.ru.md",
+      "existing_translation": "_documents/originals/eleven-squares/eleven-squares.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/eleven-squares/eleven-squares.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:27+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49993121",
       "original_check": {
         "verdict": "complete",
-        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "eleven-squares-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/eleven-squares-press.md",
       "language": "en",
       "original_title": "AI models formally proved Walter Trump's 1979 square packing is optimal",
@@ -9459,22 +9474,23 @@
       "original_path": "_documents/originals/eleven-squares-press/eleven-squares-press.original.md",
       "sha256": "49fdb815d02fbd602737886b3bfce10fc438882dd934c1d0fd2f5457eec3d02a",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/eleven-squares-press.ru.md",
+      "existing_translation": "_documents/originals/eleven-squares-press/eleven-squares-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/eleven-squares-press/eleven-squares-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:06+00:00",
       "retrieved_from": "https://startupfortune.com/ai-models-formally-proved-walter-trumps-1979-square-packing-is-optimal/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "big-arrow",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/big-arrow.md",
       "language": "en",
       "original_title": "Show HN: Let your AI agents paint big arrows, boxes and text on your screen",
@@ -9483,22 +9499,23 @@
       "original_path": "_documents/originals/big-arrow/big-arrow.original.md",
       "sha256": "467cb4c2345af88311b3cb0cf737a670a4a167c3972ba1260c03c7368fe145ca",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/big-arrow.ru.md",
+      "existing_translation": "_documents/originals/big-arrow/big-arrow.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/big-arrow/big-arrow.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:28+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50018817",
       "original_check": {
         "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "talorys",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/talorys.md",
       "language": "en",
       "original_title": "Talorys – A self-hosted personal AI agent on Cloudflare's free tier",
@@ -9507,22 +9524,23 @@
       "original_path": "_documents/originals/talorys/talorys.original.md",
       "sha256": "3632735037e0a0a0ef44027cb45ea8178908be9784b57ddb50f04b6be3403c33",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/talorys.ru.md",
+      "existing_translation": "_documents/originals/talorys/talorys.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/talorys/talorys.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:28+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50031614",
       "original_check": {
         "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "talorys-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/talorys-press.md",
       "language": "en",
       "original_title": "Talorys: A Free Personal AI Agent on Cloudflare, and What 10,000 Neurons Buys",
@@ -9531,22 +9549,23 @@
       "original_path": "_documents/originals/talorys-press/talorys-press.original.md",
       "sha256": "030e771484e4259be5e0b6d8c74f8f92eacefb24db48fc88e3d9322aac89b0c2",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/talorys-press.ru.md",
+      "existing_translation": "_documents/originals/talorys-press/talorys-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/talorys-press/talorys-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://www.developersdigest.tech/blog/talorys-personal-ai-agent-cloudflare-free-tier-neurons-2026",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Издание само агента не запускало.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Издание само агента не запускало. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "betterwispr",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/betterwispr.md",
       "language": "en",
       "original_title": "Speak it messy. Send it clean.",
@@ -9557,22 +9576,23 @@
       "also_at": [
         "https://news.ycombinator.com/item?id=50042333"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/betterwispr.ru.md",
+      "existing_translation": "_documents/originals/betterwispr/betterwispr.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/betterwispr/betterwispr.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:14:47+00:00",
       "retrieved_from": "https://betterwispr.com/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены.",
+        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "janas",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/janas.md",
       "language": "en",
       "original_title": "Janas: Run LLMs larger than RAM by streaming experts from SSD",
@@ -9581,46 +9601,48 @@
       "original_path": "_documents/originals/janas/janas.original.md",
       "sha256": "95cbbabfe8c9e29e5ab5cd4240a1e3a784a6a4f9641e78070f0dd9b8018c9795",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/janas.ru.md",
+      "existing_translation": "_documents/originals/janas/janas.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/janas/janas.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:28+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50063717",
       "original_check": {
         "verdict": "complete",
-        "note": "Ссылку выложил участник форума, а не автор проекта. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Ссылку выложил участник форума, а не автор проекта. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "janas-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/janas-press.md",
       "language": "en",
       "original_title": "Janas-LLM: 37 tok/s From an 80B MoE on a 32GB Laptop — How SSD Streaming Works, and Its Honest Limits (2026)",
       "source_date": "2026-10-14",
       "source_url": "https://runaihome.com/blog/janas-llm-ssd-streaming-moe-80b-laptop-guide-2026/",
       "original_path": "_documents/originals/janas-press/janas-press.original.md",
-      "sha256": "6dec92ee5ad5cf83cb5fd5c0a6363cab2442df8385afa4926d0ba9f7969c0698",
+      "sha256": "4ade7ccbc66c8ee47b79f97a32e06627c5945a4f832311ca633058f75a71f13b",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/janas-press.ru.md",
+      "existing_translation": "_documents/originals/janas-press/janas-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/janas-press/janas-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://runaihome.com/blog/janas-llm-ssd-streaming-moe-80b-laptop-guide-2026/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. На странице есть партнёрские ссылки.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. На странице есть партнёрские ссылки. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "qgis-ai",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/qgis-ai.md",
       "language": "en",
       "original_title": "QGIS developers: a moratorium on AI contributions",
@@ -9633,22 +9655,23 @@
         "https://lists.osgeo.org/pipermail/qgis-developer/2026-September/068582.html",
         "https://lists.osgeo.org/pipermail/qgis-developer/2026-October/068668.html"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/qgis-ai.ru.md",
+      "existing_translation": "_documents/originals/qgis-ai/qgis-ai.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/qgis-ai/qgis-ai.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:17:40+00:00",
       "retrieved_from": "https://lists.osgeo.org/pipermail/qgis-developer/2026-September/068547.html",
       "original_check": {
         "verdict": "complete",
-        "note": "Письма открытой рассылки целиком, без цитат из предыдущих писем. Текст самого предложения на GitHub не прочитан.",
+        "note": "Письма открытой рассылки целиком, без цитат из предыдущих писем. Текст самого предложения на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "qgis-ai-talk",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/qgis-ai-talk.md",
       "language": "en",
       "original_title": "QGIS enacts moratorium on AI contributions",
@@ -9657,22 +9680,23 @@
       "original_path": "_documents/originals/qgis-ai-talk/qgis-ai-talk.original.md",
       "sha256": "f6b0c01171676689468e1af1805921a40ce7d43e628ab70b52d23b8589e039a4",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/qgis-ai-talk.ru.md",
+      "existing_translation": "_documents/originals/qgis-ai-talk/qgis-ai-talk.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/qgis-ai-talk/qgis-ai-talk.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50054751",
       "original_check": {
         "verdict": "complete",
-        "note": "Ссылку выложил участник форума, а не автор проекта. Отзывы читателей отобраны скриптом, имена опущены.",
+        "note": "Ссылку выложил участник форума, а не автор проекта. Отзывы читателей отобраны скриптом, имена опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "slopcode-oct",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/slopcode-oct.md",
       "language": "en",
       "original_title": "SlopCodeBench 10/2026 – Opus 5.5, Astra wins overall, xhigh considered harmful",
@@ -9681,22 +9705,23 @@
       "original_path": "_documents/originals/slopcode-oct/slopcode-oct.original.md",
       "sha256": "5e9ac830cf70fe957c936d4381a0d38ce22ad7ee3d6b1968a5f10f92f6e2860f",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/slopcode-oct.ru.md",
+      "existing_translation": "_documents/originals/slopcode-oct/slopcode-oct.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/slopcode-oct/slopcode-oct.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:28+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50108717",
       "original_check": {
         "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Отчёт на GitHub не прочитан.",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Отчёт на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "slopcode-oct-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/slopcode-oct-press.md",
       "language": "en",
       "original_title": "SlopCodeBench Oct 2026: XHigh Reasoning Hurts and Costs More",
@@ -9705,22 +9730,23 @@
       "original_path": "_documents/originals/slopcode-oct-press/slopcode-oct-press.original.md",
       "sha256": "d299eb11df344aec0f757a3413ed8e8e807c92768d88c50b7ff42eb6d55ad73a",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/slopcode-oct-press.ru.md",
+      "existing_translation": "_documents/originals/slopcode-oct-press/slopcode-oct-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/slopcode-oct-press/slopcode-oct-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:47+00:00",
       "retrieved_from": "https://byteiota.com/slopcodebench-oct-2026-xhigh-reasoning-hurts-and-costs-more/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Статья подписана программой-ботом издания, числа вторичны.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Статья подписана программой-ботом издания, числа вторичны. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "ps5lm",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ps5lm.md",
       "language": "en",
       "original_title": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
@@ -9729,46 +9755,48 @@
       "original_path": "_documents/originals/ps5lm/ps5lm.original.md",
       "sha256": "a09e2f1998aa1e82cc4d9b89904578d2931a539464df9351ce8cba53af48df82",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ps5lm.ru.md",
+      "existing_translation": "_documents/originals/ps5lm/ps5lm.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ps5lm/ps5lm.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:28+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50122431",
       "original_check": {
         "verdict": "complete",
-        "note": "Ссылку выложил участник форума, а не автор проекта. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Способы взлома приставки в книге не описаны.",
+        "note": "Ссылку выложил участник форума, а не автор проекта. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Способы взлома приставки в книге не описаны. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "ps5lm-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ps5lm-press.md",
       "language": "en",
       "original_title": "Jailbroken PS5s can now run local AI models at over 100+ tokens per second — fork of PS5LM goes native, hijacks the CPU, and accesses the GPU and more RAM",
       "source_date": "2026-10-16",
       "source_url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5s-can-now-run-local-ai-models-at-over-100-tokens-per-second-fork-of-ps5lm-goes-native-and-accesses-gpu-and-more-ram",
       "original_path": "_documents/originals/ps5lm-press/ps5lm-press.original.md",
-      "sha256": "add7c9d977712fc3e283937d7158fb9fba88b181263b33c1056a947e65bb5429",
+      "sha256": "b091172cc033d8373ca1f6100ccfc56e62c7e6799f6bf0bfa7c2cd2f1778c518",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ps5lm-press.ru.md",
+      "existing_translation": "_documents/originals/ps5lm-press/ps5lm-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ps5lm-press/ps5lm-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5s-can-now-run-local-ai-models-at-over-100-tokens-per-second-fork-of-ps5lm-goes-native-and-accesses-gpu-and-more-ram",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "llmspeed",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/llmspeed.md",
       "language": "en",
       "original_title": "How fast will your local model feel?",
@@ -9779,22 +9807,23 @@
       "also_at": [
         "https://news.ycombinator.com/item?id=50127979"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/llmspeed.ru.md",
+      "existing_translation": "_documents/originals/llmspeed/llmspeed.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/llmspeed/llmspeed.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:14:47+00:00",
       "retrieved_from": "https://llmspeed.dev/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены.",
+        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "whatsapp-mcp",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/whatsapp-mcp.md",
       "language": "en",
       "original_title": "Fully hosted WhatsApp MCP",
@@ -9805,22 +9834,23 @@
       "also_at": [
         "https://news.ycombinator.com/item?id=50145715"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/whatsapp-mcp.ru.md",
+      "existing_translation": "_documents/originals/whatsapp-mcp/whatsapp-mcp.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/whatsapp-mcp/whatsapp-mcp.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:14:47+00:00",
       "retrieved_from": "https://whatsapp.finereli.com/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены.",
+        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "sphinx-hook",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/sphinx-hook.md",
       "language": "en",
       "original_title": "Sphinx: a Git hook that asks what your code does",
@@ -9831,22 +9861,23 @@
       "also_at": [
         "https://news.ycombinator.com/item?id=50137950"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/sphinx-hook.ru.md",
+      "existing_translation": "_documents/originals/sphinx-hook/sphinx-hook.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/sphinx-hook/sphinx-hook.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:14:47+00:00",
       "retrieved_from": "https://sphinx-six-theta.vercel.app/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены.",
+        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "onkey",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/onkey.md",
       "language": "en",
       "original_title": "How OnKey works",
@@ -9858,22 +9889,23 @@
         "https://singonkey.app/docs/scoring/",
         "https://news.ycombinator.com/item?id=50195488"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/onkey.ru.md",
+      "existing_translation": "_documents/originals/onkey/onkey.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/onkey/onkey.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:05+00:00",
       "retrieved_from": "https://singonkey.app/docs/how-it-works/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены.",
+        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "gvs5h",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/gvs5h.md",
       "language": "en",
       "original_title": "GVS5H: Zero-Shot Self-Orchestration with Ledger-Based Control Improves Coding in Language Models",
@@ -9882,23 +9914,24 @@
       "original_path": "_documents/originals/gvs5h/gvs5h.original.pdf",
       "sha256": "88b6b82c879fef68cf7bd93dbb5d24a4c7910c0e53d84b689d3098431033c65c",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/gvs5h.ru.md",
+      "existing_translation": "_documents/originals/gvs5h/gvs5h.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/gvs5h/gvs5h.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://arxiv.org/pdf/2608.26480v2",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 19 страниц, лицензия CC BY 4.0. Текстовая версия сделана скриптом, таблицы и переносы исправлены, рисунки сохранены отдельно.",
+        "note": "PDF целиком, 19 страниц, лицензия CC BY 4.0. Текстовая версия сделана скриптом, таблицы и переносы исправлены, рисунки сохранены отдельно. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
       },
-      "pages": 19
+      "pages": 19,
+      "translated": "2026-12-26"
     },
     {
       "id": "gvs5h-talk",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/gvs5h-talk.md",
       "language": "en",
       "original_title": "Five Qwen3.8-27B models match Fable 5 Using GVS5H Harness",
@@ -9907,22 +9940,23 @@
       "original_path": "_documents/originals/gvs5h-talk/gvs5h-talk.original.md",
       "sha256": "0ee9b43cddeaa5d0fcae50adc115dc6ec455f08576ef0a30a3f8837ec58a2f37",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/gvs5h-talk.ru.md",
+      "existing_translation": "_documents/originals/gvs5h-talk/gvs5h-talk.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/gvs5h-talk/gvs5h-talk.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50228167",
       "original_check": {
         "verdict": "complete",
-        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал.",
+        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "hob",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/hob.md",
       "language": "en",
       "original_title": "Show HN: Hob - Open-source, on device alternative to Claude Cowork and ChatGPT",
@@ -9931,22 +9965,23 @@
       "original_path": "_documents/originals/hob/hob.original.md",
       "sha256": "fb318447e21f0950816e93e129f2a16c82bd61749a64661a93acfd37d2918c1c",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/hob.ru.md",
+      "existing_translation": "_documents/originals/hob/hob.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/hob/hob.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50246238",
       "original_check": {
         "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "doomformer",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/doomformer.md",
       "language": "en",
       "original_title": "Show HN: I Turned DOOM into a Transformer",
@@ -9955,22 +9990,23 @@
       "original_path": "_documents/originals/doomformer/doomformer.original.md",
       "sha256": "ee764ed4833e40c4b309f346c0f4ec7ba63a07483a3a12dd3f2e27c1e8149138",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/doomformer.ru.md",
+      "existing_translation": "_documents/originals/doomformer/doomformer.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/doomformer/doomformer.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50297697",
       "original_check": {
         "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "bootgpt",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/bootgpt.md",
       "language": "en",
       "original_title": "Show HN: A language model that lives in a boot sector",
@@ -9979,22 +10015,23 @@
       "original_path": "_documents/originals/bootgpt/bootgpt.original.md",
       "sha256": "c105bec808390c8c5da61b624db8b99b57a394c3f7241db07c97f18edd3c8f4e",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/bootgpt.ru.md",
+      "existing_translation": "_documents/originals/bootgpt/bootgpt.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/bootgpt/bootgpt.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50315782",
       "original_check": {
         "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "memdoor",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/memdoor.md",
       "language": "en",
       "original_title": "Five small models against a frontier model: the team-solve result",
@@ -10005,22 +10042,23 @@
       "also_at": [
         "https://news.ycombinator.com/item?id=50320995"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/memdoor.ru.md",
+      "existing_translation": "_documents/originals/memdoor/memdoor.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/memdoor/memdoor.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:20:42+00:00",
       "retrieved_from": "https://memdoor.ai/docs/team-solve",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены.",
+        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "llama-modchip",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/llama-modchip.md",
       "language": "en",
       "original_title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
@@ -10029,46 +10067,48 @@
       "original_path": "_documents/originals/llama-modchip/llama-modchip.original.md",
       "sha256": "375b708cb8c355f6f0482d4994e82a6a5b0150cbdd3b9fcd1a1b8ce1a6002a28",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/llama-modchip.ru.md",
+      "existing_translation": "_documents/originals/llama-modchip/llama-modchip.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/llama-modchip/llama-modchip.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50411961",
       "original_check": {
         "verdict": "complete",
-        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "llama-modchip-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/llama-modchip-press.md",
       "language": "en",
       "original_title": "A 284B Model on a 64GB CPU, No GPU",
       "source_date": "2026-11-11",
       "source_url": "https://sesamedisk.com/284b-model-64gb-cpu-no-gpu/",
       "original_path": "_documents/originals/llama-modchip-press/llama-modchip-press.original.md",
-      "sha256": "e4c6e2404390b1971af7b59269b73d6d598fbf68778542c485b918d2bf0dc521",
+      "sha256": "758d81de3120ced1308018b2350fc2d7ae7db3a65c4d89f7bb0aec1e946f9fee",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/llama-modchip-press.ru.md",
+      "existing_translation": "_documents/originals/llama-modchip-press/llama-modchip-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/llama-modchip-press/llama-modchip-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:06+00:00",
       "retrieved_from": "https://sesamedisk.com/284b-model-64gb-cpu-no-gpu/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Автор указан как программа издания, числа взяты из README проекта.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Автор указан как программа издания, числа взяты из README проекта. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "yogurt",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/yogurt.md",
       "language": "en",
       "original_title": "Show HN: Yogurt – Free, private, open-source alternative to Granola",
@@ -10077,22 +10117,23 @@
       "original_path": "_documents/originals/yogurt/yogurt.original.md",
       "sha256": "ea1aa1b5d2932da1c39eb039083790a1c2eea83f2f587297be2d8d78d8cda8b3",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/yogurt.ru.md",
+      "existing_translation": "_documents/originals/yogurt/yogurt.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/yogurt/yogurt.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50454625",
       "original_check": {
         "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "jax-deepseek",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/jax-deepseek.md",
       "language": "en",
       "original_title": "DeepSeek V3 in 190 lines of pure JAX",
@@ -10103,22 +10144,23 @@
       "also_at": [
         "https://news.ycombinator.com/item?id=50497589"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/jax-deepseek.ru.md",
+      "existing_translation": "_documents/originals/jax-deepseek/jax-deepseek.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/jax-deepseek/jax-deepseek.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:06+00:00",
       "retrieved_from": "https://vaibhaav.in/writing/deepseek-v3-jax/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены.",
+        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "worker755",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/worker755.md",
       "language": "en",
       "original_title": "Show HN: I built a game where you are an LLM's subagent",
@@ -10127,22 +10169,23 @@
       "original_path": "_documents/originals/worker755/worker755.original.md",
       "sha256": "85678bbd7d0d47c442f327dbda5ef6a61062f6505d88e04c6071db98f2d71cd9",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/worker755.ru.md",
+      "existing_translation": "_documents/originals/worker755/worker755.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/worker755/worker755.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50599762",
       "original_check": {
         "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "bare-qwen",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/bare-qwen.md",
       "language": "en",
       "original_title": "Bare Metal Qwen",
@@ -10151,22 +10194,23 @@
       "original_path": "_documents/originals/bare-qwen/bare-qwen.original.md",
       "sha256": "c66ab1e8ad8df92247e109a4fd56e716be69aa8350d23246e8f36201d8483759",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/bare-qwen.ru.md",
+      "existing_translation": "_documents/originals/bare-qwen/bare-qwen.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/bare-qwen/bare-qwen.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50648365",
       "original_check": {
         "verdict": "complete",
-        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "bare-qwen-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/bare-qwen-press.md",
       "language": "en",
       "original_title": "How to Run the llm.asm Chatbot OS in QEMU",
@@ -10175,22 +10219,23 @@
       "original_path": "_documents/originals/bare-qwen-press/bare-qwen-press.original.md",
       "sha256": "37ddceca968462ed88493c581e31676c54de55daf3206281157242ead9581afb",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/bare-qwen-press.ru.md",
+      "existing_translation": "_documents/originals/bare-qwen-press/bare-qwen-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/bare-qwen-press/bare-qwen-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://www.starryhope.com/linux/llm-asm-bare-metal-llm/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Издание само собрало и запустило проект.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Издание само собрало и запустило проект. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "artexpot",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/artexpot.md",
       "language": "en",
       "original_title": "Honeypots that hack the hacking agent back",
@@ -10199,22 +10244,23 @@
       "original_path": "_documents/originals/artexpot/artexpot.original.md",
       "sha256": "1fadfb8d3ab9fe9aafe81d9911914aa33c869c6096c5462dd9bb857d6239fb3e",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/artexpot.ru.md",
+      "existing_translation": "_documents/originals/artexpot/artexpot.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/artexpot/artexpot.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50752625",
       "original_check": {
         "verdict": "complete",
-        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "artexpot-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/artexpot-press.md",
       "language": "en",
       "original_title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -10223,96 +10269,100 @@
       "original_path": "_documents/originals/artexpot-press/artexpot-press.original.md",
       "sha256": "a305bd96739e67ff88a572b06f02a7975142fd784b21eec3f93058729b563c05",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/artexpot-press.ru.md",
+      "existing_translation": "_documents/originals/artexpot-press/artexpot-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/artexpot-press/artexpot-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:06+00:00",
       "retrieved_from": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "ui-smells",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ui-smells.md",
       "language": "en",
       "original_title": "LLM UI smells and how to avoid them",
       "source_date": "2026-12-06",
       "source_url": "https://news.ycombinator.com/item?id=50783703",
       "original_path": "_documents/originals/ui-smells/ui-smells.original.md",
-      "sha256": "25114e6a161a1272106ef754fa6d3253b09d2b237d841e0e521f93747c88d0dc",
+      "sha256": "e293e255385b63c0b3d987daf1fe690968a75c01b41ea24a1cd576cdf0b43a33",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ui-smells.ru.md",
+      "existing_translation": "_documents/originals/ui-smells/ui-smells.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ui-smells/ui-smells.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:31+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50783703",
       "original_check": {
         "verdict": "complete",
-        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Сам список на GitHub Gist не прочитан.",
+        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Сам список на GitHub Gist не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "ui-smells-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ui-smells-press.md",
       "language": "en",
       "original_title": "LLM UI Smells & How to Avoid Them",
       "source_date": "2026-12-07",
       "source_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
       "original_path": "_documents/originals/ui-smells-press/ui-smells-press.original.md",
-      "sha256": "283693dc7b2bea48b5af46e6c2b7ca905ece6c90f17f6807ca5a2a7e13e6785e",
+      "sha256": "0c00038727d9c21a1f60c7d66484f58a5c4005f89e980093d1eb3224391e82e7",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ui-smells-press.ru.md",
+      "existing_translation": "_documents/originals/ui-smells-press/ui-smells-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ui-smells-press/ui-smells-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "no-slop-ui",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/no-slop-ui.md",
       "language": "en",
       "original_title": "No Slop UI",
       "source_date": "2026-12-12",
       "source_url": "https://no-slop-ui.dev/",
       "original_path": "_documents/originals/no-slop-ui/no-slop-ui.original.md",
-      "sha256": "2ce367332b72738e34a8eb2675e95556e7f80e7a731b43a378cce5bd4341ffc9",
+      "sha256": "ad6666b7551d2a162acd9e15a66865db331a8b51f8c345d55f929b007cf900b1",
       "also_at": [
         "https://news.ycombinator.com/item?id=50865101"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/no-slop-ui.ru.md",
+      "existing_translation": "_documents/originals/no-slop-ui/no-slop-ui.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/no-slop-ui/no-slop-ui.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:14:47+00:00",
       "retrieved_from": "https://no-slop-ui.dev/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены.",
+        "note": "Текст страницы автора и обсуждение на Hacker News. Имена других участников опущены. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "grad",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/grad.md",
       "language": "en",
       "original_title": "Show HN: Grad – open-source post-training stack for developers",
@@ -10321,22 +10371,23 @@
       "original_path": "_documents/originals/grad/grad.original.md",
       "sha256": "328edbf4ce00b15384fa41b3d0e1206b00cca06a4de3d04cf6c1c4f2311e1e8a",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/grad.ru.md",
+      "existing_translation": "_documents/originals/grad/grad.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/grad/grad.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50893397",
       "original_check": {
         "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "amda",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/amda.md",
       "language": "en",
       "original_title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
@@ -10345,22 +10396,23 @@
       "original_path": "_documents/originals/amda/amda.original.md",
       "sha256": "767fde8b81a148b45f7a9bed74505ed7ece2ea4d190dc9ed92e1ef0253814094",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/amda.ru.md",
+      "existing_translation": "_documents/originals/amda/amda.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/amda/amda.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50906026",
       "original_check": {
         "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "opensky",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/opensky.md",
       "language": "en",
       "original_title": "Opensky – Open-source alternative to OpenAI Skydive",
@@ -10369,22 +10421,23 @@
       "original_path": "_documents/originals/opensky/opensky.original.md",
       "sha256": "8f5c6011024a493784cee84f5b25a29e877f7ccdf555a0008821e4fd1c0bcdcc",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/opensky.ru.md",
+      "existing_translation": "_documents/originals/opensky/opensky.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/opensky/opensky.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50920909",
       "original_check": {
         "verdict": "complete",
-        "note": "Ссылку выложил участник форума, а не автор проекта. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Ссылку выложил участник форума, а не автор проекта. Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "opensky-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/opensky-press.md",
       "language": "en",
       "original_title": "Opensky launches as MIT-licensed open source alternative to OpenAI’s Skydive agent",
@@ -10393,22 +10446,23 @@
       "original_path": "_documents/originals/opensky-press/opensky-press.original.md",
       "sha256": "2b79552d5ce9d349119974772d9f46e9f43a1d9564f9a991c1447475e40451d5",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/opensky-press.ru.md",
+      "existing_translation": "_documents/originals/opensky-press/opensky-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/opensky-press/opensky-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://fosspost.org/news/opensky-launches-as-mit-licensed-open-source-alternative-to-openais-skydive-agent/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "divemakeup",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/divemakeup.md",
       "language": "en",
       "original_title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
@@ -10417,22 +10471,23 @@
       "original_path": "_documents/originals/divemakeup/divemakeup.original.md",
       "sha256": "3f8f023f030dc67b4634415c85edde2987dbf870ff80c3296f7606f72ce72bb9",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/divemakeup.ru.md",
+      "existing_translation": "_documents/originals/divemakeup/divemakeup.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/divemakeup/divemakeup.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:31+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50947359",
       "original_check": {
         "verdict": "complete",
-        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "divemakeup-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/divemakeup-press.md",
       "language": "en",
       "original_title": "New open-source OpenAI Skydive alternative is just 30 MB, runs natively on Mac and Windows",
@@ -10441,22 +10496,23 @@
       "original_path": "_documents/originals/divemakeup-press/divemakeup-press.original.md",
       "sha256": "8a71d9de9ca5acbfc292935ac29e8fc75b44ab30f14ddd045b42ae02433116b0",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/divemakeup-press.ru.md",
+      "existing_translation": "_documents/originals/divemakeup-press/divemakeup-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/divemakeup-press/divemakeup-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://www.notebookcheck.net/New-open-source-OpenAI-Skydive-alternative-is-just-30-MB-runs-natively-on-Mac-and-Windows.1482396.0.html",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "mitnc",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/mitnc.md",
       "language": "en",
       "original_title": "MIT + NO CLAUDE License (MITNC-1.0)",
@@ -10465,22 +10521,23 @@
       "original_path": "_documents/originals/mitnc/mitnc.original.md",
       "sha256": "4487680e6e24761077cf6f197f0990a713c83b5e0421070c9987c9f31c694d9f",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/mitnc.ru.md",
+      "existing_translation": "_documents/originals/mitnc/mitnc.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/mitnc/mitnc.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:32+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50966598",
       "original_check": {
         "verdict": "complete",
-        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Обсуждение на Hacker News: отзывы читателей отобраны скриптом, имена опущены. Автор проекта в нём не участвовал или почти не участвовал. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "mitnc-press",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/mitnc-press.md",
       "language": "en",
       "original_title": "How Anthropic's LLM Research Block Led to the MIT + NO CLAUDE License",
@@ -10491,22 +10548,23 @@
       "also_at": [
         "https://mitncpulse.dev/"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/mitnc-press.ru.md",
+      "existing_translation": "_documents/originals/mitnc-press/mitnc-press.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/mitnc-press/mitnc-press.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:06+00:00",
       "retrieved_from": "https://lilting.ch/en/articles/mitnc-no-claude-license",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов.",
+        "note": "Текст статьи целиком, без меню, рекламы и анонсов других материалов. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "robotic",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/robotic.md",
       "language": "en",
       "original_title": "Block Anthropic traffic from your websites",
@@ -10515,46 +10573,48 @@
       "original_path": "_documents/originals/robotic/robotic.original.md",
       "sha256": "1f310e778b72dbd63e1f1e486b8d0724f7ce3b2a48e52d2f99a6631370f8ccd5",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/robotic.ru.md",
+      "existing_translation": "_documents/originals/robotic/robotic.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/robotic/robotic.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:32+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50976255",
       "original_check": {
         "verdict": "complete",
-        "note": "Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан.",
+        "note": "Отзывы читателей отобраны скриптом, имена опущены. Репозиторий проекта на GitHub не прочитан. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "robotic-docs",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/robotic-docs.md",
       "language": "en",
       "original_title": "Does Anthropic crawl data from the web, and how can site owners block the crawler?",
       "source_date": "2026-12-26",
       "source_url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
       "original_path": "_documents/originals/robotic-docs/robotic-docs.original.md",
-      "sha256": "b6656b230ca8835149db3881e4a45b15dbef11139cc48902287e653f7f65fbec",
+      "sha256": "1c399cb80c9c0f333ccbec1234cd1b56335608c0750d6f1b6dd7a154d4fce34d",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/robotic-docs.ru.md",
+      "existing_translation": "_documents/originals/robotic-docs/robotic-docs.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/robotic-docs/robotic-docs.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст справочной статьи целиком. Датирован днём сохранения: дата правки на странице не указана.",
+        "note": "Текст справочной статьи целиком. Датирован днём сохранения: дата правки на странице не указана. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "open-models-start",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/open-models-start.md",
       "language": "en",
       "original_title": "Getting Started with Open Models",
@@ -10563,22 +10623,23 @@
       "original_path": "_documents/originals/open-models-start/open-models-start.original.md",
       "sha256": "03a906bf22a5a87da2595c8a9d5f2bb007501edf670b6c6cbd27d6db6ec4674f",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/open-models-start.ru.md",
+      "existing_translation": "_documents/originals/open-models-start/open-models-start.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/open-models-start/open-models-start.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:13:31+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50991550",
       "original_check": {
         "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Само руководство на GitHub Gist не прочитано.",
+        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Само руководство на GitHub Gist не прочитано. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     },
     {
       "id": "hn-sentiment",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/hn-sentiment.md",
       "language": "en",
       "original_title": "Hacker News sentiment towards AI labs",
@@ -10589,18 +10650,19 @@
       "also_at": [
         "https://news.ycombinator.com/item?id=51026332"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/hn-sentiment.ru.md",
+      "existing_translation": "_documents/originals/hn-sentiment/hn-sentiment.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/hn-sentiment/hn-sentiment.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-26T20:19:20+00:00",
       "retrieved_from": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы, все таблицы и отзывы с Hacker News. Графики сняты с экрана.",
+        "note": "Текст страницы, все таблицы и отзывы с Hacker News. Графики сняты с экрана. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
         "checked": "2026-12-26"
-      }
+      },
+      "translated": "2026-12-26"
     }
   ]
 }

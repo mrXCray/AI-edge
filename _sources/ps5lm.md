@@ -28,5 +28,5 @@ date: '2026-10-16'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · PS5LM: что говорят о языковых моделях на взломанной PlayStation 5](../_documents/originals/ps5lm/ps5lm.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · PS5LM: что говорят о языковых моделях на взломанной PlayStation 5](../_documents/originals/ps5lm/ps5lm.original.md) · [Перевод](../_documents/originals/ps5lm/ps5lm.ru.md)
 <!-- /source-ledger -->

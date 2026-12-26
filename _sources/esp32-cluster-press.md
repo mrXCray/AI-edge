@@ -28,5 +28,5 @@ Pinggy · en · 2026-09-29
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [pinggy.io](pinggy.io.md) · [Снимок · Как языковая модель на 0,5 млрд параметров работает на семи платах ESP32-S3](../_documents/originals/esp32-cluster-press/esp32-cluster-press.original.md)
+[github.com](github.com.md) · [pinggy.io](pinggy.io.md) · [Снимок · Как языковая модель на 0,5 млрд параметров работает на семи платах ESP32-S3](../_documents/originals/esp32-cluster-press/esp32-cluster-press.original.md) · [Перевод](../_documents/originals/esp32-cluster-press/esp32-cluster-press.ru.md)
 <!-- /source-ledger -->

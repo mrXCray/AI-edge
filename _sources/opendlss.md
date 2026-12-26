@@ -28,5 +28,5 @@ date: '2026-09-30'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · OpenDLSS: что говорят об открытой копии сети DLSS 5](../_documents/originals/opendlss/opendlss.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · OpenDLSS: что говорят об открытой копии сети DLSS 5](../_documents/originals/opendlss/opendlss.original.md) · [Перевод](../_documents/originals/opendlss/opendlss.ru.md)
 <!-- /source-ledger -->

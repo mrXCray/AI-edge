@@ -28,5 +28,5 @@ Developers Digest · en · 2026-10-04
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [www.developersdigest.tech](www.developersdigest.tech.md) · [Снимок · Как запустить Qwen3.8-Flash-Next на игровом компьютере через Strata](../_documents/originals/strata-press/strata-press.original.md)
+[github.com](github.com.md) · [www.developersdigest.tech](www.developersdigest.tech.md) · [Снимок · Как запустить Qwen3.8-Flash-Next на игровом компьютере через Strata](../_documents/originals/strata-press/strata-press.original.md) · [Перевод](../_documents/originals/strata-press/strata-press.ru.md)
 <!-- /source-ledger -->

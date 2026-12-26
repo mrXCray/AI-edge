@@ -28,5 +28,5 @@ rociiu · en · 2026-10-10
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Talorys: личный агент в своём аккаунте Cloudflare](../_documents/originals/talorys/talorys.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Talorys: личный агент в своём аккаунте Cloudflare](../_documents/originals/talorys/talorys.original.md) · [Перевод](../_documents/originals/talorys/talorys.ru.md)
 <!-- /source-ledger -->

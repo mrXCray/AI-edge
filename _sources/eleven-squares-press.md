@@ -28,5 +28,5 @@ Walter Schulze · Startup Fortune · en · 2026-10-07
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [startupfortune.com](startupfortune.com.md) · [Снимок · Упаковка одиннадцати квадратов 1979 года оказалась наилучшей: доказательство проверил Lean](../_documents/originals/eleven-squares-press/eleven-squares-press.original.md)
+[github.com](github.com.md) · [startupfortune.com](startupfortune.com.md) · [Снимок · Упаковка одиннадцати квадратов 1979 года оказалась наилучшей: доказательство проверил Lean](../_documents/originals/eleven-squares-press/eleven-squares-press.original.md) · [Перевод](../_documents/originals/eleven-squares-press/eleven-squares-press.ru.md)
 <!-- /source-ledger -->

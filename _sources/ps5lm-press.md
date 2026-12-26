@@ -28,5 +28,5 @@ Jhet Borja · Tom’s Hardware · en · 2026-10-16
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [www.tomshardware.com](www.tomshardware.com.md) · [Снимок · Взломанные PS5 запускают локальные модели быстрее 100 токенов в секунду](../_documents/originals/ps5lm-press/ps5lm-press.original.md)
+[github.com](github.com.md) · [www.tomshardware.com](www.tomshardware.com.md) · [Снимок · Взломанные PS5 запускают локальные модели быстрее 100 токенов в секунду](../_documents/originals/ps5lm-press/ps5lm-press.original.md) · [Перевод](../_documents/originals/ps5lm-press/ps5lm-press.ru.md)
 <!-- /source-ledger -->

@@ -28,5 +28,5 @@ date: '2026-12-19'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Лицензия MITNC: спор о запрете для одной компании](../_documents/originals/mitnc/mitnc.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Лицензия MITNC: спор о запрете для одной компании](../_documents/originals/mitnc/mitnc.original.md) · [Перевод](../_documents/originals/mitnc/mitnc.ru.md)
 <!-- /source-ledger -->

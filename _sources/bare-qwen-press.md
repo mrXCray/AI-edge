@@ -28,5 +28,5 @@ Jim Mendenhall · Starry Hope · en · 2026-12-05
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [www.starryhope.com](www.starryhope.com.md) · [Снимок · llm.asm на деле: сборка и запуск чат-системы в 29 КБ](../_documents/originals/bare-qwen-press/bare-qwen-press.original.md)
+[github.com](github.com.md) · [www.starryhope.com](www.starryhope.com.md) · [Снимок · llm.asm на деле: сборка и запуск чат-системы в 29 КБ](../_documents/originals/bare-qwen-press/bare-qwen-press.original.md) · [Перевод](../_documents/originals/bare-qwen-press/bare-qwen-press.ru.md)
 <!-- /source-ledger -->

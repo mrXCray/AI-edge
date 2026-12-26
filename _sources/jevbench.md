@@ -29,5 +29,5 @@ Benchmark Heaven · en · 2026-09-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[benchmarkheaven.com](benchmarkheaven.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · JevBench: рейтинг моделей решений](../_documents/originals/jevbench/jevbench.original.md)
+[benchmarkheaven.com](benchmarkheaven.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · JevBench: рейтинг моделей решений](../_documents/originals/jevbench/jevbench.original.md) · [Перевод](../_documents/originals/jevbench/jevbench.ru.md)
 <!-- /source-ledger -->

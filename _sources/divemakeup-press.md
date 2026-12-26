@@ -28,5 +28,5 @@ Anubhav Sharma · Notebookcheck · en · 2026-12-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [www.notebookcheck.net](www.notebookcheck.net.md) · [Снимок · Замена Skydive размером 30 МБ работает на Mac и Windows](../_documents/originals/divemakeup-press/divemakeup-press.original.md)
+[github.com](github.com.md) · [www.notebookcheck.net](www.notebookcheck.net.md) · [Снимок · Замена Skydive размером 30 МБ работает на Mac и Windows](../_documents/originals/divemakeup-press/divemakeup-press.original.md) · [Перевод](../_documents/originals/divemakeup-press/divemakeup-press.ru.md)
 <!-- /source-ledger -->

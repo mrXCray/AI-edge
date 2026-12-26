@@ -28,5 +28,5 @@ date: '2026-12-20'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Robotic: как владельцы сайтов спорят о блокировке роботов Anthropic](../_documents/originals/robotic/robotic.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Robotic: как владельцы сайтов спорят о блокировке роботов Anthropic](../_documents/originals/robotic/robotic.original.md) · [Перевод](../_documents/originals/robotic/robotic.ru.md)
 <!-- /source-ledger -->

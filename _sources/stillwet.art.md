@@ -17,6 +17,6 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Still Wet: языковые модели пишут картины в симуляторе масла](https://stillwet.art/about/) | [Снимок страницы](../_documents/originals/stillwet/stillwet.original.md) | Нет | Полный текст | [stillwet](stillwet.md) | 2026-12-26 |
+| [Still Wet: языковые модели пишут картины в симуляторе масла](https://stillwet.art/about/) | [Снимок страницы](../_documents/originals/stillwet/stillwet.original.md) · [Перевод](../_documents/originals/stillwet/stillwet.ru.md) | Нет | Полный текст | [stillwet](stillwet.md) | 2026-12-26 |
 | [experiments](https://stillwet.art/experiments/) | Нет | Неизвестно | Ссылка на ресурс | [stillwet](stillwet.md) | — |
 | [stillwet.art](https://stillwet.art/) | Нет | Неизвестно | Ссылка на ресурс | [stillwet](stillwet.md) | — |

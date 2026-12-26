@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [LLMSpeed: справочник скорости локальных моделей](https://llmspeed.dev/) | [Снимок страницы](../_documents/originals/llmspeed/llmspeed.original.md) | Нет | Полный текст | [llmspeed](llmspeed.md) | 2026-12-26 |
+| [LLMSpeed: справочник скорости локальных моделей](https://llmspeed.dev/) | [Снимок страницы](../_documents/originals/llmspeed/llmspeed.original.md) · [Перевод](../_documents/originals/llmspeed/llmspeed.ru.md) | Нет | Полный текст | [llmspeed](llmspeed.md) | 2026-12-26 |

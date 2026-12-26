@@ -29,5 +29,5 @@ No Slop UI · en · 2026-12-12
 <!-- source-ledger -->
 ## Копии и доступ
 
-[news.ycombinator.com](news.ycombinator.com.md) · [no-slop-ui.dev](no-slop-ui.dev.md) · [Снимок · No Slop UI: навык, который учит агента обычному интерфейсу](../_documents/originals/no-slop-ui/no-slop-ui.original.md)
+[news.ycombinator.com](news.ycombinator.com.md) · [no-slop-ui.dev](no-slop-ui.dev.md) · [Снимок · No Slop UI: навык, который учит агента обычному интерфейсу](../_documents/originals/no-slop-ui/no-slop-ui.original.md) · [Перевод](../_documents/originals/no-slop-ui/no-slop-ui.ru.md)
 <!-- /source-ledger -->

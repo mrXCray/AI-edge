@@ -28,5 +28,5 @@ dhorthy · HumanLayer · en · 2026-10-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · SlopCodeBench за октябрь: пост автора и вопросы читателей](../_documents/originals/slopcode-oct/slopcode-oct.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · SlopCodeBench за октябрь: пост автора и вопросы читателей](../_documents/originals/slopcode-oct/slopcode-oct.original.md) · [Перевод](../_documents/originals/slopcode-oct/slopcode-oct.ru.md)
 <!-- /source-ledger -->

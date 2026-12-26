@@ -4,8 +4,6 @@ By [Chany Chen · RunAIHome Editorial](https://runaihome.com/about/#editorial-te
 
 Independent technical guide. May include affiliate links ([disclosure](https://runaihome.com/privacy/)).
 
-janas-llmssd-streamingmoeqwen3-nextlocal-llmlaptop-ai
-
 **TL;DR**: Janas-LLM is a GPL-3.0 C engine that runs the 48.4 GB Qwen3-Next-80B-A3B at 24 tok/s (37 tok/s with drafts) on a 32 GB laptop by streaming MoE experts from the NVMe SSD — the same model llama.cpp writes at 2.8 tok/s on identical hardware. The catch: one developer, one tested machine, and the README calls it “an experiment, not a product.”
 
 |  | Janas-LLM on your laptop | Used RTX 3090 24GB | Strata on a 12GB GPU |

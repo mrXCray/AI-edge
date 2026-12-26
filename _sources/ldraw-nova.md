@@ -28,5 +28,5 @@ antelocnova · en · 2026-10-02
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · LDraw Nova: модель собирает конструкции из деталей LEGO](../_documents/originals/ldraw-nova/ldraw-nova.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · LDraw Nova: модель собирает конструкции из деталей LEGO](../_documents/originals/ldraw-nova/ldraw-nova.original.md) · [Перевод](../_documents/originals/ldraw-nova/ldraw-nova.ru.md)
 <!-- /source-ledger -->

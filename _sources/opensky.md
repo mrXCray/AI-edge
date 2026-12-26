@@ -28,5 +28,5 @@ date: '2026-12-16'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Opensky: что говорят об открытой замене Skydive](../_documents/originals/opensky/opensky.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Opensky: что говорят об открытой замене Skydive](../_documents/originals/opensky/opensky.original.md) · [Перевод](../_documents/originals/opensky/opensky.ru.md)
 <!-- /source-ledger -->

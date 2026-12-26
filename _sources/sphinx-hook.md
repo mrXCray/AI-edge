@@ -29,5 +29,5 @@ critiquebrowser · en · 2026-10-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [sphinx-six-theta.vercel.app](sphinx-six-theta.vercel.app.md) · [Снимок · Sphinx: перед отправкой кода программист отвечает на вопрос о нём](../_documents/originals/sphinx-hook/sphinx-hook.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [sphinx-six-theta.vercel.app](sphinx-six-theta.vercel.app.md) · [Снимок · Sphinx: перед отправкой кода программист отвечает на вопрос о нём](../_documents/originals/sphinx-hook/sphinx-hook.original.md) · [Перевод](../_documents/originals/sphinx-hook/sphinx-hook.ru.md)
 <!-- /source-ledger -->

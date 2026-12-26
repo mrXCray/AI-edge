@@ -28,5 +28,5 @@ james_impliu · en · 2026-12-14
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Grad: дообучение маленьких моделей на записях своих систем](../_documents/originals/grad/grad.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Grad: дообучение маленьких моделей на записях своих систем](../_documents/originals/grad/grad.original.md) · [Перевод](../_documents/originals/grad/grad.ru.md)
 <!-- /source-ledger -->

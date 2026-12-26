@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [BetterWispr: диктовка на Mac без подписки](https://betterwispr.com/) | [Снимок страницы](../_documents/originals/betterwispr/betterwispr.original.md) | Нет | Полный текст | [betterwispr](betterwispr.md) | 2026-12-26 |
+| [BetterWispr: диктовка на Mac без подписки](https://betterwispr.com/) | [Снимок страницы](../_documents/originals/betterwispr/betterwispr.original.md) · [Перевод](../_documents/originals/betterwispr/betterwispr.ru.md) | Нет | Полный текст | [betterwispr](betterwispr.md) | 2026-12-26 |

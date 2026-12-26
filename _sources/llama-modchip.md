@@ -28,5 +28,5 @@ date: '2026-11-08'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · llama-modchip: что говорят о модели на 284 млрд параметров в 64 ГБ памяти](../_documents/originals/llama-modchip/llama-modchip.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · llama-modchip: что говорят о модели на 284 млрд параметров в 64 ГБ памяти](../_documents/originals/llama-modchip/llama-modchip.original.md) · [Перевод](../_documents/originals/llama-modchip/llama-modchip.ru.md)
 <!-- /source-ledger -->

@@ -29,5 +29,5 @@ BetterWispr · en · 2026-10-11
 <!-- source-ledger -->
 ## Копии и доступ
 
-[betterwispr.com](betterwispr.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · BetterWispr: диктовка на Mac без подписки](../_documents/originals/betterwispr/betterwispr.original.md)
+[betterwispr.com](betterwispr.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · BetterWispr: диктовка на Mac без подписки](../_documents/originals/betterwispr/betterwispr.original.md) · [Перевод](../_documents/originals/betterwispr/betterwispr.ru.md)
 <!-- /source-ledger -->

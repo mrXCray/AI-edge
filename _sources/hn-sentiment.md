@@ -29,5 +29,5 @@ Adrian Krebs · en · 2026-12-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[news.ycombinator.com](news.ycombinator.com.md) · [www.adriankrebs.ch](www.adriankrebs.ch.md) · [Снимок · Как на Hacker News относятся к лабораториям и моделям](../_documents/originals/hn-sentiment/hn-sentiment.original.md)
+[news.ycombinator.com](news.ycombinator.com.md) · [www.adriankrebs.ch](www.adriankrebs.ch.md) · [Снимок · Как на Hacker News относятся к лабораториям и моделям](../_documents/originals/hn-sentiment/hn-sentiment.original.md) · [Перевод](../_documents/originals/hn-sentiment/hn-sentiment.ru.md)
 <!-- /source-ledger -->

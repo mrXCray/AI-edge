@@ -28,5 +28,5 @@ Christian · Frigade · en · 2026-10-26
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Hob: помощник по файлам на локальных моделях](../_documents/originals/hob/hob.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Hob: помощник по файлам на локальных моделях](../_documents/originals/hob/hob.original.md) · [Перевод](../_documents/originals/hob/hob.ru.md)
 <!-- /source-ledger -->

@@ -29,5 +29,5 @@ Vaibhaav Tiwari · en · 2026-11-14
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [vaibhaav.in](vaibhaav.in.md) · [Снимок · DeepSeek V3 в 190 строках чистого JAX](../_documents/originals/jax-deepseek/jax-deepseek.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [vaibhaav.in](vaibhaav.in.md) · [Снимок · DeepSeek V3 в 190 строках чистого JAX](../_documents/originals/jax-deepseek/jax-deepseek.original.md) · [Перевод](../_documents/originals/jax-deepseek/jax-deepseek.ru.md)
 <!-- /source-ledger -->

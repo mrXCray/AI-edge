@@ -31,5 +31,5 @@ date: '2026-09-15'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [lists.osgeo.org](lists.osgeo.org.md) · [Снимок · Разработчики QGIS обсуждают запрет на вклад, написанный ИИ](../_documents/originals/qgis-ai/qgis-ai.original.md)
+[github.com](github.com.md) · [lists.osgeo.org](lists.osgeo.org.md) · [Снимок · Разработчики QGIS обсуждают запрет на вклад, написанный ИИ](../_documents/originals/qgis-ai/qgis-ai.original.md) · [Перевод](../_documents/originals/qgis-ai/qgis-ai.ru.md)
 <!-- /source-ledger -->

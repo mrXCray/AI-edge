@@ -29,5 +29,5 @@ guregodevo · Memdoor · en · 2026-10-31
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [memdoor.ai](memdoor.ai.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Memdoor повторил схему GVS5H: 9,8 из 10 против 8,0 у Fable 5](../_documents/originals/memdoor/memdoor.original.md)
+[github.com](github.com.md) · [memdoor.ai](memdoor.ai.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Memdoor повторил схему GVS5H: 9,8 из 10 против 8,0 у Fable 5](../_documents/originals/memdoor/memdoor.original.md) · [Перевод](../_documents/originals/memdoor/memdoor.ru.md)
 <!-- /source-ledger -->

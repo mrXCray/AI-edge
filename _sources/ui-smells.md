@@ -28,5 +28,5 @@ date: '2026-12-06'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[gist.github.com](gist.github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Приметы интерфейсов, сделанных моделью: спор о вкусе](../_documents/originals/ui-smells/ui-smells.original.md)
+[gist.github.com](gist.github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Приметы интерфейсов, сделанных моделью: спор о вкусе](../_documents/originals/ui-smells/ui-smells.original.md) · [Перевод](../_documents/originals/ui-smells/ui-smells.ru.md)
 <!-- /source-ledger -->

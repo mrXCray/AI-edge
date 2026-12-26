@@ -29,5 +29,5 @@ Cactus Compute · en · 2026-09-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[cactuscompute.com](cactuscompute.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Needle 3: модель вызова функций на 121 млн параметров для телефонов и микроконтроллеров](../_documents/originals/needle/needle.original.md)
+[cactuscompute.com](cactuscompute.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Needle 3: модель вызова функций на 121 млн параметров для телефонов и микроконтроллеров](../_documents/originals/needle/needle.original.md) · [Перевод](../_documents/originals/needle/needle.ru.md)
 <!-- /source-ledger -->

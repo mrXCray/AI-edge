@@ -117,7 +117,7 @@ generated_by: domains.py
 | [embeddinggemma-2](https://huggingface.co/google/embeddinggemma-2) | Нет | Нет | Данные импортированы | [в книге](../catalog/models/2026-W41.md) | 2026-12-19 |
 | [mesm-tts](https://huggingface.co/mesmertech/mesm-tts) | Нет | Неизвестно | Ссылка на ресурс | [mesmer-tts](mesmer-tts.md) | — |
 | [qwen3-4b-deslop-v4](https://huggingface.co/erikkannike/qwen3-4b-deslop-v4) | Нет | Неизвестно | Ссылка на ресурс | [deslop](deslop.md) | — |
-| [Kev-4B: открытая модель решений, совместимая с API Jev](https://huggingface.co/jaredpalmer/kev-4b) | [Снимок страницы](../_documents/originals/kev/kev.original.md) | Нет | Полный текст | [kev](kev.md) | 2026-12-26 |
+| [Kev-4B: открытая модель решений, совместимая с API Jev](https://huggingface.co/jaredpalmer/kev-4b) | [Снимок страницы](../_documents/originals/kev/kev.original.md) · [Перевод](../_documents/originals/kev/kev.ru.md) | Нет | Полный текст | [kev](kev.md) | 2026-12-26 |
 
 ## Записи массового каталога
 

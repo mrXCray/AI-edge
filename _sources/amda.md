@@ -28,5 +28,5 @@ cleett · en · 2026-12-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · AMDA: программы для CUDA на картах AMD без ROCm](../_documents/originals/amda/amda.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · AMDA: программы для CUDA на картах AMD без ROCm](../_documents/originals/amda/amda.original.md) · [Перевод](../_documents/originals/amda/amda.ru.md)
 <!-- /source-ledger -->

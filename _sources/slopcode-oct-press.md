@@ -28,5 +28,5 @@ ByteIota · en · 2026-10-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[byteiota.com](byteiota.com.md) · [github.com](github.com.md) · [Снимок · SlopCodeBench: рассуждение xhigh обошлось дороже и дало меньше](../_documents/originals/slopcode-oct-press/slopcode-oct-press.original.md)
+[byteiota.com](byteiota.com.md) · [github.com](github.com.md) · [Снимок · SlopCodeBench: рассуждение xhigh обошлось дороже и дало меньше](../_documents/originals/slopcode-oct-press/slopcode-oct-press.original.md) · [Перевод](../_documents/originals/slopcode-oct-press/slopcode-oct-press.ru.md)
 <!-- /source-ledger -->

@@ -28,5 +28,5 @@ date: '2026-10-12'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Запрет на ИИ в QGIS: что говорят программисты](../_documents/originals/qgis-ai-talk/qgis-ai-talk.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Запрет на ИИ в QGIS: что говорят программисты](../_documents/originals/qgis-ai-talk/qgis-ai-talk.original.md) · [Перевод](../_documents/originals/qgis-ai-talk/qgis-ai-talk.ru.md)
 <!-- /source-ledger -->

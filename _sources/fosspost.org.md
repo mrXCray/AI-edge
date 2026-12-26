@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Opensky вышел под лицензией MIT как замена Skydive](https://fosspost.org/news/opensky-launches-as-mit-licensed-open-source-alternative-to-openais-skydive-agent/) | [Снимок страницы](../_documents/originals/opensky-press/opensky-press.original.md) | Нет | Полный текст | [opensky-press](opensky-press.md) | 2026-12-26 |
+| [Opensky вышел под лицензией MIT как замена Skydive](https://fosspost.org/news/opensky-launches-as-mit-licensed-open-source-alternative-to-openais-skydive-agent/) | [Снимок страницы](../_documents/originals/opensky-press/opensky-press.original.md) · [Перевод](../_documents/originals/opensky-press/opensky-press.ru.md) | Нет | Полный текст | [opensky-press](opensky-press.md) | 2026-12-26 |

@@ -28,5 +28,5 @@ Simon Willison · en · 2026-12-07
 <!-- source-ledger -->
 ## Копии и доступ
 
-[gist.github.com](gist.github.com.md) · [simonwillison.net](simonwillison.net.md) · [Снимок · Саймон Уиллисон о приметах интерфейсов, сделанных моделью](../_documents/originals/ui-smells-press/ui-smells-press.original.md)
+[gist.github.com](gist.github.com.md) · [simonwillison.net](simonwillison.net.md) · [Снимок · Саймон Уиллисон о приметах интерфейсов, сделанных моделью](../_documents/originals/ui-smells-press/ui-smells-press.original.md) · [Перевод](../_documents/originals/ui-smells-press/ui-smells-press.ru.md)
 <!-- /source-ledger -->

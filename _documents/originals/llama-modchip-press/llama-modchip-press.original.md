@@ -22,14 +22,6 @@ The release, version 2.4.0, reports a 56.56 GiB model file, 57.61 to 58.9 GiB of
 | Generation with speculation | 11.5 to 14.7 tok/s |
 | GPU | 0 |
 
-Sponsored
-
-[**Upgrade & share files freely!**](https://dash.sesamedisk.com/ads/redirect/?id=15&url=https://sesamedisk.com/pricing)
-
-[Unlock the full potential of cloud storage by subscribing today.](https://dash.sesamedisk.com/ads/redirect/?id=15&url=https://sesamedisk.com/pricing)![Logo Sesame Disk](https://dash.sesamedisk.com/media/uploads/2024/10/04/logo.png)
-
-[Enjoy seamless access and sharing across China, the USA, Europe, and just everywhere!](https://dash.sesamedisk.com/ads/redirect/?id=15&url=https://sesamedisk.com/pricing)
-
 ## What is actually running
 
 DeepSeek-V4-Flash is an official DeepSeek model with 284B total parameters and 13B activated parameters per token. The official release uses FP4 for the MoE experts and FP8 for most other weights, supports a context window of one million tokens, and ships under the MIT license. The modchip build keeps the model architecture but re-quantizes it far below the official precision.
@@ -41,10 +33,6 @@ The 284B label describes the whole model, not the work done for each token. Only
 The official FP4 and FP8 weights are far larger than 64GB. The project shrinks them with two ideas. Dense attention, MLA, and indexer projections are transcoded to a custom block format the project calls Fractal-64 at 3.75 bits per weight. The 256 routed experts, which make up most of the parameters, go much lower, to IQ1_S at 1.5625 bits per weight, with some sensitivity-anchored layers kept at IQ1_M or IQ2_XXS.
 
 The average works out to roughly 1.6 bits per parameter. That is the core trade: the model fits because it is compressed to a small fraction of its original size, not because the CPU has become a GPU.
-
-Sponsored
-
-[**Tired of "file too large" and broken links when sending to the world and to China?** Sesame Disk by NiHao Cloud Upload once, share anywhere — China,](https://dash.sesamedisk.com/ads/redirect/?id=14&url=http://sesamedisk.com/pricing/)![Logo Sesame Disk](https://dash.sesamedisk.com/media/uploads/2024/10/04/logo.png)[USA, Europe, APAC. Pay only for what you use.](https://dash.sesamedisk.com/ads/redirect/?id=14&url=http://sesamedisk.com/pricing/)
 
 The project also uses an analytical compression step it calls SwiGLU-H2. It estimates the importance of each expert slice from the norms of the gate and up projection weights, without running a calibration corpus through the 284B model. The practical benefit is that the transcode can be done from the weights alone. The cost is that the ranking approximates what every prompt will need.
 

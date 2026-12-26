@@ -28,5 +28,5 @@ date: '2026-12-18'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Dive Makeup: что говорят о замене Skydive на Go](../_documents/originals/divemakeup/divemakeup.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Dive Makeup: что говорят о замене Skydive на Go](../_documents/originals/divemakeup/divemakeup.original.md) · [Перевод](../_documents/originals/divemakeup/divemakeup.ru.md)
 <!-- /source-ledger -->

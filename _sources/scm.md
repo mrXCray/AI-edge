@@ -28,5 +28,5 @@ allenv0 · en · 2026-10-04
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · SCM: поиск по фотографиям и кадрам видео на Mac](../_documents/originals/scm/scm.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · SCM: поиск по фотографиям и кадрам видео на Mac](../_documents/originals/scm/scm.original.md) · [Перевод](../_documents/originals/scm/scm.ru.md)
 <!-- /source-ledger -->

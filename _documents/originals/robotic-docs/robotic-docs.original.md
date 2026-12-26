@@ -24,13 +24,15 @@ As part of our mission to build safe and reliable frontier systems and advance t
 To limit crawling activity, we support the non-standard Crawl-delay extension to robots.txt. An example of this might be:
 
 ```
-User-agent: ClaudeBotCrawl-delay: 1
+User-agent: ClaudeBot
+Crawl-delay: 1
 ```
 
 To block a Bot from your entire website, add this to the robots.txt file in your top-level directory. Please do this for every subdomain that you wish to opt out from. An example of this is:
 
 ```
-User-agent: ClaudeBotDisallow: /
+User-agent: ClaudeBot
+Disallow: /
 ```
 
 Opting out of being crawled by Anthropic Bots requires modifying the robots.txt file in the manner above. Alternate methods like blocking IP address(es) from which Anthropic Bots operates may not work correctly or persistently guarantee an opt-out, as doing so impedes our ability to read your robots.txt file. If a crawler has a source IP address on **[this list](https://claude.com/crawling/bots.json)**, it indicates that the crawler is coming from Anthropic.

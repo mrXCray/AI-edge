@@ -20,9 +20,9 @@ generated_by: pages.py
 | --- | ---: | --- |
 | Разборы | 163 | 14 недель, последняя [2026-W51](weeks/2026-W51.md) закрыта |
 | Цитируемые адреса | 548 | с копией 460, без копии 88, отложено по правам 0 |
-| Переводы на русский | 313 | По объёму: полные публикации — 311, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 1 702 000 слов |
+| Переводы на русский | 375 | По объёму: полные публикации — 373, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 1 829 000 слов |
 | Источники на русском | 8 | перевод не нужен |
-| Ждут перевода | 62 | сохранены, перевода пока нет |
+| Ждут перевода | 0 | сохранены, перевода пока нет |
 | Перевод остановлен | 1 | сохранены на языке оригинала, в работу не берутся |
 | Неполные копии | 1 | перевод сделан с того, что сохранено, в число полных не входит |
 | Кандидаты в новости | 0 | адреса из поиска без окончательного решения. Всего найдено 1 213, взято в книгу 40 |
@@ -140,8 +140,8 @@ generated_by: pages.py
 | [deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genom](https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/) | [AlphaGenome 2 показывает, в каких именно клетках опечатка в ДНК ломает работу гена](articles/2026/alphagenome2.md) | адрес не сохранялся | — |
 | [huggingface.co/google/embeddinggemma-2](https://huggingface.co/google/embeddinggemma-2) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
 | [huggingface.co/google/embeddinggemma-2/tree/main](https://huggingface.co/google/embeddinggemma-2/tree/main) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
-| [huggingface.co/mistralai/Timestral-209M](https://huggingface.co/mistralai/Timestral-209M) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
 | [huggingface.co/mistralai/Timestral-209M/tree/main](https://huggingface.co/mistralai/Timestral-209M/tree/main) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
+| [huggingface.co/mistralai/Timestral-209M](https://huggingface.co/mistralai/Timestral-209M) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
 
 ## Неполные копии · 1
 
@@ -149,72 +149,10 @@ generated_by: pages.py
 | --- | --- | --- |
 | [Использование ИКТ на предприятиях Сербии](_sources/srs.md) | служебная страница: Страница портала статистики: заголовок, новость, три показателя и список наборов данных. Сами таблицы сохранены как srs-data | [перевод](_documents/originals/srs/srs.ru.md) |
 
-## Ждут перевода · 62
+## Ждут перевода · 0
 
 | Оригинал | Где используется | Слов |
 | --- | --- | ---: |
-| [Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](_documents/originals/amda/amda.original.md) | [AMDA: программы для CUDA на картах AMD без ROCm](_sources/amda.md) | 1 428 |
-| [ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers](_documents/originals/artexpot-press/artexpot-press.original.md) | [Ловушка ArtexPot использует слабости ИИ-инструмента ARTEX против него самого](_sources/artexpot-press.md) | 1 132 |
-| [Honeypots that hack the hacking agent back](_documents/originals/artexpot/artexpot.original.md) | [ArtexPot: спор о ловушках, которые взламывают атакующего](_sources/artexpot.md) | 489 |
-| [How to Run the llm.asm Chatbot OS in QEMU](_documents/originals/bare-qwen-press/bare-qwen-press.original.md) | [llm.asm на деле: сборка и запуск чат-системы в 29 КБ](_sources/bare-qwen-press.md) | 2 791 |
-| [Bare Metal Qwen](_documents/originals/bare-qwen/bare-qwen.original.md) | [Qwen без операционной системы: что говорят читатели](_sources/bare-qwen.md) | 644 |
-| [Speak it messy. Send it clean.](_documents/originals/betterwispr/betterwispr.original.md) | [BetterWispr: диктовка на Mac без подписки](_sources/betterwispr.md) | 3 967 |
-| [Show HN: Let your AI agents paint big arrows, boxes and text on your screen](_documents/originals/big-arrow/big-arrow.original.md) | [«Большая стрелка»: агент показывает, куда нажать](_sources/big-arrow.md) | 1 287 |
-| [Show HN: A language model that lives in a boot sector](_documents/originals/bootgpt/bootgpt.original.md) | [BootGPT: языковая модель в загрузочном секторе](_sources/bootgpt.md) | 747 |
-| [New open-source OpenAI Skydive alternative is just 30 MB, runs natively on Mac and Windows](_documents/originals/divemakeup-press/divemakeup-press.original.md) | [Замена Skydive размером 30 МБ работает на Mac и Windows](_sources/divemakeup-press.md) | 573 |
-| [Open-source ~30 MB Go alternative to OpenAI Skydive](_documents/originals/divemakeup/divemakeup.original.md) | [Dive Makeup: что говорят о замене Skydive на Go](_sources/divemakeup.md) | 678 |
-| [Show HN: I Turned DOOM into a Transformer](_documents/originals/doomformer/doomformer.original.md) | [Doomformer: трансформер, который считает на игре DOOM](_sources/doomformer.md) | 1 077 |
-| [AI models formally proved Walter Trump's 1979 square packing is optimal](_documents/originals/eleven-squares-press/eleven-squares-press.original.md) | [Упаковка одиннадцати квадратов 1979 года оказалась наилучшей: доказательство проверил Lean](_sources/eleven-squares-press.md) | 1 080 |
-| [AI-assisted proof of optimal packing for 11 squares](_documents/originals/eleven-squares/eleven-squares.original.md) | [Одиннадцать квадратов: что говорят о доказательстве, которое проверил Lean](_sources/eleven-squares.md) | 576 |
-| [Running a 0.5B LLM on Seven ESP32-S3 Boards](_documents/originals/esp32-cluster-press/esp32-cluster-press.original.md) | [Как языковая модель на 0,5 млрд параметров работает на семи платах ESP32-S3](_sources/esp32-cluster-press.md) | 1 718 |
-| [ESP32S3 cluster running 1.58-bit (BitNet) Language model](_documents/originals/esp32-cluster/esp32-cluster.original.md) | [Кластер ESP32: что говорят о языковой модели на семи микроконтроллерах](_sources/esp32-cluster.md) | 299 |
-| [Show HN: Grad – open-source post-training stack for developers](_documents/originals/grad/grad.original.md) | [Grad: дообучение маленьких моделей на записях своих систем](_sources/grad.md) | 992 |
-| [Five Qwen3.8-27B models match Fable 5 Using GVS5H Harness](_documents/originals/gvs5h-talk/gvs5h-talk.original.md) | [GVS5H: вопросы читателей к препринту](_sources/gvs5h-talk.md) | 1 380 |
-| [GVS5H: Zero-Shot Self-Orchestration with Ledger-Based Control Improves Coding in Language ](_documents/originals/gvs5h/gvs5h.original.pdf) | [GVS5H: пять копий открытой модели догоняют Fable 5 на задачах LiveCodeBench](_sources/gvs5h.md) | 9 707 |
-| [Hacker News sentiment towards AI labs](_documents/originals/hn-sentiment/hn-sentiment.original.md) | [Как на Hacker News относятся к лабораториям и моделям](_sources/hn-sentiment.md) | 9 805 |
-| [Show HN: Hob - Open-source, on device alternative to Claude Cowork and ChatGPT](_documents/originals/hob/hob.original.md) | [Hob: помощник по файлам на локальных моделях](_sources/hob.md) | 1 715 |
-| [Janas-LLM: 37 tok/s From an 80B MoE on a 32GB Laptop — How SSD Streaming Works, and Its Ho](_documents/originals/janas-press/janas-press.original.md) | [Janas-LLM: 37 токенов в секунду на ноутбуке с 32 ГБ и честные пределы](_sources/janas-press.md) | 2 707 |
-| [Janas: Run LLMs larger than RAM by streaming experts from SSD](_documents/originals/janas/janas.original.md) | [Janas: что говорят о моделях, которые читают с SSD на ходу](_sources/janas.md) | 1 063 |
-| [DeepSeek V3 in 190 lines of pure JAX](_documents/originals/jax-deepseek/jax-deepseek.original.md) | [DeepSeek V3 в 190 строках чистого JAX](_sources/jax-deepseek.md) | 6 378 |
-| [JevBench: decision model benchmark and leaderboard](_documents/originals/jevbench/jevbench.original.md) | [JevBench: рейтинг моделей решений](_sources/jevbench.md) | 3 056 |
-| [Kev: Tiny Jev-like family of decision models built on top of Qwen3.5](_documents/originals/kev-talk/kev-talk.original.md) | [Kev: что говорят о модели решений на форуме](_sources/kev-talk.md) | 1 143 |
-| [Kev-4B](_documents/originals/kev/kev.original.md) | [Kev-4B: открытая модель решений, совместимая с API Jev](_sources/kev.md) | 3 654 |
-| [Show HN: Made an open-source Lego AI generator](_documents/originals/ldraw-nova/ldraw-nova.original.md) | [LDraw Nova: модель собирает конструкции из деталей LEGO](_sources/ldraw-nova.md) | 2 906 |
-| [A 284B Model on a 64GB CPU, No GPU](_documents/originals/llama-modchip-press/llama-modchip-press.original.md) | [Модель на 284 млрд параметров на процессоре с 64 ГБ памяти](_sources/llama-modchip-press.md) | 1 717 |
-| [Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU](_documents/originals/llama-modchip/llama-modchip.original.md) | [llama-modchip: что говорят о модели на 284 млрд параметров в 64 ГБ памяти](_sources/llama-modchip.md) | 1 829 |
-| [How fast will your local model feel?](_documents/originals/llmspeed/llmspeed.original.md) | [LLMSpeed: справочник скорости локальных моделей](_sources/llmspeed.md) | 1 569 |
-| [Five small models against a frontier model: the team-solve result](_documents/originals/memdoor/memdoor.original.md) | [Memdoor повторил схему GVS5H: 9,8 из 10 против 8,0 у Fable 5](_sources/memdoor.md) | 2 422 |
-| [How Anthropic's LLM Research Block Led to the MIT + NO CLAUDE License](_documents/originals/mitnc-press/mitnc-press.original.md) | [Лицензия MITNC-1.0: как появилась и что запрещает](_sources/mitnc-press.md) | 1 514 |
-| [MIT + NO CLAUDE License (MITNC-1.0)](_documents/originals/mitnc/mitnc.original.md) | [Лицензия MITNC: спор о запрете для одной компании](_sources/mitnc.md) | 1 628 |
-| [Needle 3](_documents/originals/needle/needle.original.md) | [Needle 3: модель вызова функций на 121 млн параметров для телефонов и микроконтроллеров](_sources/needle.md) | 5 303 |
-| [No Slop UI](_documents/originals/no-slop-ui/no-slop-ui.original.md) | [No Slop UI: навык, который учит агента обычному интерфейсу](_sources/no-slop-ui.md) | 4 940 |
-| [How OnKey works](_documents/originals/onkey/onkey.original.md) | [Onkey: караоке с оценкой пения, которое работает на своём компьютере](_sources/onkey.md) | 8 549 |
-| [Getting Started with Open Models](_documents/originals/open-models-start/open-models-start.original.md) | [С чего начать работу с открытыми моделями: автор руководства отвечает на вопросы](_sources/open-models-start.md) | 3 764 |
-| [NVIDIA DLSS 5 Gets Open-Source Vulkan Reimplementation, Runs on RTX 40 GPUs and Even in We](_documents/originals/opendlss-press/opendlss-press.original.md) | [Нейросеть DLSS 5 повторили на Vulkan и запустили на RTX 40 и в браузере](_sources/opendlss-press.md) | 714 |
-| [OpenDLSS: A Vulkan Reimplementation of Nvidia's DLSS 5 Neural Rendering Network](_documents/originals/opendlss/opendlss.original.md) | [OpenDLSS: что говорят об открытой копии сети DLSS 5](_sources/opendlss.md) | 560 |
-| [Opensky launches as MIT-licensed open source alternative to OpenAI’s Skydive agent](_documents/originals/opensky-press/opensky-press.original.md) | [Opensky вышел под лицензией MIT как замена Skydive](_sources/opensky-press.md) | 955 |
-| [Opensky – Open-source alternative to OpenAI Skydive](_documents/originals/opensky/opensky.original.md) | [Opensky: что говорят об открытой замене Skydive](_sources/opensky.md) | 1 014 |
-| [Jailbroken PS5s can now run local AI models at over 100+ tokens per second — fork of PS5LM](_documents/originals/ps5lm-press/ps5lm-press.original.md) | [Взломанные PS5 запускают локальные модели быстрее 100 токенов в секунду](_sources/ps5lm-press.md) | 1 132 |
-| [Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console](_documents/originals/ps5lm/ps5lm.original.md) | [PS5LM: что говорят о языковых моделях на взломанной PlayStation 5](_sources/ps5lm.md) | 665 |
-| [QGIS enacts moratorium on AI contributions](_documents/originals/qgis-ai-talk/qgis-ai-talk.original.md) | [Запрет на ИИ в QGIS: что говорят программисты](_sources/qgis-ai-talk.md) | 2 238 |
-| [QGIS developers: a moratorium on AI contributions](_documents/originals/qgis-ai/qgis-ai.original.md) | [Разработчики QGIS обсуждают запрет на вклад, написанный ИИ](_sources/qgis-ai.md) | 1 227 |
-| [Does Anthropic crawl data from the web, and how can site owners block the crawler?](_documents/originals/robotic-docs/robotic-docs.original.md) | [Как работают сборщики Anthropic и как их ограничить](_sources/robotic-docs.md) | 921 |
-| [Block Anthropic traffic from your websites](_documents/originals/robotic/robotic.original.md) | [Robotic: как владельцы сайтов спорят о блокировке роботов Anthropic](_sources/robotic.md) | 1 846 |
-| [Show HN: AI search for every photo and every frame of video on macOS](_documents/originals/scm/scm.original.md) | [SCM: поиск по фотографиям и кадрам видео на Mac](_sources/scm.md) | 1 084 |
-| [SlopCodeBench Oct 2026: XHigh Reasoning Hurts and Costs More](_documents/originals/slopcode-oct-press/slopcode-oct-press.original.md) | [SlopCodeBench: рассуждение xhigh обошлось дороже и дало меньше](_sources/slopcode-oct-press.md) | 947 |
-| [SlopCodeBench 10/2026 – Opus 5.5, Astra wins overall, xhigh considered harmful](_documents/originals/slopcode-oct/slopcode-oct.original.md) | [SlopCodeBench за октябрь: пост автора и вопросы читателей](_sources/slopcode-oct.md) | 1 677 |
-| [Sphinx: a Git hook that asks what your code does](_documents/originals/sphinx-hook/sphinx-hook.original.md) | [Sphinx: перед отправкой кода программист отвечает на вопрос о нём](_sources/sphinx-hook.md) | 1 059 |
-| [About stillwet](_documents/originals/stillwet/stillwet.original.md) | [Still Wet: языковые модели пишут картины в симуляторе масла](_sources/stillwet.md) | 10 871 |
-| [Run Qwen3.8-Flash-Next on a Gaming PC With Strata](_documents/originals/strata-press/strata-press.original.md) | [Как запустить Qwen3.8-Flash-Next на игровом компьютере через Strata](_sources/strata-press.md) | 2 655 |
-| [Run Qwen 3.8 Flash Next (125B) on consumer hardware (RTX 4090) at 100T/s](_documents/originals/strata/strata.original.md) | [Strata: замеры и споры о модели на 125 млрд параметров на игровом компьютере](_sources/strata.md) | 2 097 |
-| [Talorys: A Free Personal AI Agent on Cloudflare, and What 10,000 Neurons Buys](_documents/originals/talorys-press/talorys-press.original.md) | [Talorys и чего хватает на 10 000 нейронов Cloudflare](_sources/talorys-press.md) | 1 679 |
-| [Talorys – A self-hosted personal AI agent on Cloudflare's free tier](_documents/originals/talorys/talorys.original.md) | [Talorys: личный агент в своём аккаунте Cloudflare](_sources/talorys.md) | 991 |
-| [TinyBrains: introduction](_documents/originals/tinybrains/tinybrains.original.md) | [TinyBrains: соревнование маленьких нейросетей в стратегических играх](_sources/tinybrains.md) | 3 265 |
-| [LLM UI Smells & How to Avoid Them](_documents/originals/ui-smells-press/ui-smells-press.original.md) | [Саймон Уиллисон о приметах интерфейсов, сделанных моделью](_sources/ui-smells-press.md) | 267 |
-| [LLM UI smells and how to avoid them](_documents/originals/ui-smells/ui-smells.original.md) | [Приметы интерфейсов, сделанных моделью: спор о вкусе](_sources/ui-smells.md) | 1 785 |
-| [Fully hosted WhatsApp MCP](_documents/originals/whatsapp-mcp/whatsapp-mcp.original.md) | [WhatsApp MCP: поиск по своей переписке через ассистента](_sources/whatsapp-mcp.md) | 1 749 |
-| [Show HN: I built a game where you are an LLM's subagent](_documents/originals/worker755/worker755.original.md) | [worker755: игра, где человек работает помощником у языковой модели](_sources/worker755.md) | 1 095 |
-| [Show HN: Yogurt – Free, private, open-source alternative to Granola](_documents/originals/yogurt/yogurt.original.md) | [Yogurt: расшифровка и пересказ встреч на своём компьютере](_sources/yogurt.md) | 1 622 |
 
 ## Перевод остановлен · 1
 
