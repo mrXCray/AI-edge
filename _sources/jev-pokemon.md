@@ -25,5 +25,5 @@ pancomplex · en · 2026-09-25
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [jev-pokemon.vercel.app](jev-pokemon.vercel.app.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Jev прошёл Pokémon Red примерно за 1,65 доллара](../_documents/originals/jev-pokemon/jev-pokemon.original.md)
+[github.com](github.com.md) · [jev-pokemon.vercel.app](jev-pokemon.vercel.app.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Jev прошёл Pokémon Red примерно за 1,65 доллара](../_documents/originals/jev-pokemon/jev-pokemon.original.md) · [Перевод](../_documents/originals/jev-pokemon/jev-pokemon.ru.md)
 <!-- /source-ledger -->

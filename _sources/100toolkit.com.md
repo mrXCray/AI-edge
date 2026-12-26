@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Deslop: из Qwen3-4B убрали приметы машинного текста](https://100toolkit.com/blog/deslop-model/) | [Снимок страницы](../_documents/originals/deslop/deslop.original.md) · [копия 2](../_media/deslop/slop-score.png) · [копия 3](../_media/deslop/habits.png) | Нет | Полный текст | [deslop](deslop.md) | 2026-12-26 |
+| [Deslop: из Qwen3-4B убрали приметы машинного текста](https://100toolkit.com/blog/deslop-model/) | [Снимок страницы](../_documents/originals/deslop/deslop.original.md) · [Перевод](../_documents/originals/deslop/deslop.ru.md) · [копия 2](../_media/deslop/slop-score.png) · [копия 3](../_media/deslop/habits.png) | Нет | Полный текст | [deslop](deslop.md) | 2026-12-26 |

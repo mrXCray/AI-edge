@@ -24,5 +24,5 @@ Artemii Novoselov · en · 2026-12-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[crimeacs.github.io](crimeacs.github.io.md) · [github.com](github.com.md) · [Снимок · Модель за 28 часов переделала статью из диссертации о землетрясениях](../_documents/originals/sedenoss/sedenoss.original.md)
+[crimeacs.github.io](crimeacs.github.io.md) · [github.com](github.com.md) · [Снимок · Модель за 28 часов переделала статью из диссертации о землетрясениях](../_documents/originals/sedenoss/sedenoss.original.md) · [Перевод](../_documents/originals/sedenoss/sedenoss.ru.md)
 <!-- /source-ledger -->

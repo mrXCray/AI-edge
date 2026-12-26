@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Dettato: открытая модель записывает музыку нотами MIDI](https://kobi.music/research/dettato) | [Снимок страницы](../_documents/originals/dettato/dettato.original.md) | Нет | Полный текст | [dettato](dettato.md) | 2026-12-26 |
+| [Dettato: открытая модель записывает музыку нотами MIDI](https://kobi.music/research/dettato) | [Снимок страницы](../_documents/originals/dettato/dettato.original.md) · [Перевод](../_documents/originals/dettato/dettato.ru.md) | Нет | Полный текст | [dettato](dettato.md) | 2026-12-26 |

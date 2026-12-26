@@ -25,5 +25,5 @@ Paul Mandelstein · en · 2026-12-16
 <!-- source-ledger -->
 ## Копии и доступ
 
-[news.ycombinator.com](news.ycombinator.com.md) · [wisdomtable.ai](wisdomtable.ai.md) · [Снимок · «Стол мудрости»: сайт, который 80-летний автор собрал с Claude на планшете](../_documents/originals/wisdom-table/wisdom-table.original.md)
+[news.ycombinator.com](news.ycombinator.com.md) · [wisdomtable.ai](wisdomtable.ai.md) · [Снимок · «Стол мудрости»: сайт, который 80-летний автор собрал с Claude на планшете](../_documents/originals/wisdom-table/wisdom-table.original.md) · [Перевод](../_documents/originals/wisdom-table/wisdom-table.ru.md)
 <!-- /source-ledger -->

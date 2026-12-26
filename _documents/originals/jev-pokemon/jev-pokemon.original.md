@@ -16,7 +16,7 @@ The game is being streamed live including the tokens and cost - hopefully we get
 
 ## Final statistics
 
-*Archive note: from the project page after the run ended, <https://jev-pokemon.vercel.app/>.*
+*Archive note: from the project page after the run ended, <https://jev-pokemon.vercel.app/>. The page describes itself: "Jev, an AI decision model, plays Pokémon Red all the way to the Hall of Fame."*
 
 | Run | Value |
 | --- | --- |

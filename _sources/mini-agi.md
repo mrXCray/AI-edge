@@ -24,5 +24,5 @@ volotat · en · 2026-09-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Mini-AGI: модель учится непрерывно на видеокарте с 8 ГБ памяти](../_documents/originals/mini-agi/mini-agi.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Mini-AGI: модель учится непрерывно на видеокарте с 8 ГБ памяти](../_documents/originals/mini-agi/mini-agi.original.md) · [Перевод](../_documents/originals/mini-agi/mini-agi.ru.md)
 <!-- /source-ledger -->

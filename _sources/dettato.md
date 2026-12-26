@@ -25,5 +25,5 @@ kobimusic · en · 2026-11-16
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [kobi.music](kobi.music.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Dettato: открытая модель записывает музыку нотами MIDI](../_documents/originals/dettato/dettato.original.md)
+[github.com](github.com.md) · [kobi.music](kobi.music.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Dettato: открытая модель записывает музыку нотами MIDI](../_documents/originals/dettato/dettato.original.md) · [Перевод](../_documents/originals/dettato/dettato.ru.md)
 <!-- /source-ledger -->

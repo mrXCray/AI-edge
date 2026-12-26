@@ -25,5 +25,5 @@ Erik Markus Kannike · en · 2026-10-19
 <!-- source-ledger -->
 ## Копии и доступ
 
-[100toolkit.com](100toolkit.com.md) · [huggingface.co](huggingface.co.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Deslop: из Qwen3-4B убрали приметы машинного текста](../_documents/originals/deslop/deslop.original.md)
+[100toolkit.com](100toolkit.com.md) · [huggingface.co](huggingface.co.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Deslop: из Qwen3-4B убрали приметы машинного текста](../_documents/originals/deslop/deslop.original.md) · [Перевод](../_documents/originals/deslop/deslop.ru.md)
 <!-- /source-ledger -->

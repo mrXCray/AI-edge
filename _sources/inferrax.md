@@ -24,5 +24,5 @@ erfanzar · en · 2026-12-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Inferrax: движок на Rust и Metal запускает модель на 95 млрд параметров в 23 ГиБ](../_documents/originals/inferrax/inferrax.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Inferrax: движок на Rust и Metal запускает модель на 95 млрд параметров в 23 ГиБ](../_documents/originals/inferrax/inferrax.original.md) · [Перевод](../_documents/originals/inferrax/inferrax.ru.md)
 <!-- /source-ledger -->

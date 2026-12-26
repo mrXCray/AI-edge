@@ -24,5 +24,5 @@ mrashad74 · en · 2026-11-12
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · smolmaxxing: языковые модели на старом iPad и телевизионной приставке](../_documents/originals/smolmaxxing/smolmaxxing.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · smolmaxxing: языковые модели на старом iPad и телевизионной приставке](../_documents/originals/smolmaxxing/smolmaxxing.original.md) · [Перевод](../_documents/originals/smolmaxxing/smolmaxxing.ru.md)
 <!-- /source-ledger -->

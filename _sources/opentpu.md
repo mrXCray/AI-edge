@@ -24,5 +24,5 @@ fsbonetto · en · 2026-10-06
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · openTPU: открытый ускоритель, который разработал ИИ](../_documents/originals/opentpu/opentpu.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · openTPU: открытый ускоритель, который разработал ИИ](../_documents/originals/opentpu/opentpu.original.md) · [Перевод](../_documents/originals/opentpu/opentpu.ru.md)
 <!-- /source-ledger -->

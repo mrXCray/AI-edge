@@ -156,7 +156,7 @@ Every setting of the run, by stage
 | Global batch | 2,048 | 2,048 |
 | Data | Images at native 512px-class sizes: 368×512, 512×512, 512×384, 512×336, 640×360 | Images at native 1024px-class sizes: 864×1216, 1024×1024, 1152×864, 1248×832, 1280×720 |
 | Aspect-ratio mix | 20% each, no resizing | 20% each, no resizing |
-| Noising |  | : the noise scale doubles with the side length |
+| Noising | $x_t = (1 - t)\, x_0 + t\, \epsilon,\ \epsilon \sim \mathcal{N}(0, 2^2 I)$ | $\epsilon \sim \mathcal{N}(0, 4^2 I)$: the noise scale doubles with the side length |
 | Timesteps | LogitNormal(0.8, 0.8) for the first 80M samples (step 39,063), then LogitNormal(−0.2, 1.0) | LogitNormal(−0.2, 1.0) throughout |
 | Objective | x-prediction, v-loss, weight clamped at t = 0.1 · readouts at weight 1 · LPIPS 0.1 and P-DINO 0.01 on the final head for t ≤ 0.7 · PixelREPA 0.1 |  |
 | Optimizer | Muon (momentum 0.95, Nesterov) on the 2D block matrices · AdamW (β = 0.9, 0.999, ε = 1e-8) on the rest · Muon updates RMS-matched to AdamW |  |

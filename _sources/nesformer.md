@@ -24,5 +24,5 @@ dbreunig · en · 2026-10-30
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · NESformer: приставка NES, собранная из весов Qwen](../_documents/originals/nesformer/nesformer.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · NESformer: приставка NES, собранная из весов Qwen](../_documents/originals/nesformer/nesformer.original.md) · [Перевод](../_documents/originals/nesformer/nesformer.ru.md)
 <!-- /source-ledger -->

@@ -25,5 +25,5 @@ mesmertech · en · 2026-12-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [mesmer.tools](mesmer.tools.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Mesmer: синтез речи в 0,7 МБ прямо в браузере](../_documents/originals/mesmer-tts/mesmer-tts.original.md)
+[huggingface.co](huggingface.co.md) · [mesmer.tools](mesmer.tools.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Mesmer: синтез речи в 0,7 МБ прямо в браузере](../_documents/originals/mesmer-tts/mesmer-tts.original.md) · [Перевод](../_documents/originals/mesmer-tts/mesmer-tts.ru.md)
 <!-- /source-ledger -->

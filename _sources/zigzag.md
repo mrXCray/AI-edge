@@ -24,5 +24,5 @@ simpsoka · en · 2026-11-12
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · ZigZag: своя программа для вышивальной машины вместо подписки](../_documents/originals/zigzag/zigzag.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · ZigZag: своя программа для вышивальной машины вместо подписки](../_documents/originals/zigzag/zigzag.original.md) · [Перевод](../_documents/originals/zigzag/zigzag.ru.md)
 <!-- /source-ledger -->

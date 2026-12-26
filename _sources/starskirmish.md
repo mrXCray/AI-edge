@@ -25,5 +25,5 @@ Kai McPheeters · en · 2026-10-15
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [starskirmish.com](starskirmish.com.md) · [Снимок · StarSkirmish: девять моделей пишут ботов для StarCraft](../_documents/originals/starskirmish/starskirmish.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [starskirmish.com](starskirmish.com.md) · [Снимок · StarSkirmish: девять моделей пишут ботов для StarCraft](../_documents/originals/starskirmish/starskirmish.original.md) · [Перевод](../_documents/originals/starskirmish/starskirmish.ru.md)
 <!-- /source-ledger -->

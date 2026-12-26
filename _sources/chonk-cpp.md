@@ -24,5 +24,5 @@ V3sr · en · 2026-12-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · chonk.cpp: Mistral 5 Nano на 95 млрд параметров на одной RTX 3090](../_documents/originals/chonk-cpp/chonk-cpp.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · chonk.cpp: Mistral 5 Nano на 95 млрд параметров на одной RTX 3090](../_documents/originals/chonk-cpp/chonk-cpp.original.md) · [Перевод](../_documents/originals/chonk-cpp/chonk-cpp.ru.md)
 <!-- /source-ledger -->

@@ -25,5 +25,5 @@ Sahil Chopra, Manu Chopra · Linum · en · 2026-11-04
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [www.linum.ai](www.linum.ai.md) · [Снимок · Linum: модель изображений обучена за 21 тысячу долларов](../_documents/originals/linum-21k/linum-21k.original.md)
+[github.com](github.com.md) · [news.ycombinator.com](news.ycombinator.com.md) · [www.linum.ai](www.linum.ai.md) · [Снимок · Linum: модель изображений обучена за 21 тысячу долларов](../_documents/originals/linum-21k/linum-21k.original.md) · [Перевод](../_documents/originals/linum-21k/linum-21k.ru.md)
 <!-- /source-ledger -->
