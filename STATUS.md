@@ -81,10 +81,10 @@ generated_by: pages.py
 | [wisdomtable.ai/](https://wisdomtable.ai/) | [«Стол мудрости»: сайт, который 80-летний автор собрал с Claude на планшете](_sources/wisdom-table.md) | адрес не сохранялся | — |
 | [github.com/simpsoka/zigzag](https://github.com/simpsoka/zigzag) | [ZigZag: своя программа для вышивальной машины вместо подписки](_sources/zigzag.md) | адрес не сохранялся | — |
 | [deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genom](https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/) | [AlphaGenome 2 показывает, в каких именно клетках опечатка в ДНК ломает работу гена](articles/2026/alphagenome2.md) | адрес не сохранялся | — |
-| [huggingface.co/google/embeddinggemma-2/tree/main](https://huggingface.co/google/embeddinggemma-2/tree/main) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
 | [huggingface.co/google/embeddinggemma-2](https://huggingface.co/google/embeddinggemma-2) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
-| [huggingface.co/mistralai/Timestral-209M/tree/main](https://huggingface.co/mistralai/Timestral-209M/tree/main) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
+| [huggingface.co/google/embeddinggemma-2/tree/main](https://huggingface.co/google/embeddinggemma-2/tree/main) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
 | [huggingface.co/mistralai/Timestral-209M](https://huggingface.co/mistralai/Timestral-209M) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
+| [huggingface.co/mistralai/Timestral-209M/tree/main](https://huggingface.co/mistralai/Timestral-209M/tree/main) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
 
 ## Неполные копии · 1
 
