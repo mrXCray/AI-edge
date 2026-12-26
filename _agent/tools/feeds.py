@@ -6,12 +6,21 @@ every publication with its date, so a missed release becomes visible. Run from t
     python3 -I _agent/tools/feeds.py --from 2026-12-21 --to 2026-12-28
 
 The dates are inclusive start and exclusive end, like the week in START.md. The network answer is data: nothing
-from it is executed or opened further. Three kinds of sources are read:
+from it is executed or opened further. These kinds of sources are read:
 
 * feed     RSS or Atom. An item counts by its publication date, an item without a date when it was not seen before.
            `pages` asks for older pages with ?paged=2.
 * sitemap  a list of addresses. `lastmod` is the date of an edit, so only addresses that were not seen before count.
 * page     a list page without a feed. Links that match `match` and were not seen before count.
+* hn       Hacker News through the public search of Algolia, with {from} and {to} as seconds. The address of the
+           project is reported, the discussion goes to `via`.
+* telegram the public preview of a channel, t.me/s/<name>, with older pages until the start of the period. The outside
+           links of a post go to `links`: they lead to the first source. Marked advertising (erid) is left out, `drop`
+           removes links of the channel's own services, `links_only` keeps only posts that have a link.
+* spaces   the public list of Hugging Face Spaces in JSON. Spaces that were not seen before count.
+
+`words` keeps only items whose title or text matches the expression; `"words": "ai"` stands for the common list of
+AI terms below. It is meant for general feeds where AI is one topic of many.
 
 Seen addresses of sitemaps, pages and items without a date are kept in _agent/feeds-seen.json. The
 first run only fills this list. It leaves out addresses edited after the period, so the next run reports them. The result goes to
@@ -28,6 +37,10 @@ ROOT = Path(__file__).resolve().parents[2]
 CONFIG, SEEN, LOG = ROOT / '_agent/feeds.json', ROOT / '_agent/feeds-seen.json', ROOT / '_agent/log'
 UA = 'AI-edge/1.0 (private offline reading; public documents only)'
 LIMIT = 30_000_000
+AI = (r'\bA\.?I\b|artificial.intelligence|machine.learning|deep.learning|\bLLMs?\b|\bVLMs?\b|\bGPTs?\b|\bGPT-|\bRAG\b|\bMCP\b|\bLoRA\b|\bagent(s|ic)?\b'
+      r'|neural|transformer|diffusion|embedding|inference|fine.?tun|prompt|chatbot|copilot|speech.to|text.to|voice.clon|\bTTS\b|\bASR\b'
+      r'|OpenAI|Anthropic|Claude|Codex|Gemini|Gemma|Qwen|DeepSeek|Mistral|Llama|Whisper|Kimi|Ollama|ComfyUI|hugging.?face|PyTorch|\bCUDA\b|\bNPU\b'
+      r'|\bИИ\b|нейросет|нейрон|языков\w+ модел|машинн\w+ обучен|дообуч|промпт|агент|人工智能|大模型|智能体')
 MONTHS = {m: n for n, m in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split(), 1)}
 
 
@@ -109,12 +122,82 @@ def read_feed(src):
             if not link.startswith('http'):
                 alt = re.search(r'<link\b(?=[^>]*rel=["\']alternate)[^>]*href=["\']([^"\']+)', x) or re.search(r'<link\b[^>]*href=["\']([^"\']+)', x)
                 link = alt[1] if alt else tag(x, 'guid', 'id')
+            if not wanted(src, tag(x, 'title') + ' ' + tag(x, 'description', 'summary', 'content')[:src.get('scan', 400)]):
+                continue
             items.append(dict(date=day(tag(x, 'pubDate', 'published', 'dc:date', 'updated')), title=tag(x, 'title'), url=clean(link, url)))
     out = {}
     for i in items:
         if i['url'] and re.search(src.get('match', ''), i['url']):
             out.setdefault(key(i['url']), i)
     return list(out.values()), state
+
+
+def wanted(src, text):
+    """True when the feed has no word filter or the text of the item matches it."""
+    w = src.get('words')
+    return not w or bool(re.search(AI if w == 'ai' else w, text, re.I))
+
+
+def read_hn(src, start, end):
+    sec = lambda d: str(int(datetime.datetime.fromisoformat(d + 'T00:00:00+00:00').timestamp()))
+    text, state = download(src['url'].replace('{from}', sec(start)).replace('{to}', sec(end)))
+    if state != 'ok':
+        return [], state
+    items = {}
+    for h in json.loads(text)['hits']:
+        via = f"https://news.ycombinator.com/item?id={h['objectID']}"
+        if wanted(src, f"{h.get('title')} {h.get('url')} {h.get('story_text')}"):
+            u = clean(h.get('url') or via)
+            items.setdefault(key(u), dict(date=h['created_at'][:10], title=f"{h.get('title')} · {h.get('points')} баллов", url=u, via=via))
+    return list(items.values()), 'ok'
+
+
+def read_telegram(src, start):
+    items, before, name = {}, '', src['url'].rstrip('/').split('/')[-1]
+    for n in range(src.get('pages', 8)):
+        text, state = download(src['url'] + before)
+        if state != 'ok':
+            return list(items.values()), 'ok' if n else state
+        posts = re.split(r'(?=<div class="tgme_widget_message_wrap)', text)[1:]
+        found = []
+        for x in posts:
+            post, when = re.search(r'data-post="[^"/]+/(\d+)"', x), re.findall(r'<time datetime="([^"]+)"', x)
+            body = re.search(r'<div class="tgme_widget_message_text[^>]*>(.*?)</div>', x, re.S)
+            if not (post and when):
+                continue
+            found.append(int(post[1]))
+            body = body[1] if body else ''
+            links = [clean(u) for u in re.findall(r'<a\b[^>]*href="(https?://[^"]+)"', body)]
+            links = list(dict.fromkeys(u for u in links if u and not re.match(r'https?://(t\.me|telegram\.me)/', u) and not (src.get('drop') and re.search(src['drop'], u))))
+            plain = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', body)).split())
+            if plain and 'erid' not in body and wanted(src, plain) and (links or not src.get('links_only')):
+                u = f'https://t.me/{name}/{post[1]}'
+                items[key(u)] = dict(date=when[-1][:10], title=plain[:160], url=u, links=links[:8])
+        if not found or min((i['date'] for i in items.values()), default='9999') < start or min(found) <= 1:
+            break
+        before = f'?before={min(found)}'
+    return list(items.values()), 'ok' if items else 'no_items'
+
+
+def read_spaces(src):
+    text, state = download(src['url'])
+    if state != 'ok':
+        return [], state
+    return [dict(date='', title=f"{s['id']} · {s.get('likes', 0)} отметок · создан {s.get('createdAt', '')[:10]}", url=f"https://huggingface.co/spaces/{s['id']}")
+            for s in json.loads(text) if not s.get('private')], 'ok'
+
+
+def read(src, start, end):
+    t = src['type']
+    if t == 'feed':
+        return read_feed(src)
+    if t == 'hn':
+        return read_hn(src, start, end)
+    if t == 'telegram':
+        return read_telegram(src, start)
+    if t == 'spaces':
+        return read_spaces(src)
+    return read_list(src)
 
 
 def read_list(src):
@@ -135,6 +218,7 @@ def read_list(src):
                 old = items.get(key(u))
                 if not old or len(label) > len(old['title']):
                     items[key(u)] = dict(date='', title=label[:200], url=u)
+    items = {k: i for k, i in items.items() if wanted(src, i['title'] + ' ' + i['url'])}
     return list(items.values()), 'ok' if items else 'no_items'
 
 
@@ -155,6 +239,7 @@ def main():
     ap.add_argument('--from', dest='start', default=(today - datetime.timedelta(days=today.weekday() + 7)).isoformat())
     ap.add_argument('--to', dest='end', default=(today - datetime.timedelta(days=today.weekday())).isoformat())
     ap.add_argument('--only', default='')
+    ap.add_argument('--topic', default='', help='only the feeds of these topics, for example 7')
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--all', action='store_true')
     a = ap.parse_args()
@@ -163,18 +248,21 @@ def main():
     sources = json.loads(CONFIG.read_text())['feeds']
     if a.only:
         sources = [s for s in sources if s['id'] in a.only.split(',')]
+    if a.topic:
+        sources = [s for s in sources if set(a.topic.split(',')) & set(map(str, s['topics']))]
     if not sources:
         sys.exit('нет таких лент')
     seen = json.loads(SEEN.read_text()) if SEEN.exists() else {}
     book = in_book()
     with futures.ThreadPoolExecutor(12) as pool:
-        results = list(pool.map(lambda s: read_feed(s) if s['type'] == 'feed' else read_list(s), sources))
+        results = list(pool.map(lambda s: read(s, a.start, a.end), sources))
     lines, failed, short, total = [], [], [], 0
     for s, (items, state) in zip(sources, results):
-        dated = [i for i in items if i['date']] if s['type'] == 'feed' else []
-        other = [i for i in items if not (i['date'] and s['type'] == 'feed')]
+        by_date = s['type'] != 'sitemap'  # the date of a sitemap is the date of an edit
+        dated = [i for i in items if i['date']] if by_date else []
+        other = [i for i in items if not (i['date'] and by_date)]
         new = [i for i in dated if a.start <= i['date'] < a.end]
-        if dated and min(i['date'] for i in dated) > a.start:
+        if s['type'] in ('feed', 'telegram') and not s.get('words') and dated and min(i['date'] for i in dated) > a.start:
             short.append(f"{s['id']} (с {min(i['date'] for i in dated)})")
         first = bool(other) and s['id'] not in seen
         if other:
@@ -189,10 +277,11 @@ def main():
         print(f"\n## {s['name']} · темы {', '.join(map(str, s['topics']))} · {state} · прочитано {len(items)}, новых {len(new)}, нет в книге {len(show)}"
               + (' · первый запуск: адреса без даты сохранены, новые появятся со следующего раза' if first else ''))
         for i in show:
-            print(f"{i['date'] or '????-??-??'}  {i['title'][:110] or '(без заголовка)'}  {i['url']}")
+            print(f"{i['date'] or '????-??-??'}  {i['title'][:110] or '(без заголовка)'}  {i['url']}" + ''.join(f"\n{'':12}{u}" for u in i.get('links', [])[:3]))
         for i in new:
-            lines.append(dict(feed=s['id'], date=i['date'] or None, date_kind='unknown' if not i['date'] else 'published' if s['type'] == 'feed' else 'lastmod',
-                              title=i['title'], url=i['url'], in_book=key(i['url']) in book, topics=s['topics']))
+            lines.append(dict(feed=s['id'], date=i['date'] or None, date_kind='unknown' if not i['date'] else 'published' if by_date else 'lastmod',
+                              title=i['title'], url=i['url'], in_book=key(i['url']) in book, topics=s['topics'],
+                              **{k: i[k] for k in ('via', 'links') if i.get(k)}))
     print(f'\nПериод {a.start} … {a.end} (последний день не входит). Издателей {len(sources)}, новых адресов вне книги {total}.')
     print('Не прочитано:', '; '.join(failed) or 'нет')
     print('Лента короче периода, начало проверить вручную:', '; '.join(short) or 'нет')
