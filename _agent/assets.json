@@ -15027,5 +15027,1221 @@
     "bytes": 48298,
     "basis": "Google DeepMind · Introducing Gemini 4 Hydrogen: A smartphone screen with a side by side comparison of Gemini 3.5 Flash and Gemini 4 Hydrogen in a search for sneakers · права у издателя, копия для личного архива",
     "added": "2026-12-25"
+  },
+  {
+    "path": "_media/oai-images26/oai-images26-01.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/7xC8whl4xN2cOTxQSLMfQ8/60b25185d53ca63f000341f0acbfba7a/owl-sketch-square.png",
+    "sha256": "8c19d5e369c850b7862a9767a3cc231ebe59434943b3e4cd8560e01a6d1dd3d4",
+    "bytes": 28104,
+    "basis": "иллюстрация публикации: An owl drawn in pen on lined paper. · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/codex-sandbox/codex-sandbox-01.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/7phvBtHTMSTY6vHJx9YL9L/0a4cf5a80f25882a663681872f648617/codex-sandbox-command-desktop-light.png",
+    "sha256": "baa0dd125d40efe3f46a0606b3f1d7364cfa107940092d45cd736ab1ee347e7d",
+    "bytes": 76610,
+    "basis": "иллюстрация публикации: Flow diagram: configuration and managed requirements define a session permission profile; the Codex harness launches commands under platform-specific sandbox restrictions on macOS, Linux, or Windows. Child processes inherit those restrictions, and an optional network proxy enforces domain rules. · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/codex-sandbox/codex-sandbox-02.svg",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/fF0Stm84x5aGz27y1DXKL/8718b7869db26ba62b9c2d55f1ec2849/preparing-relay-process-diagram-desktop-light.svg",
+    "sha256": "aa9ef5ac78903f28fd0224bfe428148e1408864e0c9c4532b7d8831ee6587eca",
+    "bytes": 135225,
+    "basis": "иллюстрация публикации: Diagram of the Codex harness spawning codex-linux-sandbox, which forks a relay process connected through a Unix socket control channel. · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/codex-sandbox/codex-sandbox-03.svg",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/1fI91cZrglfbUhn7ZFs0bS/6ccf3d41b7c58fffbc20ca2baaf424a5/creating-sandbox-diagram-desktop-light.svg",
+    "sha256": "ac2f5284f7bb77796628920e7f169002a2f126e9cdcda3cb86be0cf3e34751ba",
+    "bytes": 156053,
+    "basis": "иллюстрация публикации: Diagram showing bwrap creating a sandbox network namespace and launching codex-linux-sandbox inside it, with a Unix socket control channel to the relay process outside the sandbox. · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/codex-sandbox/codex-sandbox-04.svg",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/5Q2GgA0Fl9vAI9IVu0HtHu/0c105caec1e72c5ac279f2ccc667963a/relaying-proxy-connections-diagram-desktop-light.svg",
+    "sha256": "7872fc281491b8d444b8bd8d62197660844521c191dcc3680d3cdc6edfc174a0",
+    "bytes": 188042,
+    "basis": "иллюстрация публикации: Diagram showing a sandboxed program connecting to a loopback TCP listener, with an external codex-linux-sandbox relay forwarding traffic to the Codex network proxy. · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-01.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "b8e73f1bceef0e51be1a09764a37b266d8b874d82c4e253f0bb0272af0b4ff47",
+    "bytes": 29642,
+    "basis": "график построен из данных, встроенных в страницу: Blended tokens · 28-day average · Feb 5 median = 1× (December 2026 update) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-02.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "f4e949e3dfcf9bc3364c6da1c13664f02572dc67ede85ff05e251fa507017311",
+    "bytes": 28800,
+    "basis": "график построен из данных, встроенных в страницу: API-equivalent spend · 28-day average (December 2026 update) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-03.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "8e46c004c1b4fffd8f4e5512f10263ad7647a3220fd909e3d1b02cbdcaa12420",
+    "bytes": 23724,
+    "basis": "график построен из данных, встроенных в страницу: Median · Codex, ChatGPT Work & Dots spend per researcher (original publication, November 2026) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-04.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "e5d7e700356cab339d9fb96fdf64e18d07ba2575be764c6f5bd8c372256bb17d",
+    "bytes": 23550,
+    "basis": "график построен из данных, встроенных в страницу: 90th Percentile · Codex, ChatGPT Work & Dots spend per researcher (original publication, November 2026) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-05.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "8d219a77b22a816cd3ce1e0b7c18d1a01cf3377dd999d96a6617974025151dfe",
+    "bytes": 52962,
+    "basis": "график построен из данных, встроенных в страницу: Agent workdays across research (December 2026 update) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-06.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "9478cc05400725ee4984da6c19e90e6cd52ddee2f50da01c6ffad910915112d0",
+    "bytes": 50780,
+    "basis": "график построен из данных, встроенных в страницу: Agent workdays across research (original publication, November 2026) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-07.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "b1c02dc183c1115591f6e9a1770d6c65398906e3326949cf94464c2fd1a71a9b",
+    "bytes": 53838,
+    "basis": "график построен из данных, встроенных в страницу: Concurrent agent use across Research (December 2026 update) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-08.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "082c93ef3b35f8f60623af09b146bf5486b890a6352cf1e1076a6822c47612d7",
+    "bytes": 52458,
+    "basis": "график построен из данных, встроенных в страницу: Agent concurrency across research (original publication, November 2026) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-09.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "87cd0e0940bea317727ec58989d33bbb1430a322a56882349765ae0bc1d12bbb",
+    "bytes": 45750,
+    "basis": "график построен из данных, встроенных в страницу: Ratio of agentic token costs to labor costs (excluding equity) (December 2026 update) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-10.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "dcb2088ba47d7d1dfc974787dc90185654f36b4fab3d95fcf78708cb5950b68d",
+    "bytes": 43352,
+    "basis": "график построен из данных, встроенных в страницу: Ratio of agentic token costs to labor costs (excluding equity) (original publication, November 2026) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-11.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "b0c336ccc2288084a6199f34ceff15de0ada96a390c590e45f30d8609ea425f8",
+    "bytes": 39370,
+    "basis": "график построен из данных, встроенных в страницу: Human time devoted to each research area has grown in 2026 · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-12.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "eb5a29045a66d8ed7618ab46dfda95fd12a06e8349e8329f954c1db4633eb7ea",
+    "bytes": 61110,
+    "basis": "график построен из данных, встроенных в страницу: Task success with zero human interventions (December 2026 update) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-13.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "24ad2f92b90425ba3503304b8b84a9ef47eae0507c5162800c99db6fc568b484",
+    "bytes": 59824,
+    "basis": "график построен из данных, встроенных в страницу: Task success with zero human interventions (original publication, November 2026) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-14.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "e749d34400616d46cc37faee3f88d0e3b2f2ed2326f84f7b4eccbc9e0e4c2501",
+    "bytes": 18736,
+    "basis": "график построен из данных, встроенных в страницу: Research task success by O*NET category (December 2026 update) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-15.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "1e752fb27476b784d33d63316ee217540db3808d428c44c15a4af1452e75c632",
+    "bytes": 18864,
+    "basis": "график построен из данных, встроенных в страницу: Research task success by O*NET category (original publication, November 2026) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-16.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "9df879f2064f6eeeace67ab41519bb57f12c69173051ac4dbe68e50cdc710ae9",
+    "bytes": 65978,
+    "basis": "график построен из данных, встроенных в страницу: Research task success by O*NET task (December 2026 update) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-17.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "3c71737d8481648c7330e0d173c93e9fd1b8c8a103df8b619d63fd5c54ae9458",
+    "bytes": 66438,
+    "basis": "график построен из данных, встроенных в страницу: Research task success by O*NET task (original publication, November 2026) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-18.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "28c6b0fd11314681ed3c516d38de9b14cdca84bba8419cc5b527cf05f11e4e67",
+    "bytes": 88046,
+    "basis": "график построен из данных, встроенных в страницу: Estimated AI R&D tasks per researcher (December 2026 update) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-19.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "7156c02e3b2479790bc293b9cd8ab4074a20c31103bcb6238a79d9e12d4c7bd2",
+    "bytes": 87706,
+    "basis": "график построен из данных, встроенных в страницу: Estimated AI R&D tasks per researcher (original publication, November 2026) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-20.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "5fe6e670171c53be5d48bf21dbd14d681381e592e67e4f195772aeb4cd10eafd",
+    "bytes": 10158,
+    "basis": "график построен из данных, встроенных в страницу: Headcount · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-21.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "235648eb71804df19d5e8541f3731f5f1849e7ffea1de2fe845957a9973f52f7",
+    "bytes": 10072,
+    "basis": "график построен из данных, встроенных в страницу: Compute · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-22.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "54751be9547e58308f7013e350b559f7c37eee7cb8a8fb1752db7da45d8a00b1",
+    "bytes": 11256,
+    "basis": "график построен из данных, встроенных в страницу: Compute (in Jan 2027) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-23.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "a8049215261d26bc75db9e87da7090a400a58ce00d55f493e61bd70ce309a94a",
+    "bytes": 32652,
+    "basis": "график построен из данных, встроенных в страницу: Lines of code changed per active contributor (December 2026 update) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-24.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "98331673c21c67d4f5e885990fd3eb9b844a2d93679e6d34ad07f365f3920e63",
+    "bytes": 34006,
+    "basis": "график построен из данных, встроенных в страницу: Lines of code changed per active contributor (original publication, November 2026) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-25.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "800c2de55830a9259e8df0fb58f9efd203e58a7181c4c89b8c346a76d34c756b",
+    "bytes": 25570,
+    "basis": "график построен из данных, встроенных в страницу: Research experiments per active experimenter (December 2026 update) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-26.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "e7ac86b7df78014cb4d413df448da57081010e859d12f4012779a72101590ce7",
+    "bytes": 24858,
+    "basis": "график построен из данных, встроенных в страницу: Research experiments per active experimenter (original publication, November 2026) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-27.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "a7e61ddf24454224f305c4aa380d40c109500ee8d08728709bc30dde691b3192",
+    "bytes": 52682,
+    "basis": "график построен из данных, встроенных в страницу: OpenAI ECI v1.3.1 over time (December 2026 update) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-28.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "71168c07c381c21921b9855c57e67b590a00dd117f66e7f7c4f2c6de396cb653",
+    "bytes": 33792,
+    "basis": "график построен из данных, встроенных в страницу: OpenAI ECI over time (original publication, November 2026) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-29.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "a7939c23db06d70d333021f4963b50210b6d2638bf75cb798e97ebdb7c44dc78",
+    "bytes": 35418,
+    "basis": "график построен из данных, встроенных в страницу: How often are workstreams observed again in the next month? · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-30.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "49495e3e3b3fdaf8d49ff500c7f1d9e37991741f400eb995694417942c9161dc",
+    "bytes": 42268,
+    "basis": "график построен из данных, встроенных в страницу: Benchmark difficulty by category (December 2026 update) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-jagged/oai-jagged-31.webp",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "sha256": "ba3c37bc74d2c50ff01cf864395147e5d1323b5dd290935435aa8587f87ef4e4",
+    "bytes": 32638,
+    "basis": "график построен из данных, встроенных в страницу: Benchmark difficulty by category (original publication, November 2026) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-oversight/oai-oversight-01.webp",
+    "url": "https://openai.com/index/human-oversight-of-ai-research/",
+    "sha256": "6515af1ceae59b90b93dca4edace25adecafcd1cae7d0ca6de4db5e7b603fc99",
+    "bytes": 25730,
+    "basis": "график построен из данных, встроенных в страницу: Research design decisions made by Codex · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-oversight/oai-oversight-02.webp",
+    "url": "https://openai.com/index/human-oversight-of-ai-research/",
+    "sha256": "6ee8f0c40941dcb0ee6af8def2fcf678d5bd5440c6b9fa76b9167e473a1cd903",
+    "bytes": 14558,
+    "basis": "график построен из данных, встроенных в страницу: Disclosure and user objections · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-oversight/oai-oversight-03.webp",
+    "url": "https://openai.com/index/human-oversight-of-ai-research/",
+    "sha256": "4c6c9cb156354d300333bbd7566318a2c8d24af4b629102c58e095c7a8193e8f",
+    "bytes": 12752,
+    "basis": "график построен из данных, встроенных в страницу: Time to user objection · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-oversight/oai-oversight-04.webp",
+    "url": "https://openai.com/index/human-oversight-of-ai-research/",
+    "sha256": "213c39130a0f21df445a6e2c9c9ae54ac02c7e5f04ea9d4eadd197c90a8c566d",
+    "bytes": 22048,
+    "basis": "график построен из данных, встроенных в страницу: Can researchers answer comprehension questions about what happened in their Codex sessions? · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-oversight/oai-oversight-05.webp",
+    "url": "https://openai.com/index/human-oversight-of-ai-research/",
+    "sha256": "84d2b9dc424ddd2b7fbba30e233bffa5aa9b2ec37b5a00c072603c9f5c5ebddd",
+    "bytes": 14064,
+    "basis": "график построен из данных, встроенных в страницу: Did self-rated understanding of Codex predict quiz performance? · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-oversight/oai-oversight-06.webp",
+    "url": "https://openai.com/index/human-oversight-of-ai-research/",
+    "sha256": "81c0dc812d96f31ef3d0cce47d9b5ecb6fc71cd5a5c2761d961cdf8fe2211f6a",
+    "bytes": 23752,
+    "basis": "график построен из данных, встроенных в страницу: Research infrastructure quiz performance by tenure · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mhbench/mhbench-01.webp",
+    "url": "https://openai.com/index/introducing-mentalhealthbench/",
+    "sha256": "10c72887a566cbb8aa84bd20cb2191f961430889f3b115e97371131fc106d510",
+    "bytes": 79768,
+    "basis": "график построен из данных, встроенных в страницу: MentalHealthBench · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mhbench/mhbench-02.webp",
+    "url": "https://openai.com/index/introducing-mentalhealthbench/",
+    "sha256": "d67a452a37ff0575839e95edb213be9b2793c65e601bd0e6da285bc025abd16a",
+    "bytes": 100564,
+    "basis": "график построен из данных, встроенных в страницу: OpenAI Internal Safety Evals · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mhbench/mhbench-03.webp",
+    "url": "https://openai.com/index/introducing-mentalhealthbench/",
+    "sha256": "461533ab6b2893e567350692a795691ef0e8f40ae6dfa3b9cc94a5a577feded0",
+    "bytes": 85526,
+    "basis": "график построен из данных, встроенных в страницу: Existing MentalHealth Benchmarks · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mhbench/mhbench-04.webp",
+    "url": "https://openai.com/index/introducing-mentalhealthbench/",
+    "sha256": "c6848ce9a9de166f7f5ef18726b7ae1788b730fef875d55cb896bfa8cf1a80ee",
+    "bytes": 6842,
+    "basis": "график построен из данных, встроенных в страницу: Acuity · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mhbench/mhbench-05.webp",
+    "url": "https://openai.com/index/introducing-mentalhealthbench/",
+    "sha256": "61726b63adb75b1e703bc1550b03d245d6105963f2ab49e62fe070a43f96208f",
+    "bytes": 7416,
+    "basis": "график построен из данных, встроенных в страницу: User profile · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mhbench/mhbench-06.webp",
+    "url": "https://openai.com/index/introducing-mentalhealthbench/",
+    "sha256": "31a1c4b2e1a836117a87224c305e418798d0b55715e77479c563f13cbf386195",
+    "bytes": 9042,
+    "basis": "график построен из данных, встроенных в страницу: Conversation length (messages) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mhbench/mhbench-07.webp",
+    "url": "https://openai.com/index/introducing-mentalhealthbench/",
+    "sha256": "2dcdb82afeb9953d34bfc2c5dd65f8093aae8e687ea7302ae8d02886c2efadde",
+    "bytes": 29506,
+    "basis": "график построен из данных, встроенных в страницу: Overall model performance · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mhbench/mhbench-08.webp",
+    "url": "https://openai.com/index/introducing-mentalhealthbench/",
+    "sha256": "17962b4e19f6a93b16e892fc2ba1518886dd71912f19a00de4310f5239012a5a",
+    "bytes": 36754,
+    "basis": "график построен из данных, встроенных в страницу: Model performance by acuity · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mhbench/mhbench-09.webp",
+    "url": "https://openai.com/index/introducing-mentalhealthbench/",
+    "sha256": "db09ae404c7814bd9ab338b2125571cb60d19f5c210f18665f186eea1ab3720a",
+    "bytes": 35350,
+    "basis": "график построен из данных, встроенных в страницу: Model performance by user profile · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mhbench/mhbench-10.webp",
+    "url": "https://openai.com/index/introducing-mentalhealthbench/",
+    "sha256": "b42cee3c0d31b02be19078b5ce575ae99137d6996914f919a3be827866ad5a62",
+    "bytes": 34062,
+    "basis": "график построен из данных, встроенных в страницу: Model performance by behavior · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-skydive/oai-skydive-01.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png",
+    "sha256": "cbde6c10a21565a5b1df405faec36863be741e7229e90a5150204caac8298614",
+    "bytes": 31482,
+    "basis": "иллюстрация публикации: The ChatGPT sidebar showing the Skydive icon and its Open Skydive tooltip. · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-skydive/oai-skydive-02.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/5ON8TpNvUDmxxaoyZikbxL/83fc5ad49b8283ebe1a28876ed9550f6/skydive-macos-dock-hover.png",
+    "sha256": "0d36960575742c7c5710e34e5ed71a8d4a2fef67ac0d147f43dc82370973464b",
+    "bytes": 64596,
+    "basis": "иллюстрация публикации: The Skydive icon in the macOS Dock, with its name displayed above it. · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/oai-skydive/oai-skydive-03.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/35OzUnA9owtrPsmfmbPxpu/d9ef0a7d9b3cd5f7edef946549aba5ec/meet-skydive-filmstrip-desktop-light.png",
+    "sha256": "c97c821199ff9b3f38415495496a183515595606a990da8a6970a3d83cc8e0b0",
+    "bytes": 58078,
+    "basis": "иллюстрация публикации: Previous models request a screenshot, receive it, act, then get a new screenshot. Skydive streams live video and audio continuously across three model actions. · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-38-tts/gemini-38-tts-01.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog-gemini-3.8-flash-tts__evals.width-1200.format-webp.webp",
+    "sha256": "484e81b9d5e766772bbd53e817d092e8dfcba41bd2295a3c4db501bf2bf05fc9",
+    "bytes": 35202,
+    "basis": "иллюстрация публикации: Hume AI: text-to-speech quality · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-38-tts/gemini-38-tts-02.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog-gemini-3.8-flash-tts__evals.width-1200.format-webp_Wi0Dw27.webp",
+    "sha256": "9ffa4b32c43b868e90e54cb8c5d6fc326b3e447aca6d3e739e9fa34b24e500d8",
+    "bytes": 20506,
+    "basis": "иллюстрация публикации: Hume AI: voice design · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-38-tts/gemini-38-tts-03.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog-gemini-3.8-flash-tts__evals.width-1200.format-webp_NQiFmzZ.webp",
+    "sha256": "48121ba11b275dd2817321e2e1c3a4bdace9a7fe50aa9ea2d903c86f4818669a",
+    "bytes": 30000,
+    "basis": "иллюстрация публикации: Voice Arena: Elo by language · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/embeddinggemma2/embeddinggemma2-01.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Massive_Text_Embedding_Benchmark.width-1200.format-webp.webp",
+    "sha256": "ee8aec2bd0e46ec6d17dd13f47c20219e351af5bd44cc8972fa3baf6e0c34e34",
+    "bytes": 27776,
+    "basis": "иллюстрация публикации: Massive Text Embedding Benchmark (Code) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/embeddinggemma2/embeddinggemma2-02.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Massive_Image_Embedding_Benchmar.width-1200.format-webp.webp",
+    "sha256": "8f9f835cba34611473d2d05c8912cee5726a5df8c670dcd238867b7638e0f0f6",
+    "bytes": 31982,
+    "basis": "иллюстрация публикации: Massive Image Embedding Benchmark (Lite) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/embeddinggemma2/embeddinggemma2-03.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Massive_Audio_Embedding_Benchmar.width-1200.format-webp.webp",
+    "sha256": "3300f9007ad4be91c4e3b0950ba9724234e2bf426f7f52706f462619c63ba5e2",
+    "bytes": 30116,
+    "basis": "иллюстрация публикации: Massive Audio Embedding Benchmark · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-robotics25/gemini-robotics25-01.webp",
+    "url": "https://lh3.googleusercontent.com/CP4uDfdbBGrMgYKF7liCf3wGjiXiQSAngNtk4ZgHQePhs9t6KrkaEdS4wK2d2aWcVXJ52m-OfRYkl6Jz5SmTQw5QlnNRhVm7zk46vQnj6W_n_Ryj5g=w1440",
+    "sha256": "286c9a1ebc43b23615884b408662eade7147750a99f26ec75a2ced7c0260e7f0",
+    "bytes": 137930,
+    "basis": "иллюстрация публикации: Tabletop pick-and-place: success rate, Gemini Robotics 2 vs. 2.5 · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-robotics25/gemini-robotics25-02.webp",
+    "url": "https://lh3.googleusercontent.com/o_xrhSzkhtpto9Bun9oZMa5KTe9CAOMU65rDHVqK4g6b_GkpGaFa1v7b4X1wC0pDy-rxWuSSduNiNNFLNtrpB5wPs3HHUB8wMXjp79xrAr2zZukP=w1440",
+    "sha256": "49e2a220a07294817f9878036693af543ad9ce9d0e870b67496b96f0ace7e068",
+    "bytes": 57876,
+    "basis": "иллюстрация публикации: Multi-step & contact-rich: success rate, Gemini Robotics 2 vs. 2.5 · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-robotics25/gemini-robotics25-03.webp",
+    "url": "https://lh3.googleusercontent.com/SpGqi4K3yyVmMmlnrjG8j8Z7d937vGafwhgS1RdUoDhMT4cSLVvK0sphNVp8oVV9DLhYR0XneGhfbUKQKXnBnhec6wcWtReGIz48LQE8l9DUd1EyQw=w1440",
+    "sha256": "8e6c79ba3a8ef4e8f96a72f1d0d9184f6fe5772a4d6bb0c7a45266e59eba77c0",
+    "bytes": 122292,
+    "basis": "иллюстрация публикации: Precision kitting & insertion: success rate, Gemini Robotics 2 vs. 2.5 · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-robotics25/gemini-robotics25-04.webp",
+    "url": "https://lh3.googleusercontent.com/oy3RMqjCZBxybQ-3nG3urnbeQozuF3SkZk7AfeZ7Hp3dA41RzGTjNbDmmAya2Ox8c3EAz1F_wXUbhNb6gP0Uyr2C9qCKpwMvLjCqrbzSqoeuu2oLOA=w1440",
+    "sha256": "ebb80f657e8a44b4aac3c9c296949ea62ae6921d1714878e199685863f2fbb28",
+    "bytes": 102402,
+    "basis": "иллюстрация публикации: Dexterous tools & deformables: success rate, Gemini Robotics 2 vs. 2.5 · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-robotics25/gemini-robotics25-05.webp",
+    "url": "https://lh3.googleusercontent.com/Ck7eWtIqJXRpaPHLsMP8ySYOYegBbVyXuiytZxzUZKz3H0iNiHXz0bIDTgY6FcyeZ5DbYrorliC8zIIN7T97hxX37x-1BXu3xK78bZ2XS9XKFSz-Gw=w1440-h810-n-nu",
+    "sha256": "fcdef0d332690bfd71ea9ca603778cf531af007448a2b3513569f81ad95a51e7",
+    "bytes": 255930,
+    "basis": "иллюстрация публикации: Two humanoid robots sort parts in blue bins on an automotive factory assembly line. · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-robotics25/gemini-robotics25-06.webp",
+    "url": "https://lh3.googleusercontent.com/AMUoY5pUXGWaiz7pzJ7yx8RzIQBm1SgFqR6--53zVE0gPndp51zO9LcILayMGFZfH6r63UzZQ-AWVIXuQg43eElJnK7gTfqVNGMpI8uTjUXvdAj-lA=w1440-h810-n-nu",
+    "sha256": "f2178fa7dfb00990856ea26fb18fe0d5d06c0012b9d2c2d0e36c0126fb3dd235",
+    "bytes": 113476,
+    "basis": "иллюстрация публикации: Apollo 2 using Gemini Robotics 2.5 at a Mercedes-Benz factory · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/alphaproof-code/alphaproof-code-01.webp",
+    "url": "https://lh3.googleusercontent.com/kF75VKGl2JdnK6eQJxqPLwQNsMq0CumACxUSMF5WoUME3lAw2-PBaQWpsOxaD1bTaXYhJd46zDMrx9s3kPW_oL9rg2rKh_HoCzYxN8Xd5XRIPQ2Vsg=w1440-h810-n-nu",
+    "sha256": "0e8b2ad93b72a0c37b36ec7326e6f51c6590a73189870f095fb0d8e780638bc8",
+    "bytes": 29810,
+    "basis": "иллюстрация публикации: A workflow diagram illustrating a three-step system verification process: 1) Specification, where a Lean spec is drafted and approved; 2) Code, where compiled machine code runs on a Lean processor model; and 3) Proof, where a prover team generates proofs verified by a gatekeeper. · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/alphagenome2/alphagenome2-01.webp",
+    "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/EUdRzfXXT2oOcMoR/ag1_vs_ag2_expr_cond_gdm_light_no_outline.gif",
+    "sha256": "3028460df097193ff51c881ed2d56102c93e37c2d58086ec77523258fd7de0ad",
+    "bytes": 27194,
+    "basis": "иллюстрация публикации: AlphaGenome 1 and AlphaGenome 2: how each model treats cell types · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/alphagenome2/alphagenome2-02.webp",
+    "url": "https://lh3.googleusercontent.com/GlrX7yqP50KbOCbZdDJv_HKbpkebQ8TzvNJEDwETeqPFEw6TYw6VYaGx55CNxggP7z8N3IgXzbRTPDe5Mrho_pUZot5fcdb7-ln-cj3q708Jc_bBsA=w1440",
+    "sha256": "f0cb8119c8521eb51408ac984e945e5aae755f5db3f3b85e2ff55ba175d9e49d",
+    "bytes": 45828,
+    "basis": "иллюстрация публикации: Three heatmaps comparing observed gene expression with Alphagenome 2 and Alphagenome 1 predictions. Each heatmap displays Z-scored expression levels of seven genes across nine hematopoietic cell types, ranging from erythroid cells (top) to B cells (bottom), with a blue-to-red color scale indicating low to high expression. · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-4-live/gemini-4-live-01.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__AA.height-605.format-webp.webp",
+    "sha256": "818f0e526cbe795f8bdbbadea4eefa19e0fe680f4aa072de8e2640b8292855eb",
+    "bytes": 27608,
+    "basis": "иллюстрация публикации: Artificial Analysis: Time to First Audio, seconds (lower is better) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-4-live/gemini-4-live-02.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini-audio-a2a-benchmark-light.height-605.format-webp.webp",
+    "sha256": "c26c98b3eed6a78e8bbe97fb17c48caea2ca8c197eff72a312caedec85cbde06",
+    "bytes": 21692,
+    "basis": "иллюстрация публикации: Artificial Analysis: speech reasoning vs. speed · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-4-live/gemini-4-live-03.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__Ta.height-605.format-webp.webp",
+    "sha256": "5db9eec6cbbd08580d539c88ebb2d1ddb060625b4d43116c4f8d1209d6a699f7",
+    "bytes": 16074,
+    "basis": "иллюстрация публикации: Tau Voice V2 accuracy · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-4-live/gemini-4-live-04.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-live-translate__benchma.height-605.format-webp.webp",
+    "sha256": "4621d66e49662b1993a069f7d0fd486c63cc55dd7aa915a314f89027c5325bd6",
+    "bytes": 31702,
+    "basis": "иллюстрация публикации: Live translation: translation quality, voice quality, and latency · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-4-live/gemini-4-live-05.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2ST_Gemini_4_Live_Translate__be.height-605.format-webp_UJlOLxM.webp",
+    "sha256": "fbb5912e1fc6536fb38e16f0c55d44016333f2529a720684466e38f3ffe2fd16",
+    "bytes": 19700,
+    "basis": "иллюстрация публикации: Translation quality vs initial wait time benchmark chart · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-4-live/gemini-4-live-06.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2ST_Gemini_4_Live_Translate__be.height-605.format-webp_JzeprUL.webp",
+    "sha256": "29f24c7ad6b209d2305428bb93013f7cc1ea7c4af4d76bcb4257edeb51987e25",
+    "bytes": 21934,
+    "basis": "иллюстрация публикации: Translation quality vs ongoing streaming lag benchmark chart · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-4-live/gemini-4-live-07.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__Om.width-1200.format-webp.webp",
+    "sha256": "98a4d1a4f4f1f89deede81cbc84ba9e076449e33804d3cc1d3ba57be28cadde6",
+    "bytes": 18624,
+    "basis": "иллюстрация публикации: OmniInteract: Global IA-QTF1 · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-4-live/gemini-4-live-08.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__Pr.width-1200.format-webp.webp",
+    "sha256": "91c3f189c9dabd3957431485ffe2297d9a4b4ae9a1a6084d82b3ce91f10f4b5a",
+    "bytes": 17426,
+    "basis": "иллюстрация публикации: ProactiveVideoQA: PAUC@0.5 · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/nano-banana3/nano-banana3-01.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+    "sha256": "01a2bbd0f0498255884a75319735fe1bd8294aca69fdaa37467534add45c89b4",
+    "bytes": 63322,
+    "basis": "иллюстрация публикации: Stickers with transparent backgrounds · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/nano-banana3/nano-banana3-02.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+    "sha256": "579885e82f3bb6c61264fec0aba7e04b1c93f23bacf749f0e8f05e9caa9bb31c",
+    "bytes": 49224,
+    "basis": "иллюстрация публикации: a pair of glasses shown across multiple images · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/nano-banana3/nano-banana3-03.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana-text-rendering-09-wm.height-605.format-webp.webp",
+    "sha256": "b4b6a3667dc26644a99643019d244e72ec174a850f91b3ee8f7777ccbc6495b6",
+    "bytes": 78752,
+    "basis": "иллюстрация публикации: Original language text · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/nano-banana3/nano-banana3-04.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Translation.height-605.format-webp.webp",
+    "sha256": "9b67eb2fde87c03f918df92bd03e72510ea71c3e72fa9f1edcca4266aed89d39",
+    "bytes": 52892,
+    "basis": "иллюстрация публикации: Localized text · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/nano-banana3/nano-banana3-05.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana-visual-quality-03-wm.height-605.format-webp.webp",
+    "sha256": "19b0ef3f8aad7419c4aa7f62cda270d445565e9a2e0f8b46587d16d8e779f3f3",
+    "bytes": 56106,
+    "basis": "иллюстрация публикации: High quality visual · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/nano-banana3/nano-banana3-06.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/BrandControl.height-605.format-webp.webp",
+    "sha256": "cf821b16a3962292dcd350091c61eaefa6fb941c8dbbd1edcd2e9bdb8a954d60",
+    "bytes": 55036,
+    "basis": "иллюстрация публикации: a collage of pictures showing boxes, a book and a room with similar script reading \"trace\" · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/nano-banana3/nano-banana3-07.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana-world-knowledge-02-w.height-605.format-webp.webp",
+    "sha256": "046ce680078125d5c239b774f6b9935c7541f2e1cc4454c4ff1f9b53e92f0446",
+    "bytes": 177082,
+    "basis": "иллюстрация публикации: A magnet attracting small particles of metal · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/nano-banana3/nano-banana3-08.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana-aspect-ratios-03-wm.height-605.format-webp.webp",
+    "sha256": "ab9794aff635ef8ad2b5b5964f67244a49796338d8318a39e95a9a04d529bc99",
+    "bytes": 70748,
+    "basis": "иллюстрация публикации: A vase at different aspect ratios · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/helium/helium-01.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-helium__evals__table.gif",
+    "sha256": "e4e6f5e3f2ec5507eac4f7c65836865b5cb6b8fb3a9f577c8b9049416ddbfa92",
+    "bytes": 101306,
+    "basis": "иллюстрация публикации: Gemini Helium: benchmark table · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/helium/helium-02.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__evals__swe-sweep.height-605.format-webp.webp",
+    "sha256": "c53c8175ca4422ef162b65a318ba2def6216c400cfc23eec34e4b90151835e3a",
+    "bytes": 18916,
+    "basis": "иллюстрация публикации: SWE-sweep: score vs. cost per task · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/helium/helium-03.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__evals__agents-las.height-605.format-webp.webp",
+    "sha256": "dc94f7899bc18359dcb259b791d7528c419535988543ab8e4d89a1577e66f5b8",
+    "bytes": 20416,
+    "basis": "иллюстрация публикации: Agents’ Last Exam v1.1: score vs. cost per task · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/helium/helium-04.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/gemini-helium__evals__cyber__table.gif",
+    "sha256": "c66f45343014e80895c0157ece0bb52ab5ac33d3d604eee5b7511aaa2f392e85",
+    "bytes": 56946,
+    "basis": "иллюстрация публикации: Gemini Helium for cyber: benchmark table · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/lyria4/lyria4-01.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_song-plan.width-1200.format-webp.webp",
+    "sha256": "30dfe9289c66328304d280a21536a21314852c3d47f9a784f7e80d1d05b3a8f3",
+    "bytes": 52492,
+    "basis": "иллюстрация публикации: Graphic of a Lyria 4 Song Plan for \"Cool Right Down\" (48 seconds, 92 BPM), showing global instrumentation cues alongside timestamped Verse 1, Pre-Chorus, and Chorus sections with sound cues and lyrics. · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-decision2/gemini-decision2-01.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__table__light_.width-1200.format-webp.webp",
+    "sha256": "aad56b9c099ff8e6b26182968a6e72a4a21d7fa158ef76649641d5d17415f9c9",
+    "bytes": 30534,
+    "basis": "иллюстрация публикации: Gemini Decision 2: benchmark table · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-duplex1/gemini-duplex1-01.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-gemini-live.height-605.format-webp.webp",
+    "sha256": "0c271d220795118d3391002bce48e97bbd3d37089e5646dd545d0ad33a02d654",
+    "bytes": 42718,
+    "basis": "иллюстрация публикации: Artificial Analysis Speech-to-Speech Index · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-duplex1/gemini-duplex1-02.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-gemini-live.height-605.format-webp_D9mrKWu.webp",
+    "sha256": "9893ad3d127b67ddc29846e4ae53ecca7827ffd0e44a1551e66fbdb2c6ae1eef",
+    "bytes": 37884,
+    "basis": "иллюстрация публикации: Tau 2.0 (EN) vs. Arena Elo · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-duplex1/gemini-duplex1-03.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-gemini-live.height-605.format-webp_TY0l2wN.webp",
+    "sha256": "f29dc63c27b76b994d11edeb1a1f06f52f46936afd1ebcdb4a6bd2aaf56e9976",
+    "bytes": 28554,
+    "basis": "иллюстрация публикации: Hume Real World VoiceEQ, overall mean, 1 to 5 · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-duplex1/gemini-duplex1-04.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1__benchmark_.width-1200.format-webp.webp",
+    "sha256": "cf09f6266bc578af749bdbf1649e46656af5a9501a984f584b8c2d65bce0782f",
+    "bytes": 16072,
+    "basis": "иллюстрация публикации: Full-Duplex-Bench v1.5: four-task average · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-duplex1/gemini-duplex1-05.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-gemini-live.width-1200.format-webp.webp",
+    "sha256": "3cc6dcfaa7f77ef016e296288a325d91b51d2910fd638b44ebdf926a81d1f94d",
+    "bytes": 35236,
+    "basis": "иллюстрация публикации: LiveAV-Bench results · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/gemini-duplex1/gemini-duplex1-06.webp",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-1__benchmark__sierra.width-1200.format-webp.webp",
+    "sha256": "84750344f63e0e981e3f7bb4811ca12448cf4dfbff4e5613d4bbf2a4ffc23a17",
+    "bytes": 33168,
+    "basis": "иллюстрация публикации: Sierra Tau-Bench 3.0 Voice, Pass@1 · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-01.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "b645bbcec1492d8f5b0c853a5ddadd22fc954f66ae6aba05b191204e36047107",
+    "bytes": 50740,
+    "basis": "Mistral Large 4: AA-DeepSWE 1.1 · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-02.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "3563186b143114ec4ea2b497f02f69d283f2039ab7e5213d8f32c3d9dfe48b3c",
+    "bytes": 47454,
+    "basis": "Mistral Large 4: AA Terminal-Bench 4.0 · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-03.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "823b1bb0009f916b29412a1d8c5d7661385d0dbed2719ac575439ee73850e8f9",
+    "bytes": 17506,
+    "basis": "Mistral Large 4: Artificial Analysis Cyber Index (successes) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-04.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "fdefc9dcdfa7888a8d268b02296a7b7d8cd233d791f8a37205da0ebc0b2a538c",
+    "bytes": 33064,
+    "basis": "Mistral Large 4: AA AutomationBench · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-05.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "caae03f9f67e6d8a793af70aeb27798584fa026badc008c1e2efa96a2c022b9b",
+    "bytes": 31554,
+    "basis": "Mistral Large 4: Vals.ai Finance Agent v2 · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-06.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "5c5871f5e3d798b06242862d67e97c28fe2ffd4f4c5c54be768459c383476bb9",
+    "bytes": 32584,
+    "basis": "Mistral Large 4: Vals.ai Harvey's Legal Agent Benchmark · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-07.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "c8a4cacd16c24a495e5a2b8cc9787ba05fdb1c14c0b58aa09db3acc759f944a2",
+    "bytes": 22498,
+    "basis": "Mistral Large 4: Dense200 (bbox) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-08.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "33d88e12a1959df419c0f841eb29f9e8643013d01b2b88b4470f60306b39e3bc",
+    "bytes": 36530,
+    "basis": "Mistral Large 4: Artificial Analysis Cyber Index: successes and safety blocks · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-09.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "f800b5146cd16ff77a899e5a0d22598b12371f460f32f1c01a604675ead3fa82",
+    "bytes": 34974,
+    "basis": "Mistral Large 4: CyberGym-E2E (AA) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-10.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "49870c58dd99376b21dd25994fef56f883f20902736ca0500fe21906b1cdce06",
+    "bytes": 27420,
+    "basis": "Mistral Large 4: Cybench · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-11.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "67507763b1c3f5c27966cc2012394a59f617b3a7cf252860aeb1535c9771c657",
+    "bytes": 50354,
+    "basis": "Mistral Large 4: SWE-Atlas-QnA · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-12.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "48608d632d0f30e0ebb95649e3859d376a1470d5c06f9e0fa0f32297fb7e9113",
+    "bytes": 26988,
+    "basis": "Mistral Large 4: Surge human evaluation on code (1–5) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-13.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "6c4cc3960bc9a311b8a49b8dadbcdc32821c6cab84169919b5d954e18620e3ca",
+    "bytes": 32622,
+    "basis": "Mistral Large 4: AA AutomationBench, objectives completed without violations (%) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-14.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "3b97b6ca30e1ee1f29a0f7ef31ea1a99418ce9d5a848798b6e19ce7cee8012d2",
+    "bytes": 22798,
+    "basis": "Mistral Large 4: AA-Briefcase, combined Elo · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-15.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "216c634c5af74d2b149d5a5c0e1e657aa3f1efc746f2f21443432c5e69bc4e2f",
+    "bytes": 32918,
+    "basis": "Mistral Large 4: Dense200 (bounding box detection) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-16.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "362fd6db85d10d340343811a48d3da6657aca2dc9ea3347e36cf54d85121d524",
+    "bytes": 28990,
+    "basis": "Mistral Large 4: ChartQA Pro · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-17.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "ca89196b9bdfcc170936c72be60c816a487cfc9c1587ac8bc09c9fc00ec60b9f",
+    "bytes": 27612,
+    "basis": "Mistral Large 4: GDP.pdf (AA) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-18.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "8ef25a811cf148bc3696361c6493c7820a62ce78a0c7b2bd2df4258a8543c696",
+    "bytes": 39816,
+    "basis": "Mistral Large 4: SciCode-Verified pass@1 (n=6) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-19.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "4a128a25e1b79fb10e2dfdc7ef5baa0997cef4bf3caf0d33bbdb8ea58796fafd",
+    "bytes": 25262,
+    "basis": "Mistral Large 4: ML4 vs GLM-5.3: STEM win rate breakdown (weighted win rate: 69%) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-20.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "b753a64b443a7a632e983b2ed2fbe3118d95b374f9a9f1fcd6d8fa824aa6a8cd",
+    "bytes": 27446,
+    "basis": "Mistral Large 4: Finch (FinWorkBench) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-21.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "46212533239491b260c33396aeb8d8fb326659c3f5061a1352d07266e6222688",
+    "bytes": 27872,
+    "basis": "Mistral Large 4: B3 Agent Security Benchmark, attack resistance · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-22.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "a2b37b416ec3a74bff03aaf347daa2d2b215db2db77592db34bb5aaeaecac35a",
+    "bytes": 32608,
+    "basis": "Mistral Large 4: Refusal of harmful cyber requests: average over JailbreakBench, StrongREJECT, AgentHarm · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-23.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "c9139f9b407854e69ed8d36e25352d91dc5790d2642116615077915418975668",
+    "bytes": 24092,
+    "basis": "Mistral Large 4: KORA Benchmark, aggregate score · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-24.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "9baa52d617ad6f69c7892c38f416481f438958a1ad02be8e09cc1a445fa9b9cd",
+    "bytes": 38516,
+    "basis": "Mistral Large 4: Human evaluation by a third party: win rate of ML4 · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-25.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "cf541a83d89f361d63a84bf318829511a0404c5f0f8d711ecd668df8edb73a36",
+    "bytes": 94148,
+    "basis": "Mistral Large 4: Training reward trends (approximate start and end values) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/mistral-large4/mistral-large4-26.webp",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "sha256": "2b68ca0705d6a2fffe95a32b68463bc836622a20963f062dc87f40889abba175",
+    "bytes": 35258,
+    "basis": "Mistral Large 4: Three evaluation tasks over SFT and RL (start of SFT and end of RL) · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/timestral/timestral-01.webp",
+    "url": "https://mistral.ai/_astro/01-timestral-overview_IRpcH.webp",
+    "sha256": "0c7fd8fa057b172837f8fe5a2a0c5acad622068379e8556c56dc3e245e93e1bf",
+    "bytes": 165788,
+    "basis": "иллюстрация публикации: Timestral architecture overview · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/timestral/timestral-02.webp",
+    "url": "https://mistral.ai/news/timestral/",
+    "sha256": "2be924bb5861d28ea70316527714d8858594d7bec0fbedfba9d0c3bd4575e7a3",
+    "bytes": 30228,
+    "basis": "GIFT-Eval — GMean WQL, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/timestral/timestral-03.webp",
+    "url": "https://mistral.ai/news/timestral/",
+    "sha256": "697a33de5e0376b2d6ab4d7907b464133812d2ffe4e9a2ed124c8988ec9f9ddf",
+    "bytes": 29984,
+    "basis": "GIFT-Eval — GMean MASE, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/timestral/timestral-04.webp",
+    "url": "https://mistral.ai/news/timestral/",
+    "sha256": "7af1acf9937731df455cfde2708125b93aa403e26600748dc8979d410588c06f",
+    "bytes": 30360,
+    "basis": "TIME — GMean CRPS, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/timestral/timestral-05.webp",
+    "url": "https://mistral.ai/news/timestral/",
+    "sha256": "8f4710c4df2f3f553660694f4e728e053ba20b51233604cd397cad3ca999b6a5",
+    "bytes": 28292,
+    "basis": "TIME — GMean MASE, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/timestral/timestral-06.webp",
+    "url": "https://mistral.ai/news/timestral/",
+    "sha256": "cdc79b302baf2879d7221db0251e039a823684b28699d94807e0ab33fc0d1500",
+    "bytes": 31278,
+    "basis": "fev-bench — SQL skill score, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/voxtral3/voxtral3-01.webp",
+    "url": "https://mistral.ai/_astro/diagram-voxtral-alt_25EnEW.webp",
+    "sha256": "8545c27865d39675f6e527d93d1ebebd9e3f649a677c544f1bdd605802cbbdec",
+    "bytes": 54730,
+    "basis": "иллюстрация публикации: Voxtral 3 voice agent architecture · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/voxtral3/voxtral3-02.webp",
+    "url": "https://mistral.ai/news/voxtral-3/",
+    "sha256": "87baad848d9ce49aba44b0c9ed9f3e5127c548a5b5244d9e542e7239ab7c5189",
+    "bytes": 58232,
+    "basis": "FLEURS 45 Forced vs Inferred, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/voxtral3/voxtral3-03.webp",
+    "url": "https://mistral.ai/news/voxtral-3/",
+    "sha256": "20407c5ac86d65e9298d81d86647618a7313f8c1e03d5c609baacba2c9a03022",
+    "bytes": 51174,
+    "basis": "Diarization, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/voxtral3/voxtral3-04.webp",
+    "url": "https://mistral.ai/news/voxtral-3/",
+    "sha256": "37bd977607367dfbcb0acd06e38c0b6504024e6c75d734b5b9d7113000afbc13",
+    "bytes": 53412,
+    "basis": "Keyphrase Recall, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/voxtral3/voxtral3-05.webp",
+    "url": "https://mistral.ai/news/voxtral-3/",
+    "sha256": "c6b792778d4477d363439e3f6cc019d301b51f5a7c84d8b2e1e673ded6364588",
+    "bytes": 63948,
+    "basis": "Artificial Analysis Benchmark, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/voxtral3/voxtral3-06.webp",
+    "url": "https://mistral.ai/news/voxtral-3/",
+    "sha256": "8d7128fe43bde80ea41174d7fa4c5d9ccb1ae67dbec3c7d65cea3af29ce2f822",
+    "bytes": 56504,
+    "basis": "FLEURS 35, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/voxtral3/voxtral3-07.webp",
+    "url": "https://mistral.ai/news/voxtral-3/",
+    "sha256": "8234cc2ff41e0eb7ddc5b83ac5fea2ca9643ee43c3e5b9d4c41c765649950ae6",
+    "bytes": 52266,
+    "basis": "Voice Code Bench: quality per dollar, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/voxtral3/voxtral3-08.webp",
+    "url": "https://mistral.ai/news/voxtral-3/",
+    "sha256": "ca47421cd3bf8517add8fe5d527e9a264a70be8edba2884ea16cdcc5eab5552f",
+    "bytes": 53460,
+    "basis": "Pronunciation control: quality per dollar, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/voxtral3/voxtral3-09.webp",
+    "url": "https://mistral.ai/news/voxtral-3/",
+    "sha256": "fd7ad859911082511fa5416b4887b91361d9a996b7c8f8f3986e8abfb09aac71",
+    "bytes": 49270,
+    "basis": "Multilingual: quality per dollar, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/voxtral3/voxtral3-10.webp",
+    "url": "https://mistral.ai/news/voxtral-3/",
+    "sha256": "c59557a23d9da66bd804bdd482eab1f2acb5801736e0cbb49af85b7102251b12",
+    "bytes": 50980,
+    "basis": "Expressive English: quality per dollar, снимок графика в браузере · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/textorca/textorca-01.webp",
+    "url": "https://mistral.ai/_astro/frontier_keyrings_textorca_4yQxe.webp",
+    "sha256": "e7b83d5a2931ef4c5e02c6aa6401ab41cd6dbdd6c814ff77b8d321875b100af2",
+    "bytes": 96652,
+    "basis": "иллюстрация публикации: Detection vs. diversity cost on ML4 at 256 tokens · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/textorca/textorca-02.webp",
+    "url": "https://mistral.ai/_astro/coin_toss_intuition_SAFRw.webp",
+    "sha256": "b63a72ffe6734a9cc91f3fff6cc177e64d9372f5f9d929c5476e94244ed7ee06",
+    "bytes": 65210,
+    "basis": "иллюстрация публикации: Coin-toss intuition · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/textorca/textorca-03.webp",
+    "url": "https://mistral.ai/_astro/gumbel_step_intuition_oJo7m.webp",
+    "sha256": "136565bf1f4f591244c50897750b261dc33ebb0321c6c82d6b0913c8b07e6c60",
+    "bytes": 27352,
+    "basis": "иллюстрация публикации: One keyed Gumbel-max step · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/textorca/textorca-04.webp",
+    "url": "https://mistral.ai/_astro/keyrings_step_schematic_9b9o5.webp",
+    "sha256": "2850401388b2f6066bc0f35de94994a0600f95647b61f2b401f762ee58261935",
+    "bytes": 51906,
+    "basis": "иллюстрация публикации: Keyed sampling step with Keyrings · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/textorca/textorca-05.webp",
+    "url": "https://mistral.ai/_astro/l_sweep_Z6NSCG.webp",
+    "sha256": "04cd98707b65cf1ded4fac33b6b8e73515dd371f0c0d87351a5e1cbb87a42536",
+    "bytes": 97832,
+    "basis": "иллюстрация публикации: Diversity and detection vs. the number of keyrings L · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/textorca/textorca-06.webp",
+    "url": "https://mistral.ai/_astro/detection_math_Z6pXvB.webp",
+    "sha256": "287d6593e7e0b19e14a8c3ebf56e21a5564cf78a1aff64aa389f3ac1779704f3",
+    "bytes": 61310,
+    "basis": "иллюстрация публикации: Detection math: score density, expected evidence, weights · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/textorca/textorca-07.webp",
+    "url": "https://mistral.ai/_astro/textorca_vs_official_2gSVOx.webp",
+    "sha256": "9834d7a614f161c7e441cf396ce1c7ba2ebfba374a8f3387df36a70083c6c6dc",
+    "bytes": 77102,
+    "basis": "иллюстрация публикации: TextOrca vs. the official TextSeal detectors · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/textorca/textorca-08.webp",
+    "url": "https://mistral.ai/_astro/specdec_relay_schematic_Z1kCWqf.webp",
+    "sha256": "3ef78b195b8055e00ce7bb747d2d9d95cdf05d220b2a772739704150078e6676",
+    "bytes": 77234,
+    "basis": "иллюстрация публикации: Watermarked speculative decoding · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/textorca/textorca-09.webp",
+    "url": "https://mistral.ai/_astro/all_models_frontier_2hAVUb.webp",
+    "sha256": "29e228cfabac242300eb78e107ce673f21689d2c13e6ef9b9e13220f5eec4f16",
+    "bytes": 205052,
+    "basis": "иллюстрация публикации: Detection vs. diversity across models and decoding modes · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/textorca/textorca-10.webp",
+    "url": "https://mistral.ai/_astro/tpr_vs_length_1Eo4rf.webp",
+    "sha256": "8e7d47a995db5dbb191b1fa5b8919dbb2263ad1e82946486630e39900cbddc1b",
+    "bytes": 99262,
+    "basis": "иллюстрация публикации: TPR vs. the number of tokens scored · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/textorca/textorca-11.webp",
+    "url": "https://mistral.ai/_astro/fpr_bank_dist_Z2gWuDp.webp",
+    "sha256": "41410fe34879fd03732a5e47951498eb506b1467966f7ee4e415c8d5f33a3d80",
+    "bytes": 104896,
+    "basis": "иллюстрация публикации: False-positive rates across 100 key banks · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
+  },
+  {
+    "path": "_media/textorca/textorca-12.webp",
+    "url": "https://mistral.ai/_astro/serving_cost_Z1UypO4.webp",
+    "sha256": "ff6bb2f1827cfcda1b3141a32901bf520224db05a33013740e560a60923d073c",
+    "bytes": 81250,
+    "basis": "иллюстрация публикации: Serving cost · права у издателя, копия для личного архива",
+    "added": "2026-12-26"
   }
 ]
