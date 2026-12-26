@@ -16,6 +16,7 @@ models: []
 related:
 - articles/2026/bacs.md
 - articles/2026/llmjacking.md
+- articles/2026/codex-sandbox.md
 text_type: original_analysis_ru
 revised: '2026-12-21'
 ---
@@ -64,6 +65,7 @@ Google Threat Intelligence Group и Mandiant сообщили 30 октября,
 
 - [Швейцария подтвердила применение ИИ-агентов в атаках](bacs.md)
 - [Как заметить расход токенов за чужой счёт](llmjacking.md)
+- [OpenAI объяснила, от чего песочница Codex защищает, а от чего нет](codex-sandbox.md)
 
 ## Источники
 

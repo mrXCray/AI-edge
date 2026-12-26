@@ -23,6 +23,7 @@ related:
 - articles/2026/neon.md
 - articles/2026/argon.md
 - articles/2026/gpt61-terra.md
+- articles/2026/helium.md
 text_type: original_analysis_ru
 ---
 
@@ -100,6 +101,7 @@ Google 12 ноября 2026 года выпустила Gemini 4 Hydrogen, бы�
 - [Gemini 4 Neon почти догнала старшую модель за меньшую цену, но половину успеха делает обвязка](neon.md)
 - [Google открыла Gemini 4 Argon сначала защитникам и только через две недели остальным](argon.md)
 - [GPT-6.1 Terra вдвое дешевле Sol за токен, но сложный код у Sol выходит дешевле](gpt61-terra.md)
+- [Gemini Helium обходит Hydrogen и тратит меньше токенов, а максимальное усилие стоит в семь раз дороже среднего](helium.md)
 
 ## Источники
 

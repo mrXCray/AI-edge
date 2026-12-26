@@ -22,6 +22,7 @@ related:
 - articles/2026/si-rmf.md
 - articles/2026/si-incident-practices.md
 - articles/2026/monitoring.md
+- articles/2026/safety-cases.md
 text_type: original_analysis_ru
 ---
 
@@ -93,6 +94,7 @@ AISI и сам показывает предел подхода. Неделей 
 - [NIST переписывает рамку управления рисками ИИ: новые риски агентов, четыре прежние функции](si-rmf.md)
 - [NIST, АНБ и CISA описали, что делать, если агент сам нарушил границы задания](si-incident-practices.md)
 - [OpenAI сразу замечает около 80% реальных инцидентов со своими агентами](monitoring.md)
+- [OpenAI хочет, чтобы обучение сильных моделей начинали только с письменным доказательством безопасности](safety-cases.md)
 
 ## Источники
 

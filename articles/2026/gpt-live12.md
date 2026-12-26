@@ -20,6 +20,9 @@ related:
 - articles/2026/gemini-agent.md
 - articles/2026/gpt63.md
 - articles/2026/muse-video-2.md
+- articles/2026/gemini-4-live.md
+- articles/2026/live-duplex.md
+- articles/2026/skydive.md
 text_type: original_analysis_ru
 ---
 
@@ -91,6 +94,9 @@ OpenAI 18 декабря 2026 года выпустила голосовую м�
 - [Google запустила бесплатного агента Gemini в четырёх странах, голосовые поручения — по всему миру](gemini-agent.md)
 - [GPT-6.3 Astra работает часами и чаще идёт дальше, чем её просили](gpt63.md)
 - [Muse Video 2 берёт плату и за исходный ролик, а не только за результат](muse-video-2.md)
+- [Gemini 4 Live отвечает за 0,39 секунды и сама вступает в разговор, когда меняется картинка](gemini-4-live.md)
+- [Gemini Live Duplex 1 слушает и смотрит, пока говорит, и может вас перебить](live-duplex.md)
+- [Skydive управляет вашим компьютером в пять раз быстрее, чем прежний агент ChatGPT, и постоянно видит экран](skydive.md)
 
 ## Источники
 

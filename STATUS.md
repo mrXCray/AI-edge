@@ -18,8 +18,8 @@ generated_by: pages.py
 
 | | Сейчас | Пояснение |
 | --- | ---: | --- |
-| Разборы | 128 | 14 недель, последняя [2026-W51](weeks/2026-W51.md) закрыта |
-| Цитируемые адреса | 388 | с копией 383, без копии 5, отложено по правам 0 |
+| Разборы | 151 | 14 недель, последняя [2026-W51](weeks/2026-W51.md) закрыта |
+| Цитируемые адреса | 393 | с копией 383, без копии 10, отложено по правам 0 |
 | Переводы на русский | 298 | По объёму: полные публикации — 296, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 1 678 000 слов |
 | Источники на русском | 8 | перевод не нужен |
 | Ждут перевода | 0 | сохранены, перевода пока нет |
@@ -27,30 +27,30 @@ generated_by: pages.py
 | Неполные копии | 1 | перевод сделан с того, что сохранено, в число полных не входит |
 | Кандидаты в новости | 0 | адреса из поиска без окончательного решения. Всего найдено 1 213, взято в книгу 40 |
 | Препринты в указателе | 31 908 | библиография, не переводится |
-| Карточки моделей | 329 815 | основных 3 384, из [каталога Civitai](_sources/civitai-w51.md) 3 799, из [выгрузок Hugging Face](_llms/hf/README.md) 322 632 |
+| Карточки моделей | 329 826 | основных 3 395, из [каталога Civitai](_sources/civitai-w51.md) 3 799, из [выгрузок Hugging Face](_llms/hf/README.md) 322 632 |
 
 ## По неделям
 
 | Неделя | Дайджест | Разборы | Источники | Переведено или на русском | Только оригинал | Без копии |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [2026-W51](weeks/2026-W51.md) | [Дайджест 14–20 декабря 2026](digest/2026-W51.md) | 33 | 57 | 50 | 3 | 3 |
-| [2026-W50](weeks/2026-W50.md) | [Дайджест 7–13 декабря 2026](digest/2026-W50.md) | 12 | 24 | 24 | 0 | 0 |
-| [2026-W49](weeks/2026-W49.md) | [Дайджест 30 ноября — 6 декабря 2026](digest/2026-W49.md) | 16 | 38 | 37 | 1 | 0 |
+| [2026-W51](weeks/2026-W51.md) | [Дайджест 14–20 декабря 2026](digest/2026-W51.md) | 39 | 63 | 56 | 3 | 3 |
+| [2026-W50](weeks/2026-W50.md) | [Дайджест 7–13 декабря 2026](digest/2026-W50.md) | 13 | 25 | 25 | 0 | 0 |
+| [2026-W49](weeks/2026-W49.md) | [Дайджест 30 ноября — 6 декабря 2026](digest/2026-W49.md) | 18 | 41 | 40 | 1 | 0 |
 | [2026-W48](weeks/2026-W48.md) | [Дайджест 23–29 ноября 2026](digest/2026-W48.md) | 9 | 27 | 21 | 6 | 0 |
-| [2026-W47](weeks/2026-W47.md) | [Дайджест 16–22 ноября 2026](digest/2026-W47.md) | 10 | 19 | 18 | 1 | 0 |
-| [2026-W46](weeks/2026-W46.md) | [Дайджест 9–15 ноября 2026](digest/2026-W46.md) | 6 | 13 | 11 | 1 | 1 |
-| [2026-W45](weeks/2026-W45.md) | [Дайджест 2–8 ноября 2026](digest/2026-W45.md) | 5 | 10 | 10 | 0 | 0 |
+| [2026-W47](weeks/2026-W47.md) | [Дайджест 16–22 ноября 2026](digest/2026-W47.md) | 12 | 21 | 20 | 1 | 0 |
+| [2026-W46](weeks/2026-W46.md) | [Дайджест 9–15 ноября 2026](digest/2026-W46.md) | 9 | 17 | 14 | 1 | 2 |
+| [2026-W45](weeks/2026-W45.md) | [Дайджест 2–8 ноября 2026](digest/2026-W45.md) | 7 | 12 | 12 | 0 | 0 |
 | [2026-W44](weeks/2026-W44.md) | [Дайджест 26 октября — 1 ноября 2026](digest/2026-W44.md) | 7 | 14 | 14 | 0 | 0 |
-| [2026-W43](weeks/2026-W43.md) | [Дайджест 19–25 октября 2026](digest/2026-W43.md) | 4 | 7 | 6 | 1 | 0 |
-| [2026-W42](weeks/2026-W42.md) | [Дайджест 12–18 октября 2026](digest/2026-W42.md) | 5 | 10 | 10 | 0 | 0 |
-| [2026-W41](weeks/2026-W41.md) | [Дайджест 5–11 октября 2026](digest/2026-W41.md) | 4 | 7 | 6 | 1 | 0 |
-| [2026-W40](weeks/2026-W40.md) | [Дайджест 28 сентября — 4 октября 2026](digest/2026-W40.md) | 9 | 20 | 20 | 0 | 0 |
-| [2026-W39](weeks/2026-W39.md) | [Дайджест 21–27 сентября 2026](digest/2026-W39.md) | 7 | 9 | 8 | 1 | 0 |
+| [2026-W43](weeks/2026-W43.md) | [Дайджест 19–25 октября 2026](digest/2026-W43.md) | 5 | 8 | 7 | 1 | 0 |
+| [2026-W42](weeks/2026-W42.md) | [Дайджест 12–18 октября 2026](digest/2026-W42.md) | 6 | 11 | 11 | 0 | 0 |
+| [2026-W41](weeks/2026-W41.md) | [Дайджест 5–11 октября 2026](digest/2026-W41.md) | 6 | 9 | 8 | 1 | 0 |
+| [2026-W40](weeks/2026-W40.md) | [Дайджест 28 сентября — 4 октября 2026](digest/2026-W40.md) | 10 | 22 | 22 | 0 | 0 |
+| [2026-W39](weeks/2026-W39.md) | [Дайджест 21–27 сентября 2026](digest/2026-W39.md) | 9 | 12 | 11 | 1 | 0 |
 | [2026-W38](weeks/2026-W38.md) | [Дайджест 19–20 сентября 2026](digest/2026-W38.md) | 1 | 1 | 0 | 1 | 0 |
 
 «Источники» считаются по разборам недели. Каталоги и описания репозиториев не учитываются. Переводы с неполных копий входят в столбец «Переведено», их список ниже.
 
-## Без копии · 5
+## Без копии · 10
 
 | Адрес | Где цитируется | Причина | Проверено |
 | --- | --- | --- | --- |
@@ -59,6 +59,11 @@ generated_by: pages.py
 | [dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upr](https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/) | [Сербский стартап Intrascope разработал платформу управления ИИ](_sources/serb.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-25 |
 | [www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manuf](https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf) | [Исследование готовности промышленности к будущему, 2026](_sources/tcs-study.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-25 |
 | [www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufact](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains) | [Рост маржи у 86% опрошенных производителей с ИИ в производстве](_sources/tcs.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-25 |
+| [deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genom](https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/) | [AlphaGenome 2 показывает, в каких именно клетках опечатка в ДНК ломает работу гена](articles/2026/alphagenome2.md) | адрес не сохранялся | — |
+| [huggingface.co/google/embeddinggemma-2](https://huggingface.co/google/embeddinggemma-2) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
+| [huggingface.co/google/embeddinggemma-2/tree/main](https://huggingface.co/google/embeddinggemma-2/tree/main) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
+| [huggingface.co/mistralai/Timestral-209M](https://huggingface.co/mistralai/Timestral-209M) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
+| [huggingface.co/mistralai/Timestral-209M/tree/main](https://huggingface.co/mistralai/Timestral-209M/tree/main) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
 
 ## Неполные копии · 1
 

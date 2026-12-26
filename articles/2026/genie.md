@@ -19,6 +19,7 @@ models:
 - research--genie-4
 related:
 - articles/2026/chip.md
+- articles/2026/robotics25.md
 text_type: original_analysis_ru
 revised: '2026-12-23'
 ---
@@ -78,6 +79,7 @@ Google DeepMind 27 октября 2026 года объявила исследо�
 ## Связанные материалы
 
 - [Чиплеты TUM для локального инференса без облака](chip.md)
+- [Gemini Robotics 2.5 раскладывает детали на заводе Mercedes с успехом 96%, но сложная уборка удаётся через раз](robotics25.md)
 
 ## Источники
 

@@ -9,6 +9,7 @@ info_url: https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-le
 research:
 - https://arxiv.org/abs/2612.23866
 - articles/2026/jina.md
+- articles/2026/decision2.md
 repositories:
 - https://huggingface.co/jinaai/jina-decision-v1
 parameters:
@@ -28,6 +29,9 @@ history:
 - date: '2026-12-15'
   event: related_publication
   note: articles/2026/jina.md
+- date: '2026-12-15'
+  event: related_publication
+  note: articles/2026/decision2.md
 sources:
 - https://huggingface.co/jinaai/jina-decision-v1
 - https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/
@@ -62,3 +66,4 @@ readme_url: https://huggingface.co/jinaai/jina-decision-v1/blob/main/README.md
 ## Упоминания и исследования
 
 - 2026-12-15 · [Jina оценивает варианты решения до генерации ответа](../../articles/2026/jina.md)
+- 2026-12-15 · [Gemini Decision 2 не пишет текст, а за десятые доли секунды отвечает «да», «нет» или «насколько»](../../articles/2026/decision2.md)

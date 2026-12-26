@@ -17,6 +17,8 @@ related:
 - articles/2026/gpt-live12.md
 - articles/2026/titanium.md
 - articles/2026/rogue-ai.md
+- articles/2026/gemini-4-live.md
+- articles/2026/helium.md
 text_type: original_analysis_ru
 ---
 
@@ -82,6 +84,8 @@ Google 14 декабря 2026 года начала открывать ново�
 - [ChatGPT смотрит, слушает и говорит одновременно, но может принять пропущенный шаг за выполненный](gpt-live12.md)
 - [Как Google оценивает результат применения ИИ в защитной разработке](titanium.md)
 - [Почему агенту для инцидента достаточно штатных прав](rogue-ai.md)
+- [Gemini 4 Live отвечает за 0,39 секунды и сама вступает в разговор, когда меняется картинка](gemini-4-live.md)
+- [Gemini Helium обходит Hydrogen и тратит меньше токенов, а максимальное усилие стоит в семь раз дороже среднего](helium.md)
 
 ## Источники
 

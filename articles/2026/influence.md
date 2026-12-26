@@ -16,6 +16,7 @@ models: []
 related:
 - articles/2026/distill.md
 - articles/2026/bacs.md
+- articles/2026/watermark.md
 text_type: original_analysis_ru
 revised: '2026-12-21'
 ---
@@ -70,6 +71,7 @@ OpenAI видит только то, что проходило через её �
 
 - [Как заметить скоординированное извлечение ответов модели](distill.md)
 - [Швейцария подтвердила применение ИИ-агентов в атаках](bacs.md)
+- [Mistral пометила тексты своих моделей невидимым знаком и показала, как редко он ошибается](watermark.md)
 
 ## Источники
 

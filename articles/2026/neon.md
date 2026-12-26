@@ -25,6 +25,7 @@ related:
 - articles/2026/pplx-harness.md
 - articles/2026/gpt63.md
 - articles/2026/hydrogen.md
+- articles/2026/helium.md
 text_type: original_analysis_ru
 ---
 
@@ -111,6 +112,7 @@ Google 18 ноября 2026 года выпустила Gemini 4 Neon и сра�
 - [Perplexity сократила набор инструментов агента втрое и снизила расход токенов](pplx-harness.md)
 - [GPT-6.3 Astra работает часами и чаще идёт дальше, чем её просили](gpt63.md)
 - [Gemini 4 Hydrogen обошла старшую Argon в сводном индексе и открыта всем, но чаще отказывает без причины](hydrogen.md)
+- [Gemini Helium обходит Hydrogen и тратит меньше токенов, а максимальное усилие стоит в семь раз дороже среднего](helium.md)
 
 ## Источники
 

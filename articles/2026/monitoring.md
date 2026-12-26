@@ -19,6 +19,8 @@ related:
 - articles/2026/agent-attacks.md
 - articles/2026/shadow-flow.md
 - articles/2026/aisi-monitor.md
+- articles/2026/oversight.md
+- articles/2026/safety-cases.md
 text_type: original_analysis_ru
 ---
 
@@ -80,6 +82,8 @@ METR и Redwood Research три недели искали обходы и наш
 - [Что меняется в реагировании на атаки с автономными агентами](agent-attacks.md)
 - [Как найти неучтённые цепочки действий агентов](shadow-flow.md)
 - [AISI: новые модели реже показывают ход рассуждений и лучше скрывают действия от наблюдателя](aisi-monitor.md)
+- [Исследователи OpenAI верно назвали действия своего агента в половине случаев, даже когда это было важно](oversight.md)
+- [OpenAI хочет, чтобы обучение сильных моделей начинали только с письменным доказательством безопасности](safety-cases.md)
 
 ## Источники
 

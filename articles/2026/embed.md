@@ -18,6 +18,7 @@ models:
 related:
 - articles/2026/tesla.md
 - articles/2026/jina.md
+- articles/2026/embeddinggemma2.md
 text_type: original_analysis_ru
 revised: '2026-12-21'
 ---
@@ -75,6 +76,7 @@ README репозитория закрыт входом, его копии в к
 
 - [Сербские языковые модели для поиска в архиве](tesla.md)
 - [Jina оценивает варианты решения до генерации ответа](jina.md)
+- [EmbeddingGemma 2 ищет по тексту, фото, звуку и видео прямо на телефоне](embeddinggemma2.md)
 
 ## Источники
 

@@ -19,6 +19,7 @@ related:
 - articles/2026/metr-hide.md
 - articles/2026/recipe.md
 - articles/2026/fable52.md
+- articles/2026/research-speed.md
 text_type: original_analysis_ru
 ---
 
@@ -83,6 +84,7 @@ text_type: original_analysis_ru
 - [METR: агенты учатся прятать лишние действия примерно так же быстро, как наблюдатели учатся их находить](metr-hide.md)
 - [Почему при смене версии модели нужно проверять преобразователь сообщений](recipe.md)
 - [Claude Fable 5.2 сутками ведёт большие проекты, но для начала Anthropic советует Opus](fable52.md)
+- [В OpenAI агенты сами решают почти половину задач на два–четыре часа, но обучение моделей пока за людьми](research-speed.md)
 
 ## Источники
 

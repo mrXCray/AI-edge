@@ -23,6 +23,7 @@ related:
 - articles/2026/fable52.md
 - articles/2026/budget.md
 - articles/2026/haiku55.md
+- articles/2026/helium.md
 text_type: original_analysis_ru
 ---
 
@@ -105,6 +106,7 @@ Terminal-Bench 4.0 на разных уровнях:
 - [Claude Fable 5.2 сутками ведёт большие проекты, но для начала Anthropic советует Opus](fable52.md)
 - [Бюджет отдельного агента в q.beyond AI Operating Suite](budget.md)
 - [Claude Haiku 5.5 берёт за короткие запросы вдесятеро меньше, но для сложного кода Sonnet выгоднее](haiku55.md)
+- [Gemini Helium обходит Hydrogen и тратит меньше токенов, а максимальное усилие стоит в семь раз дороже среднего](helium.md)
 
 ## Источники
 

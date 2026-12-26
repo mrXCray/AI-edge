@@ -19,6 +19,7 @@ related:
 - articles/2026/monitoring.md
 - articles/2026/aisi-monitor.md
 - articles/2026/si-rmf.md
+- articles/2026/mhbench.md
 text_type: original_analysis_ru
 ---
 
@@ -99,6 +100,7 @@ Model Spec описывает желаемое поведение. Это не �
 - [OpenAI сразу замечает около 80% реальных инцидентов со своими агентами](monitoring.md)
 - [AISI: новые модели реже показывают ход рассуждений и лучше скрывают действия от наблюдателя](aisi-monitor.md)
 - [NIST переписывает рамку управления рисками ИИ: новые риски агентов, четыре прежние функции](si-rmf.md)
+- [MentalHealthBench: лучшая модель набирает 57 баллов из 100 в разговорах о душевном здоровье](mhbench.md)
 
 ## Источники
 

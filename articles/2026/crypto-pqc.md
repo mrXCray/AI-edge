@@ -22,6 +22,7 @@ related:
 - articles/2026/pretraining-limits.md
 - articles/2026/ncsc-step.md
 - articles/2026/nspm-19.md
+- articles/2026/signal-proof.md
 text_type: original_analysis_ru
 ---
 
@@ -89,6 +90,7 @@ OpenAI и Anthropic независимо друг от друга обнаруж
 - [Anthropic закроет следующему Opus работу над предобучением языковых моделей](pretraining-limits.md)
 - [NCSC просит пересмотреть все оценки киберрисков, сделанные в 2025 году и раньше](ncsc-step.md)
 - [Меморандум NSPM-19 даёт ведомствам США 30 дней, чтобы найти всё, что видно из интернета](nspm-19.md)
+- [ИИ за четыре недели доказал правильность кода Signal, а людям осталось проверить один процент](signal-proof.md)
 
 ## Источники
 

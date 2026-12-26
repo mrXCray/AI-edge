@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-26 в реестре 4124 адресов по 128 доменам. Ссылок с локальным файлом, включая метаданные — 4116. Без файла — 8, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-26 в реестре 4129 адресов по 128 доменам. Ссылок с локальным файлом, включая метаданные — 4116. Без файла — 13, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -47,7 +47,7 @@ generated_by: domains.py
 | [d2908q01vomqb2.cloudfront.net](d2908q01vomqb2.cloudfront.net.md) | 11 | 11 | 0 | 0 | 0 |
 | [d3i6fh83elv35t.cloudfront.net](d3i6fh83elv35t.cloudfront.net.md) | 1 | 1 | 0 | 0 | 0 |
 | [data.stat.gov.rs](data.stat.gov.rs.md) | 4 | 4 | 0 | 0 | 0 |
-| [deepmind.google](deepmind.google.md) | 10 | 9 | 0 | 0 | 1 |
+| [deepmind.google](deepmind.google.md) | 11 | 9 | 0 | 0 | 2 |
 | [deploymentsafety.openai.com](deploymentsafety.openai.com.md) | 303 | 303 | 0 | 0 | 0 |
 | [dev.meta.ai](dev.meta.ai.md) | 3 | 3 | 0 | 0 | 0 |
 | [digital-strategy.ec.europa.eu](digital-strategy.ec.europa.eu.md) | 2 | 2 | 0 | 0 | 0 |
@@ -62,7 +62,7 @@ generated_by: domains.py
 | [github.com](github.com.md) | 2184 | 2184 | 0 | 0 | 0 |
 | [habr.com](habr.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [habrastorage.org](habrastorage.org.md) | 20 | 20 | 0 | 0 | 0 |
-| [huggingface.co](huggingface.co.md) | 94 | 94 | 0 | 0 | 0 |
+| [huggingface.co](huggingface.co.md) | 98 | 94 | 0 | 0 | 2 |
 | [images.ctfassets.net](images.ctfassets.net.md) | 25 | 25 | 0 | 0 | 0 |
 | [info.arxiv.org](info.arxiv.org.md) | 1 | 1 | 0 | 0 | 0 |
 | [intranetproxy.alipay.com](intranetproxy.alipay.com.md) | 3 | 3 | 0 | 0 | 0 |
@@ -149,7 +149,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 4124 | 4116 | 4 | 0 | 8 |
+| **Всего** | 4129 | 4116 | 4 | 0 | 11 |
 
 ## Границы учёта
 

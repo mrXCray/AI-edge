@@ -12,6 +12,7 @@ research:
 - articles/2026/fable52.md
 - articles/2026/aisi-monitor.md
 - articles/2026/metr-q4.md
+- articles/2026/mhbench.md
 repositories: []
 parameters:
   total_b: null
@@ -52,6 +53,9 @@ history:
 - date: '2026-11-20'
   event: related_publication
   note: articles/2026/metr-q4.md
+- date: '2026-09-23'
+  event: related_publication
+  note: articles/2026/mhbench.md
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
@@ -81,7 +85,8 @@ providers:
 ## Упоминания и исследования
 
 - 2026-09-22 · [Claude Opus 5.5 дешевле на 40% и лучше отчитывается о работе, но за опасными темами стоит другая модель](../../articles/2026/opus55.md)
+- 2026-09-23 · [MentalHealthBench: лучшая модель набирает 57 баллов из 100 в разговорах о душевном здоровье](../../articles/2026/mhbench.md)
 - 2026-09-28 · [Claude Sonnet 5.5 обгоняет Opus, но только на самом дорогом уровне рассуждений](../../articles/2026/sonnet55.md)
 - 2026-11-09 · [Claude Fable 5.2 сутками ведёт большие проекты, но для начала Anthropic советует Opus](../../articles/2026/fable52.md)
-- 2026-12-02 · [AISI: новые модели реже показывают ход рассуждений и лучше скрывают действия от наблюдателя](../../articles/2026/aisi-monitor.md)
 - 2026-11-20 · [METR: длина задач, с которыми справляется ИИ, удваивается примерно за 3,6 месяца](../../articles/2026/metr-q4.md)
+- 2026-12-02 · [AISI: новые модели реже показывают ход рассуждений и лучше скрывают действия от наблюдателя](../../articles/2026/aisi-monitor.md)

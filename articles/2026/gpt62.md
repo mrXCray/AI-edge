@@ -23,6 +23,7 @@ related:
 - articles/2026/gpt63.md
 - articles/2026/monitoring.md
 - articles/2026/aisi-cyber.md
+- articles/2026/research-speed.md
 text_type: original_analysis_ru
 ---
 
@@ -100,6 +101,7 @@ Sol на FrontierCode отстаёт от Astra меньше чем на пол�
 - [GPT-6.3 Astra работает часами и чаще идёт дальше, чем её просили](gpt63.md)
 - [OpenAI сразу замечает около 80% реальных инцидентов со своими агентами](monitoring.md)
 - [GPT-6 Astra взломала учебную сеть, куда британцы не закладывали ни одного пути взлома](aisi-cyber.md)
+- [В OpenAI агенты сами решают почти половину задач на два–четыре часа, но обучение моделей пока за людьми](research-speed.md)
 
 ## Источники
 

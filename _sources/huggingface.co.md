@@ -111,6 +111,10 @@ generated_by: domains.py
 | [FLUNG 8B · main](https://huggingface.co/black-forest-labs/flung-8b/tree/main) · [файл у автора](https://huggingface.co/api/models/black-forest-labs/flung-8b/tree/main) | [Метаданные JSON](../_documents/feeds/metadata/doc-d5960fff8e3c.json) | Нет | Список файлов | [в книге](../_llms/black-forest-labs--flung-8b/index.md) | 2026-12-23 |
 | [GLM-5.4 · main](https://huggingface.co/zai-org/GLM-5.4/tree/main) · [файл у автора](https://huggingface.co/api/models/zai-org/GLM-5.4/tree/main) | [Метаданные JSON](../_documents/feeds/metadata/doc-04cd3bacb083.json) | Нет | Список файлов | [в книге](../_llms/zai-org--glm-5.4/index.md) | 2026-12-23 |
 | [Param2-Embedding-1.4B · main](https://huggingface.co/bharatgenai/Param2-Embedding-1.4B/tree/main) · [файл у автора](https://huggingface.co/api/models/bharatgenai/Param2-Embedding-1.4B/tree/main) | [Метаданные JSON](../_documents/feeds/metadata/doc-28e110e9690b.json) | Нет | Список файлов | [в книге](../_llms/bharatgenai--param2-embedding-1.4b/index.md) | 2026-12-23 |
+| [EmbeddingGemma 2 · main](https://huggingface.co/google/embeddinggemma-2/tree/main) | Нет | Неизвестно | Ссылка на ресурс | [в книге](../_llms/google--embeddinggemma-2/index.md) | — |
+| [Timestral 209M · main](https://huggingface.co/mistralai/Timestral-209M/tree/main) | Нет | Неизвестно | Ссылка на ресурс | [в книге](../_llms/mistralai--timestral-209m/index.md) | — |
+| [Timestral-209M](https://huggingface.co/mistralai/Timestral-209M) | Нет | Нет | Данные импортированы | [в книге](../catalog/models/2026-W42.md) | 2026-12-19 |
+| [embeddinggemma-2](https://huggingface.co/google/embeddinggemma-2) | Нет | Нет | Данные импортированы | [в книге](../catalog/models/2026-W41.md) | 2026-12-19 |
 
 ## Записи массового каталога
 

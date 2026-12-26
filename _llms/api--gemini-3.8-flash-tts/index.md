@@ -6,7 +6,8 @@ id: api--gemini-3.8-flash-tts
 name: Gemini 3.8 Flash TTS
 author: Google
 info_url: https://spicyapi.ai/changelog
-research: []
+research:
+- articles/2026/gemini-voice.md
 repositories: []
 parameters:
   total_b: null
@@ -27,6 +28,9 @@ history:
   event: provider_update
   provider: Kie.ai
   detail: 'Выразительный синтез речи с настройкой тона, темпа и произношения, один или несколько голосов.'
+- date: '2026-09-23'
+  event: related_publication
+  note: articles/2026/gemini-voice.md
 sources:
 - https://spicyapi.ai/changelog
 - https://kie.ai/changelog
@@ -50,3 +54,7 @@ providers:
 
 - [2026-09-28](../../catalog/services/2026-W40.md) · [Kie.ai](../../_sources/kie-log.md) · Выразительный синтез речи с настройкой тона, темпа и произношения, один или несколько голосов. [Документация по анонсу](https://docs.kie.ai/market/google/gemini-3-8-flash-tts)
 - [2026-09-29](../../catalog/services/2026-W40.md) · [SpicyAPI](../../_sources/spicy.md) · Расширена линейка синтеза речи.
+
+## Упоминания и исследования
+
+- 2026-09-23 · [Gemini 3.8 получила голоса на заказ и говорящее лицо, а чужой голос копирует только с записанного согласия](../../articles/2026/gemini-voice.md)

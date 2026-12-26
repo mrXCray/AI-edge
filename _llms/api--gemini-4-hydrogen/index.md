@@ -8,6 +8,7 @@ author: Google
 info_url: https://kie.ai/changelog
 research:
 - articles/2026/hydrogen.md
+- articles/2026/helium.md
 repositories: []
 parameters:
   total_b: null
@@ -28,6 +29,9 @@ history:
 - date: '2026-11-12'
   event: related_publication
   note: articles/2026/hydrogen.md
+- date: '2026-12-18'
+  event: related_publication
+  note: articles/2026/helium.md
 sources:
 - https://kie.ai/changelog
 - https://docs.kie.ai/market/gemini/gemini-4-hydrogen
@@ -47,3 +51,4 @@ tags:
 ## Упоминания и исследования
 
 - 2026-11-12 · [Gemini 4 Hydrogen обошла старшую Argon в сводном индексе и открыта всем, но чаще отказывает без причины](../../articles/2026/hydrogen.md)
+- 2026-12-18 · [Gemini Helium обходит Hydrogen и тратит меньше токенов, а максимальное усилие стоит в семь раз дороже среднего](../../articles/2026/helium.md)

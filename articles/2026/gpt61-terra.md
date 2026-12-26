@@ -22,6 +22,8 @@ related:
 - articles/2026/haiku55.md
 - articles/2026/gpt62.md
 - articles/2026/hydrogen.md
+- articles/2026/helium.md
+- articles/2026/skydive.md
 text_type: original_analysis_ru
 ---
 
@@ -94,6 +96,8 @@ OpenAI 26 октября 2026 года выпустила GPT-6.1 Terra для �
 - [Claude Haiku 5.5 берёт за короткие запросы вдесятеро меньше, но для сложного кода Sonnet выгоднее](haiku55.md)
 - [GPT-6.2 Astra подешевела и впервые отнесена к моделям, которые заметно ускоряют разработку ИИ](gpt62.md)
 - [Gemini 4 Hydrogen обошла старшую Argon в сводном индексе и открыта всем, но чаще отказывает без причины](hydrogen.md)
+- [Gemini Helium обходит Hydrogen и тратит меньше токенов, а максимальное усилие стоит в семь раз дороже среднего](helium.md)
+- [Skydive управляет вашим компьютером в пять раз быстрее, чем прежний агент ChatGPT, и постоянно видит экран](skydive.md)
 
 ## Источники
 

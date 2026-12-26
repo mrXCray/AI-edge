@@ -8,6 +8,7 @@ author: OpenAI
 info_url: https://kie.ai/changelog
 research:
 - articles/2026/gpt62.md
+- articles/2026/research-speed.md
 repositories: []
 parameters:
   total_b: null
@@ -28,6 +29,9 @@ history:
 - date: '2026-11-17'
   event: related_publication
   note: articles/2026/gpt62.md
+- date: '2026-11-18'
+  event: related_publication
+  note: articles/2026/research-speed.md
 sources:
 - https://kie.ai/changelog
 - https://docs.kie.ai/market/chat/gpt-6-2-sol
@@ -47,3 +51,4 @@ tags:
 ## Упоминания и исследования
 
 - 2026-11-17 · [GPT-6.2 Astra подешевела и впервые отнесена к моделям, которые заметно ускоряют разработку ИИ](../../articles/2026/gpt62.md)
+- 2026-11-18 · [В OpenAI агенты сами решают почти половину задач на два–четыре часа, но обучение моделей пока за людьми](../../articles/2026/research-speed.md)

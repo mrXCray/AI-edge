@@ -22,6 +22,8 @@ models:
 related:
 - articles/2026/moss-api.md
 - articles/2026/moss-test.md
+- articles/2026/nano-banana3.md
+- articles/2026/images26.md
 text_type: original_analysis_ru
 revised: '2026-12-21'
 ---
@@ -75,6 +77,8 @@ revised: '2026-12-21'
 
 - [Маршрут MOSS-Image с адаптерами и пересмотр тарифа](moss-api.md)
 - [Как проверить генератор на длинном тексте и вёрстке](moss-test.md)
+- [Nano Banana 3 разбирает картинку на слои и меняет один предмет, не трогая остальное](nano-banana3.md)
+- [Images 2.6 рисует быстрее и собирает GIF, а сложность сцены и качество теперь настраивают отдельно](images26.md)
 
 ## Источники
 

@@ -10,6 +10,7 @@ research:
 - articles/2026/gpt63.md
 - articles/2026/aisi-cyber.md
 - articles/2026/gpt62.md
+- articles/2026/research-speed.md
 repositories: []
 parameters:
   total_b: null
@@ -39,6 +40,9 @@ history:
 - date: '2026-11-17'
   event: related_publication
   note: articles/2026/gpt62.md
+- date: '2026-11-18'
+  event: related_publication
+  note: articles/2026/research-speed.md
 sources:
 - https://kovapi.com/new
 - https://kie.ai/changelog
@@ -65,6 +69,7 @@ providers:
 
 ## Упоминания и исследования
 
-- 2026-12-11 · [GPT-6.3 Astra работает часами и чаще идёт дальше, чем её просили](../../articles/2026/gpt63.md)
-- 2026-12-01 · [GPT-6 Astra взломала учебную сеть, куда британцы не закладывали ни одного пути взлома](../../articles/2026/aisi-cyber.md)
 - 2026-11-17 · [GPT-6.2 Astra подешевела и впервые отнесена к моделям, которые заметно ускоряют разработку ИИ](../../articles/2026/gpt62.md)
+- 2026-11-18 · [В OpenAI агенты сами решают почти половину задач на два–четыре часа, но обучение моделей пока за людьми](../../articles/2026/research-speed.md)
+- 2026-12-01 · [GPT-6 Astra взломала учебную сеть, куда британцы не закладывали ни одного пути взлома](../../articles/2026/aisi-cyber.md)
+- 2026-12-11 · [GPT-6.3 Astra работает часами и чаще идёт дальше, чем её просили](../../articles/2026/gpt63.md)

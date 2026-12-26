@@ -22,6 +22,7 @@ related:
 - articles/2026/h3.md
 - articles/2026/seedance.md
 - articles/2026/eu-nudify.md
+- articles/2026/nano-banana3.md
 text_type: original_analysis_ru
 revised: '2026-12-21'
 ---
@@ -80,6 +81,7 @@ Kie.ai 23 ноября 2026 года объявила в журнале API ма
 - [Различия адаптеров для изображений и видео](h3.md)
 - [Варианты поставки видеомодели](seedance.md)
 - [В ЕС запретили приложения, которые «раздевают» людей на фото, под проверкой и магазины приложений](eu-nudify.md)
+- [Nano Banana 3 разбирает картинку на слои и меняет один предмет, не трогая остальное](nano-banana3.md)
 
 ## Источники
 

@@ -23,6 +23,7 @@ related:
 - articles/2026/seedance.md
 - articles/2026/flash-billing.md
 - articles/2026/kuaishou.md
+- articles/2026/omni12.md
 text_type: original_analysis_ru
 ---
 
@@ -81,6 +82,7 @@ Meta 16 декабря 2026 года выпустила Muse Video 2 и Muse Ima
 - [Seedance 2.6 в журнале SpicyAPI](seedance.md)
 - [Как SpicyAPI считает секунды видео в Seedance 2.6 Flash](flash-billing.md)
 - [Что квартальный отчёт Kuaishou говорит о внедрении видеогенерации](kuaishou.md)
+- [Gemini Omni 1.2 Flash снимает 15 секунд за доллар и правит ролик в разговоре](omni12.md)
 
 ## Источники
 

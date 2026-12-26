@@ -16,6 +16,7 @@ models: []
 related:
 - articles/2026/hul.md
 - articles/2026/lenovo.md
+- articles/2026/timestral.md
 text_type: original_analysis_ru
 revised: '2026-12-23'
 ---
@@ -71,6 +72,7 @@ revised: '2026-12-23'
 - [Что означает рост маржи у 86% опрошенных производителей с ИИ](tcs-manufacturing.md)
 - [Как Hindustan Unilever измеряет эффект ИИ в разработке товаров](hul.md)
 - [Зачем Lenovo отправляет инженеров к владельцам процесса](lenovo.md)
+- [Timestral предсказывает показания датчиков без обучения на ваших данных и обходится без видеокарты](timestral.md)
 
 ## Источники
 

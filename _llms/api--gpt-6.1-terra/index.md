@@ -8,6 +8,8 @@ author: OpenAI
 info_url: https://kie.ai/changelog
 research:
 - articles/2026/gpt61-terra.md
+- articles/2026/skydive.md
+- articles/2026/helium.md
 repositories: []
 parameters:
   total_b: null
@@ -29,6 +31,12 @@ history:
 - date: '2026-10-26'
   event: related_publication
   note: articles/2026/gpt61-terra.md
+- date: '2026-12-14'
+  event: related_publication
+  note: articles/2026/skydive.md
+- date: '2026-12-18'
+  event: related_publication
+  note: articles/2026/helium.md
 sources:
 - https://kie.ai/changelog
 - https://docs.kie.ai/market/chat/gpt-6-1-terra
@@ -55,3 +63,5 @@ providers:
 ## Упоминания и исследования
 
 - 2026-10-26 · [GPT-6.1 Terra вдвое дешевле Sol за токен, но сложный код у Sol выходит дешевле](../../articles/2026/gpt61-terra.md)
+- 2026-12-14 · [Skydive управляет вашим компьютером в пять раз быстрее, чем прежний агент ChatGPT, и постоянно видит экран](../../articles/2026/skydive.md)
+- 2026-12-18 · [Gemini Helium обходит Hydrogen и тратит меньше токенов, а максимальное усилие стоит в семь раз дороже среднего](../../articles/2026/helium.md)

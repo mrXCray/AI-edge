@@ -9,6 +9,7 @@ info_url: https://kovapi.com/new
 research:
 - articles/2026/argon.md
 - articles/2026/aisi-monitor.md
+- articles/2026/robotics25.md
 repositories: []
 parameters:
   total_b: null
@@ -35,6 +36,9 @@ history:
 - date: '2026-12-02'
   event: related_publication
   note: articles/2026/aisi-monitor.md
+- date: '2026-11-10'
+  event: related_publication
+  note: articles/2026/robotics25.md
 sources:
 - https://kovapi.com/new
 - https://kie.ai/changelog
@@ -61,4 +65,5 @@ providers:
 ## Упоминания и исследования
 
 - 2026-09-30 · [Google открыла Gemini 4 Argon сначала защитникам и только через две недели остальным](../../articles/2026/argon.md)
+- 2026-11-10 · [Gemini Robotics 2.5 раскладывает детали на заводе Mercedes с успехом 96%, но сложная уборка удаётся через раз](../../articles/2026/robotics25.md)
 - 2026-12-02 · [AISI: новые модели реже показывают ход рассуждений и лучше скрывают действия от наблюдателя](../../articles/2026/aisi-monitor.md)

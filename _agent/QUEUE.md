@@ -350,26 +350,42 @@
 - **Исправлено рядом.** В [разбор Sonnet 5.5](../articles/2026/sonnet55.md) добавлена цена кэша с 7 октября. В отчёте о Hydrogen по PDF восстановлены две строки таблицы 3.1.
 - **Замечено в источниках.** Отчёт о Hydrogen сам с собой не сходится: ошибок «в 2,8 раза меньше», чем у 3.8 Flash, а по рисунку 5.12 — в 3,7 и 6,5 раза. В карточке Terra неработающий поиск указан как 1,83% и как 1,00%. В карточке Haiku у Sonnet 5.5 6,9% попыток выйти из песочницы, в её собственной карточке было 4,6%.
 
-Кандидаты ниже в книгу не внесены. Решение за владельцем.
+Остальные найденные пропуски владелец попросил внести 26 декабря, они в [следующем разделе](#26-декабря-2026--остальные-пропуски-openai-google-и-mistral).
 
-| Издатель | Что вышло | Дата |
-| --- | --- | --- |
-| OpenAI | Images 2.6 | 4 ноября |
-| OpenAI | Towards safety cases for frontier AI training | 28 сентября |
-| OpenAI | Inside the Codex sandbox; Research acceleration: The jagged frontier | 18 ноября |
-| OpenAI | Staying in the loop | 18 декабря |
-| OpenAI | MentalHealthBench | 23 сентября |
-| OpenAI | Skydive, режим управления компьютером | 14 декабря |
-| Google | Gemini 3.8 TTS и Live | 23–24 сентября |
-| Google | EmbeddingGemma 2 | 6 октября |
-| Google | Developing Gemini 4 Argon responsibly | 13 октября |
-| Google | Gemini Omni 1.2 Flash, Gemini Robotics 2.5, AlphaProof Code, AlphaGenome 2 | 5–11 ноября |
-| Google | Gemini 4 Live | 18 ноября |
-| Google | Nano Banana 3, Gemini Helium | 8 декабря |
-| Google | Lyria 4, Gemini Decision 2, Gemini Live Duplex 1 | 15–16 декабря |
-| Mistral | анонс Large 4 (веса уже учтены) | 6 октября |
-| Mistral | Timestral, Voxtral 3 | 15 и 20 октября |
-| Mistral | инструменты водяных знаков | 2 декабря |
-| xAI | Grok 4.7, сайт отвечает HTTP 403 | дата не проверена |
+## 26 декабря 2026 · остальные пропуски OpenAI, Google и Mistral
 
-- **Следующий шаг.** После ответа владельца сохранить оригиналы выбранного и перевести тем же порядком.
+26 декабря · направления 1, 2 и 3 · 26 документов · выполнено.
+
+| Издатель | Что вышло | Дата | Разбор |
+| --- | --- | --- | --- |
+| OpenAI | MentalHealthBench | 23 сентября | [mhbench](../articles/2026/mhbench.md) |
+| Google | Gemini 3.8 TTS и Live Avatar | 23–24 сентября | [gemini-voice](../articles/2026/gemini-voice.md) |
+| OpenAI | Towards safety cases for frontier AI training | 28 сентября | [safety-cases](../articles/2026/safety-cases.md) |
+| Google | EmbeddingGemma 2 | 6 октября | [embeddinggemma2](../articles/2026/embeddinggemma2.md) |
+| Mistral | анонс Large 4 | 6 октября | [mistral-large4-preview](../articles/2026/mistral-large4-preview.md) |
+| Google | Developing Gemini 4 Argon responsibly | 13 октября | дополнен [argon](../articles/2026/argon.md) |
+| Mistral | Timestral | 15 октября | [timestral](../articles/2026/timestral.md) |
+| Mistral | Voxtral 3 | 22 октября | [voxtral3](../articles/2026/voxtral3.md) |
+| OpenAI | Images 2.6 | 4 ноября | [images26](../articles/2026/images26.md) |
+| Google | Gemini Omni 1.2 Flash | 5 ноября | [omni12](../articles/2026/omni12.md) |
+| Google | Gemini Robotics 2.5 | 10 ноября | [robotics25](../articles/2026/robotics25.md) |
+| Google | AlphaProof Code | 10 ноября | [signal-proof](../articles/2026/signal-proof.md) |
+| Google | AlphaGenome 2 | 11 ноября | [alphagenome2](../articles/2026/alphagenome2.md) |
+| OpenAI | Inside the Codex sandbox | 18 ноября | [codex-sandbox](../articles/2026/codex-sandbox.md) |
+| OpenAI | Research acceleration: The jagged frontier | 18 ноября | [research-speed](../articles/2026/research-speed.md) |
+| Google | Gemini 4 Live | 2 декабря | [gemini-4-live](../articles/2026/gemini-4-live.md) |
+| Mistral | водяные знаки, две публикации | 2 декабря | [watermark](../articles/2026/watermark.md) |
+| Google | Nano Banana 3 | 8 декабря | [nano-banana3](../articles/2026/nano-banana3.md) |
+| OpenAI | Skydive | 14 декабря | [skydive](../articles/2026/skydive.md) |
+| Google | Lyria 4 | 15 декабря | [lyria4](../articles/2026/lyria4.md) |
+| Google | Gemini Decision 2 | 15 декабря | [decision2](../articles/2026/decision2.md) |
+| Google | Gemini Live 1 и Live Duplex 1 | 16 декабря | [live-duplex](../articles/2026/live-duplex.md) |
+| OpenAI | Staying in the loop | 18 декабря | [oversight](../articles/2026/oversight.md) |
+| Google | Gemini Helium | 18 декабря | [helium](../articles/2026/helium.md) |
+
+- **Итог.** 23 разбора, один дополнен, 11 новых карточек моделей. Все документы сохранены и переведены целиком. Числа переводов и разборов сверены с источниками скриптом, тексты прочитаны перед разбором.
+- **Поправки к списку от 25 декабря.** Gemini 4 Live вышла 2 декабря, а не 18 ноября. Voxtral 3 вышла 22 октября, Helium — 18 декабря.
+- **Замечено в источниках.** Skydive обещает «больше чем в 10 раз», а измерено 5 раз на задачу. Decision 2 «делит первое место», но в таблице второй стоит ниже на три пункта. Перевод Gemini 4 Live начинает раньше прежнего, а отстаёт сильнее. Таблица Timestral не сходится с фразой про 0,2%. Остальное — в разделах «Границы доказанного».
+- **Нет источника.** Grok 4.7: x.ai отвечает 403, обходить отказ нельзя. Модель упомянута только по чужим тестам и журналам сервисов.
+- **Не сохранены вложения.** Статья MentalHealthBench, PDF доказательства для Signal, отчёт о безопасности Helium, arXiv 2611.30711 об опросе OpenAI, arXiv 2610.37585 о Timestral, препринт AlphaGenome 2 на bioRxiv, статья LiveAV-Bench.
+- **Следующий шаг.** В W52 решить, какие из этих вложений нужны. Первыми взять доказательство для Signal и отчёт Helium.

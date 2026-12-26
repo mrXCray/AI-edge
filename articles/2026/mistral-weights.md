@@ -20,6 +20,8 @@ related:
 - articles/2026/mistral.md
 - articles/2026/ergo.md
 - articles/2026/kimi.md
+- articles/2026/mistral-large4-preview.md
+- articles/2026/watermark.md
 text_type: original_analysis_ru
 ---
 
@@ -79,6 +81,8 @@ Mistral AI 29 октября 2026 года открыла веса Mistral Large
 - [Mistral 5 Nano и Flash требуют разной инфраструктуры](mistral.md)
 - [Amazon открыла веса Ergo: быстрая и недорогая модель, но только для текста](ergo.md)
 - [Kimi K3.1 Pro и стоимость первого токена на длинном контексте](kimi.md)
+- [Mistral показала Large 4 до выпуска весов: сильна в защите, потому что не отказывается отвечать](mistral-large4-preview.md)
+- [Mistral пометила тексты своих моделей невидимым знаком и показала, как редко он ошибается](watermark.md)
 
 ## Источники
 

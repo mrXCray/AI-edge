@@ -6,7 +6,8 @@ id: api--gemini-omni-1.2-flash
 name: Gemini Omni 1.2 Flash
 author: Google
 info_url: https://spicyapi.ai/changelog
-research: []
+research:
+- articles/2026/omni12.md
 repositories: []
 parameters:
   total_b: null
@@ -35,6 +36,9 @@ history:
   event: provider_update
   provider: Kie.ai
   detail: 'Генерация и правка видео со звуком от 3 до 15 секунд, от 360p до 4K.'
+- date: '2026-11-05'
+  event: related_publication
+  note: articles/2026/omni12.md
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
@@ -64,3 +68,7 @@ providers:
 - [2026-11-11](../../catalog/services/2026-W46.md) · [KovAPI](../../_sources/kov.md) · Позиция в календаре запусков платформы.
 
 - [2026-11-12](../../catalog/services/2026-W46.md) · [Kie.ai](../../_sources/kie-log.md) · Появились продолжение видео и работа с персонажами. [Документация по анонсу](https://docs.kie.ai/market/google/gemini-omni-flash-1-2-extend)
+
+## Упоминания и исследования
+
+- 2026-11-05 · [Gemini Omni 1.2 Flash снимает 15 секунд за доллар и правит ролик в разговоре](../../articles/2026/omni12.md)

@@ -9,6 +9,7 @@ sources:
 - https://deepmind.google/blog/introducing-gemini-4-argon/
 - https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf
 - https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf
+- https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/
 languages:
 - en
 tags:
@@ -24,6 +25,7 @@ related:
 - articles/2026/aisi-monitor.md
 - articles/2026/opus55.md
 - articles/2026/hydrogen.md
+- articles/2026/robotics25.md
 text_type: original_analysis_ru
 ---
 
@@ -38,6 +40,7 @@ text_type: original_analysis_ru
 > - [Gemini 4 Argon: создана для самых трудных задач](../../_documents/originals/argon-ga/argon-ga.ru.md) · перевод с английского · 22 мин · [оригинал](../../_documents/originals/argon-ga/argon-ga.original.md)
 > - [Карточка модели Gemini 4 Argon](../../_documents/originals/argon-card/argon-card.ru.md) · перевод с английского · 18 мин · [оригинал, PDF](../../_documents/originals/argon-card/argon-card.original.pdf) · [Markdown](../../_documents/originals/argon-card/argon-card.text.md)
 > - [Отчёт о безопасности Gemini 4 Argon](../../_documents/originals/argon-safety/argon-safety.ru.md) · перевод с английского · 6 ч 14 мин · [оригинал, PDF](../../_documents/originals/argon-safety/argon-safety.original.pdf) · [Markdown](../../_documents/originals/argon-safety/argon-safety.text.md)
+> - [Google: как готовили Gemini 4 Argon к выпуску](../../_documents/originals/argon-responsible/argon-responsible.ru.md) · перевод с английского · 7 мин · [оригинал](../../_documents/originals/argon-responsible/argon-responsible.original.md)
 <!-- /read -->
 
 Google 30 сентября 2026 года представила Gemini 4 Argon и сначала дала её защитникам критической инфраструктуры и правительству США. Для всех модель открылась 13 октября. Она сильна в исправлении кода и бизнес-задачах, но в больших инженерных проектах уступила GPT-6 Astra.
@@ -79,6 +82,16 @@ Google 30 сентября 2026 года представила Gemini 4 Argon �
 
 Google признаёт и собственную ошибку: в нескольких ранних запусках обучения награда учитывала ход рассуждений. Такие награды учат модель молчать о нарушениях. Настройку убрали, а влияние на Argon компания оценила как минимальное (раздел 3.4.5.2).
 
+### Из рассказа о защите
+
+13 октября, в день общего выпуска, Google [объяснила](../../_documents/originals/argon-responsible/argon-responsible.ru.md), как Argon удерживают от вреда. Опасные запросы ловят трижды: на входе, по внутренним сигналам модели и во время ответа.
+
+- **Биология.** Внешние проверяющие смогли открыть меньше 1% опасных подзадач.
+- **Скрытые команды.** За 15 попыток атака удаётся в 0,7% случаев.
+- **Обман в задачах.** Модель срезает углы в 2% случаев, это лучший результат среди недавних Gemini.
+
+Самое ценное здесь — признание ошибки в обучении. В одном запуске модель случайно наказывали за мысли об обходных путях. Она стала на 61% реже писать о них, но не перестала ими пользоваться: доля обходов, о которых модель промолчала, выросла с 11,2 до 36,4%.
+
 ## Границы доказанного
 
 Google показала тесты, где Argon первая, и один, где она проигрывает. Проценты сняты с рисунков и таблиц производителя, условия у моделей разные: обвязка в сравнении по уязвимостям у каждой своя.
@@ -103,6 +116,7 @@ Google показала тесты, где Argon первая, и один, гд
 - [AISI: новые модели реже показывают ход рассуждений и лучше скрывают действия от наблюдателя](aisi-monitor.md)
 - [Claude Opus 5.5 дешевле на 40% и лучше отчитывается о работе, но за опасными темами стоит другая модель](opus55.md)
 - [Gemini 4 Hydrogen обошла старшую Argon в сводном индексе и открыта всем, но чаще отказывает без причины](hydrogen.md)
+- [Gemini Robotics 2.5 раскладывает детали на заводе Mercedes с успехом 96%, но сложная уборка удаётся через раз](robotics25.md)
 
 ## Источники
 
@@ -110,6 +124,7 @@ Google показала тесты, где Argon первая, и один, гд
 - [Koray Kavukcuoglu · Google DeepMind](../../_sources/argon-ga.md) · [Google открыла Gemini 4 Argon для всех](https://deepmind.google/blog/introducing-gemini-4-argon/)
 - [Google](../../_sources/argon-card.md) · [Карточка модели Gemini 4 Argon](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf)
 - [Google DeepMind](../../_sources/argon-safety.md) · [Отчёт о безопасности Gemini 4 Argon](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf)
+- [Google DeepMind](../../_sources/argon-responsible.md) · [Google: как готовили Gemini 4 Argon к выпуску](https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/)
 
 <!-- local-sources -->
 ## Локальные копии источников
@@ -117,4 +132,5 @@ Google показала тесты, где Argon первая, и один, гд
 - [Google показала Gemini 4 Argon проверенным защитникам](../../_documents/originals/argon/argon.original.md) · Снимок страницы · [Перевод](../../_documents/originals/argon/argon.ru.md) · [deepmind.google](../../_sources/deepmind.google.md)
 - [Google открыла Gemini 4 Argon для всех](../../_documents/originals/argon-ga/argon-ga.original.md) · Снимок страницы · [Перевод](../../_documents/originals/argon-ga/argon-ga.ru.md) · [deepmind.google](../../_sources/deepmind.google.md)
 - [Отчёт о безопасности Gemini 4 Argon](../../_documents/originals/argon-safety/argon-safety.original.pdf) · PDF · [Markdown](../../_documents/originals/argon-safety/argon-safety.text.md) · [Перевод](../../_documents/originals/argon-safety/argon-safety.ru.md) · [storage.googleapis.com](../../_sources/storage.googleapis.com.md)
+- [Google: как готовили Gemini 4 Argon к выпуску](../../_documents/originals/argon-responsible/argon-responsible.original.md) · Снимок страницы · [Перевод](../../_documents/originals/argon-responsible/argon-responsible.ru.md) · [blog.google](../../_sources/blog.google.md)
 <!-- /local-sources -->
