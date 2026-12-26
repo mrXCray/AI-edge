@@ -26,6 +26,10 @@ critiquebrowser · en · 2026-10-18
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Перед отправкой кода программа спрашивает: а вы понимаете, что написал ваш агент?](../articles/2026/sphinx-hook.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

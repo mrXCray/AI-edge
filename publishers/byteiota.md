@@ -25,4 +25,4 @@ generated_by: publishers.py
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
-| 2026-10-21 | [SlopCodeBench: рассуждение xhigh обошлось дороже и дало меньше](../_sources/slopcode-oct-press.md) | — |
+| 2026-10-21 | [SlopCodeBench: рассуждение xhigh обошлось дороже и дало меньше](../_sources/slopcode-oct-press.md) | [В тесте на грязный код Opus 5.5 с усиленным размышлением потратил вчетверо больше денег и решил меньше](../articles/2026/slopcode-oct.md) |

@@ -19,6 +19,7 @@ related:
 - articles/2026/watermark.md
 - articles/2026/linum-21k.md
 - articles/2026/dettato.md
+- articles/2026/ui-smells.md
 text_type: original_analysis_ru
 ---
 
@@ -77,6 +78,7 @@ text_type: original_analysis_ru
 - [Mistral пометила тексты своих моделей невидимым знаком и показала, как редко он ошибается](watermark.md)
 - [Два брата обучили генератор изображений за 21 тысячу долларов и выложили его вместе с ошибками](linum-21k.md)
 - [Dettato переводит музыку в ноты MIDI точнее крупных моделей и не училась на коммерческих записях](dettato.md)
+- [Список из примет «машинного» интерфейса помогает агенту найти у себя лишние карточки и рекламный тон](ui-smells.md)
 
 ## Источники
 

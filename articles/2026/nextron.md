@@ -19,6 +19,7 @@ related:
 - articles/2026/etched.md
 - articles/2026/mini-agi.md
 - articles/2026/chonk-cpp.md
+- articles/2026/janas.md
 text_type: original_analysis_ru
 ---
 
@@ -86,6 +87,7 @@ text_type: original_analysis_ru
 - [OpenAI и Etched: 97% от предела относятся к одному ядру, а не ко всей модели](etched.md)
 - [Mini-AGI учится на одном потоке текста на домашней видеокарте, но связно писать пока не умеет](mini-agi.md)
 - [Одна видеокарта 2020 года запустила модель на 95 млрд параметров в три с лишним раза быстрее обычного](chonk-cpp.md)
+- [Модель на 80 млрд параметров отвечает на обычном ноутбуке: часть её весов читается с диска на ходу](janas.md)
 
 ## Источники
 

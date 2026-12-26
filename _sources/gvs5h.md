@@ -25,6 +25,10 @@ Victor Gao, Vida Khosrowshahi, Ali Khosrowshahi и соавторы · Persis Ca
 Издатель · [arXiv](../publishers/arxiv.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Небольшая модель, которая сама себе ставит задачи и ведёт записи, догнала Fable 5 на задачах по программированию](../articles/2026/gvs5h.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

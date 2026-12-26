@@ -25,6 +25,10 @@ Simon Willison · en · 2026-12-07
 Издатель · [Simon Willison](../publishers/simonw.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Список из примет «машинного» интерфейса помогает агенту найти у себя лишние карточки и рекламный тон](../articles/2026/ui-smells.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -25,4 +25,4 @@ generated_by: publishers.py
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
-| 2026-12-18 | [Замена Skydive размером 30 МБ работает на Mac и Windows](../_sources/divemakeup-press.md) | — |
+| 2026-12-18 | [Замена Skydive размером 30 МБ работает на Mac и Windows](../_sources/divemakeup-press.md) | [Dive Makeup сначала только подсказывает поверх экрана, а управлять компьютером начинает с разрешения](../articles/2026/divemakeup.md) |

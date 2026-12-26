@@ -26,6 +26,10 @@ No Slop UI · en · 2026-12-12
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Навык No Slop UI учит агента убирать лишнее, но читатели нашли лишнее и в его примерах](../articles/2026/no-slop-ui.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

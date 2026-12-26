@@ -25,6 +25,10 @@ Developers Digest · en · 2026-10-04
 Издатель · [Developers Digest](../publishers/developersdigest.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Модель на 125 млрд параметров идёт на игровом компьютере со скоростью до 124 токенов в секунду, но только сильно сжатой](../articles/2026/strata.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

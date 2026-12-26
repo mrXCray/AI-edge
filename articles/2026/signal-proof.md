@@ -20,6 +20,7 @@ related:
 - articles/2026/crypto-pqc.md
 - articles/2026/titanium.md
 - articles/2026/gtig-vuln.md
+- articles/2026/eleven-squares.md
 text_type: original_analysis_ru
 ---
 
@@ -79,6 +80,7 @@ Google DeepMind 10 ноября 2026 года сообщила, что её аг
 - [Модели нашли слабые места в шифровании, АНБ просит ускорить постквантовый переход](crypto-pqc.md)
 - [Как Google оценивает результат применения ИИ в защитной разработке](titanium.md)
 - [Google: уязвимостей стало вдвое больше, а в атаках используют примерно одну из 431](gtig-vuln.md)
+- [Любители с помощью ИИ доказали, что 11 квадратов плотнее не уложить, и доказательство проверил компьютер](eleven-squares.md)
 
 ## Источники
 

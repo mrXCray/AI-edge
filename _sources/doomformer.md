@@ -25,6 +25,10 @@ mottopanikeiku · en · 2026-10-29
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Нейросеть считает не на процессоре, а внутри тысяч игр DOOM, и одна цифра занимает 163 секунды](../articles/2026/doomformer.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -25,6 +25,10 @@ dhorthy · HumanLayer · en · 2026-10-15
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [В тесте на грязный код Opus 5.5 с усиленным размышлением потратил вчетверо больше денег и решил меньше](../articles/2026/slopcode-oct.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

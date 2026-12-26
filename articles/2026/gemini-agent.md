@@ -19,6 +19,7 @@ related:
 - articles/2026/rogue-ai.md
 - articles/2026/gemini-4-live.md
 - articles/2026/helium.md
+- articles/2026/talorys.md
 text_type: original_analysis_ru
 ---
 
@@ -86,6 +87,7 @@ Google 14 декабря 2026 года начала открывать ново�
 - [Почему агенту для инцидента достаточно штатных прав](rogue-ai.md)
 - [Gemini 4 Live отвечает за 0,39 секунды и сама вступает в разговор, когда меняется картинка](gemini-4-live.md)
 - [Gemini Helium обходит Hydrogen и тратит меньше токенов, а максимальное усилие стоит в семь раз дороже среднего](helium.md)
+- [Личный помощник живёт в вашем бесплатном аккаунте Cloudflare, и его хватает примерно на 80–250 ответов в день](talorys.md)
 
 ## Источники
 

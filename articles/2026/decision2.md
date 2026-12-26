@@ -23,6 +23,8 @@ related:
 - articles/2026/flash1214.md
 - articles/2026/monitoring.md
 - articles/2026/jev-pokemon.md
+- articles/2026/kev.md
+- articles/2026/jevbench.md
 text_type: original_analysis_ru
 ---
 
@@ -87,6 +89,8 @@ Google 15 декабря 2026 года выпустила Gemini Decision 2. М�
 - [Декабрьская Flash и параллельные вызовы инструментов](flash1214.md)
 - [OpenAI сразу замечает около 80% реальных инцидентов со своими агентами](monitoring.md)
 - [Дешёвая модель решений прошла Pokémon Red за 1,65 доллара, но дорогу ей написал человек](jev-pokemon.md)
+- [Kev повторяет платную модель решений Jev на одной видеокарте, но в знаниях сильно отстаёт](kev.md)
+- [Рейтинг JevBench сравнил 549 моделей решений: на первом месте сразу одиннадцать](jevbench.md)
 
 ## Источники
 

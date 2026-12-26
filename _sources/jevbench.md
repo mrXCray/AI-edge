@@ -26,6 +26,10 @@ Benchmark Heaven · en · 2026-09-22
 Издатель · [Benchmark Heaven](../publishers/benchmarkheaven.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Рейтинг JevBench сравнил 549 моделей решений: на первом месте сразу одиннадцать](../articles/2026/jevbench.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

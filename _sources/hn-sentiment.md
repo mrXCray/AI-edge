@@ -26,6 +26,10 @@ Adrian Krebs · en · 2026-12-23
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [На Hacker News ругают лаборатории и хвалят модели, а к декабрю отношение к Anthropic и OpenAI сравнялось](../articles/2026/hn-sentiment.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

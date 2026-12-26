@@ -19,6 +19,7 @@ related:
 - articles/2026/theseus.md
 - articles/2026/cofr.md
 - articles/2026/dr-tulu2.md
+- articles/2026/jax-deepseek.md
 text_type: original_analysis_ru
 ---
 
@@ -78,6 +79,7 @@ text_type: original_analysis_ru
 - [Можно ли обучить одну архитектуру, а развернуть другую](theseus.md)
 - [IBM открыла код нейросетей на основе цепных дробей](cofr.md)
 - [Модель на 4 млрд параметров научили искать в интернете, ни разу не выпустив её в сеть](dr-tulu2.md)
+- [Устройство DeepSeek V3 повторили в 190 строках кода и обучили за 2,6 часа на MacBook Air](jax-deepseek.md)
 
 ## Источники
 

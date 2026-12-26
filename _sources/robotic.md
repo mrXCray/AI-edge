@@ -25,6 +25,10 @@ date: '2026-12-20'
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Владельцы сайтов закрываются от Anthropic списком адресов, хотя сама компания советует robots.txt](../articles/2026/robotic.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

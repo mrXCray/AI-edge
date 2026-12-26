@@ -26,6 +26,10 @@ zoozla · en · 2026-10-18
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Помощник ищет по вашей переписке в WhatsApp, но собеседники на это не соглашались](../articles/2026/whatsapp-mcp.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

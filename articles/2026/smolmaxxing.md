@@ -19,6 +19,8 @@ related:
 - articles/2026/ntu.md
 - articles/2026/chip.md
 - articles/2026/embeddinggemma2.md
+- articles/2026/ps5lm.md
+- articles/2026/bootgpt.md
 text_type: original_analysis_ru
 ---
 
@@ -78,6 +80,8 @@ text_type: original_analysis_ru
 - [Три поколения ускорителей для обучения и вывода на устройстве](ntu.md)
 - [Чиплеты TUM для локального инференса без облака](chip.md)
 - [EmbeddingGemma 2 ищет по тексту, фото, звуку и видео прямо на телефоне](embeddinggemma2.md)
+- [На взломанной PlayStation 5 запустили языковую модель на 27 млрд параметров, но игра не стоит свеч](ps5lm.md)
+- [Языковая модель поместилась в первый сектор диска и бесконечно пишет выдуманный журнал загрузки](bootgpt.md)
 
 ## Источники
 

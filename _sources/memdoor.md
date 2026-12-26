@@ -26,6 +26,10 @@ guregodevo · Memdoor · en · 2026-10-31
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Команда из пяти копий Qwen повторила рекорд GVS5H на десяти задачах, но доказала только равенство](../articles/2026/memdoor.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

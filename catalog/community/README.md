@@ -11,90 +11,94 @@ tags: [catalog, community]
 
 [Книга](../../README.md) · [Раздел](../../topics/07.md) · [Издатели и авторы](../../publishers/README.md)
 
-Здесь 44 проекта с 18 сентября по 23 декабря 2026 года, о которых в книге нет разбора. Их сделали одиночки, маленькие команды и любители. Самые интересные [разобраны подробно](../../topics/07.md).
+Здесь две полки. На первой новые находки, о которых разбора ещё нет. На второй 44 проекта с 18 сентября по 23 декабря 2026 года, у каждого есть разбор. Их сделали одиночки, маленькие команды и любители. Остальные работы сообщества собраны [в разделе](../../topics/07.md).
 
-**Как читать.** Описание составлено по словам авторов на Hacker News и по названию записи. Код мы не запускали и заявленные числа не проверяли. Дата — это день обсуждения, а не выпуска. Баллы показывают интерес читателей на 26 декабря, но не качество.
+**Как читать.** Код мы не запускали. Числа назвали авторы, а чужие проверки отмечены в разборах. Дата — это день обсуждения, а не выпуска. Баллы показывают интерес читателей Hacker News, а не качество.
 
 **Перед запуском.** Прочитайте лицензию и список разрешений. Не давайте чужой программе доступ к почте, переписке и ключам, пока не поняли, что она с ними делает.
 
-## Модели на домашней технике
+## Ждут разбора
+
+Сейчас пусто. Новую находку агент вносит строкой таблицы: дата, название со ссылкой, одно предложение, баллы. [Сборщик ленты](../../_agent/FEED.md) отмечает её как непроверенную.
 
 | Дата | Проект | Что это | Баллы |
 | --- | --- | --- | ---: |
-| 2026-09-28 | [Кластер ESP32-S3](https://github.com/Low-Zi-Hong/ESP32s3-LLM-Cluster) | Языковая модель BitNet с весами по 1,58 бита на нескольких дешёвых микроконтроллерах. | 150 |
-| 2026-10-04 | [Strata](https://github.com/Niko1221/Strata) | Qwen 3.8 Flash Next на 125 млрд параметров на одной RTX 4090. Автор записи получил 124 токена в секунду при 128 ГБ оперативной памяти. | [940](https://news.ycombinator.com/item?id=49953495) |
-| 2026-10-12 | [Janas](https://github.com/prabanta-dev/janas) | Модели больше оперативной памяти: «эксперты» читаются с диска по мере надобности. | 221 |
-| 2026-10-16 | [PS5LM](https://github.com/cobanov/PS5LM) | llama.cpp прямо на взломанной PlayStation 5. | [375](https://news.ycombinator.com/item?id=50122431) |
-| 2026-10-17 | [Llmspeed](https://llmspeed.dev/) | Показывает, с какой скоростью модель будет отвечать на выбранном железе. Полезно до покупки. | [331](https://news.ycombinator.com/item?id=50127979) |
-| 2026-11-08 | [Llama-modchip](https://github.com/synchopate/llama-modchip) | DeepSeek на 284 млрд параметров на компьютере с 64 ГБ памяти и без видеокарты. | [487](https://news.ycombinator.com/item?id=50411961) |
-| 2026-11-25 | [Bare Metal Qwen](https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os) | Qwen запускается без операционной системы, код на ассемблере. | [240](https://news.ycombinator.com/item?id=50648365) |
-| 2026-12-15 | [AMDA](https://github.com/cleett/amda) | Программы для видеокарт NVIDIA на картах AMD без пакета ROCm. Одна программа на Rust, 10 МБ. | [204](https://news.ycombinator.com/item?id=50906026) |
-| 2026-12-21 | [Как начать с открытыми моделями](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) | Памятка для тех, кто слышал об открытых моделях, но ещё не пробовал. Выросла из комментария на форуме. | [1394](https://news.ycombinator.com/item?id=50991550) |
-| 2026-12-22 | [Mesmer TTS](https://mesmer.tools/free-tools/tts-generator) | Синтез речи Kokoro, сжатый до 0,7 МБ. По словам автора, работает в 600–1200 раз быстрее реального времени прямо на странице. [Рассказ автора](../../_documents/originals/mesmer-tts/mesmer-tts.ru.md) переведён. | [244](https://news.ycombinator.com/item?id=51000025) |
+
+## Модели на домашней технике
+
+| Разбор | Обсуждали | Что это | Где |
+| --- | --- | --- | --- |
+| [Кластер ESP32-S3](../../articles/2026/esp32-cluster.md) | 28 сентября | Языковая модель BitNet с весами по 1,58 бита на нескольких дешёвых микроконтроллерах. | [страница](https://github.com/Low-Zi-Hong/ESP32s3-LLM-Cluster) · 150 баллов |
+| [Strata](../../articles/2026/strata.md) | 4 октября | Qwen 3.8 Flash Next на 125 млрд параметров на одной RTX 4090. Автор записи получил 124 токена в секунду при 128 ГБ оперативной памяти. | [страница](https://github.com/Niko1221/Strata) · [940 баллов](https://news.ycombinator.com/item?id=49953495) |
+| [Janas](../../articles/2026/janas.md) | 12 октября | Модели больше оперативной памяти: «эксперты» читаются с диска по мере надобности. | [страница](https://github.com/prabanta-dev/janas) · 221 балл |
+| [PS5LM](../../articles/2026/ps5lm.md) | 16 октября | llama.cpp прямо на взломанной PlayStation 5. | [страница](https://github.com/cobanov/PS5LM) · [375 баллов](https://news.ycombinator.com/item?id=50122431) |
+| [Llmspeed](../../articles/2026/llmspeed.md) | 17 октября | Показывает, с какой скоростью модель будет отвечать на выбранном железе. Полезно до покупки. | [страница](https://llmspeed.dev/) · [331 балл](https://news.ycombinator.com/item?id=50127979) |
+| [Llama-modchip](../../articles/2026/llama-modchip.md) | 8 ноября | DeepSeek на 284 млрд параметров на компьютере с 64 ГБ памяти и без видеокарты. | [страница](https://github.com/synchopate/llama-modchip) · [487 баллов](https://news.ycombinator.com/item?id=50411961) |
+| [Bare Metal Qwen](../../articles/2026/bare-qwen.md) | 25 ноября | Qwen запускается без операционной системы, код на ассемблере. | [страница](https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os) · [240 баллов](https://news.ycombinator.com/item?id=50648365) |
+| [AMDA](../../articles/2026/amda.md) | 15 декабря | Программы для видеокарт NVIDIA на картах AMD без пакета ROCm. Одна программа на Rust, 10 МБ. | [страница](https://github.com/cleett/amda) · [204 балла](https://news.ycombinator.com/item?id=50906026) |
+| [Как начать с открытыми моделями](../../articles/2026/open-models-start.md) | 21 декабря | Памятка для тех, кто слышал об открытых моделях, но ещё не пробовал. Выросла из комментария на форуме. | [страница](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) · [1394 балла](https://news.ycombinator.com/item?id=50991550) |
+| [Mesmer TTS](../../articles/2026/mesmer.md) | 22 декабря | Синтез речи Kokoro, сжатый до 0,7 МБ. Работает прямо на странице. | [страница](https://mesmer.tools/free-tools/tts-generator) · [244 балла](https://news.ycombinator.com/item?id=51000025) |
 
 ## Обучение и устройство моделей
 
-| Дата | Проект | Что это | Баллы |
-| --- | --- | --- | ---: |
-| 2026-09-18 | [Cactus Needle 3](https://cactuscompute.com/needle) | Модели на 8–29 МБ для вызова функций на устройстве. Делает компания, а не одиночка. | 236 |
-| 2026-09-20 | [TinyBrains](https://tinybrains.dev) | Соревнование маленьких нейросетей в стратегических играх. | 116 |
-| 2026-09-21 | [Kev](https://github.com/jaredpalmer/kev/tree/main) | Семейство маленьких моделей решений на основе Qwen3.5, похожих на Jev. | [463](https://news.ycombinator.com/item?id=49783999) |
-| 2026-09-22 | [JevBench](https://benchmarkheaven.com/jev-models) | Сравнение моделей решений по точности, задержке и цене. | [154](https://news.ycombinator.com/item?id=49800574) |
-| 2026-10-29 | [Doomformer](https://github.com/mottopanikeiku/doomformer) | Игра DOOM, записанная как трансформер. Родственник [NESformer](../../articles/2026/nesformer.md). | 132 |
-| 2026-10-31 | [BootGPT](https://github.com/kerlenton/bootgpt) | Языковая модель, которая помещается в загрузочный сектор диска. | 109 |
-| 2026-11-14 | [DeepSeek V3 на JAX](https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax) | Три главные идеи DeepSeek V3 примерно в 190 строках. Учебная версия на 36,2 млн параметров обучена на MacBook Air на 207 старых детективах. | [276](https://news.ycombinator.com/item?id=50497589) |
-| 2026-12-14 | [Grad](https://github.com/gradiated/grad) | Открытый набор для дообучения маленьких моделей на обезличенных записях из рабочих систем. | [234](https://news.ycombinator.com/item?id=50893397) |
+| Разбор | Обсуждали | Что это | Где |
+| --- | --- | --- | --- |
+| [Cactus Needle 3](../../articles/2026/needle.md) | 18 сентября | Модели на 8–29 МБ для вызова функций на устройстве. Делает компания, а не одиночка. | [страница](https://cactuscompute.com/needle) · 236 баллов |
+| [TinyBrains](../../articles/2026/tinybrains.md) | 20 сентября | Соревнование маленьких нейросетей в стратегических играх. | [страница](https://tinybrains.dev) · 116 баллов |
+| [Kev](../../articles/2026/kev.md) | 21 сентября | Семейство маленьких моделей решений на основе Qwen3.5, похожих на Jev. | [страница](https://github.com/jaredpalmer/kev/tree/main) · [463 балла](https://news.ycombinator.com/item?id=49783999) |
+| [JevBench](../../articles/2026/jevbench.md) | 22 сентября | Сравнение моделей решений по точности, задержке и цене. | [страница](https://benchmarkheaven.com/jev-models) · [154 балла](https://news.ycombinator.com/item?id=49800574) |
+| [Doomformer](../../articles/2026/doomformer.md) | 29 октября | Маленькая нейросеть, которая считает внутри тысяч игр DOOM. Родственник [NESformer](../../articles/2026/nesformer.md). | [страница](https://github.com/mottopanikeiku/doomformer) · 132 балла |
+| [BootGPT](../../articles/2026/bootgpt.md) | 31 октября | Языковая модель, которая помещается в загрузочный сектор диска. | [страница](https://github.com/kerlenton/bootgpt) · 109 баллов |
+| [DeepSeek V3 на JAX](../../articles/2026/jax-deepseek.md) | 14 ноября | Три главные идеи DeepSeek V3 примерно в 190 строках. Учебная версия на 36,2 млн параметров обучена на MacBook Air на 207 старых детективах. | [страница](https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax) · [276 баллов](https://news.ycombinator.com/item?id=50497589) |
+| [Grad](../../articles/2026/grad.md) | 14 декабря | Открытый набор для дообучения маленьких моделей на обезличенных записях из рабочих систем. | [страница](https://github.com/gradiated/grad) · [234 балла](https://news.ycombinator.com/item?id=50893397) |
 
 ## Агенты и помощники
 
-| Дата | Проект | Что это | Баллы |
-| --- | --- | --- | ---: |
-| 2026-10-09 | [Big Arrow](https://github.com/franzenzenhofer/big-arrow-on-the-screen) | Агент рисует стрелки и подписи поверх экрана, чтобы показать, куда смотреть. | [421](https://news.ycombinator.com/item?id=50018817) |
-| 2026-10-10 | [Talorys](https://github.com/rociiu/talorys) | Личный агент в собственном бесплатном аккаунте Cloudflare, с памятью и задачами. | [331](https://news.ycombinator.com/item?id=50031614) |
-| 2026-10-15 | [SlopCodeBench, октябрь](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/benchmarking-new-models-on-slop-code-bench.md) | Тест, где требования к программе открываются постепенно, как в настоящей работе. Лучший общий результат у Opus 5.5 и Astra. | [309](https://news.ycombinator.com/item?id=50108717) |
-| 2026-10-18 | [Sphinx](https://sphinx-six-theta.vercel.app/) | Перед отправкой кода устраивает опрос: понимаете ли вы, что написал агент. | [253](https://news.ycombinator.com/item?id=50137950) |
-| 2026-10-18 | [WhatsApp MCP](https://github.com/finereli/whatsapp-mcp) | Даёт Claude доступ к личным сообщениям WhatsApp. Проверьте, готовы ли вы открыть переписку модели. | [157](https://news.ycombinator.com/item?id=50145715) |
-| 2026-10-25 | [GVS5H](https://github.com/slee-persis/GVS5H) | Похожая идея: пять Qwen3.8-27B в одной обвязке, заявлен уровень Fable 5. | 196 |
-| 2026-10-31 | [Memdoor](https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve) | Команда из пяти моделей Qwen3.8-27B. По замеру автора обходит Fable 5 на трудных задачах LiveCodeBench. | [465](https://news.ycombinator.com/item?id=50320995) |
-| 2026-11-22 | [Worker755](https://github.com/gulivan/worker755) | Игра наоборот: вы работаете помощником у языковой модели. | [363](https://news.ycombinator.com/item?id=50599762) |
-| 2026-12-16 | [Opensky](https://github.com/saadkamal/opensky) | Открытая замена [Skydive](../../articles/2026/skydive.md) от OpenAI: агент управляет компьютером. | [615](https://news.ycombinator.com/item?id=50920909) |
-| 2026-12-18 | [Divemakeup](https://github.com/web-casa/divemakeup) | Ещё одна замена Skydive, на Go, около 30 МБ. | [302](https://news.ycombinator.com/item?id=50947359) |
+| Разбор | Обсуждали | Что это | Где |
+| --- | --- | --- | --- |
+| [Big Arrow](../../articles/2026/big-arrow.md) | 9 октября | Агент рисует стрелки и подписи поверх экрана, чтобы показать, куда смотреть. | [страница](https://github.com/franzenzenhofer/big-arrow-on-the-screen) · [421 балл](https://news.ycombinator.com/item?id=50018817) |
+| [Talorys](../../articles/2026/talorys.md) | 10 октября | Личный агент в собственном бесплатном аккаунте Cloudflare, с памятью и задачами. | [страница](https://github.com/rociiu/talorys) · [331 балл](https://news.ycombinator.com/item?id=50031614) |
+| [SlopCodeBench, октябрь](../../articles/2026/slopcode-oct.md) | 15 октября | Тест, где требования к программе открываются постепенно, как в настоящей работе. Лучший результат у GPT-6 Astra. | [страница](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/benchmarking-new-models-on-slop-code-bench.md) · [309 баллов](https://news.ycombinator.com/item?id=50108717) |
+| [Sphinx](../../articles/2026/sphinx-hook.md) | 18 октября | Перед отправкой кода устраивает опрос: понимаете ли вы, что написал агент. | [страница](https://sphinx-six-theta.vercel.app/) · [253 балла](https://news.ycombinator.com/item?id=50137950) |
+| [WhatsApp MCP](../../articles/2026/whatsapp-mcp.md) | 18 октября | Даёт Claude доступ к личным сообщениям WhatsApp. Проверьте, готовы ли вы открыть переписку модели. | [страница](https://github.com/finereli/whatsapp-mcp) · [157 баллов](https://news.ycombinator.com/item?id=50145715) |
+| [GVS5H](../../articles/2026/gvs5h.md) | 25 октября | Одна модель сама планирует, решает и проверяет себя через файлы. Qwen3.8-27B догнала Fable 5 на трудных задачах. | [страница](https://github.com/slee-persis/GVS5H) · 196 баллов |
+| [Memdoor](../../articles/2026/memdoor.md) | 31 октября | Повтор метода GVS5H на десяти задачах: команда из пяти Qwen3.8-27B не уступила исходной программе. | [страница](https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve) · [465 баллов](https://news.ycombinator.com/item?id=50320995) |
+| [Worker755](../../articles/2026/worker755.md) | 22 ноября | Игра наоборот: вы работаете помощником у языковой модели. | [страница](https://github.com/gulivan/worker755) · [363 балла](https://news.ycombinator.com/item?id=50599762) |
+| [Opensky](../../articles/2026/opensky.md) | 16 декабря | Открытая замена [Skydive](../../articles/2026/skydive.md) от OpenAI: агент управляет компьютером. | [страница](https://github.com/saadkamal/opensky) · [615 баллов](https://news.ycombinator.com/item?id=50920909) |
+| [Divemakeup](../../articles/2026/divemakeup.md) | 18 декабря | Ещё одна замена Skydive, на Go, около 30 МБ. | [страница](https://github.com/web-casa/divemakeup) · [302 балла](https://news.ycombinator.com/item?id=50947359) |
 
 ## Приложения для себя
 
-| Дата | Проект | Что это | Баллы |
-| --- | --- | --- | ---: |
-| 2026-09-30 | [OpenDLSS](https://github.com/maanHimself/OpenDLSS-NR) | Нейросеть Nvidia DLSS 5 для улучшения графики, переписанная на Vulkan. | [279](https://news.ycombinator.com/item?id=49906100) |
-| 2026-10-02 | [LDraw Nova](https://github.com/anteloc/ldraw-nova) | Модели из деталей LEGO по описанию: ИИ пишет код на языке LDraw. | [170](https://news.ycombinator.com/item?id=49937916) |
-| 2026-10-04 | [SCM](https://github.com/allenv0/SCM) | Поиск по фотографиям и отдельным кадрам видео на Mac. | [184](https://news.ycombinator.com/item?id=49952111) |
-| 2026-10-11 | [BetterWispr](https://betterwispr.com/) | Бесплатная диктовка для Mac, речь распознаётся на устройстве. | [220](https://news.ycombinator.com/item?id=50042333) |
-| 2026-10-22 | [OnKey](https://github.com/dsmurrell/onkey) | Показывает, где вы поёте мимо нот. Автор сделал его, потому что поёт плохо. | [237](https://news.ycombinator.com/item?id=50195488) |
-| 2026-10-26 | [Hob](https://github.com/FrigadeHQ/hob) | Помощник по файлам на локальных моделях, для Mac, Windows и Linux. | [180](https://news.ycombinator.com/item?id=50246238) |
-| 2026-11-11 | [Yogurt](https://github.com/FrigadeHQ/yogurt) | Расшифровка и пересказ встреч на своём компьютере. Открытый код, лицензия MIT. | [308](https://news.ycombinator.com/item?id=50454625) |
+| Разбор | Обсуждали | Что это | Где |
+| --- | --- | --- | --- |
+| [OpenDLSS](../../articles/2026/opendlss.md) | 30 сентября | Нейросеть Nvidia DLSS 5 для улучшения графики, переписанная на Vulkan. | [страница](https://github.com/maanHimself/OpenDLSS-NR) · [279 баллов](https://news.ycombinator.com/item?id=49906100) |
+| [LDraw Nova](../../articles/2026/ldraw-nova.md) | 2 октября | Модели из деталей LEGO по описанию: ИИ пишет код на языке LDraw. | [страница](https://github.com/anteloc/ldraw-nova) · [170 баллов](https://news.ycombinator.com/item?id=49937916) |
+| [SCM](../../articles/2026/scm.md) | 4 октября | Поиск по фотографиям и отдельным кадрам видео на Mac. | [страница](https://github.com/allenv0/SCM) · [184 балла](https://news.ycombinator.com/item?id=49952111) |
+| [BetterWispr](../../articles/2026/betterwispr.md) | 11 октября | Диктовка для Mac, речь распознаётся на устройстве. Осенью была бесплатной, в декабре стоит $9. | [страница](https://betterwispr.com/) · [220 баллов](https://news.ycombinator.com/item?id=50042333) |
+| [OnKey](../../articles/2026/onkey.md) | 22 октября | Показывает, где вы поёте мимо нот. Автор сделал его, потому что поёт плохо. | [страница](https://github.com/dsmurrell/onkey) · [237 баллов](https://news.ycombinator.com/item?id=50195488) |
+| [Hob](../../articles/2026/hob.md) | 26 октября | Помощник по файлам на локальных моделях, для Mac, Windows и Linux. | [страница](https://github.com/FrigadeHQ/hob) · [180 баллов](https://news.ycombinator.com/item?id=50246238) |
+| [Yogurt](../../articles/2026/yogurt.md) | 11 ноября | Расшифровка и пересказ встреч на своём компьютере. Открытый код, лицензия MIT. | [страница](https://github.com/FrigadeHQ/yogurt) · [308 баллов](https://news.ycombinator.com/item?id=50454625) |
 
 ## Творчество и оформление
 
-| Дата | Проект | Что это | Баллы |
-| --- | --- | --- | ---: |
-| 2026-10-02 | [Холст для Opus 5.5](https://stillwet.art/) | Модель пишет картины на имитации холста с красками. | [392](https://news.ycombinator.com/item?id=49928566) |
-| 2026-12-06 | [Приметы интерфейсов от ИИ](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | Список признаков, по которым узнают страницы, сделанные моделью, и способы их избежать. | [1168](https://news.ycombinator.com/item?id=50783703) |
-| 2026-12-12 | [No Slop UI](https://no-slop-ui.dev/) | Навык для агента, который убирает такие приметы. | [224](https://news.ycombinator.com/item?id=50865101) |
+| Разбор | Обсуждали | Что это | Где |
+| --- | --- | --- | --- |
+| [Холст для Opus 5.5](../../articles/2026/stillwet.md) | 2 октября | Модели пишут картины мазками на имитации холста с красками. | [страница](https://stillwet.art/) · [392 балла](https://news.ycombinator.com/item?id=49928566) |
+| [Приметы интерфейсов от ИИ](../../articles/2026/ui-smells.md) | 6 декабря | Список признаков, по которым узнают страницы, сделанные моделью, и способы их избежать. | [страница](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · [1168 баллов](https://news.ycombinator.com/item?id=50783703) |
+| [No Slop UI](../../articles/2026/no-slop-ui.md) | 12 декабря | Навык для агента, который убирает такие приметы. | [страница](https://no-slop-ui.dev/) · [224 балла](https://news.ycombinator.com/item?id=50865101) |
 
 ## Наука и безопасность
 
-| Дата | Проект | Что это | Баллы |
-| --- | --- | --- | ---: |
-| 2026-10-07 | [11 квадратов](https://github.com/Queuingtheorydotcom/11SquaresFormalized) | Доказательство, как плотнее всего уложить 11 квадратов, записано с помощью ИИ для машинной проверки. | 119 |
-| 2026-12-03 | [ArtexPot](https://github.com/NebuSec/ArtexPot) | Ловушка для атакующих агентов, которая сама взламывает взломщика. Перед использованием проверьте закон: ответная атака часто запрещена. | 158 |
+| Разбор | Обсуждали | Что это | Где |
+| --- | --- | --- | --- |
+| [11 квадратов](../../articles/2026/eleven-squares.md) | 7 октября | Доказательство, как плотнее всего уложить 11 квадратов, записано с помощью ИИ для машинной проверки. | [страница](https://github.com/Queuingtheorydotcom/11SquaresFormalized) · 119 баллов |
+| [ArtexPot](../../articles/2026/artexpot.md) | 3 декабря | Ловушка для атакующих агентов, которая сама взламывает взломщика. Перед использованием проверьте закон: ответная атака часто запрещена. | [страница](https://github.com/NebuSec/ArtexPot) · 158 баллов |
 
 ## Как спорит сообщество
 
-| Дата | Проект | Что это | Баллы |
-| --- | --- | --- | ---: |
-| 2026-10-12 | [Мораторий QGIS](https://github.com/qgis/QGIS-Enhancement-Proposals/pull/387) | Открытая картографическая система временно не принимает код, написанный ИИ. | [393](https://news.ycombinator.com/item?id=50054751) |
-| 2026-12-19 | [Лицензия MITNC](https://github.com/the-shop/mitnc) | Вариант лицензии MIT с запретом на использование в Claude. Появилась после [ограничений Anthropic](../../articles/2026/pretraining-limits.md). | [2163](https://news.ycombinator.com/item?id=50966598) |
-| 2026-12-20 | [Robotic](https://github.com/LEXUGE/robotic) | Правила, которые закрывают сайт от роботов Anthropic. Повод тот же. | [1661](https://news.ycombinator.com/item?id=50976255) |
-| 2026-12-23 | [Настроения Hacker News](https://www.adriankrebs.ch/hn-lab-sentiment/) | График: как меняется отношение читателей к лабораториям и их моделям. | [493](https://news.ycombinator.com/item?id=51026332) |
-## Как пополнять
-
-Раз в неделю просматривайте ленты с темой 7 командой `python3 _agent/tools/feeds.py`. В таблицу попадает проект, у которого есть автор, открытая страница и понятная польза или красивая идея. Если автор подробно рассказал, что и как измерил, сохраните его текст и напишите разбор. Порядок описан в [правилах поиска](../../_agent/SEARCH.md).
+| Разбор | Обсуждали | Что это | Где |
+| --- | --- | --- | --- |
+| [Мораторий QGIS](../../articles/2026/qgis-ai.md) | 12 октября | Открытая картографическая система временно не принимает код, написанный ИИ. | [страница](https://github.com/qgis/QGIS-Enhancement-Proposals/pull/387) · [393 балла](https://news.ycombinator.com/item?id=50054751) |
+| [Лицензия MITNC](../../articles/2026/mitnc.md) | 19 декабря | Лицензия MIT с запретом для компании Anthropic. Появилась после [ограничений в новой модели](../../articles/2026/pretraining-limits.md). | [страница](https://github.com/the-shop/mitnc) · [2163 балла](https://news.ycombinator.com/item?id=50966598) |
+| [Robotic](../../articles/2026/robotic.md) | 20 декабря | Правила, которые закрывают сайт от роботов Anthropic. Повод тот же. | [страница](https://github.com/LEXUGE/robotic) · [1661 балл](https://news.ycombinator.com/item?id=50976255) |
+| [Настроения Hacker News](../../articles/2026/hn-sentiment.md) | 23 декабря | График: как меняется отношение читателей к лабораториям и их моделям. | [страница](https://www.adriankrebs.ch/hn-lab-sentiment/) · [493 балла](https://news.ycombinator.com/item?id=51026332) |

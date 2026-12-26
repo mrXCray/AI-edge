@@ -25,4 +25,4 @@ generated_by: publishers.py
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
-| 2026-12-18 | [Opensky вышел под лицензией MIT как замена Skydive](../_sources/opensky-press.md) | — |
+| 2026-12-18 | [Opensky вышел под лицензией MIT как замена Skydive](../_sources/opensky-press.md) | [Opensky повторяет Skydive с открытым кодом, но снимки вашего экрана всё равно уходят поставщику модели](../articles/2026/opensky.md) |

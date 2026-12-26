@@ -21,6 +21,7 @@ related:
 - articles/2026/gemini-4-live.md
 - articles/2026/mistral.md
 - articles/2026/gpt-live12.md
+- articles/2026/mesmer.md
 text_type: original_analysis_ru
 ---
 
@@ -85,6 +86,7 @@ Mistral 22 октября 2026 года выпустила Voxtral 3: распо
 - [Gemini 4 Live отвечает за 0,39 секунды и сама вступает в разговор, когда меняется картинка](gemini-4-live.md)
 - [Mistral 5 Nano и Flash требуют разной инфраструктуры](mistral.md)
 - [ChatGPT смотрит, слушает и говорит одновременно, но может принять пропущенный шаг за выполненный](gpt-live12.md)
+- [Голосовую модель сжали до 0,7 МБ, и теперь она говорит прямо на странице без сервера](mesmer.md)
 
 ## Источники
 

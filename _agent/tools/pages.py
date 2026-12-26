@@ -748,7 +748,11 @@ if news:
         f'{day(updates[-1]["date"])}', '', '## Читать', '',
         f'- **[Дайджест недели · {span(weeks[last]["period_start"], weeks[last]["period_end"])}](digest/{last}.md)**. '
         f'{n} {plural(n, "разбор", "разбора", "разборов")} одним текстом, под каждым ссылки на полные переводы '
-        f'первоисточников, их {nt}.' + (' Неделя ещё дополняется.' if weeks[last].get('status') == 'partial' else ''),
+        f'первоисточников, их {nt}.' + (' Неделя ещё дополняется.' if weeks[last].get('status') == 'partial' else '')
+        + (f' Предыдущая неделя закрыта: [{span(weeks[order[-2]]["period_start"], weeks[order[-2]]["period_end"])}]'
+           f'(digest/{order[-2]}.md), {len(week_articles.get(order[-2], []))} '
+           f'{plural(len(week_articles.get(order[-2], [])), "разбор", "разбора", "разборов")}.'
+           if weeks[last].get('status') == 'partial' and len(order) > 1 else ''),
         f'- **[Что нового](updates/{u["date"]})** в обновлении {day(u["date"])}'
         + (f': {", ".join(parts)}.' if parts else '.'),
         f'- **[Статус архива](STATUS.md)**. Сохранено {copies} из {len(cited)} цитируемых адресов, переведено '

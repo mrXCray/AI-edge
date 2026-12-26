@@ -25,6 +25,10 @@ Anthropic · en · 2026-12-26
 Издатель · [Anthropic](../publishers/anthropic.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Владельцы сайтов закрываются от Anthropic списком адресов, хотя сама компания советует robots.txt](../articles/2026/robotic.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

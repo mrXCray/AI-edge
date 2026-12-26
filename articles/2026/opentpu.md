@@ -19,6 +19,7 @@ related:
 - articles/2026/chip.md
 - articles/2026/mu-tuna.md
 - articles/2026/nesformer.md
+- articles/2026/amda.md
 text_type: original_analysis_ru
 ---
 
@@ -77,6 +78,7 @@ text_type: original_analysis_ru
 - [Чиплеты TUM для локального инференса без облака](chip.md)
 - [Нейросеть на чипе AMD отбирает столкновения частиц за 840 наносекунд](mu-tuna.md)
 - [Claude Opus 5.5 по двум промптам записал приставку Nintendo в веса языковой модели, и Super Mario на ней идёт](nesformer.md)
+- [Программы для видеокарт Nvidia запустили на AMD без её собственного пакета, и местами вышло быстрее](amda.md)
 
 ## Источники
 

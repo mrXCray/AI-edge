@@ -27,6 +27,10 @@ codetiger · TinyBrains · en · 2026-09-20
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [В новом соревновании нейросети играют муравьями, а место в зачёте решает размер файла](../articles/2026/tinybrains.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

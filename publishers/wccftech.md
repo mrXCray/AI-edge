@@ -25,4 +25,4 @@ generated_by: publishers.py
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
-| 2026-09-23 | [Нейросеть DLSS 5 повторили на Vulkan и запустили на RTX 40 и в браузере](../_sources/opendlss-press.md) | — |
+| 2026-09-23 | [Нейросеть DLSS 5 повторили на Vulkan и запустили на RTX 40 и в браузере](../_sources/opendlss-press.md) | [Нейросеть Nvidia DLSS 5 повторили в открытом коде, и она работает на картах прошлого поколения](../articles/2026/opendlss.md) |

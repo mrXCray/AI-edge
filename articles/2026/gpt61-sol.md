@@ -23,6 +23,8 @@ related:
 - articles/2026/sonnet55.md
 - articles/2026/gpt63.md
 - articles/2026/gpt61-terra.md
+- articles/2026/slopcode-oct.md
+- articles/2026/hn-sentiment.md
 text_type: original_analysis_ru
 ---
 
@@ -97,6 +99,8 @@ OpenAI повторила реальные внутренние задачи Cod
 - [Claude Sonnet 5.5 обгоняет Opus, но только на самом дорогом уровне рассуждений](sonnet55.md)
 - [GPT-6.3 Astra работает часами и чаще идёт дальше, чем её просили](gpt63.md)
 - [GPT-6.1 Terra вдвое дешевле Sol за токен, но сложный код у Sol выходит дешевле](gpt61-terra.md)
+- [В тесте на грязный код Opus 5.5 с усиленным размышлением потратил вчетверо больше денег и решил меньше](slopcode-oct.md)
+- [На Hacker News ругают лаборатории и хвалят модели, а к декабрю отношение к Anthropic и OpenAI сравнялось](hn-sentiment.md)
 
 ## Источники
 

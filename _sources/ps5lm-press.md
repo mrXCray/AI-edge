@@ -25,6 +25,10 @@ Jhet Borja · Tom’s Hardware · en · 2026-10-16
 Издатель · [Tom’s Hardware](../publishers/tomshardware.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [На взломанной PlayStation 5 запустили языковую модель на 27 млрд параметров, но игра не стоит свеч](../articles/2026/ps5lm.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

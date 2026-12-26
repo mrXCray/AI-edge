@@ -25,4 +25,4 @@ generated_by: publishers.py
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
-| 2026-09-22 | [JevBench: рейтинг моделей решений](../_sources/jevbench.md) | — |
+| 2026-09-22 | [JevBench: рейтинг моделей решений](../_sources/jevbench.md) | [Рейтинг JevBench сравнил 549 моделей решений: на первом месте сразу одиннадцать](../articles/2026/jevbench.md) |

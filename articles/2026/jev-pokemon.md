@@ -19,6 +19,7 @@ related:
 - articles/2026/jina.md
 - articles/2026/starskirmish.md
 - articles/2026/neon.md
+- articles/2026/kev.md
 text_type: original_analysis_ru
 ---
 
@@ -79,6 +80,7 @@ text_type: original_analysis_ru
 - [Jina оценивает варианты решения до генерации ответа](jina.md)
 - [Модели за час пишут ботов для StarCraft: первой пришла GPT-6 Astra, но у трёх сильнейших ботов она выигрывает лишь 7% игр](starskirmish.md)
 - [Gemini 4 Neon почти догнала старшую модель за меньшую цену, но половину успеха делает обвязка](neon.md)
+- [Kev повторяет платную модель решений Jev на одной видеокарте, но в знаниях сильно отстаёт](kev.md)
 
 ## Источники
 

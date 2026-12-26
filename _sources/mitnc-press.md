@@ -26,6 +26,10 @@ Ikesan · lilting · en · 2026-12-20
 Издатель · [lilting](../publishers/lilting.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Из-за нового запрета Anthropic разработчики за полдня придумали лицензию, которая запрещает код самой Anthropic](../articles/2026/mitnc.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

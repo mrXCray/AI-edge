@@ -25,6 +25,10 @@ Developers Digest · en · 2026-10-11
 Издатель · [Developers Digest](../publishers/developersdigest.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Личный помощник живёт в вашем бесплатном аккаунте Cloudflare, и его хватает примерно на 80–250 ответов в день](../articles/2026/talorys.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -25,6 +25,10 @@ Lucy Donald · FOSS Post · en · 2026-12-18
 Издатель · [FOSS Post](../publishers/fosspost.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Opensky повторяет Skydive с открытым кодом, но снимки вашего экрана всё равно уходят поставщику модели](../articles/2026/opensky.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

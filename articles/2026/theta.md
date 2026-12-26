@@ -21,6 +21,7 @@ related:
 - articles/2026/theseus.md
 - articles/2026/cofr.md
 - articles/2026/spec.md
+- articles/2026/opendlss.md
 text_type: original_analysis_ru
 ---
 
@@ -85,6 +86,7 @@ Weight Space Labs и Университет Санкт-Галлена 8 дека
 - [Можно ли обучить одну архитектуру, а развернуть другую](theseus.md)
 - [IBM открыла код нейросетей на основе цепных дробей](cofr.md)
 - [Спектральное ограничение для устойчивого обучения сетей на цепных дробях](spec.md)
+- [Нейросеть Nvidia DLSS 5 повторили в открытом коде, и она работает на картах прошлого поколения](opendlss.md)
 
 ## Источники
 

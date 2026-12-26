@@ -27,6 +27,10 @@ dsmurrell · en · 2026-10-22
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Программа OnKey слушает Spotify, выучивает мелодию и показывает, где вы поёте мимо нот](../articles/2026/onkey.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

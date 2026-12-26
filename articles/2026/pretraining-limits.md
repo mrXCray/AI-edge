@@ -20,6 +20,8 @@ related:
 - articles/2026/influence.md
 - articles/2026/monitoring.md
 - articles/2026/metr-q4.md
+- articles/2026/mitnc.md
+- articles/2026/robotic.md
 text_type: original_analysis_ru
 ---
 
@@ -74,6 +76,8 @@ Anthropic 18 декабря 2026 года объявила, что следую�
 - [Проверка происхождения обращений от внешних организаций](influence.md)
 - [OpenAI сразу замечает около 80% реальных инцидентов со своими агентами](monitoring.md)
 - [METR: длина задач, с которыми справляется ИИ, удваивается примерно за 3,6 месяца](metr-q4.md)
+- [Из-за нового запрета Anthropic разработчики за полдня придумали лицензию, которая запрещает код самой Anthropic](mitnc.md)
+- [Владельцы сайтов закрываются от Anthropic списком адресов, хотя сама компания советует robots.txt](robotic.md)
 
 ## Источники
 

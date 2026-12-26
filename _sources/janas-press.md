@@ -25,6 +25,10 @@ Chany Chen · RunAIHome · en · 2026-10-14
 Издатель · [RunAIHome](../publishers/runaihome.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Модель на 80 млрд параметров отвечает на обычном ноутбуке: часть её весов читается с диска на ходу](../articles/2026/janas.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

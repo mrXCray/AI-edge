@@ -26,6 +26,10 @@ Vaibhaav Tiwari · en · 2026-11-14
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Устройство DeepSeek V3 повторили в 190 строках кода и обучили за 2,6 часа на MacBook Air](../articles/2026/jax-deepseek.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -25,6 +25,10 @@ Ionut Ilascu · BleepingComputer · en · 2026-12-06
 Издатель · [BleepingComputer](../publishers/bleepingcomputer.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Приманка ArtexPot взламывает того, кто пришёл взламывать, и сразу ставит вопрос о законе](../articles/2026/artexpot.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

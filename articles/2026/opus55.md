@@ -22,6 +22,8 @@ related:
 - articles/2026/fable52.md
 - articles/2026/budget.md
 - articles/2026/nesformer.md
+- articles/2026/slopcode-oct.md
+- articles/2026/hn-sentiment.md
 text_type: original_analysis_ru
 ---
 
@@ -96,6 +98,8 @@ Anthropic 22 сентября 2026 года выпустила Claude Opus 5.5. 
 - [Claude Fable 5.2 сутками ведёт большие проекты, но для начала Anthropic советует Opus](fable52.md)
 - [Бюджет отдельного агента в q.beyond AI Operating Suite](budget.md)
 - [Claude Opus 5.5 по двум промптам записал приставку Nintendo в веса языковой модели, и Super Mario на ней идёт](nesformer.md)
+- [В тесте на грязный код Opus 5.5 с усиленным размышлением потратил вчетверо больше денег и решил меньше](slopcode-oct.md)
+- [На Hacker News ругают лаборатории и хвалят модели, а к декабрю отношение к Anthropic и OpenAI сравнялось](hn-sentiment.md)
 
 ## Источники
 

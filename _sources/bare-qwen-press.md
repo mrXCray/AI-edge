@@ -25,6 +25,10 @@ Jim Mendenhall · Starry Hope · en · 2026-12-05
 Издатель · [Starry Hope](../publishers/starryhope.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Чат с моделью Qwen загружается вместо операционной системы, а ядро весит меньше 30 КБ](../articles/2026/bare-qwen.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

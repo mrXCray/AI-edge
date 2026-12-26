@@ -25,6 +25,10 @@ Anubhav Sharma · Notebookcheck · en · 2026-12-18
 Издатель · [Notebookcheck](../publishers/notebookcheck.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Dive Makeup сначала только подсказывает поверх экрана, а управлять компьютером начинает с разрешения](../articles/2026/divemakeup.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

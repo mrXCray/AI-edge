@@ -9068,7 +9068,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/mesmer-tts/mesmer-tts.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/mesmer.md"
+      ],
       "retrieved_at": "2026-12-26T12:17:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/51000025",
       "original_check": {
@@ -9095,7 +9097,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/needle/needle.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/needle.md"
+      ],
       "retrieved_at": "2026-12-26T20:14:47+00:00",
       "retrieved_from": "https://cactuscompute.com/needle",
       "original_check": {
@@ -9123,7 +9127,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/tinybrains/tinybrains.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/tinybrains.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:05+00:00",
       "retrieved_from": "https://tinybrains.dev/docs/",
       "original_check": {
@@ -9148,7 +9154,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/kev/kev.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/kev.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:41+00:00",
       "retrieved_from": "https://huggingface.co/jaredpalmer/kev-4b",
       "original_check": {
@@ -9173,7 +9181,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/kev-talk/kev-talk.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/kev.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:26+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49783999",
       "original_check": {
@@ -9200,7 +9210,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/jevbench/jevbench.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/jevbench.md"
+      ],
       "retrieved_at": "2026-12-26T20:14:49+00:00",
       "retrieved_from": "https://benchmarkheaven.com/jev-models",
       "original_check": {
@@ -9225,7 +9237,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/esp32-cluster/esp32-cluster.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/esp32-cluster.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:26+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49884625",
       "original_check": {
@@ -9250,7 +9264,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/esp32-cluster-press/esp32-cluster-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/esp32-cluster.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://pinggy.io/blog/esp32_s3_bitnet_llm_cluster/",
       "original_check": {
@@ -9275,7 +9291,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/opendlss/opendlss.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/opendlss.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:27+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49906100",
       "original_check": {
@@ -9300,7 +9318,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/opendlss-press/opendlss-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/opendlss.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:05+00:00",
       "retrieved_from": "https://wccftech.com/nvidia-dlss-5-gets-open-source-vulkan-reimplementation-runs-on-rtx-40-gpus-and-even-in-web-browsers/",
       "original_check": {
@@ -9325,7 +9345,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ldraw-nova/ldraw-nova.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ldraw-nova.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:27+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49937916",
       "original_check": {
@@ -9353,7 +9375,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/stillwet/stillwet.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/stillwet.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:06+00:00",
       "retrieved_from": "https://stillwet.art/about/",
       "original_check": {
@@ -9378,7 +9402,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/scm/scm.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/scm.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:27+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49952111",
       "original_check": {
@@ -9403,7 +9429,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/strata/strata.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/strata.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:27+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49953495",
       "original_check": {
@@ -9428,7 +9456,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/strata-press/strata-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/strata.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:05+00:00",
       "retrieved_from": "https://www.developersdigest.tech/blog/qwen-3-8-flash-next-strata-run-locally-2026",
       "original_check": {
@@ -9453,7 +9483,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/eleven-squares/eleven-squares.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/eleven-squares.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:27+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49993121",
       "original_check": {
@@ -9478,7 +9510,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/eleven-squares-press/eleven-squares-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/eleven-squares.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:06+00:00",
       "retrieved_from": "https://startupfortune.com/ai-models-formally-proved-walter-trumps-1979-square-packing-is-optimal/",
       "original_check": {
@@ -9503,7 +9537,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/big-arrow/big-arrow.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/big-arrow.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:28+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50018817",
       "original_check": {
@@ -9528,7 +9564,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/talorys/talorys.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/talorys.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:28+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50031614",
       "original_check": {
@@ -9553,7 +9591,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/talorys-press/talorys-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/talorys.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://www.developersdigest.tech/blog/talorys-personal-ai-agent-cloudflare-free-tier-neurons-2026",
       "original_check": {
@@ -9580,7 +9620,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/betterwispr/betterwispr.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/betterwispr.md"
+      ],
       "retrieved_at": "2026-12-26T20:14:47+00:00",
       "retrieved_from": "https://betterwispr.com/",
       "original_check": {
@@ -9605,7 +9647,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/janas/janas.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/janas.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:28+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50063717",
       "original_check": {
@@ -9630,7 +9674,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/janas-press/janas-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/janas.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://runaihome.com/blog/janas-llm-ssd-streaming-moe-80b-laptop-guide-2026/",
       "original_check": {
@@ -9659,7 +9705,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/qgis-ai/qgis-ai.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/qgis-ai.md"
+      ],
       "retrieved_at": "2026-12-26T20:17:40+00:00",
       "retrieved_from": "https://lists.osgeo.org/pipermail/qgis-developer/2026-September/068547.html",
       "original_check": {
@@ -9684,7 +9732,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/qgis-ai-talk/qgis-ai-talk.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/qgis-ai.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50054751",
       "original_check": {
@@ -9709,7 +9759,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/slopcode-oct/slopcode-oct.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/slopcode-oct.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:28+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50108717",
       "original_check": {
@@ -9734,7 +9786,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/slopcode-oct-press/slopcode-oct-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/slopcode-oct.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:47+00:00",
       "retrieved_from": "https://byteiota.com/slopcodebench-oct-2026-xhigh-reasoning-hurts-and-costs-more/",
       "original_check": {
@@ -9759,7 +9813,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ps5lm/ps5lm.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ps5lm.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:28+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50122431",
       "original_check": {
@@ -9784,7 +9840,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ps5lm-press/ps5lm-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ps5lm.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5s-can-now-run-local-ai-models-at-over-100-tokens-per-second-fork-of-ps5lm-goes-native-and-accesses-gpu-and-more-ram",
       "original_check": {
@@ -9811,7 +9869,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/llmspeed/llmspeed.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/llmspeed.md"
+      ],
       "retrieved_at": "2026-12-26T20:14:47+00:00",
       "retrieved_from": "https://llmspeed.dev/",
       "original_check": {
@@ -9838,7 +9898,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/whatsapp-mcp/whatsapp-mcp.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/whatsapp-mcp.md"
+      ],
       "retrieved_at": "2026-12-26T20:14:47+00:00",
       "retrieved_from": "https://whatsapp.finereli.com/",
       "original_check": {
@@ -9865,7 +9927,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/sphinx-hook/sphinx-hook.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/sphinx-hook.md"
+      ],
       "retrieved_at": "2026-12-26T20:14:47+00:00",
       "retrieved_from": "https://sphinx-six-theta.vercel.app/",
       "original_check": {
@@ -9893,7 +9957,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/onkey/onkey.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/onkey.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:05+00:00",
       "retrieved_from": "https://singonkey.app/docs/how-it-works/",
       "original_check": {
@@ -9918,7 +9984,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/gvs5h/gvs5h.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/gvs5h.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://arxiv.org/pdf/2608.26480v2",
       "original_check": {
@@ -9944,7 +10012,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/gvs5h-talk/gvs5h-talk.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/gvs5h.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50228167",
       "original_check": {
@@ -9969,7 +10039,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/hob/hob.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/hob.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50246238",
       "original_check": {
@@ -9994,7 +10066,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/doomformer/doomformer.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/doomformer.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50297697",
       "original_check": {
@@ -10019,7 +10093,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/bootgpt/bootgpt.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/bootgpt.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50315782",
       "original_check": {
@@ -10046,7 +10122,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/memdoor/memdoor.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/memdoor.md"
+      ],
       "retrieved_at": "2026-12-26T20:20:42+00:00",
       "retrieved_from": "https://memdoor.ai/docs/team-solve",
       "original_check": {
@@ -10071,7 +10149,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/llama-modchip/llama-modchip.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/llama-modchip.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50411961",
       "original_check": {
@@ -10096,7 +10176,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/llama-modchip-press/llama-modchip-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/llama-modchip.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:06+00:00",
       "retrieved_from": "https://sesamedisk.com/284b-model-64gb-cpu-no-gpu/",
       "original_check": {
@@ -10121,7 +10203,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/yogurt/yogurt.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/yogurt.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50454625",
       "original_check": {
@@ -10148,7 +10232,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/jax-deepseek/jax-deepseek.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/jax-deepseek.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:06+00:00",
       "retrieved_from": "https://vaibhaav.in/writing/deepseek-v3-jax/",
       "original_check": {
@@ -10173,7 +10259,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/worker755/worker755.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/worker755.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50599762",
       "original_check": {
@@ -10198,7 +10286,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/bare-qwen/bare-qwen.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/bare-qwen.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50648365",
       "original_check": {
@@ -10223,7 +10313,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/bare-qwen-press/bare-qwen-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/bare-qwen.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://www.starryhope.com/linux/llm-asm-bare-metal-llm/",
       "original_check": {
@@ -10248,7 +10340,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/artexpot/artexpot.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/artexpot.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50752625",
       "original_check": {
@@ -10273,7 +10367,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/artexpot-press/artexpot-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/artexpot.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:06+00:00",
       "retrieved_from": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
       "original_check": {
@@ -10298,7 +10394,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ui-smells/ui-smells.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ui-smells.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:31+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50783703",
       "original_check": {
@@ -10323,7 +10421,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ui-smells-press/ui-smells-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/ui-smells.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
       "original_check": {
@@ -10350,7 +10450,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/no-slop-ui/no-slop-ui.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/no-slop-ui.md"
+      ],
       "retrieved_at": "2026-12-26T20:14:47+00:00",
       "retrieved_from": "https://no-slop-ui.dev/",
       "original_check": {
@@ -10375,7 +10477,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/grad/grad.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/grad.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50893397",
       "original_check": {
@@ -10400,7 +10504,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/amda/amda.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/amda.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50906026",
       "original_check": {
@@ -10425,7 +10531,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/opensky/opensky.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/opensky.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50920909",
       "original_check": {
@@ -10450,7 +10558,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/opensky-press/opensky-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/opensky.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://fosspost.org/news/opensky-launches-as-mit-licensed-open-source-alternative-to-openais-skydive-agent/",
       "original_check": {
@@ -10475,7 +10585,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/divemakeup/divemakeup.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/divemakeup.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:31+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50947359",
       "original_check": {
@@ -10500,7 +10612,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/divemakeup-press/divemakeup-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/divemakeup.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://www.notebookcheck.net/New-open-source-OpenAI-Skydive-alternative-is-just-30-MB-runs-natively-on-Mac-and-Windows.1482396.0.html",
       "original_check": {
@@ -10525,7 +10639,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/mitnc/mitnc.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/mitnc.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:32+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50966598",
       "original_check": {
@@ -10552,7 +10668,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/mitnc-press/mitnc-press.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/mitnc.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:06+00:00",
       "retrieved_from": "https://lilting.ch/en/articles/mitnc-no-claude-license",
       "original_check": {
@@ -10577,7 +10695,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/robotic/robotic.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/robotic.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:32+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50976255",
       "original_check": {
@@ -10602,7 +10722,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/robotic-docs/robotic-docs.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/robotic.md"
+      ],
       "retrieved_at": "2026-12-26T20:16:42+00:00",
       "retrieved_from": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
       "original_check": {
@@ -10627,7 +10749,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/open-models-start/open-models-start.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/open-models-start.md"
+      ],
       "retrieved_at": "2026-12-26T20:13:31+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50991550",
       "original_check": {
@@ -10654,7 +10778,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/hn-sentiment/hn-sentiment.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/hn-sentiment.md"
+      ],
       "retrieved_at": "2026-12-26T20:19:20+00:00",
       "retrieved_from": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "original_check": {

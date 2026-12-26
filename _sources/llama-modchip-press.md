@@ -25,6 +25,10 @@ Thomas A. Anderson · Sesame Disk · en · 2026-11-11
 Издатель · [Sesame Disk](../publishers/sesamedisk.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [DeepSeek на 284 млрд параметров отвечает на компьютере без видеокарты, потому что сжат меньше чем до двух бит на вес](../articles/2026/llama-modchip.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -25,6 +25,10 @@ Walter Schulze · Startup Fortune · en · 2026-10-07
 Издатель · [Startup Fortune](../publishers/startupfortune.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Любители с помощью ИИ доказали, что 11 квадратов плотнее не уложить, и доказательство проверил компьютер](../articles/2026/eleven-squares.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

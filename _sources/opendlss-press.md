@@ -25,6 +25,10 @@ Sebastian Castellanos · Wccftech · en · 2026-09-23
 Издатель · [Wccftech](../publishers/wccftech.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Нейросеть Nvidia DLSS 5 повторили в открытом коде, и она работает на картах прошлого поколения](../articles/2026/opendlss.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

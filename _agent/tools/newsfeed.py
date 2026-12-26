@@ -237,7 +237,7 @@ def finds(book):
             count = int(talk[1]) if talk else int(points) if points.isdigit() else None
             yield {'id': 'find-' + slug[:80].strip('-'), 'stage': 'lead', 'title': name, 'lead': plain(about), 'event_date': day,
                    'event_kind': 'обсуждение на Hacker News', 'added': str(meta['added']), 'week': week_of(day),
-                   'topics': [book.topics['07'], section], 'tags': ['community'], 'text': None, 'article': None,
+                   'topics': [book.topics['07']] + ([] if section == 'Ждут разбора' else [section]), 'tags': ['community'], 'text': None, 'article': None,
                    'sources': [{'url': url, 'title': name, 'use': 'facts', 'saved': 'none'}]
                    + ([{'url': talk[2], 'title': 'Обсуждение на Hacker News', 'use': 'facts', 'saved': 'none'}] if talk else []),
                    'files': files, 'media': [], 'models': [], 'related': [], 'flags': ['unverified', 'self_reported', 'no_copy'],

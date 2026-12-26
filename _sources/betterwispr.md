@@ -26,6 +26,10 @@ BetterWispr · en · 2026-10-11
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->
 
+## Разборы
+
+- [Диктовка BetterWispr работает без облака, но за два месяца из бесплатной стала платной](../articles/2026/betterwispr.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

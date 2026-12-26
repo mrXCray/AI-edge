@@ -20,6 +20,8 @@ related:
 - articles/2026/skydive.md
 - articles/2026/nesformer.md
 - articles/2026/sedenoss.md
+- articles/2026/big-arrow.md
+- articles/2026/no-slop-ui.md
 text_type: original_analysis_ru
 ---
 
@@ -76,6 +78,8 @@ ZigZag построен не на пустом месте. Протокол ма
 - [Skydive управляет вашим компьютером в пять раз быстрее, чем прежний агент ChatGPT, и постоянно видит экран](skydive.md)
 - [Claude Opus 5.5 по двум промптам записал приставку Nintendo в веса языковой модели, и Super Mario на ней идёт](nesformer.md)
 - [Сейсмолог отдал ИИ свою старую статью, и за 28 часов нашлась ошибка, которая пять лет портила результат](sedenoss.md)
+- [Агент рисует на экране большую стрелку, когда дальше может нажать только человек](big-arrow.md)
+- [Навык No Slop UI учит агента убирать лишнее, но читатели нашли лишнее и в его примерах](no-slop-ui.md)
 
 ## Источники
 

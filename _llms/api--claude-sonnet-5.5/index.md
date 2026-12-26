@@ -9,6 +9,7 @@ info_url: https://spicyapi.ai/changelog
 research:
 - articles/2026/sonnet55.md
 - articles/2026/helium.md
+- articles/2026/stillwet.md
 repositories: []
 parameters:
   total_b: null
@@ -35,6 +36,9 @@ history:
 - date: '2026-12-18'
   event: related_publication
   note: articles/2026/helium.md
+- date: '2026-10-02'
+  event: related_publication
+  note: articles/2026/stillwet.md
 sources:
 - https://spicyapi.ai/changelog
 - https://kie.ai/changelog
@@ -61,4 +65,5 @@ providers:
 ## Упоминания и исследования
 
 - 2026-09-28 · [Claude Sonnet 5.5 обгоняет Opus, но только на самом дорогом уровне рассуждений](../../articles/2026/sonnet55.md)
+- 2026-10-02 · [Модели писали картины мазками в программе, и свобода выбора почти всегда приводила к одному и тому же дубу](../../articles/2026/stillwet.md)
 - 2026-12-18 · [Gemini Helium обходит Hydrogen и тратит меньше токенов, а максимальное усилие стоит в семь раз дороже среднего](../../articles/2026/helium.md)

@@ -19,6 +19,7 @@ related:
 - articles/2026/copilot.md
 - articles/2026/pplx-harness.md
 - articles/2026/skydive.md
+- articles/2026/opensky.md
 text_type: original_analysis_ru
 ---
 
@@ -80,6 +81,7 @@ OpenAI 18 ноября 2026 года подробно описала, как Cod
 - [Как Kimi K3.1 Pro дошла до GitHub Copilot](copilot.md)
 - [Perplexity сократила набор инструментов агента втрое и снизила расход токенов](pplx-harness.md)
 - [Skydive управляет вашим компьютером в пять раз быстрее, чем прежний агент ChatGPT, и постоянно видит экран](skydive.md)
+- [Opensky повторяет Skydive с открытым кодом, но снимки вашего экрана всё равно уходят поставщику модели](opensky.md)
 
 ## Источники
 
