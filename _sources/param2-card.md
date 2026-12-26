@@ -24,6 +24,10 @@ BharatGen · en · 2026-12-15
 
 - [Param2-Embedding ищет на 22 языках Индии лучше моделей в пять раз крупнее](../articles/2026/param2.md)
 
+<!-- publisher -->
+Издатель · [Разработчики моделей Индии](../publishers/india-models.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

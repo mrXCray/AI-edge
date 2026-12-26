@@ -22,6 +22,10 @@ Rivista AI · it · 2026-12-01
 
 - [Почему агенту для инцидента достаточно штатных прав](../articles/2026/rogue-ai.md)
 
+<!-- publisher -->
+Издатель · [Rivista AI](../publishers/rivista-ai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

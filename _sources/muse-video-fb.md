@@ -24,6 +24,10 @@ Meta · en · 2026-12-16
 
 - [Muse Video 2 берёт плату и за исходный ролик, а не только за результат](../articles/2026/muse-video-2.md)
 
+<!-- publisher -->
+Издатель · [Meta](../publishers/meta.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

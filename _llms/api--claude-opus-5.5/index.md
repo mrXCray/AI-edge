@@ -13,6 +13,8 @@ research:
 - articles/2026/aisi-monitor.md
 - articles/2026/metr-q4.md
 - articles/2026/mhbench.md
+- articles/2026/nesformer.md
+- articles/2026/starskirmish.md
 repositories: []
 parameters:
   total_b: null
@@ -56,6 +58,12 @@ history:
 - date: '2026-09-23'
   event: related_publication
   note: articles/2026/mhbench.md
+- date: '2026-10-30'
+  event: related_publication
+  note: articles/2026/nesformer.md
+- date: '2026-10-15'
+  event: related_publication
+  note: articles/2026/starskirmish.md
 sources:
 - https://spicyapi.ai/changelog
 - https://kovapi.com/new
@@ -87,6 +95,8 @@ providers:
 - 2026-09-22 · [Claude Opus 5.5 дешевле на 40% и лучше отчитывается о работе, но за опасными темами стоит другая модель](../../articles/2026/opus55.md)
 - 2026-09-23 · [MentalHealthBench: лучшая модель набирает 57 баллов из 100 в разговорах о душевном здоровье](../../articles/2026/mhbench.md)
 - 2026-09-28 · [Claude Sonnet 5.5 обгоняет Opus, но только на самом дорогом уровне рассуждений](../../articles/2026/sonnet55.md)
+- 2026-10-15 · [Модели за час пишут ботов для StarCraft: первой пришла GPT-6 Astra, но у трёх сильнейших ботов она выигрывает лишь 7% игр](../../articles/2026/starskirmish.md)
+- 2026-10-30 · [Claude Opus 5.5 по двум промптам записал приставку Nintendo в веса языковой модели, и Super Mario на ней идёт](../../articles/2026/nesformer.md)
 - 2026-11-09 · [Claude Fable 5.2 сутками ведёт большие проекты, но для начала Anthropic советует Opus](../../articles/2026/fable52.md)
 - 2026-11-20 · [METR: длина задач, с которыми справляется ИИ, удваивается примерно за 3,6 месяца](../../articles/2026/metr-q4.md)
 - 2026-12-02 · [AISI: новые модели реже показывают ход рассуждений и лучше скрывают действия от наблюдателя](../../articles/2026/aisi-monitor.md)

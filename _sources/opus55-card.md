@@ -25,6 +25,10 @@ Anthropic · en · 2026-09-22
 
 - [Claude Opus 5.5 дешевле на 40% и лучше отчитывается о работе, но за опасными темами стоит другая модель](../articles/2026/opus55.md)
 
+<!-- publisher -->
+Издатель · [Anthropic](../publishers/anthropic.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

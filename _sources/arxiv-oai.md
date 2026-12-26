@@ -28,6 +28,10 @@ arXiv отдаёт библиографию всех работ по откры�
 
 - [2026-W51 · 4750](../catalog/papers/2026-W51.md)
 
+<!-- publisher -->
+Издатель · [arXiv](../publishers/arxiv.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

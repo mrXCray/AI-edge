@@ -24,6 +24,7 @@ related:
 - articles/2026/flash1214.md
 - articles/2026/embed.md
 - articles/2026/decision2.md
+- articles/2026/jev-pokemon.md
 text_type: original_analysis_ru
 revised: '2026-12-23'
 ---
@@ -92,6 +93,7 @@ Decision Index 0.3, публичный текстовый набор: 69,81 у j
 - [Декабрьская Flash и параллельные вызовы инструментов](flash1214.md)
 - [EmbeddingGemma для поиска по медицинским текстам и изображениям](embed.md)
 - [Gemini Decision 2 не пишет текст, а за десятые доли секунды отвечает «да», «нет» или «насколько»](decision2.md)
+- [Дешёвая модель решений прошла Pokémon Red за 1,65 доллара, но дорогу ей написал человек](jev-pokemon.md)
 
 ## Источники
 

@@ -27,6 +27,10 @@ OpenAI · en · 2026-10-08
 
 - [Проверка происхождения обращений от внешних организаций](../articles/2026/influence.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

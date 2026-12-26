@@ -24,6 +24,10 @@ Google DeepMind · en · 2026-11-05
 
 - [Gemini Omni 1.2 Flash снимает 15 секунд за доллар и правит ролик в разговоре](../articles/2026/omni12.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

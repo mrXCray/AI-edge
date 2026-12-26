@@ -25,6 +25,10 @@ Anthropic · en · 2026-09-28
 
 - [Claude Sonnet 5.5 обгоняет Opus, но только на самом дорогом уровне рассуждений](../articles/2026/sonnet55.md)
 
+<!-- publisher -->
+Издатель · [Anthropic](../publishers/anthropic.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

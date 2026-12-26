@@ -24,6 +24,10 @@ Google DeepMind · en · 2026-12-02
 
 - [Gemini 4 Live отвечает за 0,39 секунды и сама вступает в разговор, когда меняется картинка](../articles/2026/gemini-4-live.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -24,6 +24,10 @@ Gurpreet Anand, Avdhesh Paliwal · AWS · en · 2026-11-13
 
 - [Oldcastle ввела две недели заказов через ИИ и сэкономила около 170 часов](../articles/2026/oldcastle.md)
 
+<!-- publisher -->
+Издатель · [Amazon и AWS](../publishers/amazon.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -25,6 +25,10 @@ Google DeepMind · en · 2026-11-24
 
 - [Gemini 4 Neon почти догнала старшую модель за меньшую цену, но половину успеха делает обвязка](../articles/2026/neon.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

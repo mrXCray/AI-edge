@@ -24,6 +24,10 @@ Reflection · en · 2026-10-05
 
 - [Beam даёт американские открытые веса на 501 млрд параметров, но в больших задачах кода уступает](../articles/2026/beam.md)
 
+<!-- publisher -->
+Издатель · [Reflection AI](../publishers/reflection.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

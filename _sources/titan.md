@@ -27,6 +27,10 @@ Google · en · 2026-12-16
 
 - [Как Google оценивает результат применения ИИ в защитной разработке](../articles/2026/titanium.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

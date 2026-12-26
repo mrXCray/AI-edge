@@ -24,6 +24,10 @@ Ana Maria Constantin · The Next Web · en · 2026-12-20
 
 - [Anthropic закроет следующему Opus работу над предобучением языковых моделей](../articles/2026/pretraining-limits.md)
 
+<!-- publisher -->
+Издатель · [The Next Web](../publishers/thenextweb.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

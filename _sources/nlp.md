@@ -47,6 +47,10 @@ tags:
 - [2026-W50 · 2248](../catalog/papers/2026-W50.md)
 - [2026-W51 · 4750](../catalog/papers/2026-W51.md)
 
+<!-- publisher -->
+Издатель · [GitHub](../publishers/github.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

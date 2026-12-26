@@ -24,6 +24,10 @@ Koray Kavukcuoglu · Google DeepMind · en · 2026-10-28
 
 - [Gemini 4 Carbon стала сильнее в поиске уязвимостей, и Google снова начала с защитников](../articles/2026/carbon.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

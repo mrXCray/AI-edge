@@ -24,6 +24,10 @@ Cohere · en · 2026-12-17
 
 - [Cohere ставит единый контроль над агентами, которые пишут код](../articles/2026/north-code.md)
 
+<!-- publisher -->
+Издатель · [Cohere](../publishers/cohere.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

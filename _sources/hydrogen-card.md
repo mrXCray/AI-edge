@@ -25,6 +25,10 @@ Google DeepMind · en · 2026-11-12
 
 - [Gemini 4 Hydrogen обошла старшую Argon в сводном индексе и открыта всем, но чаще отказывает без причины](../articles/2026/hydrogen.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

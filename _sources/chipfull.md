@@ -27,6 +27,10 @@ Technische Universität München · de · 2026-12-02
 
 - [Чиплеты TUM для локального инференса без облака](../articles/2026/chip.md)
 
+<!-- publisher -->
+Издатель · [Технический университет Мюнхена](../publishers/tum.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

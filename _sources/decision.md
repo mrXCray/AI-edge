@@ -27,6 +27,10 @@ Jina AI · Elastic · en · 2026-12-15
 
 - [Jina оценивает варианты решения до генерации ответа](../articles/2026/jina.md)
 
+<!-- publisher -->
+Издатель · [Jina AI (Elastic)](../publishers/jina.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

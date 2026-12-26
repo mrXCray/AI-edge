@@ -24,6 +24,10 @@ Trail of Bits · en · 2026-12-01
 
 - [Модели нашли слабые места в шифровании, АНБ просит ускорить постквантовый переход](../articles/2026/crypto-pqc.md)
 
+<!-- publisher -->
+Издатель · [Trail of Bits](../publishers/trailofbits.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

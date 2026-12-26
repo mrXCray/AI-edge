@@ -26,6 +26,10 @@ Boris Knyazev и соавторы · Weight Space Labs, University of St. Gallen
 
 - [Theta сжимает веса нейросетей вдвое, но теряет часть их точности](../articles/2026/theta.md)
 
+<!-- publisher -->
+Издатель · [Weight Space Labs, Университет Санкт-Галлена](../publishers/weightspace.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

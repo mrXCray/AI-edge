@@ -24,6 +24,10 @@ CSIRT Italia · ACN · it · 2026-11-23
 
 - [Итальянский CSIRT: автономные агенты за несколько часов взламывают множество систем](../articles/2026/acn-agents.md)
 
+<!-- publisher -->
+Издатель · [ACN, Италия](../publishers/acn.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

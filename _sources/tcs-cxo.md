@@ -24,6 +24,10 @@ CXOtoday News Desk · en · 2026-12-16
 
 - [Что означает рост маржи у 86% опрошенных производителей с ИИ](../articles/2026/tcs-manufacturing.md)
 
+<!-- publisher -->
+Издатель · [Пресса Индии](../publishers/india-press.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

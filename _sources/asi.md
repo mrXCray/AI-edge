@@ -27,6 +27,10 @@ Kuaishou Technology · zh-Hans · 2026-11-19
 
 - [Что квартальный отчёт Kuaishou говорит о внедрении видеогенерации](../articles/2026/kuaishou.md)
 
+<!-- publisher -->
+Издатель · [Kuaishou](../publishers/kuaishou.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

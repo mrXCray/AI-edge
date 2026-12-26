@@ -24,6 +24,10 @@ OpenAI · en · 2026-11-04
 
 - [Images 2.6 рисует быстрее и собирает GIF, а сложность сцены и качество теперь настраивают отдельно](../articles/2026/images26.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

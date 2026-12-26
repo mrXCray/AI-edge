@@ -27,6 +27,10 @@ date: '2026-11-26'
 
 - [Сербские языковые модели для поиска в архиве](../articles/2026/tesla.md)
 
+<!-- publisher -->
+Издатель · [Пресса Сербии](../publishers/serbia-press.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

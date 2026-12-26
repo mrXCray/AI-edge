@@ -24,6 +24,10 @@ UK AI Security Institute · en · 2026-12-10
 
 - [AISI просит разработчиков ИИ доказывать безопасность: девять утверждений о надзоре и семь правил учёта риска](../articles/2026/aisi-practices.md)
 
+<!-- publisher -->
+Издатель · [UK AI Security Institute](../publishers/aisi-uk.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

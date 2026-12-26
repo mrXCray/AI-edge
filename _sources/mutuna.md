@@ -24,6 +24,10 @@ Luka Lambrecht и соавторы · Brown University · en · 2026-12-03
 
 - [Нейросеть на чипе AMD отбирает столкновения частиц за 840 наносекунд](../articles/2026/mu-tuna.md)
 
+<!-- publisher -->
+Издатель · [arXiv](../publishers/arxiv.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

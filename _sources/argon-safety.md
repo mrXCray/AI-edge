@@ -25,6 +25,10 @@ Google DeepMind · en · 2026-10-20
 
 - [Google открыла Gemini 4 Argon сначала защитникам и только через две недели остальным](../articles/2026/argon.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -27,6 +27,10 @@ IBM открыла архитектуру CoFrNets
 
 - [IBM открыла код нейросетей на основе цепных дробей](../articles/2026/cofr.md)
 
+<!-- publisher -->
+Издатель · [Пресса Индии](../publishers/india-press.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -24,6 +24,10 @@ Google DeepMind · en · 2026-09-24
 
 - [Gemini 3.8 получила голоса на заказ и говорящее лицо, а чужой голос копирует только с записанного согласия](../articles/2026/gemini-voice.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

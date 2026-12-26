@@ -26,6 +26,10 @@ ServiceNow AI · Hugging Face Papers · en · проверено 2026-12-19
 
 - [Как ServiceNow распределила бюджет дообучения корпоративного агента](../articles/2026/apriel.md)
 
+<!-- publisher -->
+Издатель · [ServiceNow AI](../publishers/servicenow.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -24,6 +24,10 @@ Google DeepMind · en · 2026-12-15
 
 - [Gemini Decision 2 не пишет текст, а за десятые доли секунды отвечает «да», «нет» или «насколько»](../articles/2026/decision2.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

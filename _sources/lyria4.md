@@ -24,6 +24,10 @@ Google DeepMind · en · 2026-12-15
 
 - [Lyria 4 сначала пишет план песни, а потом разрешает переделать один куплет](../articles/2026/lyria4.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

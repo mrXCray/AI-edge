@@ -27,6 +27,10 @@ Genie 4 и интерактивное моделирование мира в р�
 
 - [Как проверить согласованность интерактивной модели мира](../articles/2026/genie.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -24,6 +24,10 @@ Bundesgerichtshof · DATEV · de · 2026-12-17
 
 - [Верховный суд Германии спросил Суд ЕС, можно ли скачивать фотографии для набора LAION](../articles/2026/laion-bgh.md)
 
+<!-- publisher -->
+Издатель · [beck-aktuell и DATEV](../publishers/beck.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

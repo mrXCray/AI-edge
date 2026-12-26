@@ -24,6 +24,10 @@ Google DeepMind · en · 2026-12-08
 
 - [Nano Banana 3 разбирает картинку на слои и меняет один предмет, не трогая остальное](../articles/2026/nano-banana3.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -24,6 +24,10 @@ Deutscher Bundestag · de · 2026-11-18
 
 - [BSI: от раскрытия уязвимости до атаки теперь проходит в среднем восемь дней](../articles/2026/bsi-report.md)
 
+<!-- publisher -->
+Издатель · [Бундестаг](../publishers/bundestag.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

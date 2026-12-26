@@ -25,6 +25,10 @@ OpenAI · en · 2026-12-18
 
 - [Исследователи OpenAI верно назвали действия своего агента в половине случаев, даже когда это было важно](../articles/2026/oversight.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

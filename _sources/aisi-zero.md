@@ -24,6 +24,10 @@ UK AI Security Institute · en · 2026-12-01
 
 - [GPT-6 Astra взломала учебную сеть, куда британцы не закладывали ни одного пути взлома](../articles/2026/aisi-cyber.md)
 
+<!-- publisher -->
+Издатель · [UK AI Security Institute](../publishers/aisi-uk.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

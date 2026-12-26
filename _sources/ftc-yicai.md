@@ -24,6 +24,10 @@ date: '2026-10-25'
 
 - [FTC проверяет OpenAI и других после атаки агентов на Hugging Face](../articles/2026/ftc-agents.md)
 
+<!-- publisher -->
+Издатель · [第一财经 (Yicai)](../publishers/yicai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -27,6 +27,10 @@ Google · Hugging Face · en · 2026-12-17
 
 - [EmbeddingGemma для поиска по медицинским текстам и изображениям](../articles/2026/embed.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

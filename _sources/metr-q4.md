@@ -24,6 +24,10 @@ METR · en · 2026-11-20
 
 - [METR: длина задач, с которыми справляется ИИ, удваивается примерно за 3,6 месяца](../articles/2026/metr-q4.md)
 
+<!-- publisher -->
+Издатель · [METR](../publishers/metr.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

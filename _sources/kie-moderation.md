@@ -21,6 +21,10 @@ tags:
 
 [Что именно проверяет API модерации Kie.ai](../articles/2026/kie-moderation.md)
 
+<!-- publisher -->
+Издатель · [Kie.ai](../publishers/kie.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

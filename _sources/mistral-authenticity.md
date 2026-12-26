@@ -25,6 +25,10 @@ Mistral AI · en · 2026-12-02
 
 - [Mistral пометила тексты своих моделей невидимым знаком и показала, как редко он ошибается](../articles/2026/watermark.md)
 
+<!-- publisher -->
+Издатель · [Mistral AI](../publishers/mistral.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -24,6 +24,10 @@ Josh Woodward · Google · en · 2026-12-14
 
 - [Google запустила бесплатного агента Gemini в четырёх странах, голосовые поручения — по всему миру](../articles/2026/gemini-agent.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

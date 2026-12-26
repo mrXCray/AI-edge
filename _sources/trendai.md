@@ -22,6 +22,10 @@ Trend Micro · zh-Hant · 2026-11-03
 
 - [Как найти неучтённые цепочки действий агентов](../articles/2026/shadow-flow.md)
 
+<!-- publisher -->
+Издатель · [Trend Micro](../publishers/trendmicro.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

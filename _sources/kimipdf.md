@@ -31,6 +31,10 @@ Kimi Team · en · 2026-08-06
 
 [Перевод аннотации](../_documents/kimi-k3-2026-08.ru.md)
 
+<!-- publisher -->
+Издатель · [Moonshot AI](../publishers/moonshot.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -25,6 +25,10 @@ OpenAI · en · 2026-12-11
 
 - [GPT-6.3 Astra работает часами и чаще идёт дальше, чем её просили](../articles/2026/gpt63.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

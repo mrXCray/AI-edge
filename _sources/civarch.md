@@ -28,6 +28,10 @@ CivArchive · метаданные Civitai · en · проверено 2026-12-1
 
 - [Версия LoRA для SD 1.5 в каталоге Civitai](../articles/2026/civitai.md)
 
+<!-- publisher -->
+Издатель · [Civitai и CivArchive](../publishers/civitai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

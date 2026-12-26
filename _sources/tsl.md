@@ -31,6 +31,10 @@ UNS Press centar · sr-Latn · 2026-11-26
 
 [Сайт команды](https://tesla.rgf.bg.ac.rs/) · [Портал ресурсов](https://portal.tesla.rgf.bg.ac.rs/)
 
+<!-- publisher -->
+Издатель · [Проект TESLA, Белградский университет](../publishers/tesla-serbia.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

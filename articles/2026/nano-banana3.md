@@ -19,6 +19,7 @@ related:
 - articles/2026/omni12.md
 - articles/2026/moss.md
 - articles/2026/kie-moderation.md
+- articles/2026/linum-21k.md
 text_type: original_analysis_ru
 ---
 
@@ -84,6 +85,7 @@ Google 8 декабря 2026 года выпустила Nano Banana 3, гене
 - [Gemini Omni 1.2 Flash снимает 15 секунд за доллар и правит ролик в разговоре](omni12.md)
 - [MOSS-Image и воспроизведение длинных надписей](moss.md)
 - [Что именно проверяет API модерации Kie.ai](kie-moderation.md)
+- [Два брата обучили генератор изображений за 21 тысячу долларов и выложили его вместе с ошибками](linum-21k.md)
 
 ## Источники
 

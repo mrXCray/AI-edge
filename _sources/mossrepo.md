@@ -40,6 +40,10 @@ OpenMOSS · GitHub · en · проверено 2026-12-19
 
 [Иллюстрации и контрольные суммы](../_media/README.md) · [Проверочный макет](../_documents/moss-layout-1024.json)
 
+<!-- publisher -->
+Издатель · [OpenMOSS](../publishers/openmoss.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

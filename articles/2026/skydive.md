@@ -21,6 +21,7 @@ related:
 - articles/2026/gemini-agent.md
 - articles/2026/gpt-live12.md
 - articles/2026/gpt63.md
+- articles/2026/own-software.md
 text_type: original_analysis_ru
 ---
 
@@ -87,6 +88,7 @@ OpenAI 14 декабря 2026 года выпустила Skydive, помощн�
 - [Google запустила бесплатного агента Gemini в четырёх странах, голосовые поручения — по всему миру](gemini-agent.md)
 - [ChatGPT смотрит, слушает и говорит одновременно, но может принять пропущенный шаг за выполненный](gpt-live12.md)
 - [GPT-6.3 Astra работает часами и чаще идёт дальше, чем её просили](gpt63.md)
+- [Портной 80 лет и владелец вышивальной машины сделали с ИИ программы, которых им не хватало](own-software.md)
 
 ## Источники
 

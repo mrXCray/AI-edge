@@ -34,7 +34,7 @@
       "events": 1
     },
     "2026-W39": {
-      "articles": 9,
+      "articles": 11,
       "models": 395,
       "papers": 2104,
       "events": 11,
@@ -52,7 +52,7 @@
       "kie_new_routes": 1
     },
     "2026-W41": {
-      "articles": 6,
+      "articles": 7,
       "models": 170,
       "papers": 2381,
       "events": 9,
@@ -60,7 +60,7 @@
       "kie_events": 2
     },
     "2026-W42": {
-      "articles": 6,
+      "articles": 7,
       "models": 234,
       "papers": 2364,
       "events": 10,
@@ -69,7 +69,7 @@
       "kie_new_routes": 2
     },
     "2026-W43": {
-      "articles": 5,
+      "articles": 6,
       "models": 202,
       "papers": 2140,
       "events": 9,
@@ -78,7 +78,7 @@
       "additional_hf": 24797
     },
     "2026-W44": {
-      "articles": 7,
+      "articles": 8,
       "models": 244,
       "papers": 2009,
       "events": 11,
@@ -87,7 +87,7 @@
       "kie_new_routes": 1
     },
     "2026-W45": {
-      "articles": 7,
+      "articles": 8,
       "models": 222,
       "papers": 2051,
       "events": 13,
@@ -96,7 +96,7 @@
       "additional_hf": 23593
     },
     "2026-W46": {
-      "articles": 9,
+      "articles": 10,
       "models": 257,
       "papers": 1568,
       "events": 10,
@@ -105,7 +105,7 @@
       "additional_hf": 24087
     },
     "2026-W47": {
-      "articles": 12,
+      "articles": 13,
       "models": 276,
       "papers": 2053,
       "events": 9,
@@ -143,7 +143,7 @@
       "kie_new_routes": 1
     },
     "2026-W51": {
-      "articles": 39,
+      "articles": 42,
       "models": 380,
       "papers": 4750,
       "events": 14,
@@ -204,7 +204,7 @@
     "next_week_entries": 2
   },
   "current_totals": {
-    "articles": 151,
+    "articles": 163,
     "week_indexes": 14,
     "models_and_routes": 3395,
     "arxiv_ids": 31908,
@@ -212,7 +212,7 @@
     "provider_events": 192,
     "primary_search_queries": 216,
     "search_hits_before_deduplication": 2285,
-    "source_cards": 259,
+    "source_cards": 274,
     "unverified_search_links": 47,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,

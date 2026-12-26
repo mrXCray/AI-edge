@@ -24,6 +24,10 @@ Perplexity Frontier Research · en · 2026-12-17
 
 - [Perplexity сократила набор инструментов агента втрое и снизила расход токенов](../articles/2026/pplx-harness.md)
 
+<!-- publisher -->
+Издатель · [Perplexity](../publishers/perplexity.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

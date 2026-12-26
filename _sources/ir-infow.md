@@ -24,6 +24,10 @@ Madeleine Streets · InformationWeek · en · 2026-12-17
 
 - [Фирмы, которые расследуют взломы, начали отказывать новым клиентам](../articles/2026/ir-queue.md)
 
+<!-- publisher -->
+Издатель · [InformationWeek](../publishers/informationweek.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

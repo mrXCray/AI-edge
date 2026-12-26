@@ -21,6 +21,10 @@ TCS и AMD · en · точный день отдельно не установл
 
 - [Что означает рост маржи у 86% опрошенных производителей с ИИ](../articles/2026/tcs-manufacturing.md)
 
+<!-- publisher -->
+Издатель · [Tata Consultancy Services](../publishers/tcs.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

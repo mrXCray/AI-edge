@@ -28,6 +28,10 @@ Amit Dhurandhar, Vijil Chenthamarakshan, Karthikeyan Natesan Ramamurthy, Dennis 
 
 - [IBM открыла код нейросетей на основе цепных дробей](../articles/2026/cofr.md)
 
+<!-- publisher -->
+Издатель · [IBM](../publishers/ibm.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -29,6 +29,10 @@ ServiceNow AI · arXiv · en · 2026-12-15
 
 - [Как ServiceNow распределила бюджет дообучения корпоративного агента](../articles/2026/apriel.md)
 
+<!-- publisher -->
+Издатель · [ServiceNow AI](../publishers/servicenow.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -24,6 +24,7 @@ related:
 - articles/2026/kimi.md
 - articles/2026/cofr.md
 - articles/2026/mistral.md
+- articles/2026/chonk-cpp.md
 text_type: original_analysis_ru
 revised: '2026-12-21'
 ---
@@ -87,6 +88,7 @@ Qwen Team (Alibaba) 4 декабря 2026 года открыла веса Qwen4
 - [Kimi K3.1 Pro и стоимость первого токена на длинном контексте](kimi.md)
 - [IBM открыла код нейросетей на основе цепных дробей](cofr.md)
 - [Mistral 5 Nano и Flash требуют разной инфраструктуры](mistral.md)
+- [Одна видеокарта 2020 года запустила модель на 95 млрд параметров в три с лишним раза быстрее обычного](chonk-cpp.md)
 
 ## Источники
 

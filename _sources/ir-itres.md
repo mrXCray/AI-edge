@@ -24,6 +24,10 @@ IT Reseller · de · 2026-12-01
 
 - [Фирмы, которые расследуют взломы, начали отказывать новым клиентам](../articles/2026/ir-queue.md)
 
+<!-- publisher -->
+Издатель · [IT Reseller](../publishers/itreseller.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

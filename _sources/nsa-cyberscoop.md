@@ -24,6 +24,10 @@ Greg Otto · CyberScoop · en · 2026-12-02
 
 - [Модели нашли слабые места в шифровании, АНБ просит ускорить постквантовый переход](../articles/2026/crypto-pqc.md)
 
+<!-- publisher -->
+Издатель · [CyberScoop](../publishers/cyberscoop.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -27,6 +27,10 @@ HUL сообщает об ускорении разработки и росте 
 
 - [Как Hindustan Unilever измеряет эффект ИИ в разработке товаров](../articles/2026/hul.md)
 
+<!-- publisher -->
+Издатель · [Пресса Индии](../publishers/india-press.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

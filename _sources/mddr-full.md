@@ -24,6 +24,10 @@ Microsoft · en · 2026-10-01
 
 - [Microsoft: в 63% вторжений крадут данные, а открытый контейнер в облаке атакуют через пять часов](../articles/2026/mddr-2026.md)
 
+<!-- publisher -->
+Издатель · [Microsoft](../publishers/microsoft.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

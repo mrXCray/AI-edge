@@ -20,6 +20,7 @@ related:
 - articles/2026/theseus.md
 - articles/2026/kimi.md
 - articles/2026/mlperf61.md
+- articles/2026/opentpu.md
 text_type: original_analysis_ru
 ---
 
@@ -79,6 +80,7 @@ OpenAI и Etched сотрудничают, так что это рассказ �
 - [Можно ли обучить одну архитектуру, а развернуть другую](theseus.md)
 - [Kimi K3.1 Pro и стоимость первого токена на длинном контексте](kimi.md)
 - [MLPerf Training 6.1: впервые измерили обучение агентов и показали NVIDIA Rubin](mlperf61.md)
+- [Ускоритель openTPU спроектировал ИИ: плата за 300 долларов работает почти на пределе своей памяти](opentpu.md)
 
 ## Источники
 

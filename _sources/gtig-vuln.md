@@ -24,6 +24,10 @@ Google Threat Intelligence Group · en · 2026-09-30
 
 - [Google: уязвимостей стало вдвое больше, а в атаках используют примерно одну из 431](../articles/2026/gtig-vuln.md)
 
+<!-- publisher -->
+Издатель · [Google Threat Intelligence и Mandiant](../publishers/gtig.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

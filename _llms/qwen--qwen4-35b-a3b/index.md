@@ -10,6 +10,7 @@ research:
 - https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/tech_report.pdf
 - articles/2026/qwen.md
 - articles/2026/qwen-mtp.md
+- articles/2026/chonk-cpp.md
 repositories:
 - https://huggingface.co/Qwen/Qwen4-35B-A3B
 - https://github.com/QwenLM/Qwen4
@@ -45,6 +46,9 @@ history:
 - date: '2026-12-07'
   event: related_publication
   note: articles/2026/qwen-mtp.md
+- date: '2026-12-18'
+  event: related_publication
+  note: articles/2026/chonk-cpp.md
 sources:
 - https://huggingface.co/Qwen/Qwen4-35B-A3B
 - https://github.com/QwenLM/Qwen4/blob/a2d8b7b6ebc9500b13725877f2cefacae5e72e25/README.md
@@ -82,3 +86,4 @@ readme: readme.md
 
 - 2026-12-04 · [Qwen4-35B-A3B и память за пределами активных экспертов](../../articles/2026/qwen.md)
 - 2026-12-07 · [Обновление MTP без замены основных весов Qwen4](../../articles/2026/qwen-mtp.md)
+- 2026-12-18 · [Одна видеокарта 2020 года запустила модель на 95 млрд параметров в три с лишним раза быстрее обычного](../../articles/2026/chonk-cpp.md)

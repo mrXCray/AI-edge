@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-26 в реестре 4180 адресов по 137 доменам. Ссылок с локальным файлом, включая метаданные — 4146. Без файла — 34, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-26 в реестре 4181 адресов по 137 доменам. Ссылок с локальным файлом, включая метаданные — 4146. Без файла — 35, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -91,7 +91,7 @@ generated_by: domains.py
 | [modelscope.cn](modelscope.cn.md) | 2 | 2 | 0 | 0 | 0 |
 | [news.mit.edu](news.mit.edu.md) | 1 | 1 | 0 | 0 | 0 |
 | [news.siemens.com](news.siemens.com.md) | 1 | 1 | 0 | 0 | 0 |
-| [news.ycombinator.com](news.ycombinator.com.md) | 14 | 10 | 0 | 0 | 4 |
+| [news.ycombinator.com](news.ycombinator.com.md) | 15 | 10 | 0 | 0 | 4 |
 | [neyrolearn.cloud](neyrolearn.cloud.md) | 3 | 3 | 0 | 0 | 0 |
 | [nvlpubs.nist.gov](nvlpubs.nist.gov.md) | 1 | 1 | 0 | 0 | 0 |
 | [oaipmh.arxiv.org](oaipmh.arxiv.org.md) | 1 | 1 | 0 | 0 | 0 |
@@ -158,7 +158,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 4180 | 4146 | 4 | 0 | 32 |
+| **Всего** | 4181 | 4146 | 4 | 0 | 32 |
 
 ## Границы учёта
 

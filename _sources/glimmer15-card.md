@@ -24,6 +24,10 @@ Meta Superintelligence Labs · en · 2026-12-18
 
 - [Muse Glimmer 1.5 помещается в одну видеокарту вместе с длинным контекстом](../articles/2026/muse-glimmer.md)
 
+<!-- publisher -->
+Издатель · [Meta](../publishers/meta.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

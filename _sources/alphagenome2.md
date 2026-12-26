@@ -24,6 +24,10 @@ Google DeepMind · en · 2026-11-11
 
 - [AlphaGenome 2 показывает, в каких именно клетках опечатка в ДНК ломает работу гена](../articles/2026/alphagenome2.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

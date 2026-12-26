@@ -24,6 +24,10 @@ OpenAI · en · 2026-12-14
 
 - [Skydive управляет вашим компьютером в пять раз быстрее, чем прежний агент ChatGPT, и постоянно видит экран](../articles/2026/skydive.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

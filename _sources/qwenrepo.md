@@ -30,6 +30,10 @@ Qwen · GitHub · en · 2026-12-04
 - [Qwen4-35B-A3B и память за пределами активных экспертов](../articles/2026/qwen.md)
 - [Обновление MTP без замены основных весов Qwen4](../articles/2026/qwen-mtp.md)
 
+<!-- publisher -->
+Издатель · [Qwen (Alibaba)](../publishers/qwen.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

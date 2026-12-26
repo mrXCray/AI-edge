@@ -36,6 +36,10 @@ Adnen Abdessaied и соавторы · Black Forest Labs · en · 2026-12-03
 
 - [Авторы FLUX научили потоковую модель писать текст блоками по 128 токенов](../articles/2026/flung.md)
 
+<!-- publisher -->
+Издатель · [Black Forest Labs](../publishers/bfl.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

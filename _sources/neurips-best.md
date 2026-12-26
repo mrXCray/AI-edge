@@ -24,6 +24,10 @@ NeurIPS · en · 2026-12-08
 
 - [Лучшие статьи NeurIPS 2026: малая модель догоняет учителя, а отбор резюме с ИИ проверяют плохо](../articles/2026/neurips-best.md)
 
+<!-- publisher -->
+Издатель · [NeurIPS](../publishers/neurips.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

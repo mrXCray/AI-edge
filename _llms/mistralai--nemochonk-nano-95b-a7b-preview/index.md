@@ -8,6 +8,7 @@ author: Mistral AI / NVIDIA
 info_url: https://mistral.ai/news/mistral-5
 research:
 - articles/2026/mistral.md
+- articles/2026/chonk-cpp.md
 repositories:
 - https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
 parameters:
@@ -32,6 +33,9 @@ history:
   note: articles/2026/mistral.md
 - date: '2026-12-19'
   event: catalog_seen
+- date: '2026-12-18'
+  event: related_publication
+  note: articles/2026/chonk-cpp.md
 sources:
 - https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
 - https://mistral.ai/news/mistral-5
@@ -68,3 +72,4 @@ readme_url: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob
 ## Упоминания и исследования
 
 - 2026-12-17 · [Mistral 5 Nano и Flash требуют разной инфраструктуры](../../articles/2026/mistral.md)
+- 2026-12-18 · [Одна видеокарта 2020 года запустила модель на 95 млрд параметров в три с лишним раза быстрее обычного](../../articles/2026/chonk-cpp.md)

@@ -27,6 +27,10 @@ DeepSeek · en · 2026-12-14
 
 - [Декабрьская Flash и параллельные вызовы инструментов](../articles/2026/flash1214.md)
 
+<!-- publisher -->
+Издатель · [DeepSeek](../publishers/deepseek.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

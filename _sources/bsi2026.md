@@ -24,6 +24,10 @@ Bundesamt für Sicherheit in der Informationstechnik · de · 2026-11-19
 
 - [BSI: от раскрытия уязвимости до атаки теперь проходит в среднем восемь дней](../articles/2026/bsi-report.md)
 
+<!-- publisher -->
+Издатель · [BSI, Германия](../publishers/bsi.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

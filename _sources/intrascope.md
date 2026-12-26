@@ -23,6 +23,10 @@ Intrascope · en · дата на странице не указана
 
 - [Сербский Intrascope объединяет доступ к нескольким моделям](../articles/2026/intrascope.md)
 
+<!-- publisher -->
+Издатель · [Intrascope](../publishers/intrascope.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -24,6 +24,10 @@ OpenAI · en · 2026-12-18
 
 - [OpenAI и Etched: 97% от предела относятся к одному ядру, а не ко всей модели](../articles/2026/etched.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

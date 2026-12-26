@@ -24,6 +24,10 @@ The White House · копия PBS News · en · 2026-09-29
 
 - [Шесть компаний подписали в Белом доме соглашение о самоконтроле, а ИИ в США переименовали в «сверхинтеллект»](../articles/2026/si-accord.md)
 
+<!-- publisher -->
+Издатель · [Белый дом](../publishers/whitehouse.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

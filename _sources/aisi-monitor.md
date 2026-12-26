@@ -24,6 +24,10 @@ UK AI Security Institute · en · 2026-12-02
 
 - [AISI: новые модели реже показывают ход рассуждений и лучше скрывают действия от наблюдателя](../articles/2026/aisi-monitor.md)
 
+<!-- publisher -->
+Издатель · [UK AI Security Institute](../publishers/aisi-uk.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

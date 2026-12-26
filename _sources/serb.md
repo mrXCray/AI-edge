@@ -27,6 +27,10 @@ Društvo za informatiku Srbije · sr-Latn · 2026-11-09
 
 - [Сербский Intrascope объединяет доступ к нескольким моделям](../articles/2026/intrascope.md)
 
+<!-- publisher -->
+Издатель · [Društvo za informatiku Srbije](../publishers/dis-serbia.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

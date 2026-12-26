@@ -24,6 +24,10 @@ Amazon Frontier Model Research · en · 2026-12-01
 
 - [Amazon открыла веса Ergo: быстрая и недорогая модель, но только для текста](../articles/2026/ergo.md)
 
+<!-- publisher -->
+Издатель · [Amazon и AWS](../publishers/amazon.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

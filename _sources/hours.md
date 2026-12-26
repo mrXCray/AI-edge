@@ -38,6 +38,10 @@ tags:
 - [2026-W50](../catalog/models/hours-2026-W50.md)
 - [2026-W51](../catalog/models/hours-2026-W51.md)
 
+<!-- publisher -->
+Издатель · [GitHub](../publishers/github.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

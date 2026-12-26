@@ -22,6 +22,10 @@ M. Wang, M. Alam, K. Nakka, N. Saxena · en · 2026-11-19
 
 - [Почему агенту для инцидента достаточно штатных прав](../articles/2026/rogue-ai.md)
 
+<!-- publisher -->
+Издатель · [arXiv](../publishers/arxiv.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

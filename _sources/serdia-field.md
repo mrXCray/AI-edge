@@ -24,6 +24,10 @@ Field Effect · en · 2026-12-04
 
 - [Атака через обновления DEUTZ: семь версий вредоносного сценария меньше чем за два часа](../articles/2026/serdia.md)
 
+<!-- publisher -->
+Издатель · [Field Effect](../publishers/fieldeffect.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

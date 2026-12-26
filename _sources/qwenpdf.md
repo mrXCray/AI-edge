@@ -31,6 +31,10 @@ Qwen Team · en · 2026-08-26
 
 [Перевод аннотации](../_documents/qwen38-next-2026-08.ru.md)
 
+<!-- publisher -->
+Издатель · [Qwen (Alibaba)](../publishers/qwen.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

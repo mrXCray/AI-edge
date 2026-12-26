@@ -24,6 +24,10 @@ OpenAI · en · 2026-09-23
 
 - [MentalHealthBench: лучшая модель набирает 57 баллов из 100 в разговорах о душевном здоровье](../articles/2026/mhbench.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -26,6 +26,10 @@ Google DeepMind · en · точный день отдельно не устан�
 
 - [Как проверить согласованность интерактивной модели мира](../articles/2026/genie.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

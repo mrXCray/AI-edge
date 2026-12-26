@@ -20,6 +20,7 @@ related:
 - articles/2026/apriel.md
 - articles/2026/param2.md
 - articles/2026/jina.md
+- articles/2026/deslop.md
 text_type: original_analysis_ru
 ---
 
@@ -89,6 +90,7 @@ text_type: original_analysis_ru
 - [Как ServiceNow распределила бюджет дообучения корпоративного агента](apriel.md)
 - [Param2-Embedding ищет на 22 языках Индии лучше моделей в пять раз крупнее](param2.md)
 - [Jina оценивает варианты решения до генерации ответа](jina.md)
+- [Модель на ноутбуке отучили писать «как ИИ», но хорошая оценка едва не скрыла испорченные тексты](deslop.md)
 
 ## Источники
 

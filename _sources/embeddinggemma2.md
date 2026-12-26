@@ -24,6 +24,10 @@ Google DeepMind · en · 2026-10-06
 
 - [EmbeddingGemma 2 ищет по тексту, фото, звуку и видео прямо на телефоне](../articles/2026/embeddinggemma2.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

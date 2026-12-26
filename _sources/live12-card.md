@@ -25,6 +25,10 @@ OpenAI · en · 2026-12-18
 
 - [ChatGPT смотрит, слушает и говорит одновременно, но может принять пропущенный шаг за выполненный](../articles/2026/gpt-live12.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

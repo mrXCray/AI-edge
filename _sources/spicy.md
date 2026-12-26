@@ -51,6 +51,10 @@ tags:
 - [Декабрьская Flash и параллельные вызовы инструментов](../articles/2026/flash1214.md)
 - [Seedance 2.6 в журнале SpicyAPI](../articles/2026/seedance.md)
 
+<!-- publisher -->
+Издатель · [SpicyAPI](../publishers/spicyapi.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

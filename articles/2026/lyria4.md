@@ -19,6 +19,7 @@ related:
 - articles/2026/omni12.md
 - articles/2026/images26.md
 - articles/2026/laion-bgh.md
+- articles/2026/dettato.md
 text_type: original_analysis_ru
 ---
 
@@ -83,6 +84,7 @@ Google 15 декабря 2026 года выпустила Lyria 4, модель 
 - [Gemini Omni 1.2 Flash снимает 15 секунд за доллар и правит ролик в разговоре](omni12.md)
 - [Images 2.6 рисует быстрее и собирает GIF, а сложность сцены и качество теперь настраивают отдельно](images26.md)
 - [Верховный суд Германии спросил Суд ЕС, можно ли скачивать фотографии для набора LAION](laion-bgh.md)
+- [Dettato переводит музыку в ноты MIDI точнее крупных моделей и не училась на чужих записях](dettato.md)
 
 ## Источники
 

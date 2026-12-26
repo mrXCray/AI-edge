@@ -1,0 +1,34 @@
+---
+kind: index
+title: "Apple Machine Learning Research"
+added: '2026-12-26'
+sources: []
+tags: [source, catalog]
+generated_by: publishers.py
+---
+
+# Apple Machine Learning Research
+
+[Книга](../README.md) · [Все издатели](README.md) · [Карточки источников](../_sources/README.md)
+
+Исследовательский сайт Apple: статьи и заметки.
+
+**Вид** · Разработчики моделей  
+**Страна или язык** · США  
+**Сайты** · [machinelearning.apple.com](https://machinelearning.apple.com)
+
+## Как читать
+
+Научные публикации. Сроков выхода в продуктах обычно не называют.
+
+## Ленты
+
+Еженедельный поиск читает их программой.
+
+| Лента | Темы | Особенности |
+| --- | --- | --- |
+| [Apple Machine Learning Research](https://machinelearning.apple.com/rss.xml) | исследования | — |
+
+## В книге · 0
+
+Отдельных карточек пока нет. Издатель подключён к еженедельному поиску.

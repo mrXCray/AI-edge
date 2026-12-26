@@ -24,6 +24,10 @@ OpenAI · en · 2026-10-29
 
 - [OpenAI сразу замечает около 80% реальных инцидентов со своими агентами](../articles/2026/monitoring.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

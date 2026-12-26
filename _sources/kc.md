@@ -27,6 +27,10 @@ GitHub Changelog · en · 2026-12-15
 
 - [Как Kimi K3.1 Pro дошла до GitHub Copilot](../articles/2026/copilot.md)
 
+<!-- publisher -->
+Издатель · [GitHub](../publishers/github.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

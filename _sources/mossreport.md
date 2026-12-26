@@ -30,6 +30,10 @@ OpenMOSS · arXiv · en · 2026-10-16
 - [MOSS-Image и воспроизведение длинных надписей](../articles/2026/moss.md)
 - [Как проверить генератор на длинном тексте и вёрстке](../articles/2026/moss-test.md)
 
+<!-- publisher -->
+Издатель · [OpenMOSS](../publishers/openmoss.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

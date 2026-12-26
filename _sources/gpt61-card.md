@@ -25,6 +25,10 @@ OpenAI · en · 2026-09-29
 
 - [GPT-6.1 Sol подошла к старшей модели за пятую часть цены и чаще слушается запретов](../articles/2026/gpt61-sol.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

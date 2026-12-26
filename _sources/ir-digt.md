@@ -24,6 +24,10 @@ Dwayne Cubbins · Digital Trends · en · 2026-12-01
 
 - [Фирмы, которые расследуют взломы, начали отказывать новым клиентам](../articles/2026/ir-queue.md)
 
+<!-- publisher -->
+Издатель · [Digital Trends](../publishers/digitaltrends.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

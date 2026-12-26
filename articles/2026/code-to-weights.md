@@ -17,6 +17,7 @@ related:
 - articles/2026/theseus.md
 - articles/2026/theta.md
 - articles/2026/cofr.md
+- articles/2026/nesformer.md
 text_type: original_analysis_ru
 ---
 
@@ -81,6 +82,7 @@ Moysis Symeonides взял три алгоритма, которые раскл�
 - [Можно ли обучить одну архитектуру, а развернуть другую](theseus.md)
 - [Theta сжимает веса нейросетей вдвое, но теряет часть их точности](theta.md)
 - [IBM открыла код нейросетей на основе цепных дробей](cofr.md)
+- [Claude Opus 5.5 по двум промптам записал приставку Nintendo в веса языковой модели, и Super Mario на ней идёт](nesformer.md)
 
 ## Источники
 

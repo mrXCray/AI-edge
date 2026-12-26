@@ -27,6 +27,10 @@ Siemens предлагает единый порядок выпуска прил
 
 - [Агент меняет приложение, платформа сохраняет процедуру выпуска](../articles/2026/mendix.md)
 
+<!-- publisher -->
+Издатель · [Siemens](../publishers/siemens.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

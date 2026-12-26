@@ -24,6 +24,10 @@ inclusionAI · Ant Group · en · 2026-12-07
 
 - [Ling-3.2-flash открыта по MIT, но для запуска нужны восемь ускорителей](../articles/2026/ling-flash.md)
 
+<!-- publisher -->
+Издатель · [Qwen (Alibaba)](../publishers/qwen.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

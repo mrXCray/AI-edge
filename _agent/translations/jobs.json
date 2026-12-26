@@ -8676,7 +8676,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/nesformer/nesformer.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/nesformer.md"
+      ],
       "retrieved_at": "2026-12-26T12:17:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50306442",
       "original_check": {
@@ -8701,7 +8703,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/chonk-cpp/chonk-cpp.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/chonk-cpp.md"
+      ],
       "retrieved_at": "2026-12-26T12:17:28+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50956530",
       "original_check": {
@@ -8726,7 +8730,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/inferrax/inferrax.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/chonk-cpp.md"
+      ],
       "retrieved_at": "2026-12-26T12:17:27+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/51022963",
       "original_check": {
@@ -8753,7 +8759,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/dettato/dettato.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/dettato.md"
+      ],
       "retrieved_at": "2026-12-26T12:41:03+00:00",
       "retrieved_from": "https://kobi.music/research/dettato",
       "original_check": {
@@ -8780,7 +8788,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/linum-21k/linum-21k.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/linum-21k.md"
+      ],
       "retrieved_at": "2026-12-26T12:41:03+00:00",
       "retrieved_from": "https://www.linum.ai/field-notes/pjit-21k",
       "original_check": {
@@ -8807,7 +8817,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/deslop/deslop.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/deslop.md"
+      ],
       "retrieved_at": "2026-12-26T12:41:03+00:00",
       "retrieved_from": "https://100toolkit.com/blog/deslop-model/",
       "original_check": {
@@ -8832,7 +8844,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/mini-agi/mini-agi.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/mini-agi.md"
+      ],
       "retrieved_at": "2026-12-26T12:17:29+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49783133",
       "original_check": {
@@ -8859,7 +8873,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/wisdom-table/wisdom-table.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/own-software.md"
+      ],
       "retrieved_at": "2026-12-26T12:17:27+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50927560",
       "original_check": {
@@ -8884,7 +8900,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/zigzag/zigzag.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/own-software.md"
+      ],
       "retrieved_at": "2026-12-26T12:17:31+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50470488",
       "original_check": {
@@ -8911,7 +8929,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/starskirmish/starskirmish.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/starskirmish.md"
+      ],
       "retrieved_at": "2026-12-26T12:41:03+00:00",
       "retrieved_from": "https://starskirmish.com/bench/v0-2/",
       "original_check": {
@@ -8938,7 +8958,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/jev-pokemon/jev-pokemon.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/jev-pokemon.md"
+      ],
       "retrieved_at": "2026-12-26T12:17:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49845172",
       "original_check": {
@@ -8963,7 +8985,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/smolmaxxing/smolmaxxing.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/smolmaxxing.md"
+      ],
       "retrieved_at": "2026-12-26T12:40:58+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50468888",
       "original_check": {
@@ -8988,7 +9012,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/sedenoss/sedenoss.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/sedenoss.md"
+      ],
       "retrieved_at": "2026-12-26T12:41:03+00:00",
       "retrieved_from": "https://crimeacs.github.io/writing/sedenoss-rebuilt/",
       "original_check": {
@@ -9013,7 +9039,9 @@
       "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/opentpu/opentpu.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/opentpu.md"
+      ],
       "retrieved_at": "2026-12-26T12:41:02+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/49980715",
       "original_check": {

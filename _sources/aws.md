@@ -27,6 +27,10 @@ AWS Machine Learning Blog · en · 2026-11-19
 
 - [Как подбирать конфигурацию инференса для нескольких LoRA](../articles/2026/sagemaker.md)
 
+<!-- publisher -->
+Издатель · [Amazon и AWS](../publishers/amazon.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

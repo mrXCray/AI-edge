@@ -25,6 +25,10 @@ Anthropic · en · 2026-10-07
 
 - [Claude Haiku 5.5 берёт за короткие запросы вдесятеро меньше, но для сложного кода Sonnet выгоднее](../articles/2026/haiku55.md)
 
+<!-- publisher -->
+Издатель · [Anthropic](../publishers/anthropic.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

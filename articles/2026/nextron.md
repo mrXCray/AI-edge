@@ -17,6 +17,8 @@ related:
 - articles/2026/spec.md
 - articles/2026/theta.md
 - articles/2026/etched.md
+- articles/2026/mini-agi.md
+- articles/2026/chonk-cpp.md
 text_type: original_analysis_ru
 ---
 
@@ -82,6 +84,8 @@ text_type: original_analysis_ru
 - [Спектральное ограничение для устойчивого обучения сетей на цепных дробях](spec.md)
 - [Theta сжимает веса нейросетей вдвое, но теряет часть их точности](theta.md)
 - [OpenAI и Etched: 97% от предела относятся к одному ядру, а не ко всей модели](etched.md)
+- [Mini-AGI учится на одном потоке текста на домашней видеокарте, но связно писать пока не умеет](mini-agi.md)
+- [Одна видеокарта 2020 года запустила модель на 95 млрд параметров в три с лишним раза быстрее обычного](chonk-cpp.md)
 
 ## Источники
 

@@ -24,6 +24,10 @@ NIST · en · 2026-12-09
 
 - [NIST переписывает рамку управления рисками ИИ: новые риски агентов, четыре прежние функции](../articles/2026/si-rmf.md)
 
+<!-- publisher -->
+Издатель · [NIST и CAISI](../publishers/nist.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

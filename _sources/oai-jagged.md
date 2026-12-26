@@ -24,6 +24,10 @@ OpenAI · en · 2026-11-18
 
 - [В OpenAI агенты сами решают почти половину задач на два–четыре часа, но обучение моделей пока за людьми](../articles/2026/research-speed.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

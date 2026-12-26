@@ -27,6 +27,10 @@ OpenAI · en · 2026-09-30
 
 - [Как заметить скоординированное извлечение ответов модели](../articles/2026/distill.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

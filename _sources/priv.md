@@ -27,6 +27,10 @@ Google Research · en · 2026-10-02
 
 - [Федеративное обучение с проверяемой обработкой на сервере](../articles/2026/federated.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -22,6 +22,10 @@ iThome · zh-Hant · 2026-11-25
 
 - [Три поколения ускорителей для обучения и вывода на устройстве](../articles/2026/ntu.md)
 
+<!-- publisher -->
+Издатель · [iThome](../publishers/ithome-tw.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

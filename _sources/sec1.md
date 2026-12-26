@@ -27,6 +27,10 @@ Mandiant · Google Cloud · en · 2026-11-02
 
 - [Как заметить расход токенов за чужой счёт](../articles/2026/llmjacking.md)
 
+<!-- publisher -->
+Издатель · [Google Threat Intelligence и Mandiant](../publishers/gtig.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

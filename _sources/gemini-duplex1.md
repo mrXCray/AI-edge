@@ -24,6 +24,10 @@ Google DeepMind · en · 2026-12-16
 
 - [Gemini Live Duplex 1 слушает и смотрит, пока говорит, и может вас перебить](../articles/2026/live-duplex.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -25,6 +25,10 @@ OpenAI · en · 2026-10-29
 
 - [OpenAI перестроила правила поведения моделей вокруг пяти ценностей и убрала мелкие указания о стиле](../articles/2026/model-spec.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -25,6 +25,10 @@ OpenAI · en · 2026-11-05
 
 - [GPT-6 Cyber ищет и проверяет уязвимости лучше прежней модели, доступ дают только защитникам](../articles/2026/gpt6-cyber.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

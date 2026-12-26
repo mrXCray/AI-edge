@@ -24,6 +24,10 @@ Moysis Symeonides · University of Cyprus · en · 2026-12-15
 
 - [Языковая модель превратила обычный алгоритм в нейросеть без обучения](../articles/2026/code-to-weights.md)
 
+<!-- publisher -->
+Издатель · [arXiv](../publishers/arxiv.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

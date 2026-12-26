@@ -24,6 +24,10 @@ The White House · en · 2026-12-11
 
 - [Меморандум NSPM-19 даёт ведомствам США 30 дней, чтобы найти всё, что видно из интернета](../articles/2026/nspm-19.md)
 
+<!-- publisher -->
+Издатель · [Белый дом](../publishers/whitehouse.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

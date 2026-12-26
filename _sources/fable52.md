@@ -24,6 +24,10 @@ Anthropic · en · 2026-11-09
 
 - [Claude Fable 5.2 сутками ведёт большие проекты, но для начала Anthropic советует Opus](../articles/2026/fable52.md)
 
+<!-- publisher -->
+Издатель · [Anthropic](../publishers/anthropic.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

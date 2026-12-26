@@ -24,6 +24,10 @@ Google Threat Intelligence Group · en · 2026-11-16
 
 - [Google впервые увидела взлом, где агенты ищут и используют уязвимости без человека](../articles/2026/gtig-agentic.md)
 
+<!-- publisher -->
+Издатель · [Google Threat Intelligence и Mandiant](../publishers/gtig.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

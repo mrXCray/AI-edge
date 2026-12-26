@@ -24,6 +24,10 @@ Anastasia Pustozerova и соавторы · SBA Research · en · 2026-09-21
 
 - [Что записывать об агенте, чтобы потом разобраться в инциденте](../articles/2026/agent-incident-reports.md)
 
+<!-- publisher -->
+Издатель · [arXiv](../publishers/arxiv.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

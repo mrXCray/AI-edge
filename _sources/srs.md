@@ -22,6 +22,10 @@ date: '2026-10-23'
 
 - [Где в Сербии предприятия уже используют ИИ](../articles/2026/serbia-ict.md)
 
+<!-- publisher -->
+Издатель · [Статистическое ведомство Сербии](../publishers/serbia-stat.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

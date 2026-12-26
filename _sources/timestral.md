@@ -24,6 +24,10 @@ Mistral AI · en · 2026-10-15
 
 - [Timestral предсказывает показания датчиков без обучения на ваших данных и обходится без видеокарты](../articles/2026/timestral.md)
 
+<!-- publisher -->
+Издатель · [Mistral AI](../publishers/mistral.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -22,6 +22,10 @@ Društvo za informatiku Srbije · sr-Latn · 2026-12-15
 
 - [Как интерпретировать данные о применении ИИ в ЕС](../articles/2026/eu-ict.md)
 
+<!-- publisher -->
+Издатель · [Društvo za informatiku Srbije](../publishers/dis-serbia.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

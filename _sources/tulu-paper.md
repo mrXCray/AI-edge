@@ -24,6 +24,10 @@ Zijian Chen и соавторы · Ai2 · en · 2026-12-01
 
 - [Модель на 4 млрд параметров научили искать в интернете, ни разу не выпустив её в сеть](../articles/2026/dr-tulu2.md)
 
+<!-- publisher -->
+Издатель · [Ai2 (Allen Institute for AI)](../publishers/ai2.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

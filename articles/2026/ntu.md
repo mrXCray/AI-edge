@@ -17,6 +17,7 @@ models: []
 related:
 - articles/2026/theseus.md
 - articles/2026/chip.md
+- articles/2026/smolmaxxing.md
 text_type: original_analysis_ru
 revised: '2026-12-21'
 ---
@@ -65,6 +66,7 @@ iThome пишет ([перевод](../../_documents/originals/ntu-chip/ntu-chip
 
 - [Можно ли обучить одну архитектуру, а развернуть другую](theseus.md)
 - [Чиплеты TUM для локального инференса без облака](chip.md)
+- [Модель на 16 млрд параметров запустили на iPad 2013 года, пользы пока мало, но приёмы пригодятся](smolmaxxing.md)
 
 ## Источники
 

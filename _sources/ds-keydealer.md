@@ -24,6 +24,10 @@ date: '2026-12-05'
 
 - [DeepSeek записала условия, при которых не откроет веса сильной модели](../articles/2026/deepseek-risk.md)
 
+<!-- publisher -->
+Издатель · [KeyDealer](../publishers/keydealer.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

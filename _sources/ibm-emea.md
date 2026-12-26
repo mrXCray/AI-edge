@@ -24,6 +24,10 @@ IBM · it · 2026-10-15
 
 - [IBM: инциденты с ИИ дошли до руководства у 80% компаний, правила изменили только 40%](../articles/2026/ibm-governance.md)
 
+<!-- publisher -->
+Издатель · [IBM](../publishers/ibm.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

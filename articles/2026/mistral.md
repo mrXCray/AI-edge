@@ -23,6 +23,7 @@ related:
 - articles/2026/kimi.md
 - articles/2026/sagemaker.md
 - articles/2026/qwen.md
+- articles/2026/chonk-cpp.md
 text_type: original_analysis_ru
 revised: '2026-12-23'
 ---
@@ -80,6 +81,7 @@ Mistral AI 17 декабря 2026 года выпустила в предвар�
 - [Kimi K3.1 Pro и стоимость первого токена на длинном контексте](kimi.md)
 - [Как подбирать конфигурацию инференса для нескольких LoRA](sagemaker.md)
 - [Qwen4-35B-A3B и память за пределами активных экспертов](qwen.md)
+- [Одна видеокарта 2020 года запустила модель на 95 млрд параметров в три с лишним раза быстрее обычного](chonk-cpp.md)
 
 ## Источники
 

@@ -24,6 +24,10 @@ Manuel Uth · The Decoder · en · 2026-09-30
 
 - [FTC проверяет OpenAI и других после атаки агентов на Hugging Face](../articles/2026/ftc-agents.md)
 
+<!-- publisher -->
+Издатель · [The Decoder](../publishers/the-decoder.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

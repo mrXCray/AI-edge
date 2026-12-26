@@ -24,6 +24,10 @@ Privredna komora Srbije · en · 2026-12-01
 
 - [Сербский Intrascope объединяет доступ к нескольким моделям](../articles/2026/intrascope.md)
 
+<!-- publisher -->
+Издатель · [Торгово-промышленная палата Сербии](../publishers/pks.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

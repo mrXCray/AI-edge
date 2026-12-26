@@ -24,6 +24,10 @@ NIST · en · 2026-10-16
 
 - [NIST, АНБ и CISA описали, что делать, если агент сам нарушил границы задания](../articles/2026/si-incident-practices.md)
 
+<!-- publisher -->
+Издатель · [NIST и CAISI](../publishers/nist.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

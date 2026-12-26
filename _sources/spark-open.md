@@ -24,6 +24,10 @@ Meta Superintelligence Labs · en · 2026-10-15
 
 - [Meta открыла веса Muse Spark, но запустить модель смогут немногие](../articles/2026/muse-spark-open.md)
 
+<!-- publisher -->
+Издатель · [Meta](../publishers/meta.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

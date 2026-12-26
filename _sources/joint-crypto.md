@@ -24,6 +24,10 @@ OpenAI, Anthropic · en · 2026-12-05
 
 - [Модели нашли слабые места в шифровании, АНБ просит ускорить постквантовый переход](../articles/2026/crypto-pqc.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -24,6 +24,10 @@ Anthropic · en · 2026-12-15
 
 - [Производительность в отраслях с ИИ растёт быстрее, а разрыв между компаниями превысил восьмикратный](../articles/2026/ai-economy.md)
 
+<!-- publisher -->
+Издатель · [Anthropic](../publishers/anthropic.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

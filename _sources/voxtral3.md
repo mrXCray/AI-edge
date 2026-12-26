@@ -24,6 +24,10 @@ Mistral AI · en · 2026-10-22
 
 - [Voxtral 3 собирает голосового агента за 4 цента в минуту, но номера и фамилии путает в каждой пятой записи](../articles/2026/voxtral3.md)
 
+<!-- publisher -->
+Издатель · [Mistral AI](../publishers/mistral.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

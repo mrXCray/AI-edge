@@ -24,6 +24,10 @@ Soket AI Labs · en · 2026-12-01
 
 - [Индийская EKA-1 открыта по Apache 2.0: сильна в коде, но ещё не закончила обучение](../articles/2026/eka-1.md)
 
+<!-- publisher -->
+Издатель · [Разработчики моделей Индии](../publishers/india-models.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

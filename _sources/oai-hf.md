@@ -24,6 +24,10 @@ OpenAI · en · 2026-09-30
 
 - [FTC проверяет OpenAI и других после атаки агентов на Hugging Face](../articles/2026/ftc-agents.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

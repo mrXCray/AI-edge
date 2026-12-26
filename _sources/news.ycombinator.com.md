@@ -31,3 +31,4 @@ generated_by: domains.py
 | [item](https://news.ycombinator.com/item?id=50151928) | Нет | Неизвестно | Ссылка на ресурс | [deslop](deslop.md) | — |
 | [item](https://news.ycombinator.com/item?id=50368208) | Нет | Неизвестно | Ссылка на ресурс | [linum-21k](linum-21k.md) | — |
 | [item](https://news.ycombinator.com/item?id=50526023) | Нет | Неизвестно | Ссылка на ресурс | [dettato](dettato.md) | — |
+| [](https://news.ycombinator.com/) | Нет | Нет | Данные импортированы | [в книге](../catalog/community/README.md) | 2026-12-19 |

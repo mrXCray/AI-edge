@@ -25,6 +25,10 @@ Amazon · en · 2026-12-01
 - [Amazon открыла веса Ergo: быстрая и недорогая модель, но только для текста](../articles/2026/ergo.md)
 - [Mistral открыла веса Large 4: сильный код и спорное лидерство в защите](../articles/2026/mistral-weights.md)
 
+<!-- publisher -->
+Издатель · [Amazon и AWS](../publishers/amazon.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

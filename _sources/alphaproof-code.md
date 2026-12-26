@@ -25,6 +25,10 @@ Google DeepMind · en · 2026-11-10
 
 - [ИИ за четыре недели доказал правильность кода Signal, а людям осталось проверить один процент](../articles/2026/signal-proof.md)
 
+<!-- publisher -->
+Издатель · [Google и Google DeepMind](../publishers/google.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

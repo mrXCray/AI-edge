@@ -25,6 +25,10 @@ OpenAI · en · 2026-10-26
 
 - [GPT-6.1 Terra вдвое дешевле Sol за токен, но сложный код у Sol выходит дешевле](../articles/2026/gpt61-terra.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

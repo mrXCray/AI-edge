@@ -25,6 +25,10 @@ Michael Bolin · OpenAI · en · 2026-11-18
 
 - [OpenAI объяснила, от чего песочница Codex защищает, а от чего нет](../articles/2026/codex-sandbox.md)
 
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

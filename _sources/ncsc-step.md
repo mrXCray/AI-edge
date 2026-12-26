@@ -24,6 +24,10 @@ NCSC UK · en · 2026-12-01
 
 - [NCSC просит пересмотреть все оценки киберрисков, сделанные в 2025 году и раньше](../articles/2026/ncsc-step.md)
 
+<!-- publisher -->
+Издатель · [NCSC, Великобритания](../publishers/ncsc-uk.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

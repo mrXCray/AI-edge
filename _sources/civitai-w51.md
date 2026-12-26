@@ -17,6 +17,10 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 
 Сохранены технические поля в карточках и контрольные суммы ответов. Полные JSON не включены из-за вложенных превью, промптов и пользовательских данных. Платность доступа к весам не следует из открытости каталога. [Домен](civitai.com.md).
 
+<!-- publisher -->
+Издатель · [Civitai и CivArchive](../publishers/civitai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

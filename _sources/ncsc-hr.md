@@ -24,6 +24,10 @@ ICTbusiness · hr · 2026-12-18
 
 - [Хорватия подтвердила атаки с ИИ-агентами: приёмы старые, времени меньше](../articles/2026/ncsc-hr.md)
 
+<!-- publisher -->
+Издатель · [ICTbusiness](../publishers/ictbusiness.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

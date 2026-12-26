@@ -26,6 +26,10 @@ Meta Superintelligence Labs · en · 2026-12-18
 - [Amazon открыла веса Ergo: быстрая и недорогая модель, но только для текста](../articles/2026/ergo.md)
 - [Meta открыла веса Muse Spark, но запустить модель смогут немногие](../articles/2026/muse-spark-open.md)
 
+<!-- publisher -->
+Издатель · [Meta](../publishers/meta.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

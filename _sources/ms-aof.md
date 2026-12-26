@@ -24,6 +24,10 @@ Microsoft Security Research · en · 2026-12-14
 
 - [Атака через обновления DEUTZ: семь версий вредоносного сценария меньше чем за два часа](../articles/2026/serdia.md)
 
+<!-- publisher -->
+Издатель · [Microsoft](../publishers/microsoft.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

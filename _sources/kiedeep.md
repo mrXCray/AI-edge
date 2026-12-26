@@ -26,6 +26,10 @@ Kie.ai · en · проверено 2026-12-19
 
 - [Декабрьская Flash и параллельные вызовы инструментов](../articles/2026/flash1214.md)
 
+<!-- publisher -->
+Издатель · [Kie.ai](../publishers/kie.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

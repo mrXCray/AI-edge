@@ -24,6 +24,10 @@ Stefan Anđelković · Blic Biznis · sr · 2026-11-25
 
 - [Сербская сеть N Sport сократила распределение товара с двух дней до двух часов](../articles/2026/nsport.md)
 
+<!-- publisher -->
+Издатель · [Пресса Сербии](../publishers/serbia-press.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

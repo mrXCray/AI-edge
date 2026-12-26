@@ -22,6 +22,10 @@ Digital.ai · zh-Hant · 2026-11-18
 
 - [Digital.ai Release 26.3 и право агента продвигать сборку](../articles/2026/digital-release.md)
 
+<!-- publisher -->
+Издатель · [Digital.ai](../publishers/digital-ai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

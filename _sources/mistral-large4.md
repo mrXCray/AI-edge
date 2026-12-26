@@ -24,6 +24,10 @@ Mistral AI · en · 2026-10-06
 
 - [Mistral показала Large 4 до выпуска весов: сильна в защите, потому что не отказывается отвечать](../articles/2026/mistral-large4-preview.md)
 
+<!-- publisher -->
+Издатель · [Mistral AI](../publishers/mistral.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

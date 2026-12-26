@@ -24,6 +24,10 @@ Sam McCandlish · Anthropic · en · 2026-12-18
 
 - [Anthropic закроет следующему Opus работу над предобучением языковых моделей](../articles/2026/pretraining-limits.md)
 
+<!-- publisher -->
+Издатель · [Anthropic](../publishers/anthropic.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -24,6 +24,10 @@ Liu Xiaojie · Yicai Global · en · 2026-12-04
 
 - [DeepSeek записала условия, при которых не откроет веса сильной модели](../articles/2026/deepseek-risk.md)
 
+<!-- publisher -->
+Издатель · [第一财经 (Yicai)](../publishers/yicai.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

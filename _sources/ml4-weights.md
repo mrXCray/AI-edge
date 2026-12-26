@@ -24,6 +24,10 @@ Mistral AI · en · 2026-10-29
 
 - [Mistral открыла веса Large 4: сильный код и спорное лидерство в защите](../articles/2026/mistral-weights.md)
 
+<!-- publisher -->
+Издатель · [Mistral AI](../publishers/mistral.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

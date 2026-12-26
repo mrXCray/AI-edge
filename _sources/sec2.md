@@ -27,6 +27,10 @@ Google Threat Intelligence Group · en · 2026-10-30
 
 - [Что меняется в реагировании на атаки с автономными агентами](../articles/2026/agent-attacks.md)
 
+<!-- publisher -->
+Издатель · [Google Threat Intelligence и Mandiant](../publishers/gtig.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

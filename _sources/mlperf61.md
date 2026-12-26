@@ -24,6 +24,10 @@ MLCommons · en · 2026-11-16
 
 - [MLPerf Training 6.1: впервые измерили обучение агентов и показали NVIDIA Rubin](../articles/2026/mlperf61.md)
 
+<!-- publisher -->
+Издатель · [MLCommons](../publishers/mlcommons.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

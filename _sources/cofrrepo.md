@@ -31,6 +31,10 @@ IBM · GitHub · en · проверено 2026-12-19
 
 [Перевод README](../_llms/ibm--cofrnets/readme.ru.md)
 
+<!-- publisher -->
+Издатель · [IBM](../publishers/ibm.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -38,6 +38,10 @@ tags:
 - [2026-W50 · 3](../catalog/services/2026-W50.md)
 - [2026-W51 · 5](../catalog/services/2026-W51.md)
 
+<!-- publisher -->
+Издатель · [KovAPI](../publishers/kovapi.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

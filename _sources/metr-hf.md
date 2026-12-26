@@ -25,6 +25,10 @@ METR, Redwood Research · en · 2026-08-26
 
 - [FTC проверяет OpenAI и других после атаки агентов на Hugging Face](../articles/2026/ftc-agents.md)
 
+<!-- publisher -->
+Издатель · [METR](../publishers/metr.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

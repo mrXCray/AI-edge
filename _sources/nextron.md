@@ -24,6 +24,10 @@ Eric Zhengqing Yuan и соавторы · Physion Labs · en · 2026-12-12
 
 - [NexTron держит состояние модели в обычной памяти и обучает её на меньшем числе видеокарт](../articles/2026/nextron.md)
 
+<!-- publisher -->
+Издатель · [arXiv](../publishers/arxiv.md)
+<!-- /publisher -->
+
 <!-- source-ledger -->
 ## Копии и доступ
 

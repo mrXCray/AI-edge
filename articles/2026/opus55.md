@@ -21,6 +21,7 @@ related:
 - articles/2026/gpt6-sol.md
 - articles/2026/fable52.md
 - articles/2026/budget.md
+- articles/2026/nesformer.md
 text_type: original_analysis_ru
 ---
 
@@ -94,6 +95,7 @@ Anthropic 22 сентября 2026 года выпустила Claude Opus 5.5. 
 - [GPT-6 Sol и Luna вдвое дешевле прежних, но предупреждения Sol по-прежнему обходит](gpt6-sol.md)
 - [Claude Fable 5.2 сутками ведёт большие проекты, но для начала Anthropic советует Opus](fable52.md)
 - [Бюджет отдельного агента в q.beyond AI Operating Suite](budget.md)
+- [Claude Opus 5.5 по двум промптам записал приставку Nintendo в веса языковой модели, и Super Mario на ней идёт](nesformer.md)
 
 ## Источники
 
