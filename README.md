@@ -23,7 +23,7 @@
 - [Модели и маршруты API](_llms/README.md) · [модели Hugging Face по датам](_llms/hf/README.md)
 - [Документы](_documents/README.md) · [Иллюстрации](_media/README.md)
 - [Все обновления](updates/README.md)
-- [Лента для публикаций](feed/news.jsonl) в JSONL: [как собрать и использовать](_agent/FEED.md)
+- [Лента для публикаций](feed/news.jsonl) в JSONL: [как собрать и использовать](_agent/FEED.md). Готовые тексты: [посты](feed/posts/README.md), [подкасты](feed/podcasts/README.md), [ролики](feed/reels/README.md)
 
 ## Как читать
 
