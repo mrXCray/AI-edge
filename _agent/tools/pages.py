@@ -417,6 +417,8 @@ def kind_of(path):
         return 'README и лицензии моделей'
     if path.startswith('_media/'):
         return 'Иллюстрации'
+    if path.startswith('feed/posts/'):
+        return 'Примеры постов'
     if path.startswith(('weeks/', 'digest/', 'catalog/', 'topics/', 'updates/')):
         return 'Выпуски, дайджесты и каталоги'
     return None
@@ -424,7 +426,7 @@ def kind_of(path):
 
 SHOWN = ['Разборы', 'Переводы на русский', 'Копии оригиналов', 'Текстовые версии PDF', 'Карточки источников',
          'Карточки моделей и маршрутов', 'Карточки Hugging Face', 'README и лицензии моделей', 'Иллюстрации',
-         'Выгрузки каталогов', 'Выпуски, дайджесты и каталоги']
+         'Выгрузки каталогов', 'Примеры постов', 'Выпуски, дайджесты и каталоги']
 commits = []
 for row in git('log', '--first-parent', '--reverse', '--format=%H%x09%aI%x09%s').splitlines():
     h, t, s = row.split('\t', 2)

@@ -4,12 +4,14 @@
     python3 _agent/tools/newsfeed.py            add new and changed news to the end of the file
     python3 _agent/tools/newsfeed.py --dry-run  show what would be added
     python3 _agent/tools/newsfeed.py --check    validate the file and tell whether it is up to date
+    python3 _agent/tools/newsfeed.py --posts    list recent news without a sample post and posts to revise
 
 News are the analyses in articles/ (stage `ready`) and the rows of catalog/community/README.md (stage `lead`).
 The file only grows. Every line has the next `seq`; a changed item is written again with the same `id`, a higher
 `rev` and the list of changed fields; an item that left the book gets the event `withdrawn`. A source under a
 `hold` mark or with a stopped translation is given as a link only, without local files and pictures.
-Fields and rules of use: _agent/FEED.md. Run after publishers.py and pages.py, before check.py.
+A sample post feed/posts/<id>.md written for a news item is linked from its line in the field `post`; when the news
+text changes after the post was written, the link gets the status `outdated`. Fields and rules of use: _agent/FEED.md. Run after publishers.py and pages.py, before check.py.
 """
 import datetime, hashlib, json, os, re, subprocess, sys
 from collections import Counter
@@ -22,6 +24,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 OUT = 'feed/news.jsonl'
 FINDS = 'catalog/community/README.md'
+POSTS = 'feed/posts'
+POST_SIZE = (400, 950)  # characters without the block of sources
 REPO = 'mrXCray/AI-edge'
 BASE = {'page': f'https://github.com/{REPO}/blob/main/', 'raw': f'https://raw.githubusercontent.com/{REPO}/main/'}
 LOADER = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
@@ -239,6 +243,58 @@ def finds(book):
                    'signals': {'sources': 2 if talk else 1, 'hn_points': count}, 'base': BASE}
 
 
+def text_hash(item):
+    """Print of the words a post is written from."""
+    return hashlib.sha256(json.dumps([item[k] for k in ('title', 'lead', 'text')], ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def read_post(path):
+    """Front matter, text without the sources, links and SHA-256 of a sample post."""
+    raw = path.read_bytes()
+    meta, body = split(raw.decode('utf-8'))
+    text = re.split(r'^Источники?:', body, maxsplit=1, flags=re.M)[0].strip()
+    return meta, text, re.findall(r'https?://\S+', body), hashlib.sha256(raw).hexdigest()
+
+
+def with_post(item, old):
+    """Link the sample post. It is outdated when the news text is not the one the post was written or checked for."""
+    path = ROOT / POSTS / (item['id'] + '.md')
+    if not path.is_file():
+        return item
+    meta, text, _, sha = read_post(path)
+    before, now = (old or {}).get('post') or {}, text_hash(item)
+    base = before['text_hash'] if before.get('sha256') == sha else now
+    return {**item, 'post': {'path': f"{POSTS}/{path.name}", 'status': 'example' if base == now else 'outdated', 'chars': len(text),
+                             'written': str(meta.get('added')), 'checked': str(meta.get('checked')), 'sha256': sha, 'text_hash': base}}
+
+
+def numbers(text):
+    found = re.findall(r'(?<![\d.,])(?:\d{1,3}(?:[ \u00a0\u202f]\d{3})+(?!\d)|\d+)(?:[.,]\d+)?', re.sub(r'https?://\S+', '', text))
+    return {re.sub(r'\s', '', n).replace(',', '.') for n in found}
+
+
+def post_problems(items):
+    """Errors of the sample posts: every number and link must come from the news item."""
+    bad, news = [], {x['id']: x for x in items}
+    for path in sorted((ROOT / POSTS).glob('*')):
+        x = news.get(path.stem)
+        if path.suffix != '.md' or not x or x['stage'] != 'ready' or 'nsfw' in x['flags']:
+            bad.append(f'пост {path.name} — нет подходящей новости')
+            continue
+        meta, text, links, _ = read_post(path)
+        if meta.get('kind') != 'post' or meta.get('news') != x['article'] or not meta.get('checked') or not text.startswith(str(meta.get('title'))):
+            bad.append(f'пост {path.name} — проверьте шапку: kind, news, checked, title')
+        if not POST_SIZE[0] <= len(text) <= POST_SIZE[1]:
+            bad.append(f'пост {path.name} — {len(text)} знаков вместо {POST_SIZE[0]}–{POST_SIZE[1]}')
+        if not links or set(links) - {s['url'] for s in x['sources'] if s['use'] != 'link_only'}:
+            bad.append(f'пост {path.name} — ссылки должны вести на источники новости')
+        known = [float(n) for n in numbers(' '.join([x['title'], x['lead'], *x['text'].values()])) if n.count('.') < 2]
+        lost = [n for n in numbers(text) if not any(round(k, len(n.partition('.')[2])) == float(n) for k in known)]
+        if lost:
+            bad.append(f"пост {path.name} — чисел нет в новости: {', '.join(sorted(lost))}")
+    return bad
+
+
 def digest(item):
     body = {k: v for k, v in item.items() if k not in QUIET}
     return hashlib.sha256(json.dumps(body, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
@@ -270,11 +326,13 @@ def pending(rows, items):
     seq, today = len(rows), str(datetime.datetime.now(ZoneInfo('Europe/Moscow')).date())
     out = []
     for x in items:
-        old, h = last.get(x['id']), digest(x)
+        old = last.get(x['id'])
+        x = with_post(x, old)
+        h = digest(x)
         if old and old['event'] != 'withdrawn' and old['hash'] == h:
             continue
         seq += 1
-        changed = [k for k in x if k not in QUIET and x[k] != old.get(k)] if old else []
+        changed = [k for k in {**old, **x} if k not in QUIET and x.get(k) != old.get(k)] if old else []
         out.append({'seq': seq, 'event': 'update' if old else 'new', 'rev': old['rev'] + 1 if old else 1,
                     'feed_date': today, 'changed': changed, **x, 'hash': h})
     here = {x['id'] for x in items}
@@ -312,7 +370,9 @@ def problems():
     old = subprocess.run(['git', 'show', 'HEAD:' + OUT], cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
     if old.returncode == 0 and not (ROOT / OUT).read_text(encoding='utf-8').startswith(old.stdout):
         bad.append('прежние строки изменены: файл можно только дополнять')
-    late = pending(rows, current())
+    items = current()
+    bad += post_problems(items)
+    late = pending(rows, items)
     if late:
         bad.append(f"лента отстаёт на {len(late)} записей ({', '.join(r['id'] for r in late[:5])}): запустите newsfeed.py")
     return bad
@@ -324,6 +384,17 @@ def main():
         print(*(bad or ['лента в порядке']), sep='\n')
         return bool(bad)
     rows = stored()
+    if '--posts' in sys.argv:
+        items = current()
+        last = {r['id']: r for r in rows}
+        ready = [with_post(x, last.get(x['id'])) for x in items if x['stage'] == 'ready' and 'nsfw' not in x['flags']]
+        since = str(max(datetime.date.fromisoformat(x['event_date']) for x in ready) - datetime.timedelta(days=14))
+        for x in ready:
+            state = x['post']['status'] if 'post' in x else 'нет поста' if x['event_date'] >= since else 'example'
+            if state != 'example':
+                print(f"{state} · {x['id']} · {x['event_date']} · {x['title']} · {', '.join(x['flags'])}")
+        print(*post_problems(items), sep='\n')
+        return 0
     add = pending(rows, current())
     if add and '--dry-run' not in sys.argv:
         path = ROOT / OUT
