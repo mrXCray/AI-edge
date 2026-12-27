@@ -69,13 +69,21 @@ def download(url, tries=2):
     return '', state
 
 
+MSK = datetime.timezone(datetime.timedelta(hours=3))
+
+
 def day(s):
     s = (s or '').strip()
     m = re.match(r'(\d{4}-\d\d-\d\d)', s)
     if m:
-        return m[1]
+        try:
+            dt = datetime.datetime.fromisoformat(s.replace('Z', '+00:00'))
+            return dt.astimezone(MSK).date().isoformat() if dt.tzinfo else m[1]
+        except ValueError:
+            return m[1]
     try:
-        return email.utils.parsedate_to_datetime(s).date().isoformat()
+        dt = email.utils.parsedate_to_datetime(s)
+        return (dt.astimezone(MSK) if dt.tzinfo else dt).date().isoformat()
     except Exception:
         pass
     m = re.search(r'\b([A-Za-z]{3})[a-z]*\.? (\d{1,2}),? (\d{4})', s)
@@ -112,7 +120,7 @@ def read_feed(src):
         url = src['url'] if n == 1 else src['url'] + f'?paged={n}'
         text, state = download(url)
         if state != 'ok':
-            state = 'ok' if n > 1 else state
+            state = 'partial_' + state if n > 1 else state
             break
         blocks = re.findall(r'<(?:item|entry)\b.*?</(?:item|entry)>', text, re.S)
         if n == 1 and not blocks:
@@ -139,17 +147,41 @@ def wanted(src, text):
 
 
 def read_hn(src, start, end):
-    sec = lambda d: str(int(datetime.datetime.fromisoformat(d + 'T00:00:00+00:00').timestamp()))
-    text, state = download(src['url'].replace('{from}', sec(start)).replace('{to}', sec(end)))
-    if state != 'ok':
-        return [], state
+    lo, hi = [int(datetime.datetime.fromisoformat(d).replace(tzinfo=MSK).timestamp()) for d in (start, end)]
     items = {}
-    for h in json.loads(text)['hits']:
-        via = f"https://news.ycombinator.com/item?id={h['objectID']}"
-        if wanted(src, f"{h.get('title')} {h.get('url')} {h.get('story_text')}"):
-            u = clean(h.get('url') or via)
-            items.setdefault(key(u), dict(date=h['created_at'][:10], title=f"{h.get('title')} · {h.get('points')} баллов", url=u, via=via))
-    return list(items.values()), 'ok'
+    # Algolia limits the searchable result set. Split crowded windows before paging.
+    windows = [(lo, hi)]
+    partial = []
+    while windows:
+        lo, hi = windows.pop()
+        base = src['url'].replace('{from}', str(lo)).replace('{to}', str(hi))
+        page = 0
+        while True:
+            text, state = download(base + (f'&page={page}' if page else ''))
+            if state != 'ok':
+                partial.append(state)
+                break
+            r = json.loads(text)
+            hits = r['hits']
+            if page == 0 and r.get('nbHits', 0) > 1000 and hi - lo > 1:
+                mid = (lo + hi) // 2
+                windows.extend([(mid, hi), (lo, mid)])
+                break
+            for h in hits:
+                via = f"https://news.ycombinator.com/item?id={h['objectID']}"
+                if wanted(src, f"{h.get('title')} {h.get('url')} {h.get('story_text')}"):
+                    u = clean(h.get('url') or via)
+                    items.setdefault(via, dict(date=day(h['created_at']), title=f"{h.get('title')} · {h.get('points')} баллов", url=u, via=via))
+            page += 1
+            if page >= r.get('nbPages', 1):
+                if r.get('nbHits', 0) > page * r.get('hitsPerPage', len(hits)):
+                    partial.append('truncated')
+                break
+            if not hits or r.get('page', page - 1) != page - 1:
+                partial.append('pagination')
+                break
+    state = ('partial_' if items else '') + partial[0] if partial else 'ok'
+    return list(items.values()), state
 
 
 def read_telegram(src, start):
@@ -157,7 +189,7 @@ def read_telegram(src, start):
     for n in range(src.get('pages', 8)):
         text, state = download(src['url'] + before)
         if state != 'ok':
-            return list(items.values()), 'ok' if n else state
+            return list(items.values()), 'partial_' + state if n else state
         posts = re.split(r'(?=<div class="tgme_widget_message_wrap)', text)[1:]
         found = []
         for x in posts:
@@ -172,7 +204,7 @@ def read_telegram(src, start):
             plain = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', body)).split())
             if plain and 'erid' not in body and wanted(src, plain) and (links or not src.get('links_only')):
                 u = f'https://t.me/{name}/{post[1]}'
-                items[key(u)] = dict(date=when[-1][:10], title=plain[:160], url=u, links=links[:8])
+                items[key(u)] = dict(date=day(when[-1]), title=plain[:160], url=u, links=links[:8])
         if not found or min((i['date'] for i in items.values()), default='9999') < start or min(found) <= 1:
             break
         before = f'?before={min(found)}'
