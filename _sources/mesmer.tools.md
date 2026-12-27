@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [tts-generator](https://mesmer.tools/free-tools/tts-generator) | Нет | Неизвестно | Ссылка на ресурс | [mesmer-tts](mesmer-tts.md) | — |
+| [tts-generator](https://mesmer.tools/free-tools/tts-generator) | Нет | Нет | Открыта демонстрация. Код сайта и права на публикацию текста отдельно не проверены. | [mesmer-tts](mesmer-tts.md) | 2026-12-27 |

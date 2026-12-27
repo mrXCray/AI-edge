@@ -27,8 +27,8 @@ generated_by: publishers.py
 
 | Лента | Темы | Особенности |
 | --- | --- | --- |
-| [Hacker News, раздел Show HN](https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=points%3E%3D50,created_at_i%3E%3D{from},created_at_i%3C{to}&hitsPerPage=500) | сообщество | только записи об ИИ |
-| [Hacker News, ссылки на GitHub](https://hn.algolia.com/api/v1/search_by_date?tags=story&query=github.com&restrictSearchableAttributes=url&numericFilters=points%3E%3D100,created_at_i%3E%3D{from},created_at_i%3C{to}&hitsPerPage=500) | сообщество | только записи об ИИ |
+| [Hacker News, раздел Show HN](https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=created_at_i%3E%3D{from},created_at_i%3C{to}&hitsPerPage=500) | сообщество | только записи об ИИ |
+| [Hacker News, ссылки на GitHub](https://hn.algolia.com/api/v1/search_by_date?tags=story&query=github.com&restrictSearchableAttributes=url&numericFilters=created_at_i%3E%3D{from},created_at_i%3C{to}&hitsPerPage=500) | сообщество | только записи об ИИ |
 
 ## В книге · 0
 

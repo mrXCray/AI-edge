@@ -2542,9 +2542,14 @@
       {
         "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
         "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/",
+        "result": "http_403",
+        "date": "2026-12-27"
       }
     ],
-    "checked": "2026-12-25"
+    "checked": "2026-12-27"
   },
   {
     "id": "eu-nudify",
@@ -4198,7 +4203,8 @@
     "path": "_documents/originals/mesmer-tts/mesmer-tts.original.md",
     "retrieved_from": "https://hn.algolia.com/api/v1/items/51000025",
     "retrieved_at": "2026-12-26T12:17:30+00:00",
-    "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении."
+    "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении.",
+    "scope": "selected_comments"
   },
   {
     "id": "metr-hf",
@@ -5306,7 +5312,8 @@
     "path": "_documents/originals/open-models-start/open-models-start.original.md",
     "retrieved_from": "https://hn.algolia.com/api/v1/items/50991550",
     "retrieved_at": "2026-12-26T20:13:31+00:00",
-    "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Само руководство на GitHub Gist не прочитано."
+    "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Само руководство на GitHub Gist не прочитано.",
+    "scope": "selected_comments"
   },
   {
     "id": "opendlss",
@@ -6622,9 +6629,14 @@
       {
         "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
         "result": "http_403"
+      },
+      {
+        "url": "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/",
+        "result": "http_403",
+        "date": "2026-12-27"
       }
     ],
-    "checked": "2026-12-25"
+    "checked": "2026-12-27"
   },
   {
     "id": "serdia-field",
@@ -6915,9 +6927,14 @@
       {
         "url": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/",
         "result": "short_or_empty"
+      },
+      {
+        "url": "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/",
+        "result": "http_403",
+        "date": "2026-12-27"
       }
     ],
-    "checked": "2026-12-20",
+    "checked": "2026-12-27",
     "page_title": "Употреба ИКТ у предузећима | Републички завод за статистику Србије",
     "path": "_documents/originals/srs/srs.original.md",
     "sha256": "4554efeae901d5c9de3ee847d017b565be13df7a4a5d3343d86bad072000d765",
@@ -7122,9 +7139,14 @@
       {
         "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
         "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains",
+        "result": "http_403",
+        "date": "2026-12-27"
       }
     ],
-    "checked": "2026-12-25"
+    "checked": "2026-12-27"
   },
   {
     "id": "tcs-cxo",
@@ -7221,9 +7243,14 @@
       {
         "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
         "result": "http_403"
+      },
+      {
+        "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf",
+        "result": "http_403",
+        "date": "2026-12-27"
       }
     ],
-    "checked": "2026-12-25"
+    "checked": "2026-12-27"
   },
   {
     "id": "te-sla-models",
@@ -7609,5 +7636,141 @@
     "retrieved_from": "https://hn.algolia.com/api/v1/items/50470488",
     "retrieved_at": "2026-12-26T12:17:31+00:00",
     "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении."
+  },
+  {
+    "id": "mesm-doc",
+    "source_url": "https://huggingface.co/mesmertech/mesm-tts",
+    "status": "verified",
+    "attempts": [],
+    "author": "mesmertech",
+    "page_title": "mesm-tts: ten tiny English voices, up to 1,300× faster than real time in WebAssembly",
+    "language": "en",
+    "format": "markdown",
+    "sha256": "f20a5c977f238ed646b710ed7b506fc80c43b7742e25cf807d8ba5c12197a158",
+    "bytes": 24653,
+    "path": "_documents/originals/mesm-doc/mesm-doc.original.md",
+    "retrieved_from": "https://huggingface.co/mesmertech/mesm-tts/raw/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/README.md",
+    "retrieved_at": "2026-12-27T13:09:53+00:00",
+    "revision": "40a3b2aa25ac9f1eea64b7ecb1da39891590820e",
+    "note": "Полный Markdown этой редакции. Apache-2.0. Дата правки на площадке 2026-12-21T23:44:20.000Z."
+  },
+  {
+    "id": "mesm-tests",
+    "source_url": "https://huggingface.co/mesmertech/mesm-tts/blob/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/benchmarks/README.md",
+    "status": "verified",
+    "attempts": [],
+    "author": "mesmertech",
+    "page_title": "Benchmarks: data and methodology",
+    "language": "en",
+    "format": "markdown",
+    "sha256": "fe83e37cd42ad1dcdfab19a997f5b28cb68fcf100a67dcd62bfffa0d64756091",
+    "bytes": 15746,
+    "path": "_documents/originals/mesm-tests/mesm-tests.original.md",
+    "retrieved_from": "https://huggingface.co/mesmertech/mesm-tts/raw/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/benchmarks/README.md",
+    "retrieved_at": "2026-12-27T13:09:57+00:00",
+    "revision": "40a3b2aa25ac9f1eea64b7ecb1da39891590820e",
+    "note": "Полный Markdown этой редакции. Apache-2.0. Дата правки на площадке 2026-12-21T23:44:20.000Z."
+  },
+  {
+    "id": "kokoro82",
+    "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "status": "verified",
+    "attempts": [],
+    "author": "hexgrad",
+    "page_title": "Kokoro-82M",
+    "language": "en",
+    "format": "markdown",
+    "sha256": "91dcabced89db6f109b8786642f50402d3ee87450e8189589b6f85520e7f4d78",
+    "bytes": 6348,
+    "path": "_documents/originals/kokoro82/kokoro82.original.md",
+    "retrieved_from": "https://huggingface.co/hexgrad/Kokoro-82M/raw/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md",
+    "retrieved_at": "2026-12-27T13:12:38+00:00",
+    "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+    "note": "Полный Markdown этой редакции. Apache-2.0. Дата правки на площадке 2025-04-10T18:12:48.000Z."
+  },
+  {
+    "id": "phonon31",
+    "source_url": "https://huggingface.co/gradium/phonon-31m-en",
+    "status": "verified",
+    "attempts": [],
+    "author": "gradium",
+    "page_title": "Phonon-31M-EN",
+    "language": "en",
+    "format": "markdown",
+    "sha256": "41f22ca54ceb6c892588d38ce7c886092f88d20c5bc36545ee12f0f7d9ea7ff9",
+    "bytes": 10480,
+    "path": "_documents/originals/phonon31/phonon31.original.md",
+    "retrieved_from": "https://huggingface.co/gradium/phonon-31m-en/raw/a924866d9e6e2ad91fc3c797d3ef28587f021026/README.md",
+    "retrieved_at": "2026-12-27T13:12:41+00:00",
+    "revision": "a924866d9e6e2ad91fc3c797d3ef28587f021026",
+    "note": "Полный Markdown этой редакции. Apache-2.0. Дата правки на площадке 2026-12-22T10:48:42.000Z."
+  },
+  {
+    "id": "paradee8",
+    "source_url": "https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1",
+    "status": "verified",
+    "attempts": [],
+    "author": "sahilmahendrakar",
+    "page_title": "Paradee-8M-v1.1",
+    "language": "en",
+    "format": "markdown",
+    "sha256": "671939848e4f669b7015d67f07c333232f855d1b247fe72d7560379b5363d453",
+    "bytes": 9442,
+    "path": "_documents/originals/paradee8/paradee8.original.md",
+    "retrieved_from": "https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1/raw/330617ad1f097b4f6b02c103e54b39006c090b45/README.md",
+    "retrieved_at": "2026-12-27T13:12:41+00:00",
+    "revision": "330617ad1f097b4f6b02c103e54b39006c090b45",
+    "note": "Полный Markdown этой редакции. Apache-2.0. Дата правки на площадке 2026-10-15T00:37:46.000Z."
+  },
+  {
+    "id": "qwen38-27",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+    "status": "verified",
+    "attempts": [],
+    "author": "Qwen",
+    "page_title": "Qwen3.8-27B",
+    "language": "en",
+    "format": "markdown",
+    "sha256": "7c24f46af1e0024e6ce9b799df6f4865f9200acf3b6f92b6530c37248cc9e821",
+    "bytes": 65056,
+    "path": "_documents/originals/qwen38-27/qwen38-27.original.md",
+    "retrieved_from": "https://huggingface.co/Qwen/Qwen3.8-27B/raw/37561816e66b5b9153b1b64c10968c18c1e6f4a0/README.md",
+    "retrieved_at": "2026-12-27T13:12:41+00:00",
+    "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "note": "Полный Markdown этой редакции. Apache-2.0. Дата правки на площадке 2026-11-07T04:42:17.000Z."
+  },
+  {
+    "id": "hy41",
+    "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
+    "status": "verified",
+    "attempts": [],
+    "author": "tencent",
+    "page_title": "Hy4.1 flash",
+    "language": "en",
+    "format": "markdown",
+    "sha256": "b6314582e5f827eb751ae73de920afac09510f5ecf58b2bc85b8f7a29a3d69e4",
+    "bytes": 17045,
+    "path": "_documents/originals/hy41/hy41.original.md",
+    "retrieved_from": "https://huggingface.co/tencent/Hy4.1-flash/raw/e08355106a4203e212bc512c809912a28d2509ff/README.md",
+    "retrieved_at": "2026-12-27T13:14:49+00:00",
+    "revision": "e08355106a4203e212bc512c809912a28d2509ff",
+    "note": "Полный Markdown этой редакции. Tencent Hy License 1.0. Дата правки на площадке 2026-12-24T08:06:30.000Z."
+  },
+  {
+    "id": "hy41-zh",
+    "source_url": "https://huggingface.co/tencent/Hy4.1-flash/blob/e08355106a4203e212bc512c809912a28d2509ff/README_CN.md",
+    "status": "verified",
+    "attempts": [],
+    "author": "tencent",
+    "page_title": "Hy4.1 flash · 模型介绍",
+    "language": "zh",
+    "format": "markdown",
+    "sha256": "28822d45a51acd88922815ab62b7407e773bb0259dd6a275b564124433900c7f",
+    "bytes": 16638,
+    "path": "_documents/originals/hy41-zh/hy41-zh.original.md",
+    "retrieved_from": "https://huggingface.co/tencent/Hy4.1-flash/raw/e08355106a4203e212bc512c809912a28d2509ff/README_CN.md",
+    "retrieved_at": "2026-12-27T13:15:29+00:00",
+    "revision": "e08355106a4203e212bc512c809912a28d2509ff",
+    "note": "Полный Markdown этой редакции. Tencent Hy License 1.0. Дата правки на площадке 2026-12-24T08:06:30.000Z."
   }
 ]

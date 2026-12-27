@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-26 в реестре 4335 адресов по 169 доменам. Ссылок с локальным файлом, включая метаданные — 4243. Без файла — 92, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-27 в реестре 4352 адресов по 169 доменам. Ссылок с локальным файлом, включая метаданные — 4261. Без файла — 91, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -66,11 +66,11 @@ generated_by: domains.py
 | [fairs.pks.rs](fairs.pks.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [fieldeffect.com](fieldeffect.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [fosspost.org](fosspost.org.md) | 1 | 1 | 0 | 0 | 0 |
-| [gist.github.com](gist.github.com.md) | 2 | 0 | 0 | 0 | 2 |
+| [gist.github.com](gist.github.com.md) | 2 | 0 | 0 | 0 | 1 |
 | [github.com](github.com.md) | 2229 | 2184 | 0 | 0 | 45 |
 | [habr.com](habr.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [habrastorage.org](habrastorage.org.md) | 20 | 20 | 0 | 0 | 0 |
-| [huggingface.co](huggingface.co.md) | 101 | 95 | 0 | 0 | 4 |
+| [huggingface.co](huggingface.co.md) | 118 | 113 | 0 | 0 | 3 |
 | [images.ctfassets.net](images.ctfassets.net.md) | 25 | 25 | 0 | 0 | 0 |
 | [info.arxiv.org](info.arxiv.org.md) | 1 | 1 | 0 | 0 | 0 |
 | [intranetproxy.alipay.com](intranetproxy.alipay.com.md) | 3 | 3 | 0 | 0 | 0 |
@@ -92,7 +92,7 @@ generated_by: domains.py
 | [llmspeed.dev](llmspeed.dev.md) | 1 | 1 | 0 | 0 | 0 |
 | [macaubusiness.com](macaubusiness.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [memdoor.ai](memdoor.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| [mesmer.tools](mesmer.tools.md) | 1 | 0 | 0 | 0 | 1 |
+| [mesmer.tools](mesmer.tools.md) | 1 | 0 | 0 | 0 | 0 |
 | [metallicheckiy-portal.ru](metallicheckiy-portal.ru.md) | 1 | 0 | 0 | 0 | 1 |
 | [metr.org](metr.org.md) | 104 | 104 | 0 | 0 | 0 |
 | [mistral.ai](mistral.ai.md) | 24 | 24 | 0 | 0 | 0 |
@@ -102,7 +102,7 @@ generated_by: domains.py
 | [modelscope.cn](modelscope.cn.md) | 2 | 2 | 0 | 0 | 0 |
 | [news.mit.edu](news.mit.edu.md) | 1 | 1 | 0 | 0 | 0 |
 | [news.siemens.com](news.siemens.com.md) | 1 | 1 | 0 | 0 | 0 |
-| [news.ycombinator.com](news.ycombinator.com.md) | 58 | 40 | 0 | 0 | 17 |
+| [news.ycombinator.com](news.ycombinator.com.md) | 58 | 40 | 0 | 0 | 16 |
 | [neyrolearn.cloud](neyrolearn.cloud.md) | 3 | 3 | 0 | 0 | 0 |
 | [no-slop-ui.dev](no-slop-ui.dev.md) | 5 | 5 | 0 | 0 | 0 |
 | [nvlpubs.nist.gov](nvlpubs.nist.gov.md) | 1 | 1 | 0 | 0 | 0 |
@@ -190,7 +190,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 4335 | 4243 | 4 | 0 | 89 |
+| **Всего** | 4352 | 4261 | 4 | 0 | 85 |
 
 ## Границы учёта
 

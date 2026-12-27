@@ -1,0 +1,207 @@
+{
+ "protocol": {
+  "set": "TEST-200 (200 held-out WikiText-103 sentences)",
+  "rounds": 3,
+  "sessions": 2,
+  "threads": 1,
+  "runtime": "Node v26.12.1 (V8 WebAssembly), interleaved with Paradee-8M v1.1 (onnxruntime-web 1.22) and Heart v2g (pdn v2)"
+ },
+ "wire_bytes_brotli11": {
+  "engine_pdn_v3_relaxed_wasm": 56464,
+  "engine_pdn_v3_simd128_wasm": 55411,
+  "frontend_us_plx2": 250408,
+  "frontend_plx2_nn_wasm": 3217,
+  "shared_runtime_and_g2p_total": 330200
+ },
+ "models": [
+  {
+   "name": "v1.1-int8 (baseline)",
+   "engine": "onnxruntime-web 1.22 WASM",
+   "file_mb": 8.461,
+   "xrt_median": 18.12,
+   "xrt_peak": 19.68,
+   "vs_v1_1": 1.0
+  },
+  {
+   "name": "heart_v2g (v2 engine, relaxed SIMD)",
+   "engine": "pdn v2",
+   "file": "web/v2/models/v2g.pdn",
+   "file_mb": 2.338,
+   "file_brotli_mb": 1.946,
+   "xrt_median": 233.54,
+   "xrt_peak": 249.59,
+   "vs_v1_1": 12.83,
+   "vs_v1_1_ci95": [
+    12.71,
+    12.93
+   ],
+   "ttfa_median_ms": 8.21,
+   "ttfa_p90_ms": 12.79,
+   "cold_ms": 53.6,
+   "wasm_mem_mb": 29.6,
+   "rss_mb": 87.7,
+   "test200_3seed": {
+    "utmos": 4.4512,
+    "utmos_sd": 0.0011,
+    "wer_base": 5.51,
+    "wer_base_sd": 0.08,
+    "wer_turbo": 3.17,
+    "wer_turbo_sd": 0.03
+   }
+  },
+  {
+   "name": "heart_v2g (v2 engine, SIMD128)",
+   "engine": "pdn v2",
+   "file": "web/v2/models/v2g.pdn",
+   "file_mb": 2.338,
+   "xrt_median": 161.69,
+   "xrt_peak": 175.32,
+   "vs_v1_1": 8.93,
+   "vs_v1_1_ci95": [
+    8.85,
+    9.01
+   ]
+  },
+  {
+   "name": "heart_v2g_v3 (relaxed SIMD)",
+   "engine": "pdn v3",
+   "file": "web/v3/models/v2g_v3.pdn",
+   "file_mb": 1.937,
+   "file_brotli_mb": 1.294,
+   "cold_app_brotli_mb": 1.624,
+   "params": 2918546,
+   "xrt_median": 547.09,
+   "xrt_peak": 589.39,
+   "vs_v1_1": 29.88,
+   "vs_v1_1_ci95": [
+    29.58,
+    30.27
+   ],
+   "ttfa_median_ms": 2.96,
+   "ttfa_p90_ms": 4.9,
+   "cold_ms": 41.6,
+   "wasm_mem_mb": 10.7,
+   "rss_mb": 79.7,
+   "test200_3seed": {
+    "utmos": 4.4463,
+    "utmos_sd": 0.0012,
+    "wer_base": 5.85,
+    "wer_base_sd": 0.15,
+    "wer_turbo": 3.13,
+    "wer_turbo_sd": 0.04
+   }
+  },
+  {
+   "name": "heart_v2g_v3 (SIMD128)",
+   "engine": "pdn v3",
+   "file": "web/v3/models/v2g_v3.pdn",
+   "file_mb": 1.937,
+   "xrt_median": 325.72,
+   "xrt_peak": 331.0,
+   "vs_v1_1": 16.59,
+   "vs_v1_1_ci95": [
+    16.67,
+    16.84
+   ],
+   "ttfa_median_ms": 5.34,
+   "ttfa_p90_ms": 8.28,
+   "cold_ms": 45.3,
+   "wasm_mem_mb": 13.4,
+   "rss_mb": 81.8
+  },
+  {
+   "name": "heart_v3 (relaxed SIMD)",
+   "engine": "pdn v3",
+   "file": "web/v3/models/v3.pdn",
+   "file_mb": 0.93,
+   "file_brotli_mb": 0.646,
+   "cold_app_brotli_mb": 0.976,
+   "params": 1145682,
+   "xrt_median": 990.28,
+   "xrt_peak": 1088.49,
+   "vs_v1_1": 55.35,
+   "vs_v1_1_ci95": [
+    54.36,
+    55.99
+   ],
+   "ttfa_median_ms": 1.63,
+   "ttfa_p90_ms": 2.83,
+   "cold_ms": 21.9,
+   "wasm_mem_mb": 6.2,
+   "rss_mb": 72.2,
+   "test200_3seed": {
+    "utmos": 4.4474,
+    "utmos_sd": 0.002,
+    "wer_base": 5.74,
+    "wer_base_sd": 0.06,
+    "wer_turbo": 2.98,
+    "wer_turbo_sd": 0.05
+   }
+  },
+  {
+   "name": "heart_v3 (SIMD128)",
+   "engine": "pdn v3",
+   "file": "web/v3/models/v3.pdn",
+   "file_mb": 0.93,
+   "xrt_median": 596.25,
+   "xrt_peak": 652.38,
+   "vs_v1_1": 32.91,
+   "vs_v1_1_ci95": [
+    32.18,
+    33.1
+   ],
+   "ttfa_median_ms": 2.62,
+   "ttfa_p90_ms": 4.51,
+   "cold_ms": 30.0,
+   "wasm_mem_mb": 7.3,
+   "rss_mb": 73.6
+  },
+  {
+   "name": "heart_v4 (relaxed SIMD)",
+   "engine": "pdn v3",
+   "file": "web/v3/models/v4.pdn",
+   "file_mb": 0.578,
+   "file_brotli_mb": 0.405,
+   "cold_app_brotli_mb": 0.736,
+   "params": 684170,
+   "xrt_median": 1325.68,
+   "xrt_peak": 1447.5,
+   "vs_v1_1": 73.16,
+   "vs_v1_1_ci95": [
+    72.45,
+    74.36
+   ],
+   "ttfa_median_ms": 1.33,
+   "ttfa_p90_ms": 2.42,
+   "cold_ms": 17.6,
+   "wasm_mem_mb": 4.7,
+   "rss_mb": 70.6,
+   "test200_3seed": {
+    "utmos": 4.4168,
+    "utmos_sd": 0.0017,
+    "wer_base": 5.39,
+    "wer_base_sd": 0.06,
+    "wer_turbo": 2.94,
+    "wer_turbo_sd": 0.03
+   }
+  },
+  {
+   "name": "heart_v4 (SIMD128)",
+   "engine": "pdn v3",
+   "file": "web/v3/models/v4.pdn",
+   "file_mb": 0.578,
+   "xrt_median": 864.53,
+   "xrt_peak": 943.94,
+   "vs_v1_1": 47.71,
+   "vs_v1_1_ci95": [
+    47.06,
+    48.34
+   ],
+   "ttfa_median_ms": 1.98,
+   "ttfa_p90_ms": 3.42,
+   "cold_ms": 18.4,
+   "wasm_mem_mb": 5.3,
+   "rss_mb": 70.3
+  }
+ ]
+}

@@ -16851,5 +16851,105 @@
     "bytes": 452890,
     "basis": "снимок графика на странице автора · права у автора, копия для личного архива",
     "added": "2026-12-26"
+  },
+  {
+    "path": "_documents/originals/mesm-doc/LICENSE",
+    "url": "https://huggingface.co/mesmertech/mesm-tts/raw/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/LICENSE",
+    "author": "mesmertech",
+    "added": "2026-12-27",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358,
+    "basis": "Apache-2.0",
+    "revision": "40a3b2aa25ac9f1eea64b7ecb1da39891590820e"
+  },
+  {
+    "path": "_documents/originals/mesm-doc/NOTICE",
+    "url": "https://huggingface.co/mesmertech/mesm-tts/raw/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/NOTICE",
+    "author": "mesmertech",
+    "added": "2026-12-27",
+    "sha256": "1df35dd3f7517ba2932c6c56e837ed55c8bc59a4173966b341e95bc5d39c545d",
+    "bytes": 1886,
+    "basis": "Apache-2.0",
+    "revision": "40a3b2aa25ac9f1eea64b7ecb1da39891590820e"
+  },
+  {
+    "path": "_documents/originals/mesm-doc/browser_v3_heart.json",
+    "url": "https://huggingface.co/mesmertech/mesm-tts/raw/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/benchmarks/browser_v3_heart.json",
+    "author": "mesmertech",
+    "added": "2026-12-27",
+    "sha256": "bb025223e5b366c29b5d248e12fb63263082bdd8583432c0ddb0ebda70decaf6",
+    "bytes": 4345,
+    "basis": "Apache-2.0",
+    "revision": "40a3b2aa25ac9f1eea64b7ecb1da39891590820e"
+  },
+  {
+    "path": "_media/mesm-doc/browser_v3.png",
+    "url": "https://huggingface.co/mesmertech/mesm-tts/resolve/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/assets/browser_v3.png",
+    "author": "mesmertech",
+    "added": "2026-12-27",
+    "sha256": "30a18890d7ec11fa065ad6b048b2326538165f4173a847c7b320ce804948610f",
+    "bytes": 220581,
+    "basis": "Apache-2.0",
+    "revision": "40a3b2aa25ac9f1eea64b7ecb1da39891590820e"
+  },
+  {
+    "path": "_media/mesm-doc/speed_vs_size.png",
+    "url": "https://huggingface.co/mesmertech/mesm-tts/resolve/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/assets/speed_vs_size.png",
+    "author": "mesmertech",
+    "added": "2026-12-27",
+    "sha256": "791d18e903a1a18c368a74487ed335901cfa4a74a431b8aea5ecc102d7678743",
+    "bytes": 237804,
+    "basis": "Apache-2.0",
+    "revision": "40a3b2aa25ac9f1eea64b7ecb1da39891590820e"
+  },
+  {
+    "path": "_media/mesm-doc/banner.png",
+    "url": "https://huggingface.co/mesmertech/mesm-tts/resolve/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/assets/banner.png",
+    "author": "mesmertech",
+    "added": "2026-12-27",
+    "sha256": "a49b805d934dccc0a8853dcc3bfae040103ae095950bfa71bd4706a5edba70db",
+    "bytes": 104997,
+    "basis": "Apache-2.0",
+    "revision": "40a3b2aa25ac9f1eea64b7ecb1da39891590820e"
+  },
+  {
+    "path": "_documents/originals/phonon31/LICENSE",
+    "url": "https://huggingface.co/gradium/phonon-31m-en/raw/a924866d9e6e2ad91fc3c797d3ef28587f021026/LICENSE",
+    "author": "gradium",
+    "added": "2026-12-27",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "bytes": 11357,
+    "basis": "Apache-2.0",
+    "revision": "a924866d9e6e2ad91fc3c797d3ef28587f021026"
+  },
+  {
+    "path": "_documents/originals/paradee8/LICENSE",
+    "url": "https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1/raw/330617ad1f097b4f6b02c103e54b39006c090b45/LICENSE",
+    "author": "sahilmahendrakar",
+    "added": "2026-12-27",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358,
+    "basis": "Apache-2.0",
+    "revision": "330617ad1f097b4f6b02c103e54b39006c090b45"
+  },
+  {
+    "path": "_documents/originals/qwen38-27/LICENSE",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-27B/raw/37561816e66b5b9153b1b64c10968c18c1e6f4a0/LICENSE",
+    "author": "Qwen",
+    "added": "2026-12-27",
+    "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+    "bytes": 11544,
+    "basis": "Apache-2.0",
+    "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0"
+  },
+  {
+    "path": "_documents/originals/hy41/LICENSE",
+    "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/e08355106a4203e212bc512c809912a28d2509ff/LICENSE",
+    "author": "tencent",
+    "added": "2026-12-27",
+    "sha256": "52755a6786f2f4b83b48cd7246aa9e34f7aac98563e4e60808ab02390799fdbd",
+    "bytes": 13942,
+    "basis": "Tencent Hy License 1.0",
+    "revision": "e08355106a4203e212bc512c809912a28d2509ff"
   }
 ]
