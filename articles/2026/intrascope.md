@@ -32,12 +32,12 @@ revised: '2026-12-23'
 2026-11-09 · интервью · [2026-W46](../../weeks/2026-W46.md) · [Внедрения в компаниях](../../topics/04.md) · [Корпоративные продукты и ИТ](../../topics/06.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [Они делили один аккаунт ChatGPT, а потом создали собственный ИИ-стартап!](../../_documents/originals/neto/neto.ru.md) · перевод с сербского · 2 мин · [оригинал](../../_documents/originals/neto/neto.original.md)
 > - [Ваша команда получает ИИ. Ваша компания сохраняет контроль.](../../_documents/originals/intrascope/intrascope.ru.md) · перевод с английского · 11 мин · [оригинал](../../_documents/originals/intrascope/intrascope.original.md)
 > - [Intrascope](../../_documents/originals/intra-pks/intra-pks.ru.md) · перевод с английского · 2 мин · [оригинал](../../_documents/originals/intra-pks/intra-pks.original.md)
-> - Сербский стартап Intrascope разработал платформу управления ИИ · копии нет: сайт отклоняет загрузку (HTTP 403) · [на сайте](https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/)
+> - Сербский стартап Intrascope разработал платформу управления ИИ · копии нет · 28 декабря запрос вернул HTTP 403. Условия оплаты не установлены. Повторить прямую проверку · [на сайте](https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/)
 <!-- /read -->
 
 Белградский стартап Intrascope продаёт компаниям общую рабочую среду для разных ИИ-моделей с учётом расходов и прав доступа. Портал Netokracija 9 ноября анонсировал подкаст с основателем Владимиром Крстичем, а сайт компании описывает уже работающую версию 2.0 и тарифы. Для ИТ-директора это понятный класс продукта с открытой ценой. Независимых данных о нём пока нет.

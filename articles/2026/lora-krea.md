@@ -30,7 +30,7 @@ revised: '2026-12-28'
 2026-12-03 · публикация вторичного каталога · [2026-W49](../../weeks/2026-W49.md) · [Генеративные сервисы и LoRA](../../topics/03.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [BEAUTY NSWF — LoRA для Krea 2: бьюти и гламур эстетика](../../_documents/originals/nl-2250321/nl-2250321.original.md) · оригинал на русском
 > - [civitai.com/api/v1/models/2250321](../../_documents/feeds/metadata/ref-432f9a31cada.json) · исходные данные, JSON

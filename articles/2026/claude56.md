@@ -29,9 +29,9 @@ text_type: original_analysis_ru
 2026-12-21 · выпуск моделей · [2026-W52](../../weeks/2026-W52.md) · [Модели и веса](../../topics/02.md) · [Корпоративные продукты и ИТ](../../topics/06.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
-> - Introducing Claude Opus 5.6 and Claude Sonnet 5.6 · копии нет: адрес не сохранялся · [на сайте](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+> - Introducing Claude Opus 5.6 and Claude Sonnet 5.6 · копии нет · Текст прочитан. Право на открытую перепечатку не подтверждено · [на сайте](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 <!-- /read -->
 
 21 декабря Anthropic представила Claude Opus 5.6 и Claude Sonnet 5.6. Компания сохранила ставки за токены соответствующих предшественников и выбрала новый Sonnet для бесплатного тарифа на сайте. Для команд разработки особенно полезна оговорка о расходах на выполнение задания в Claude Code.

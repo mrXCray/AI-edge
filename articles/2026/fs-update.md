@@ -26,9 +26,9 @@ text_type: original_analysis_ru
 2026-12-22 · обновление продукта · [2026-W52](../../weeks/2026-W52.md) · [Корпоративные продукты и ИТ](../../topics/06.md) · [Внедрения в компаниях](../../topics/04.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
-> - The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra · копии нет: адрес не сохранялся · [на сайте](https://openai.com/index/chatgpt-financial-services-updates)
+> - The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra · копии нет · Текст прочитан. Право на открытую перепечатку не подтверждено · [на сайте](https://openai.com/index/chatgpt-financial-services-updates)
 <!-- /read -->
 
 22 декабря OpenAI описала обновление ChatGPT for Financial Services. Команды получили дополнительные способы подобрать компании для сравнения и обращаться к данным о частных фирмах и прогнозам аналитиков. Для владельца внедрения ключевая деталь скрыта в методике испытаний. Там материалы уже лежали перед моделью.

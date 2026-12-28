@@ -30,7 +30,7 @@ revised: '2026-12-21'
 2026-12-15 · дата работы · [2026-W51](../../weeks/2026-W51.md) · [Исследования и оборудование](../../topics/01.md) · [Модели и веса](../../topics/02.md) · [Корпоративные продукты и ИТ](../../topics/06.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [Apriel Agent Preview: эффективное дообучение корпоративных агентов](../../_documents/originals/apaper/apaper.ru.md) · перевод с английского · 83 мин · [оригинал, PDF](../../_documents/originals/apaper/apaper.original.pdf) · [Markdown](../../_documents/originals/apaper/apaper.text.md)
 > - [Коллекция весов и демонстрация агента](../../_documents/originals/apriel/apriel.original.md) · снимок ленты или каталога

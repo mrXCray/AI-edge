@@ -25,10 +25,10 @@ text_type: original_analysis_ru
 2026-12-22 · рассказ о внедрении · [2026-W52](../../weeks/2026-W52.md) · [Исследования и оборудование](../../topics/01.md) · [Внедрения в компаниях](../../topics/04.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
-> - Embedding-free topic discovery in Google Shopping · копии нет: адрес не сохранялся · [на сайте](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/)
-> - shop · PDF · копии нет: адрес не сохранялся · [на сайте](https://arxiv.org/pdf/2610.28797)
+> - Embedding-free topic discovery in Google Shopping · копии нет · Текст прочитан. Право на открытую перепечатку не подтверждено · [на сайте](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/)
+> - shop · PDF · копии нет · PDF прочитан. Издатель не подтвердил право выложить файл в публичном Git · [на сайте](https://arxiv.org/pdf/2610.28797)
 <!-- /read -->
 
 Покупатель ищет обувь для бега по мокрой тропе и отдельно упоминает поддержку стопы. Магазину полезно видеть спрос на каждое из этих свойств. Отдавать продавцу исходную фразу целиком рискованно. 22 декабря Google Research описала, как превращает такие запросы в статистику намерений в Merchant Center.

@@ -25,10 +25,10 @@ text_type: original_analysis_ru
 2026-12-21 · начало внедрения · [2026-W52](../../weeks/2026-W52.md) · [Безопасность и управление рисками](../../topics/05.md) · [Корпоративные продукты и ИТ](../../topics/06.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
-> - Bringing real-time security oversight to AI agents · копии нет: адрес не сохранялся · [на сайте](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
-> - security · PDF · копии нет: адрес не сохранялся · [на сайте](https://deepmind.google/documents/63/SecurityOversightAgent.pdf)
+> - Bringing real-time security oversight to AI agents · копии нет · Текст прочитан. Право на открытую перепечатку не подтверждено · [на сайте](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
+> - security · PDF · копии нет · PDF прочитан. Издатель не подтвердил право выложить файл в публичном Git · [на сайте](https://deepmind.google/documents/63/SecurityOversightAgent.pdf)
 <!-- /read -->
 
 21 декабря Google DeepMind сообщила о постепенном включении контроля действий в автоматическом режиме Antigravity и при исполнении кода в приложении Gemini. В техническом отчёте от 16 декабря есть важный для службы безопасности результат. Половина решений занимает меньше миллисекунды, хотя в среднем проверка длится больше секунды.

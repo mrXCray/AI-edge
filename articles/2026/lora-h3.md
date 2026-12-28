@@ -36,7 +36,7 @@ revised: '2026-12-28'
 2026-12-13 · публикации в каталоге 12 и 13 декабря · [2026-W50](../../weeks/2026-W50.md) · [Генеративные сервисы и LoRA](../../topics/03.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [LowPolyStyle — LoRA для MiniMax H3: 3D low-poly стиль](../../_documents/originals/nl-3054727/nl-3054727.original.md) · оригинал на русском
 > - [Cxy Kiss H3 — LoRA для MiniMax H3: сцены поцелуев в видео](../../_documents/originals/nl-3081769/nl-3081769.original.md) · оригинал на русском

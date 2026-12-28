@@ -32,7 +32,7 @@ revised: '2026-12-21'
 2026-11-23 · объявление сервиса · [2026-W48](../../weeks/2026-W48.md) · [Генеративные сервисы](../../topics/03.md) · [ИБ](../../topics/05.md) · [ИТ](../../topics/06.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [KIE NSFW Moderation (Kie.ai): проверка текста и изображений](../../_documents/originals/kie-moderation/kie-moderation.ru.md) · перевод с английского · 11 мин · [оригинал](../../_documents/originals/kie-moderation/kie-moderation.original.md)
 > - [Kie.ai · Журнал обновлений API](../../_documents/originals/kie-log/kie-log.original.md) · снимок ленты или каталога

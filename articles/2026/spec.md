@@ -27,7 +27,7 @@ revised: '2026-12-21'
 2026-11-24 · дата препринта · [2026-W48](../../weeks/2026-W48.md) · [Исследования и оборудование](../../topics/01.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [Spec-CoFrGeNet: репараметризация сетей на цепных дробях для стабильного и точного обучения](../../_documents/originals/specpaper/specpaper.ru.md) · перевод с английского · 55 мин · [оригинал, PDF](../../_documents/originals/specpaper/specpaper.original.pdf) · [Markdown](../../_documents/originals/specpaper/specpaper.text.md)
 > - [IBM открывает код нейронных сетей на основе цепных дробей](../../_documents/originals/ibm/ibm.ru.md) · перевод с английского · 6 мин · [оригинал](../../_documents/originals/ibm/ibm.original.md)

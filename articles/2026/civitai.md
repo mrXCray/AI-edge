@@ -28,7 +28,7 @@ revised: '2026-12-28'
 2026-11-12 · создание по метаданным CivArchive · [2026-W46](../../weeks/2026-W46.md) · [Генеративные сервисы и LoRA](../../topics/03.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [Карточка версии адаптера 3466796, пометка NSFW](../../_documents/originals/civarch/civarch.original.md) · снимок ленты или каталога
 > - [civitai.com/api/v1/model-versions/3466796](../../_documents/feeds/catalogs/civitai-first/3048834.json) · исходные данные, JSON

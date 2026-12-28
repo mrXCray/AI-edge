@@ -33,7 +33,7 @@ revised: '2026-12-21'
 2026-12-14 · релиз · [2026-W51](../../weeks/2026-W51.md) · [Исследования и оборудование](../../topics/01.md) · [Модели и веса](../../topics/02.md) · [Генеративные сервисы и LoRA](../../topics/03.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [DeepSeek-V4.1-Flash-1214: больше автономии, меньше усилий](../../_documents/originals/deep/deep.ru.md) · перевод с английского · 5 мин · [оригинал](../../_documents/originals/deep/deep.original.md)
 > - [DeepSeek-V4.1-Flash-1214](../../_documents/originals/deepm/deepm.ru.md) · перевод с английского · 4 мин · [оригинал](../../_documents/originals/deepm/deepm.original.md)

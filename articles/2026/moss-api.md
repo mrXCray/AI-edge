@@ -33,7 +33,7 @@ revised: '2026-12-21'
 2026-10-21 · подключение к сервису · [2026-W43](../../weeks/2026-W43.md) · [Генеративные сервисы и LoRA](../../topics/03.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [MOSS-Image](../../_llms/openmoss-team--moss-image-base/readme.ru.md) · перевод с английского · 12 мин · [оригинал](../../_llms/openmoss-team--moss-image-base/readme.md)
 > - [История изменений каталога, API и тарифов](../../_documents/originals/spicy/spicy.5c8fbd44e53f.original.md) · снимок ленты или каталога

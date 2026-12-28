@@ -39,7 +39,7 @@ revised: '2026-12-23'
 2026-11-26 · презентация проекта · [2026-W48](../../weeks/2026-W48.md) · [Исследования и оборудование](../../topics/01.md) · [Модели и веса](../../topics/02.md) · [Внедрения в компаниях](../../topics/04.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [Лента новостей проекта TESLA, ноябрь и начало декабря 2026 года](../../_documents/originals/doc-710dbed34865/doc-710dbed34865.ru.md) · перевод с сербского · 3 мин · [оригинал](../../_documents/originals/doc-710dbed34865/doc-710dbed34865.original.md)
 > - [TESLA: инструменты для сербского языка](../../_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.c40be237ae69.ru.md) · перевод с сербского · 3 мин · [оригинал](../../_documents/originals/doc-3e4fbe0ee32e/doc-3e4fbe0ee32e.c40be237ae69.original.md)

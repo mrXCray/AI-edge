@@ -28,11 +28,11 @@ text_type: original_analysis_ru
 2026-12-21 · публикация в ленте Apple · [2026-W52](../../weeks/2026-W52.md) · [Исследования и оборудование](../../topics/01.md) · [Модели и веса](../../topics/02.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [Как совместно обучать генеративный поиск и представления документов](../../_documents/originals/apple-match/apple-match.original.pdf) · оригинал, PDF, перевода пока нет · [Markdown](../../_documents/originals/apple-match/apple-match.text.md)
-> - It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning · копии нет: адрес не сохранялся · [на сайте](https://machinelearning.apple.com/research/co-evolving-generative-retriever)
-> - 2609.00638 · копии нет: адрес не сохранялся · [на сайте](https://arxiv.org/abs/2609.00638)
+> - It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning · копии нет · Страница Apple содержит описание и ссылку на статью. Полная работа сохранена отдельно · [на сайте](https://machinelearning.apple.com/research/co-evolving-generative-retriever)
+> - 2609.00638 · копии нет · адрес не сохранялся · [на сайте](https://arxiv.org/abs/2609.00638)
 <!-- /read -->
 
 21 декабря в исследовательской ленте Apple появилась работа CoGR о подборе кандидатов для поисковой выдачи. Первая версия препринта вышла ещё 1 сентября. Авторы предложили обучать два генератора ключевых слов так, чтобы формулировка пользователя и описание объекта встречались в обычном инвертированном индексе.

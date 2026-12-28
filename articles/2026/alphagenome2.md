@@ -29,10 +29,10 @@ text_type: original_analysis_ru
 2026-11-11 · исследование · [2026-W46](../../weeks/2026-W46.md) · [Исследования и оборудование](../../topics/01.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [AlphaGenome 2: предсказания для отдельных типов клеток](../../_documents/originals/alphagenome2/alphagenome2.ru.md) · перевод с английского · 12 мин · [оригинал](../../_documents/originals/alphagenome2/alphagenome2.original.md)
-> - alphagenome-ai-for-better-understanding-the-genome · копии нет: адрес не сохранялся · [на сайте](https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/)
+> - alphagenome-ai-for-better-understanding-the-genome · копии нет · адрес не сохранялся · [на сайте](https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/)
 <!-- /read -->
 
 Google DeepMind 11 ноября 2026 года выпустила AlphaGenome 2. Модель читает участок ДНК и предсказывает, как изменение одной буквы повлияет на конкретный тип клеток. Прежняя видела только среднее по ткани и пропускала то, что происходит, например, лишь в иммунных клетках кишечника.

@@ -388,13 +388,15 @@
       "retry-4-unverified-pages"
     ],
     "translations_cover": {
-      "full": 297,
-      "flawed": 1,
+      "full": 371,
       "readme": 1,
+      "flawed": 3,
       "abstract_kept_separately": 2
     },
     "incomplete_originals": [
-      "srs"
+      "srs",
+      "mesmer-tts",
+      "open-models-start"
     ],
     "openapi_memory": "_agent/translations/openapi-ru.json",
     "untranslated": {
@@ -519,7 +521,8 @@
     "f1f6da557d5ccd13662a8fc934858a4e4ff830fa",
     "c12774c42dd09c74e6c91cce811717af84f60ff6",
     "2130d2bc8ec23ff37d2c9e5324e1fa14baff25e6",
-    "82fef24021f4d16e94eecaba6eb759bc8e836c62"
+    "82fef24021f4d16e94eecaba6eb759bc8e836c62",
+    "680352eee2eca13f0b58c5b742ce7843fa63715e"
   ],
   "first_review_recheck": {
     "range": [

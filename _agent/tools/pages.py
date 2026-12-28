@@ -132,6 +132,8 @@ def put(text, name, block, where):
 
 
 # Registries
+import accept  # noqa: E402
+
 plan = read('_agent/translations/jobs.json')['jobs']
 jobs = {j['id']: j for j in plan}
 records = read('_agent/translations/capture.json')
@@ -251,6 +253,28 @@ def entries(urls, titles):
     return sorted(out, key=lambda e: ORDER[e['kind']])
 
 
+def translation_label(items):
+    """Deduplicate by original and count full texts using the same criteria as STATUS.md."""
+    translations = {e['key']: e for a in items for e in a['entries'] if e['kind'] == 'tr'}
+    counts = Counter('partial' if e['partial'] else accept.kind(e['job']) for e in translations.values())
+    labels = [('full', ('полный перевод', 'полных перевода', 'полных переводов')),
+              ('partial', ('частичный перевод', 'частичных перевода', 'частичных переводов')),
+              ('flawed', ('перевод с неполной копии', 'перевода с неполных копий', 'переводов с неполных копий')),
+              ('readme', ('сокращённый README', 'сокращённых README', 'сокращённых README')),
+              ('abstract', ('перевод аннотации', 'перевода аннотаций', 'переводов аннотаций')),
+              ('unchecked', ('перевод без сверки', 'перевода без сверки', 'переводов без сверки'))]
+    return ' · '.join(f'{counts[k]} {plural(counts[k], *label)}' for k, label in labels if k == 'full' or counts[k])
+
+
+def gap(u, r):
+    """Show the last recorded check even when there is no local file."""
+    access = overrides.get(u, {})
+    checked = (r or {}).get('checked') or (((r or {}).get('attempts') or [{}])[-1].get('at') or '')[:10]
+    if access.get('note') and (access.get('checked') or '') >= checked:
+        return clean(access['note']).rstrip('.'), access.get('checked') or checked or '—'
+    return clean(reason(r)), checked or '—'
+
+
 def line(e, base):
     L = lambda p: rel(p, base)
     k = e['kind']
@@ -260,9 +284,11 @@ def line(e, base):
         s = f"[{e['title']}]({L(e['tr'])}) · {'перевод части' if e['partial'] else 'перевод'}"
         s += f" с {lang}" if lang else ''
         s += ' · ' + reading(e['words'])
-        s += f" · [оригинал{', PDF' if pdf else ''}]({L(e['path'])})" if e['path'] else ''
+        label = {'fragment': 'фрагмент', 'truncated': 'неполный текст', 'boilerplate': 'служебная страница',
+                 'wrong-page': 'другая страница'}.get(e['verdict'], 'оригинал')
+        s += f" · [{label}{', PDF' if pdf else ''}]({L(e['path'])})" if e['path'] else ''
         s += f" · [Markdown]({L(e['text'])})" if e['text'] else ''
-        if e['partial'] and e['note']:
+        if e['partial'] and e['note'] and e['verdict'] not in BAD:
             s += ' · ' + e['note'].rstrip('.')
     elif k == 'ru':
         s = f"[{e['title']}]({L(e['path'])}) · оригинал на русском"
@@ -278,7 +304,8 @@ def line(e, base):
         s = f"{e['title']} · копия не хранится: {held[e['url']].get('note', 'права не подтверждены').rstrip('.')}"
         s += f" · [на сайте]({e['url']})"
     else:
-        s = f"{e['title']} · копии нет: {reason(e['record'])} · [на сайте]({e['url']})"
+        why, _ = gap(e['url'], e['record'])
+        s = f"{e['title']} · копии нет · {why} · [на сайте]({e['url']})"
     if k in ('tr', 'orig') and e['verdict'] in BAD:
         s += f" · {BAD[e['verdict']]}" + (f": {e['note'].rstrip('.')}" if e['note'] else '')
     return '- ' + s
@@ -289,7 +316,10 @@ def read_block(es, base, below):
     meta = len(es) - len(shown)
     if not shown and not meta:
         return ''
-    out = ['> **Читать полностью**', '>']
+    complete = shown and all(e['kind'] in ('ru', 'orig', 'tr') and e['verdict'] == 'complete'
+                             and (e['kind'] != 'tr' or (not e['partial'] and accept.kind(e['job']) == 'full'))
+                             for e in shown)
+    out = ['> **Читать полностью**' if complete else '> **Источники и переводы**', '>']
     out += ['> ' + line(e, base) for e in shown]
     if meta:
         out.append(f"> - Ещё {meta} {plural(meta, 'файл', 'файла', 'файлов')} с описаниями репозиториев и данными"
@@ -476,7 +506,6 @@ order = sorted(weeks)
 for i, w in enumerate(order):
     info = weeks[w]
     items = sorted(week_articles.get(w, []), key=lambda a: (a['topic'] or '99', str(a['meta']['date'])), reverse=False)
-    tr = {e['key'] for a in items for e in a['entries'] if e['kind'] == 'tr'}
     nav = ['[Книга](../README.md)', f'[Выпуск недели](../weeks/{w}.md)']
     if w in latest_update:
         nav.append(f'[Что нового](../updates/{latest_update[w]}.md)')
@@ -486,13 +515,13 @@ for i, w in enumerate(order):
     if i + 1 < len(order):
         nav.append(f'[{span(weeks[order[i + 1]]["period_start"], weeks[order[i + 1]]["period_end"])} →]({order[i + 1]}.md)')
     facts = [f'{len(items)} {plural(len(items), "разбор", "разбора", "разборов")}',
-             f'{len(tr)} {plural(len(tr), "полный перевод", "полных перевода", "полных переводов")} первоисточников']
+             translation_label(items)]
     facts += [f'[{num(n)} {plural(n, *label)}](../{link})' for label, n, link in week_row.get(w, [])]
     body = [f'# Дайджест недели · {span(info["period_start"], info["period_end"])}', '', ' · '.join(nav), '',
             '**' + ' · '.join(facts) + '.**' + (' Выпуск предварительный, неделя ещё дополняется.'
                                                  if info.get('status') == 'partial' else ''), '',
-            'Все разборы недели одним текстом, по разделам. Под каждым разбором ссылки на полный перевод и '
-            'оригинал. Страница собирается скриптом, исправления вносите в сами разборы.', '']
+            'Разборы сгруппированы по темам. Рядом с каждым указаны доступные оригиналы и переводы. '
+            'Если копии нет, приведена ссылка на источник.', '']
     by_topic = defaultdict(list)
     for a in items:
         by_topic[a['topic']].append(a)
@@ -572,7 +601,7 @@ written += page('updates/README.md', 'Обновления книги', '\n'.joi
 print('update notes written', written)
 
 # Status
-import accept, archive  # noqa: E402  (what a translation covers, the capture helpers)
+import archive  # noqa: E402
 
 extra = read('_agent/translations/extra.json')
 have = archive.known_copies({r['id']: r for r in records}, assets, plan + extra)
@@ -672,7 +701,7 @@ body = ['# Статус архива', '',
         f'| Разборы | {len(articles)} | {len(weeks)} {plural(len(weeks), "неделя", "недели", "недель")}, последняя '
         f'[{last}](weeks/{last}.md) {"открыта" if weeks[last].get("status") == "partial" else "закрыта"} |',
         f'| Цитируемые адреса | {len(cited)} | с копией {len(cited) - len(missing) - sum(map(len, held_cited.values()))}, без копии '
-        f'{len(missing)}, отложено по правам {sum(map(len, held_cited.values()))} |',
+        f'{len(missing)}. Отдельно приостановлена загрузка {sum(map(len, held_cited.values()))} адресов |',
         f'| Переводы на русский | {st["translated"]} | {accept.summary(covers)} Всего около '
         f'{num(round(tr_words, -3))} слов |',
         f'| Источники на русском | {st["russian"]} | перевод не нужен |',
@@ -697,8 +726,8 @@ body += ['', '«Источники» считаются по разборам н
          f'## Без копии · {len(missing)}', '', '| Адрес | Где цитируется | Причина | Проверено |', '| --- | --- | --- | --- |']
 for u, w in missing:
     r = rec_by_url.get(u)
-    when = (r or {}).get('checked') or ((r or {}).get('attempts') or [{}])[-1].get('at', '')[:10] or '—'
-    body.append(f'| [{clean(u.split("//")[-1])[:70]}]({u}) | {where(w)} | {reason(r)} | {when} |')
+    why, when = gap(u, r)
+    body.append(f'| [{clean(u.split("//")[-1])[:70]}]({u}) | {where(w)} | {why} | {when} |')
 if held_cited:
     body += ['', f'## Отложено по правам · {len(held_cited)}', '', '| Источник | Адреса | Почему |', '| --- | --- | --- |']
     body += [f'| {where(w)} | ' + ' · '.join(f'[{clean(u.split("//")[-1])}]({u})' for u in us)
@@ -739,17 +768,17 @@ if news:
         ('Разборы', ('разбор', 'разбора', 'разборов')), ('Переводы на русский', ('перевод', 'перевода', 'переводов')),
         ('Копии оригиналов', ('копия оригинала', 'копии оригиналов', 'копий оригиналов')),
         ('Карточки Hugging Face', ('карточка HF', 'карточки HF', 'карточек HF'))) if c[k]['A']]
-    n, nt = len(week_articles.get(last, [])), len({e['key'] for a in week_articles.get(last, []) for e in a['entries']
-                                                   if e['kind'] == 'tr'})
+    latest = week_articles.get(last, [])
+    n = len(latest)
     first = weeks[sorted(weeks)[0]]['period_start']
     block = '\n'.join([
         '<!-- latest -->',
         f'**{span(first, weeks[last]["period_end"])}** · обновляется по понедельникам · последнее обновление '
         f'{day(updates[-1]["date"])}', '', '## Читать', '',
         f'- **[Дайджест недели · {span(weeks[last]["period_start"], weeks[last]["period_end"])}](digest/{last}.md)**. '
-        f'{n} {plural(n, "разбор", "разбора", "разборов")} одним текстом, под каждым ссылки на полные переводы '
-        f'первоисточников, их {nt}.' + (' Неделя ещё дополняется.' if weeks[last].get('status') == 'partial' else '')
-        + (f' Предыдущая неделя закрыта: [{span(weeks[order[-2]]["period_start"], weeks[order[-2]]["period_end"])}]'
+        f'{n} {plural(n, "разбор", "разбора", "разборов")} · {translation_label(latest)}.'
+        + (' Выпуск ещё дополняется.' if weeks[last].get('status') == 'partial' else '')
+        + (f' Предыдущий выпуск · [{span(weeks[order[-2]]["period_start"], weeks[order[-2]]["period_end"])}]'
            f'(digest/{order[-2]}.md), {len(week_articles.get(order[-2], []))} '
            f'{plural(len(week_articles.get(order[-2], [])), "разбор", "разбора", "разборов")}.'
            if weeks[last].get('status') == 'partial' and len(order) > 1 else ''),

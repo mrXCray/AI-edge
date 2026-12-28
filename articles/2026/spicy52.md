@@ -26,7 +26,7 @@ text_type: original_analysis_ru
 2026-12-23 · изменение интерфейса · [2026-W52](../../weeks/2026-W52.md) · [Генеративные сервисы и LoRA](../../topics/03.md) · [Корпоративные продукты и ИТ](../../topics/06.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [Changelog](../../_documents/originals/spicy/spicy.5c8fbd44e53f.original.md) · снимок ленты или каталога
 <!-- /read -->

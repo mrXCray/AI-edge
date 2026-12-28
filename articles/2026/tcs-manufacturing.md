@@ -30,13 +30,13 @@ revised: '2026-12-23'
 2026-12-16 · публикация исследования TCS и AMD · [2026-W51](../../weeks/2026-W51.md) · [Внедрения в компаниях](../../topics/04.md) · [Корпоративные продукты и ИТ](../../topics/06.md)
 
 <!-- read -->
-> **Читать полностью**
+> **Источники и переводы**
 >
 > - [Исследование TCS: у 86% производителей, применяющих ИИ, выросла маржа](../../_documents/originals/tcs-hi/tcs-hi.ru.md) · перевод с хинди · 3 мин · [оригинал](../../_documents/originals/tcs-hi/tcs-hi.original.md)
 > - [Исследование TCS: у 86% производителей с ИИ в производстве выросла маржа](../../_documents/originals/tcs-psu/tcs-psu.ru.md) · перевод с английского · 3 мин · [оригинал](../../_documents/originals/tcs-psu/tcs-psu.original.md)
 > - [Промышленный ИИ и прибыль: 86% производителей с ИИ в производстве сообщают о росте операционной маржи. Исследование TCS и AMD](../../_documents/originals/tcs-cxo/tcs-cxo.ru.md) · перевод с английского · 3 мин · [оригинал](../../_documents/originals/tcs-cxo/tcs-cxo.original.md)
-> - Рост маржи у 86% опрошенных производителей с ИИ в производстве · копии нет: сайт отклоняет загрузку (HTTP 403) · [на сайте](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains)
-> - Исследование готовности промышленности к будущему, 2026 · копии нет: сайт отклоняет загрузку (HTTP 403) · [на сайте](https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf)
+> - Рост маржи у 86% опрошенных производителей с ИИ в производстве · копии нет · 28 декабря запрос вернул HTTP 403. Условия оплаты не установлены. Повторить прямую проверку · [на сайте](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains)
+> - Исследование готовности промышленности к будущему, 2026 · копии нет · 28 декабря запрос вернул HTTP 403. Условия оплаты не установлены. Повторить прямую проверку · [на сайте](https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf)
 <!-- /read -->
 
 Tata Consultancy Services (TCS) и AMD 16 декабря опубликовали опрос 302 руководителей промышленных предприятий: 86% тех, кто уже применяет ИИ, сообщили о росте операционной маржи минимум на один процентный пункт за год. Для ИТ-директора важнее второй вывод тех же материалов: лишь 14% опрошенных сказали, что не менее 75% подходящих проектов в срок достигли финансовых целей.
