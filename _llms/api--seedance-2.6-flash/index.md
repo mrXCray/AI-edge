@@ -31,10 +31,15 @@ history:
   provider: SpicyAPI
   version: 2026.12.20.1
   detail: Пять режимов видео, тарификация по длительности
+- date: '2026-12-22'
+  event: provider_update
+  provider: Kie.ai
+  detail: Маршрут bytedance/seedance-2-6-flash. Дата по проверке журнала от 23 декабря в очереди. Повторная сверка по открытой локализации подтвердила маршрут, весь свежий журнал получить не удалось.
 sources:
 - https://kovapi.com/new
 - https://kovapi.com/new.json
 - https://spicyapi.ai/changelog
+- https://kie.ai/changelog
 tags:
 - models
 - media
@@ -57,3 +62,5 @@ added: '2026-12-21'
 - 2026-12-19 · [Два маршрута Seedance 2.6 в календаре KovAPI](../../articles/2026/kov-seedance.md)
 
 [Неделя](../../weeks/2026-W51.md) · [Журнал](../../catalog/services/2026-W51.md) · [KovAPI](../../_sources/kov.md) · [SpicyAPI](../../_sources/spicy.md)
+
+2026-12-22 · [Kie.ai](../../catalog/services/2026-W52.md) · Маршрут bytedance/seedance-2-6-flash. Дата по проверке журнала от 23 декабря в очереди. Повторная сверка по открытой локализации подтвердила маршрут, весь свежий журнал получить не удалось.

@@ -27,14 +27,19 @@ history:
 - date: '2026-09-28'
   event: provider_update
   provider: Kie.ai
-  detail: 'Выразительный синтез речи с настройкой тона, темпа и произношения, один или несколько голосов.'
+  detail: Выразительный синтез речи с настройкой тона, темпа и произношения, один или несколько голосов.
 - date: '2026-09-23'
   event: related_publication
   note: articles/2026/gemini-voice.md
+- date: '2026-12-22'
+  event: provider_update
+  provider: KovAPI
+  detail: Доступно 30 голосов. Площадка указала $0,015 за запрос. Ограничение длины проверить отдельно.
 sources:
 - https://spicyapi.ai/changelog
 - https://kie.ai/changelog
 - https://docs.kie.ai/market/google/gemini-3-8-flash-tts
+- https://kovapi.com/new.json
 tags:
 - models
 - catalog
@@ -58,3 +63,5 @@ providers:
 ## Упоминания и исследования
 
 - 2026-09-23 · [Gemini 3.8 получила голоса на заказ и говорящее лицо, а чужой голос копирует только с записанного согласия](../../articles/2026/gemini-voice.md)
+
+2026-12-22 · [KovAPI](../../catalog/services/2026-W52.md) · Доступно 30 голосов. Площадка указала $0,015 за запрос. Ограничение длины проверить отдельно.

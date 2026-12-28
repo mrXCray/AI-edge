@@ -1,0 +1,29 @@
+---
+kind: "model"
+id: "civitai--3091286"
+name: "1960s Mid-Century Technical Screenprint Posters ｜ Krea 2 Raw"
+title: "1960s Mid-Century Technical Screenprint Posters ｜ Krea 2 Raw"
+author: "blip"
+info_url: "https://civitai.com/models/3091286"
+research: []
+repositories: ["https://civitai.com/models/3091286"]
+parameters: null
+purpose: "Адаптер LoRA"
+modalities: {"input":[],"output":[]}
+weights: [{"version_id":3528691,"format":"SafeTensor","sha256":"A7F62F76192A27878C7A14E96C8D5B5AAD1700263FECBB0132DD519A2A06811C"}]
+history: [{"date":"2026-12-23","utc":"2026-12-23T02:00:00.000Z","event":"version_published","version_id":3528691,"version":"v1.0 (Krea 2 Raw)","base":"Krea 2","availability":"Public"}]
+sources: ["https://civitai.com/models/3091286"]
+tags: ["models","catalog","media","lora"]
+added: "2026-12-27"
+status: "catalog"
+civitai_id: 3091286
+feed_page: 26
+---
+
+# 1960s Mid-Century Technical Screenprint Posters ｜ Krea 2 Raw
+
+Адаптер LoRA · [Источник](../../_sources/civitai-w52.md). Хеши весов указаны площадкой. Файлы и примеры не загружались.
+
+## [Версии W52](../../catalog/models/civitai-W52.md)
+
+- 2026-12-23 · [Версия 3528691](https://civitai.com/models/3091286?modelVersionId=3528691) · Krea 2 · Public

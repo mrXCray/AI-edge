@@ -4,6 +4,7 @@ title: Ежедневный указатель работ по обработк�
 added: '2026-12-19'
 author: monologg / NLP ArXiv Daily
 sources:
+- https://github.com/monologg/nlp-arxiv-daily/blob/09b651c08665beb6a12657e923ada3873dec911c/docs/nlp-arxiv-daily-web.json
 - https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-09.json
 - https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-10.json
 - https://github.com/monologg/nlp-arxiv-daily/blob/a79c3d66abcf2ec7e65d520d869bc3cafa2c8a22/docs/archive-web/2026-11.json
@@ -54,5 +55,9 @@ tags:
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [JSON · 2026-09.json](../_documents/feeds/catalogs/2026-09.json) · [JSON · 2026-10.json](../_documents/feeds/catalogs/2026-10.json) · [JSON · 2026-11.json](../_documents/feeds/catalogs/2026-11.json) · [JSON · nlp-arxiv-daily-web.json](../_documents/feeds/catalogs/nlp-arxiv-daily-web.json) · [JSON · nlp-arxiv-daily-web.json](../_documents/feeds/catalogs/8f689f52a8c5/nlp-arxiv-daily-web.json)
+[github.com](github.com.md) · [JSON · 2026-09.json](../_documents/feeds/catalogs/2026-09.json) · [JSON · 2026-10.json](../_documents/feeds/catalogs/2026-10.json) · [JSON · 2026-11.json](../_documents/feeds/catalogs/2026-11.json) · [JSON · nlp-arxiv-daily-web.json](../_documents/feeds/catalogs/nlp-arxiv-daily-web.json) · [JSON · nlp-arxiv-daily-web.json](../_documents/feeds/catalogs/8f689f52a8c5/nlp-arxiv-daily-web.json) · [JSON · nlp-arxiv-daily-web.json](../_documents/feeds/catalogs/09b651c08665/nlp-arxiv-daily-web.json)
 <!-- /source-ledger -->
+
+## Сверка 27 декабря
+
+[W52](../catalog/papers/2026-W52.md) · 1 файлов. Ревизия `09b651c08665beb6a12657e923ada3873dec911c`. Дата в тематической подборке может относиться к обновлению.

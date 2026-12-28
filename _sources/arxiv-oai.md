@@ -37,3 +37,7 @@ arXiv отдаёт библиографию всех работ по откры�
 
 [info.arxiv.org](info.arxiv.org.md) · [oaipmh.arxiv.org](oaipmh.arxiv.org.md) · [JSON · oai](../_documents/feeds/catalogs/arxiv-20261223/w51.json) · [Снимок · index.html](../_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.original.md) · [Перевод](../_documents/originals/doc-e76e6de141f2/doc-e76e6de141f2.ru.md)
 <!-- /source-ledger -->
+
+## [W52](../catalog/papers/2026-W52.md)
+
+10 XML-страниц, 10914 записей до фильтрации. [Хеши](../_agent/log/2026-12-27-oai.json) · [сводные метаданные](../_documents/feeds/catalogs/arxiv-20261227/w52.json).

@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Разработчики моделей  
 **Страна или язык** · США  
-**Сайты** · [machinelearning.apple.com](https://machinelearning.apple.com)
+**Сайты** · [machinelearning.apple.com](../_sources/machinelearning.apple.com.md)
 
 ## Как читать
 
@@ -29,6 +29,8 @@ generated_by: publishers.py
 | --- | --- | --- |
 | [Apple Machine Learning Research](https://machinelearning.apple.com/rss.xml) | исследования | — |
 
-## В книге · 0
+## В книге · 1
 
-Отдельных карточек пока нет. Издатель подключён к еженедельному поиску.
+| Дата | Источник | Разборы |
+| --- | --- | --- |
+| 2026-12-21 | [Как совместно обучать генеративный поиск и представления документов](../_sources/apple-match.md) | — |

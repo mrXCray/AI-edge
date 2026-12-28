@@ -1,0 +1,4813 @@
+---
+kind: index
+title: Ранние работы в выдаче W52
+added: '2026-12-27'
+sources:
+- https://oaipmh.arxiv.org/oai
+- https://github.com/monologg/nlp-arxiv-daily/blob/09b651c08665beb6a12657e923ada3873dec911c/docs/nlp-arxiv-daily-web.json
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/3D-Reconstruction.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/Gaussian-Splatting.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/Image-Matching.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/NeRF.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/SFM.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/SLAM.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/VLA-and-VLN.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/Visual-Localization.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/World-Model.md
+tags:
+- catalog
+- research
+---
+
+# Совпадения со старыми неделями и спорные даты
+
+[Правило учёта](2026-W52.md). Число в начале строки относится к записи в выгрузке.
+
+- 2026-12-25 · [0912.0238](https://arxiv.org/abs/0912.0238) · Spectral Ranking · cs.IR, cs.SI, physics.soc-ph · oai
+- 2026-12-25 · [1404.3325](https://arxiv.org/abs/1404.3325) · A Weighted Correlation Index for Rankings with Ties · cs.SI, cs.IR · oai
+- 2026-12-22 · [1704.02801](https://arxiv.org/abs/1704.02801) · Bayesian Inference of Individualized Treatment Effects using Multi-task Gaussian Processes · cs.LG · oai
+- 2026-12-21 · [1808.08877](https://arxiv.org/abs/1808.08877) · Piecewise Linear Approximation in Data Streaming: Algorithmic Implementations and Experimental Analysis · cs.DC · oai
+- 2026-12-22 · [1810.13306](https://arxiv.org/abs/1810.13306) · Automated Machine Learning: From Model-Centric Optimization to AI Workflow Automation · cs.AI, cs.LG, stat.ML · oai
+- 2026-12-25 · [1901.08925](https://arxiv.org/abs/1901.08925) · Combinatorial Q-Learning for Dou Di Zhu · cs.LG, cs.AI, stat.ML · oai
+- 2026-12-22 · [1909.03550](https://arxiv.org/abs/1909.03550) · Lecture Notes: Optimization for Machine Learning · cs.LG, stat.ML · oai
+- 2026-12-23 · [1909.05207](https://arxiv.org/abs/1909.05207) · Introduction to Online Convex Optimization · cs.LG, math.OC, stat.ML · oai
+- 2026-12-25 · [1911.05580](https://arxiv.org/abs/1911.05580) · ANOVA Gaussian process modeling for high-dimensional stochastic computational models · cs.CE · oai
+- 2026-12-22 · [2005.08844](https://arxiv.org/abs/2005.08844) · Advanced Policies: A First-Principles Path from Policy Gradient to Q-Learning · cs.LG, stat.ML · oai
+- 2026-12-25 · [2006.12024](https://arxiv.org/abs/2006.12024) · Bayesian Neural Networks: An Introduction and Survey · stat.ML, cs.LG · oai
+- 2026-12-22 · [2008.12846](https://arxiv.org/abs/2008.12846) · Formal Methods for An Iterated Volunteer's Dilemma · cs.MA, cs.GT · oai
+- 2026-12-21 · [2010.06101](https://arxiv.org/abs/2010.06101) · Machine learning for the diagnosis of Parkinson's disease: A systematic review · cs.LG, stat.ML · oai
+- 2026-12-25 · [2011.12001](https://arxiv.org/abs/2011.12001) · Canonical Voting: Towards Robust Oriented Bounding Box Detection in 3D Scenes · cs.CV · oai
+- 2026-12-22 · [2012.01780](https://arxiv.org/abs/2012.01780) · Neural Contextual Bandits with Deep Representation and Shallow Exploration · cs.LG, stat.ML · oai
+- 2026-12-22 · [2102.06800](https://arxiv.org/abs/2102.06800) · Reinforcement Learning For Data Poisoning on Graph Neural Networks · cs.LG, cs.AI, cs.CR · oai
+- 2026-12-23 · [2102.13069](https://arxiv.org/abs/2102.13069) · Proof of the Contiguity Conjecture and Lognormal Limit for the Symmetric Perceptron · math.PR, math-ph, math.MP, stat.ML · oai
+- 2026-12-22 · [2103.04807](https://arxiv.org/abs/2103.04807) · PyRCN: A Toolbox for Exploration and Application of Reservoir Computing Networks · cs.LG · oai
+- 2026-12-25 · [2103.10114](https://arxiv.org/abs/2103.10114) · AGCM-3DLF: Accelerating Atmospheric General Circulation Model via 3D Parallelization and Leap-Format · cs.DC · oai
+- 2026-12-24 · [2104.05554](https://arxiv.org/abs/2104.05554) · On Analyzing Churn Prediction in Mobile Games · cs.LG · oai
+- 2026-12-24 · [2104.05571](https://arxiv.org/abs/2104.05571) · Using a Neural Network to Detect Anomalies given an N-gram Profile · cs.CR, cs.LG · oai
+- 2026-12-23 · [2105.01404](https://arxiv.org/abs/2105.01404) · TimeGym: What Can Your Forecaster Learn, and What Is Broken? · cs.LG · [код](https://github.com/diogoseca/timegym) · oai
+- 2026-12-23 · [2106.15979](https://arxiv.org/abs/2106.15979) · Hypothetical Expected Utility · econ.TH, cs.AI · oai
+- 2026-12-22 · [2107.11892](https://arxiv.org/abs/2107.11892) · A brief note on understanding neural networks as Gaussian processes · cs.LG, cs.CE, stat.ML · oai
+- 2026-12-24 · [2109.01439](https://arxiv.org/abs/2109.01439) · Continuous Tasks and the Chromatic Simplicial Approximation Theorem · cs.DC, math.AT · oai
+- 2026-12-22 · [2111.13723](https://arxiv.org/abs/2111.13723) · SARS-CoV-2 Dissemination using a Network of the United States Counties · cs.SI, cs.LG, physics.soc-ph · oai
+- 2026-12-25 · [2112.01517](https://arxiv.org/abs/2112.01517) · Efficient Neural Radiance Fields for Interactive Free-viewpoint Video · cs.CV · oai
+- 2026-12-21 · [2112.15352](https://arxiv.org/abs/2112.15352) · Intention Adaptive Graph Neural Network for Category-aware Session-based Recommendation · cs.IR · oai
+- 2026-12-24 · [2201.08582](https://arxiv.org/abs/2201.08582) · SegTransVAE: Hybrid CNN -- Transformer with Regularization for medical image segmentation · eess.IV, cs.CV · oai
+- 2026-12-25 · [2201.12091](https://arxiv.org/abs/2201.12091) · Linear Adversarial Concept Erasure · cs.LG, cs.CL · oai
+- 2026-12-25 · [2201.12191](https://arxiv.org/abs/2201.12191) · Kernelized Concept Erasure · cs.LG, cs.CL · oai
+- 2026-12-24 · [2203.15884](https://arxiv.org/abs/2203.15884) · Centric Autoencoders: Radius-Based Anomaly Detection through Radial Deformations of Feature Space · cs.LG, cs.AI · oai
+- 2026-12-25 · [2208.00335](https://arxiv.org/abs/2208.00335) · Interpretable Machine Learning: Can the EnglishLike Programming Language be the Future of ChatIPC and ChatIPCv2? · cs.LG · oai
+- 2026-12-22 · [2209.01256](https://arxiv.org/abs/2209.01256) · A PDE approach for regret bounds under partial monitoring · math.PR, cs.LG, math.OC · oai
+- 2026-12-25 · [2210.10012](https://arxiv.org/abs/2210.10012) · Log-linear Guardedness and its Implications · cs.LG, cs.CL · oai
+- 2026-12-24 · [2211.02989](https://arxiv.org/abs/2211.02989) · A Comprehensive Survey of Regression Based Loss Functions for Time Series Forecasting · cs.LG, cs.AI · oai
+- 2026-12-23 · [2211.11179](https://arxiv.org/abs/2211.11179) · Spatio-temporal point processes with deep non-stationary kernels · cs.LG, stat.ML · oai
+- 2026-12-25 · [2211.13312](https://arxiv.org/abs/2211.13312) · A Moment-Matching Approach to Testable Learning and a New Characterization of Rademacher Complexity · cs.LG, cs.CC, stat.ML · oai
+- 2026-12-22 · [2211.15977](https://arxiv.org/abs/2211.15977) · One is All: Bridging the Gap Between Neural Radiance Fields Architectures with Progressive Volume Distillation · cs.CV · oai
+- 2026-12-25 · [2212.08990](https://arxiv.org/abs/2212.08990) · Plankton-FL: Exploration of Federated Learning for Privacy-Preserving Training of Deep Neural Networks for Phytoplankton Classification · cs.LG, cs.CR, cs.CV · oai
+- 2026-12-25 · [2301.01201](https://arxiv.org/abs/2301.01201) · Uncertainty in Real-Time Semantic Segmentation on Embedded Systems · cs.CV, cs.LG, eess.IV · oai
+- 2026-12-22 · [2302.08642](https://arxiv.org/abs/2302.08642) · Subjective Vertical Conflict Model with Visual Vertical: Predicting Motion Sickness on Autonomous Personal Mobility Vehicles · cs.HC · oai
+- 2026-12-24 · [2303.04956](https://arxiv.org/abs/2303.04956) · Time-Dependent Blackwell Approachability and Application to Absorbing Games · math.OC, cs.GT, cs.LG · oai
+- 2026-12-25 · [2303.10371](https://arxiv.org/abs/2303.10371) · Geometric Imbalance in Semi-Supervised Node Classification · cs.LG · oai
+- 2026-12-23 · [2303.12497](https://arxiv.org/abs/2303.12497) · Lower Bounds on the Bayesian Risk via Information Measures · cs.IT, cs.LG, math.IT · oai
+- 2026-12-22 · [2303.17907](https://arxiv.org/abs/2303.17907) · Predictive Context-Awareness for Full-Immersive Multiuser Virtual Reality with Redirected Walking · cs.NI, cs.LG · oai
+- 2026-12-22 · [2304.04012](https://arxiv.org/abs/2304.04012) · Progressive Volume Distillation with Active Learning for Efficient NeRF Architecture Conversion · cs.CV · oai
+- 2026-12-25 · [2305.08810](https://arxiv.org/abs/2305.08810) · AutoRecon: Automated 3D Object Discovery and Reconstruction · cs.CV · oai
+- 2026-12-22 · [2305.15925](https://arxiv.org/abs/2305.15925) · On the Identifiability of Switching Dynamical Systems · stat.ML, cs.LG · oai
+- 2026-12-24 · [2305.19303](https://arxiv.org/abs/2305.19303) · MAGNet: Motif-Agnostic Generation of Molecules from Scaffolds · physics.chem-ph, cs.LG · oai
+- 2026-12-23 · [2306.00275](https://arxiv.org/abs/2306.00275) · A Comprehensive Survey of Orbital Edge Computing: Systems, Applications, and Algorithms · cs.DC · oai
+- 2026-12-22 · [2306.02415](https://arxiv.org/abs/2306.02415) · Biologically-Motivated Learning Model for Instructed Visual Processing · cs.AI · oai
+- 2026-12-21 · [2306.03928](https://arxiv.org/abs/2306.03928) · Designing Decision Support Systems Using Counterfactual Prediction Sets · cs.LG, cs.CY, cs.HC, stat.ME, stat.ML · [код](https://github.com/Human-Centric-Machine-Learning/counterfactual-prediction-sets) · oai
+- 2026-12-25 · [2306.07970](https://arxiv.org/abs/2306.07970) · Neural Scene Chronology · cs.CV · oai
+- 2026-12-24 · [2306.10782](https://arxiv.org/abs/2306.10782) · PartSLAM: Unsupervised Part-based Scene Modeling for Fast Succinct Map Matching · cs.CV, cs.RO · oai
+- 2026-12-23 · [2306.17426](https://arxiv.org/abs/2306.17426) · Leveraging Watch-time Feedback for Short-Video Recommendations: A Causal Labeling Framework · cs.IR · oai
+- 2026-12-23 · [2307.02147](https://arxiv.org/abs/2307.02147) · Recommendation Unlearning via Influence Function · cs.IR · oai
+- 2026-12-22 · [2307.04042](https://arxiv.org/abs/2307.04042) · Sup-Norm Convergence of Deep Neural Network Estimators for Nonparametric Regression by Adversarial Training · stat.ML, cs.LG · oai
+- 2026-12-22 · [2307.05551](https://arxiv.org/abs/2307.05551) · Graph Neural Networks as an Enabler of Terahertz-based Flow-guided Nanoscale Localization over Highly Erroneous Raw Data · cs.LG, cs.ET, cs.NI · oai
+- 2026-12-23 · [2307.11962](https://arxiv.org/abs/2307.11962) · MIMONet: Multi-Input Multi-Output On-Robot Deep Learning · cs.RO, cs.CV · oai
+- 2026-12-25 · [2307.13567](https://arxiv.org/abs/2307.13567) · Mystique: Deconstructing SVG Charts for Layout Reuse · cs.HC, cs.CV · oai
+- 2026-12-23 · [2308.02681](https://arxiv.org/abs/2308.02681) · MARTA Reach: Toward an On-Demand Multimodal Transit System in Atlanta · cs.CY · oai
+- 2026-12-24 · [2308.09193](https://arxiv.org/abs/2308.09193) · A Comparative Study of Text Embedding Models for Semantic Text Similarity in Bug Reports · cs.SE, cs.CL, cs.LG · oai
+- 2026-12-25 · [2308.09802](https://arxiv.org/abs/2308.09802) · WHATSNEXT: Guidance-enriched Exploratory Data Analysis with Interactive, Low-Code Notebooks · cs.HC · oai
+- 2026-12-22 · [2309.04917](https://arxiv.org/abs/2309.04917) · Editing 3D Scenes via Text Prompts without Retraining · cs.CV · oai
+- 2026-12-24 · [2309.04918](https://arxiv.org/abs/2309.04918) · Global Message Ordering using Distributed Kafka Clusters · cs.DC, cs.SE · oai
+- 2026-12-25 · [2310.03718](https://arxiv.org/abs/2310.03718) · Constraint-Conditioned Policy Optimization for Versatile Safe Reinforcement Learning · cs.LG, cs.AI · oai
+- 2026-12-25 · [2310.03977](https://arxiv.org/abs/2310.03977) · Perfect Alignment May be Poisonous to Graph Contrastive Learning · cs.LG, cs.AI · oai
+- 2026-12-21 · [2310.06272](https://arxiv.org/abs/2310.06272) · Let Models Speak Ciphers: Multiagent Debate through Embeddings · cs.CL, cs.AI, cs.LG · oai
+- 2026-12-24 · [2310.08585](https://arxiv.org/abs/2310.08585) · Im4D: High-Fidelity and Real-Time Novel View Synthesis for Dynamic Scenes · cs.CV · oai
+- 2026-12-24 · [2310.09462](https://arxiv.org/abs/2310.09462) · A Framework for Empowering Reinforcement Learning Agents with Causal Analysis: Improving Automated Cryptocurrency Trading · cs.AI, cs.LG · oai
+- 2026-12-22 · [2310.10330](https://arxiv.org/abs/2310.10330) · Unlocking Metasurface Practicality for B5G Networks: AI-assisted RIS Planning · cs.NI, cs.AI, eess.SP · oai
+- 2026-12-22 · [2310.16189](https://arxiv.org/abs/2310.16189) · Extended Set-based Tasks for Multi-task Execution and Prioritization · eess.SY, cs.RO, cs.SY, math.OC · oai
+- 2026-12-25 · [2310.18765](https://arxiv.org/abs/2310.18765) · Rethinking Semi-Supervised Imbalanced Node Classification from Bias-Variance Decomposition · cs.LG · oai
+- 2026-12-22 · [2310.18897](https://arxiv.org/abs/2310.18897) · Conservative and entropy-constrained neural subgrid closures for discontinuous Galerkin discretizations of the compressible Navier--Stokes equations · physics.flu-dyn, cs.LG, cs.NA, math.NA · oai
+- 2026-12-22 · [2310.20265](https://arxiv.org/abs/2310.20265) · Low-Dose CT Image Enhancement Using Deep Learning · eess.IV, cs.CV · oai
+- 2026-12-21 · [2311.06690](https://arxiv.org/abs/2311.06690) · Agnostic Membership Query Learning with Nontrivial Savings: New Results, Techniques · cs.LG, cs.CC, stat.ML · oai
+- 2026-12-21 · [2311.09989](https://arxiv.org/abs/2311.09989) · Xputer: Bridging Data Gaps with NMF, XGBoost, and a Streamlined GUI Experience · cs.LG, q-bio.QM, stat.ME · oai
+- 2026-12-24 · [2312.01904](https://arxiv.org/abs/2312.01904) · Unsupervised Anomaly Detection in Medical Imaging using Aggregated Normative Diffusion · cs.CV, cs.LG, eess.IV · oai
+- 2026-12-24 · [2312.02998](https://arxiv.org/abs/2312.02998) · Personality of AI · cs.HC, cs.AI · oai
+- 2026-12-21 · [2312.09488](https://arxiv.org/abs/2312.09488) · Self-calibrated $B_1^+$ and $B_0$ Field Inhomogeneities Estimation (SAFE) in 3D Magnetic Resonance Fingerprinting · eess.IV, cs.LG, physics.med-ph · oai
+- 2026-12-23 · [2312.10947](https://arxiv.org/abs/2312.10947) · LabelCraft: Empowering Short Video Recommendations with Automated Label Crafting · cs.IR · oai
+- 2026-12-23 · [2312.15127](https://arxiv.org/abs/2312.15127) · Gradient Shaping for Multi-Constraint Safe Reinforcement Learning · cs.LG · oai
+- 2026-12-24 · [2312.16015](https://arxiv.org/abs/2312.16015) · A Comprehensive Survey of Evaluation Techniques for Recommendation Systems · cs.IR, cs.AI, cs.LG · oai
+- 2026-12-24 · [2401.07390](https://arxiv.org/abs/2401.07390) · Knee or ROC · cs.LG, cs.CV · oai
+- 2026-12-24 · [2401.15767](https://arxiv.org/abs/2401.15767) · LEACH-RLC: Enhancing IoT Data Transmission with Optimized Clustering and Reinforcement Learning · cs.NI, cs.LG · oai
+- 2026-12-22 · [2401.17791](https://arxiv.org/abs/2401.17791) · Graph Transformers without Explicit Positional Encodings: Eigenformer Revisited · cs.LG, cs.AI · [код](https://github.com/ayushgarg70/eigenformer-revisited) · oai
+- 2026-12-24 · [2402.01207](https://arxiv.org/abs/2402.01207) · Efficient Causal Graph Discovery Using Large Language Models · cs.LG, cs.AI, stat.ME · oai
+- 2026-12-22 · [2402.01968](https://arxiv.org/abs/2402.01968) · A Comprehensive Survey on Context-Aware Multi-Agent Systems: Techniques, Applications, Challenges and Future Directions · cs.MA, cs.AI, cs.LG · oai
+- 2026-12-22 · [2402.03887](https://arxiv.org/abs/2402.03887) · Shifting social norms as a driving force for linguistic change: Struggles about language and gender in the German Bundestag · cs.CL · oai
+- 2026-12-22 · [2402.06196](https://arxiv.org/abs/2402.06196) · Large Language Models: A Survey · cs.CL, cs.AI · oai
+- 2026-12-23 · [2402.08429](https://arxiv.org/abs/2402.08429) · Is 3-(F)WL Enough to Distinguish All 3D Graphs? · cs.OH, cs.AI · oai
+- 2026-12-23 · [2402.09004](https://arxiv.org/abs/2402.09004) · STAG: Structural Test-time Alignment of Gradients for Online Adaptation · cs.CV, cs.LG · oai
+- 2026-12-25 · [2402.09631](https://arxiv.org/abs/2402.09631) · Representation Surgery: Theory and Practice of Affine Steering · cs.LG, cs.CL, cs.CY · oai
+- 2026-12-22 · [2402.10441](https://arxiv.org/abs/2402.10441) · Barrier-Enhanced Parallel Homotopic Trajectory Optimization for Safety-Critical Autonomous Driving · cs.RO · oai
+- 2026-12-25 · [2402.11355](https://arxiv.org/abs/2402.11355) · A Practical Method for Generating String Counterfactuals · cs.CL, cs.CY, cs.LG · oai
+- 2026-12-22 · [2402.11877](https://arxiv.org/abs/2402.11877) · Learning the Model While Learning Q: Finite-Time Sample Complexity of Online SyncMBQ · cs.LG, cs.AI · oai
+- 2026-12-22 · [2402.16383](https://arxiv.org/abs/2402.16383) · Self Supervised Correlation-based Permutations for Multi-View Clustering · cs.LG, stat.ML · oai
+- 2026-12-22 · [2403.03631](https://arxiv.org/abs/2403.03631) · Marginalize, Rather than Impute: Probabilistic Wind Power Forecasting with Incomplete Data · cs.LG, cs.SY, eess.SY · oai
+- 2026-12-25 · [2403.07721](https://arxiv.org/abs/2403.07721) · Visual Decoding and Reconstruction via EEG Embeddings with Guided Diffusion · cs.HC, eess.SP, q-bio.NC · oai
+- 2026-12-22 · [2403.11343](https://arxiv.org/abs/2403.11343) · Federated Transfer Learning with Differential Privacy · cs.LG, cs.CR, math.ST, stat.ME, stat.ML, stat.TH · oai
+- 2026-12-24 · [2403.17333](https://arxiv.org/abs/2403.17333) · The Pursuit of Fairness in Artificial Intelligence Models: A Survey · cs.AI, cs.CY, cs.LG · oai
+- 2026-12-25 · [2403.19738](https://arxiv.org/abs/2403.19738) · MIST: Mitigating Intersectional Bias with Disentangled Cross-Attention Editing in Text-to-Image Diffusion Models · cs.CV · oai
+- 2026-12-23 · [2404.01077](https://arxiv.org/abs/2404.01077) · Efficient Prompting Methods for Large Language Models: A Survey · cs.CL · [код](https://github.com/Lucky-259/Awesome-Efficient-Prompting-Methods) · oai
+- 2026-12-22 · [2404.02254](https://arxiv.org/abs/2404.02254) · On Stronger Computational Separations Between Multimodal and Unimodal Machine Learning · stat.ML, cs.AI, cs.LG · oai
+- 2026-12-22 · [2404.03211](https://arxiv.org/abs/2404.03211) · Online Regularized Statistical Learning in Reproducing Kernel Hilbert Space With Non-Stationary Data · cs.LG, cs.SY, eess.SY · oai
+- 2026-12-25 · [2404.04319](https://arxiv.org/abs/2404.04319) · SpatialTracker: Tracking Any 2D Pixels in 3D Space · cs.CV · oai
+- 2026-12-23 · [2404.07934](https://arxiv.org/abs/2404.07934) · Goal Recognition via Linear Programming · cs.AI, cs.HC · oai
+- 2026-12-23 · [2404.09005](https://arxiv.org/abs/2404.09005) · Proof-of-Learning with Incentive Security · cs.CR, cs.AI, cs.ET, cs.GT, cs.LG · oai
+- 2026-12-25 · [2404.11624](https://arxiv.org/abs/2404.11624) · Token Space: A Category Theory Framework for AI Computations · math.GM, cs.LG · oai
+- 2026-12-22 · [2404.18930](https://arxiv.org/abs/2404.18930) · Hallucination of Multimodal Large Language Models: A Survey · cs.CV · oai
+- 2026-12-24 · [2405.07459](https://arxiv.org/abs/2405.07459) · DAPL: Integration of Positive and Negative Descriptions in Text-Based Person Search · cs.CV · oai
+- 2026-12-24 · [2405.10999](https://arxiv.org/abs/2405.10999) · Large Language Models for Tuning Evolution Strategies · cs.LG, cs.CL, cs.NE · oai
+- 2026-12-23 · [2405.15107](https://arxiv.org/abs/2405.15107) · Is Algorithmic Stability Testable? A Unified Framework under Computational Constraints · stat.ML, cs.LG, math.ST, stat.TH · oai
+- 2026-12-21 · [2405.18632](https://arxiv.org/abs/2405.18632) · Characterizing Generative Diversity in LLM-Assisted Qualitative Assessment: A Case-Based Analysis · cs.CY, cs.AI · oai
+- 2026-12-24 · [2405.18880](https://arxiv.org/abs/2405.18880) · EventZoom: A Progressive Approach to Event-Based Data Augmentation for Enhanced Neuromorphic Vision · cs.CV · oai
+- 2026-12-22 · [2405.20200](https://arxiv.org/abs/2405.20200) · Unified Explanations in Machine Learning Models: A Perturbation Approach · cs.LG · oai
+- 2026-12-22 · [2405.20794](https://arxiv.org/abs/2405.20794) · Model Interpretation and Explainability: Towards Creating Transparency in Prediction Models · cs.LG · oai
+- 2026-12-22 · [2405.20933](https://arxiv.org/abs/2405.20933) · Concentration Bounds for Optimized Certainty Equivalent Risk Estimation · cs.LG, stat.ML · oai
+- 2026-12-25 · [2406.00457](https://arxiv.org/abs/2406.00457) · The Curious Case of End Token: A Zero-Shot Disentangled Image Editing using CLIP · cs.CV · oai
+- 2026-12-24 · [2406.01027](https://arxiv.org/abs/2406.01027) · PRICE: A Pretrained Model for Cross-Database Cardinality Estimation · cs.DB, cs.LG · oai
+- 2026-12-22 · [2406.07053](https://arxiv.org/abs/2406.07053) · TelecomRAG: Taming Telecom Standards with Retrieval Augmented Generation and LLMs · cs.NI, cs.LG · oai
+- 2026-12-23 · [2406.09089](https://arxiv.org/abs/2406.09089) · Enhancing Diffusion Policies with Distribution-Matching Generator in Offline Reinforcement Learning · cs.LG · oai
+- 2026-12-24 · [2406.13389](https://arxiv.org/abs/2406.13389) · Unifying Mixed Gas Adsorption in Molecular Sieve Membranes and MOFs using Machine Learning · cond-mat.soft, cond-mat.mtrl-sci, cs.LG, physics.chem-ph, physics.comp-ph · oai
+- 2026-12-23 · [2406.16495](https://arxiv.org/abs/2406.16495) · OTCE: Hybrid SSM and Attention with Cross Domain Mixture of Experts to construct Observer-Thinker-Conceiver-Expresser · cs.CL, cs.AI · oai
+- 2026-12-22 · [2407.01011](https://arxiv.org/abs/2407.01011) · Parallel Computing Architectures for Robotic Applications: A Comprehensive Review · cs.RO · oai
+- 2026-12-22 · [2407.06842](https://arxiv.org/abs/2407.06842) · Chat-Edit-3D: Interactive 3D Scene Editing via Text Prompts · cs.CV · oai
+- 2026-12-24 · [2407.06868](https://arxiv.org/abs/2407.06868) · DRL-AdaPart: DRL-Driven Adaptive STAR-RIS Partitioning for Fair and Efficient Resource Utilization · cs.IT, cs.LG, eess.SP, math.IT · oai
+- 2026-12-23 · [2407.07613](https://arxiv.org/abs/2407.07613) · Randomness Helps Rigor: A Probabilistic Learning Rate Scheduler Bridging Theory and Deep Learning Practice · cs.LG · oai
+- 2026-12-25 · [2407.08567](https://arxiv.org/abs/2407.08567) · Adaptive Parametric Activation: Unifying and Generalising Activation Functions Across Tasks · cs.CV, cs.LG · oai
+- 2026-12-22 · [2407.18783](https://arxiv.org/abs/2407.18783) · Science for whom? The influence of the regional academic circuit on gender inequalities in Latin America · cs.DL · oai
+- 2026-12-23 · [2407.19682](https://arxiv.org/abs/2407.19682) · GradCraft: Elevating Multi-task Recommendations through Holistic Gradient Crafting · cs.IR · oai
+- 2026-12-22 · [2408.01382](https://arxiv.org/abs/2408.01382) · Explaining a probabilistic prediction on the simplex with Shapley compositions · cs.LG, cs.GT · oai
+- 2026-12-25 · [2408.04798](https://arxiv.org/abs/2408.04798) · Manipulable Semantic Components: a Computational Representation of Data Visualization Scenes · cs.HC · oai
+- 2026-12-23 · [2408.12419](https://arxiv.org/abs/2408.12419) · AlphaFolding: 4D Diffusion for Dynamic Protein Structure Prediction with Reference and Motion Guidance · cs.LG, cs.AI · oai
+- 2026-12-23 · [2408.14402](https://arxiv.org/abs/2408.14402) · Quasi-Bayesian sequential deconvolution · stat.ME, stat.ML · oai
+- 2026-12-25 · [2408.14491](https://arxiv.org/abs/2408.14491) · Multimodal Methods for Analyzing Learning and Training Environments: A Systematic Literature Review · cs.LG, cs.MM · oai
+- 2026-12-22 · [2409.10272](https://arxiv.org/abs/2409.10272) · Performance of Human Annotators in Object Detection and Segmentation of Remotely Sensed Data · cs.CV · oai
+- 2026-12-25 · [2409.18013](https://arxiv.org/abs/2409.18013) · Spatiotemporal Graph Learning with Direct Volumetric Information Passing and Feature Enhancement · cs.LG · oai
+- 2026-12-24 · [2409.19088](https://arxiv.org/abs/2409.19088) · Solving FDR-Controlled Sparse Regression Problems with Five Million Variables on a Laptop · eess.SP, stat.ML · oai
+- 2026-12-22 · [2409.19610](https://arxiv.org/abs/2409.19610) · Federated Learning from Vision-Language Foundation Models: Theoretical Analysis and Method · cs.LG, cs.CL, cs.CV · oai
+- 2026-12-23 · [2410.06851](https://arxiv.org/abs/2410.06851) · Understanding Model Ensemble in Transferable Adversarial Attack · cs.LG, cs.AI · oai
+- 2026-12-22 · [2410.06957](https://arxiv.org/abs/2410.06957) · Support Vector Boosting Machine Revisited: Does Boosting Improve a Tuned Support Vector Machine? · cs.LG, cs.AI · [код](https://github.com/junbolian/SVBM) · oai
+- 2026-12-22 · [2410.07191](https://arxiv.org/abs/2410.07191) · Curb Your Attention: Causal Attention Gating for Robust Trajectory Prediction in Autonomous Driving · cs.RO, cs.LG, stat.ME · oai
+- 2026-12-22 · [2410.08613](https://arxiv.org/abs/2410.08613) · Cross-Modal Bidirectional Interaction Model for Referring Remote Sensing Image Segmentation · cs.CV, cs.AI · oai
+- 2026-12-25 · [2410.09289](https://arxiv.org/abs/2410.09289) · Multimodal Audio-based Disease Prediction with Transformer-based Hierarchical Fusion Network · cs.SD, cs.AI, cs.LG, eess.AS · oai
+- 2026-12-22 · [2410.09590](https://arxiv.org/abs/2410.09590) · Bayesian Sheaf Neural Networks · cs.LG, cs.SI · oai
+- 2026-12-24 · [2410.09674](https://arxiv.org/abs/2410.09674) · EG-SpikeFormer: Eye-Gaze Guided Transformer on Spiking Neural Networks for Medical Image Analysis · eess.IV, cs.CV, cs.LG, cs.NE · oai
+- 2026-12-24 · [2410.10437](https://arxiv.org/abs/2410.10437) · Towards Reliable Verification of Unauthorized Data Usage in Personalized Text-to-Image Diffusion Models · cs.CY, cs.CV · [код](https://github.com/AntigoneRandy/SIREN) · oai
+- 2026-12-23 · [2410.11414](https://arxiv.org/abs/2410.11414) · ReDeEP: Detecting Hallucination in Retrieval-Augmented Generation via Mechanistic Interpretability · cs.CL · oai
+- 2026-12-25 · [2410.12268](https://arxiv.org/abs/2410.12268) · VisAnatomy: An SVG Chart Corpus with Fine-Grained Semantic Labels · cs.HC · oai
+- 2026-12-22 · [2410.14783](https://arxiv.org/abs/2410.14783) · High-Dimensional Tensor Discriminant Analysis with Incomplete Tensors · stat.ML, cs.LG, stat.ME · oai
+- 2026-12-23 · [2410.15475](https://arxiv.org/abs/2410.15475) · Multimodal Fusion via Self-Consistent Task-Gradient Fields · cs.CV · oai
+- 2026-12-25 · [2410.15817](https://arxiv.org/abs/2410.15817) · LaMP-Val: Large Language Models Empower Personalized Valuation in Auction · cs.CE · oai
+- 2026-12-23 · [2410.19348](https://arxiv.org/abs/2410.19348) · Geometric landscape of high-dimensional neural gradient dynamics · q-bio.NC, cond-mat.stat-mech, cs.NE, nlin.CD · oai
+- 2026-12-21 · [2410.23246](https://arxiv.org/abs/2410.23246) · Progression: an extrapolation principle for regression · stat.ME, stat.ML · oai
+- 2026-12-25 · [2411.00744](https://arxiv.org/abs/2411.00744) · CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG · cs.DB, cs.CL, cs.IR · oai
+- 2026-12-23 · [2411.00887](https://arxiv.org/abs/2411.00887) · Graded Causal Responsibility over Multi-Agent Plans · cs.MA, cs.AI · oai
+- 2026-12-21 · [2411.01962](https://arxiv.org/abs/2411.01962) · Deep Learning for Leopard Individual Identification: An Adaptive Angular Margin Approach · cs.CV · oai
+- 2026-12-21 · [2411.03460](https://arxiv.org/abs/2411.03460) · Pathway-Guided Optimization of Deep Generative Molecular Design Models for Cancer Therapy · cs.LG, q-bio.QM · oai
+- 2026-12-25 · [2411.06236](https://arxiv.org/abs/2411.06236) · Zero-Shot NAS via the Suppression of Local Entropy Decrease · cs.LG, cs.CV, cs.NE · oai
+- 2026-12-24 · [2411.08891](https://arxiv.org/abs/2411.08891) · Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation · cs.IR, cs.AI · oai
+- 2026-12-22 · [2411.09436](https://arxiv.org/abs/2411.09436) · Robot Tasks with Fuzzy Time Requirements from Natural Language Instructions · cs.RO, cs.CL, cs.HC · oai
+- 2026-12-24 · [2411.12068](https://arxiv.org/abs/2411.12068) · The Statistical Accuracy of Simulation-based Bayesian Inference · stat.ML, cs.LG, math.ST, stat.CO, stat.TH · oai
+- 2026-12-21 · [2411.13326](https://arxiv.org/abs/2411.13326) · Filter-Guided Evolutionary Gene Selection with a Regularized Neural Network for Colon Cancer under Unbiased Nested Evaluation · cs.NE, cs.AI, q-bio.GN · oai
+- 2026-12-23 · [2411.14516](https://arxiv.org/abs/2411.14516) · Memory Backdoor Attacks on Neural Networks · cs.CR, cs.CV, cs.LG · oai
+- 2026-12-23 · [2411.15024](https://arxiv.org/abs/2411.15024) · DyCoke: Dynamic Compression of Tokens for Fast Video Large Language Models · cs.CV, cs.LG · oai
+- 2026-12-21 · [2411.18415](https://arxiv.org/abs/2411.18415) · Neural Image Unfolding: Flattening Sparse Anatomical Structures using Neural Fields · cs.CV · oai
+- 2026-12-22 · [2412.00143](https://arxiv.org/abs/2412.00143) · Is Oracle Pruning the True Oracle? · cs.LG, cs.CV · oai
+- 2026-12-22 · [2412.01256](https://arxiv.org/abs/2412.01256) · NLPrompt: Noise-Label Prompt Learning for Vision-Language Models · cs.CV, cs.LG · oai
+- 2026-12-24 · [2412.03517](https://arxiv.org/abs/2412.03517) · NVComposer: Boosting Generative Novel View Synthesis with Multiple Sparse and Unposed Images · cs.CV · oai
+- 2026-12-24 · [2412.07804](https://arxiv.org/abs/2412.07804) · XLSTM-HVED: Cross-Modal Brain Tumor Segmentation and MRI Reconstruction Method Using Vision XLSTM and Heteromodal Variational Encoder-Decoder · eess.IV, cs.AI, cs.CV · oai
+- 2026-12-25 · [2412.09608](https://arxiv.org/abs/2412.09608) · Representing Long Volumetric Video with Temporal Gaussian Hierarchy · cs.CV, cs.GR, cs.MM · oai
+- 2026-12-24 · [2412.11393](https://arxiv.org/abs/2412.11393) · STDHL: Spatio-Temporal Dynamic Hypergraph Learning for Wind Power Forecasting · cs.LG, eess.SP · oai
+- 2026-12-21 · [2412.14005](https://arxiv.org/abs/2412.14005) · Real-Time Position-Aware View Synthesis from Single-View Input · cs.CV, cs.GR, cs.MM · oai
+- 2026-12-23 · [2412.14015](https://arxiv.org/abs/2412.14015) · Prompting Depth Anything for 4K Resolution Accurate Metric Depth Estimation · cs.CV · oai
+- 2026-12-24 · [2412.16385](https://arxiv.org/abs/2412.16385) · Collision-Based Optimal Transport: Boltzmann Dynamics and Matrix-Free Coupling · cs.AI, cs.LG, stat.CO · oai
+- 2026-12-25 · [2412.16555](https://arxiv.org/abs/2412.16555) · Divide and Conquer: A Hybrid Strategy Defeats Multimodal Large Language Models · cs.CL · oai
+- 2026-12-22 · [2412.18234](https://arxiv.org/abs/2412.18234) · Conditional Deep Canonical Time Warping · cs.LG · oai
+- 2026-12-25 · [2412.20962](https://arxiv.org/abs/2412.20962) · Conservation-informed Graph Learning for Spatiotemporal Dynamics Prediction · cs.LG, cs.AI · oai
+- 2026-12-24 · [2501.01716](https://arxiv.org/abs/2501.01716) · Beyond Non-Degeneracy: Revisiting Certainty Equivalent Heuristic for Online Linear Programming · math.OC, cs.DS, cs.LG, math.PR · oai
+- 2026-12-25 · [2501.02211](https://arxiv.org/abs/2501.02211) · Homogeneity Bias in Language Models Comes Largely From Names, Pronouns and Stereotyped Words · cs.CV, cs.CL, cs.LG · oai
+- 2026-12-21 · [2501.02906](https://arxiv.org/abs/2501.02906) · Evolving Generalizable Parallel Algorithm Portfolios for Binary Optimization Problems via Domain-Agnostic Instance Generation · cs.NE · oai
+- 2026-12-23 · [2501.04429](https://arxiv.org/abs/2501.04429) · When User-Centered Design Functions as an Empty Signifier · cs.HC · oai
+- 2026-12-22 · [2501.06366](https://arxiv.org/abs/2501.06366) · Counterfactually Fair Reinforcement Learning via Sequential Data Preprocessing · stat.ML, cs.CY, cs.LG, stat.ME · oai
+- 2026-12-23 · [2501.08745](https://arxiv.org/abs/2501.08745) · Is magnitude 'generically continuous' for finite metric spaces? · math.MG, cs.CG, math.GN, stat.ML · oai
+- 2026-12-24 · [2501.09218](https://arxiv.org/abs/2501.09218) · Agentic AI for quality assessment and experimental optimization in digital molecular diagnostics · q-bio.QM, cs.AI · oai
+- 2026-12-25 · [2501.10110](https://arxiv.org/abs/2501.10110) · DiffVSR: Revealing an Effective Recipe for Taming Robust Video Super-Resolution Against Complex Degradations · cs.CV · oai
+- 2026-12-24 · [2501.16373](https://arxiv.org/abs/2501.16373) · Unveiling Discrete Clues: Superior Healthcare Predictions for Rare Diseases · cs.LG, cs.AI, cs.CE · [код](https://github.com/scikit-learn/scikit-learn) · oai
+- 2026-12-23 · [2501.17976](https://arxiv.org/abs/2501.17976) · KoopAGRU: Frequency-Decomposed Koopman Modeling for Interpretable Time-Series Anomaly Detection · cs.LG · oai
+- 2026-12-25 · [2501.19337](https://arxiv.org/abs/2501.19337) · A Race Difference in Next-Token Entropy on a Standard Name List Is Much Smaller Among Equally Rare Names · cs.CL, cs.CV · oai
+- 2026-12-25 · [2502.02016](https://arxiv.org/abs/2502.02016) · A Periodic Bayesian Flow for Material Generation · cs.LG, cs.AI · oai
+- 2026-12-24 · [2502.02205](https://arxiv.org/abs/2502.02205) · From Uncertain to Safe: Conformal Adaptation of Diffusion Models for Safe PDE Control · cs.LG · oai
+- 2026-12-21 · [2502.02345](https://arxiv.org/abs/2502.02345) · Low Rank Based Subspace Inference for the Laplace Approximation of Bayesian Neural Networks · cs.LG · [код](https://github.com/josh3142/LowRankLaplaceApproximation) · oai
+- 2026-12-23 · [2502.03696](https://arxiv.org/abs/2502.03696) · Cascaded Learned Bloom Filter for Optimizing Model-Filter Size Balance and Fast Rejection · cs.DS, cs.CC, cs.LG · oai
+- 2026-12-22 · [2502.03836](https://arxiv.org/abs/2502.03836) · Adapting Human Mesh Recovery with Collaborative Vision-Language Feedback · cs.CV · oai
+- 2026-12-22 · [2502.04066](https://arxiv.org/abs/2502.04066) · Beyond Scaling: Measuring and Predicting the Upper Bound of Knowledge Retention in Language Model Pre-Training · cs.CL, cs.AI · oai
+- 2026-12-22 · [2502.06658](https://arxiv.org/abs/2502.06658) · Guided Data Generation for Understanding Model Behavior · cs.LG · oai
+- 2026-12-24 · [2502.07340](https://arxiv.org/abs/2502.07340) · Aligning Large Language Models to Follow Instructions and Hallucinate Less via Effective Data Filtering · cs.CL, cs.AI · oai
+- 2026-12-23 · [2502.07615](https://arxiv.org/abs/2502.07615) · Flow Distillation Sampling: Regularizing 3D Gaussians with Pre-trained Matching Priors · cs.CV · oai
+- 2026-12-25 · [2502.10628](https://arxiv.org/abs/2502.10628) · Sequential Lossy Compression with Self-Adaptive Perception Loss Function · cs.LG, cs.IT, math.IT · oai
+- 2026-12-21 · [2502.12821](https://arxiv.org/abs/2502.12821) · Pitfalls of Scale: Investigating the Inverse Task of Redefinition in Large Language Models · cs.CL · oai
+- 2026-12-22 · [2502.13113](https://arxiv.org/abs/2502.13113) · Characterizing the Design Space of Heterogeneous and Hierarchical Processors for LLMs · cs.DC, cs.AR · oai
+- 2026-12-23 · [2502.13281](https://arxiv.org/abs/2502.13281) · Beyond Training: How Workers Discover Value in Enterprise AI · cs.HC · oai
+- 2026-12-23 · [2502.14214](https://arxiv.org/abs/2502.14214) · Asymmetric Co-Training for Source-Free Few-Shot Domain Adaptation · cs.LG, cs.CV · oai
+- 2026-12-24 · [2502.15455](https://arxiv.org/abs/2502.15455) · R-LoRA: Randomized Multi-Head LoRA for Efficient Multi-Task Learning · cs.LG, cs.AI · oai
+- 2026-12-24 · [2502.15610](https://arxiv.org/abs/2502.15610) · PDeepPP: A Sequence-Based Language-Model Framework for Bioactive Peptide and PTM-Site Identification · cs.LG, cs.AI · oai
+- 2026-12-22 · [2502.15646](https://arxiv.org/abs/2502.15646) · Predicting gene essentiality and drug response from perturbation screens in preclinical cancer models with LEAP: Layered Ensemble of Autoencoders and Predictors · cs.LG · oai
+- 2026-12-22 · [2502.15790](https://arxiv.org/abs/2502.15790) · Addressing Signal Collapse in One-shot Pruned Vision Models · cs.LG, cs.AI, cs.CV · oai
+- 2026-12-24 · [2502.15854](https://arxiv.org/abs/2502.15854) · Enhancing Domain-Specific Retrieval-Augmented Generation: Synthetic Data Generation and Evaluation using Reasoning Models · cs.LG, cs.AI, cs.CL · oai
+- 2026-12-22 · [2502.17150](https://arxiv.org/abs/2502.17150) · Differential privacy guarantees of Markov chain Monte Carlo algorithms · stat.ML, cs.LG, stat.CO · oai
+- 2026-12-21 · [2502.17340](https://arxiv.org/abs/2502.17340) · Low-rank bias, weight decay, and model merging in neural networks · cs.LG · oai
+- 2026-12-24 · [2502.17924](https://arxiv.org/abs/2502.17924) · FACT-AUDIT: An Adaptive Multi-Agent Framework for Dynamic Fact-Checking Evaluation of Large Language Models · cs.CL · oai
+- 2026-12-22 · [2502.19716](https://arxiv.org/abs/2502.19716) · Fully AI-Generated Image Detection: Definition, Recent Advances and Challenges · cs.CV, cs.LG · oai
+- 2026-12-25 · [2503.03750](https://arxiv.org/abs/2503.03750) · The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems · cs.LG, cs.AI, cs.CL, cs.CY · oai
+- 2026-12-25 · [2503.04492](https://arxiv.org/abs/2503.04492) · Accurate predictive model of band gap with selected important features based on explainable machine learning · cond-mat.mtrl-sci, cs.LG · oai
+- 2026-12-24 · [2503.06706](https://arxiv.org/abs/2503.06706) · PFDial: A Structured Dialogue Instruction Fine-tuning Method Based on UML Flowcharts · cs.CL, cs.AI, cs.LG · oai
+- 2026-12-24 · [2503.08823](https://arxiv.org/abs/2503.08823) · ResBench: A Resource-Aware Benchmark for LLM-Generated FPGA Designs · cs.AR, cs.AI, cs.CL, cs.ET, cs.LG · oai
+- 2026-12-23 · [2503.10253](https://arxiv.org/abs/2503.10253) · PIMRL: Physics-Informed Multi-Scale Recurrent Learning for Burst-Sampled Spatiotemporal Dynamics · cs.LG, cs.AI · oai
+- 2026-12-23 · [2503.10492](https://arxiv.org/abs/2503.10492) · Meta-learning characteristics and dynamics of quantum systems · quant-ph, cond-mat.mes-hall, cs.LG, physics.comp-ph · oai
+- 2026-12-24 · [2503.10984](https://arxiv.org/abs/2503.10984) · The Problem of the Priors, or Posteriors? · stat.OT, cs.AI, math.PR · oai
+- 2026-12-23 · [2503.12453](https://arxiv.org/abs/2503.12453) · Shape Bias and Robustness Evaluation via Cue Decomposition for Image Classification and Segmentation · cs.CV · oai
+- 2026-12-24 · [2503.15703](https://arxiv.org/abs/2503.15703) · Resource bottlenecks shape when human and machine teams specialize · cs.MA, cs.AI · oai
+- 2026-12-24 · [2503.17473](https://arxiv.org/abs/2503.17473) · How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use · cs.HC · oai
+- 2026-12-25 · [2503.17899](https://arxiv.org/abs/2503.17899) · What Time Tells Us? An Explorative Study of Time Awareness Learned from Static Images · cs.CV · oai
+- 2026-12-21 · [2503.20644](https://arxiv.org/abs/2503.20644) · MMGen: Unified Multi-modal Image Generation and Understanding in One Go · cs.CV · oai
+- 2026-12-22 · [2504.02217](https://arxiv.org/abs/2504.02217) · The Plot Thickens: Quantitative Part-by-Part Exploration of MLLM Visualization Literacy · cs.HC · oai
+- 2026-12-22 · [2504.05802](https://arxiv.org/abs/2504.05802) · Mass-Spring Models for Passive Keyword Spotting: A Springtronics Approach · cs.SD, cond-mat.dis-nn, eess.AS · oai
+- 2026-12-22 · [2504.06680](https://arxiv.org/abs/2504.06680) · Deep Learning for Cardiovascular Risk Assessment: Proxy Features from Carotid Sonography as Predictors of Arterial Damage · cs.CV · oai
+- 2026-12-24 · [2504.07955](https://arxiv.org/abs/2504.07955) · BoxDreamer: Dreaming Box Corners for Generalizable Object Pose Estimation · cs.CV · oai
+- 2026-12-21 · [2504.10390](https://arxiv.org/abs/2504.10390) · Teacher Motion Priors: Enhancing Robot Locomotion over Challenging Terrain · cs.RO, cs.AI · oai
+- 2026-12-25 · [2504.11506](https://arxiv.org/abs/2504.11506) · Human-inspired Data-light Cultural Alignment for Cross-regional Deployment of Autonomous Vehicles · cs.LG, cs.RO · oai
+- 2026-12-22 · [2504.12601](https://arxiv.org/abs/2504.12601) · Stability and last-iterate stationarity of stochastic momentum methods under local moment bounds · cs.LG, math.OC, math.PR · oai
+- 2026-12-24 · [2504.13754](https://arxiv.org/abs/2504.13754) · Towards Accurate and Lightweight Peripheral Neuroblastic Tumor Diagnosis via Contrastive Multi-scale Pathological Image Analysis · cs.CV, cs.AI · oai
+- 2026-12-25 · [2504.13811](https://arxiv.org/abs/2504.13811) · Can LLMs Handle WebShell Detection? Overcoming Detection Challenges with Behavioral Function-Aware Framework · cs.CR, cs.LG · oai
+- 2026-12-23 · [2504.14243](https://arxiv.org/abs/2504.14243) · Unconstrained Monotonic Calibration of Predictions in Deep Ranking Systems · cs.IR · oai
+- 2026-12-21 · [2504.14893](https://arxiv.org/abs/2504.14893) · Hardware-based Heterogeneous Memory Management for Large Language Model Inference · cs.AR · oai
+- 2026-12-22 · [2504.15674](https://arxiv.org/abs/2504.15674) · FedHarden: Proactive Defense Against Persistent Backdoor Attacks in Federated Learning · cs.CR, cs.LG · oai
+- 2026-12-23 · [2504.16397](https://arxiv.org/abs/2504.16397) · Compass: SLO-aware Query Planner for Compound AI Serving at Scale · cs.DB, cs.LG · oai
+- 2026-12-24 · [2504.16464](https://arxiv.org/abs/2504.16464) · ManipDreamer: Boosting Robotic Manipulation World Model with Action Tree and Visual Guidance · cs.RO, cs.AI · oai
+- 2026-12-25 · [2504.18522](https://arxiv.org/abs/2504.18522) · Extrapolation Guarantees for Perturbation Modeling Under the Additive Latent Shift Assumption · stat.ML, cs.LG · oai
+- 2026-12-23 · [2504.18929](https://arxiv.org/abs/2504.18929) · Revisiting Transformers through the Lens of Low Entropy and Dynamic Sparsity · cs.LG, cs.AI · oai
+- 2026-12-21 · [2504.19590](https://arxiv.org/abs/2504.19590) · Arabic Metaphor Sentiment Classification Using Semantic Information · cs.CL, cs.AI · oai
+- 2026-12-24 · [2504.19990](https://arxiv.org/abs/2504.19990) · Mitigating Societal Cognitive Overload in the Age of AI: Challenges and Directions · cs.CY, cs.AI · oai
+- 2026-12-22 · [2504.20854](https://arxiv.org/abs/2504.20854) · Towards Easy and Realistic Network Infrastructure Testing for Large-scale Machine Learning · cs.NI, cs.AI, cs.DC, cs.SY, eess.SY · oai
+- 2026-12-22 · [2504.21100](https://arxiv.org/abs/2504.21100) · A smack of all neighbouring languages: How multilingual is scholarly communication? · cs.DL · oai
+- 2026-12-25 · [2505.01670](https://arxiv.org/abs/2505.01670) · Align, Then Adapt: Few-Shot fMRI Visual Reconstruction For New Subjects · eess.IV, cs.CV, cs.LG · oai
+- 2026-12-23 · [2505.01736](https://arxiv.org/abs/2505.01736) · PeSANet: Physics-encoded Spectral Attention Network for Simulating PDE-Governed Complex Systems · cs.LG, cs.AI · oai
+- 2026-12-23 · [2505.02025](https://arxiv.org/abs/2505.02025) · A Birotation Solution for Relative Pose Problems · cs.CV · oai
+- 2026-12-25 · [2505.02130](https://arxiv.org/abs/2505.02130) · Attention Mechanisms Perspective: Exploring LLM Processing of Graph-Structured Data · cs.AI, cs.CL · oai
+- 2026-12-23 · [2505.02763](https://arxiv.org/abs/2505.02763) · Bye-bye, Bluebook? Automating Legal Drudgery With AI-Augmented Rule Following · cs.CL, cs.AI, cs.CY · oai
+- 2026-12-25 · [2505.03269](https://arxiv.org/abs/2505.03269) · The Tensor-Core Beamformer: A High-Speed Signal-Processing Library for Multidisciplinary Use · cs.DC, astro-ph.IM · oai
+- 2026-12-22 · [2505.03472](https://arxiv.org/abs/2505.03472) · Simulation to Reality: Testbeds and Architectures for Connected and Automated Vehicles · cs.MA · oai
+- 2026-12-23 · [2505.03677](https://arxiv.org/abs/2505.03677) · Neural Integral Operators for Inverse Problems: An Operator-Learning Framework for Small-Sample Spectroscopic Classification · cs.LG · oai
+- 2026-12-22 · [2505.03771](https://arxiv.org/abs/2505.03771) · MIND: Metric-Conditioned Inverse Design for Sample-Efficient Architecture Design Space Exploration on Unseen Workloads · cs.AR, cs.MA · oai
+- 2026-12-21 · [2505.07222](https://arxiv.org/abs/2505.07222) · Compression, Regularity, Randomness and Emergent Structure: Rethinking Physical Complexity in the Data-Driven Era · cs.LG, cond-mat.stat-mech, cs.IT, math.IT, physics.bio-ph, physics.data-an · oai
+- 2026-12-22 · [2505.07530](https://arxiv.org/abs/2505.07530) · FLUXSynID: A Framework for Identity-Controlled Synthetic Face Generation with Document and Live Images · cs.CV · oai
+- 2026-12-22 · [2505.08593](https://arxiv.org/abs/2505.08593) · MC-Swarm: Minimal-Communication Multi-Agent Trajectory Planning and Deadlock Resolution for Quadrotor Swarm · cs.RO, cs.SY, eess.SY · oai
+- 2026-12-24 · [2505.11802](https://arxiv.org/abs/2505.11802) · Diffmv: A Unified Diffusion Framework for Healthcare Predictions with Random Missing Views and View Laziness · cs.LG, cs.AI · [код](https://github.com/scikit-learn/scikit-learn) · oai
+- 2026-12-25 · [2505.12283](https://arxiv.org/abs/2505.12283) · Addressing Missing Data Issue for Diffusion-based Recommendation · cs.IR · oai
+- 2026-12-23 · [2505.12415](https://arxiv.org/abs/2505.12415) · Table-R1: Region-based Reinforcement Learning for Table Understanding · cs.CL, cs.AI · oai
+- 2026-12-22 · [2505.12781](https://arxiv.org/abs/2505.12781) · A Token is Worth over 1,000 Tokens: Efficient Knowledge Distillation through Low-Rank Clone · cs.CL, cs.AI · oai
+- 2026-12-21 · [2505.13064](https://arxiv.org/abs/2505.13064) · Symmetric Lyapunov Subcenter Manifolds for Periodic Regulation of Mechanical Systems · math.DS, cs.RO · oai
+- 2026-12-23 · [2505.13250](https://arxiv.org/abs/2505.13250) · Single-Photon LiDAR Depth and Reflectivity Estimation for Low-Flux Dynamic Scenes · cs.CV · oai
+- 2026-12-24 · [2505.13410](https://arxiv.org/abs/2505.13410) · Joint stochastic localization and applications · math.ST, math.PR, stat.ML, stat.TH · oai
+- 2026-12-24 · [2505.13570](https://arxiv.org/abs/2505.13570) · Minimax Rates of Estimation for Optimal Transport Map between Infinite-Dimensional Spaces · math.ST, stat.ML, stat.TH · oai
+- 2026-12-23 · [2505.13820](https://arxiv.org/abs/2505.13820) · Structured Agent Distillation for Large Language Model · cs.LG, cs.AI, cs.CL · oai
+- 2026-12-22 · [2505.14582](https://arxiv.org/abs/2505.14582) · Can Pruning Improve Reasoning? Revisiting Long-CoT Compression with Capability in Mind for Better Reasoning · cs.CL · oai
+- 2026-12-25 · [2505.14597](https://arxiv.org/abs/2505.14597) · Success is in the Details: Evaluate and Enhance Details Sensitivity of Code LLMs through Counterfactuals · cs.CL · [код](https://github.com/Luowaterbi/CTF-Instruct) · oai
+- 2026-12-23 · [2505.15263](https://arxiv.org/abs/2505.15263) · gen2seg: Generative Models Enable Generalizable Instance Segmentation · cs.CV, cs.LG · oai
+- 2026-12-24 · [2505.16652](https://arxiv.org/abs/2505.16652) · Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with Attention Causal Decoding · cs.CV, cs.LG · oai
+- 2026-12-22 · [2505.17793](https://arxiv.org/abs/2505.17793) · Compression Hacking: Towards a Unified Informatics and Geometric Perspective on Intrinsic Evaluation of Large Language Models · cs.CL · oai
+- 2026-12-23 · [2505.19699](https://arxiv.org/abs/2505.19699) · Mosaic: Data-Free Knowledge Distillation via Mixture-of-Experts for Heterogeneous Distributed Environments · cs.LG, cs.AI, cs.DC · oai
+- 2026-12-25 · [2505.21178](https://arxiv.org/abs/2505.21178) · Walk Before You Run！ Concise LLM Reasoning via Reinforcement Learning · cs.CL · oai
+- 2026-12-23 · [2505.21720](https://arxiv.org/abs/2505.21720) · Responsible Data Stewardship: Generative AI and the Digital Waste Problem · cs.CY, cs.AI · oai
+- 2026-12-22 · [2505.22105](https://arxiv.org/abs/2505.22105) · Adapting Segment Anything Model for Power Transmission Corridor Hazard Segmentation · cs.CV · oai
+- 2026-12-25 · [2505.22120](https://arxiv.org/abs/2505.22120) · LoKI: Low-damage Knowledge Implanting of Large Language Models · cs.CL · oai
+- 2026-12-22 · [2505.24108](https://arxiv.org/abs/2505.24108) · Federated Foundation Model for GI Endoscopy Images · cs.CV, cs.LG · oai
+- 2026-12-23 · [2505.24509](https://arxiv.org/abs/2505.24509) · Bi-SamplerZ for Batched Falcon Signing with Interleaved Sampling on FPGAs · cs.AR · oai
+- 2026-12-25 · [2505.24672](https://arxiv.org/abs/2505.24672) · TRIDENT: Enhancing Large Language Model Safety with Tri-Dimensional Diversified Red-Teaming Data Synthesis · cs.CL · oai
+- 2026-12-22 · [2505.24758](https://arxiv.org/abs/2505.24758) · Survey: On the Landscape of Graph Databases · cs.DB, cs.DC · oai
+- 2026-12-24 · [2506.00724](https://arxiv.org/abs/2506.00724) · Multiple Shooting Neural Ordinary Differential Equations for Improved Learning of Dynamical Systems · cs.LG, math.DS · oai
+- 2026-12-25 · [2506.00780](https://arxiv.org/abs/2506.00780) · Do not Abstain！ Identify and Solve the Uncertainty · cs.AI · oai
+- 2026-12-21 · [2506.01191](https://arxiv.org/abs/2506.01191) · Uncovering Bias Mechanisms in Observational Studies · stat.ME, stat.ML · oai
+- 2026-12-25 · [2506.01748](https://arxiv.org/abs/2506.01748) · Thinking in Character: Advancing Role-Playing Agents with Role-Aware Reasoning · cs.CL · oai
+- 2026-12-22 · [2506.02574](https://arxiv.org/abs/2506.02574) · Dynamic mapping from static labels: remote sensing dynamic sample generation with temporal-spectral embedding · eess.IV, cs.CV, cs.MM · oai
+- 2026-12-25 · [2506.03177](https://arxiv.org/abs/2506.03177) · Deep Learning-Based Breast Cancer Detection in Mammography: A Multi-Center Validation Study in Thai Population · eess.IV, cs.AI, cs.CV, cs.LG · oai
+- 2026-12-21 · [2506.07088](https://arxiv.org/abs/2506.07088) · Pointwise confidence estimation in the non-linear $∖ell^2$-regularized least squares · cs.LG, stat.ML · oai
+- 2026-12-24 · [2506.07369](https://arxiv.org/abs/2506.07369) · Generative Face Video Coding: A Survey of Coding Strategies and Perceptual Evaluation · cs.CV · oai
+- 2026-12-24 · [2506.07982](https://arxiv.org/abs/2506.07982) · $τ^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment · cs.AI, cs.CL · oai
+- 2026-12-22 · [2506.09174](https://arxiv.org/abs/2506.09174) · Causal in Time, Circular in Space for High-Dimensional Time Series Forecasting · cs.LG · oai
+- 2026-12-22 · [2506.09560](https://arxiv.org/abs/2506.09560) · Towards Open Foundation Language Model and Corpus for Macedonian: A Low-Resource Language · cs.CL · oai
+- 2026-12-23 · [2506.09695](https://arxiv.org/abs/2506.09695) · Towards Practical Alzheimer's Disease Diagnosis: A Lightweight and Interpretable Spiking Neural Model · cs.CV, cs.AI · oai
+- 2026-12-22 · [2506.10712](https://arxiv.org/abs/2506.10712) · Uncertainty-Masked Bernoulli Diffusion for Camouflaged Object Detection Refinement · cs.CV · oai
+- 2026-12-24 · [2506.12389](https://arxiv.org/abs/2506.12389) · Revisiting Clustering of Neural Bandits: Selective Reinitialization for Mitigating Loss of Plasticity · cs.LG, cs.AI, stat.ML · oai
+- 2026-12-23 · [2506.12556](https://arxiv.org/abs/2506.12556) · Revisiting Some Misconceptions and Limitations Regarding Algorithmic Fairness · cs.LG, cs.AI, cs.CY · oai
+- 2026-12-23 · [2506.15684](https://arxiv.org/abs/2506.15684) · Nabla-R2D3: Effective and Efficient 3D Diffusion Alignment with 2D Rewards · cs.GR, cs.CV, cs.LG · oai
+- 2026-12-25 · [2506.17733](https://arxiv.org/abs/2506.17733) · YOLOv13: Real-Time Object Detection with Hypergraph-Enhanced Adaptive Visual Perception · cs.CV · oai
+- 2026-12-22 · [2506.17857](https://arxiv.org/abs/2506.17857) · AbRank: A Benchmark for Generalizable Antibody-Antigen Binding Prediction · q-bio.BM, cs.LG · oai
+- 2026-12-22 · [2506.18482](https://arxiv.org/abs/2506.18482) · Reliability-Adjusted Prioritized Experience Replay · cs.LG, stat.ML · oai
+- 2026-12-22 · [2506.19491](https://arxiv.org/abs/2506.19491) · Experimental Assessment of Neural 3D Reconstruction for Small UAV-based Applications · cs.ET, cs.AI, cs.CV, cs.NI, eess.IV · oai
+- 2026-12-21 · [2506.21771](https://arxiv.org/abs/2506.21771) · Gradient-Based Rule Induction for Joint Optimization of Evolving Neuro-Fuzzy Networks · cs.LG, cs.NE · oai
+- 2026-12-23 · [2506.23210](https://arxiv.org/abs/2506.23210) · FedRef: Effective Drift Control in Heterogeneous Federated Learning via Reference Model Bayesian Fine-Tuning · cs.LG, cs.AI, cs.DC · oai
+- 2026-12-24 · [2507.01961](https://arxiv.org/abs/2507.01961) · AC-DiT: Adaptive Coordination Diffusion Transformer for Mobile Manipulation · cs.RO, cs.AI · oai
+- 2026-12-23 · [2507.03253](https://arxiv.org/abs/2507.03253) · RefineX: Learning to Refine Pre-training Data at Scale from Expert-Guided Programs · cs.CL, cs.AI · oai
+- 2026-12-23 · [2507.03759](https://arxiv.org/abs/2507.03759) · Sequential Regression Learning with Randomized Algorithms · stat.ML, cs.LG · oai
+- 2026-12-22 · [2507.03885](https://arxiv.org/abs/2507.03885) · Unraveling Neural Networks via Dynamic Extremum Mapping: An Analytical Perspective on Generalization and Optimization · cs.LG, stat.ML · [код](https://github.com/ShengjianChen0524/Dynamic-Extremum-Mapping) · oai
+- 2026-12-22 · [2507.04207](https://arxiv.org/abs/2507.04207) · Degradation-Guided Shortcuts for Efficient Zero-Shot Diffusion-Based Image Restoration · cs.CV · oai
+- 2026-12-24 · [2507.05609](https://arxiv.org/abs/2507.05609) · MMW: Side Talk Rejection Multi-Microphone Whisper on Smart Glasses · eess.AS · oai
+- 2026-12-23 · [2507.06121](https://arxiv.org/abs/2507.06121) · Brownian Bridge Diffusion for Sequential Recommendation · cs.IR · oai
+- 2026-12-21 · [2507.07841](https://arxiv.org/abs/2507.07841) · HaLert: A Resilient Smart City Architecture for Post-Disaster Based on Wi-Fi HaLow Mesh and SDN · cs.NI, cs.CY, cs.SY, eess.SY · oai
+- 2026-12-24 · [2507.08375](https://arxiv.org/abs/2507.08375) · Unsupervised Methods for Video Quality Improvement: A Survey of Restoration and Enhancement Techniques · cs.CV · oai
+- 2026-12-22 · [2507.09481](https://arxiv.org/abs/2507.09481) · StateGen: An Automated Framework for Evaluating LLMs on Sequential Tool Invocation · cs.SE, cs.AI, cs.CL · [код](https://github.com/YuhengHuang42/stateful_bench) · [код](https://huggingface.co/datasets/yuhenghuang) · oai
+- 2026-12-24 · [2507.11515](https://arxiv.org/abs/2507.11515) · AirLLM: Diffusion Policy-based Adaptive LoRA for Remote Fine-Tuning of LLM over the Air · cs.LG, cs.AI, cs.CL · oai
+- 2026-12-21 · [2507.11922](https://arxiv.org/abs/2507.11922) · Enhancing Signal Proportion Estimation Through Leveraging Arbitrary Covariance Structures · math.ST, stat.ME, stat.ML, stat.TH · oai
+- 2026-12-22 · [2507.11971](https://arxiv.org/abs/2507.11971) · HPR3D: Hierarchical Proxy Representation for High-Fidelity 3D Reconstruction and Controllable Editing · cs.GR, cs.CV · oai
+- 2026-12-22 · [2507.12192](https://arxiv.org/abs/2507.12192) · Explainable Evidential Clustering · cs.LG · oai
+- 2026-12-25 · [2507.12462](https://arxiv.org/abs/2507.12462) · SpatialTrackerV2: 3D Point Tracking Made Easy · cs.CV · [код](https://huggingface.co/spaces/Yuxihenry) · [код](https://github.com/henry123-boy/SpaTrackerV2) · oai
+- 2026-12-24 · [2507.12841](https://arxiv.org/abs/2507.12841) · AnyCap: Omni-Modal Captioning with Instruction Alignment · cs.CV · oai
+- 2026-12-24 · [2507.14022](https://arxiv.org/abs/2507.14022) · CPC-CMS: Cognitive Pairwise Comparison Classification Model Selection Framework for Document-level Sentiment Analysis · cs.CL, cs.LG · oai
+- 2026-12-22 · [2507.14069](https://arxiv.org/abs/2507.14069) · Edge Intelligence with Spiking Neural Networks: A Survey · cs.DC, cs.AI, cs.ET, cs.NE · oai
+- 2026-12-25 · [2507.14503](https://arxiv.org/abs/2507.14503) · Knowledge Distillation as Conditional Generation · cs.LG, cs.CV · oai
+- 2026-12-23 · [2507.15162](https://arxiv.org/abs/2507.15162) · Do Personalized Evaluation Functions Reflect Human Preferences? A Study of Weighted Proximity in Algorithmic Recourse · cs.LG · oai
+- 2026-12-22 · [2507.16624](https://arxiv.org/abs/2507.16624) · A2Mamba: Attention-augmented State Space Models for Visual Recognition · cs.CV · oai
+- 2026-12-24 · [2507.17265](https://arxiv.org/abs/2507.17265) · Visualization-Driven Illumination for Density Plots · cs.GR, cs.HC · oai
+- 2026-12-22 · [2507.17988](https://arxiv.org/abs/2507.17988) · Synthesis of timeline-based planning strategies avoiding determinization · cs.AI · oai
+- 2026-12-24 · [2507.19538](https://arxiv.org/abs/2507.19538) · Rural School Bus Routing and Scheduling · math.OC, cs.CY · oai
+- 2026-12-23 · [2507.19673](https://arxiv.org/abs/2507.19673) · SynPAIN: A Synthetic Dataset of Pain and Non-Pain Facial Expressions · cs.CV · oai
+- 2026-12-24 · [2507.19684](https://arxiv.org/abs/2507.19684) · CoMPAS3D: A Dataset and Benchmark for Interactive Dance · cs.LG, cs.AI, cs.CL, cs.CV · oai
+- 2026-12-22 · [2507.20263](https://arxiv.org/abs/2507.20263) · Learning from Expert Factors: Trajectory-level Reward Shaping for Formulaic Alpha Mining · cs.LG, cs.AI, q-fin.PM · oai
+- 2026-12-22 · [2507.20414](https://arxiv.org/abs/2507.20414) · Indian Sign Language Detection for Real-Time Translation using Machine Learning · cs.CV, cs.LG · oai
+- 2026-12-25 · [2507.20804](https://arxiv.org/abs/2507.20804) · MMGraphRAG: When Words and Pictures Share a Node · cs.AI · oai
+- 2026-12-24 · [2507.22810](https://arxiv.org/abs/2507.22810) · A Virtual Reality Platform for Immersive and Interactive Surveying Education · cs.HC, cs.ET, cs.SE · oai
+- 2026-12-22 · [2508.00658](https://arxiv.org/abs/2508.00658) · Multi-Band Variable-Lag Granger Causality: A Model Selection Framework over Fixed, Time-Varying, and Band-Specific Delays · cs.AI, cs.LG, econ.EM, stat.ME · oai
+- 2026-12-22 · [2508.01242](https://arxiv.org/abs/2508.01242) · MeshLLM: Empowering Large Language Models to Progressively Understand and Generate 3D Mesh · cs.GR, cs.CV · oai
+- 2026-12-22 · [2508.01557](https://arxiv.org/abs/2508.01557) · Unsupervised Learning for the Elementary Shortest Path Problem · cs.LG · oai
+- 2026-12-22 · [2508.01620](https://arxiv.org/abs/2508.01620) · IMU: Influence-guided Retain-data-free Machine Unlearning · cs.LG, cs.CR, cs.CV · oai
+- 2026-12-22 · [2508.01651](https://arxiv.org/abs/2508.01651) · Diffusion Models are Open-World Affordance Learners: Leveraging Generative Priors for 3D Affordance Learning · cs.CV · oai
+- 2026-12-22 · [2508.02053](https://arxiv.org/abs/2508.02053) · ProCut: LLM Prompt Compression via Attribution Estimation · cs.CL, cs.LG · oai
+- 2026-12-22 · [2508.02192](https://arxiv.org/abs/2508.02192) · Content-Aware Mamba for Learned Image Compression · cs.CV · oai
+- 2026-12-21 · [2508.03734](https://arxiv.org/abs/2508.03734) · A Survey of Multimodal Ophthalmic Diagnostics: From Task-Specific Approaches to Foundational Models · eess.IV, cs.AI, cs.CV · oai
+- 2026-12-23 · [2508.03962](https://arxiv.org/abs/2508.03962) · Accelerating Scientific Discovery with Multi-Document Summarization of Impact-Ranked Papers · cs.DL, cs.AI, cs.CL · oai
+- 2026-12-22 · [2508.04017](https://arxiv.org/abs/2508.04017) · Can Large Multimodal Models Actively Recognize Faulty Inputs? A Systematic Evaluation Framework of Their Input Scrutiny Ability · cs.CV · oai
+- 2026-12-24 · [2508.04190](https://arxiv.org/abs/2508.04190) · RPCANet++: Deep Interpretable Robust PCA for Sparse Object Segmentation · cs.CV · oai
+- 2026-12-24 · [2508.04301](https://arxiv.org/abs/2508.04301) · Extreme Event Precursor Detection in Dynamical Systems Using a Recurrence-Based Deep Learning Framework · cs.CE, math.DS, nlin.CD · oai
+- 2026-12-22 · [2508.04517](https://arxiv.org/abs/2508.04517) · Channel-Independent Federated Traffic Prediction · cs.LG · oai
+- 2026-12-24 · [2508.05078](https://arxiv.org/abs/2508.05078) · From Isolation to Alignment: Unified LoRA for Efficient Multi-Task Learning · cs.CL, cs.AI · oai
+- 2026-12-22 · [2508.05337](https://arxiv.org/abs/2508.05337) · Efficient Reasoning for Large Reasoning Language Models via Certainty-Guided Reflection Suppression · cs.CL, cs.AI, cs.LG · oai
+- 2026-12-24 · [2508.06203](https://arxiv.org/abs/2508.06203) · AnomalyMoE: Towards a Language-free Generalist Model for Unified Visual Anomaly Detection · cs.CV · oai
+- 2026-12-22 · [2508.06206](https://arxiv.org/abs/2508.06206) · Affordance-R1: Reinforcement Learning for Generalizable Affordance Reasoning in Multimodal Large Language Model · cs.RO, cs.CV · oai
+- 2026-12-25 · [2508.07372](https://arxiv.org/abs/2508.07372) · DIP-GS: Deep Image Prior For Gaussian Splatting Sparse View Recovery · cs.CV · oai
+- 2026-12-24 · [2508.07926](https://arxiv.org/abs/2508.07926) · Score Augmentation for Diffusion Models · cs.LG · oai
+- 2026-12-25 · [2508.08645](https://arxiv.org/abs/2508.08645) · Quick on the Uptake: Eliciting Implicit Intents from Human Demonstrations for Personalized Mobile-Use Agents · cs.CL · oai
+- 2026-12-21 · [2508.09524](https://arxiv.org/abs/2508.09524) · Benchmarking Fine-Grained Discriminative Text Guidance for Tracking under Similar-Object Interference · cs.CV · oai
+- 2026-12-22 · [2508.10016](https://arxiv.org/abs/2508.10016) · Training-Free Multimodal Large Language Model Orchestration · cs.CL · oai
+- 2026-12-24 · [2508.10196](https://arxiv.org/abs/2508.10196) · An Explainable AI Approach for Lung Cancer Detection Using Convolutional Neural Networks · eess.IV, cs.CV · [код](https://github.com/Nishan8912/lung-cancer-xai-cnn) · oai
+- 2026-12-25 · [2508.10838](https://arxiv.org/abs/2508.10838) · MAGIC: Learning from Visibility Asymmetry for Unsupervised Stereo Matching · cs.CV · oai
+- 2026-12-24 · [2508.10872](https://arxiv.org/abs/2508.10872) · TLE-Driven A2C Agent for Terrestrial Coverage Orbital Path Planning · cs.RO, cs.AI · oai
+- 2026-12-24 · [2508.12279](https://arxiv.org/abs/2508.12279) · TSLA: A Task-Specific Learning Adaptation for Semantic Segmentation on Autonomous Vehicles Platform · cs.CV, cs.AI, cs.AR, cs.LG · oai
+- 2026-12-24 · [2508.12519](https://arxiv.org/abs/2508.12519) · An Introduction to Sliced Optimal Transport: Foundations, Advances, Extensions, and Applications · stat.ML, cs.AI, cs.LG, stat.CO, stat.ME · oai
+- 2026-12-25 · [2508.15387](https://arxiv.org/abs/2508.15387) · DIO: Refining Mutual Information and Causal Chain to Enhance Machine Abstract Reasoning Ability · cs.CV · oai
+- 2026-12-22 · [2508.15451](https://arxiv.org/abs/2508.15451) · A Solvable Molecular Switch Model for Stable Temporal Information Processing · cs.LG, cs.AI, cs.ET, cs.SY, eess.SY · oai
+- 2026-12-22 · [2508.19762](https://arxiv.org/abs/2508.19762) · Pollinator detection dataset with annotated image sequences from agricultural environments · cs.CV · oai
+- 2026-12-23 · [2508.20072](https://arxiv.org/abs/2508.20072) · Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies · cs.CV, cs.LG, cs.RO · oai
+- 2026-12-22 · [2508.21380](https://arxiv.org/abs/2508.21380) · The Algorithm Is Not the Behavior: Learned Priors Override Look-Ahead in a Chess-Playing Neural Network · cs.LG, cs.AI · oai
+- 2026-12-24 · [2508.21495](https://arxiv.org/abs/2508.21495) · Rethinking Calibration for Early-Exit Neural Networks · cs.LG · oai
+- 2026-12-24 · [2509.01235](https://arxiv.org/abs/2509.01235) · Geometric origin of adversarial vulnerability in deep learning · cs.LG, cond-mat.stat-mech, q-bio.NC · oai
+- 2026-12-23 · [2509.05751](https://arxiv.org/abs/2509.05751) · Unleashing Hierarchical Reasoning: An LLM-Driven Framework for Training-Free Referring Video Object Segmentation · cs.CV, cs.AI · oai
+- 2026-12-25 · [2509.07013](https://arxiv.org/abs/2509.07013) · Generalized Machine Learning for Fast Calibration of Agent-Based Epidemic Models · cs.LG, q-bio.PE, stat.ME · oai
+- 2026-12-22 · [2509.08986](https://arxiv.org/abs/2509.08986) · Time-Fair Benchmarking for Metaheuristics: When Do Rankings by Evaluations and by Time Agree? · cs.NE, cs.PF, stat.CO · [код](https://github.com/junbolian/evaluations-vs-time) · oai
+- 2026-12-22 · [2509.10565](https://arxiv.org/abs/2509.10565) · Assessing the Limits of Graph Neural Networks for Vapor-Liquid Equilibrium Prediction: A Cryogenic Mixture Case Study · physics.chem-ph, cs.LG, physics.comp-ph · oai
+- 2026-12-22 · [2509.10746](https://arxiv.org/abs/2509.10746) · RECAP: Transparent Inference-Time Emotion Alignment for Medical Dialogue Systems · cs.CL · oai
+- 2026-12-22 · [2509.12153](https://arxiv.org/abs/2509.12153) · Body Doubling for Adults with ADHD: Effects, Experiences, and Design Opportunities · cs.HC · oai
+- 2026-12-24 · [2509.13351](https://arxiv.org/abs/2509.13351) · Teaching LLMs to Plan: Step-Level Supervision from an Optimal Planner · cs.AI, cs.CL · oai
+- 2026-12-24 · [2509.14000](https://arxiv.org/abs/2509.14000) · JaGNet: Detection, Identification and Position Error Correction of GNSS Jamming with Deep Temporal Graphs · cs.LG · oai
+- 2026-12-21 · [2509.14199](https://arxiv.org/abs/2509.14199) · DIVE-Bench: Codec-Style High-FPS Video Understanding · cs.CV, cs.AI, cs.CL, cs.LG · oai
+- 2026-12-22 · [2509.14388](https://arxiv.org/abs/2509.14388) · eIQ Neutron: Redefining Edge-AI Inference with Integrated NPU and Compiler Innovations · cs.AR, cs.AI, cs.LG · oai
+- 2026-12-24 · [2509.15017](https://arxiv.org/abs/2509.15017) · No Modality Left Behind: Adapting to Missing Modalities via Knowledge Distillation for Brain Tumor Segmentation · cs.CV · oai
+- 2026-12-24 · [2509.15763](https://arxiv.org/abs/2509.15763) · UniGist: Towards General and Hardware-aligned Sequence-level Long Context Compression · cs.CL · oai
+- 2026-12-25 · [2509.17210](https://arxiv.org/abs/2509.17210) · In Series with the Human: Wrapped Compliance for Physical Human-Robot Interaction · cs.RO · oai
+- 2026-12-25 · [2509.17789](https://arxiv.org/abs/2509.17789) · From Restoration to Reconstruction: Rethinking 3D Gaussian Splatting for Underwater Scenes · cs.CV · [код](https://github.com/edhuang1/R-Splatting) · oai
+- 2026-12-25 · [2509.18213](https://arxiv.org/abs/2509.18213) · Distributed Range-Based Passive Target Localization with Sensor Position Estimation · math.OC, cs.LG · oai
+- 2026-12-22 · [2509.18355](https://arxiv.org/abs/2509.18355) · Chiplet-based RISC-V SoC with modular AI acceleration · cs.AR, cs.AI · oai
+- 2026-12-23 · [2509.18609](https://arxiv.org/abs/2509.18609) · PIE: Perception and Interaction Enhanced End-to-End Motion Planning for Autonomous Driving · cs.RO · oai
+- 2026-12-22 · [2509.19297](https://arxiv.org/abs/2509.19297) · VolSplat: Rethinking Feed-Forward 3D Gaussian Splatting with Voxel-Aligned Prediction · cs.CV · [код](https://github.com/ziplab/VolSplat) · oai
+- 2026-12-23 · [2509.19755](https://arxiv.org/abs/2509.19755) · Adapting Audio Large Language Models for Speaker Verification · cs.SD, eess.AS · oai
+- 2026-12-22 · [2509.20191](https://arxiv.org/abs/2509.20191) · Examining the robustness of Physics-Informed Neural Networks to noise for Inverse Problems · physics.comp-ph, cs.LG, cs.NA, math.NA · oai
+- 2026-12-23 · [2509.20950](https://arxiv.org/abs/2509.20950) · Decoupled-Value Attention for Prior-Data Fitted Networks: GP Inference for Physical Equations · cs.LG · oai
+- 2026-12-22 · [2509.21370](https://arxiv.org/abs/2509.21370) · Language-in-the-Loop Culvert Inspection on the Erie Canal · cs.RO, cs.CV · oai
+- 2026-12-22 · [2509.21670](https://arxiv.org/abs/2509.21670) · MORPH: Multimodal PDE Foundation Models and Applications to Physical Systems · cs.CV, cs.AI, cs.LG, physics.comp-ph · oai
+- 2026-12-22 · [2509.22818](https://arxiv.org/abs/2509.22818) · Can Large Language Models Develop Gambling Addiction? · cs.AI, cs.CY · oai
+- 2026-12-22 · [2509.22984](https://arxiv.org/abs/2509.22984) · From Deferral to Learning: Online In-Context Knowledge Distillation for LLM Cascades · cs.AI, cs.CL · oai
+- 2026-12-23 · [2509.23238](https://arxiv.org/abs/2509.23238) · WavJEPA: Joint-Embedding Predictive Learning of General-Purpose Audio Representations From Raw Waveforms · cs.SD, eess.AS · oai
+- 2026-12-23 · [2509.23583](https://arxiv.org/abs/2509.23583) · Channel, Trend and Periodic-Wise Representation Learning for Multivariate Long-term Time Series Forecasting · cs.CE · oai
+- 2026-12-23 · [2509.24733](https://arxiv.org/abs/2509.24733) · APREBot: Active Perception System for Reflexive Evasion Robot · cs.RO · oai
+- 2026-12-23 · [2509.25191](https://arxiv.org/abs/2509.25191) · VGGT-X: From Scalable 3D Foundation Model Inference to COLMAP-Free Gaussian Splatting · cs.CV · oai
+- 2026-12-25 · [2509.25236](https://arxiv.org/abs/2509.25236) · Networks of Causal Abstractions: A Sheaf-theoretic Framework · cs.AI, cs.LG, eess.SP · oai
+- 2026-12-24 · [2509.25681](https://arxiv.org/abs/2509.25681) · dVLA: Diffusion Vision-Language-Action Model with Multimodal Chain-of-Thought · cs.RO, cs.CV · oai
+- 2026-12-23 · [2509.26594](https://arxiv.org/abs/2509.26594) · Clarification as Supervision: Reinforcement Learning for Vision-Language Interfaces · cs.LG, cs.CL, cs.CV · oai
+- 2026-12-22 · [2510.00701](https://arxiv.org/abs/2510.00701) · Language-Guided Graph Reasoning for Concept Bottleneck Models · cs.CV · oai
+- 2026-12-22 · [2510.01184](https://arxiv.org/abs/2510.01184) · Temporal Score Rescaling for Temperature Sampling in Diffusion and Flow Models · cs.LG · oai
+- 2026-12-22 · [2510.02838](https://arxiv.org/abs/2510.02838) · TridentServe: Heterogeneity-Aware Stage-Level Resource Management for Diffusion Pipelines · cs.DC · oai
+- 2026-12-24 · [2510.03896](https://arxiv.org/abs/2510.03896) · GAE: Unleashing Physical Potential of VLM with Generalizable Action Expert · cs.CV, cs.RO · oai
+- 2026-12-22 · [2510.04246](https://arxiv.org/abs/2510.04246) · ContextVLA: Vision-Language-Action Model with Amortized Multi-Frame Context · cs.RO, cs.AI · oai
+- 2026-12-25 · [2510.05142](https://arxiv.org/abs/2510.05142) · Reliable End-to-End Material Information Extraction from the Literature with Source-Tracked Multi-Stage Large Language Models · cs.CL, cond-mat.mtrl-sci · oai
+- 2026-12-24 · [2510.06113](https://arxiv.org/abs/2510.06113) · Multimodal Feature Prototype Learning for Interpretable and Discriminative Cancer Survival Prediction · cs.CV · oai
+- 2026-12-23 · [2510.06908](https://arxiv.org/abs/2510.06908) · Emotionally Vulnerable Subtype of Internet Gaming Disorder: Measuring and Exploring the Pathology of Problematic Generative AI Use · cs.HC, cs.AI, cs.CY · oai
+- 2026-12-21 · [2510.09388](https://arxiv.org/abs/2510.09388) · Don't Tell the Answer, Truly Guide the Reasoning During RL Rollouts · cs.LG, cs.CL · oai
+- 2026-12-22 · [2510.09497](https://arxiv.org/abs/2510.09497) · Toward Autonomous Soft Robotic Endovascular Navigation via Imitation Learning · cs.RO, cs.AI · oai
+- 2026-12-24 · [2510.09667](https://arxiv.org/abs/2510.09667) · OmniSAT: Compact Action Token, Faster Auto Regression · cs.CV, cs.RO · oai
+- 2026-12-22 · [2510.09736](https://arxiv.org/abs/2510.09736) · Chlorophyll-a Mapping and Prediction in the Mar Menor Lagoon Using C2RCC-Processed Sentinel 2 Imagery · eess.IV, cs.AI, physics.ao-ph · [код](https://github.com/Antonio-MI/mar-menor-chl) · oai
+- 2026-12-25 · [2510.09775](https://arxiv.org/abs/2510.09775) · A Generic Machine Learning Framework for Radio Frequency Fingerprinting: A Review · cs.LG, cs.CR, stat.ML · oai
+- 2026-12-22 · [2510.10078](https://arxiv.org/abs/2510.10078) · Improving Speech Emotion Recognition with Mutual Information Regularized Generative Model · cs.SD, cs.LG · oai
+- 2026-12-25 · [2510.10194](https://arxiv.org/abs/2510.10194) · B2N3D: Progressive Learning from Binary to N-ary Relationships for 3D Object Grounding · cs.CV · oai
+- 2026-12-22 · [2510.10199](https://arxiv.org/abs/2510.10199) · What Do We Mean by Trust in GenAI? Revisiting the Conceptual Boundaries of Human-GenAI Trust · cs.HC, cs.AI · oai
+- 2026-12-23 · [2510.10767](https://arxiv.org/abs/2510.10767) · Understanding Sampler Stochasticity in Diffusion RLHF · cs.LG, cs.AI, math.OC · oai
+- 2026-12-22 · [2510.11014](https://arxiv.org/abs/2510.11014) · MatterDoor: Sampling Zero-shot Spatio-semantic Priors using Generative Models · cs.RO, cs.AI, cs.CV · oai
+- 2026-12-22 · [2510.11144](https://arxiv.org/abs/2510.11144) · $How^{2}$: How to learn from procedural How-to questions · cs.AI, cs.CL · oai
+- 2026-12-24 · [2510.11499](https://arxiv.org/abs/2510.11499) · Offline Reinforcement Learning with Generative Trajectory Policies · cs.LG, cs.AI · oai
+- 2026-12-22 · [2510.12144](https://arxiv.org/abs/2510.12144) · Budget-constrained Sequential Active Learning to Efficiently De-censor Survival Data · cs.LG, cs.AI · oai
+- 2026-12-24 · [2510.12784](https://arxiv.org/abs/2510.12784) · SRUM: Fine-Grained Self-Rewarding for Unified Multimodal Models · cs.CV, cs.CL · oai
+- 2026-12-22 · [2510.13443](https://arxiv.org/abs/2510.13443) · Real-Time Knee Angle Prediction Using EMG and Kinematic Data with an Attention-Based CNN-LSTM Network and Transfer Learning Across Multiple Datasets · cs.RO · oai
+- 2026-12-22 · [2510.14058](https://arxiv.org/abs/2510.14058) · Optical Computation-in-Communication enables low-latency, high-fidelity perception in telesurgery · physics.optics, cs.AI, eess.IV · oai
+- 2026-12-21 · [2510.15127](https://arxiv.org/abs/2510.15127) · Inferring Relative Consequences of Mechanical Ventilation from Observational Data Using Game-Based Comparisons · q-bio.QM, cs.LG, math.OC · oai
+- 2026-12-23 · [2510.15165](https://arxiv.org/abs/2510.15165) · Policy Transfer for Continuous-Time Reinforcement Learning: A (Rough) Differential Equation Approach · cs.LG, math.OC · oai
+- 2026-12-22 · [2510.15221](https://arxiv.org/abs/2510.15221) · WELD: Empirical characterisation of passive facial expression scores in a small team over 30 months · cs.AI, cs.CY, cs.LG · oai
+- 2026-12-21 · [2510.16211](https://arxiv.org/abs/2510.16211) · Benchmarking noisy label detection methods · cs.LG, stat.ML · oai
+- 2026-12-25 · [2510.17245](https://arxiv.org/abs/2510.17245) · On Efficiency-Effectiveness Trade-off of Diffusion-based Recommenders · cs.IR · oai
+- 2026-12-23 · [2510.17753](https://arxiv.org/abs/2510.17753) · Human-AI Interactions and the Psychological Triad: A Multi-Domain Survey of Cognitive, Behavioral, and Emotional Impacts · cs.HC, cs.AI, cs.CY · oai
+- 2026-12-25 · [2510.17840](https://arxiv.org/abs/2510.17840) · Evolve with Your Research -- Stepwise System Evolution from Document-driven to Fact-centric Research Data Management in Materials Science · cs.DL, cond-mat.mtrl-sci · oai
+- 2026-12-23 · [2510.19289](https://arxiv.org/abs/2510.19289) · TARMAC as a taxonomy for robot manipulation in chemistry · cs.RO · oai
+- 2026-12-24 · [2510.19528](https://arxiv.org/abs/2510.19528) · How Much Is Offline Data Worth Online? Learning Value Envelopes to Shape Exploration · stat.ML, cs.LG, math.ST, stat.TH · oai
+- 2026-12-23 · [2510.19952](https://arxiv.org/abs/2510.19952) · Synthetic social data: trials and tribulations · cs.CY · oai
+- 2026-12-24 · [2510.20622](https://arxiv.org/abs/2510.20622) · SeViCES: Unifying Semantic-Visual Evidence Consensus for Long Video Understanding · cs.CV · oai
+- 2026-12-25 · [2510.20661](https://arxiv.org/abs/2510.20661) · UltraHR-100K: Enhancing UHR Image Synthesis with A Large-Scale High-Quality Dataset · cs.CV · oai
+- 2026-12-24 · [2510.20685](https://arxiv.org/abs/2510.20685) · C-NAV: Towards Self-Evolving Continual Object Navigation in Open World · cs.RO · oai
+- 2026-12-24 · [2510.20774](https://arxiv.org/abs/2510.20774) · FieldGen: From Teleoperated Pre-Manipulation Trajectories to Field-Guided Data Generation · cs.RO, cs.AI, cs.HC · oai
+- 2026-12-22 · [2510.20943](https://arxiv.org/abs/2510.20943) · When Does Few-Shot Transfer Learning Work Across Mutation Assays? · cs.LG, cs.AI · oai
+- 2026-12-24 · [2510.21071](https://arxiv.org/abs/2510.21071) · Central Bank Digital Currency, Flight-to-Quality, and Bank Runs in an Agent-Based Model · econ.GN, cs.MA, q-fin.EC · oai
+- 2026-12-24 · [2510.21171](https://arxiv.org/abs/2510.21171) · TokenCLIP: Token-wise Prompt Learning for Zero-shot Anomaly Detection · cs.CV · oai
+- 2026-12-23 · [2510.21192](https://arxiv.org/abs/2510.21192) · Gen-Review: A Large-scale Dataset of AI-Generated (and Human-written) Peer Reviews · cs.LG · oai
+- 2026-12-23 · [2510.21242](https://arxiv.org/abs/2510.21242) · Bi-Level Optimization for Generative Recommendation: Bridging Tokenization and Generation · cs.IR · oai
+- 2026-12-22 · [2510.21467](https://arxiv.org/abs/2510.21467) · Co-Designing with Multiple Stakeholders and Datasets: A Community-Centered Process to Understand Youth Deviance in the Italian City of Turin · cs.HC, cs.CY · oai
+- 2026-12-21 · [2510.22166](https://arxiv.org/abs/2510.22166) · Expert Validation of Synthetic Cervical Spine Radiographs Generated with a Denoising Diffusion Probabilistic Model · eess.IV, cs.CV, cs.LG · oai
+- 2026-12-22 · [2510.22964](https://arxiv.org/abs/2510.22964) · Survey of Multimodal Geospatial Foundation Models: Techniques, Applications, and Challenges · cs.CV · oai
+- 2026-12-22 · [2510.23274](https://arxiv.org/abs/2510.23274) · Privacy-Preserving Semantic Communication over Wiretap Channels with Learnable Differential Privacy · cs.CR, eess.IV · oai
+- 2026-12-22 · [2510.25401](https://arxiv.org/abs/2510.25401) · From Coupling to Decoupling: Rethinking Graph-Based ANNS Architecture · cs.DB, cs.IR · oai
+- 2026-12-23 · [2511.00140](https://arxiv.org/abs/2511.00140) · Supply Chain Exploitation of Secure ROS 2 Systems: A Proof-of-Concept on Autonomous Platform Compromise via Keystore Exfiltration · cs.CR, cs.OS, cs.RO, cs.SY, eess.SY · oai
+- 2026-12-23 · [2511.00580](https://arxiv.org/abs/2511.00580) · TRACES: Temporal Recall with Contextual Embeddings for Real-Time Video Anomaly Detection · cs.CV, cs.AI · oai
+- 2026-12-22 · [2511.00739](https://arxiv.org/abs/2511.00739) · Towards Understanding and Analyzing Agentic AI Execution: A CPU-Centric Perspective · cs.AI, cs.LG, cs.MA · oai
+- 2026-12-23 · [2511.01433](https://arxiv.org/abs/2511.01433) · CG-FKAN: Compressed-Grid Federated Kolmogorov-Arnold Networks for Communication Constrained Environment · cs.LG · oai
+- 2026-12-25 · [2511.02712](https://arxiv.org/abs/2511.02712) · VidEmo: Affective-Tree Reasoning for Emotion-Centric Video Foundation Models · cs.CV · oai
+- 2026-12-22 · [2511.04478](https://arxiv.org/abs/2511.04478) · More Data, Better Judge? Interactive Synthetic Data Generation for LLM-as-a-Judge Criteria Refinement Under Data Scarcity · cs.HC, cs.AI · oai
+- 2026-12-24 · [2511.04601](https://arxiv.org/abs/2511.04601) · PixCLIP: Achieving Fine-grained Visual Language Understanding via Any-granularity Pixel-Text Alignment Learning · cs.CV, cs.MM · oai
+- 2026-12-22 · [2511.05770](https://arxiv.org/abs/2511.05770) · An Efficient Gradient-Aware Error-Bounded Lossy Compressor for Federated Learning · cs.LG, cs.DC · oai
+- 2026-12-23 · [2511.06741](https://arxiv.org/abs/2511.06741) · Otter: Mitigating Background Distractions of Wide-Angle Few-Shot Action Recognition with Enhanced RWKV · cs.CV · oai
+- 2026-12-25 · [2511.06804](https://arxiv.org/abs/2511.06804) · AgentSUMO: An Agentic Framework for Interactive Simulation Scenario Generation in SUMO via Large Language Models · cs.HC, cs.AI, cs.CY · oai
+- 2026-12-22 · [2511.07193](https://arxiv.org/abs/2511.07193) · EMODIS: A Benchmark for Context-Dependent Emoji Disambiguation in Large Language Models · cs.CL · oai
+- 2026-12-22 · [2511.07368](https://arxiv.org/abs/2511.07368) · Which Reasoning Paths Should Post-Training Preserve? A Markovian Analysis of Coverage and Compute · cs.LG, cs.AI · oai
+- 2026-12-24 · [2511.07744](https://arxiv.org/abs/2511.07744) · VectorSynth: Fine-Grained Satellite Image Synthesis with Structured Semantics · cs.CV · oai
+- 2026-12-24 · [2511.09149](https://arxiv.org/abs/2511.09149) · Enabling Agents to Communicate Entirely in Latent Space · cs.LG, cs.AI, cs.MA · oai
+- 2026-12-22 · [2511.09827](https://arxiv.org/abs/2511.09827) · AHA！ Animating Human Avatars and Dynamic Objects in 3D Scenes with Gaussian Splatting · cs.CV · oai
+- 2026-12-22 · [2511.10500](https://arxiv.org/abs/2511.10500) · Learnable Total Variation with Lambda Mapping for Low-Dose CT Denoising · cs.CV · oai
+- 2026-12-25 · [2511.10647](https://arxiv.org/abs/2511.10647) · Depth Anything 3: Recovering the Visual Space from Any Views · cs.CV · oai
+- 2026-12-22 · [2511.10821](https://arxiv.org/abs/2511.10821) · MECHBench: Introduction and Characterization of a Structural Mechanics Benchmark Suite for Black-Box Optimization · cs.NE, cs.CE · oai
+- 2026-12-24 · [2511.11553](https://arxiv.org/abs/2511.11553) · Multistability of Self-Attention Dynamics in Transformers · cs.LG, cs.SY, eess.SY, math.DS · oai
+- 2026-12-23 · [2511.12708](https://arxiv.org/abs/2511.12708) · FSDAM: Few-Shot Driving Attention Modeling via Vision-Language Coupling · cs.CV · oai
+- 2026-12-23 · [2511.13193](https://arxiv.org/abs/2511.13193) · Cost-Effective Communication: An Auction-based Method for Language Agent Interaction · cs.AI · oai
+- 2026-12-23 · [2511.13211](https://arxiv.org/abs/2511.13211) · 3DAlign-DAER: Dynamic Attention Policy and Efficient Retrieval Strategy for Fine-grained 3D-Text Alignment at Scale · cs.CV · oai
+- 2026-12-22 · [2511.13754](https://arxiv.org/abs/2511.13754) · The current state of open access · cs.DL · oai
+- 2026-12-24 · [2511.14414](https://arxiv.org/abs/2511.14414) · PACEE: Parent-Centered AI Scaffolding for Emotion Education in Early Childhood Conversations · cs.HC · oai
+- 2026-12-22 · [2511.14710](https://arxiv.org/abs/2511.14710) · Towards a Unified Analysis of Neural Networks in Nonparametric Instrumental Variable Regression: Optimization and Generalization · stat.ML, cs.LG · oai
+- 2026-12-25 · [2511.15172](https://arxiv.org/abs/2511.15172) · Complex variational autoencoders can admit Kähler structure · cs.LG · oai
+- 2026-12-24 · [2511.15435](https://arxiv.org/abs/2511.15435) · BAD-VA: Bi-level Alignment Disruption Visual Attack for Multimodal Retrieval Augmented Generation · cs.CV, cs.AI, cs.IR · oai
+- 2026-12-23 · [2511.15464](https://arxiv.org/abs/2511.15464) · Multiscale histopathology informed by spatial transcriptomics enables virtual patient and tissue phenotyping · cs.CV, cs.LG · oai
+- 2026-12-23 · [2511.16766](https://arxiv.org/abs/2511.16766) · SVG360: Cross-View-Consistent SVG Generation from a Single SVG · cs.CV · oai
+- 2026-12-22 · [2511.17068](https://arxiv.org/abs/2511.17068) · ReBrain: Brain MRI Reconstruction from Sparse CT Slice via Retrieval-Augmented Diffusion · cs.CV, cs.AI · oai
+- 2026-12-22 · [2511.17074](https://arxiv.org/abs/2511.17074) · Hidden in Plain Sight: Recovering Latent Generative Diversity in Visual Autoregressive Models · cs.CV · oai
+- 2026-12-24 · [2511.17401](https://arxiv.org/abs/2511.17401) · Feasibility of Embodied Dynamics Based Bayesian Learning for Continuous Pursuit Motion Control of Assistive Mobile Robots in the Built Environment · cs.RO, cs.HC · oai
+- 2026-12-24 · [2511.17450](https://arxiv.org/abs/2511.17450) · Verify Before You Generate: Sketch-Guided Efficient Motion-Planning for Video Generation · cs.CV, cs.AI, cs.CL · oai
+- 2026-12-22 · [2511.17729](https://arxiv.org/abs/2511.17729) · M^3-Bench: Multi-Modal, Multi-Hop, Multi-Threaded Tool-Using MLLM Agent Benchmark · cs.AI · oai
+- 2026-12-25 · [2511.17915](https://arxiv.org/abs/2511.17915) · DISPATCH -- Decentralized Informed Spatial Planning and Assignment of Tasks for Cooperative Heterogeneous Agents · cs.MA · oai
+- 2026-12-25 · [2511.17983](https://arxiv.org/abs/2511.17983) · An Adaptive Resonance Theory-based Topological Clustering Algorithm with a Self-Adjusting Vigilance Parameter · cs.LG, stat.ML · oai
+- 2026-12-22 · [2511.18102](https://arxiv.org/abs/2511.18102) · Spotlight: Identifying and Localizing Video Generation Errors Using VLMs · cs.CV · oai
+- 2026-12-23 · [2511.18408](https://arxiv.org/abs/2511.18408) · A pipeline for matching bibliographic references with incomplete metadata: experiments with Crossref and OpenCitations · cs.DL · oai
+- 2026-12-21 · [2511.18434](https://arxiv.org/abs/2511.18434) · DocPTBench: Benchmarking End-to-End Photographed Document Parsing and Translation · cs.CV, cs.AI · oai
+- 2026-12-24 · [2511.18550](https://arxiv.org/abs/2511.18550) · Robust Inference Methods for Latent Group Panel Models Under Possible Group Non-Separation · econ.EM, stat.ME, stat.ML · oai
+- 2026-12-24 · [2511.19350](https://arxiv.org/abs/2511.19350) · Scalable Parameter-Light Spectral Method for Clustering Short Text Embeddings with a Cohesion-Based Evaluation Metric · cs.LG, cs.CL · oai
+- 2026-12-22 · [2511.19558](https://arxiv.org/abs/2511.19558) · SPQR: A Multi-Dimensional Benchmark for Safety Alignment under Benign Model Adaptation · cs.CR, cs.AI, cs.CV, cs.LG · oai
+- 2026-12-22 · [2511.20361](https://arxiv.org/abs/2511.20361) · Extension and neural operator approximation of the electrical impedance tomography inverse map · math.NA, cs.LG, cs.NA, math.AP · oai
+- 2026-12-25 · [2511.20718](https://arxiv.org/abs/2511.20718) · Stabilizing Off-Policy Training for Long-Horizon LLM Agents via Turn-Level Importance Sampling and Clipping-Triggered Normalization · cs.LG, cs.AI, cs.CL · oai
+- 2026-12-22 · [2511.21043](https://arxiv.org/abs/2511.21043) · PG-ControlNet: A Physics-Guided ControlNet for Generative Spatially Varying Image Deblurring · cs.CV · oai
+- 2026-12-23 · [2511.21767](https://arxiv.org/abs/2511.21767) · LAYER: A Quantitative Explainable AI Framework for Decoding Tissue-Layer Drivers of Myofascial Low Back Pain · eess.IV, cs.AI, cs.CV, q-bio.TO · oai
+- 2026-12-24 · [2511.21945](https://arxiv.org/abs/2511.21945) · GENA3D: Generative Amodal 3D Modeling by Bridging 2D Priors and 3D Coherence · cs.CV · oai
+- 2026-12-24 · [2511.22331](https://arxiv.org/abs/2511.22331) · On the Condition Number Dependency in Bilevel Optimization · math.OC, cs.AI, cs.LG · oai
+- 2026-12-23 · [2512.00812](https://arxiv.org/abs/2512.00812) · Causal Invariance and Counterfactual Learning Driven Cooperative Game for Multi-Label Classification · cs.LG, cs.AI · oai
+- 2026-12-23 · [2512.01534](https://arxiv.org/abs/2512.01534) · Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis · cs.CV, cs.AI · oai
+- 2026-12-25 · [2512.02425](https://arxiv.org/abs/2512.02425) · WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning · cs.CV, cs.AI, cs.CL, cs.IR, cs.LG · oai
+- 2026-12-22 · [2512.03057](https://arxiv.org/abs/2512.03057) · A note on conditional PAC-efficient reasoning in large language model routing · stat.ML, cs.AI, cs.LG, math.ST, stat.TH · oai
+- 2026-12-23 · [2512.03510](https://arxiv.org/abs/2512.03510) · CSMapping: Scalable Crowdsourced Semantic Mapping with Generative Map Priors for Autonomous Driving · cs.CV, cs.RO · oai
+- 2026-12-24 · [2512.04006](https://arxiv.org/abs/2512.04006) · Diagonalizing the Softmax: Hadamard Initialization for Tractable Cross-Entropy Dynamics · cs.LG, math.OC, stat.ML · oai
+- 2026-12-23 · [2512.05288](https://arxiv.org/abs/2512.05288) · Beyond Detection: A Comprehensive Benchmark and Study on Representation Learning for Fine-Grained Webshell Family Classification · cs.CR, cs.AI, cs.LG · oai
+- 2026-12-22 · [2512.05524](https://arxiv.org/abs/2512.05524) · VOST-SGG: VLM-Aided One-Stage Spatio-Temporal Scene Graph Generation · cs.CV · oai
+- 2026-12-22 · [2512.05865](https://arxiv.org/abs/2512.05865) · Interpretable Transformers with Sparse Attention Post-training · cs.LG, cs.AI · oai
+- 2026-12-22 · [2512.06427](https://arxiv.org/abs/2512.06427) · A new initialisation to Control Gradients in Sinusoidal Neural network · cs.LG · oai
+- 2026-12-23 · [2512.08188](https://arxiv.org/abs/2512.08188) · Embodied Tree of Thoughts: Deliberate Manipulation Planning with Embodied World Model · cs.RO, cs.AI, cs.CV · oai
+- 2026-12-22 · [2512.08217](https://arxiv.org/abs/2512.08217) · Correction of Decoupled Weight Decay: Disentangle Effective Learning Rate and Weight Norm Control · cs.LG · oai
+- 2026-12-25 · [2512.08449](https://arxiv.org/abs/2512.08449) · From Accuracy to Impact: The Impact-Driven AI Framework (IDAIF) for Aligning Engineering Architecture with Theory of Change · cs.AI · oai
+- 2026-12-22 · [2512.12122](https://arxiv.org/abs/2512.12122) · High-Dimensional Tensor Discriminant Analysis: Low-Rank Discriminant Structure, Representation Synergy, and Theoretical Guarantees · cs.LG · oai
+- 2026-12-25 · [2512.12209](https://arxiv.org/abs/2512.12209) · LUCAV: The First Training-free Long Uncut Camera-Aligned Video Generator · cs.CV · oai
+- 2026-12-23 · [2512.12772](https://arxiv.org/abs/2512.12772) · JointAVBench: A Benchmark for Joint Audio-Visual Reasoning Evaluation · cs.MM, cs.CV · oai
+- 2026-12-21 · [2512.12804](https://arxiv.org/abs/2512.12804) · Causal Counterfactuals Reconsidered · cs.AI · oai
+- 2026-12-21 · [2512.13547](https://arxiv.org/abs/2512.13547) · An Accelerated Fixed-Point-Based Framework with Stale-Memory Oracles for Asynchronous Algorithms · math.OC, stat.ML · oai
+- 2026-12-21 · [2512.14177](https://arxiv.org/abs/2512.14177) · Improving Semantic Uncertainty Quantification in LVLMs with Semantic Gaussian Processes · cs.CV · oai
+- 2026-12-23 · [2512.14253](https://arxiv.org/abs/2512.14253) · FLAME: Flow Enhanced Legendre Memory Models for General Time Series Forecasting · cs.LG · oai
+- 2026-12-22 · [2512.14604](https://arxiv.org/abs/2512.14604) · LLmFPCA-detect: Calibrated Anomaly Detection with Local Evidence in Sparse Longitudinal Texts · stat.ML, cs.LG · oai
+- 2026-12-22 · [2512.15036](https://arxiv.org/abs/2512.15036) · Spectral Representation-based Reinforcement Learning · cs.LG, cs.AI · oai
+- 2026-12-22 · [2512.15564](https://arxiv.org/abs/2512.15564) · On the Effectiveness of Textual Prompting with Lightweight Fine-Tuning for SAM3 Remote Sensing Segmentation · cs.CV · oai
+- 2026-12-22 · [2512.16409](https://arxiv.org/abs/2512.16409) · Geometric Neural Operators via Aperiodic Laplace Learning · cs.LG · oai
+- 2026-12-22 · [2512.16439](https://arxiv.org/abs/2512.16439) · From Essence to Defense: Adaptive Semantic-aware Watermarking for Embedding-as-a-Service Copyright Protection · cs.CR, cs.CL · oai
+- 2026-12-22 · [2512.16545](https://arxiv.org/abs/2512.16545) · Predictive Inorganic Synthesis based on Machine Learning using Small Data sets: a case study of Hydrodynamic Diameter-controlled Cu Nanoparticles · cond-mat.mtrl-sci, cs.LG · oai
+- 2026-12-22 · [2512.16923](https://arxiv.org/abs/2512.16923) · Generative Refocusing: Flexible Defocus Control from a Single Image · cs.CV · oai
+- 2026-12-22 · [2512.17058](https://arxiv.org/abs/2512.17058) · Universal consistency of the $k$-NN rule in metric spaces and Nagata dimension. III · cs.LG · oai
+- 2026-12-21 · [2512.17920](https://arxiv.org/abs/2512.17920) · Decomposing and Quantifying Asymmetric Coupling Between Constraint Compliance and Semantic Accuracy Under Prompt Compression · cs.CL, cs.AI · oai
+- 2026-12-24 · [2512.18841](https://arxiv.org/abs/2512.18841) · MDToC: Metacognitive Dynamic Tree of Concepts for Boosting Mathematical Problem-Solving of Large Language Models · cs.CL · oai
+- 2026-12-24 · [2512.18892](https://arxiv.org/abs/2512.18892) · Structural Reinforcement Learning for Heterogeneous Agent Macroeconomics · econ.TH, cs.AI, cs.LG · oai
+- 2026-12-23 · [2512.19409](https://arxiv.org/abs/2512.19409) · Symplectic Representations of Legendre Dynamics · cs.LG, cs.NE, math.DG · oai
+- 2026-12-21 · [2512.20520](https://arxiv.org/abs/2512.20520) · Benchmarking LLMs for Predictive Applications in the Intensive Care Units · cs.AI · oai
+- 2026-12-25 · [2512.20617](https://arxiv.org/abs/2512.20617) · SpatialTree: How Spatial Abilities Branch Out in MLLMs · cs.CV · oai
+- 2026-12-22 · [2512.20636](https://arxiv.org/abs/2512.20636) · GatePrune: Data-free Pruning of Self-attention Layers via Query-Key Coupling · cs.LG, cs.AI · oai
+- 2026-12-24 · [2512.20712](https://arxiv.org/abs/2512.20712) · Real-World Adversarial Attacks on RF-Based Drone Detectors · cs.CR, cs.LG · oai
+- 2026-12-22 · [2512.21220](https://arxiv.org/abs/2512.21220) · RoboSafe: Safeguarding Embodied Agents via Executable Safety Logic · cs.AI, cs.CV, cs.RO · oai
+- 2026-12-23 · [2512.21264](https://arxiv.org/abs/2512.21264) · AnyAD: Any-Modality Anomaly Detection under Incomplete MRI via Feature Alignment and Prototype Learning · cs.CV · oai
+- 2026-12-22 · [2512.21435](https://arxiv.org/abs/2512.21435) · Beyond Attention: A Probabilistic Transformer Architecture for Time-series Analysis · stat.AP, cs.LG · oai
+- 2026-12-22 · [2512.21815](https://arxiv.org/abs/2512.21815) · High-Entropy Tokens as Failure Points in Vision-Language Models · cs.CV, cs.LG · oai
+- 2026-12-25 · [2512.21925](https://arxiv.org/abs/2512.21925) · Hybrid Combinatorial Multi-armed Bandits with Probabilistically Triggered Arms · cs.LG · oai
+- 2026-12-25 · [2512.22264](https://arxiv.org/abs/2512.22264) · LuxIA: A Lightweight Unitary matriX-based Framework Built on an Iterative Algorithm for Photonic Neural Network Training · cs.LG · oai
+- 2026-12-24 · [2512.24224](https://arxiv.org/abs/2512.24224) · Learning a Transferable Attention Refinement Module for CLIP-based Open-Vocabulary Segmentation · cs.CV · oai
+- 2026-12-22 · [2512.24667](https://arxiv.org/abs/2512.24667) · Resource-Constrained Distributed Bilevel Optimization for Collaborative Learning at the Edge · cs.DC · oai
+- 2026-12-25 · [2601.00051](https://arxiv.org/abs/2601.00051) · TeleWorld: Towards Dynamic Multimodal Synthesis with a 4D World Model · cs.CV · oai
+- 2026-12-25 · [2601.00065](https://arxiv.org/abs/2601.00065) · When the Same Coefficients Reach Different Places: Asymmetric Realizability in Transplanting Tokenizers across Large Language Models · cs.LG, cs.CL, cs.CR · oai
+- 2026-12-21 · [2601.00452](https://arxiv.org/abs/2601.00452) · Imitation from Observations with Trajectory-Level Generative Embeddings · cs.LG · [код](https://github.com/YongtaoQu/TGE) · oai
+- 2026-12-22 · [2601.03213](https://arxiv.org/abs/2601.03213) · Critic-Guided Reinforcement Unlearning in Text-to-Image Diffusion · cs.LG · oai
+- 2026-12-22 · [2601.03325](https://arxiv.org/abs/2601.03325) · On the Identifiability of Regime-Switching Models with Multi-Lag Dependencies · stat.ML, cs.LG · [код](https://github.com/charlio23/identifiable-SDS) · oai
+- 2026-12-23 · [2601.04813](https://arxiv.org/abs/2601.04813) · Proof of Commitment: A Human-Centric Resource for Permissionless Consensus · cs.DC · oai
+- 2026-12-23 · [2601.05050](https://arxiv.org/abs/2601.05050) · AI can effectively promote belief in conspiracies unless truth constrained · cs.AI, econ.GN, q-fin.EC · oai
+- 2026-12-22 · [2601.05383](https://arxiv.org/abs/2601.05383) · Imitation Learning for Combinatorial Optimisation: A Review of Expert Construction and Use · cs.LG, math.OC · oai
+- 2026-12-24 · [2601.05465](https://arxiv.org/abs/2601.05465) · PRISMA: A Schema-Coordinated Multi-Agent Framework for Open-Domain Multi-Hop Question Answering · cs.AI · oai
+- 2026-12-23 · [2601.05560](https://arxiv.org/abs/2601.05560) · ReasonAny: Incorporating Reasoning Capability to Any Model via Simple and Effective Model Merging · cs.CL, cs.AI · oai
+- 2026-12-21 · [2601.05606](https://arxiv.org/abs/2601.05606) · Conformity Dynamics in LLM Multi-Agent Systems: The Roles of Topology and Self-Social Weighting · cs.MA · oai
+- 2026-12-22 · [2601.05724](https://arxiv.org/abs/2601.05724) · Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding · cs.AI · oai
+- 2026-12-24 · [2601.06116](https://arxiv.org/abs/2601.06116) · The Homogenization Problem in LLMs: Towards Meaningful Diversity in AI Safety · cs.AI, cs.CL, cs.CY · oai
+- 2026-12-22 · [2601.06412](https://arxiv.org/abs/2601.06412) · Brokerage in the Black Box: Swing States, Strategic Ambiguity, and the Global Politics of AI Governance · cs.CY · oai
+- 2026-12-22 · [2601.06909](https://arxiv.org/abs/2601.06909) · UDPNet: Unleashing Depth-based Priors for Robust Image Dehazing · cs.CV · oai
+- 2026-12-25 · [2601.07563](https://arxiv.org/abs/2601.07563) · The Issue with Special Issues: when Guest Editors Publish in Support of Self · cs.DL · oai
+- 2026-12-24 · [2601.07568](https://arxiv.org/abs/2601.07568) · d3LLM: Ultra-Fast Diffusion LLM using Pseudo-Trajectory Distillation · cs.LG, cs.AI · oai
+- 2026-12-23 · [2601.08079](https://arxiv.org/abs/2601.08079) · MemoBrain: Executive Memory as an Agentic Brain for Reasoning · cs.AI, cs.CL, cs.IR · [код](https://github.com/qhjqhj00/MemoBrain) · oai
+- 2026-12-21 · [2601.08129](https://arxiv.org/abs/2601.08129) · Symmetric Stigmergy with Foundation-Model Agents: Pheromone-Field Coordination for Decentralized Artifact Refinement · cs.MA · [код](https://github.com/Govcraft/pressure-field-experiment) · oai
+- 2026-12-23 · [2601.08187](https://arxiv.org/abs/2601.08187) · Improving LLM Reasoning with Homophily-aware Structural and Semantic Text-Attributed Graph Compression · cs.AI · oai
+- 2026-12-24 · [2601.08503](https://arxiv.org/abs/2601.08503) · Temporal fusion nexus: a self-supervised multi-modal patient-state representation model using irregular time series and clinical narratives in post kidney transplant care · cs.LG, cs.AI · oai
+- 2026-12-23 · [2601.08611](https://arxiv.org/abs/2601.08611) · VeriTaS: The First Dynamic Benchmark for Multimodal Automated Fact-Checking · cs.IR, cs.AI, cs.CV, cs.MM · oai
+- 2026-12-25 · [2601.08626](https://arxiv.org/abs/2601.08626) · How Order-Sensitive Are LLMs? OrderProbe for Deterministic Structural Reconstruction · cs.CL · oai
+- 2026-12-25 · [2601.08648](https://arxiv.org/abs/2601.08648) · Safe Language Generation in the Limit · cs.CL, cs.LG · oai
+- 2026-12-21 · [2601.09001](https://arxiv.org/abs/2601.09001) · Entropy Sentinel: Probing Entropy Traces for LLM Monitoring · cs.CL · oai
+- 2026-12-22 · [2601.09112](https://arxiv.org/abs/2601.09112) · Seeking Human Security Consensus: A Unified Value Scale for Generative AI Value Safety · cs.CY · oai
+- 2026-12-21 · [2601.09121](https://arxiv.org/abs/2601.09121) · Beyond Seen Bounds: Class-Centric Polarization for Single-Domain Generalized Deep Metric Learning · cs.CV · oai
+- 2026-12-23 · [2601.10108](https://arxiv.org/abs/2601.10108) · SIN-Bench: Tracing Native Evidence Chains in Long-Context Multimodal Scientific Interleaved Literature · cs.CL, cs.AI, cs.MM · oai
+- 2026-12-22 · [2601.10577](https://arxiv.org/abs/2601.10577) · Jordan-Segmentable Masks: A Topology-Aware definition for characterizing Binary Image Segmentation · cs.CV, cs.NA, math.AT, math.NA · oai
+- 2026-12-24 · [2601.10651](https://arxiv.org/abs/2601.10651) · Symbolic Maximal Multi-Property LTLf Synthesis · cs.AI, cs.LO · oai
+- 2026-12-25 · [2601.11164](https://arxiv.org/abs/2601.11164) · SoLA-Vision: Fine-grained Layer-wise Linear Softmax Hybrid Attention · cs.CV · oai
+- 2026-12-22 · [2601.11400](https://arxiv.org/abs/2601.11400) · Wetland mapping from sparse annotations with satellite image time series and temporal-aware segment anything model · cs.CV, cs.AI · oai
+- 2026-12-24 · [2601.13653](https://arxiv.org/abs/2601.13653) · TimeART: Towards Agentic Time Series Reasoning via Tool-Augmentation · cs.LG · oai
+- 2026-12-23 · [2601.14492](https://arxiv.org/abs/2601.14492) · UNCLE-Grasp: A Task-Adapted Framework for Uncertainty-Aware Grasping of Leaf-Occluded Strawberries · cs.RO · oai
+- 2026-12-23 · [2601.14536](https://arxiv.org/abs/2601.14536) · engGNN: A Dual-Graph Neural Network for Omics-Based Disease Classification and Feature Selection · cs.LG, q-bio.GN, stat.ML · oai
+- 2026-12-22 · [2601.15075](https://arxiv.org/abs/2601.15075) · The Why Behind the Action: Unveiling Internal Drivers via Agentic Attribution · cs.AI, cs.CL · oai
+- 2026-12-22 · [2601.16024](https://arxiv.org/abs/2601.16024) · PAINT: Pathology-Aware Integrated Next-Scale Transformation for Virtual Immunohistochemistry · cs.CV · oai
+- 2026-12-23 · [2601.16457](https://arxiv.org/abs/2601.16457) · Segregation Before Polarization: How Recommendation Strategies Shape Echo Chamber Pathways · cs.SI, cs.IR, physics.soc-ph · oai
+- 2026-12-22 · [2601.16667](https://arxiv.org/abs/2601.16667) · Empowering Vision-Language-Action Models to Respond to Visual Evidence · cs.RO, cs.CV · oai
+- 2026-12-22 · [2601.16823](https://arxiv.org/abs/2601.16823) · Disentangling generalization and memorization in large language models using chess · cs.CL, cs.AI · oai
+- 2026-12-22 · [2601.17089](https://arxiv.org/abs/2601.17089) · GRASP: Guided Region-Aware Sparse Prompting for Adapting MLLMs to Remote Sensing · cs.CV · oai
+- 2026-12-22 · [2601.17761](https://arxiv.org/abs/2601.17761) · AR-Omni: A Unified Autoregressive Model for Any-to-Any Generation · cs.LG, cs.AI, cs.CL · oai
+- 2026-12-22 · [2601.17768](https://arxiv.org/abs/2601.17768) · LLM-42: Enabling Determinism in LLM Inference with Verified Speculation · cs.LG, cs.AI, cs.DC · [код](https://github.com/microsoft/llm-42) · oai
+- 2026-12-22 · [2601.19312](https://arxiv.org/abs/2601.19312) · LightSBB-M: Bridging Schrödinger and Bass for Generative Diffusion Modeling · cs.LG, cs.SY, eess.SY, stat.CO, stat.ML · oai
+- 2026-12-24 · [2601.19376](https://arxiv.org/abs/2601.19376) · Teaching Machine Learning Fundamentals with LEGO Robotics · cs.RO, cs.AI, cs.CY, cs.HC, cs.LG · oai
+- 2026-12-21 · [2601.19552](https://arxiv.org/abs/2601.19552) · Generalizable Equivariant Diffusion Models for Non-Abelian Lattice Gauge Theory · hep-lat, cs.LG · oai
+- 2026-12-23 · [2601.20154](https://arxiv.org/abs/2601.20154) · Spectral Ghost in Representation Learning: A Unified View from Component Analysis to Self-Supervised Learning · cs.LG · oai
+- 2026-12-23 · [2601.20199](https://arxiv.org/abs/2601.20199) · MERGE: Next-Generation Item Indexing Paradigm for Large-Scale Streaming Recommendation · cs.IR · oai
+- 2026-12-21 · [2601.20528](https://arxiv.org/abs/2601.20528) · Spectral Bayesian Regression on the Sphere · math.ST, math.PR, stat.ML, stat.TH · oai
+- 2026-12-23 · [2601.20868](https://arxiv.org/abs/2601.20868) · Rethinking LLM-Driven Heuristic Design: Generating Efficient and Specialized Solvers via Dynamics-Aware Optimization · cs.LG, cs.AI, cs.NE · oai
+- 2026-12-23 · [2601.21192](https://arxiv.org/abs/2601.21192) · Do Reasoning Models Enhance Embedding Models? · cs.AI, cs.CL · [код](https://github.com/HKUST-KnowComp/Reasoning-Embedding) · [код](https://huggingface.co/collections/lucaswychan) · oai
+- 2026-12-22 · [2601.21391](https://arxiv.org/abs/2601.21391) · Solving Sparse-Reward Environments Using Meta-Gradients · cs.LG, cs.AI · oai
+- 2026-12-23 · [2601.21609](https://arxiv.org/abs/2601.21609) · RecNet: Self-Evolving Preference Propagation for Agentic Recommender Systems · cs.AI · oai
+- 2026-12-23 · [2601.21682](https://arxiv.org/abs/2601.21682) · FIT to Forget: Robust Continual Unlearning for Large Language Models · cs.CL, cs.AI, cs.CR, cs.LG · oai
+- 2026-12-21 · [2601.21866](https://arxiv.org/abs/2601.21866) · MoHETS: Long-term Time Series Forecasting with Mixture-of-Heterogeneous-Experts · cs.LG, cs.AI · oai
+- 2026-12-21 · [2601.21882](https://arxiv.org/abs/2601.21882) · How Expressive Are Graph Neural Networks in the Presence of Node Identifiers? · cs.LO, cs.LG · oai
+- 2026-12-24 · [2601.22162](https://arxiv.org/abs/2601.22162) · UniFinEval: Towards Unified Evaluation of Financial Multimodal Models across Text, Images and Videos · q-fin.GN, cs.AI, cs.CL · [код](https://github.com/aifinlab/UniFinEval) · oai
+- 2026-12-25 · [2601.22311](https://arxiv.org/abs/2601.22311) · From Myopic to Foresighted: Long-Horizon Planning in LLM Agents · cs.AI, cs.CL, cs.LG · oai
+- 2026-12-25 · [2601.22327](https://arxiv.org/abs/2601.22327) · Representing Molecules as 3D Neural Fields via Hypernetworks · cs.LG · oai
+- 2026-12-24 · [2601.22488](https://arxiv.org/abs/2601.22488) · Elastic Spectral State Space Models for Train-Once Budgeted Inference · cs.LG · [код](https://github.com/GMU-MICO/ES-SSM) · oai
+- 2026-12-22 · [2601.22518](https://arxiv.org/abs/2601.22518) · Evolution of Material Experience in Engineering Design: A Bibliometric Analysis and Future Research Directions · cs.HC · oai
+- 2026-12-25 · [2601.22694](https://arxiv.org/abs/2601.22694) · Semantic Tokens Beat IDs in Large Ranking Models: A Scaling Law Perspective · cs.IR · oai
+- 2026-12-23 · [2601.22744](https://arxiv.org/abs/2601.22744) · FaceDefense: Decoy-Free Proactive Defense Against Diffusion-Based Face Swapping via Protection-Constrained $∖mathcal{W}^+$ Reorganization · cs.CV, cs.CR, cs.LG · oai
+- 2026-12-22 · [2601.22787](https://arxiv.org/abs/2601.22787) · Float8@2bits: Entropy Coding Enables Data-Free Model Compression · cs.LG · [код](https://github.com/merantix-momentum/entquant) · oai
+- 2026-12-25 · [2601.23143](https://arxiv.org/abs/2601.23143) · ThinkSafe: Self-Generated Safety Alignment for Reasoning Models · cs.AI · oai
+- 2026-12-22 · [2602.00166](https://arxiv.org/abs/2602.00166) · Beyond the Prompt Ceiling: Cost-Aware Edge-Cloud LLM Collaboration · cs.LG, cs.AI · oai
+- 2026-12-21 · [2602.00791](https://arxiv.org/abs/2602.00791) · Sporadic Gradient Tracking over Directed Graphs: A Theoretical Perspective on Decentralized Federated Learning · cs.LG, math.OC · oai
+- 2026-12-22 · [2602.00966](https://arxiv.org/abs/2602.00966) · Symphony-Coord: Learning Who Should Play Next in Multi-Agent LLM Systems · cs.MA · oai
+- 2026-12-24 · [2602.01041](https://arxiv.org/abs/2602.01041) · Coordinated Control of Multiple Construction Machines Using LLM-Generated Behavior Trees with Flag-Based Synchronization · cs.RO · oai
+- 2026-12-22 · [2602.01640](https://arxiv.org/abs/2602.01640) · A2Eval: Agentic and Automated Evaluation for Embodied Brain · cs.CL · oai
+- 2026-12-22 · [2602.01752](https://arxiv.org/abs/2602.01752) · WorldCup Sampling for Multi-bit LLM Watermarking · cs.CL, cs.CR · oai
+- 2026-12-24 · [2602.01910](https://arxiv.org/abs/2602.01910) · DomusFM: A Foundation Model for Event-Based Behavioral Monitoring in Smart-Homes · cs.AI · oai
+- 2026-12-22 · [2602.02427](https://arxiv.org/abs/2602.02427) · Uncertainty Localization in LLM Reasoning via Embedding Perturbations · cs.LG · oai
+- 2026-12-21 · [2602.02500](https://arxiv.org/abs/2602.02500) · Gram-Polynomial Orthogonalization under a Fixed Matrix Product Budget · cs.LG, cs.AI, cs.NA, math.NA · oai
+- 2026-12-23 · [2602.02994](https://arxiv.org/abs/2602.02994) · Video-OPD: Efficient Post-Training of Multimodal Large Language Models for Temporal Video Grounding via On-Policy Distillation · cs.CV · oai
+- 2026-12-23 · [2602.03470](https://arxiv.org/abs/2602.03470) · Reading Between the Code Lines: On the Use of Self-Admitted Technical Debt for Security Analysis · cs.CR, cs.HC, cs.SE · oai
+- 2026-12-23 · [2602.03478](https://arxiv.org/abs/2602.03478) · When LLM Routers Overpay: The Cost of Strong-Model Preference · cs.AI · oai
+- 2026-12-22 · [2602.03655](https://arxiv.org/abs/2602.03655) · Sequential Group Composition: A Window into the Mechanics of Deep Learning · cs.LG · oai
+- 2026-12-22 · [2602.03688](https://arxiv.org/abs/2602.03688) · Task-Oriented Learning of Dynamic Communication Graphs for Multi-Round LLM Agents · cs.AI · oai
+- 2026-12-23 · [2602.03704](https://arxiv.org/abs/2602.03704) · Cognitively Diverse Multiple-Choice Question Generation: A Hybrid Multi-Agent Framework with Large Language Models · cs.CL, cs.AI · oai
+- 2026-12-22 · [2602.03986](https://arxiv.org/abs/2602.03986) · eCP: Equivariant Conformal Prediction with pre-trained models · cs.LG, cs.RO, cs.SY, eess.SY · oai
+- 2026-12-22 · [2602.04167](https://arxiv.org/abs/2602.04167) · Click2Insert: Video Object Insertion via Sparse Click Guidance · cs.CV · oai
+- 2026-12-24 · [2602.04381](https://arxiv.org/abs/2602.04381) · Sub-0.3M Parameters for Real-Time Colonoscopic Polyp Segmentation: A Bottom-Up Ultra-Lightweight Architecture for Resource-Limited Clinical Settings · cs.CV, cs.AI · oai
+- 2026-12-22 · [2602.04617](https://arxiv.org/abs/2602.04617) · Consultative Decoding: Progressive Visual Expert Injection for Accurate Radiology Report Generation · cs.CL · oai
+- 2026-12-24 · [2602.04736](https://arxiv.org/abs/2602.04736) · Conditional Counterfactual Mean Embeddings: Doubly Robust Estimation and Learning Rates · stat.ML, cs.LG · oai
+- 2026-12-25 · [2602.05132](https://arxiv.org/abs/2602.05132) · ARGaze: Autoregressive Transformers for Online Egocentric Gaze Estimation · cs.CV · oai
+- 2026-12-21 · [2602.05205](https://arxiv.org/abs/2602.05205) · Toward Aligning Citation Behavior in LLMs with Human Preferences · cs.CL, cs.AI · oai
+- 2026-12-24 · [2602.05591](https://arxiv.org/abs/2602.05591) · Efficient Algorithms for Robust Markov Decision Processes with $s$-Rectangular Ambiguity Sets · math.OC, cs.LG · oai
+- 2026-12-25 · [2602.05646](https://arxiv.org/abs/2602.05646) · Empowering Time Series Analysis with Large-Scale Multimodal Pretraining · cs.LG · oai
+- 2026-12-22 · [2602.05809](https://arxiv.org/abs/2602.05809) · Focus-Scan-Refine: Adaptive Evidence-Context Allocation for Visual Token Pruning in VLMs · cs.CV · oai
+- 2026-12-22 · [2602.05897](https://arxiv.org/abs/2602.05897) · Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models · cs.CL · oai
+- 2026-12-21 · [2602.05940](https://arxiv.org/abs/2602.05940) · R3S: Refining and Recovering Reinforcement Signals for Multilingual Understanding and Reasoning · cs.CL · oai
+- 2026-12-25 · [2602.06470](https://arxiv.org/abs/2602.06470) · Improve Large Language Model Systems with User Logs · cs.CL, cs.AI · oai
+- 2026-12-23 · [2602.06607](https://arxiv.org/abs/2602.06607) · Beyond Pairwise Distance: Cognitive Traversal Distance as a Holistic Measure of Scientific Novelty · cs.DL, cs.CY, econ.GN, q-fin.EC · oai
+- 2026-12-23 · [2602.06850](https://arxiv.org/abs/2602.06850) · Rethinking Multi-Condition DiTs: Eliminating Redundant Attention via Position-Alignment and Keyword-Scoping · cs.CV, cs.AI, cs.MM · oai
+- 2026-12-25 · [2602.06864](https://arxiv.org/abs/2602.06864) · SURE: Safe Uncertainty-Aware Robot-Environment Interaction using Trajectory Optimization · cs.RO · oai
+- 2026-12-23 · [2602.07363](https://arxiv.org/abs/2602.07363) · UEREBot: Learning Safe Quadrupedal Navigation under Unstructured Environments and High-Speed Dynamic Obstacles · cs.RO · oai
+- 2026-12-21 · [2602.07593](https://arxiv.org/abs/2602.07593) · Beyond Arrow: From Impossibility to Possibility in Multi-Criteria Benchmarking · cs.LG, cs.GT, stat.ML · oai
+- 2026-12-21 · [2602.07776](https://arxiv.org/abs/2602.07776) · CoLF: Learning Consistent Leader-Follower Policies for Vision-Language-Guided Multi-Robot Cooperative Transport · cs.RO · oai
+- 2026-12-23 · [2602.07889](https://arxiv.org/abs/2602.07889) · Uncertainty-Aware Quantized Latent Space Representation for Offline Reinforcement Learning · cs.LG · oai
+- 2026-12-21 · [2602.08047](https://arxiv.org/abs/2602.08047) · Vanilla Group Equivariant Vision Transformer · cs.CV · oai
+- 2026-12-25 · [2602.08484](https://arxiv.org/abs/2602.08484) · Physics-Guided Variational Model for Unsupervised Sound Source Tracking · eess.AS · oai
+- 2026-12-25 · [2602.08976](https://arxiv.org/abs/2602.08976) · Distributionally Robust Optimization via Generative Ambiguity Modeling · cs.LG · oai
+- 2026-12-22 · [2602.10018](https://arxiv.org/abs/2602.10018) · Online Selective Conformal Prediction with Asymmetric Rules: A Permutation Test Approach · stat.ME, math.ST, stat.ML, stat.TH · oai
+- 2026-12-24 · [2602.10098](https://arxiv.org/abs/2602.10098) · VLA-JEPA: Enhancing Vision-Language-Action Model with Latent World Model · cs.RO, cs.CV · oai
+- 2026-12-23 · [2602.10161](https://arxiv.org/abs/2602.10161) · Omni-Safety under Cross-Modality Conflict: Vulnerabilities, Dynamics Mechanisms, and Efficient Alignment · cs.CR, cs.AI, cs.CL · oai
+- 2026-12-22 · [2602.10575](https://arxiv.org/abs/2602.10575) · MetaphorStar: Image Metaphor Understanding and Reasoning with End-to-End Visual Reinforcement Learning · cs.CV, cs.AI, cs.CY · [код](https://github.com/MING-ZCH/MetaphorStar) · [код](https://huggingface.co/collections/MING-ZCH) · oai
+- 2026-12-23 · [2602.10720](https://arxiv.org/abs/2602.10720) · Ecological mapping with geospatial foundation models · cs.CV · oai
+- 2026-12-25 · [2602.11348](https://arxiv.org/abs/2602.11348) · AgentNoiseBench: Benchmarking Robustness of Tool-Using LLM Agents Under Noisy Condition · cs.AI · oai
+- 2026-12-22 · [2602.11569](https://arxiv.org/abs/2602.11569) · SemaPop: Semantic-Conditioned Population Synthesis and Projection by Reconditioning · cs.AI · oai
+- 2026-12-23 · [2602.11730](https://arxiv.org/abs/2602.11730) · STVG-R1: Incentivizing Instance-Level Reasoning and Grounding in Videos via Reinforcement Learning · cs.CV · oai
+- 2026-12-23 · [2602.11758](https://arxiv.org/abs/2602.11758) · HAIC: Humanoid Agile Object Interaction Control via Dynamics-Aware World Model · cs.RO · oai
+- 2026-12-22 · [2602.11995](https://arxiv.org/abs/2602.11995) · Momentum LMS Theory beyond Stationarity: Stability, Tracking, and Regret · cs.LG · oai
+- 2026-12-22 · [2602.12349](https://arxiv.org/abs/2602.12349) · Variational Green's Functions for Volumetric PDEs · cs.GR, cs.LG · oai
+- 2026-12-24 · [2602.12508](https://arxiv.org/abs/2602.12508) · PressureSLAT: Monocular Reconstruction of 3D Pressure Fields · cs.RO, cs.AI, cs.CV · oai
+- 2026-12-24 · [2602.13267](https://arxiv.org/abs/2602.13267) · SOAR: Regression-based LiDAR Relocalization for UAVs · cs.CV, cs.RO, eess.IV · oai
+- 2026-12-21 · [2602.14478](https://arxiv.org/abs/2602.14478) · Constrained and Composite Sampling via Proximal Sampler · stat.ML, cs.DS, cs.LG, math.OC · oai
+- 2026-12-22 · [2602.14523](https://arxiv.org/abs/2602.14523) · ASTRA: Architectural inSights for post-ToRnado damAge recognition · cs.CV · [код](https://github.com/crumeike/ASTRA) · oai
+- 2026-12-23 · [2602.14677](https://arxiv.org/abs/2602.14677) · Kernel-based optimization of measurement operators for quantum reservoir computers · quant-ph, cs.LG · oai
+- 2026-12-24 · [2602.14681](https://arxiv.org/abs/2602.14681) · ST-EVO: Towards Generative Spatio-Temporal Evolution of Multi-Agent Communication Topologies · cs.MA, cs.AI · oai
+- 2026-12-23 · [2602.15039](https://arxiv.org/abs/2602.15039) · GRACE: an Agentic AI for Particle Physics Experiment Design and Simulation · hep-ex, cs.AI · [код](https://github.com/just5034/GRACE_whitepaper_data) · oai
+- 2026-12-23 · [2602.15249](https://arxiv.org/abs/2602.15249) · Artificial Intelligence Specialization in the European Union: Underexplored Role of the Periphery at NUTS-3 Level · cs.DL, cs.AI · oai
+- 2026-12-25 · [2602.15382](https://arxiv.org/abs/2602.15382) · Vision Wormhole: Latent-Space Communication in Heterogeneous Multi-Agent Systems · cs.CL, cs.CV, cs.LG · oai
+- 2026-12-23 · [2602.15799](https://arxiv.org/abs/2602.15799) · The Geometry of Alignment Collapse: When Fine-Tuning Breaks Safety · cs.LG, cs.AI · [код](https://github.com/princeton-peas-lab/geometry-of-alignment) · oai
+- 2026-12-24 · [2602.15858](https://arxiv.org/abs/2602.15858) · State Design Matters: How Representations Shape Dynamic Reasoning in Large Language Models · cs.CL, cs.AI · oai
+- 2026-12-23 · [2602.17259](https://arxiv.org/abs/2602.17259) · FRAPPE: Infusing World Modeling into Generalist Policies via Multiple Future Representation Alignment · cs.RO · oai
+- 2026-12-22 · [2602.17321](https://arxiv.org/abs/2602.17321) · The Sound of Death: Deep Learning Reveals Vascular Damage from Carotid Ultrasound · cs.LG, cs.CV · oai
+- 2026-12-22 · [2602.17546](https://arxiv.org/abs/2602.17546) · Learning to Stay Safe: Intervention-Guided Adaptive Regularization against Safety Degradation during Fine-Tuning · cs.CL, cs.LG · oai
+- 2026-12-21 · [2602.17902](https://arxiv.org/abs/2602.17902) · El Agente Gráfico: A Semantic Execution Runtime for Scientific Agents · cs.AI, cs.MA, cs.SE, physics.chem-ph · oai
+- 2026-12-25 · [2602.18015](https://arxiv.org/abs/2602.18015) · Flow Actor-Critic for Offline Reinforcement Learning · cs.LG, cs.AI · oai
+- 2026-12-22 · [2602.18055](https://arxiv.org/abs/2602.18055) · Continual-NExT: Rethinking Continual Learning for Multimodal Comprehension and Generation · cs.LG · oai
+- 2026-12-25 · [2602.18141](https://arxiv.org/abs/2602.18141) · Geometry-Induced Diffusion on Graphs: Learning Task-Adaptive Propagation for GNNs · cs.LG · oai
+- 2026-12-25 · [2602.19674](https://arxiv.org/abs/2602.19674) · Continuous Telemonitoring of Heart Failure using Personalised Speech Dynamics · cs.SD, cs.AI · oai
+- 2026-12-24 · [2602.19786](https://arxiv.org/abs/2602.19786) · The Climate Change Knowledge Graph: Linking Climate Models, Simulations, and Projections for Climate Services · cs.DB, cs.AI, cs.CY · oai
+- 2026-12-22 · [2602.19952](https://arxiv.org/abs/2602.19952) · A Bayesian Framework for Real-Time Prediction of Train Arrival Times in Metro Networks · stat.AP, stat.ME, stat.ML · oai
+- 2026-12-24 · [2602.20080](https://arxiv.org/abs/2602.20080) · The Digital Gorilla: A Four-Actor Constitutional Framework for Governing AI as an Emergent Societal Actor · cs.CY · oai
+- 2026-12-21 · [2602.20396](https://arxiv.org/abs/2602.20396) · cc-Shapley: Measuring Multivariate Feature Importance Needs Causal Context · cs.LG, stat.ME · oai
+- 2026-12-22 · [2602.20567](https://arxiv.org/abs/2602.20567) · Stability and Generalization of Push-Sum Based Decentralized Optimization over Directed Graphs · cs.LG, math.OC, stat.ML · oai
+- 2026-12-22 · [2602.20933](https://arxiv.org/abs/2602.20933) · Dropping Anchor and Spherical Harmonics for Sparse-view Gaussian Splatting · cs.CV · oai
+- 2026-12-21 · [2602.20971](https://arxiv.org/abs/2602.20971) · Does Order Matter : Connecting The Law of Robustness to Robust Generalization · cs.LG, cs.AI · oai
+- 2026-12-22 · [2602.21276](https://arxiv.org/abs/2602.21276) · Neural network optimization strategies and the topography of the loss landscape · cs.LG, stat.ML · oai
+- 2026-12-23 · [2602.21442](https://arxiv.org/abs/2602.21442) · MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning · cs.LG, cs.AI · oai
+- 2026-12-24 · [2602.21626](https://arxiv.org/abs/2602.21626) · Multi-Layer Scheduling for MoE-Based LLM Reasoning · cs.DC · oai
+- 2026-12-25 · [2602.21677](https://arxiv.org/abs/2602.21677) · Trie-Aware Transformers for Generative Recommendation · cs.IR, cs.LG · oai
+- 2026-12-22 · [2602.21720](https://arxiv.org/abs/2602.21720) · Why are numeral systems regular? The role of learnability and generalisability · cs.CL, cs.AI · [код](https://github.com/andrea-silvi/generalisability_numerals) · oai
+- 2026-12-22 · [2602.21917](https://arxiv.org/abs/2602.21917) · Scan Clusters, Not Pixels: A Cluster-Centric Paradigm for Efficient Ultra-high-definition Image Restoration · cs.CV · oai
+- 2026-12-23 · [2602.22413](https://arxiv.org/abs/2602.22413) · Learning When to Abstain: Jury Theorems for Epistemic Filtering · cs.AI · oai
+- 2026-12-23 · [2602.22644](https://arxiv.org/abs/2602.22644) · Plug, Play, and Fortify: A Low-Cost Module for Robust Multimodal Image Understanding Models · cs.CV · oai
+- 2026-12-22 · [2602.22731](https://arxiv.org/abs/2602.22731) · Sapling-NeRF: Geo-Localised Sapling Reconstruction in Forests for Ecological Monitoring · cs.RO, cs.CV · oai
+- 2026-12-22 · [2602.22958](https://arxiv.org/abs/2602.22958) · Frequency-Ordered Tokenization for Better Text Compression · cs.IT, cs.CL, math.IT · oai
+- 2026-12-23 · [2602.23407](https://arxiv.org/abs/2602.23407) · SRCode: Learning to Generate Secure Code via Token-Level Rewards · cs.CR, cs.AI, cs.SE · oai
+- 2026-12-22 · [2602.23701](https://arxiv.org/abs/2602.23701) · From Flat Logs to Dependency Graphs: Hierarchical Failure Attribution for LLM Multi-Agent Systems · cs.AI, cs.SE · oai
+- 2026-12-21 · [2602.24228](https://arxiv.org/abs/2602.24228) · BLISSNet: Deep Operator Learning for Fast and Accurate Flow Reconstruction from Sparse Sensor Measurements · physics.flu-dyn, cs.LG · oai
+- 2026-12-23 · [2603.00084](https://arxiv.org/abs/2603.00084) · DeepXiv-SDK: An Agentic Data Interface for Scientific Literature · cs.DL, cs.AI, cs.CL, cs.IR · [код](https://github.com/DeepXiv/deepxiv_sdk) · oai
+- 2026-12-23 · [2603.00732](https://arxiv.org/abs/2603.00732) · UniHM: Unified Dexterous Hand Manipulation with Vision Language Model · cs.RO, cs.CV · oai
+- 2026-03-03 · [2603.00948](https://arxiv.org/abs/2603.00948) · HierKick: Hierarchical Reinforcement Learning for Vision-Guided Soccer Robot Control · cs.RO · oai
+- 2026-12-25 · [2603.02329](https://arxiv.org/abs/2603.02329) · HAMMER: Harnessing MLLM via Cross-Modal Integration for Intention-Driven 3D Affordance Grounding · cs.CV · oai
+- 2026-12-23 · [2603.02604](https://arxiv.org/abs/2603.02604) · Heterogeneous Agent Collaborative Reinforcement Learning · cs.LG · oai
+- 2026-12-24 · [2603.03234](https://arxiv.org/abs/2603.03234) · Guiding Sparse Neural Networks with Neurobiological Principles to Elicit Biologically Plausible Representations · cs.LG · oai
+- 2026-12-22 · [2603.03270](https://arxiv.org/abs/2603.03270) · Gravity Falls: A Comparative Analysis of Domain-Generation Algorithm (DGA) Detection Methods for Mobile Device Spearphishing · cs.CR, cs.LG, cs.NI · oai
+- 2026-12-22 · [2603.03332](https://arxiv.org/abs/2603.03332) · Fragile Thoughts: How Large Language Models Handle Chain-of-Thought Perturbations · cs.CL, cs.AI, cs.LG · oai
+- 2026-12-23 · [2603.03379](https://arxiv.org/abs/2603.03379) · MemSifter: Offloading LLM Memory Retrieval via Outcome-Driven Proxy Reasoning · cs.IR, cs.AI · [код](https://github.com/plageon/MemSifter) · oai
+- 2026-12-23 · [2603.03415](https://arxiv.org/abs/2603.03415) · Farther the Shift, Sparser the Representation: Analyzing OOD Mechanisms in LLMs · cs.CL, cs.AI · oai
+- 2026-12-25 · [2603.03848](https://arxiv.org/abs/2603.03848) · Dual-Interaction-Aware Cooperative Control Strategy for Alleviating Mixed Traffic Congestion · eess.SY, cs.MA, cs.RO, cs.SY · oai
+- 2026-12-22 · [2603.04750](https://arxiv.org/abs/2603.04750) · HiMAP-Travel: Hierarchical Multi-Agent Planning for Long-Horizon Constrained Travel · cs.AI, cs.CL · oai
+- 2026-12-25 · [2603.04825](https://arxiv.org/abs/2603.04825) · Mitigating Instance Entanglement in Instance-Dependent Partial Label Learning · cs.CV, cs.LG · oai
+- 2026-12-23 · [2603.04827](https://arxiv.org/abs/2603.04827) · Multilevel Training for Kolmogorov Arnold Networks · cs.LG, cs.AI, cs.NA, math.NA · oai
+- 2026-12-21 · [2603.04885](https://arxiv.org/abs/2603.04885) · Proactive Memory for Ad-Hoc Recall over Streaming Dialogues · cs.AI · oai
+- 2026-12-21 · [2603.04998](https://arxiv.org/abs/2603.04998) · Lightweight and Scalable Transfer Learning Framework for Load Disaggregation · cs.LG · [код](https://github.com/lgarciamarrero92/refquery) · oai
+- 2026-12-23 · [2603.05093](https://arxiv.org/abs/2603.05093) · From Baselines to Transport Geodesics: Axiomatic Attribution via Optimal Generative Flows · cs.LG, cs.AI, cs.CV · oai
+- 2026-12-21 · [2603.05117](https://arxiv.org/abs/2603.05117) · SeedPolicy: Horizon Scaling via Self-Evolving Diffusion Policy for Robot Manipulation · cs.RO · oai
+- 2026-12-24 · [2603.05373](https://arxiv.org/abs/2603.05373) · MSpoofTTS: Multi-Resolution Spoof-Guided Inference for Discrete Speech Synthesis · cs.SD, eess.AS · oai
+- 2026-12-24 · [2603.05433](https://arxiv.org/abs/2603.05433) · CRISP: Compressed Reasoning via Iterative Self-Policy Distillation · cs.LG · oai
+- 2026-12-23 · [2603.05811](https://arxiv.org/abs/2603.05811) · LIPAR: Codec-Inspired Temporal Compression for Efficient Video Generation · cs.CV · oai
+- 2026-12-23 · [2603.05957](https://arxiv.org/abs/2603.05957) · Domain-Adaptive Model Merging Across Disconnected Modes · cs.DC, cs.AI · oai
+- 2026-12-22 · [2603.06123](https://arxiv.org/abs/2603.06123) · Diffusion Language Models Are Natively Length-Aware · cs.CL, cs.LG · oai
+- 2026-12-25 · [2603.06243](https://arxiv.org/abs/2603.06243) · MLLMRec-R1: Incentivizing Reasoning Capability in Large Language Models for Multimodal Sequential Recommendation · cs.IR · oai
+- 2026-12-22 · [2603.06252](https://arxiv.org/abs/2603.06252) · Synthetic Monitoring Environments for Reinforcement Learning · cs.LG, stat.ML · oai
+- 2026-12-22 · [2603.06351](https://arxiv.org/abs/2603.06351) · DC-DiT: Adaptive Compute and Elastic Inference for Visual Generation via Dynamic Chunking · cs.CV, cs.AI, cs.LG · [код](https://github.com/AMD-AGI/DynamicChunkingDiT) · oai
+- 2026-12-24 · [2603.06846](https://arxiv.org/abs/2603.06846) · MotionBits: Video Segmentation through Motion-Level Analysis of Rigid Bodies · cs.CV, cs.RO · oai
+- 2026-12-25 · [2603.06859](https://arxiv.org/abs/2603.06859) · The Trace Is the State: Unbiased Credit Assignment for LLM Agent Teams · cs.LG, cs.AI · [код](https://github.com/EIT-EAST-Lab/C3) · oai
+- 2026-12-23 · [2603.06904](https://arxiv.org/abs/2603.06904) · XGB-DDPM: Noise-Refreshed Gradient Boosting for Scalable Diffusion on the CPU · cs.LG · oai
+- 2026-12-22 · [2603.06938](https://arxiv.org/abs/2603.06938) · Swimba: Switch Mamba Model Scales State Space Models · cs.LG · oai
+- 2026-12-24 · [2603.07023](https://arxiv.org/abs/2603.07023) · Hit-RAG: Learning to Reason with Long Contexts via Preference Alignment · cs.CL, cs.AI · oai
+- 2026-12-23 · [2603.07077](https://arxiv.org/abs/2603.07077) · Aligning What EEG Can See: Hierarchy-Aware Visual Targets for Brain-Vision Matching · cs.CV · oai
+- 2026-12-24 · [2603.07904](https://arxiv.org/abs/2603.07904) · DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness · cs.LG, cs.RO · oai
+- 2026-12-23 · [2603.08145](https://arxiv.org/abs/2603.08145) · DARC: Disagreement-Aware Alignment via Risk-Constrained Decoding · cs.LG, cs.AI · oai
+- 2026-12-21 · [2603.08967](https://arxiv.org/abs/2603.08967) · Can You Hear, Localize, and Segment Continually? An Exemplar-Free Continual Learning Benchmark for Audio-Visual Segmentation · cs.CV, eess.AS · oai
+- 2026-12-24 · [2603.09529](https://arxiv.org/abs/2603.09529) · RESBev: Making BEV Perception More Robust · cs.CV · oai
+- 2026-12-23 · [2603.09703](https://arxiv.org/abs/2603.09703) · ProGS: Towards Progressive Coding for 3D Gaussian Splatting · cs.CV · oai
+- 2026-12-22 · [2603.09909](https://arxiv.org/abs/2603.09909) · MedMASLab: A Unified Orchestration Framework for Benchmarking Multimodal Medical Multi-Agent Systems · cs.AI · oai
+- 2026-12-22 · [2603.10249](https://arxiv.org/abs/2603.10249) · DUCTILE: Agentic LLM Orchestration of Engineering Analysis in Product Development Practice · cs.SE, cs.AI, cs.HC · oai
+- 2026-12-25 · [2603.10263](https://arxiv.org/abs/2603.10263) · From Prior to Pro: Efficient Skill Mastery via Distribution Contractive RL Finetuning · cs.RO, cs.LG · oai
+- 2026-12-25 · [2603.10352](https://arxiv.org/abs/2603.10352) · Adaptive Manipulation Potential and Haptic Estimation for Tool-Mediated Interaction · cs.RO · oai
+- 2026-12-21 · [2603.10563](https://arxiv.org/abs/2603.10563) · Riemannian Geometry-Preserving Variational Autoencoder for MI-BCI Data Augmentation · cs.LG · oai
+- 2026-12-24 · [2603.11557](https://arxiv.org/abs/2603.11557) · TORAL: Transfer of ORdinal supervision Across reaL-time detectors for building damage assessment · cs.CV · [код](https://github.com/crumeike/TORAL) · oai
+- 2026-12-24 · [2603.11669](https://arxiv.org/abs/2603.11669) · SEMamba++: A General Speech Restoration Framework Leveraging Global, Local, and Periodic Spectral Patterns · eess.AS, cs.SD · oai
+- 2026-12-24 · [2603.12480](https://arxiv.org/abs/2603.12480) · One-Step Flow Policy: Self-Distillation for Fast Visuomotor Policies · cs.RO, cs.AI · oai
+- 2026-12-25 · [2603.12631](https://arxiv.org/abs/2603.12631) · Joint Optimization of Multi-agent Memory System · cs.MA · oai
+- 2026-12-23 · [2603.12976](https://arxiv.org/abs/2603.12976) · SCOPE: Scalable Training-Free Semantic Coreset Selection for Long-Tailed Federated Learning · cs.LG, cs.CV · oai
+- 2026-12-22 · [2603.13035](https://arxiv.org/abs/2603.13035) · Association-Aware GNN for Precoder Learning in Cell-Free Systems · eess.SP, cs.LG · oai
+- 2026-12-21 · [2603.13310](https://arxiv.org/abs/2603.13310) · Multi-View Attention Fusion on Heterogeneous Hypergraph with Behavioral Profiling for Personalized Learning Resource Recommendation · cs.IR, cs.CY, cs.LG · oai
+- 2026-12-22 · [2603.13394](https://arxiv.org/abs/2603.13394) · TPRL: Adaptive Visual Token Pruning in LVLMs via Language-Guided Reinforcement Learning · cs.CV · oai
+- 2026-12-23 · [2603.13419](https://arxiv.org/abs/2603.13419) · Beyond Sample Copying: Structural Memorization in Diffusion Models · cs.LG · oai
+- 2026-12-24 · [2603.13535](https://arxiv.org/abs/2603.13535) · Local Limits and Fast Bounds for Ollivier-Ricci Curvature · stat.CO, cs.DM, cs.LG, math.CO, math.DG · [код](https://github.com/GiorgioMB/Curvature-Transfer-Code) · [код](https://github.com/GiorgioMB/BF-OR-Lean) · oai
+- 2026-12-24 · [2603.14252](https://arxiv.org/abs/2603.14252) · MistExit: Learning to Exit for Early Mistake Detection in Procedural Videos · cs.CV · oai
+- 2026-12-22 · [2603.14504](https://arxiv.org/abs/2603.14504) · Trust-Region Noise Search for Black-Box Alignment of Diffusion and Flow Models · cs.LG, cs.AI, cs.CV · oai
+- 2026-12-21 · [2603.14669](https://arxiv.org/abs/2603.14669) · RenderMem: Rendering as a Spatial Memory Read · cs.AI · oai
+- 2026-12-25 · [2603.14809](https://arxiv.org/abs/2603.14809) · A Unified Calibration Framework for Coordinate and Kinematic Parameters in Dual-Arm Robots · cs.RO · oai
+- 2026-12-22 · [2603.15131](https://arxiv.org/abs/2603.15131) · Learning Stable Retinex Decomposition in Latent Space for LowLight Image Enhancement · cs.CV · oai
+- 2026-12-22 · [2603.15854](https://arxiv.org/abs/2603.15854) · FlashSampling: Fast and Memory-Efficient Exact Sampling · cs.LG, cs.AI, cs.CL · [код](https://github.com/FlashSampling/FlashSampling) · oai
+- 2026-12-22 · [2603.15968](https://arxiv.org/abs/2603.15968) · MAC: Multi-Agent Constitution Learning · cs.AI, cs.CL, cs.LG, cs.MA · [код](https://github.com/rushil-thareja/MAC-Multi-Agent-Constitution-Learning) · oai
+- 2026-12-22 · [2603.16302](https://arxiv.org/abs/2603.16302) · Micro-AU CLIP: Fine-Grained Contrastive Learning from Local Independence to Global Dependency for Micro-Expression Action Unit Detection · cs.CV · oai
+- 2026-12-22 · [2603.16859](https://arxiv.org/abs/2603.16859) · SocialOmni: Benchmarking Audio-Visual Social Interactivity in Omni Models · cs.AI · [код](https://github.com/MAC-AutoML/SocialOmni) · [код](https://huggingface.co/datasets/alexisty) · oai
+- 2026-12-22 · [2603.17165](https://arxiv.org/abs/2603.17165) · SLAM Adversarial Lab: An Extensible Framework for Visual SLAM Robustness Evaluation under Adverse Conditions · cs.RO, cs.CV · [код](https://github.com/sfu-rsl/SLAMAdversarialLab) · oai
+- 2026-12-21 · [2603.17403](https://arxiv.org/abs/2603.17403) · Scalable Physics-Inspired Generative Modeling of Regional Earthquake Wavefields · cs.LG · oai
+- 2026-12-24 · [2603.17850](https://arxiv.org/abs/2603.17850) · ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models · cs.RO · oai
+- 2026-12-21 · [2603.17980](https://arxiv.org/abs/2603.17980) · Feeling the Space: Egomotion-Aware Video Representation for Efficient and Accurate 3D Scene Understanding · cs.CV · oai
+- 2026-12-22 · [2603.18497](https://arxiv.org/abs/2603.18497) · Which Partial Recordings Identify a Neural Circuit? Coverage Conditions and a Pooled-Covariance Estimator · q-bio.QM, cs.NE · [код](https://github.com/qsimeon/circuits-from-partial-recordings) · oai
+- 2026-12-23 · [2603.19396](https://arxiv.org/abs/2603.19396) · Conformal prediction and scenario optimization bridge: Discarded constraints and modular risk allocation · eess.SY, cs.LG, cs.SY · oai
+- 2026-12-22 · [2603.20391](https://arxiv.org/abs/2603.20391) · Monocular Models are Strong Learners for Multi-View Human Mesh Recovery · cs.CV · oai
+- 2026-12-25 · [2603.20644](https://arxiv.org/abs/2603.20644) · ScaleEdit-12M: Scaling Open-Source Image Editing Data Generation via Multi-Agent Framework · cs.CV · oai
+- 2026-12-25 · [2603.20986](https://arxiv.org/abs/2603.20986) · AutoMOOSE: An Agentic AI for Autonomous Phase-Field Simulation · cs.AI, cond-mat.mes-hall · oai
+- 2026-12-25 · [2603.21846](https://arxiv.org/abs/2603.21846) · Persona-conditioned reinforcement learning for knowledge graph path explanations in drug discovery · cs.AI, cs.HC · oai
+- 2026-12-22 · [2603.21852](https://arxiv.org/abs/2603.21852) · The Exp-Log Functions from a Single Binary Operator · cs.SC, cs.LG · oai
+- 2026-12-21 · [2603.21877](https://arxiv.org/abs/2603.21877) · P^2O: Joint Policy and Prompt Optimization · cs.LG, cs.AI · oai
+- 2026-12-24 · [2603.22883](https://arxiv.org/abs/2603.22883) · Group Editing: Edit Multiple Images in One Go · cs.CV · [код](https://github.com/mayuelala/GroupEditing) · oai
+- 2026-12-23 · [2603.23487](https://arxiv.org/abs/2603.23487) · TETO: Tracking Events with Teacher Observation for Real-World Motion Understanding · cs.CV · oai
+- 2026-12-21 · [2603.23667](https://arxiv.org/abs/2603.23667) · Echoes: A semantically-aligned music deepfake detection dataset · cs.SD, cs.AI, eess.AS · oai
+- 2026-12-25 · [2603.23722](https://arxiv.org/abs/2603.23722) · Dual-Gated Epistemic Time-Dilation: Autonomous Compute Modulation in Asynchronous MARL · cs.MA, cs.LG · oai
+- 2026-12-25 · [2603.23977](https://arxiv.org/abs/2603.23977) · Advancing Artificial Neuron Dynamics in Circuit-inspired High-order Neural Networks · cs.LG, cs.AI · oai
+- 2026-12-22 · [2603.24941](https://arxiv.org/abs/2603.24941) · Beyond Attention Magnitude: Leveraging Inter-layer Rank Consistency for Efficient Vision-Language-Action Models · cs.CV, cs.CL · oai
+- 2026-12-23 · [2603.25020](https://arxiv.org/abs/2603.25020) · GDPO-Listener: Expressive Interactive Head Generation via Auto-Regressive Flow Matching and Group Reward-Decoupled Policy Optimization · cs.CV · oai
+- 2026-12-23 · [2603.25311](https://arxiv.org/abs/2603.25311) · On the Cumulative Regret of Efficient Global Optimization · stat.ML, cs.LG · oai
+- 2026-12-24 · [2603.26109](https://arxiv.org/abs/2603.26109) · SDDF: Specificity-Driven Dynamic Focusing for Open-Vocabulary Camouflaged Object Detection · cs.CV · oai
+- 2026-12-22 · [2603.26122](https://arxiv.org/abs/2603.26122) · SkinGPT-X: A Self-Evolving Collaborative Multi-Agent System for Transparent and Trustworthy Dermatological Diagnosis · cs.CV, cs.AI · oai
+- 2026-12-25 · [2603.26320](https://arxiv.org/abs/2603.26320) · DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching · cs.RO, cs.CV · oai
+- 2026-12-23 · [2603.26673](https://arxiv.org/abs/2603.26673) · Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies · cs.CY, cs.AI · oai
+- 2026-12-25 · [2603.26764](https://arxiv.org/abs/2603.26764) · Image-Domain Poisson-Perturbation Robustness of NCCT Slice Classification · cs.CV · oai
+- 2026-12-25 · [2603.27141](https://arxiv.org/abs/2603.27141) · Limited Stereotype Control Through Routing Reweighting in MoE Language Models · cs.CL · oai
+- 2026-12-23 · [2603.27996](https://arxiv.org/abs/2603.27996) · From Independent to Correlated Diffusion: Generalized Generative Modeling with Probabilistic Computers · cs.LG, cs.ET · oai
+- 2026-12-22 · [2603.28730](https://arxiv.org/abs/2603.28730) · SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning · cs.RO, cs.CL, cs.CV · oai
+- 2026-12-23 · [2603.29176](https://arxiv.org/abs/2603.29176) · Predicting Neuromodulation Outcome for Parkinson's Disease with a Generative Brain Dynamics Model · q-bio.NC, cs.AI, cs.CE, cs.CV · oai
+- 2026-12-21 · [2603.29423](https://arxiv.org/abs/2603.29423) · A2BFR: Attribute-Aware Blind Face Restoration · cs.CV · oai
+- 2026-12-22 · [2603.29501](https://arxiv.org/abs/2603.29501) · Target-Aligned Reinforcement Learning · cs.LG, cs.AI · oai
+- 2026-12-25 · [2604.00733](https://arxiv.org/abs/2604.00733) · Spectral Compact Training: Memory-Efficient Training via Permanent Truncated SVD and Stiefel QR Retraction, with Negative Results on Pretrained Models · cs.LG, cs.AI · [код](https://github.com/EctoSpace/SCT) · oai
+- 2026-12-23 · [2604.00848](https://arxiv.org/abs/2604.00848) · The Debiased Lasso for High-Dimensional Inference: A Review and Replication · stat.OT, math.ST, stat.ME, stat.ML, stat.TH · oai
+- 2026-12-25 · [2604.01128](https://arxiv.org/abs/2604.01128) · PaperRecon: Characterizing Scientific Writing Capabilities of AI Agents through Paper Reconstruction · cs.CL, cs.AI, cs.LG · oai
+- 2026-12-22 · [2604.01306](https://arxiv.org/abs/2604.01306) · M2-Verify: A Large-Scale Multidomain Benchmark for Checking Multimodal Scientific Claim Consistency · cs.CL · oai
+- 2026-12-22 · [2604.01912](https://arxiv.org/abs/2604.01912) · Differential Geometry of Signed-Quadratic Actuation: Fiber Structure, Exact Orthogonal Foliations, and Control Allocation · eess.SY, cs.RO, cs.SY, math.OC · oai
+- 2026-12-22 · [2604.01946](https://arxiv.org/abs/2604.01946) · PAC-Bayesian Reward-Certified Outcome Weighted Learning · cs.LG, stat.ME, stat.ML · oai
+- 2026-12-22 · [2604.02881](https://arxiv.org/abs/2604.02881) · One Model to Translate Them All? A Journey to Mount Doom for Multilingual Model Merging · cs.CL, cs.AI · oai
+- 2026-12-22 · [2604.02889](https://arxiv.org/abs/2604.02889) · Rethinking Forward Processes for Score-Based Nonlinear Data Assimilation in High Dimensions · stat.ML, cs.AI, cs.LG · oai
+- 2026-12-22 · [2604.02934](https://arxiv.org/abs/2604.02934) · PolyReal: A Benchmark for Real-World Polymer Science Workflows · cs.CV · oai
+- 2026-12-21 · [2604.03329](https://arxiv.org/abs/2604.03329) · AViS-Mamba: Adaptive Visual Steering of Audio State-Space Dynamics for Violence Detection · cs.CV, cs.AI, cs.LG, cs.SD · oai
+- 2026-12-22 · [2604.03472](https://arxiv.org/abs/2604.03472) · Vocabulary Dropout for Curriculum Diversity in LLM Co-Evolution · cs.CL, cs.AI · oai
+- 2026-12-25 · [2604.03688](https://arxiv.org/abs/2604.03688) · Fusion and Alignment Enhancement with Large Language Models for Tail-item Sequential Recommendation · cs.IR, cs.AI · oai
+- 2026-12-23 · [2604.03953](https://arxiv.org/abs/2604.03953) · Multimodal Structure Learning: Disentangling Shared and Specific Topology via Cross-Modal Graphical Lasso · cs.CV, cs.LG · oai
+- 2026-12-21 · [2604.04078](https://arxiv.org/abs/2604.04078) · BAAI Cardiac Agent: An intelligent multimodal agent for automated reasoning and diagnosis of cardiovascular diseases from cardiac magnetic resonance imaging · eess.IV, cs.AI, cs.CV · oai
+- 2026-12-23 · [2604.04204](https://arxiv.org/abs/2604.04204) · How Does "English (US)" Become the Default? Triangulating Structural Bias Across the LLM Pipeline · cs.CL, cs.AI, cs.CY, cs.ET, cs.LG · oai
+- 2026-12-23 · [2604.04306](https://arxiv.org/abs/2604.04306) · HighFM: Towards a Foundation Model for Learning Representations from High-Frequency Earth Observation Data · cs.CV, cs.AI · oai
+- 2026-12-22 · [2604.04503](https://arxiv.org/abs/2604.04503) · Memory Intelligence Agent · cs.AI, cs.MA · oai
+- 2026-12-22 · [2604.04891](https://arxiv.org/abs/2604.04891) · Muon Dynamics as a Spectral Wasserstein Flow · math.OC, cs.AI, stat.ML · oai
+- 2026-12-22 · [2604.04901](https://arxiv.org/abs/2604.04901) · FileGram: Benchmarking Agent Personalization from File-System Behavioral Traces · cs.CV, cs.AI · [код](https://github.com/Synvo-ai/FileGram) · oai
+- 2026-12-23 · [2604.04918](https://arxiv.org/abs/2604.04918) · Comparing Human Oversight Strategies for Computer-Use Agents · cs.HC · oai
+- 2026-12-24 · [2604.04926](https://arxiv.org/abs/2604.04926) · Comprehensive List of User Deception Techniques in Emails · cs.CR, cs.HC · oai
+- 2026-12-22 · [2604.04996](https://arxiv.org/abs/2604.04996) · Learning-Based Multi-Criteria Decision Making Model for Sawmill Location Problems · cs.LG · oai
+- 2026-12-22 · [2604.05273](https://arxiv.org/abs/2604.05273) · Beneath the Surface: Investigating LLMs' Capabilities for Communicating with Subtext · cs.CL · oai
+- 2026-12-24 · [2604.05524](https://arxiv.org/abs/2604.05524) · Cross-Resolution Diffusion Models via Network Pruning · cs.CV · oai
+- 2026-12-25 · [2604.05549](https://arxiv.org/abs/2604.05549) · Stop Fixating on Prompts: Reasoning Hijacking and Constraint Tightening for Red-Teaming LLM Agents · cs.CL · oai
+- 2026-12-22 · [2604.05621](https://arxiv.org/abs/2604.05621) · FunRec: Reconstructing Functional 3D Scenes from Egocentric Interaction Videos · cs.CV · oai
+- 2026-12-23 · [2604.05652](https://arxiv.org/abs/2604.05652) · Domain-Decomposed Physics-Informed Neural Networks for Flows with Long-Range Dependencies · physics.flu-dyn, cs.AI, cs.LG · oai
+- 2026-12-25 · [2604.05890](https://arxiv.org/abs/2604.05890) · A Tensor-Train Framework for Bayesian Inference in High-Dimensional Systems: Applications to MIMO Detection and Channel Decoding · cs.IT, cs.LG, math.IT · oai
+- 2026-12-23 · [2604.06263](https://arxiv.org/abs/2604.06263) · Incentive-Aware Multi-Fidelity Optimization for Generative Advertising in Large Language Models · cs.GT, cs.AI, cs.IR, cs.LG · oai
+- 2026-12-24 · [2604.06731](https://arxiv.org/abs/2604.06731) · Cultivating Technical Skills and Motivation for First-Year Students in Computer Science · cs.CY · oai
+- 2026-12-22 · [2604.06810](https://arxiv.org/abs/2604.06810) · EvoTSE: Evolving Enrollment for Target Speaker Extraction · eess.AS · oai
+- 2026-12-24 · [2604.07213](https://arxiv.org/abs/2604.07213) · Diffusion Processes on Implicit Manifolds · cs.LG, math.PR · oai
+- 2026-12-23 · [2604.07515](https://arxiv.org/abs/2604.07515) · Parallel Batch-Dynamic Maximal Independent Set · cs.DS, cs.DC · oai
+- 2026-12-24 · [2604.07533](https://arxiv.org/abs/2604.07533) · RL-ASL: A Dynamic Listening Optimization for TSCH Networks Using Reinforcement Learning · cs.NI, cs.AI, cs.LG · oai
+- 2026-12-22 · [2604.08340](https://arxiv.org/abs/2604.08340) · PokeGym: Mastering Long-Horizon, Open-World 3D Games via Graph-Guided Multimodal Evolution · cs.CV, cs.AI · oai
+- 2026-12-22 · [2604.09021](https://arxiv.org/abs/2604.09021) · Noise-Aware In-Context Learning for Hallucination Mitigation in ALLMs · cs.SD, cs.AI · oai
+- 2026-12-24 · [2604.09678](https://arxiv.org/abs/2604.09678) · NetAgentBench: A State-Centric Benchmark for Evaluating Agentic Network Configuration · cs.NI, cs.AI, cs.FL · oai
+- 2026-12-24 · [2604.09757](https://arxiv.org/abs/2604.09757) · MedLVR: Latent Visual Reasoning for Reliable Medical Visual Question Answering · cs.CV, cs.AI · oai
+- 2026-12-22 · [2604.09769](https://arxiv.org/abs/2604.09769) · Differentiable free energy surface as a variational approach to directly observing rare events using generative deep learning models · physics.comp-ph, cond-mat.stat-mech, cs.LG · [код](https://github.com/li012589/vafes) · oai
+- 2026-12-21 · [2604.10180](https://arxiv.org/abs/2604.10180) · Tessera: Unlocking Heterogeneous GPUs through Kernel-Granularity Disaggregation · cs.DC, cs.LG · oai
+- 2026-12-23 · [2604.10219](https://arxiv.org/abs/2604.10219) · Cognitive Pivot Points and Visual Anchoring: Unveiling and Rectifying Hallucinations in Multimodal Reasoning Models · cs.AI · oai
+- 2026-12-25 · [2604.10273](https://arxiv.org/abs/2604.10273) · Dual-Exposure Imaging with Events · cs.CV · oai
+- 2026-12-23 · [2604.10333](https://arxiv.org/abs/2604.10333) · Zero-shot World Models Are Developmentally Efficient Learners · cs.AI, cs.CV · oai
+- 2026-12-24 · [2604.10387](https://arxiv.org/abs/2604.10387) · Finding Parallel GPU Thread Maps with Open Weight LLMs · cs.DC · [код](https://github.com/temporal-hpc/llm-gpu-thread-maps) · oai
+- 2026-12-25 · [2604.10672](https://arxiv.org/abs/2604.10672) · One-Step Score-Based Density Ratio Estimation · stat.ML, cs.LG · oai
+- 2026-12-23 · [2604.11038](https://arxiv.org/abs/2604.11038) · EgoFun3D: Modeling Interactive Objects from Egocentric Videos using Function Templates · cs.CV · oai
+- 2026-12-23 · [2604.11307](https://arxiv.org/abs/2604.11307) · PaperScope: A Multi-Modal Multi-Document Benchmark for Agentic Deep Research Across Massive Scientific Papers · cs.AI · oai
+- 2026-12-22 · [2604.11465](https://arxiv.org/abs/2604.11465) · Scaffolding a Single Frozen Small Language Model in Three Roles at Inference Time · cs.AI · oai
+- 2026-12-25 · [2604.12624](https://arxiv.org/abs/2604.12624) · GraphTide: Augmenting Knowledge-Intensive Text with Progressive Nested Graph · cs.HC · oai
+- 2026-12-25 · [2604.12805](https://arxiv.org/abs/2604.12805) · Image-to-Image Translation Framework Embedded with Rotation Symmetry Priors · cs.CV · oai
+- 2026-12-22 · [2604.13015](https://arxiv.org/abs/2604.13015) · Learning Versatile Humanoid Manipulation with Touch Dreaming · cs.RO · oai
+- 2026-12-24 · [2604.13016](https://arxiv.org/abs/2604.13016) · Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe · cs.LG, cs.AI, cs.CL · [код](https://github.com/thunlp/OPD) · oai
+- 2026-12-23 · [2604.13425](https://arxiv.org/abs/2604.13425) · VibeFlow: Versatile Video Chroma-Lux Editing through Self-Supervised Learning · cs.CV · oai
+- 2026-12-22 · [2604.13584](https://arxiv.org/abs/2604.13584) · UNRIO: Uncertainty-Aware Velocity Learning for Radar-Inertial Odometry · cs.RO · oai
+- 2026-12-21 · [2604.13828](https://arxiv.org/abs/2604.13828) · MUSE: Multi-Domain Chinese User Simulation via Self-Evolving Profiles and Rubric-Guided Alignment · cs.CL · oai
+- 2026-12-22 · [2604.14421](https://arxiv.org/abs/2604.14421) · BIEVR-LIO: Robust LiDAR-Inertial Odometry through Bump-Image-Enhanced Voxel Maps · cs.RO · oai
+- 2026-12-22 · [2604.15148](https://arxiv.org/abs/2604.15148) · IG-Search: Step-Level Information Gain Rewards for Search-Augmented Reasoning · cs.AI, cs.CL, cs.IR · oai
+- 2026-12-21 · [2604.15494](https://arxiv.org/abs/2604.15494) · ProtoTTA: Explainable Test-Time Adaptation via Prototype Guidance · cs.LG, cs.CV · oai
+- 2026-12-21 · [2604.15503](https://arxiv.org/abs/2604.15503) · Brain Score Tracks Shared Properties of Languages: Evidence from Many Natural Languages and Structured Sequences · cs.CL · oai
+- 2026-12-24 · [2604.15681](https://arxiv.org/abs/2604.15681) · Self-Supervised Angular Deblurring in Photoacoustic Reconstruction via Noisier2Inverse · cs.CV · oai
+- 2026-12-22 · [2604.15851](https://arxiv.org/abs/2604.15851) · DPrivBench: Benchmarking LLMs' Reasoning for Differential Privacy · cs.LG, cs.AI, cs.CR · oai
+- 2026-12-22 · [2604.15893](https://arxiv.org/abs/2604.15893) · PolarMAE: Efficient Fetal Ultrasound Pre-training via Semantic Screening and Polar-Guided Masking · cs.CV · oai
+- 2026-12-23 · [2604.16182](https://arxiv.org/abs/2604.16182) · Volatility-Aware Conditional Generative Adversarial Networks for Synthetic Cryptocurrency Time-Series Generation · cs.LG, cs.AI · oai
+- 2026-12-22 · [2604.16426](https://arxiv.org/abs/2604.16426) · Functional Similarity Metric for Neural Networks: Overcoming Parametric Ambiguity via Activation Region Analysis · cs.LG, cs.CL · oai
+- 2026-12-21 · [2604.16583](https://arxiv.org/abs/2604.16583) · Learning to Cache LoRA Adapters and Route Requests for Edge LLM Serving · cs.LG, cs.AI · oai
+- 2026-12-23 · [2604.16662](https://arxiv.org/abs/2604.16662) · Resource-Efficient Quantum-Enhanced Compressive Imaging · quant-ph, eess.IV · oai
+- 2026-12-23 · [2604.17364](https://arxiv.org/abs/2604.17364) · Taming Equality Saturation by Synthesizing Reusable Strategies · cs.AI, cs.MA, cs.PL · oai
+- 2026-12-23 · [2604.17739](https://arxiv.org/abs/2604.17739) · Democratizing Tool Learning with Environments Fully Simulated by a Free 8B Language Model · cs.LG, cs.CL · oai
+- 2026-12-22 · [2604.18112](https://arxiv.org/abs/2604.18112) · Retrieval-Augmented Multimodal Model for Fake News Detection · cs.CL, cs.MM · oai
+- 2026-12-21 · [2604.18147](https://arxiv.org/abs/2604.18147) · The Magnitude of Dominated Sets: A Pareto Compliant Indicator Grounded in Metric Geometry · math.OC, cs.CG, cs.NE · oai
+- 2026-12-22 · [2604.18566](https://arxiv.org/abs/2604.18566) · Benchmarking System Dynamics AI Assistants: Cloud Versus Local LLMs on CLD Extraction and Discussion · cs.AI, cs.HC, cs.LG · oai
+- 2026-12-22 · [2604.18866](https://arxiv.org/abs/2604.18866) · HMR-Net: Hierarchical Modular Routing for Cross-Domain Object Detection in Aerial Images · cs.CV · oai
+- 2026-12-23 · [2604.19004](https://arxiv.org/abs/2604.19004) · Ocean: Fast Estimation-Based Sparse General Matrix-Matrix Multiplication on GPU · cs.DC, cs.MS · oai
+- 2026-12-23 · [2604.19191](https://arxiv.org/abs/2604.19191) · Anomaly detection in medical images with density enhancement of foundation-model embeddings · cs.CV, cs.AI · oai
+- 2026-12-23 · [2604.20328](https://arxiv.org/abs/2604.20328) · HyLaR: Hybrid Latent Reasoning with Decoupled Policy Optimization · cs.CV · oai
+- 2026-12-25 · [2604.20414](https://arxiv.org/abs/2604.20414) · Fast and Provably Accurate Sequential Designs using Hilbert Space Gaussian Processes · math.ST, stat.ME, stat.ML, stat.TH · oai
+- 2026-12-21 · [2604.20791](https://arxiv.org/abs/2604.20791) · Semantic Fidelity, Readability, and Affective Tone in Clinical LLMs · cs.CL, cs.AI · oai
+- 2026-12-21 · [2604.20985](https://arxiv.org/abs/2604.20985) · Differentially Private Model Merging · cs.LG, cs.AI, cs.CR, stat.ML · oai
+- 2026-12-22 · [2604.21279](https://arxiv.org/abs/2604.21279) · LatRef-Diff: Latent and Reference-Guided Diffusion for Facial Attribute Editing and Style Manipulation · cs.CV · oai
+- 2026-12-24 · [2604.21501](https://arxiv.org/abs/2604.21501) · GeoMind: Context-Aware Lithology Prediction via Evidence-Grounded Agentic Reasoning · cs.AI · oai
+- 2026-12-23 · [2604.22005](https://arxiv.org/abs/2604.22005) · Null-Space Flow Matching for MIMO Channel Estimation in Latency-Constrained Systems · cs.IT, cs.LG, eess.SP, math.IT · oai
+- 2026-12-22 · [2604.22649](https://arxiv.org/abs/2604.22649) · Structure-Guided Diffusion Model for EEG-Based Visual Cognition Reconstruction · cs.NE, cs.CV · oai
+- 2026-12-21 · [2604.22870](https://arxiv.org/abs/2604.22870) · Understanding the Expressive Power of GNNs with Global Readout · cs.LG, cs.AI, cs.LO · oai
+- 2026-12-22 · [2604.23546](https://arxiv.org/abs/2604.23546) · COMO: closed-loop optical molecule recognition with minimum risk training · cs.CV, cs.AI, cs.LG · oai
+- 2026-12-21 · [2604.23696](https://arxiv.org/abs/2604.23696) · Real-Time Non-Contact Force Compensation for Wrist-Mounted Force/Torque Sensors in Haptic-Enabled Robotic Surgery Training · cs.RO, cs.SY, eess.SY · oai
+- 2026-12-23 · [2604.23944](https://arxiv.org/abs/2604.23944) · Sliced-Regularized Optimal Transport · stat.ML, cs.LG · oai
+- 2026-12-25 · [2604.23952](https://arxiv.org/abs/2604.23952) · Score-Based Modeling of Effective Langevin Dynamics with State-Dependent Mobility · stat.ML, cs.LG, nlin.CD · [код](https://github.com/ludogiorgi/StateDependentMobility.jl) · oai
+- 2026-12-23 · [2604.24622](https://arxiv.org/abs/2604.24622) · CF-VLA: Efficient Coarse-to-Fine Action Generation for Vision-Language-Action Policies · cs.CV, cs.AI · oai
+- 2026-12-24 · [2604.24794](https://arxiv.org/abs/2604.24794) · V.O.I.C.E (Voice, Ownership, Identity, Control, Expression): Risk Taxonomy of Synthetic Voice Generation From Empirical Data · cs.CR, cs.AI, cs.CY, cs.ET, cs.HC · oai
+- 2026-12-22 · [2604.24800](https://arxiv.org/abs/2604.24800) · Opto-Atomic Spatio-Temporal Holographic Correlators for High-Speed 3D CNNs · cs.AR, eess.IV · oai
+- 2026-12-21 · [2604.25072](https://arxiv.org/abs/2604.25072) · Beyond Accuracy: Benchmarking Cross-Task Consistency in Unified Multimodal Models · cs.CV · oai
+- 2026-12-23 · [2604.25256](https://arxiv.org/abs/2604.25256) · AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery · cs.AI · oai
+- 2026-12-24 · [2604.25361](https://arxiv.org/abs/2604.25361) · HuM-Eval: A Coarse-to-Fine Framework for Human-Centric Video Evaluation · cs.CV · oai
+- 2026-12-22 · [2604.25372](https://arxiv.org/abs/2604.25372) · From Cursed to Competitive: Closing the ZO-FO Gap via Input-to-State Stability · math.OC, cs.LG, cs.NA, cs.SY, eess.SY, math.NA · oai
+- 2026-12-22 · [2604.26160](https://arxiv.org/abs/2604.26160) · Fitting Large Nonlinear Mixed Effects Models Using Variational Expectation Maximization · stat.ME, cs.CE, cs.LG, cs.MS, stat.CO · oai
+- 2026-12-22 · [2604.26427](https://arxiv.org/abs/2604.26427) · CARD: Non-Uniform Quantization of Visual Semantic Unit for Generative Recommendation · cs.IR · oai
+- 2026-12-23 · [2604.26626](https://arxiv.org/abs/2604.26626) · STAR-Filter: Efficient Convex Free-Space Approximation via Starshaped Set Filtering in Noisy Environments · cs.RO · oai
+- 2026-12-24 · [2604.27660](https://arxiv.org/abs/2604.27660) · From Context to Skills: Can Language Models Learn from Context Skillfully? · cs.AI · oai
+- 2026-12-25 · [2604.27883](https://arxiv.org/abs/2604.27883) · Decoupled Descent: Exact Test Error Tracking Via Approximate Message Passing · math.ST, cs.IT, cs.LG, math.IT, stat.ML, stat.TH · oai
+- 2026-12-24 · [2605.00126](https://arxiv.org/abs/2605.00126) · Right Fit, Wrong Physics: SPLICE, an Open-Loop JEPA World Model with Valid Responses to Forcing · cs.LG, eess.SP, stat.ML · oai
+- 2026-12-22 · [2605.00297](https://arxiv.org/abs/2605.00297) · Trident: Improving Malware Detection with LLMs and Behavioral Features · cs.CR, cs.LG · oai
+- 2026-12-24 · [2605.00314](https://arxiv.org/abs/2605.00314) · Interpretable Security Analysis of Agent Skills · cs.CR, cs.AI, cs.PL · oai
+- 2026-12-22 · [2605.00327](https://arxiv.org/abs/2605.00327) · DynamicPO: Dynamic Preference Optimization for Recommendation · cs.IR, cs.AI · oai
+- 2026-12-24 · [2605.00553](https://arxiv.org/abs/2605.00553) · Stable-GFlowNet: Toward Diverse and Robust LLM Red-Teaming via Contrastive Trajectory Balance · cs.LG · oai
+- 2026-12-23 · [2605.00623](https://arxiv.org/abs/2605.00623) · Recovering Hidden Reward in Diffusion-Based Policies · cs.RO · oai
+- 2026-12-23 · [2605.01101](https://arxiv.org/abs/2605.01101) · Virtual Speech Therapist: A Clinician-in-the-Loop AI Agent for Speech Therapy Planning · cs.AI, cs.CL, cs.SD, eess.AS · oai
+- 2026-12-25 · [2605.01580](https://arxiv.org/abs/2605.01580) · Model Merging: Foundations and Algorithms · cs.LG, cs.AI · oai
+- 2026-12-22 · [2605.02255](https://arxiv.org/abs/2605.02255) · On the Privacy of LLMs: An Ablation Study · cs.CR, cs.AI · oai
+- 2026-12-24 · [2605.02551](https://arxiv.org/abs/2605.02551) · Ratio-Sensitive Gradual Semantics for Quantitative Bipolar Argumentation Frameworks · cs.AI · oai
+- 2026-12-22 · [2605.02626](https://arxiv.org/abs/2605.02626) · Gradient-Gated DPO: Stabilizing Preference Optimization in Language Models · cs.LG · oai
+- 2026-12-25 · [2605.02871](https://arxiv.org/abs/2605.02871) · Multi-fidelity surrogates for mechanics of composites: from co-kriging to multi-fidelity neural networks · physics.comp-ph, cs.LG · oai
+- 2026-12-22 · [2605.03420](https://arxiv.org/abs/2605.03420) · Deepfake Audio Detection Using Self-supervised Fusion Representations · cs.SD, cs.AI · oai
+- 2026-12-21 · [2605.03857](https://arxiv.org/abs/2605.03857) · A Deeper Dive into the Irreversibility of PolyProtect: Making Protected Face Templates Harder to Invert · cs.CV, cs.CR · oai
+- 2026-12-23 · [2605.03882](https://arxiv.org/abs/2605.03882) · DECO: Extending Cherished Physical Objects into AI Companion Agents through Dual Embodiment · cs.HC, cs.AI, cs.CY · oai
+- 2026-12-24 · [2605.03903](https://arxiv.org/abs/2605.03903) · CC-OCR V2: Fine-Grained Attribution of LMM Failures in Real-World Visual Document Understanding · cs.CL · oai
+- 2026-12-21 · [2605.04234](https://arxiv.org/abs/2605.04234) · Disentangled Learning Improves Implicit Neural Representations for Medical Reconstruction · cs.CV · oai
+- 2026-12-22 · [2605.04334](https://arxiv.org/abs/2605.04334) · Science discussions of retracted articles on Bluesky: public scrutiny or misinformation spreading? · cs.DL, cs.CY, cs.SI · oai
+- 2026-12-22 · [2605.04346](https://arxiv.org/abs/2605.04346) · Covariance-Aware Goodness for Scalable Forward-Forward Learning · cs.LG, cs.CV · oai
+- 2026-12-21 · [2605.04604](https://arxiv.org/abs/2605.04604) · Generative Quantum-inspired Kolmogorov-Arnold Eigensolver · quant-ph, cs.LG · oai
+- 2026-12-21 · [2605.04721](https://arxiv.org/abs/2605.04721) · CoMaR: Defending Specific Emitter Identification Against Label Noise and Targeted Poisoning via Contrastive Learning and Margin Weighting · eess.SP, cs.CR, cs.LG · oai
+- 2026-12-22 · [2605.04838](https://arxiv.org/abs/2605.04838) · PAIR-CI: Calibrated Conditional Independence Testing for Causal Discovery with Incomplete Data · stat.ME, cs.LG, stat.ML · [код](https://github.com/tsrobinson/pair-ci) · oai
+- 2026-12-22 · [2605.05710](https://arxiv.org/abs/2605.05710) · On the Blessing of Pre-training in Weak-to-Strong Generalization · cs.LG · oai
+- 2026-12-24 · [2605.06361](https://arxiv.org/abs/2605.06361) · Preliminary Insights in Chronos Frequency Data Understanding and Reconstruction · cs.LG · oai
+- 2026-12-25 · [2605.06548](https://arxiv.org/abs/2605.06548) · Continuous Latent Diffusion Language Model · cs.CL, cs.AI, cs.CV · oai
+- 2026-12-23 · [2605.06605](https://arxiv.org/abs/2605.06605) · Multi-Turn LLM Evaluation via Dynamic Budget Allocation · cs.LG · oai
+- 2026-12-22 · [2605.06891](https://arxiv.org/abs/2605.06891) · Towards Fairness under Label Bias in Image Segmentation: Impact, Measurement and Mitigation · cs.CV, cs.LG · oai
+- 2026-12-24 · [2605.06920](https://arxiv.org/abs/2605.06920) · In-Context Credit Assignment via the Core · cs.GT, cs.AI, cs.LG · oai
+- 2026-12-25 · [2605.06993](https://arxiv.org/abs/2605.06993) · Optimal Experiments for Partial Causal Effect Identification · cs.AI, stat.ML · oai
+- 2026-12-22 · [2605.07029](https://arxiv.org/abs/2605.07029) · BGM-IV: AI-Powered Bayesian Generative Modeling for Non-linear Instrumental Variable Regression · stat.ML, cs.AI, cs.LG, stat.ME · oai
+- 2026-12-21 · [2605.07113](https://arxiv.org/abs/2605.07113) · Solving Max-Cut to Global Optimality via Feasibility-Preserving Graph Neural Networks · cs.LG, math.OC · oai
+- 2026-12-22 · [2605.07120](https://arxiv.org/abs/2605.07120) · When Symbol Names Should Not Matter: A Logistic Theory of Fresh-Symbol Classification · cs.LG, stat.ML · oai
+- 2026-12-23 · [2605.07385](https://arxiv.org/abs/2605.07385) · Velocity-Space 3D Asset Editing · cs.GR, cs.CV · oai
+- 2026-12-23 · [2605.07562](https://arxiv.org/abs/2605.07562) · One Adapter, Every Resolution: GSD-Conditioned Hierarchical Low-Rank Adaptation for Remote Sensing VLMs · cs.CV · [код](https://github.com/deep-efficiency-ntu/ScaleEarth) · oai
+- 2026-12-21 · [2605.07648](https://arxiv.org/abs/2605.07648) · Learning Large-Scale Modular Addition with an Auxiliary Modulus · cs.LG · oai
+- 2026-12-25 · [2605.07711](https://arxiv.org/abs/2605.07711) · SimCT: Recovering Lost Supervision for Cross-Tokenizer On-Policy Distillation · cs.CL · oai
+- 2026-12-22 · [2605.07807](https://arxiv.org/abs/2605.07807) · Text-to-CAD Evaluation with CADTests · cs.CV, cs.AI, cs.LG, cs.RO · oai
+- 2026-12-23 · [2605.07881](https://arxiv.org/abs/2605.07881) · AccelSync: Verifying Synchronization Across Accelerator Kernel Transformations · cs.AR · oai
+- 2026-12-23 · [2605.08051](https://arxiv.org/abs/2605.08051) · Period spacings and global seismic parameters for K2 red giants using deep learning · astro-ph.SR, stat.ML · oai
+- 2026-12-22 · [2605.08073](https://arxiv.org/abs/2605.08073) · EmambaIR: Efficient Visual State Space Model for Event-guided Image Reconstruction · cs.CV, cs.AI · oai
+- 2026-12-25 · [2605.08297](https://arxiv.org/abs/2605.08297) · A Qualitative Test-Risk Mechanism for Scaling Behavior in Normalized Residual Networks · cs.LG, cs.AI · oai
+- 2026-12-23 · [2605.08417](https://arxiv.org/abs/2605.08417) · Central Limit Theorem for Two-Time-Scale Approximate Distributionally Robust RL · cs.LG, math.OC · oai
+- 2026-12-21 · [2605.08440](https://arxiv.org/abs/2605.08440) · TARO: Temporal Adversarial Rectification Optimization Using Diffusion Models as Purifiers · cs.LG, cs.CV · oai
+- 2026-12-21 · [2605.08566](https://arxiv.org/abs/2605.08566) · MicroDiffuse3D: A Foundation Model for 3D Microscopy Imaging Restoration · cs.CV, cs.LG, q-bio.QM · oai
+- 2026-12-24 · [2605.08756](https://arxiv.org/abs/2605.08756) · AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design · cs.AI, cs.NE · oai
+- 2026-12-22 · [2605.08949](https://arxiv.org/abs/2605.08949) · OSD: Orthogonal Spectral Descent For Continual Learning In Large Language Models · cs.LG · oai
+- 2026-12-23 · [2605.09188](https://arxiv.org/abs/2605.09188) · DARE: Difficulty-Adaptive Reinforcement Learning with Co-Evolved Difficulty Estimation · cs.LG, cs.AI · oai
+- 2026-12-23 · [2605.09259](https://arxiv.org/abs/2605.09259) · MixtureTT: Flexible Timbre Transfer from Polyphonic Mixtures via Joint Stem Diffusion · cs.SD, cs.AI · oai
+- 2026-12-22 · [2605.09485](https://arxiv.org/abs/2605.09485) · SEMASIA: A Large-Scale Dataset of Semantically Structured Latent Representations · cs.LG, stat.ML · oai
+- 2026-12-22 · [2605.09681](https://arxiv.org/abs/2605.09681) · Forcing-KV: Hybrid KV Cache Compression for Efficient Autoregressive Video Diffusion · cs.CV · oai
+- 2026-12-22 · [2605.09986](https://arxiv.org/abs/2605.09986) · Bit-Budgeted Federated Distillation and Conformal Prediction for Language Models · stat.ML, cs.CL, cs.LG · oai
+- 2026-12-24 · [2605.10073](https://arxiv.org/abs/2605.10073) · Heterogeneous Dependency Graph-Guided Attention for Patent Representation Learning · cs.CL · oai
+- 2026-12-25 · [2605.10194](https://arxiv.org/abs/2605.10194) · STEPS: Selective On-Policy Self-Distillation for Reasoning · cs.AI, cs.LG · oai
+- 2026-12-23 · [2605.10230](https://arxiv.org/abs/2605.10230) · FORGE: Fragment-Oriented Ranking and Generation for Context-Aware Molecular Optimization · cs.LG · oai
+- 2026-12-22 · [2605.10550](https://arxiv.org/abs/2605.10550) · Multi-domain Multi-modal Chinese Document Classification Benchmark with a Multi-level Taxonomy · cs.CL · oai
+- 2026-12-22 · [2605.10764](https://arxiv.org/abs/2605.10764) · Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization · cs.CV, cs.AI · oai
+- 2026-12-23 · [2605.10870](https://arxiv.org/abs/2605.10870) · Remember the Decision, Not the Description: A Rate-Distortion Framework for Agent Memory · cs.AI · oai
+- 2026-12-22 · [2605.10913](https://arxiv.org/abs/2605.10913) · Shepherd: Enabling Programmable Meta-Agents via Reversible Agentic Execution Traces · cs.AI, cs.PL, cs.SE · oai
+- 2026-12-24 · [2605.10923](https://arxiv.org/abs/2605.10923) · Dynamic Skill Lifecycle Management for Agentic Reinforcement Learning · cs.LG, cs.CL · [код](https://github.com/ejhshen/SLIM) · oai
+- 2026-12-22 · [2605.10933](https://arxiv.org/abs/2605.10933) · DECO: Closing the Gap Between Sparse MoE and Dense at Equal Total Parameters · cs.LG, cs.CL · oai
+- 2026-12-22 · [2605.10973](https://arxiv.org/abs/2605.10973) · Rotation-Preserving Supervised Fine-Tuning · cs.LG, cs.AI · oai
+- 2026-12-25 · [2605.10981](https://arxiv.org/abs/2605.10981) · $ξ$-DPO: Direct Preference Optimization via Ratio Reward Margin · cs.LG, cs.AI · oai
+- 2026-12-23 · [2605.11374](https://arxiv.org/abs/2605.11374) · The Information-Import Principle for Test-Time Scaling in Frozen Embedding Models · cs.LG, cs.CL, cs.IR · oai
+- 2026-12-23 · [2605.11866](https://arxiv.org/abs/2605.11866) · AuDirector: A Self-Reflective Closed-Loop Framework for Immersive Audio Storytelling · cs.SD · oai
+- 2026-12-23 · [2605.11964](https://arxiv.org/abs/2605.11964) · SCFI: Scenario-Conditioned Lexical Bias and Future Intent Bridging for Target-Guided Proactive Dialogue · cs.CL · oai
+- 2026-12-23 · [2605.12079](https://arxiv.org/abs/2605.12079) · Elicitation-Augmented Bayesian Optimization · cs.LG · oai
+- 2026-12-21 · [2605.12197](https://arxiv.org/abs/2605.12197) · Uni-GraphLLM: Unified Graph Large Language Model for Multi-Domain Multi-Task Graph Alignment Instruction Tuning · cs.LG · oai
+- 2026-12-24 · [2605.12226](https://arxiv.org/abs/2605.12226) · Crowd-OM: Crowdsourcing for Ontology Matching Validation · cs.IR · oai
+- 2026-12-24 · [2605.12309](https://arxiv.org/abs/2605.12309) · G$^2$TR: Generation-Guided Visual Token Reduction for Separate-Encoder Unified Multimodal Models · cs.CV · [код](https://github.com/lijunxian111/G2TR) · oai
+- 2026-12-23 · [2605.12471](https://arxiv.org/abs/2605.12471) · KV-Fold: Beyond Chunked Prefill with Manipulable KV State · cs.LG, cs.AI, cs.CL · oai
+- 2026-12-24 · [2605.12648](https://arxiv.org/abs/2605.12648) · Optimization Risk Bounds for Kolmogorov-Arnold Networks Trained by DP-SGD with Correlated Noise · cs.LG, stat.ML · oai
+- 2026-12-22 · [2605.12650](https://arxiv.org/abs/2605.12650) · CRAFT: Clinical Reward-Aligned Finetuning for Medical Image Synthesis · cs.CV · oai
+- 2026-12-25 · [2605.12697](https://arxiv.org/abs/2605.12697) · A model-agnostic scaling rule behind the critical inverse temperature in softmax self-attention · stat.ML, cs.LG, math.PR · oai
+- 2026-12-24 · [2605.12943](https://arxiv.org/abs/2605.12943) · Reinforced Collaboration in Multi-Agent Flow Networks · cs.LG · oai
+- 2026-12-24 · [2605.13217](https://arxiv.org/abs/2605.13217) · GAGPO: Generalized Advantage Grouped Policy Optimization · cs.CL, cs.AI, cs.LG · oai
+- 2026-12-25 · [2605.13794](https://arxiv.org/abs/2605.13794) · BlitzGS: City-Scale Gaussian Splatting at Lightning Speed · cs.GR, cs.CV · oai
+- 2026-12-21 · [2605.13909](https://arxiv.org/abs/2605.13909) · TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate · cs.GT, cs.AI · oai
+- 2026-12-23 · [2605.14089](https://arxiv.org/abs/2605.14089) · SkillFlow: Flow-Driven Recursive Skill Evolution for Agentic Orchestration · cs.AI · oai
+- 2026-12-25 · [2605.14142](https://arxiv.org/abs/2605.14142) · To discretize continually: Mean shift interacting particle systems for Bayesian inference · stat.ML, cs.LG, stat.CO · oai
+- 2026-12-21 · [2605.14205](https://arxiv.org/abs/2605.14205) · SimPersona: Learning Discrete Buyer Personas from Raw Clickstreams for Grounded E-Commerce Agents · cs.AI · oai
+- 2026-12-22 · [2605.14746](https://arxiv.org/abs/2605.14746) · Selective Safety Steering via Value-Filtered Decoding · cs.LG · oai
+- 2026-12-22 · [2605.15116](https://arxiv.org/abs/2605.15116) · DriveCtrl: Controllable Sim-to-Real Driving Video Generation · cs.CV · oai
+- 2026-12-21 · [2605.15131](https://arxiv.org/abs/2605.15131) · Natural Synthesis: Outperforming Reactive Synthesis Tools with Large Reasoning Models · cs.LG · oai
+- 2026-12-21 · [2605.15216](https://arxiv.org/abs/2605.15216) · Hardware-Software Co-Design of Energy-Efficient Analog Recurrent Computations · cs.AR, cs.LG · oai
+- 2026-12-21 · [2605.15513](https://arxiv.org/abs/2605.15513) · CAPS: Cascaded Adaptive Pairwise Selection for Efficient Parallel Reasoning · cs.AI · oai
+- 2026-12-24 · [2605.15691](https://arxiv.org/abs/2605.15691) · SEED: Targeted Data Selection via Doubly Calibrated Graphs · cs.LG · [код](https://github.com/Gumpest/SEED) · oai
+- 2026-12-24 · [2605.15706](https://arxiv.org/abs/2605.15706) · Differentiable Mixture-of-Agents Incentivizes Swarm Intelligence of Large Language Models · cs.LG · oai
+- 2026-12-25 · [2605.15949](https://arxiv.org/abs/2605.15949) · Reproducible Dynamic Parameter Identification for a Low-Cost Robot Arm: A Positive-Definiteness Audit for Model Acceptance · cs.RO · oai
+- 2026-12-22 · [2605.16035](https://arxiv.org/abs/2605.16035) · Who Owns This Agent? Tracing AI Agents Back to Their Owners · cs.CR, cs.AI, cs.MA · oai
+- 2026-12-25 · [2605.16147](https://arxiv.org/abs/2605.16147) · Registers Matter for Pixel-Space Diffusion Transformers · cs.CV · oai
+- 2026-12-22 · [2605.16153](https://arxiv.org/abs/2605.16153) · An Algebraic Exposition of the Theory of Dyadic Morality · cs.AI · oai
+- 2026-12-24 · [2605.16299](https://arxiv.org/abs/2605.16299) · ACE: Self-Evolving LLM Coding Framework via Adversarial Unit Test Generation and Preference Optimization · cs.SE, cs.AI · oai
+- 2026-12-25 · [2605.16360](https://arxiv.org/abs/2605.16360) · ProxyKV: Cross-Model Proxy Pruning for Efficient Long-Context LLM Inference · cs.LG, cs.AI · oai
+- 2026-12-22 · [2605.16399](https://arxiv.org/abs/2605.16399) · Stable and Near-Reversible Diffusion ODE Solvers for Image Editing · cs.CV, cs.LG · oai
+- 2026-12-21 · [2605.16699](https://arxiv.org/abs/2605.16699) · Your SaaS Is an Insurance Product: An Actuarial Framework and Empirical Evidence from AI Subscriptions · cs.LG, q-fin.RM, stat.ML · oai
+- 2026-12-22 · [2605.17017](https://arxiv.org/abs/2605.17017) · When Dynamics Shift, Robust Task Inference Wins: Offline Imitation Learning with Behavior Foundation Models Revisited · cs.LG, cs.AI · oai
+- 2026-12-21 · [2605.17562](https://arxiv.org/abs/2605.17562) · Beyond Accuracy: Robustness, Interpretability and Expressiveness of EEG Foundation Models · cs.LG, cs.AI, cs.HC · oai
+- 2026-12-22 · [2605.17671](https://arxiv.org/abs/2605.17671) · PEIRA: Why JEPA Self-Distillation May Collapse and How to Prevent It · cs.LG, cs.AI · oai
+- 2026-12-23 · [2605.17770](https://arxiv.org/abs/2605.17770) · Entropy-Gradient Inversion: Moving Toward Internal Mechanism of Large Reasoning Models · cs.AI, cs.CL · oai
+- 2026-12-24 · [2605.17842](https://arxiv.org/abs/2605.17842) · SNLP: Layer-Parallel Inference via Structured Newton Corrections · cs.LG · [код](https://github.com/phymhan/nanochat-snlp) · oai
+- 2026-12-21 · [2605.17930](https://arxiv.org/abs/2605.17930) · InfoFlow: A Framework for Multi-Layer Transformer Analysis · cs.LG · oai
+- 2026-12-25 · [2605.18063](https://arxiv.org/abs/2605.18063) · The MixCount Dataset: Exact Annotations at Scale for Open-Vocabulary Object Counting · cs.CV, cs.LG · oai
+- 2026-12-23 · [2605.18299](https://arxiv.org/abs/2605.18299) · SD-Search: On-Policy Hindsight Self-Distillation for Search-Augmented Reasoning · cs.AI, cs.CL, cs.IR · oai
+- 2026-12-22 · [2605.18404](https://arxiv.org/abs/2605.18404) · JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials · cs.DC · oai
+- 2026-12-25 · [2605.18407](https://arxiv.org/abs/2605.18407) · Qumus: Realization of An Embodied AI Quantum Material Experimentalist · cond-mat.mes-hall, cond-mat.mtrl-sci, cs.AI, cs.RO · oai
+- 2026-12-25 · [2605.18422](https://arxiv.org/abs/2605.18422) · A Structural Characterization of Generalized Functional ANOVA · stat.ML, cs.LG, math.ST, stat.TH · oai
+- 2026-12-22 · [2605.18430](https://arxiv.org/abs/2605.18430) · Text2CAD-Bench: A Benchmark for LLM-based Text-to-Parametric CAD Generation · cs.LG · oai
+- 2026-12-22 · [2605.18509](https://arxiv.org/abs/2605.18509) · Offline Contextual Bandits in the Presence of New Actions · cs.LG · oai
+- 2026-12-22 · [2605.18645](https://arxiv.org/abs/2605.18645) · Articulation in Prime: Primitive-Based Articulated Object Understanding from a Single Casual Video · cs.CV · oai
+- 2026-12-22 · [2605.18663](https://arxiv.org/abs/2605.18663) · GIM: Evaluating models via tasks that integrate multiple cognitive domains · cs.AI, cs.CL, cs.LG · [код](https://github.com/facebookresearch/gim) · [код](https://huggingface.co/datasets/facebook) · oai
+- 2026-12-22 · [2605.18753](https://arxiv.org/abs/2605.18753) · DashAttention: Differentiable and Adaptive Sparse Hierarchical Attention · cs.CL, cs.AI, cs.LG · oai
+- 2026-12-22 · [2605.18797](https://arxiv.org/abs/2605.18797) · Simply Stabilizing the Loop via Fully Looped Transformer · cs.LG, cs.AI · oai
+- 2026-12-23 · [2605.18851](https://arxiv.org/abs/2605.18851) · STRIDE: Learnable Stepwise Language Feedback for LLM Reasoning · cs.LG · oai
+- 2026-12-21 · [2605.18859](https://arxiv.org/abs/2605.18859) · TwinRouterBench: Fast Static and Live Dynamic Evaluation for Realistic Agentic LLM Routing · cs.LG, cs.AI · oai
+- 2026-12-22 · [2605.18866](https://arxiv.org/abs/2605.18866) · FluidWeave: Reconstructing Physical Fields from Sparse Sensors via Gaussian Primitives · cs.LG, cs.AI · oai
+- 2026-12-22 · [2605.19033](https://arxiv.org/abs/2605.19033) · RLFTSim: Realistic and Controllable Multi-Agent Traffic Simulation via Reinforcement Learning Fine-Tuning · cs.RO, cs.AI, cs.CV, cs.LG, cs.MA · oai
+- 2026-12-23 · [2605.19376](https://arxiv.org/abs/2605.19376) · Generative Recursive Reasoning · cs.AI · oai
+- 2026-12-22 · [2605.19452](https://arxiv.org/abs/2605.19452) · Resilient Byzantine Agreement with Predictions · cs.DC, cs.AI · oai
+- 2026-12-22 · [2605.20223](https://arxiv.org/abs/2605.20223) · Why Latent Actions Fail, and How to Prevent It · cs.CV · oai
+- 2026-12-23 · [2605.20296](https://arxiv.org/abs/2605.20296) · Spectral Unforgetting: Post-Hoc Recovery of Damaged Capabilities Without Retraining · cs.LG, cs.AI · [код](https://github.com/BrickleRex/dghard) · oai
+- 2026-12-24 · [2605.20449](https://arxiv.org/abs/2605.20449) · LLM Pretraining Shapes a Generalizable Manifold: Insights into Cross-Modal Transfer to Time Series · cs.LG, cs.AI · oai
+- 2026-12-21 · [2605.20883](https://arxiv.org/abs/2605.20883) · Learning fMRI dictionaries across individual geometries via optimal transport · cs.LG · oai
+- 2026-12-23 · [2605.20961](https://arxiv.org/abs/2605.20961) · Preserve, Reveal, Expand: Towards Faithful 4D Video Editing with Region-Aware Conditioning and Benchmarking · cs.CV · oai
+- 2026-12-25 · [2605.21028](https://arxiv.org/abs/2605.21028) · DySink: Dynamic Frame Sinks for Autoregressive Long Video Generation · cs.CV, cs.AI · oai
+- 2026-12-21 · [2605.21303](https://arxiv.org/abs/2605.21303) · Towards Coherent Mechanistic Interpretability through Inductive Logic · cs.LG, cs.AI, cs.LO · oai
+- 2026-12-25 · [2605.21924](https://arxiv.org/abs/2605.21924) · Visual-Advantage On-Policy Distillation for Vision-Language Models · cs.CV · oai
+- 2026-12-21 · [2605.22018](https://arxiv.org/abs/2605.22018) · FRED: A Multi-Modal Autonomous Driving Dataset for Flooded Road Environments · cs.CV, cs.AI, cs.RO · oai
+- 2026-12-24 · [2605.22248](https://arxiv.org/abs/2605.22248) · No Epoch Like the Present: Robust Climate Emulation Requires Out-of-Distribution Generalisation · cs.LG · oai
+- 2026-12-21 · [2605.22410](https://arxiv.org/abs/2605.22410) · Minimum Description Length based Granular-Ball Tree Regularization for Spectral Clustering · cs.LG · oai
+- 2026-12-25 · [2605.22432](https://arxiv.org/abs/2605.22432) · AMUSE: Anytime Muon with Stable Gradient Evaluation · cs.LG · oai
+- 2026-12-22 · [2605.22511](https://arxiv.org/abs/2605.22511) · Search-E1: Self-Distillation Drives Self-Evolution in Search-Augmented Reasoning · cs.AI, cs.CL, cs.IR · oai
+- 2026-12-22 · [2605.22581](https://arxiv.org/abs/2605.22581) · SceneAligner: 3D-Grounded Floorplan Localization in the Wild · cs.CV, cs.AI, cs.LG · oai
+- 2026-12-24 · [2605.22875](https://arxiv.org/abs/2605.22875) · RMA: Context-Orchestrated Research Math Agents · cs.AI, cs.LG · [код](https://github.com/FLAIR-lab-gatech/ResearchMathAgent) · oai
+- 2026-12-24 · [2605.22940](https://arxiv.org/abs/2605.22940) · Human-Centered Learning Mechanics: Observable Entropy Control under Protected-Risk Constraints · cs.LG, cs.AI, stat.ML · oai
+- 2026-12-22 · [2605.23327](https://arxiv.org/abs/2605.23327) · SG-Lane: Score-Geometric Alignment and Selective Local Refinement for Reliable Lane Detection · cs.CV · oai
+- 2026-12-23 · [2605.23497](https://arxiv.org/abs/2605.23497) · Asking For An Old Friend: Diagnosing and Mitigating Temporal Failure Modes in LLM-based Statutory Question Answering · cs.CL · oai
+- 2026-12-23 · [2605.23563](https://arxiv.org/abs/2605.23563) · MARS: Magnitude-Aware Rank Statistics · cs.LG · oai
+- 2026-12-23 · [2605.23651](https://arxiv.org/abs/2605.23651) · How Human-Like Are Large Language Models? A Register-Aware Linguistic Evaluation Framework · cs.CL · [код](https://github.com/BjoernNieth/Register_Aware_LLMs) · oai
+- 2026-12-22 · [2605.23958](https://arxiv.org/abs/2605.23958) · AI in the Enterprise: How People Use M365 Copilot Chat · cs.CY, cs.AI, econ.GN, q-fin.EC · oai
+- 2026-12-23 · [2605.24001](https://arxiv.org/abs/2605.24001) · Diff-Instruct with Diffused Reward: Towards Principled One-step Generator RL · cs.CV, cs.AI, cs.LG · oai
+- 2026-12-22 · [2605.24383](https://arxiv.org/abs/2605.24383) · Who Writes the License? Tool Defaults Obscure Model Use Restrictions on Hugging Face · cs.AI, cs.CY, cs.SE · oai
+- 2026-12-22 · [2605.24420](https://arxiv.org/abs/2605.24420) · Batch Normalization Amplifies Memorization and Privacy Risks · cs.LG, cs.AI · oai
+- 2026-12-22 · [2605.24873](https://arxiv.org/abs/2605.24873) · Towards a Universal Causal Reasoner · cs.CL, cs.AI, cs.LG · [код](https://github.com/ChicagoHAI/UniCo) · oai
+- 2026-12-22 · [2605.25001](https://arxiv.org/abs/2605.25001) · Mitigating Gradient Pathology in PINNs through Aligned Constraint · cs.LG · oai
+- 2026-12-22 · [2605.25166](https://arxiv.org/abs/2605.25166) · AME-TS: Anchored Mixture-of-Experts for Time Series Forecasting · cs.LG, cs.AI · oai
+- 2026-12-22 · [2605.25357](https://arxiv.org/abs/2605.25357) · Tool-Augmented Fetal Ultrasound Interpretation with Multi-Agent Orchestration · cs.CV, cs.MA · oai
+- 2026-12-25 · [2605.25511](https://arxiv.org/abs/2605.25511) · CRPO: Character-centric Group Relative Policy Optimization for Role-aware Reasoning in Role-playing Agents · cs.CL · oai
+- 2026-12-22 · [2605.25526](https://arxiv.org/abs/2605.25526) · From DPPs to $k$-DPPs: identifiability analysis via spectral decomposition · stat.ML, cs.LG · oai
+- 2026-12-25 · [2605.25537](https://arxiv.org/abs/2605.25537) · Action-Prior Denoising for Smooth Real-Time Chunking · cs.RO · oai
+- 2026-12-21 · [2605.25546](https://arxiv.org/abs/2605.25546) · Safety-Critical Whole-Body Control for Humanoid Robots via Input-to-State Safe Control Barrier Functions · cs.RO · oai
+- 2026-12-22 · [2605.25551](https://arxiv.org/abs/2605.25551) · Learning Permutation from Structure Without Supervision · cs.LG · oai
+- 2026-12-22 · [2605.25759](https://arxiv.org/abs/2605.25759) · Anatomically Plausible Human Image Generation via Synthetic Localized Preferences · cs.CV · oai
+- 2026-12-22 · [2605.26006](https://arxiv.org/abs/2605.26006) · MIND: Multi-Scale Intent Diffusion for Text-Driven Physics-Based Humanoid Control · cs.CV, cs.GR, cs.RO · oai
+- 2026-12-25 · [2605.26161](https://arxiv.org/abs/2605.26161) · TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models · cs.LG, cs.AI · oai
+- 2026-12-22 · [2605.26352](https://arxiv.org/abs/2605.26352) · RICE-PO: Turning Retrieval Interactions into Credit Signals for Reasoning Agents · cs.CL · oai
+- 2026-12-25 · [2605.26399](https://arxiv.org/abs/2605.26399) · OmniGF: A Dual-Branch Vision-Language Framework for Unified Gaze Following · cs.CV · oai
+- 2026-12-25 · [2605.26403](https://arxiv.org/abs/2605.26403) · From Static Context to Calibrated Interactive RL: Mitigating Distribution Shift in Multi-turn Dialogue with Aligned Simulator · cs.AI · oai
+- 2026-12-22 · [2605.26535](https://arxiv.org/abs/2605.26535) · Recursive Flow Matching · cs.LG, cs.AI, cs.CV, cs.NA, math.NA · oai
+- 2026-12-24 · [2605.26823](https://arxiv.org/abs/2605.26823) · Towards Supply Chain World Models: LLM-Driven Knowledge Graph Reasoning for Logically Consistent Synthetic Data Generation · cs.CL · [код](https://github.com/Yunbo-max/TabKG) · oai
+- 2026-12-23 · [2605.27333](https://arxiv.org/abs/2605.27333) · When the User Is the Attacker: Policy-Based Request Screening for Finance LLM Agents · cs.CL · oai
+- 2026-12-23 · [2605.27564](https://arxiv.org/abs/2605.27564) · The Future of Facts: Tracing the Factual Generation-Verification Gap · cs.CL, cs.AI, cs.LG · [код](https://github.com/anjasurina/factgap) · oai
+- 2026-12-22 · [2605.27741](https://arxiv.org/abs/2605.27741) · Escape the Language Prior: Mitigating Late-Stage Modality Collapse in Audio Reasoning via Modality-Aware Policy Optimization · cs.CL · oai
+- 2026-12-22 · [2605.27810](https://arxiv.org/abs/2605.27810) · LRanker: Scaling LLM Ranking to Millions of Candidates with Test-Time Scaling · cs.IR · oai
+- 2026-12-24 · [2605.27811](https://arxiv.org/abs/2605.27811) · Constrained Auto-Bidding via Generative Response Modeling · cs.AI · oai
+- 2026-12-22 · [2605.28208](https://arxiv.org/abs/2605.28208) · FCDC: Nonvolatile Charge-Domain Attention with HZO Ferroelectric Capacitors · cs.AR, cs.ET · [код](https://github.com/faris-agour/FCDC) · oai
+- 2026-12-23 · [2605.28270](https://arxiv.org/abs/2605.28270) · Every9D-22M: Large-Scale Real-World 9D Canonicalization of Everyday Objects · cs.CV · oai
+- 2026-12-25 · [2605.28303](https://arxiv.org/abs/2605.28303) · From Fact Overwriting to Causal Editing: Knowledge Evolution via On-Policy Self-Distillation · cs.AI · oai
+- 2026-12-22 · [2605.28359](https://arxiv.org/abs/2605.28359) · KTD-FIN: A Memory-Controlled Benchmark for LLM Trading Agents on Stock Markets · cs.AI, q-fin.TR · oai
+- 2026-12-25 · [2605.28367](https://arxiv.org/abs/2605.28367) · Safety-Critical Adaptive Impedance Control via Nonsmooth Control Barrier Functions under State and Input Constraints · cs.RO, cs.SY, eess.SY · oai
+- 2026-12-21 · [2605.28746](https://arxiv.org/abs/2605.28746) · Preference-Shaped Expected Hypervolume and R2 Improvement: Exact Computation and Monotonicity · math.OC, cs.AI, cs.NE · oai
+- 2026-12-22 · [2605.28760](https://arxiv.org/abs/2605.28760) · Inference-Native Zeroth-Order Optimization for LLMs · cs.LG · [код](https://github.com/playeriv65/InferZO) · oai
+- 2026-12-22 · [2605.29398](https://arxiv.org/abs/2605.29398) · GDSD: Reinforcement Learning as Guided Denoiser Self-Distillation for Diffusion Language Models · cs.LG, cs.AI · oai
+- 2026-12-23 · [2605.29891](https://arxiv.org/abs/2605.29891) · DVSM: The Simplest Decoder-Only View Synthesis Model Performs Best · cs.CV · [код](https://github.com/NVlabs/DVSM) · oai
+- 2026-12-25 · [2605.30788](https://arxiv.org/abs/2605.30788) · XLGoBench: Detecting cross-lingual skill gaps with algorithmic tasks · cs.CL, cs.AI, cs.LG · oai
+- 2026-12-23 · [2605.30880](https://arxiv.org/abs/2605.30880) · PatchWorld: Gradient-Free Optimization of Executable World Models for Agent Environments · cs.CL, cs.AI · oai
+- 2026-12-25 · [2605.30915](https://arxiv.org/abs/2605.30915) · DiTTo: Scalable Order-aware All-in-One Image Restoration Agent · cs.CV · oai
+- 2026-12-23 · [2605.30952](https://arxiv.org/abs/2605.30952) · Spectral diagnostics and covariance consistency in quantum-kernel Gaussian processes · cs.LG · oai
+- 2026-12-21 · [2605.31070](https://arxiv.org/abs/2605.31070) · Learning to Bid in FCR Markets: A Best-of-Both-Worlds Approach · cs.LG, cs.GT · oai
+- 2026-12-23 · [2605.31193](https://arxiv.org/abs/2605.31193) · Geometry-based Schrödinger Bridges for Trustworthy Multimodal Fusion · cs.LG · oai
+- 2026-12-22 · [2605.31318](https://arxiv.org/abs/2605.31318) · Generalized Intention Modeling in Multi-Agent Reinforcement Learning · cs.LG, cs.MA · oai
+- 2026-12-24 · [2605.31392](https://arxiv.org/abs/2605.31392) · On practical limitations in polyconvex neural constitutive modeling · cs.CE · oai
+- 2026-12-24 · [2605.31490](https://arxiv.org/abs/2605.31490) · Are Full Rollouts Necessary for On-Policy Distillation? · cs.CL · oai
+- 2026-12-23 · [2606.00024](https://arxiv.org/abs/2606.00024) · ART: Attention Run-time Termination for Efficient Large Language Model Decoding · cs.CL · oai
+- 2026-12-24 · [2606.00110](https://arxiv.org/abs/2606.00110) · General Covariant Action Modeling: Constructing Generalized Manifolds via Spatio-Temporal Decoupling · cs.CV, cs.RO · oai
+- 2026-12-22 · [2606.00720](https://arxiv.org/abs/2606.00720) · To Wait or To Probe: Arbitrage Competition on High-Throughput Blockchains · cs.CE · oai
+- 2026-12-25 · [2606.00828](https://arxiv.org/abs/2606.00828) · RoboStressBench: Benchmarking VLM Robustness to Physical Visual Stress in Embodied Scenes · cs.CV · oai
+- 2026-12-21 · [2606.00931](https://arxiv.org/abs/2606.00931) · CV-Arena: An Open Benchmark for Instructional Computer Vision Problem Solving with Human-AI Collaborative Preferences · cs.CV, cs.AI · oai
+- 2026-12-22 · [2606.00955](https://arxiv.org/abs/2606.00955) · CryoProt: A Protein Pretraining Framework with Cross-Box Interactions on Cryo-EM Density Maps · cs.LG, q-bio.QM · oai
+- 2026-12-22 · [2606.00997](https://arxiv.org/abs/2606.00997) · Decoding in Order-Agnostic Language Models: Chain-Rule Deviation and Uniform Spreading · cs.CL · oai
+- 2026-12-24 · [2606.01028](https://arxiv.org/abs/2606.01028) · MedGym: A Unified Benchmark for Dynamic Medical Treatment Reinforcement Learning · cs.LG · oai
+- 2026-12-22 · [2606.01063](https://arxiv.org/abs/2606.01063) · MindHelper: Knowing When to Help through Closed-Loop Embodied Theory of Mind · cs.AI · oai
+- 2026-12-23 · [2606.01247](https://arxiv.org/abs/2606.01247) · Target Viewpoint Reproduction: Benchmarking and Post-Training Vision-Language Models for Active Spatial Control · cs.CV · [код](https://github.com/aim-uofa/TVRBench) · oai
+- 2026-12-24 · [2606.01382](https://arxiv.org/abs/2606.01382) · Efficient Exploration for Iterative Nash Preference Optimization · cs.LG, cs.AI · oai
+- 2026-12-22 · [2606.01436](https://arxiv.org/abs/2606.01436) · Learning from Saturated Data: Signals Beyond Correctness for LLM Training · cs.CL · oai
+- 2026-12-22 · [2606.01493](https://arxiv.org/abs/2606.01493) · SplatShot: Replacing People in 3D Gaussian Splatting Scenes from a Single Photo · cs.CV · oai
+- 2026-12-25 · [2606.01643](https://arxiv.org/abs/2606.01643) · Diagnosing Collapse in Sign Language Production · cs.CV · oai
+- 2026-12-22 · [2606.01666](https://arxiv.org/abs/2606.01666) · DOT-MoE: Differentiable Optimal Transport for MoEfication · cs.LG, cs.AI · oai
+- 2026-12-24 · [2606.01734](https://arxiv.org/abs/2606.01734) · FlatVPR: Plug-and-play Geo-linear Residual Adapter for Geometric Rectification of Foundation Model Feature Manifolds · cs.CV, cs.LG, cs.RO · oai
+- 2026-12-24 · [2606.01767](https://arxiv.org/abs/2606.01767) · EvoBrain: Continual Learning of EEG Foundation Models Across Heterogeneous BCI Tasks · cs.AI · oai
+- 2026-12-25 · [2606.01784](https://arxiv.org/abs/2606.01784) · MoRE: A Mixture-of-Experts-Based Task-Adaptive End-to-End Network for Multimodal MRI Reconstruction · eess.IV · oai
+- 2026-12-23 · [2606.01801](https://arxiv.org/abs/2606.01801) · MetaForge: A Multimodal Model that Retrieves, Adapts, and Forges Tools On Demand · cs.MA · oai
+- 2026-12-22 · [2606.01999](https://arxiv.org/abs/2606.01999) · Why Do Time Series Models Need Long Context Windows? · cs.LG, cs.AI · oai
+- 2026-12-25 · [2606.02132](https://arxiv.org/abs/2606.02132) · Learning When Not to Act: Mitigating Tool Abuse in Agentic Reinforcement Learning · cs.AI · oai
+- 2026-12-25 · [2606.02178](https://arxiv.org/abs/2606.02178) · Order within Chaos: Capturing Intrinsic Energy Anomalies for AI-Manipulated Image Forgery Localization · cs.CV, cs.AI · oai
+- 2026-12-23 · [2606.02552](https://arxiv.org/abs/2606.02552) · MDA: Modeling Depth Ambiguity for Flying-Point-Free Depth Estimation · cs.CV, cs.AI · oai
+- 2026-12-23 · [2606.02610](https://arxiv.org/abs/2606.02610) · Samudra 2: Scaling Ocean Emulators across Resolutions · cs.CE, cs.AI, cs.LG, physics.ao-ph · oai
+- 2026-12-22 · [2606.03312](https://arxiv.org/abs/2606.03312) · RobotValues: Evaluating Household Robots When Human Values Conflict · cs.RO, cs.AI · oai
+- 2026-12-21 · [2606.03493](https://arxiv.org/abs/2606.03493) · Low-Frequency Shortcuts in Texture-Driven Visual Learning · cs.CV, cs.LG · oai
+- 2026-12-22 · [2606.03762](https://arxiv.org/abs/2606.03762) · Which Trajectories Should an Agent Learn From? Tool-Aware Online Data Curation for Agentic Reinforcement Learning · cs.LG, cs.AI · oai
+- 2026-12-22 · [2606.03834](https://arxiv.org/abs/2606.03834) · Let the Dynamics Flow: Stable Flow Matching Dynamical Systems · cs.RO · oai
+- 2026-12-21 · [2606.03835](https://arxiv.org/abs/2606.03835) · Formalizing all indexed mathematics as a benchmark for general reasoning, with the example of implementing dilatations of categories · cs.DB, cs.AI, cs.DL, cs.HC, math.CT · oai
+- 2026-12-24 · [2606.04075](https://arxiv.org/abs/2606.04075) · Societal Hacking: Reward Optimisation Amplifies Societal Loophole Exploitation in LLMs · cs.LG, cs.AI, cs.CL, cs.CR, cs.CY · oai
+- 2026-12-22 · [2606.04104](https://arxiv.org/abs/2606.04104) · Proof-Carrying Agent Actions: Model-Agnostic Runtime Governance for Heterogeneous Agent Systems · cs.SE, cs.AI, cs.CR · oai
+- 2026-12-21 · [2606.04197](https://arxiv.org/abs/2606.04197) · Exploring the Topology and Memory of Consensus: How LLM Agents Agree, Fragment, or Settle When Forming Conventions · cs.MA, cs.CL, cs.SI, physics.soc-ph · oai
+- 2026-12-23 · [2606.04401](https://arxiv.org/abs/2606.04401) · TANDEM: Bi-Level Data Mixture Optimization with Twin Networks · cs.LG · oai
+- 2026-12-25 · [2606.04689](https://arxiv.org/abs/2606.04689) · QPredSGG: Hybrid Quantum Predicate Learning for Long-Tailed Scene Graph Generation · quant-ph, cs.LG · oai
+- 2026-12-21 · [2606.05073](https://arxiv.org/abs/2606.05073) · Learning What Not to Impute: An Uncertainty-Aware Diffusion Framework for Meaningful Missingness · cs.LG · oai
+- 2026-12-24 · [2606.05121](https://arxiv.org/abs/2606.05121) · Audio Interaction Model · cs.SD, cs.AI, cs.CL, cs.MM, eess.AS · oai
+- 2026-12-21 · [2606.05143](https://arxiv.org/abs/2606.05143) · HORIZON: Recoverable Physical-Domain Expansion for Policy Generalization · cs.RO · oai
+- 2026-12-22 · [2606.05525](https://arxiv.org/abs/2606.05525) · SciVisAgentSkills: Agent Skill Design, Evaluation, and Model Fine-Tuning for Scientific Data Analysis and Visualization · cs.AI, cs.HC · oai
+- 2026-12-24 · [2606.05800](https://arxiv.org/abs/2606.05800) · SALT: When More Rollouts Don't Help in Group-Based Policy Optimization and How to Make Them Matter · cs.LG · oai
+- 2026-12-23 · [2606.06576](https://arxiv.org/abs/2606.06576) · Gaussian Process Latent Factor Regression for High-Dimensional Outputs · cs.LG, astro-ph.EP, astro-ph.IM, stat.ML · [код](https://github.com/edstevenson/GPLFR) · oai
+- 2026-12-22 · [2606.06784](https://arxiv.org/abs/2606.06784) · What Your Posts Reveal: A Benchmark and Agentic Framework for User-Level Privacy Leakage on Social Media · cs.CR, cs.AI, cs.CY · oai
+- 2026-12-22 · [2606.06805](https://arxiv.org/abs/2606.06805) · Lane Change Trajectory Planning for Personalized Driving Comfort and Mobility Efficiency · cs.RO, cs.AI, cs.SY, eess.SY · oai
+- 2026-12-22 · [2606.07034](https://arxiv.org/abs/2606.07034) · ForensicConcept: Transferable Forensic Concepts for AIGI Detection · cs.CV · oai
+- 2026-12-24 · [2606.07325](https://arxiv.org/abs/2606.07325) · Predicting Future Distributions by Time-Weighted Matching · math.ST, cs.AI, cs.IT, math.IT, stat.TH · oai
+- 2026-12-22 · [2606.07385](https://arxiv.org/abs/2606.07385) · Unified Geometry-Guided ML-FTLE for Tracking Transient Chaos from Scalar Time Series · nlin.CD, cs.LG, physics.data-an · oai
+- 2026-12-22 · [2606.07402](https://arxiv.org/abs/2606.07402) · M$^3$Test: Benchmarking Multimodal Agentic Memory for File-Grounded User-Assistant Interactions · cs.CL · oai
+- 2026-12-22 · [2606.07557](https://arxiv.org/abs/2606.07557) · SPIN: A Modular Steering Architecture for Multi-Agent Coordination with Configurable Group Rules · cs.LG, cs.MA, cs.SI · oai
+- 2026-12-21 · [2606.07591](https://arxiv.org/abs/2606.07591) · ResearchClawBench: A Benchmark for End-to-End Autonomous Scientific Research · cs.LG, cs.AI, cs.CL · oai
+- 2026-12-24 · [2606.07631](https://arxiv.org/abs/2606.07631) · Trait-space Monitoring for Emergent Misalignment During Supervised Finetuning · cs.LG, cs.AI, cs.CY · oai
+- 2026-12-24 · [2606.07780](https://arxiv.org/abs/2606.07780) · Assessing the operational reliability of a geospatial foundation model for flood inundation mapping across globally distributed flood events · cs.AI, cs.CV, cs.LG · oai
+- 2026-12-23 · [2606.07874](https://arxiv.org/abs/2606.07874) · Safety is Contextual, LLM-Judges Are Not: Navigating the Rigid Priors of Evaluators · cs.AI · oai
+- 2026-12-24 · [2606.07890](https://arxiv.org/abs/2606.07890) · Partially Performative Prediction · cs.LG, stat.ML · oai
+- 2026-12-21 · [2606.08203](https://arxiv.org/abs/2606.08203) · Stable and Scalable Probabilistic Numerical Solvers for Stiff and High-Dimensional ODEs · math.NA, cs.LG, cs.NA, stat.ML · oai
+- 2026-12-25 · [2606.08437](https://arxiv.org/abs/2606.08437) · X-Palm: Paired Multispectral-to-Smartphone Dataset for Cross-Domain Palmprint Authentication · eess.IV, cs.CV · oai
+- 2026-12-24 · [2606.08783](https://arxiv.org/abs/2606.08783) · OptMuon: Closed-Loop Orthogonalized Momentum Methods for Stochastic Optimization with Zero-Noise Optimality · math.OC, cs.LG, cs.NA, math.NA · oai
+- 2026-12-21 · [2606.09347](https://arxiv.org/abs/2606.09347) · Asymmetric Bottleneck Fusion for Cloud Removal with SAR · cs.CV · oai
+- 2026-12-21 · [2606.09516](https://arxiv.org/abs/2606.09516) · SwiftVR: Real-Time One-Step Generative Video Restoration · cs.CV · oai
+- 2026-12-22 · [2606.09792](https://arxiv.org/abs/2606.09792) · End-to-End Optimization of Incoherent Imaging for Classification Under Detector-Limited Readout · cs.CV · oai
+- 2026-12-24 · [2606.10543](https://arxiv.org/abs/2606.10543) · Flexible Flows for Biological Sequence Design · cs.LG, cs.AI, cs.ET, q-bio.QM · oai
+- 2026-12-23 · [2606.10592](https://arxiv.org/abs/2606.10592) · Dirichlet-Guided Group Forecasting for Alleviating Over-smoothing in Time Series Forecasting · cs.LG · oai
+- 2026-12-22 · [2606.10705](https://arxiv.org/abs/2606.10705) · Event-Driven Reinforcement Learning Enables Long-Horizon Control in Semiconductor Fabrication · cs.LG, cs.AI, cs.SY, eess.SY · oai
+- 2026-12-25 · [2606.10944](https://arxiv.org/abs/2606.10944) · Express Language Modeling · cs.LG, cs.DS, math.ST, stat.ME, stat.ML, stat.TH · oai
+- 2026-12-24 · [2606.10967](https://arxiv.org/abs/2606.10967) · Quo Vadis, Visual In-Context Learning? A Unified Benchmark Across Domains and Tasks · cs.CV · oai
+- 2026-12-24 · [2606.11129](https://arxiv.org/abs/2606.11129) · WorldOlympiad: Can Your World Model Survive a Triathlon? · cs.CV · [код](https://github.com/alibaba-damo-academy/WorldOlympiad) · oai
+- 2026-12-24 · [2606.11192](https://arxiv.org/abs/2606.11192) · Restless bandits with one-sided binary feedback: PCL-indexability analysis and computation · cs.LG, math.OC · oai
+- 2026-12-24 · [2606.11290](https://arxiv.org/abs/2606.11290) · FlowBank: Query-Adaptive Agentic Workflows Optimization through Precompute-and-Reuse · cs.LG, cs.AI, cs.CL · oai
+- 2026-12-21 · [2606.11430](https://arxiv.org/abs/2606.11430) · Towards a Bridge Layer Between Bibliographic and Formalized Mathematical Knowledge · cs.DL, cs.AI, cs.LO · oai
+- 2026-12-24 · [2606.11911](https://arxiv.org/abs/2606.11911) · From Persistence to Survival: Hypothesis Testing, Effect Sizes and Vectorisation for Topological Features · stat.ML, cs.LG, math.AT · oai
+- 2026-12-21 · [2606.11946](https://arxiv.org/abs/2606.11946) · Neuro-Relational Programs: Unifying Queries and Neural Computation over Structured Data · cs.DB, cs.CC, cs.LG, cs.LO · oai
+- 2026-12-25 · [2606.12203](https://arxiv.org/abs/2606.12203) · Adaptive Multi-Resolution Procedural Knowledge Compression for Large Language Models · cs.CL · oai
+- 2026-12-23 · [2606.12251](https://arxiv.org/abs/2606.12251) · Beyond a False Sense of Security: RL-Induced Optimization Resistance Complements Adversarial Robustness · cs.LG, cs.AI, cs.CR · oai
+- 2026-12-21 · [2606.12837](https://arxiv.org/abs/2606.12837) · LoHoSearch: Benchmarking Long-Horizon Search Agents Beyond the Human Difficulty Ceiling · cs.CL · oai
+- 2026-12-22 · [2606.12979](https://arxiv.org/abs/2606.12979) · EPM-JEPA: Operator-Side Experience Modulation in JEPA-Family World Models · cs.LG · oai
+- 2026-12-23 · [2606.13304](https://arxiv.org/abs/2606.13304) · ReFree-S2V: Towards Realistic Co-Speech Video Generation via Reward-Free RL and Multilevel Speech Guidance · cs.CV · oai
+- 2026-12-22 · [2606.13317](https://arxiv.org/abs/2606.13317) · SkillCAT: Contrastive, Assessment-Augmented and Topology-AwareSkill Self-Evolution for LLM Agents · cs.CL · oai
+- 2026-12-24 · [2606.13332](https://arxiv.org/abs/2606.13332) · OR-Action: Multi-Role Video Understanding with Fine-Grained Actions · cs.CV · [код](https://github.com/FelTris/or_action) · oai
+- 2026-12-21 · [2606.14048](https://arxiv.org/abs/2606.14048) · WAM4D: Fast 4D World Action Model via Spatial Register Tokens · cs.CV, cs.RO · oai
+- 2026-12-25 · [2606.14091](https://arxiv.org/abs/2606.14091) · Who Spoke When in Multi-Conversation: Target Speaker Tagging Task and Benchmark · eess.AS · oai
+- 2026-12-23 · [2606.14315](https://arxiv.org/abs/2606.14315) · 'AI Alignment' Encompasses Competing Technical Priorities · cs.CY, cs.AI · oai
+- 2026-12-22 · [2606.14368](https://arxiv.org/abs/2606.14368) · Be My Tutor: On-Policy Co-Distillation for Mutual LLM Improvement via Peer Feedback · cs.LG, cs.CL · oai
+- 2026-12-24 · [2606.15268](https://arxiv.org/abs/2606.15268) · When to use what Schatten-$p$ norm in deep learning? · cs.LG · oai
+- 2026-12-24 · [2606.15587](https://arxiv.org/abs/2606.15587) · Perfect Demo Makes Poor Teacher: Learning Robust Alignment from Critical Motion Segments · cs.RO · oai
+- 2026-12-25 · [2606.15690](https://arxiv.org/abs/2606.15690) · Multi-Fidelity SINDy: Sparse Discovery of Nonlinear Dynamical Systems with Fidelity-Weighted Measurements · cs.LG, math.DS · oai
+- 2026-12-22 · [2606.16415](https://arxiv.org/abs/2606.16415) · Posterior Twins: Distributional Behavioral Simulation for Enterprise Decisions · cs.AI, cs.CL, cs.LG · oai
+- 2026-12-22 · [2606.17175](https://arxiv.org/abs/2606.17175) · Self-Generated Error Training for Token Editing in Diffusion Language Models · cs.CL · oai
+- 2026-12-25 · [2606.17215](https://arxiv.org/abs/2606.17215) · The Christoffel Degree of Robust Halfspace Learning: Sum-of-Squares Barriers and Margin Tradeoffs · cs.LG, cs.DS, stat.ML · oai
+- 2026-12-22 · [2606.17511](https://arxiv.org/abs/2606.17511) · MagicSim: A Path to Infinite Data for Embodied AI · cs.RO, cs.AI, cs.CV · oai
+- 2026-12-21 · [2606.17553](https://arxiv.org/abs/2606.17553) · SpatioTemporal Causal Network Diagnostics for Geographic Tipping Point Early Warning · cs.LG · oai
+- 2026-12-25 · [2606.17598](https://arxiv.org/abs/2606.17598) · MuseVLA: Adaptive Multimodal Sensing for Robotic Manipulation · cs.RO, cs.CV · oai
+- 2026-12-21 · [2606.17850](https://arxiv.org/abs/2606.17850) · CUTh-Solver: GPU-Accelerated Sparse Matrix Solver for High-Resolution Thermal Simulation of 3D ICs · cs.AR · oai
+- 2026-12-24 · [2606.17995](https://arxiv.org/abs/2606.17995) · Differential Privacy of Gaussian Process Posterior Sampling · stat.ML, cs.CR, cs.LG · oai
+- 2026-12-23 · [2606.18338](https://arxiv.org/abs/2606.18338) · ThousandWorlds: A benchmark for emulating the climates of potentially habitable exoplanets · cs.LG, astro-ph.EP, astro-ph.IM · [код](https://github.com/astroautomata/ThousandWorlds) · oai
+- 2026-12-21 · [2606.18531](https://arxiv.org/abs/2606.18531) · When Does Trajectory-Level Supervision Permit Efficient Offline Reinforcement Learning? · stat.ML, cs.LG · oai
+- 2026-12-25 · [2606.18644](https://arxiv.org/abs/2606.18644) · Spiking Pyramid Wavelet Transformation for High-efficient and Low-energy Image Restoration · cs.CV · oai
+- 2026-12-21 · [2606.18856](https://arxiv.org/abs/2606.18856) · DiffusionMF: Discrete Diffusion with Mean-Field CRF Denoisers for Sequence Labelling · cs.CL, cs.LG · [код](https://github.com/NicolasFlo/diffmf) · oai
+- 2026-12-23 · [2606.18874](https://arxiv.org/abs/2606.18874) · Making AI Scientists Auditable from Evidence to Claim · cs.AI · oai
+- 2026-12-25 · [2606.18887](https://arxiv.org/abs/2606.18887) · Efficient Image Registration for Ultrasound Localization Microscopy by Obtaining Gradients via Integration Across Iterations · eess.IV, physics.med-ph · oai
+- 2026-12-22 · [2606.18932](https://arxiv.org/abs/2606.18932) · TransitNet: A compact attention-augmented deep learning framework for low-S/N transit blind searches · astro-ph.EP, astro-ph.IM, cs.AI, cs.LG · oai
+- 2026-12-21 · [2606.18950](https://arxiv.org/abs/2606.18950) · RTSGameBench: Evaluating VLMs for Strategic Reasoning in Game Environments · cs.AI · oai
+- 2026-12-22 · [2606.19118](https://arxiv.org/abs/2606.19118) · Solar power and neighbours dominate European electricity price variation: an analysis using XAI · cs.AI, cs.LG, econ.GN, q-fin.EC · oai
+- 2026-12-22 · [2606.19162](https://arxiv.org/abs/2606.19162) · The Reward Was in Your Data All Along: Correcting Flow Matching with Discriminator-Guided RL · cs.LG, cs.CV · oai
+- 2026-12-22 · [2606.19388](https://arxiv.org/abs/2606.19388) · Do Mobile Agents Need the Phone Screen? · cs.SE, cs.CL, cs.HC · oai
+- 2026-12-25 · [2606.19688](https://arxiv.org/abs/2606.19688) · Latency-Configurable Streaming Speech Enhancement via Asymmetric Temporal Padding · cs.SD, eess.AS · oai
+- 2026-12-22 · [2606.19835](https://arxiv.org/abs/2606.19835) · Neural Events: Discrete Asynchronous Autoencoders for Event-Based Vision · cs.CV · oai
+- 2026-12-22 · [2606.19914](https://arxiv.org/abs/2606.19914) · Co-policy: Responsive Human-Robot Co-Creation for Musical Performances · cs.RO, cs.AI · oai
+- 2026-12-21 · [2606.19939](https://arxiv.org/abs/2606.19939) · DiffMath: Symbol- and Graph-Aware Latent Diffusion Transformer for Handwritten Mathematical Expression Generation · cs.CV · oai
+- 2026-12-25 · [2606.19996](https://arxiv.org/abs/2606.19996) · Segment-Level Mandarin Chinese Speech-Based Cognitive Impairment Detection via an Autoencoder with Contrastive Learning · cs.SD, cs.CL · oai
+- 2026-12-24 · [2606.20101](https://arxiv.org/abs/2606.20101) · RFM-Editing 2: Text-Guided Audio Editing with Rectified Flow Matching and Coarse-to-Fine Diffusion Transformers · cs.SD, cs.AI, cs.MM · oai
+- 2026-12-21 · [2606.20183](https://arxiv.org/abs/2606.20183) · Entanglement and noise as spectral knobs of quantum kernel classifiers · cs.LG · oai
+- 2026-12-24 · [2606.20467](https://arxiv.org/abs/2606.20467) · Agentic Symbolic Search: Explicit, Analyzable Approximate Solutions of Nonlinear PDEs · cs.LG, cs.NA, math.NA, physics.comp-ph · oai
+- 2026-12-21 · [2606.20470](https://arxiv.org/abs/2606.20470) · Analyzing Defensive Misdirection Against Model-Guided Automated Attacks on Agentic AI Systems · cs.CR, cs.AI · oai
+- 2026-12-22 · [2606.20545](https://arxiv.org/abs/2606.20545) · Current World Models Lack a Persistent State Core · cs.CV · oai
+- 2026-12-22 · [2606.20559](https://arxiv.org/abs/2606.20559) · $π$-EGO: Proxies as Mediators for Poly-Modal-Induced Egocentric Video Representation Learning · cs.CV, cs.LG · oai
+- 2026-12-25 · [2606.21126](https://arxiv.org/abs/2606.21126) · What Accuracy and Gradient Cosine Miss: Evaluating Feedback Alignment via Scale Stability, Reference Validity, and Depth Utility · cs.LG, stat.ML · [код](https://github.com/YurenHao0426/faeval) · oai
+- 2026-12-24 · [2606.21200](https://arxiv.org/abs/2606.21200) · Real-time pedestrian attribute recognition with YOLOv8 and ResNet18 · cs.CV, cs.LG · oai
+- 2026-12-21 · [2606.21605](https://arxiv.org/abs/2606.21605) · $μ$Match: Foundation Models for Semi-supervised Learning and Domain Adaptation in EM · cs.CV · oai
+- 2026-12-25 · [2606.21911](https://arxiv.org/abs/2606.21911) · The Pitfall of Scaling Up: Uncovering and Mitigating Popularity Bias Amplification in Scaling Transformer-based Recommenders · cs.IR, cs.LG · oai
+- 2026-12-21 · [2606.21994](https://arxiv.org/abs/2606.21994) · Prefix-Guided On-Policy Distillation: Mining Golden Trajectories from Rollouts · cs.LG · oai
+- 2026-12-21 · [2606.22314](https://arxiv.org/abs/2606.22314) · Diffusion Integrated Gradients: Controllable Path Generation for Flexible Feature Attribution · cs.LG, cs.AI, cs.CV · oai
+- 2026-12-21 · [2606.22876](https://arxiv.org/abs/2606.22876) · Full-Body Golf Swing Kinematic Reconstruction From a Smartwatch IMU · cs.CV · oai
+- 2026-12-25 · [2606.22916](https://arxiv.org/abs/2606.22916) · Intent-Governed Tool Authorization for AI Agents · cs.AI · oai
+- 2026-12-22 · [2606.23122](https://arxiv.org/abs/2606.23122) · A Matter of Time: Towards a General Theory of Agency · cs.AI, q-bio.OT · oai
+- 2026-12-25 · [2606.23843](https://arxiv.org/abs/2606.23843) · HANCLIP: Lightweight Geometric Fine-Tuning for Negation-Aware Multimodal Search · cs.CV, cs.IR · oai
+- 2026-12-23 · [2606.23860](https://arxiv.org/abs/2606.23860) · World Artificial Intelligence Cooperation Organization (WAICO): Mapping an Emerging Institution in the Global AI Governance Regime Complex · cs.CY · [код](https://github.com/williamguey/waico-ai-governance) · oai
+- 2026-12-25 · [2606.24011](https://arxiv.org/abs/2606.24011) · Low-rank Updates in Slowly Time-varying Graphs for Spatial-Temporal Signal Interpolation · eess.SP, cs.LG · oai
+- 2026-12-21 · [2606.24068](https://arxiv.org/abs/2606.24068) · HiREx: Hierarchical Retrieval and Active Observation over Visual Memory for Embodied Exploration and Reasoning · cs.CV, cs.RO · oai
+- 2026-12-23 · [2606.24214](https://arxiv.org/abs/2606.24214) · MorVess: Morphology-aware pulmonary vessel segmentation network · cs.CV · oai
+- 2026-12-22 · [2606.24286](https://arxiv.org/abs/2606.24286) · AVOC: Enhancing Hour-Level Audio-Video Understanding in Omni-Modal LLMs via Retrieval-Inspired Token Compression · cs.CL, cs.CV · oai
+- 2026-12-23 · [2606.24346](https://arxiv.org/abs/2606.24346) · PETRA: Transforming Web Text for Petroleum-Engineering Domain Adaptation · cs.IR, cs.CL · oai
+- 2026-12-22 · [2606.24350](https://arxiv.org/abs/2606.24350) · SlipSense: Multimodal Sensing for Online Slip Detection in Legged Robots · cs.RO · oai
+- 2026-12-21 · [2606.24453](https://arxiv.org/abs/2606.24453) · Bayesian Control for Coding Agents · cs.AI, cs.CL · [код](https://github.com/rvz16/bayesian_control_for_coding_agents) · oai
+- 2026-12-23 · [2606.24516](https://arxiv.org/abs/2606.24516) · What Do Flow-Based Inverse Solvers Approximate? A Posterior-Transport View · cs.CV · oai
+- 2026-12-21 · [2606.24567](https://arxiv.org/abs/2606.24567) · Multilevel Stochastic Plug-and-Play for Sparse-View CT Reconstruction · cs.CV, physics.med-ph · oai
+- 2026-12-25 · [2606.24596](https://arxiv.org/abs/2606.24596) · To Compare, or Not to Compare: On Methodological Practices in Evaluating Social Bias · cs.CL · oai
+- 2026-12-24 · [2606.24714](https://arxiv.org/abs/2606.24714) · CN-NewsTTS Bench: A Target-Level Automatic Benchmark for Raw-Input Chinese News TTS Pronunciation · cs.CL, cs.SD, eess.AS · oai
+- 2026-12-21 · [2606.24874](https://arxiv.org/abs/2606.24874) · FLUX3D: High-Fidelity 3D Gaussian Generation with Diffusion-Aligned Sparse Representation · cs.CV, cs.AI · oai
+- 2026-12-24 · [2606.25098](https://arxiv.org/abs/2606.25098) · Power-Flexible AI Data Centers: A New Paradigm for Grid-Responsive Compute · cs.DC, cs.AI, cs.PF, cs.SY, eess.SY · oai
+- 2026-12-25 · [2606.25434](https://arxiv.org/abs/2606.25434) · PaRSEN: A Panel-Based Representation Learning Framework for EEG-Based Mild Cognitive Impairment Detection · cs.LG, cs.AI · oai
+- 2026-12-22 · [2606.25924](https://arxiv.org/abs/2606.25924) · Improving Richardson-Lucy Deconvolution with Diffusion Priors for Fluorescence Microscopy · eess.IV, physics.optics · oai
+- 2026-12-22 · [2606.26432](https://arxiv.org/abs/2606.26432) · Embedding Foundation Model Predictions in Discrete-Choice Models with Structural Guarantees · cs.LG, econ.EM · [код](https://github.com/willw96/TabFM-Logit) · oai
+- 2026-12-22 · [2606.26552](https://arxiv.org/abs/2606.26552) · Perception, Verdict, and Refinement: A Hindsight-Driven Forensics Agent for AI-Generated Image Detection · cs.CV, cs.AI · oai
+- 2026-12-25 · [2606.26855](https://arxiv.org/abs/2606.26855) · Humanoid-DART: Humanoid Loco-Manipulation using Diffusion-guided Augmentation through Relabeling and Tracking · cs.RO · oai
+- 2026-12-25 · [2606.27177](https://arxiv.org/abs/2606.27177) · A hybrid IFENN solver for generalizable modeling of phase-field fracture initiation and propagation · cs.CE · oai
+- 2026-12-24 · [2606.27223](https://arxiv.org/abs/2606.27223) · SatSplatDiff: Geometry-preserving generative refinement for high-fidelity satellite Gaussian Splatting · cs.CV · oai
+- 2026-12-23 · [2606.27449](https://arxiv.org/abs/2606.27449) · Prism Transformer: Progressive Head Schedules for Hierarchical Attention Processing · cs.LG · oai
+- 2026-12-25 · [2606.27462](https://arxiv.org/abs/2606.27462) · Decision-Aware Evaluation of Covariance Estimators under Heavy Tails, with Application to Minimum-Variance Portfolios · stat.ML, cs.LG, q-fin.PM · oai
+- 2026-12-24 · [2606.27514](https://arxiv.org/abs/2606.27514) · Tessellating The Earth · cs.CV · oai
+- 2026-12-23 · [2606.27669](https://arxiv.org/abs/2606.27669) · Beyond Finding Facts: DISCOBench for Evaluating Clarification in Deep Search · cs.CL · oai
+- 2026-12-23 · [2606.27684](https://arxiv.org/abs/2606.27684) · Intuition-Guided Latent Reasoning for LLM-Based Recommendation · cs.IR · oai
+- 2026-12-24 · [2606.28049](https://arxiv.org/abs/2606.28049) · AirGroundBench: How Well Do Multimodal Large Language Models Perceive, Align, Reason, and Act in Air-Ground Embodied Environments? · cs.CV · oai
+- 2026-12-22 · [2606.28464](https://arxiv.org/abs/2606.28464) · Singular Learning and Occam's Razor in Deep Monomial Networks · cs.LG · oai
+- 2026-12-24 · [2606.28639](https://arxiv.org/abs/2606.28639) · Algorithmic Unverifiability of Safety for Fixed and Recursively Self-Improving Systems · cs.LO, cs.AI, cs.CC, cs.CL · oai
+- 2026-12-24 · [2606.28747](https://arxiv.org/abs/2606.28747) · Self-Supervised Discovery of Useful Theorems in Formal Axiomatic Systems · cs.AI, cs.LG · oai
+- 2026-12-25 · [2606.28879](https://arxiv.org/abs/2606.28879) · Analysis of Adam Algorithms for Stochastic Dynamic Systems · cs.LG, cs.SY, eess.SY · oai
+- 2026-12-22 · [2606.28889](https://arxiv.org/abs/2606.28889) · Concurrent Splay-Based Tree · cs.DC, cs.DS · oai
+- 2026-12-24 · [2606.29167](https://arxiv.org/abs/2606.29167) · Resolution-Decoupled Shape Matching for Raw 3D Scans through Geometry-Grounded Articulation · cs.CV · oai
+- 2026-12-24 · [2606.29223](https://arxiv.org/abs/2606.29223) · DEX: Parallel Depth Exploration for Speculative Decoding · cs.LG, cs.CL, cs.DC · oai
+- 2026-12-23 · [2606.29502](https://arxiv.org/abs/2606.29502) · UCOB: Learning to Utilize and Evolve Agentic Skills via Credit-Aware On-Policy Bidirectional Self-Distillation · cs.AI, cs.CL · oai
+- 2026-12-21 · [2606.29951](https://arxiv.org/abs/2606.29951) · Faithful Interpretations for Mesomorphic Neural Networks via Local Fidelity Regularization · cs.LG · [код](https://github.com/hugohammer/LFR-IMN) · oai
+- 2026-12-23 · [2606.30452](https://arxiv.org/abs/2606.30452) · Exploring Differences Between Tabular Enterprise Data and Public Benchmarks · cs.LG · oai
+- 2026-12-21 · [2606.30879](https://arxiv.org/abs/2606.30879) · Neural Signatures of Programming Expertise: Classifying Programmer Skill Levels Using EEG Data · cs.HC · oai
+- 2026-12-22 · [2606.31037](https://arxiv.org/abs/2606.31037) · Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratories · cs.RO · oai
+- 2026-12-23 · [2606.31136](https://arxiv.org/abs/2606.31136) · FROST: Token Decisions for Training-Free Few-Shot Segmentation of Overhead Imagery · cs.CV · oai
+- 2026-12-22 · [2606.31284](https://arxiv.org/abs/2606.31284) · Sequential Sparse Gaussian Process Quantile Regression · cs.LG, stat.ML · oai
+- 2026-12-24 · [2606.31397](https://arxiv.org/abs/2606.31397) · Mixture-of-Control: State-Aware Fine-Tuning for Transformer-based Models · cs.LG, cs.AI · oai
+- 2026-12-24 · [2606.31420](https://arxiv.org/abs/2606.31420) · BP-TTA: Balanced and Prototype-Guided Test-Time Adaptation in Dynamic Scenarios · cs.AI · oai
+- 2026-12-24 · [2606.31518](https://arxiv.org/abs/2606.31518) · Engineering of Agentic Orchestrations: Frames, Properties, Implementation, and Assessment · cs.AI · oai
+- 2026-12-21 · [2606.31612](https://arxiv.org/abs/2606.31612) · Remembering What to Act On: Object-Centric Execution State for Mobile GUI Agents · cs.CV · oai
+- 2026-12-25 · [2606.31650](https://arxiv.org/abs/2606.31650) · ECHO: Prune To Act, Trace To Learn With Selective Turn Memory In Agentic RL · cs.LG, cs.AI · oai
+- 2026-12-22 · [2606.31875](https://arxiv.org/abs/2606.31875) · SENSE-VAD: A Controlled Benchmark for Socially Contextual Anomalies in Driving Videos · cs.CV · oai
+- 2026-12-23 · [2607.00035](https://arxiv.org/abs/2607.00035) · A Constrained Framework for Agentic Web Data Collection with a Page-Wide Evidence Check · cs.AI · oai
+- 2026-12-22 · [2607.00535](https://arxiv.org/abs/2607.00535) · Flow-Map GRPO: Reinforcement Learning for Few-Step Flow-Map Generators via Anchored Stochastic Composition · cs.LG, cs.AI, cs.CV · oai
+- 2026-12-23 · [2607.01287](https://arxiv.org/abs/2607.01287) · Adaptive Companionship for Group-Following Robots: Handling Dynamically Changing Group Formations · cs.RO, cs.AI, cs.HC, cs.MA, cs.SY, eess.SY · oai
+- 2026-12-24 · [2607.01701](https://arxiv.org/abs/2607.01701) · Arachne: Orchestrating Cascades for Efficient Text-to-Video Model Training · cs.DC · oai
+- 2026-12-24 · [2607.01759](https://arxiv.org/abs/2607.01759) · ProCal: Inference-Time Proposal Calibration for Open-Vocabulary Object Detection · cs.CV, cs.AI · oai
+- 2026-12-25 · [2607.02234](https://arxiv.org/abs/2607.02234) · Purified OPSD: On-Policy Self-Distillation Without Losing How to Think · cs.AI, cs.LG · oai
+- 2026-12-24 · [2607.02275](https://arxiv.org/abs/2607.02275) · Cadence: Extreme Pipelining with Multiple Concurrent Proposers · cs.DC · oai
+- 2026-12-25 · [2607.02404](https://arxiv.org/abs/2607.02404) · Mask-supervised Object-centric Representation Learning with LeJEPA · cs.CV, cs.LG · [код](https://github.com/jkbg/objectlejepa) · oai
+- 2026-12-23 · [2607.02975](https://arxiv.org/abs/2607.02975) · Acting Through Others: What Centralized Agent Evaluations Miss · cs.AI, cs.CL · oai
+- 2026-12-25 · [2607.03126](https://arxiv.org/abs/2607.03126) · ACPO: Asymmetric Credit Policy Optimization via Mode-Local Entropy Surrogate · cs.LG, cs.AI · oai
+- 2026-12-22 · [2607.03349](https://arxiv.org/abs/2607.03349) · PedestrianDiffusion: Spectral Noise-Conditioned Dense Pedestrian Inertial Motion Estimation · cs.LG, cs.AI · oai
+- 2026-12-24 · [2607.03740](https://arxiv.org/abs/2607.03740) · Triple-Phase Multimodal Knowledge Aggregation for Bacterial and Fungal Keratitis Classification: Performance and Geographic Confounding · q-bio.QM, cs.CV, eess.IV · oai
+- 2026-12-25 · [2607.03949](https://arxiv.org/abs/2607.03949) · TESSERA v2: Scaling Pixel-wise Earth Foundation Models · cs.CV, cs.LG · oai
+- 2026-12-22 · [2607.04020](https://arxiv.org/abs/2607.04020) · Paired Uterine Whole-Slide Images and Pathology Reports for Multimodal Computational Pathology · cs.CV · oai
+- 2026-12-24 · [2607.04135](https://arxiv.org/abs/2607.04135) · Broken Ergodicity and the Violation of the Fluctuation-Dissipation Theorem Lead to Generalization Beyond Overfitting in Machine Learning · cond-mat.dis-nn, cond-mat.stat-mech, cs.LG · oai
+- 2026-12-22 · [2607.04310](https://arxiv.org/abs/2607.04310) · GPU-Accelerated Polygonal Signed Distance Functions for Real-Time Collision Avoidance · cs.RO · oai
+- 2026-12-23 · [2607.04409](https://arxiv.org/abs/2607.04409) · Learning Task-Sufficient World Models by Synergizing Agentic Exploration and Structured Modeling · cs.LG · oai
+- 2026-12-22 · [2607.04579](https://arxiv.org/abs/2607.04579) · LLM-Driven CI-CD Workflow Intelligence for Cyber Systems Engineering · cs.SE, cs.AI · oai
+- 2026-12-23 · [2607.05180](https://arxiv.org/abs/2607.05180) · VLM-CASE: Vision-Language Model Enabled Context-Adaptive Safety Envelopes for Anticipatory Safe Autonomous Driving · cs.RO, cs.CV, cs.SY, eess.SY · oai
+- 2026-12-22 · [2607.05359](https://arxiv.org/abs/2607.05359) · Graph Sparse Sampling: Breaking the Curse of the Horizon in Continuous MDP Planning · cs.AI · [код](https://github.com/IdanLevYehudi/GraphSparseSampling) · oai
+- 2026-12-22 · [2607.05461](https://arxiv.org/abs/2607.05461) · AdaStop: Cost-Aware Early Stopping for DNN Test Selection · cs.LG, cs.AI · oai
+- 2026-12-21 · [2607.05465](https://arxiv.org/abs/2607.05465) · CanvasAgent: Enabling Complex Image Creation and Editing via Visual Tool Orchestration · cs.CV, cs.AI · oai
+- 2026-12-22 · [2607.05482](https://arxiv.org/abs/2607.05482) · TypeGo: An OS Runtime for Embodied Agents · cs.SE, cs.RO · oai
+- 2026-12-22 · [2607.06230](https://arxiv.org/abs/2607.06230) · Beyond Parameter Count: A PAC-Bayesian View of Fisher Complexity and Generalization in Quantum Policies and Value Functions · quant-ph, cs.LG · oai
+- 2026-12-22 · [2607.06534](https://arxiv.org/abs/2607.06534) · CAIRN: Cross-Room 3D Scene Understanding with Topology-Aware Large Multimodal Models · cs.CV · oai
+- 2026-12-25 · [2607.06564](https://arxiv.org/abs/2607.06564) · Lift3D-VLA: Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation · cs.RO, cs.CV · oai
+- 2026-12-25 · [2607.06763](https://arxiv.org/abs/2607.06763) · Trees from Marginals: Autoregressive drafting with factorized priors · cs.LG, cs.CL · oai
+- 2026-12-22 · [2607.07178](https://arxiv.org/abs/2607.07178) · Entropy Pacing Policy Optimization for Multi-Task Agentic Reinforcement Learning · cs.LG, cs.AI · oai
+- 2026-12-25 · [2607.07374](https://arxiv.org/abs/2607.07374) · PLED-VINS: A Point-Line Event-Based Visual Inertial SLAM for Dynamic Environments · cs.RO · oai
+- 2026-12-22 · [2607.07460](https://arxiv.org/abs/2607.07460) · The spatial-social continuum for embodied visual navigation · cs.NE · oai
+- 2026-12-22 · [2607.07468](https://arxiv.org/abs/2607.07468) · Statistical inverse learning and $∖ell^1$-regularization · stat.ML, cs.LG, math.ST, stat.TH · oai
+- 2026-12-25 · [2607.08757](https://arxiv.org/abs/2607.08757) · Small Score and Velocity Estimation Errors Do Not Guarantee Wasserstein Convergence in Diffusion and Flow Matching · stat.ML, cs.LG, cs.NA, math.NA, math.PR · oai
+- 2026-12-21 · [2607.08837](https://arxiv.org/abs/2607.08837) · Prompt Driven Exploration: Language as an Exploration Space for VLA Reinforcement Learning · cs.LG, cs.AI · oai
+- 2026-12-22 · [2607.09688](https://arxiv.org/abs/2607.09688) · Prioritizing Search Space Regions in the Low Autocorrelation Binary Sequences Problem · cs.LG · oai
+- 2026-12-22 · [2607.09786](https://arxiv.org/abs/2607.09786) · Length Penalties Make Chain-of-Thought Less Monitorable · cs.AI, cs.CL, cs.LG · oai
+- 2026-12-22 · [2607.09790](https://arxiv.org/abs/2607.09790) · Semantic Drift and Operator Control Stability in Reasoning-Class Decision Support Systems · cs.AI, cs.CY · oai
+- 2026-12-21 · [2607.09882](https://arxiv.org/abs/2607.09882) · Benchmarking Zero-Setup Quantum Circuit Simulators · quant-ph, cs.DC, cs.PF · oai
+- 2026-12-23 · [2607.10139](https://arxiv.org/abs/2607.10139) · LLMs as a Jury: Cross-Model Consensus Can Outperform Process Reward Models for LLM Reasoning · cs.LG, cs.AI · oai
+- 2026-12-21 · [2607.10173](https://arxiv.org/abs/2607.10173) · RideGym: A Standardized Interface for Real-World Large-Scale Ride-Sharing System · cs.MA · oai
+- 2026-12-22 · [2607.10369](https://arxiv.org/abs/2607.10369) · Taming Generative Control Policies for Reinforcement Learning · cs.RO, cs.AI · oai
+- 2026-12-23 · [2607.10420](https://arxiv.org/abs/2607.10420) · Can We Trust One Run? Measuring and Managing Instability in SE Optimization · cs.SE, cs.LG · oai
+- 2026-12-24 · [2607.10604](https://arxiv.org/abs/2607.10604) · U-Lens: Supporting User Uncertainty Management in Long-Form LLM Responses · cs.HC · oai
+- 2026-12-23 · [2607.11031](https://arxiv.org/abs/2607.11031) · GraspGraphNet: Graph-Structured Multi-Embodiment Dexterous Grasp Generation · cs.RO · oai
+- 2026-12-23 · [2607.11039](https://arxiv.org/abs/2607.11039) · Same Stories, Different Journeys: Exploring Persona-Grounded Conversational Agents for Supporting Career Exploration with Peers' Posts · cs.HC, cs.AI · oai
+- 2026-12-22 · [2607.11273](https://arxiv.org/abs/2607.11273) · Learned measurement-conditioned priors for matrix-product-state tomography · quant-ph, cs.LG · oai
+- 2026-12-21 · [2607.11562](https://arxiv.org/abs/2607.11562) · MonkeyOCRv2: A Visual-Text Foundation Model for Document AI · cs.CV · oai
+- 2026-12-21 · [2607.11739](https://arxiv.org/abs/2607.11739) · AutoPath: Learning Transferable Goal-Conditioned Stochastic Path Prior for Safe Navigation Without Human Demonstrations · cs.RO · [код](https://github.com/AwsSleepy/AutoPath) · oai
+- 2026-12-22 · [2607.11951](https://arxiv.org/abs/2607.11951) · GRID: Grammar-Railed Decoding for Verifiable, Auditable Constrained Generation · cs.AI, cs.CL, cs.FL, cs.PL · [код](https://github.com/evolutionIdGmbH/grid) · oai
+- 2026-12-23 · [2607.12267](https://arxiv.org/abs/2607.12267) · Track, Rank, Crack: Epistemic Working Memory Scales Multi-Hop Reasoning in Language Agents · cs.LG, cs.AI · oai
+- 2026-12-25 · [2607.12360](https://arxiv.org/abs/2607.12360) · Same Loss, Same Noise, Opposite Schedules: Noise Structure and Optimizer Normalization Jointly Determine Whether Learning-Rate Cooldown Helps · cs.LG · [код](https://github.com/ashutoshm1771/opposite-schedules) · oai
+- 2026-12-25 · [2607.13386](https://arxiv.org/abs/2607.13386) · FM$^2$: Unified Federated Foundation Models for Heterogeneous Multimodal Medical Imaging · cs.CV · oai
+- 2026-12-25 · [2607.13429](https://arxiv.org/abs/2607.13429) · Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment · cs.RO, cs.CV · [код](https://github.com/dwipddalal/Anchor-Align) · oai
+- 2026-12-22 · [2607.13649](https://arxiv.org/abs/2607.13649) · CIMERA: Compute-in-Interconnect and Memory with Reconfigurable Precision for LLM Inference · cs.AR · oai
+- 2026-12-22 · [2607.14166](https://arxiv.org/abs/2607.14166) · Stop Means Stop: Measuring and Repairing the Enforcement Gap in Agent-Framework Control Primitives · cs.SE, cs.CR, cs.DC · oai
+- 2026-12-22 · [2607.14385](https://arxiv.org/abs/2607.14385) · HelpMum MamaBench: Benchmarking LLM Robustness in Maternal and Child Health Diagnosis through Counterfactual Clinical Perturbation · cs.CL, cs.LG · oai
+- 2026-12-22 · [2607.14536](https://arxiv.org/abs/2607.14536) · Muse: Representation Geometry of Muon Beyond Normalized Momentum · cs.LG · oai
+- 2026-12-24 · [2607.15321](https://arxiv.org/abs/2607.15321) · Rethinking the Readout: Unlocking Video Backbones for AI-Generated Video Detection · cs.CV · oai
+- 2026-12-23 · [2607.15388](https://arxiv.org/abs/2607.15388) · Precise but Uncoupled: Do Multi-Agent Systems Correct Errors More Reliably with a Dedicated Reviewer Agent? · cs.AI · oai
+- 2026-12-22 · [2607.15579](https://arxiv.org/abs/2607.15579) · PACE: Persona Adaptation through Conversational Elicitation in Human-Robot Interaction · cs.RO, cs.HC · oai
+- 2026-12-22 · [2607.15694](https://arxiv.org/abs/2607.15694) · A Back-End-Resistant Identification Residual and Its Consequences for Voice-Clone Attribution in Professional Voice Actors · eess.AS, cs.SD · oai
+- 2026-12-23 · [2607.16282](https://arxiv.org/abs/2607.16282) · Moving Like a Human: Ego-Motion-Normalized Temporal Signatures for Real-Time Aerial Person Tracking on Milliwatt-Class Hardware · cs.CV · oai
+- 2026-12-21 · [2607.16542](https://arxiv.org/abs/2607.16542) · From Optimal Policies to Individual Differences: Rethinking Reinforcement Learning for Biology · cs.NE · oai
+- 2026-12-22 · [2607.16547](https://arxiv.org/abs/2607.16547) · Projective Maximum Entropy: Universality and Acceptance-Region Calibration · math.ST, stat.ML, stat.TH · oai
+- 2026-12-22 · [2607.16845](https://arxiv.org/abs/2607.16845) · From Overload to Insights: How AI Agents Can Support Scientists in Analyzing Complex Data · cs.AI · oai
+- 2026-12-21 · [2607.17213](https://arxiv.org/abs/2607.17213) · Retriever: Composing the Perception-Reasoning-Action Loop for Long-Horizon Manipulation · cs.RO · oai
+- 2026-12-25 · [2607.17535](https://arxiv.org/abs/2607.17535) · Salience Induction in Multi-Hop RAG Agents: Truth-Preserving Binding Attacks and Defense · cs.CR, cs.CL · oai
+- 2026-12-22 · [2607.17621](https://arxiv.org/abs/2607.17621) · Mechanistic Attention Guidance for Agent Memory Refinement · cs.AI · oai
+- 2026-12-25 · [2607.17782](https://arxiv.org/abs/2607.17782) · BrainNext: A General-Purpose Self-Supervised Foundation Model for Brain MRI Analysis · cs.CV, cs.AI · oai
+- 2026-12-22 · [2607.18112](https://arxiv.org/abs/2607.18112) · Occlusion-Aware Panoptic Segmentation with Joint Position Embedding and Occlusion-Level Attention · cs.CV · oai
+- 2026-12-24 · [2607.18295](https://arxiv.org/abs/2607.18295) · On the Limits of Bounded Filtering: What Ranking and Refusal Each Remove from Jailbreak Harm · cs.LG · oai
+- 2026-12-22 · [2607.18309](https://arxiv.org/abs/2607.18309) · Spatio-Temporal Prediction of Unsteady Airfoil Aerodynamics Using Augmented Graph Neural Ordinary Differential Equations with Exogenous Controls · cs.LG, physics.flu-dyn · oai
+- 2026-12-23 · [2607.18580](https://arxiv.org/abs/2607.18580) · STeP: Signal Temporal Logic for Precise Specifications for Action Generation with Vision Language Models · cs.RO · oai
+- 2026-12-22 · [2607.18785](https://arxiv.org/abs/2607.18785) · SkillSight: Calibrating Generic Content Bias for Skill Retrieval · cs.AI · oai
+- 2026-12-23 · [2607.18855](https://arxiv.org/abs/2607.18855) · Pose-Parameterized Motion Planning and CBF-QP Self-Collision Filtering for a Long-Reach Drilling Boom · cs.RO, cs.SY, eess.SY · oai
+- 2026-12-22 · [2607.19020](https://arxiv.org/abs/2607.19020) · Audit Before You Update: Recording Artifacts and the Limits of Bounded Model Updates in MIMIC-IV ICU Prediction · cs.LG, cs.AI, cs.IR, q-bio.QM · [код](https://github.com/empresst/DataAudit) · oai
+- 2026-12-25 · [2607.19077](https://arxiv.org/abs/2607.19077) · Context-structured Video Anomaly Detection with Large Vision-Language Models · cs.CV · oai
+- 2026-12-23 · [2607.20339](https://arxiv.org/abs/2607.20339) · Interval and fuzzy physics-augmented neural networks (iPANN and fPANN) for uncertainty quantification and propagation in constitutive modeling · cs.LG, physics.comp-ph · oai
+- 2026-12-22 · [2607.20497](https://arxiv.org/abs/2607.20497) · From Errors to Rules: Iterative Prompt Optimization for Text Classification · cs.AI · oai
+- 2026-12-23 · [2607.20662](https://arxiv.org/abs/2607.20662) · RAINBOT: A Low-Cost Liquid Handler for Browser-Supervised Formulation Experiments · cs.RO, cond-mat.mtrl-sci · oai
+- 2026-12-22 · [2607.20666](https://arxiv.org/abs/2607.20666) · Cross-Domain Generalization in Optical Networks via Joint Contrastive and Classification Learning · cs.NI, cs.LG · oai
+- 2026-12-22 · [2607.20675](https://arxiv.org/abs/2607.20675) · Explanation-Based Runtime Verification for Trustworthy ML-driven Optical Networks · cs.LG, cs.NI · oai
+- 2026-12-22 · [2607.21634](https://arxiv.org/abs/2607.21634) · MotifRole-Diff: Risk-Optimal Role-Aware Corruption for Masked Molecular Graph Diffusion · cs.LG, cs.AI · oai
+- 2026-12-23 · [2607.21886](https://arxiv.org/abs/2607.21886) · VisCanvas: A Node-Based Interface for Exploratory Visualization Authoring with LLMs · cs.HC · oai
+- 2026-12-21 · [2607.21995](https://arxiv.org/abs/2607.21995) · QC PRISM Search: Quantum and Classical Query Methods for Finding Rare Dynamical Regimes · quant-ph, cs.ET, cs.LG · oai
+- 2026-12-23 · [2607.22275](https://arxiv.org/abs/2607.22275) · NUMA balancing hampering performance of spiking network simulations · cs.DC, q-bio.NC · oai
+- 2026-12-23 · [2607.22443](https://arxiv.org/abs/2607.22443) · A Human-Augmenting Agentic Workflow for Observational Causal Inference · stat.CO, cs.AI, cs.LG, stat.AP · [код](https://github.com/Netflix-Skunkworks/oci-agent) · oai
+- 2026-12-22 · [2607.22465](https://arxiv.org/abs/2607.22465) · ORACLE: A Concurrency-Aware Routing and Scheduling Mechanism for Agentic AI · cs.AI, cs.LG, cs.MA · oai
+- 2026-12-22 · [2607.22587](https://arxiv.org/abs/2607.22587) · TriSP: Tri-Signal Structured Pruning for Large Language Models · cs.AI · oai
+- 2026-12-25 · [2607.22748](https://arxiv.org/abs/2607.22748) · The Depth of Neural Plasticity: When Must Neural Networks Change What They Have Learned? · cs.LG, cs.AI, cs.NE · oai
+- 2026-12-22 · [2607.23258](https://arxiv.org/abs/2607.23258) · CAPT: A Multi-task Continuous Autoregressive Transformer enabling Cross-dataset and Cross-species Transfer for Calcium Population Dynamics · cs.AI, cs.LG · oai
+- 2026-12-22 · [2607.23454](https://arxiv.org/abs/2607.23454) · Generalization bounds and sample complexity for remaining useful life prediction from complete degradation trajectories · cs.LG · oai
+- 2026-12-25 · [2607.24296](https://arxiv.org/abs/2607.24296) · PAC-DP: PAC-Bayesian Diffusion Policy Learning · cs.RO · oai
+- 2026-12-22 · [2607.24353](https://arxiv.org/abs/2607.24353) · PRISM: Prompt Refinement via Image-grounded Self-rewarding Mechanism for Text-to-Image Generation · cs.CV · oai
+- 2026-12-23 · [2607.24425](https://arxiv.org/abs/2607.24425) · Context Is King: How In-Context Specification Shapes the Geometry of Concepts · cs.LG · oai
+- 2026-12-21 · [2607.24512](https://arxiv.org/abs/2607.24512) · Making Mathematical Knowledge Explainable, Accessible and Interoperable Through Large Language Model Integration · cs.AI, cs.DL · oai
+- 2026-12-23 · [2607.24519](https://arxiv.org/abs/2607.24519) · A Negative-Control Protocol for Clinical EEG Foundation-Model Benchmarks: Dataset Identity and External-Cohort Stress Testing · cs.LG, cs.AI, cs.NE · oai
+- 2026-12-25 · [2607.24553](https://arxiv.org/abs/2607.24553) · EchoBridge: Long-Tail-Aware ECG-Echocardiography Text Alignment for Echocardiography-Derived Cardiac Findings · cs.LG, cs.AI · oai
+- 2026-12-24 · [2607.24582](https://arxiv.org/abs/2607.24582) · CADER: Confidence-Aware Dynamic Evidence Reasoning for Long-Video Understanding · cs.CV, cs.AI · oai
+- 2026-12-25 · [2607.25082](https://arxiv.org/abs/2607.25082) · PLATO: Pointer Learner for Agent and Task Openness · cs.AI, cs.MA · oai
+- 2026-12-25 · [2607.25219](https://arxiv.org/abs/2607.25219) · SONG: A Scenario-Driven Benchmark for Visual Social Navigation · cs.RO · oai
+- 2026-12-23 · [2607.25330](https://arxiv.org/abs/2607.25330) · Physics-Informed Neural Operator for Warm-Starting Background-Decomposed and Preconditioned PSFD: Enabling Scalable 3-D EUV Mask Simulation · physics.optics, cs.AI, cs.LG, physics.app-ph · oai
+- 2026-12-24 · [2607.25599](https://arxiv.org/abs/2607.25599) · An Analytic COS Method for Compound Option Valuation · q-fin.CP, cs.CE, q-fin.MF, q-fin.PR · oai
+- 2026-12-25 · [2607.25989](https://arxiv.org/abs/2607.25989) · Untangling Co-Drift: Proactive Multi-Intent Failure Prediction and Root-Cause Disambiguation for Self-Driving Networks · cs.NI, cs.LG, cs.RO · oai
+- 2026-12-24 · [2607.26358](https://arxiv.org/abs/2607.26358) · Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning · cs.LG, cs.AI, cs.GT · oai
+- 2026-12-22 · [2607.26369](https://arxiv.org/abs/2607.26369) · ClockRoPE: Random Fourier Rotations for Temporal Routine Modeling · cs.LG · oai
+- 2026-12-24 · [2607.26976](https://arxiv.org/abs/2607.26976) · InkShield: Writing Style Protection Against Unauthorized Handwriting Mimicry · cs.CR, cs.CV · oai
+- 2026-12-24 · [2607.27054](https://arxiv.org/abs/2607.27054) · CoCaRS: Correlation Calibration-Based Redundancy Suppression for Heterogeneous Knowledge Distillation · cs.LG, cs.AI · oai
+- 2026-12-22 · [2607.27092](https://arxiv.org/abs/2607.27092) · Sky sphere representation in language models · cs.LG · oai
+- 2026-12-23 · [2607.27146](https://arxiv.org/abs/2607.27146) · MindForge: Teaching Small Language Models Whole-Life-Cycle Software Engineering via Source-Free Program Synthesis · cs.SE, cs.CL, cs.LG · oai
+- 2026-12-22 · [2607.27465](https://arxiv.org/abs/2607.27465) · Efficient Ensemble Attack for Semantic Segmentation · cs.CV · oai
+- 2026-12-25 · [2607.27547](https://arxiv.org/abs/2607.27547) · AI Literacy: An Exercise in Power-Knowledge · cs.AI, cs.CY · oai
+- 2026-12-22 · [2607.27628](https://arxiv.org/abs/2607.27628) · BlindPSNR: A Brightness-Conditioned No-Reference Fidelity Predictor for Low-Light Image Enhancement · cs.CV · oai
+- 2026-12-23 · [2607.27703](https://arxiv.org/abs/2607.27703) · SpatialCLI: Learning to Reason With Spatial Tools, Then Without Them · cs.AI · oai
+- 2026-12-23 · [2607.27712](https://arxiv.org/abs/2607.27712) · VESTIGE: A Knowledge-Guided Masking Strategy for Corruption-Aware Fine-Tuning of Genomic Transformers, Validated on Ancient DNA Reconstruction · cs.LG · oai
+- 2026-12-22 · [2607.27823](https://arxiv.org/abs/2607.27823) · Hallucinations Leave a Grounding Signature:Verifier-Guided Decoding for Selective Object Correction · cs.CV · oai
+- 2026-12-23 · [2607.28026](https://arxiv.org/abs/2607.28026) · Contrastive Reinforced Policy Optimization via Privileged Self-Distillation · cs.LG · oai
+- 2026-12-23 · [2607.28045](https://arxiv.org/abs/2607.28045) · RaDiVe: Robust 4D Radar Odometry with Distance-Bounded NDT and Velocity-Discrepancy Point Uncertainty · cs.RO · oai
+- 2026-12-24 · [2607.28047](https://arxiv.org/abs/2607.28047) · A Query-Efficient Stochastic Volume Rendering Framework for Time-Varying Implicit Neural Volumes · cs.GR, cs.LG · oai
+- 2026-12-25 · [2607.28076](https://arxiv.org/abs/2607.28076) · Group-Reflective Self-Distillation for Agentic Reinforcement Learning · cs.AI, cs.LG · oai
+- 2026-12-22 · [2607.28080](https://arxiv.org/abs/2607.28080) · On a joint simultaneous learning of relevant feature subsets and subspaces in regression-like problems · stat.ML, cs.AI, cs.LG · oai
+- 2026-12-25 · [2607.28220](https://arxiv.org/abs/2607.28220) · Weather Emulators at the Frontier of Heat Extremes Predictability · physics.ao-ph, cs.LG · oai
+- 2026-12-21 · [2607.28229](https://arxiv.org/abs/2607.28229) · Agents Don't Need a New Index: A Scientific Knowledge Layer over Lexical Search · cs.CL, cs.AI, cs.IR, cs.LG · oai
+- 2026-12-22 · [2607.28369](https://arxiv.org/abs/2607.28369) · Performance Benchmarking: Software for the Density Matrix Renormalization Group · physics.comp-ph, cs.CE, cs.MS, physics.chem-ph, quant-ph · oai
+- 2026-12-21 · [2607.28415](https://arxiv.org/abs/2607.28415) · QQWorld: Quantile-Quantile Matching for World Model Regularization · cs.LG, cs.AI, cs.CV, cs.MM, cs.RO · [код](https://github.com/Zhoushun-Yu/QQWorld) · oai
+- 2026-12-23 · [2607.28591](https://arxiv.org/abs/2607.28591) · Change2Task: From Repository Changes to Executable Coding Agent Tasks and Environments · cs.SE, cs.CL, cs.LG · oai
+- 2026-12-22 · [2607.28607](https://arxiv.org/abs/2607.28607) · Inducing language models to assert their own consciousness restores human beliefs and values · cs.CL · oai
+- 2026-12-25 · [2607.29400](https://arxiv.org/abs/2607.29400) · ALIVE: Risk-Controlled Batch Correction of Weak Labels · cs.LG · oai
+- 2026-12-22 · [2608.00044](https://arxiv.org/abs/2608.00044) · Retrieval-Based Cross-Domain Generalization in Optical Networks via Global Features · eess.SP, cs.CV, cs.IR, cs.LG, cs.NI · oai
+- 2026-12-25 · [2608.00285](https://arxiv.org/abs/2608.00285) · Sixteen models, fewer than two voices: measuring ensemble dispersion where no answer is uniquely correct · cs.CL, cs.AI · oai
+- 2026-12-22 · [2608.00417](https://arxiv.org/abs/2608.00417) · SymboUQ: Symbolic Uncertainty Quantification for Spatial Reasoning in LLMs · cs.AI · oai
+- 2026-12-24 · [2608.00440](https://arxiv.org/abs/2608.00440) · Poplar: A Scalable Pipeline for Human-Centric Image Dataset Synthesis · cs.CV · [код](https://github.com/choucisan/poplar) · oai
+- 2026-12-25 · [2608.00554](https://arxiv.org/abs/2608.00554) · DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation · cs.RO, cs.AI, cs.CV · oai
+- 2026-12-21 · [2608.00569](https://arxiv.org/abs/2608.00569) · Latency-Tolerant Cloud-Edge Collaborative Vision-Language-Action Models via Emergent Representational Specialization · cs.RO, cs.AI, cs.SY, eess.SY · oai
+- 2026-12-23 · [2608.00572](https://arxiv.org/abs/2608.00572) · AnyBand: Unified Multi-Bandwidth Speech Extension via Frequency-Aware In-Context Spectral Infilling · cs.SD · oai
+- 2026-12-23 · [2608.00785](https://arxiv.org/abs/2608.00785) · HIERA: Coordinated Evidence Integration for LLM-Based Relevance Assessment in Content Discovery · cs.MA · oai
+- 2026-12-22 · [2608.00893](https://arxiv.org/abs/2608.00893) · MBO Scheme for Local Chan--Vese Segmentation · cs.CV, cs.NA, eess.IV, math.NA · [код](https://github.com/kbui1993/Official_LCV_Code) · oai
+- 2026-12-25 · [2608.00903](https://arxiv.org/abs/2608.00903) · PeCA: Palette Context Assisted Inference for Test-Time Paint-Bucket Colourisation on Animation Videos · cs.CV · oai
+- 2026-12-25 · [2608.00946](https://arxiv.org/abs/2608.00946) · GraRe: Grasp Candidate Re-Ranking for Frozen 6-DoF Grasp Detectors · cs.RO, cs.AI, cs.CV, cs.LG · oai
+- 2026-12-23 · [2608.01221](https://arxiv.org/abs/2608.01221) · EndoWAM: A Grounded World-Action Model for Generalizable Endoscopic Navigation · cs.RO · oai
+- 2026-12-23 · [2608.01310](https://arxiv.org/abs/2608.01310) · FATE: Frame-Level Audio-Visual Temporal Embedding · cs.MM · oai
+- 2026-12-22 · [2608.01556](https://arxiv.org/abs/2608.01556) · FedGD: Group-Debiased Federated Learning for Personalized Reward Modeling · cs.LG, cs.AI · oai
+- 2026-12-22 · [2608.01603](https://arxiv.org/abs/2608.01603) · AffordTrajDP: Dynamic Affordance-Guided Visuomotor Policy Learning for Robotic Manipulation · cs.RO · oai
+- 2026-12-24 · [2608.01678](https://arxiv.org/abs/2608.01678) · Progressive Agent Skill Generation via Reinforcement Learning · cs.LG, cs.CL · oai
+- 2026-12-24 · [2608.01807](https://arxiv.org/abs/2608.01807) · Parameter-Dynamic Adaptive Fusion and Calibration Network for RGBT Tracking · cs.CV · oai
+- 2026-12-24 · [2608.01980](https://arxiv.org/abs/2608.01980) · AdaThinkV: Adaptive Thinking for Token-Efficient Video Reasoning · cs.CV, cs.AI · oai
+- 2026-12-22 · [2608.02023](https://arxiv.org/abs/2608.02023) · SwanTale: Unified Multi-Speaker Speech and Audio Generation for Instruct and Zero-Shot Tasks · eess.AS, cs.SD · oai
+- 2026-12-21 · [2608.02304](https://arxiv.org/abs/2608.02304) · Ergodic Trajectory Optimization for Active Scene Reconstruction · cs.RO, cs.CV · oai
+- 2026-12-23 · [2608.02332](https://arxiv.org/abs/2608.02332) · Diffusion Policy with Behavioral Advantage Correction for Offline Reinforcement Learning · cs.LG, cs.AI, cs.SY, eess.SY · oai
+- 2026-12-21 · [2608.02365](https://arxiv.org/abs/2608.02365) · Faster-WAM: Do World Action Models Need Deep Action Modules? · cs.AI, cs.LG, cs.RO · [код](https://github.com/TeamFasterwam/FasterWAM) · oai
+- 2026-12-22 · [2608.02691](https://arxiv.org/abs/2608.02691) · Output-Aware Rotation for INT2 KV-Cache Quantization · cs.LG, cs.AI · oai
+- 2026-12-25 · [2608.02694](https://arxiv.org/abs/2608.02694) · Crayotter: Learning Long-Horizon Video Editing Agents via Group-Relative Preference Backpropagation · cs.CL, cs.LG · oai
+- 2026-12-22 · [2608.02792](https://arxiv.org/abs/2608.02792) · PixelUp: Zero-Shot Semantic Feature Upsampling for Fine-Grained Vision Tasks · cs.CV · oai
+- 2026-12-22 · [2608.02806](https://arxiv.org/abs/2608.02806) · Fast Object Removal Attacks on Safety-Critical Video-based Perception Systems · cs.CR, cs.CV · oai
+- 2026-12-25 · [2608.02876](https://arxiv.org/abs/2608.02876) · BAP-SQL: Budget-Aware Planning for Agentic Text-to-SQL · cs.AI · oai
+- 2026-12-22 · [2608.02953](https://arxiv.org/abs/2608.02953) · CounterWeather: Counterpart Learning for Realistic and Scene-Faithful Weather Translation · cs.CV · oai
+- 2026-12-25 · [2608.03062](https://arxiv.org/abs/2608.03062) · TraceCAD: Trace-Guided Repair for Agentic CAD Generation · cs.AI, cs.GR, cs.SE · oai
+- 2026-12-22 · [2608.03137](https://arxiv.org/abs/2608.03137) · VerMem: Verifier-Guided Command-Level Credit Assignment for Unified Memory Management · cs.AI · oai
+- 2026-12-22 · [2608.03143](https://arxiv.org/abs/2608.03143) · From Routes to Steps: Separating Semantic Progress from Local Execution in Long-Horizon Vision-and-Language Navigation · cs.CV, cs.RO · oai
+- 2026-12-22 · [2608.03297](https://arxiv.org/abs/2608.03297) · Distractor-Aware Truncation: Disentangling Context-Length Effects from Signal Loss in Long-Context LLM Benchmarks · cs.AI, cs.CL · [код](https://github.com/evolutionIdGmbH/memoreach) · oai
+- 2026-12-24 · [2608.03357](https://arxiv.org/abs/2608.03357) · Can Text-to-Image Models Draw from the Right Frame of Reference? · cs.CV · oai
+- 2026-12-24 · [2608.03673](https://arxiv.org/abs/2608.03673) · CausalOPD: First-Wrong-Step Curriculum Online Process Distillation for Causal Chain Reasoning · cs.LG · oai
+- 2026-12-24 · [2608.03674](https://arxiv.org/abs/2608.03674) · Counterfactual Worlds, Real Diagnosis: Training Diagnostic LLMs with Data Flywheels, Causal Weakness Mining, and Stage-Localized RL · cs.LG · oai
+- 2026-12-25 · [2608.03699](https://arxiv.org/abs/2608.03699) · Reliable Agent Memory through Fine-Grained Transactions · cs.AI · oai
+- 2026-12-23 · [2608.03753](https://arxiv.org/abs/2608.03753) · GORDON: Graph-based Object-centric Rewards for Decomposition of Long-Horizon Manipulation · cs.RO · oai
+- 2026-12-24 · [2608.03972](https://arxiv.org/abs/2608.03972) · ReflectRL: Learning from Golden Negative Trajectories via Reflective-to-Direct Reasoning · cs.AI · [код](https://github.com/bibisbar/ReflectRL) · oai
+- 2026-12-22 · [2608.04156](https://arxiv.org/abs/2608.04156) · BrainBench: Benchmarking Large Language Models for Comprehensive EEG Understanding · cs.AI, cs.LG · oai
+- 2026-12-22 · [2608.04175](https://arxiv.org/abs/2608.04175) · TriCLE: Tri-Modal Vision-Language Reasoning for Edge-Deployed Fine-Grained Clustering · cs.CV · oai
+- 2026-12-24 · [2608.04339](https://arxiv.org/abs/2608.04339) · Equitable System-Prompt Selection via Constrained Mixed-Strategy GroupDRO · cs.CL, cs.AI, cs.CE, stat.ML · oai
+- 2026-12-22 · [2608.04652](https://arxiv.org/abs/2608.04652) · DisMix: Generating Order-Aware Mixup Augmentations for Robust Medical Image Classification · cs.CV, cs.AI · [код](https://github.com/dpitawela/DisMix) · oai
+- 2026-12-21 · [2608.04926](https://arxiv.org/abs/2608.04926) · Consistency-Driven Co-Evolution for Self-Supervised Cross-Representation Learning · cs.LG, cs.AI, cs.CL · oai
+- 2026-12-22 · [2608.04980](https://arxiv.org/abs/2608.04980) · Protoreasoning in Tiny Transformers · cs.CL, cs.AI, cs.LG · oai
+- 2026-12-24 · [2608.05026](https://arxiv.org/abs/2608.05026) · ArtAnno: Annotating Implicit Semantics in Artworks through LLM Agent-Driven Bidirectional Human-AI Augmentation · cs.HC, cs.AI · oai
+- 2026-12-22 · [2608.05948](https://arxiv.org/abs/2608.05948) · GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models · cs.AI, cs.CV, cs.RO · oai
+- 2026-12-25 · [2608.06059](https://arxiv.org/abs/2608.06059) · DARAD: Dual Adapters and Ranking-Aware Distillation for Continual Remote Sensing Image-Text Retrieval · cs.CV · oai
+- 2026-12-23 · [2608.06139](https://arxiv.org/abs/2608.06139) · Explicit and Stable Pseudospectral Time-Domain Method for the Föppl-von Kármán Equations · cs.SD, physics.comp-ph · oai
+- 2026-12-23 · [2608.06150](https://arxiv.org/abs/2608.06150) · CogVis: Must Open-Vocabulary Change Detection Perceive the Scene Anew for Every Query? · cs.AI, cs.CV · [код](https://github.com/KotlinWang/CogVis) · oai
+- 2026-12-24 · [2608.06352](https://arxiv.org/abs/2608.06352) · CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks · cs.LG, cs.CL · [код](https://huggingface.co/datasets/AweAI-Team) · [код](https://github.com/AweAI-Team/CalibForge) · oai
+- 2026-12-24 · [2608.06422](https://arxiv.org/abs/2608.06422) · Sharding Prevents LLM Oversight Failures and Adversarial Exploitation · cs.LG · oai
+- 2026-12-22 · [2608.06490](https://arxiv.org/abs/2608.06490) · InsertFuse: A Unified Framework for Multi-Category Reference-Guided Image Insertion · cs.CV · oai
+- 2026-12-24 · [2608.06865](https://arxiv.org/abs/2608.06865) · Multi-Agent Forensic Reasoning for Generalizable Deepfake Video Detection · cs.CV, cs.AI, cs.MA · oai
+- 2026-12-22 · [2608.07281](https://arxiv.org/abs/2608.07281) · Signal geometry and ridgeless prediction under heterogeneous covariance spikes · math.ST, cs.LG, stat.ML, stat.TH · oai
+- 2026-12-22 · [2608.07489](https://arxiv.org/abs/2608.07489) · Uncovering the Associations between Human Big Five Personality Traits and Built Environment Characteristics from Street View Imagery · cs.HC · oai
+- 2026-12-21 · [2608.07648](https://arxiv.org/abs/2608.07648) · Leveraging generative models to assist Monte Carlo sampling · stat.ML, cond-mat.dis-nn, cond-mat.stat-mech, cs.LG, physics.comp-ph · oai
+- 2026-12-22 · [2608.07851](https://arxiv.org/abs/2608.07851) · TEMPER: Tensorized Efficient Manifold-constrained Parameterization for Expressive Residual Routing · cs.LG, cs.CL · [код](https://github.com/guyuxuan9/TEMPER) · oai
+- 2026-12-21 · [2608.07916](https://arxiv.org/abs/2608.07916) · SegDem: Segmentation helps Demosaicing · cs.CV · oai
+- 2026-12-23 · [2608.07971](https://arxiv.org/abs/2608.07971) · ElastiCo: Elastic Configuration and Interference-Aware Orchestration for GPU Clusters · cs.DC · oai
+- 2026-12-21 · [2608.08139](https://arxiv.org/abs/2608.08139) · TokenPrint: A Calibrated Token-Space Fingerprint for Language-Model Provenance · cs.AI · oai
+- 2026-12-22 · [2608.08350](https://arxiv.org/abs/2608.08350) · Correlation Flow in Deep Neural Networks · cs.LG, cond-mat.dis-nn · oai
+- 2026-12-22 · [2608.08664](https://arxiv.org/abs/2608.08664) · FiRe: Fixed-Noise Refinement for Visual Counterfactual Explanations · cs.CV · oai
+- 2026-12-23 · [2608.09324](https://arxiv.org/abs/2608.09324) · CoRE: Consensus Rewards via Equilibrium for Test-Time Reinforcement Learning · cs.AI · [код](https://github.com/CVML-CFU/CoRE) · oai
+- 2026-12-21 · [2608.09483](https://arxiv.org/abs/2608.09483) · Hierarchical rank-revealing representation for physics-informed neural networks · cs.LG, cs.NA, math.NA, physics.comp-ph · oai
+- 2026-12-25 · [2608.09908](https://arxiv.org/abs/2608.09908) · Beyond Hazard Resemblance: Contrastive Event Adjudication for Training-Free Video Anomaly Detection · cs.CV · [код](https://github.com/lessiYin/CEAVAD) · oai
+- 2026-12-24 · [2608.10011](https://arxiv.org/abs/2608.10011) · HIPNO: Symmetry-Aware Physics-Informed Neural Operators for Noninvasive Hemodynamic Inference · q-bio.QM, cs.LG, eess.SP · oai
+- 2026-12-23 · [2608.10039](https://arxiv.org/abs/2608.10039) · FlowScout: Execution-Guided Generation of Tool-Integrated Agentic Workflows · cs.LG · oai
+- 2026-12-22 · [2608.10185](https://arxiv.org/abs/2608.10185) · DIY e-HandPan: A new DIY Low-Cost Handpan Interface based on Arduino and ESP32 Microcontrollers · cs.SD · oai
+- 2026-12-24 · [2608.10305](https://arxiv.org/abs/2608.10305) · COMPACT: Spectral Adjustment Scores from an Exhaustive and Nonredundant Set of Invariant Relations · stat.ME, stat.ML · [код](https://github.com/ericstrobl/COMPACT) · oai
+- 2026-12-21 · [2608.10567](https://arxiv.org/abs/2608.10567) · DashArena: Benchmarking LLMs on Interactive Analytic Dashboard Generation · cs.AI · oai
+- 2026-12-23 · [2608.10586](https://arxiv.org/abs/2608.10586) · FaCTz: Fast Critical-Point and Topology-Aware GPU Compression for Scientific Vector Fields · cs.DC · oai
+- 2026-12-24 · [2608.10792](https://arxiv.org/abs/2608.10792) · ChemWorld: Programmable chemical worlds make autonomous discovery an experimental science · cs.AI, cs.LG · oai
+- 2026-12-22 · [2608.10801](https://arxiv.org/abs/2608.10801) · Evaluating Semantic and Spatial Guidance for Foundation Model Segmentation of Small-Scale PV in Remote Sensing Imagery · cs.CV · oai
+- 2026-12-25 · [2608.10869](https://arxiv.org/abs/2608.10869) · Optimistic Rates for Multiclass PAC Learning · cs.LG, stat.ML · oai
+- 2026-12-24 · [2608.10872](https://arxiv.org/abs/2608.10872) · Robust Safety Filtering for Input-Constrained Underactuated Linear Systems · eess.SY, cs.RO, cs.SY · oai
+- 2026-12-25 · [2608.10989](https://arxiv.org/abs/2608.10989) · Putting Registers to Work: Task Registers for Token Pruning in Vision Transformers · cs.CV, cs.AI · oai
+- 2026-12-21 · [2608.11197](https://arxiv.org/abs/2608.11197) · Beyond a Bag of Features: Set-Level Instability in Sparse Autoencoders · cs.LG, cs.CL · oai
+- 2026-12-23 · [2608.11235](https://arxiv.org/abs/2608.11235) · CORA-Diff: Confidence-Oriented Residual Acceptance for Efficient Diffusion Language Model Inference · cs.AI · oai
+- 2026-12-25 · [2608.11562](https://arxiv.org/abs/2608.11562) · From Synthesis to Removal: Physics-Grounded Reflection Simulation and Diffusion-Based Video Dereflection · cs.CV, cs.AI, eess.IV · oai
+- 2026-12-25 · [2608.11755](https://arxiv.org/abs/2608.11755) · MuseCritic: Learning Multi-Aspect Song Rewards through Natural-Language Aesthetic Critiques · cs.SD, cs.CL · oai
+- 2026-12-21 · [2608.11907](https://arxiv.org/abs/2608.11907) · Do You See What You Draw? A Semantic Closed-Loop Framework for Holistic Evaluation of Unified Multimodal Models · cs.CV, cs.AI · oai
+- 2026-12-22 · [2608.12253](https://arxiv.org/abs/2608.12253) · One Frozen Simulator Is Not Enough: Simulator Collapse in Multi-Agent RL · cs.CL, cs.AI, cs.LG · oai
+- 2026-12-24 · [2608.12573](https://arxiv.org/abs/2608.12573) · Prof-K: Probabilistic One-Pass Filtering for Efficient Top-k Selection · cs.LG · [код](https://github.com/Teddy298/Prof-K) · oai
+- 2026-12-25 · [2608.12860](https://arxiv.org/abs/2608.12860) · HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments · cs.RO, cs.CV, cs.HC · oai
+- 2026-12-22 · [2608.12944](https://arxiv.org/abs/2608.12944) · CardioState-JEPA: Delay-Aware Cross-Modal Learning of a Shared Cardiac Representation · cs.LG, eess.IV, stat.ML · oai
+- 2026-12-25 · [2608.13007](https://arxiv.org/abs/2608.13007) · Structure-aware Riemannian Growth Fields for 4D Plant Modeling · cs.CV · oai
+- 2026-12-24 · [2608.13618](https://arxiv.org/abs/2608.13618) · AI Model Design and Physician Liability · cs.AI, econ.TH · oai
+- 2026-12-25 · [2608.13797](https://arxiv.org/abs/2608.13797) · A Focused Review of Advances in Deep Learning-Based Drug-Target Binding Affinity Prediction · cs.LG · oai
+- 2026-12-24 · [2608.13925](https://arxiv.org/abs/2608.13925) · CForce: Boosting Parallel Decoding for dLLMs via Consistency Forcing · cs.LG, cs.AI, cs.CL · oai
+- 2026-12-21 · [2608.14778](https://arxiv.org/abs/2608.14778) · AMPLIFAI: A Multiphase CT Dataset for Benchmarking Clinical Reasoning in LI-RADS Assessment of Liver Lesions · cs.CV, cs.LG · oai
+- 2026-12-21 · [2608.14799](https://arxiv.org/abs/2608.14799) · Porting and Benchmarking Chapel on Emerging RISC-V Hardware: An HPC Viability Study · cs.DC, cs.ET · oai
+- 2026-12-23 · [2608.15109](https://arxiv.org/abs/2608.15109) · Constraint-Aware Synthetic Tabular Data Generation via Inter-Column Constraint Discovery with LLM Agents · cs.AI · oai
+- 2026-12-21 · [2608.15239](https://arxiv.org/abs/2608.15239) · Learning reshapes power-law anisotropy in internal representations · cs.LG, stat.ML · oai
+- 2026-12-21 · [2608.15274](https://arxiv.org/abs/2608.15274) · External Sinkhole Attack Detection in Large-Scale WSNs Using Metaheuristic Feature Selection · cs.CR, cs.NE · oai
+- 2026-12-22 · [2608.15332](https://arxiv.org/abs/2608.15332) · GFCM: A Tail-Sensitive Mixed-Type Conditional Independence Test for Causal Discovery · stat.ME, stat.ML · oai
+- 2026-12-23 · [2608.15546](https://arxiv.org/abs/2608.15546) · ATLAS: Scaffold-Free Algorithm Synthesis by LLMs via Embedding-Guided Quality-Diversity Search · cs.AI, cs.NE · oai
+- 2026-12-21 · [2608.15565](https://arxiv.org/abs/2608.15565) · Label-Free Certification of LLM-Generated Optimization Models: Agreement Across Model Families and Data Verification · cs.AI · [код](https://github.com/junbolian/AdmitOR) · oai
+- 2026-12-24 · [2608.16038](https://arxiv.org/abs/2608.16038) · NICE: Scale-Stable Perturbations for Graph Neural Network Explanations via Noise Corruption · cs.LG, cs.AI · oai
+- 2026-12-21 · [2608.16087](https://arxiv.org/abs/2608.16087) · Representation Is Not Enough: Body-Localized Thermal Evidence for Contactless Stress and Craving Sensing in Opioid Use Disorder · cs.CV, cs.LG · oai
+- 2026-12-21 · [2608.16335](https://arxiv.org/abs/2608.16335) · Readiness Barrier Functions: Forward-Invariant Control Authority for Overactuated Multirotor Allocation · cs.RO, cs.SY, eess.SY, math.OC · oai
+- 2026-12-22 · [2608.16407](https://arxiv.org/abs/2608.16407) · POI Recommendation with LLM-Augmented Multi-Graph Learning and Contrastive Alignment · cs.IR, cs.LG · oai
+- 2026-12-22 · [2608.16760](https://arxiv.org/abs/2608.16760) · On the Principles Behind Neural Network Optimizers · cs.LG, math.OC · oai
+- 2026-12-24 · [2608.16932](https://arxiv.org/abs/2608.16932) · DOW-KE: Anchor-Free Multi-Layer Knowledge Editing via Direct End-to-End Weight Optimization · cs.LG · oai
+- 2026-12-25 · [2608.17573](https://arxiv.org/abs/2608.17573) · Feature Priming in Online Linear Regression: From Sharp Lower Bounds to Optimal Scaling · stat.ML, cs.LG, stat.AP · oai
+- 2026-12-25 · [2608.17718](https://arxiv.org/abs/2608.17718) · Beyond Suspicious Steps: Delegation Trust in Long-Horizon Agents · cs.AI · oai
+- 2026-12-25 · [2608.17852](https://arxiv.org/abs/2608.17852) · UniVerse: Benchmarking and Enhancing LALMs on Culturally Inclusive Low-Resource Music Understanding · cs.SD, cs.MM · oai
+- 2026-12-21 · [2608.18004](https://arxiv.org/abs/2608.18004) · Composing Flow-Matching Energies with Known Physics: Generation, OOD Detection, and Inversion on PDE Fields · cs.LG, physics.comp-ph · oai
+- 2026-12-22 · [2608.18034](https://arxiv.org/abs/2608.18034) · Deep Academic Survey: Stateful Agentic Orchestration over an Evolving Scholarly Metadata Lake · cs.CV · [код](https://github.com/ZhikaiXu24/DAS) · [код](https://huggingface.co/datasets/ZhikaiXu24) · oai
+- 2026-12-24 · [2608.18351](https://arxiv.org/abs/2608.18351) · Learned Restraint: Task-Conditioned Least-Privilege Learning for Executable Terminal and MCP Agents · cs.CR, cs.AI, cs.LG, cs.SY, eess.SY · oai
+- 2026-12-25 · [2608.18366](https://arxiv.org/abs/2608.18366) · MAGMA: Mixture-Model Adaptive Gaussian Model Acceleration · cs.AR · oai
+- 2026-12-24 · [2608.18639](https://arxiv.org/abs/2608.18639) · Change Point--Aware Evaluation and Re-Calibration of PPG-Based Blood Pressure Estimation · eess.SP, cs.AI, cs.LG · oai
+- 2026-12-22 · [2608.19072](https://arxiv.org/abs/2608.19072) · What is Missing from AI Post-Training AI: An Empirical Analysis · cs.AI, cs.CL, cs.LG · oai
+- 2026-12-25 · [2608.19201](https://arxiv.org/abs/2608.19201) · Automatic bioinformatic software named entity recognition from literature · cs.CL, cs.AI, cs.IR, q-bio.QM · oai
+- 2026-12-21 · [2608.19227](https://arxiv.org/abs/2608.19227) · M3: A State-Event Generative Foundation Model for Market Microstructure Dynamics · q-fin.CP, cs.LG · oai
+- 2026-12-21 · [2608.19238](https://arxiv.org/abs/2608.19238) · Spiking Local Interaction and Adaptive Complementary Fusion for Spiking Transformer · cs.NE, cs.CV · oai
+- 2026-12-22 · [2608.19472](https://arxiv.org/abs/2608.19472) · SynFlow: A Multidimensional Diachronic Semantic Analysis Toolkit · cs.CL · oai
+- 2026-12-24 · [2608.19621](https://arxiv.org/abs/2608.19621) · Mitigating Identity Essentialism in LLM Agents with Longitudinal Life Trajectories · cs.CL · oai
+- 2026-12-23 · [2608.20016](https://arxiv.org/abs/2608.20016) · Conditional reciprocity under reputation-modulated reinforcement learning · physics.soc-ph, cond-mat.dis-nn, nlin.AO, q-bio.PE, stat.ML · oai
+- 2026-12-24 · [2608.20112](https://arxiv.org/abs/2608.20112) · Flow Matching-Based PET Image Reconstruction · eess.IV, cs.CV, physics.med-ph · oai
+- 2026-12-24 · [2608.20483](https://arxiv.org/abs/2608.20483) · Uncertainty propagation in auto-regressive random neural network models · stat.ML, cs.LG, cs.NE, physics.comp-ph · oai
+- 2026-12-24 · [2608.20690](https://arxiv.org/abs/2608.20690) · Multi-View Identity-Aware Human-Object Interaction Captioning · cs.CV, cs.AI · oai
+- 2026-12-25 · [2608.20822](https://arxiv.org/abs/2608.20822) · Interaction Effects Between Learner Characteristics and Dialogue Format in LLM- and TTS-Generated Dialogue-Based Lessons · cs.CY · oai
+- 2026-12-23 · [2608.21443](https://arxiv.org/abs/2608.21443) · Text-Guided Visual Dependency Graph Learning with Cross-Modal Attention Priors · cs.CV · oai
+- 2026-12-23 · [2608.21645](https://arxiv.org/abs/2608.21645) · Piecewise Linear Equivariant Maps for Compact Groups · math.RT, cs.LG · oai
+- 2026-12-25 · [2608.21657](https://arxiv.org/abs/2608.21657) · Model Compression and Hardware-Aware Acceleration for Deep Learning on FPGAs: A Co-Design Taxonomy and Comparative Analysis · cs.AR · oai
+- 2026-12-25 · [2608.21786](https://arxiv.org/abs/2608.21786) · HP-UniIF: Hierarchical Prompt Learning for Unified Image Fusion · cs.CV · oai
+- 2026-12-22 · [2608.22179](https://arxiv.org/abs/2608.22179) · Token-Level Likelihood-Array Regression for Membership Inference and AI-Generated Text Detection · stat.ML, cs.LG, stat.ME · oai
+- 2026-12-22 · [2608.22334](https://arxiv.org/abs/2608.22334) · Recovering Weighted Tangent Geometry from a Single-Scale Score Field · stat.ML, cs.LG · [код](https://github.com/qisumi/recovering-weighted-tangent-geometry) · oai
+- 2026-12-25 · [2608.23329](https://arxiv.org/abs/2608.23329) · Thinking Beyond Videos: Unifying Video Reasoning and Deep Research for Open-World Video Agents · cs.CV, cs.AI · oai
+- 2026-12-23 · [2608.23776](https://arxiv.org/abs/2608.23776) · Disentangled Skill Representations for Predictive Human Modeling · cs.LG, cs.AI · oai
+- 2026-12-24 · [2608.23984](https://arxiv.org/abs/2608.23984) · Source-Face Authenticity Detection for 3D Gaussian Heads Reconstructed from a Single Portrait: A Benchmark and Dedicated Detector · cs.CV · oai
+- 2026-12-24 · [2608.24237](https://arxiv.org/abs/2608.24237) · STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation · cs.AI · oai
+- 2026-12-22 · [2608.24659](https://arxiv.org/abs/2608.24659) · REDnet: Recursive Encoder and Decoder for Speech Separation under Unknown Number of Speakers and Variable Number of Microphones · eess.AS · oai
+- 2026-12-22 · [2608.24882](https://arxiv.org/abs/2608.24882) · Latent Action as Intention Enables Efficient Future Imagination for World Action Models · cs.RO · oai
+- 2026-12-23 · [2608.24891](https://arxiv.org/abs/2608.24891) · Measurement-Budget Allocation in Quantum Learning with Finite-Shot Generalization Guarantees · cs.AI · [код](https://github.com/ocatak/quantum-measurement-budget-allocation) · oai
+- 2026-12-22 · [2608.24970](https://arxiv.org/abs/2608.24970) · Physics-Informed Error Field Learning: A Post-Training Optimization Framework for Physics-Informed Neural Networks · cs.LG · oai
+- 2026-12-22 · [2608.25325](https://arxiv.org/abs/2608.25325) · FinRiskAtlas: A Decision-Aligned Benchmark for Financial Risk Review and Evidence Seeking · cs.AI, cs.CL · oai
+- 2026-12-23 · [2608.25377](https://arxiv.org/abs/2608.25377) · CompanionHarm: A Multi-Turn Benchmark for Detecting Harms in Real-World AI Companion Conversations · cs.CY, cs.HC · [код](https://github.com/HanMeng2004/CompanionHarm) · oai
+- 2026-12-21 · [2608.25521](https://arxiv.org/abs/2608.25521) · Query Expansion Is More Than Generation: Improving Dense Retrieval through Better Integration · cs.IR · oai
+- 2026-12-22 · [2608.25559](https://arxiv.org/abs/2608.25559) · AdaVDR: Adaptive Tool Use and Reflection for Video Deep Research · cs.CV, cs.AI · oai
+- 2026-12-22 · [2608.25798](https://arxiv.org/abs/2608.25798) · TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback · cs.RO, cs.LG · oai
+- 2026-12-22 · [2608.25871](https://arxiv.org/abs/2608.25871) · CEDAR: Controlled and Event-Driven Demand Forecasting via Residual Decomposition · cs.LG · oai
+- 2026-12-22 · [2608.26140](https://arxiv.org/abs/2608.26140) · Affix Cache for Diffusion Large Language Models · cs.CL, cs.LG · oai
+- 2026-12-22 · [2608.26186](https://arxiv.org/abs/2608.26186) · Prompt Language Is Not Neutral: Evaluation Bias, Token Budgets, and Safety Risks in Multilingual Large Language Models · cs.CL, cs.AI · oai
+- 2026-12-22 · [2608.26579](https://arxiv.org/abs/2608.26579) · Preference Flow Matching with Spectral Factorization for Micro-video Recommendation · cs.IR · oai
+- 2026-12-21 · [2608.26602](https://arxiv.org/abs/2608.26602) · One Repository, a Thousand Graphs: A Repository Context Interface for Coding Agents · cs.SE, cs.CL · oai
+- 2026-12-22 · [2608.26846](https://arxiv.org/abs/2608.26846) · Evaluating Confidence-Gated Retrieval with Matched Trajectory Replay · cs.CL, cs.AI · oai
+- 2026-12-21 · [2608.27123](https://arxiv.org/abs/2608.27123) · EditaLive！ Unified Character Video Editing for Live Streaming · cs.CV · [код](https://github.com/GVCLab/EditaLive) · oai
+- 2026-12-24 · [2608.27443](https://arxiv.org/abs/2608.27443) · Do User-Authored Permission Policies Improve Protection Against AI Agent Overreach? · cs.HC, cs.CR · oai
+- 2026-12-25 · [2608.27982](https://arxiv.org/abs/2608.27982) · Learning from Hard Prompts: Difficulty-aware Advantage Amplification in Dynamic Sampling · cs.AI · oai
+- 2026-12-25 · [2608.28075](https://arxiv.org/abs/2608.28075) · Deciding If, When, and Where to Replan for Robust Manipulation · cs.RO · oai
+- 2026-12-25 · [2608.28174](https://arxiv.org/abs/2608.28174) · Manifold4D: Denoising on Point Cloud Rendered Manifolds for Video Re-shooting · cs.CV · oai
+- 2026-12-22 · [2608.28246](https://arxiv.org/abs/2608.28246) · Training-free Suction Grasp Detection for Deformed Aseptic Cartons Using Vision-Language Models and Geometric Surface Scoring · cs.RO, cs.AI · oai
+- 2026-12-22 · [2608.28270](https://arxiv.org/abs/2608.28270) · Spatial-Semantic Reasoning using Large Language Models for Efficient UAV Search Operations · cs.RO, cs.AI · oai
+- 2026-12-22 · [2608.28803](https://arxiv.org/abs/2608.28803) · Pragmatic Information, Computation, and the Efficient Market Hypothesis · cs.CE · oai
+- 2026-12-21 · [2608.28859](https://arxiv.org/abs/2608.28859) · The Halt Vector: Internalizing a Causal Steering Intervention for Efficient Reasoning · cs.LG, cs.AI, cs.CL · [код](https://github.com/dylanjayabahu/halt-vector) · oai
+- 2026-12-25 · [2608.29070](https://arxiv.org/abs/2608.29070) · Selective Disclosure of Hidden Directives in Reasoning Models: Behavioral Asymmetry and Steering · cs.LG · oai
+- 2026-12-22 · [2608.29137](https://arxiv.org/abs/2608.29137) · Chat-Edit-3D++: Interactive 3D and 4D Scene Editing via Large Language Models · cs.CV · oai
+- 2026-12-22 · [2608.29305](https://arxiv.org/abs/2608.29305) · Learning Simple Test-Time Environments for LLM Web Agents · cs.CL, cs.AI, cs.LG · [код](https://github.com/THUNLP-MT/TTED) · oai
+- 2026-12-22 · [2608.29519](https://arxiv.org/abs/2608.29519) · FuncRoom-Agent: Training-Oriented Executable Programs for Functional 3D Indoor Scene Generation · cs.CV · oai
+- 2026-12-22 · [2608.29528](https://arxiv.org/abs/2608.29528) · MedCache: Efficient and Temporally Valid Memory for Longitudinal Clinical Agents · cs.LG, cs.DC, cs.MA · oai
+- 2026-12-25 · [2608.29616](https://arxiv.org/abs/2608.29616) · JPO: Juris Policy Optimization for Structured Legal Reasoning in Criminal Judgment Prediction · cs.CL · oai
+- 2026-12-22 · [2608.30103](https://arxiv.org/abs/2608.30103) · Graph4BiLO: Graph Neural Network Approximation for Bilevel Mixed-Integer Linear Optimization · cs.LG, cs.AI · oai
+- 2026-12-22 · [2608.30122](https://arxiv.org/abs/2608.30122) · Aligning Multi-Trajectory Supervision with Policy Optimization for VLA Driving · cs.CV, cs.AI, cs.LG · oai
+- 2026-12-24 · [2608.30386](https://arxiv.org/abs/2608.30386) · DASC: Decay-Aware State Compression for Hybrid Linear-Attention Serving · cs.LG, cs.AI · oai
+- 2026-12-24 · [2608.30568](https://arxiv.org/abs/2608.30568) · Collapsibility of Performance Metrics in Clinical Predictive AI · cs.LG, cs.AI · oai
+- 2026-12-24 · [2608.30880](https://arxiv.org/abs/2608.30880) · Zeva: In-Context Causal Learning for Generalizable Embodied Manipulation · cs.RO · oai
+- 2026-12-21 · [2609.00045](https://arxiv.org/abs/2609.00045) · Dense Weak Hiding: Closing Complexity Gaps in Nonconvex and PL Finite-Sum Optimization under Individual Smoothness · cs.DS, cs.LG, math.OC · oai
+- 2026-12-22 · [2609.00050](https://arxiv.org/abs/2609.00050) · Towards Agentic Cloud Engineering: Graph and Loop Engineering with a Zero-Trust Agent Harness · cs.SE, cs.AI, cs.LG · oai
+- 2026-12-22 · [2609.00093](https://arxiv.org/abs/2609.00093) · SCALE: Support Calibration with Anchored Local Experts for Imbalanced Time-Series Classification · cs.LG · oai
+- 2026-12-24 · [2609.00503](https://arxiv.org/abs/2609.00503) · Wave Function Backpropagation with Explicit Temporal-Interval Dynamics · cs.AI · oai
+- 2026-12-22 · [2609.00521](https://arxiv.org/abs/2609.00521) · Soft-Argmax for the Projective Plane via the Veronese Embedding · cs.CV, cs.LG · oai
+- 2026-12-22 · [2609.00949](https://arxiv.org/abs/2609.00949) · Calibration is the Bottleneck: An Action-Class Diagnostic of Multi-Turn Tool-Calling · cs.CL, cs.AI · [код](https://github.com/fbj2333/tool-calling-calibration) · oai
+- 2026-12-22 · [2609.01059](https://arxiv.org/abs/2609.01059) · Dyn-3D: Unveiling and Resolving Ego-Motion Ambiguity in Vision-Language Models · cs.CV · oai
+- 2026-12-22 · [2609.01064](https://arxiv.org/abs/2609.01064) · Artificial Rosetta Stone: Constrained Maximum A Posteriori (MAP) Reconstruction of Symbolic Raga Sequences via Order-k Markov Models · cs.SD, cs.LG, stat.ML · [код](https://github.com/mathacker23/ARS_Latest) · oai
+- 2026-12-24 · [2609.01129](https://arxiv.org/abs/2609.01129) · Approximate Scaled Idempotence in Transformer OV Matrices · cs.LG · oai
+- 2026-12-23 · [2609.01277](https://arxiv.org/abs/2609.01277) · TimeSteer: Inference-Time Speech Scheduling in Joint Audio-Visual Diffusion · cs.CV, cs.AI, cs.MM · oai
+- 2026-12-22 · [2609.01319](https://arxiv.org/abs/2609.01319) · Resolving Curvature and Density at Branching Junctions from Score Queries · stat.ML, cs.LG · oai
+- 2026-12-21 · [2609.01526](https://arxiv.org/abs/2609.01526) · EvoSCM: Scientific Belief Revision Through Causal Model Evolution and Experimentation · cs.AI, cs.CL, cs.CV, cs.LG · oai
+- 2026-12-23 · [2609.01550](https://arxiv.org/abs/2609.01550) · Linear Reusable Neural Bases Architecture for Network Compression · cs.LG, cs.AI · oai
+- 2026-12-23 · [2609.01588](https://arxiv.org/abs/2609.01588) · Designing Proactive Thought Partners for Writing · cs.HC, cs.AI, cs.CL · oai
+- 2026-12-21 · [2609.01736](https://arxiv.org/abs/2609.01736) · Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives · cs.SE, cs.AI, cs.CL, cs.LG, cs.MA · oai
+- 2026-12-25 · [2609.01899](https://arxiv.org/abs/2609.01899) · TAPVid-MV: A Benchmark for Tracking Any Point in 3D Across Multiple Views · cs.CV · oai
+- 2026-12-23 · [2609.02062](https://arxiv.org/abs/2609.02062) · SPAR: Spatial Perception-Augmented Generative POI Recommendation at Industrial Scale · cs.IR · oai
+- 2026-12-22 · [2609.02324](https://arxiv.org/abs/2609.02324) · Adaptive Test-Time Inference for Text2Cypher with Trace Budgeting and Selective Refinement · cs.IR · oai
+- 2026-12-23 · [2609.02451](https://arxiv.org/abs/2609.02451) · Scalable Kronecker-Fisher Approximation: Efficient Hessian Analysis for Billion-Parameter Language Models Compression · cs.LG, cs.AI, cs.CL · oai
+- 2026-12-23 · [2609.02482](https://arxiv.org/abs/2609.02482) · How LLMs Build Fictional Worlds: Setting and Narrative Space in AI-Generated Creative Storytelling · cs.CL · oai
+- 2026-12-21 · [2609.02652](https://arxiv.org/abs/2609.02652) · Unfolding the Leech Lattice: Fused Multi-Shell Decoding and VRAM Layouts for 2-Bit LLM Weights · cs.LG · oai
+- 2026-12-22 · [2609.02653](https://arxiv.org/abs/2609.02653) · HINT: Efficient Agent-Policy Coordination with Grounded Intent Steering for Robotic Manipulation · cs.RO · oai
+- 2026-12-22 · [2609.02832](https://arxiv.org/abs/2609.02832) · Copula Transformations for Data-Consistent Inversion · stat.ML, math.OC, math.PR, math.ST, stat.TH · oai
+- 2026-12-24 · [2609.03129](https://arxiv.org/abs/2609.03129) · A Maximally-Stable Lipschitz Regression Formula from Noisy Samples on Metric Spaces with a ReLU-MLP Realization on $∖mathbb{R}^d$ · stat.ML, cs.LG · oai
+- 2026-12-24 · [2609.03199](https://arxiv.org/abs/2609.03199) · RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning · cs.CV, cs.RO · oai
+- 2026-12-22 · [2609.03297](https://arxiv.org/abs/2609.03297) · A Technique for Load Shifting Low-latency Applications in Multi-Region Renewables Harvesting via SMT Core Pooling · cs.DC · oai
+- 2026-12-23 · [2609.03450](https://arxiv.org/abs/2609.03450) · Pointer, Criterion, or Both? How Directive Form Changes What LLM Agents Verify in Inherited Memory · cs.IR, cs.AI, cs.CL · oai
+- 2026-12-21 · [2609.03563](https://arxiv.org/abs/2609.03563) · FlashRender: Few-Step Generative Rendering via Camera-Controlled Video MeanFlow · cs.CV · oai
+- 2026-12-22 · [2609.04131](https://arxiv.org/abs/2609.04131) · Beyond Retrieval: Progressive Latent Memory Evolution for Streaming Video Understanding · cs.CV · oai
+- 2026-12-23 · [2609.04247](https://arxiv.org/abs/2609.04247) · CAD: Conflict-Aware Decoding to Mitigate Cross-Modal Hallucinations in Omnimodal Large Language Models · eess.AS, cs.SD · oai
+- 2026-12-24 · [2609.04526](https://arxiv.org/abs/2609.04526) · Train on the Grid You Ship: Quantization-Aware Scale Training for Exact, Code-Preserving Export of Native 4-bit LLMs · cs.CL, cs.LG · oai
+- 2026-12-21 · [2609.04823](https://arxiv.org/abs/2609.04823) · Reinforcement Learning for improving Large Language Models' Catalan text simplification capabilities · cs.CL, cs.AI · oai
+- 2026-12-24 · [2609.05034](https://arxiv.org/abs/2609.05034) · Faster Learning under Relaxed Local Differential Privacy · math.ST, stat.ML, stat.TH · oai
+- 2026-12-25 · [2609.05090](https://arxiv.org/abs/2609.05090) · Constructing and Measuring Clinical Reasoning Trajectories for Medical Question Answering · cs.AI · oai
+- 2026-12-23 · [2609.05374](https://arxiv.org/abs/2609.05374) · CUA-Universe: A Scalable and Dynamic Environment for Hybrid GUI+CLI Agents · cs.AI · oai
+- 2026-12-22 · [2609.05421](https://arxiv.org/abs/2609.05421) · Toward a Formally Verified Optimality Certificate for OGR(29): A SAT-Encoding Methods Note with Small-Case Demos · cs.DC, math.CO · oai
+- 2026-12-24 · [2609.05441](https://arxiv.org/abs/2609.05441) · Measuring How Persistent Memory Changes the Actions and Costs of Language Model Agents That Use Tools · cs.AI · [код](https://github.com/smshweta/merit-bench) · oai
+- 2026-12-22 · [2609.05592](https://arxiv.org/abs/2609.05592) · What Did I Just Say? Self-Listening for Full-Duplex Speech Models · cs.SD · oai
+- 2026-12-22 · [2609.05631](https://arxiv.org/abs/2609.05631) · When Is a Tamil Speaker Done? Open Models, Data, and a Recipe for Low-Resource Semantic End-of-Turn Detection · cs.CL, cs.AI, cs.SD · [код](https://github.com/santhosh-005/tamil-eot) · oai
+- 2026-12-24 · [2609.06419](https://arxiv.org/abs/2609.06419) · Separating Capability from Confidence: Grounded Dual-State Calibration for GRPO-Trained Medical Vision-Language Models · cs.CV, cs.LG · oai
+- 2026-12-22 · [2609.06490](https://arxiv.org/abs/2609.06490) · OracleZoom: Reference-Constrained Recursive Image Super-Resolution Beyond Ground Truth · cs.CV, cs.AI, cs.CL, cs.LG · oai
+- 2026-12-23 · [2609.06784](https://arxiv.org/abs/2609.06784) · GreenPassport: Infrastructure- and Route-Resolved Carbon Accounting for Cross-Border AI Inference Services · cs.CY, cs.SY, eess.SY · oai
+- 2026-12-22 · [2609.06854](https://arxiv.org/abs/2609.06854) · Cluster-Based Dimensionality Reduction by Nonparametric Distributional Screening · stat.ME, math.ST, stat.AP, stat.ML, stat.TH · oai
+- 2026-12-21 · [2609.07078](https://arxiv.org/abs/2609.07078) · One for All: Generalist Foundation Model for Cross-Sensor Skeleton Representation Learning · cs.CV · oai
+- 2026-12-25 · [2609.07249](https://arxiv.org/abs/2609.07249) · An Efficient Out-of-Core Tomographic Imaging Framework for Edge Devices · cs.DC · oai
+- 2026-12-22 · [2609.07520](https://arxiv.org/abs/2609.07520) · TopoAgri: Agricultural Parcel Delineation with Semantic-Guided Diffusion and Topologically Consistent Polygonization · cs.CV · oai
+- 2026-12-22 · [2609.07879](https://arxiv.org/abs/2609.07879) · Do Large Language Models Know What They Don't Know II? A Fully Behavioral, Non-Cognitive Measure of Epistemic Honesty · cs.AI · oai
+- 2026-12-21 · [2609.08055](https://arxiv.org/abs/2609.08055) · Bayesian Matrix-Weighted Graphs for Context-Dependent Multivariate Relationships · stat.ME, cs.LG · oai
+- 2026-12-22 · [2609.08228](https://arxiv.org/abs/2609.08228) · SE-GoS: Self-Evolving Graph-of-Skills for Skill Library at Scale · cs.AI, cs.CL · oai
+- 2026-12-21 · [2609.08788](https://arxiv.org/abs/2609.08788) · Adaptive Anisotropic Attention for Axis-Structured Signals · cs.LG, cs.AI · oai
+- 2026-12-25 · [2609.08853](https://arxiv.org/abs/2609.08853) · CAST: Alternating State-Value Targets and Expanded Policy Gradients for Model-Based Reinforcement Learning · cs.RO · oai
+- 2026-12-22 · [2609.08867](https://arxiv.org/abs/2609.08867) · SCoSeg: What-Where Specialization with Semantic Conditioning for Reasoning Segmentation · cs.CV · oai
+- 2026-12-24 · [2609.09359](https://arxiv.org/abs/2609.09359) · DensePol: Dense-Angle Polarization Dataset for Learning-Based Polarimetric Vision · cs.CV · oai
+- 2026-12-24 · [2609.09815](https://arxiv.org/abs/2609.09815) · When No Agent Has the Whole Answer: UnitBoost for Multi-Agent Question Answering · cs.AI, cs.CL, cs.MA · oai
+- 2026-12-24 · [2609.09876](https://arxiv.org/abs/2609.09876) · From Pixels to Hierarchical Sequences: Quadtree Mask Encoding for Vision-Language Binary Change Detection · cs.CV · oai
+- 2026-12-23 · [2609.09883](https://arxiv.org/abs/2609.09883) · Forward-Free LLM Depth Pruning via Weight Redundancy · cs.LG, cs.AI, cs.PF · oai
+- 2026-12-24 · [2609.11052](https://arxiv.org/abs/2609.11052) · UniRec: Cross-stage Multi-Task Fusion with Preference Optimization for Cascaded Recommender Systems · cs.IR · oai
+- 2026-12-22 · [2609.11210](https://arxiv.org/abs/2609.11210) · Diversity of EML-type operators · cs.SC, cs.LG, math.LO · oai
+- 2026-12-25 · [2609.11243](https://arxiv.org/abs/2609.11243) · Sci-MMR: Benchmarking Multi-Step Evidence-Grounded Scientific Reasoning in Multimodal Agents · cs.AI · oai
+- 2026-12-21 · [2609.11310](https://arxiv.org/abs/2609.11310) · Your Model Already Knows Don't Teach It, Learn to Ask It: Soft Prompting for Few-Shot Adaptation of Vision-Language Models · cs.CV, cs.AI, cs.LG, eess.IV, stat.ML · oai
+- 2026-12-24 · [2609.11326](https://arxiv.org/abs/2609.11326) · Rice's Theorem under Self-Modification: Elevation Operators and a Normal Form · cs.LO, cs.AI, cs.CL, math.LO · oai
+- 2026-12-23 · [2609.11573](https://arxiv.org/abs/2609.11573) · Learn the Solid, Not the File: Canonical Inputs for Neural Networks on CAD Boundary Representations · cs.CV, cs.AI, cs.CG · oai
+- 2026-12-22 · [2609.11987](https://arxiv.org/abs/2609.11987) · Harness or Model? Isolating the Harness Effect in Agentic Coding with a Contamination-Controlled Private Suite · cs.AI, cs.CL, cs.SE · oai
+- 2026-12-22 · [2609.12299](https://arxiv.org/abs/2609.12299) · Argus: A GPU Tooling Framework for Automating Cross-Layer Performance Analysis · cs.DC, cs.PF · oai
+- 2026-12-23 · [2609.13265](https://arxiv.org/abs/2609.13265) · Forward-Facing Near-Infrared Adds Little to Colour for Farm-Machinery Traversability: A Site-Disjoint Evaluation of Sensor-Dependent Spatial Leakage · cs.CV, cs.AI · oai
+- 2026-12-22 · [2609.13524](https://arxiv.org/abs/2609.13524) · Rolling Day-Wise Mortality Prediction in Critically Ill Patients With AKI on CRRT Utilizing Machine Pressure Waveforms · cs.LG, cs.AI · [код](https://github.com/Shehan-Irteza-Pranto/CRRT-Rolling-based-Mortality-Prediction) · oai
+- 2026-12-22 · [2609.13588](https://arxiv.org/abs/2609.13588) · Differential Realizability of Multirotor Control Allocation at Propeller Reversals: Redundancy Is Necessary and the Pseudoinverse Fails · cs.RO, cs.SY, eess.SY, math.DG, math.OC · oai
+- 2026-12-22 · [2609.13700](https://arxiv.org/abs/2609.13700) · Choosing Together: How Dyadic Negotiation Shapes Adaptive Kitchen Design Preferences for Older Adults with Cognitive Impairment and Their Care Partners · cs.HC · oai
+- 2026-12-22 · [2609.13712](https://arxiv.org/abs/2609.13712) · From Deformable Sampling to Positional Encoding-Based Spatial Aggregation in Graph Neural Networks · cs.AI · oai
+- 2026-12-21 · [2609.13717](https://arxiv.org/abs/2609.13717) · MANAS-2: Constrained Reconstruction for EEG Foundation Models · cs.AI, cs.LG · oai
+- 2026-12-22 · [2609.14299](https://arxiv.org/abs/2609.14299) · Learning When to Stop: Posterior-Divergence Supervision for Active Feature Acquisition · cs.LG · oai
+- 2026-12-24 · [2609.14320](https://arxiv.org/abs/2609.14320) · SpectralShift: Effective Context Window Extension of Gated DeltaNet via Spectral Reparameterization · cs.CL · oai
+- 2026-12-23 · [2609.14360](https://arxiv.org/abs/2609.14360) · Robust Small-Molecule Identification from Incomplete, Degraded, and Inconsistent Spectra: Multimodal Mixed-Condition Training Using Simulated Spectra · cs.LG · oai
+- 2026-12-22 · [2609.14391](https://arxiv.org/abs/2609.14391) · Newton Deep Unfolding Network for Image Compressed Sensing · cs.CV · oai
+- 2026-12-25 · [2609.14481](https://arxiv.org/abs/2609.14481) · Quantifying Observable High-Frequency Swapping on Arbitrum · cs.CR, cs.CE · oai
+- 2026-12-23 · [2609.14648](https://arxiv.org/abs/2609.14648) · Optimizing Sparse Outcomes Through Dense Behavioral Signals via Value-Guided Preference Distillation · cs.CL · oai
+- 2026-12-22 · [2609.14992](https://arxiv.org/abs/2609.14992) · MTAC-IFBench: Benchmarking Instruction-Following in Multi-Turn Agentic Coding · cs.CL · oai
+- 2026-12-22 · [2609.15134](https://arxiv.org/abs/2609.15134) · HazardAuditor: From Executable Threats to Safer Computer-Use Agents · cs.AI · oai
+- 2026-12-23 · [2609.15635](https://arxiv.org/abs/2609.15635) · ModaLens: Measuring and Mitigating Report Anchoring in Chest Radiography Vision-Language Models · cs.CV, cs.AI · oai
+- 2026-12-22 · [2609.15800](https://arxiv.org/abs/2609.15800) · Navigating Sparse Evidence: Agentic Visual RAG via Explicit Context Selection and Consolidation · cs.AI · oai
+- 2026-12-23 · [2609.15972](https://arxiv.org/abs/2609.15972) · Mind2Dialogue: Training Human-Aware Language Models through Shared-State User Simulation · cs.CL, cs.LG · oai
+- 2026-12-25 · [2609.16014](https://arxiv.org/abs/2609.16014) · ViCo: Visual-oriented Coding with Self-Reflection for Chart Replication · cs.CL, cs.GR, cs.LG · oai
+- 2026-12-22 · [2609.16344](https://arxiv.org/abs/2609.16344) · From Momentary Emotion Inference to Sustained Emotion Support: Evaluating a Companion Agent in a Longitudinal Study · cs.HC, cs.AI · oai
+- 2026-12-23 · [2609.16432](https://arxiv.org/abs/2609.16432) · Understanding and Protecting Against AI Persuasion of Consumers · cs.HC · oai
+- 2026-12-23 · [2609.16510](https://arxiv.org/abs/2609.16510) · Causal Path Analysis from Perturbational and Population-Scale Single-Cell Data with Multiscale Confounding and Measurement Error · stat.ME, stat.AP, stat.ML · oai
+- 2026-12-22 · [2609.16661](https://arxiv.org/abs/2609.16661) · DiaWhisper-DPO: Role-Attributed Transcription of Clinical Interviews via Failure-Mined Preference Optimization · cs.CL · oai
+- 2026-12-25 · [2609.16766](https://arxiv.org/abs/2609.16766) · EgoAsk: Egocentric Teaching of Personalized Object Knowledge for Household Robots · cs.HC · oai
+- 2026-12-24 · [2609.17366](https://arxiv.org/abs/2609.17366) · Lexplorer: Navigating the Complexity of Legal Document Landscapes · cs.HC, cs.IR · oai
+- 2026-12-22 · [2609.18279](https://arxiv.org/abs/2609.18279) · Decoder-Agnostic Token Merging for Vision Transformers: A Systematic Study of G2TM · cs.CV · [код](https://github.com/vbercy/g2tm) · oai
+- 2026-12-23 · [2609.18470](https://arxiv.org/abs/2609.18470) · Divide and Conquer: Mixture-of-Bottleneck Experts in Informative Ordinal Space for Video-based Multimodal Sentiment Analysis · cs.MM, cs.CL · oai
+- 2026-12-24 · [2609.18488](https://arxiv.org/abs/2609.18488) · Beyond Random Couplings: Spherical Noise Alignment in Generative Flows · cs.CV, cs.LG · oai
+- 2026-12-22 · [2609.18489](https://arxiv.org/abs/2609.18489) · Operational Uncertainty Growth and Kinetic Energy Spectra in Probabilistic Machine Learning Weather Prediction Models · physics.ao-ph, cs.LG · oai
+- 2026-12-24 · [2609.18708](https://arxiv.org/abs/2609.18708) · Rethinking Critic Learning in PPO: Understanding and Mitigating Value Flattening · cs.LG, cs.AI · oai
+- 2026-12-22 · [2609.18718](https://arxiv.org/abs/2609.18718) · Calibrated Probabilistic Obstruction Reasoning with Vision-Language Models for Grasping in Clutter · cs.RO · oai
+- 2026-12-24 · [2609.18789](https://arxiv.org/abs/2609.18789) · AdaGeoVLN: Selective Geometry Across Representation Depth and Navigation Time for Vision-Language Navigation · cs.RO, cs.AI, cs.CL, cs.CV · oai
+- 2026-12-21 · [2609.18996](https://arxiv.org/abs/2609.18996) · Compiled Agency: Coding Agents as Game AI Researchers -- from a Roguelike to StarCraft II and Civilization · cs.AI, cs.CL · oai
+- 2026-12-25 · [2609.19072](https://arxiv.org/abs/2609.19072) · Safety-Flag: A Unified Benchmark for the Reliability and Calibration of LLM Content Moderators · cs.CL, cs.CY, cs.LG · oai
+- 2026-12-24 · [2609.19090](https://arxiv.org/abs/2609.19090) · Arithmetic tensor geometry and the price of AI advice in quantum error correction · quant-ph, cs.AI, cs.CR, cs.SY, eess.SY · oai
+- 2026-12-21 · [2609.19463](https://arxiv.org/abs/2609.19463) · ParticleSplat: Self-supervised Object-centric Latent Particle Splatting · cs.CV, cs.RO · oai
+- 2026-12-21 · [2609.19666](https://arxiv.org/abs/2609.19666) · Towards High-DoF Dexterous Manipulation through VLA Post-Training · cs.RO · oai
+- 2026-12-21 · [2609.19740](https://arxiv.org/abs/2609.19740) · Federated Learning Framework for Privacy-Preserving Kidney Stone Detection · cs.CV, cs.LG · oai
+- 2026-12-22 · [2609.19883](https://arxiv.org/abs/2609.19883) · PetriBench: Benchmarking LLM Reasoning over Dynamic State Spaces · cs.CL, cs.AI, cs.LO · oai
+- 2026-12-22 · [2609.20163](https://arxiv.org/abs/2609.20163) · Application-Integrated Slicing towards 6G: The Musical Metaverse Use Case · cs.NI, eess.AS · oai
+- 2026-12-23 · [2609.20508](https://arxiv.org/abs/2609.20508) · Grounded Product Understanding in Livestream Videos · cs.CV · oai
+- 2026-12-21 · [2609.20633](https://arxiv.org/abs/2609.20633) · Refinement Is Inherently Editable: Training-Free Prompt-to-Prompt Image Editing with Generative Refinement Network · cs.CV · oai
+- 2026-12-22 · [2609.20769](https://arxiv.org/abs/2609.20769) · FlowSGS: Improving Flow Priors for Inverse Imaging with Stochastic Interpolants · cs.CV · oai
+- 2026-12-23 · [2609.21161](https://arxiv.org/abs/2609.21161) · Emergent Intelligence: Cooperating Oscillators Produce Proactive Adaptive Behavior · cs.NE · [код](https://github.com/FoundAItion-ai/Its) · oai
+- 2026-12-21 · [2609.21181](https://arxiv.org/abs/2609.21181) · Implicit Rule Induction with Test-Time Task Embeddings in ARC-like Tasks · cs.AI, cs.LG · oai
+- 2026-12-25 · [2609.21455](https://arxiv.org/abs/2609.21455) · CompAdapt: Adaptable Composite Motion Modeling for Physics-Consistent Text-to-Video Generation · cs.CV · oai
+- 2026-12-22 · [2609.21562](https://arxiv.org/abs/2609.21562) · GameLogicBench: Evaluating Coding Agents on Runtime Game Logic with Tick-Level State Assertions · cs.SE, cs.AI, cs.CL · [код](https://github.com/NJU-LINK/GameLogicBench) · oai
+- 2026-12-22 · [2609.21570](https://arxiv.org/abs/2609.21570) · CityLearn v3: A Configurable Simulation and Evaluation Framework for Realistic Control Studies of Renewable Energy Communities · cs.MA, cs.AI · oai
+- 2026-12-21 · [2609.21619](https://arxiv.org/abs/2609.21619) · Calibrating Teacher--Student Discrepancy for On-Policy Distillation · cs.AI · oai
+- 2026-12-25 · [2609.21722](https://arxiv.org/abs/2609.21722) · CIBuzzBench: A Benchmark for Cross-Lingual Understanding of Chinese Internet Buzzwords · cs.CL, cs.AI · oai
+- 2026-12-22 · [2609.21748](https://arxiv.org/abs/2609.21748) · World Modeling in Transformers · cs.AI, cs.CL · oai
+- 2026-12-21 · [2609.22169](https://arxiv.org/abs/2609.22169) · Monocultural Biases: Correlated biases in large language models lead to unequal systemic exclusion rates in hiring · cs.CL, cs.CY, econ.GN, q-fin.EC · oai
+- 2026-12-24 · [2609.22259](https://arxiv.org/abs/2609.22259) · Two Missing Facts: Knowledge-Equal Evaluation of a Context Layer on Two Benchmarks · cs.CL, cs.AI, cs.DB · oai
+- 2026-12-25 · [2609.22332](https://arxiv.org/abs/2609.22332) · AffordanceWAM: Affordance-Aware Joint World-Action Modeling for Robot Manipulation · cs.RO, cs.AI, cs.CV · oai
+- 2026-12-23 · [2609.22600](https://arxiv.org/abs/2609.22600) · Can Agents Adapt Their Institutions And Sacrifice Themselves During Collapse? Executable Self-Governance in a GovSim Commons · cs.MA · oai
+- 2026-12-23 · [2609.22750](https://arxiv.org/abs/2609.22750) · Towards Robust Classroom Attendance: A Comprehensive Evaluation of Face Detection and Recognition Models · cs.CV, cs.LG · oai
+- 2026-12-21 · [2609.22850](https://arxiv.org/abs/2609.22850) · Beyond Decoding and Steering: Identifying What Activation Directions in Language Models Measure · cs.LG, cs.AI · oai · [раньше](2026-09-19.md)
+- 2026-12-21 · [2609.22862](https://arxiv.org/abs/2609.22862) · CurvFlow-DTA: dual-graph discrete Ricci curvature flow for drug--target affinity prediction · cs.LG, math.DG · oai
+- 2026-12-21 · [2609.23457](https://arxiv.org/abs/2609.23457) · RLVR$^{2}$: Reinforcement Learning with Verifiable Rubric-based Ranking · cs.LG, cs.AI · oai
+- 2026-12-22 · [2609.23596](https://arxiv.org/abs/2609.23596) · StyleAT: Defending Face Recognition Against Semantic Attacks · cs.CV, cs.AI, cs.CR, cs.LG · oai
+- 2026-12-22 · [2609.23924](https://arxiv.org/abs/2609.23924) · Beyond Model Rankings: Auditing EEG Foundation Models on Motor Imagery · cs.LG, q-bio.NC · oai
+- 2026-12-24 · [2609.24018](https://arxiv.org/abs/2609.24018) · Byzantine Causal Reliable Broadcast (BCRB) with Constant-Size Message Metadata · cs.DC, cs.DS · oai
+- 2026-12-22 · [2609.24322](https://arxiv.org/abs/2609.24322) · The Undetected Damage of Quantization on Retrieval and How to Fix It · cs.LG, cs.AI · oai · [раньше](2026-09-21.md)
+- 2026-12-21 · [2609.24409](https://arxiv.org/abs/2609.24409) · DeCo: Efficient Decouple-to-Couple Learning for Multi-Task Visual Grounding · cs.CV · oai · [раньше](2026-09-21.md)
+- 2026-12-21 · [2609.24507](https://arxiv.org/abs/2609.24507) · TACIT: Tactile Contact Supervision for Spatial Attention in Dexterous Manipulation · cs.RO · oai
+- 2026-12-22 · [2609.24511](https://arxiv.org/abs/2609.24511) · InsertAnything: Generalizable Contact-Rich Precision Insertion from Simulation to Reality · cs.RO · oai
+- 2026-12-22 · [2609.24519](https://arxiv.org/abs/2609.24519) · AWE: Adaptive Weight Encoding for Exact Integer Matrix Products with Fewer GEMMs on FP4 Tensor Cores · cs.MS, cs.AR, cs.NA, math.NA · oai
+- 2026-12-25 · [2609.24787](https://arxiv.org/abs/2609.24787) · Toward a foundation model for forest point clouds · cs.CV, cs.RO · oai
+- 2026-12-22 · [2609.24997](https://arxiv.org/abs/2609.24997) · VideoGen-Agent: Reinforcing Video Generation Agents · cs.CV · oai · [раньше](2026-09-21.md)
+- 2026-12-22 · [2609.25001](https://arxiv.org/abs/2609.25001) · GameHorizon Suite: Multi-Horizon Data and Evaluation in Gameplay · cs.CV, cs.AI · [код](https://github.com/TencentARC/GameHorizon) · oai
+- 2026-12-25 · [2609.25021](https://arxiv.org/abs/2609.25021) · Addressed as an AI: The Input Format Decides Whether Language Models Describe Themselves as AI · cs.LG, cs.AI, cs.CL · [код](https://github.com/jmaczan/addressed-as-an-ai) · oai
+- 2026-12-23 · [2609.25031](https://arxiv.org/abs/2609.25031) · Towards Adaptive Interaction Strategies for Human Companion Robot via Deep Reinforcement Learning · cs.RO, cs.AI, cs.HC, cs.LG, cs.SY, eess.SY · oai
+- 2026-12-21 · [2609.25363](https://arxiv.org/abs/2609.25363) · HOTICE: Whole-Body Humanoid Object Transportation in Cluttered Environments · cs.RO · oai · [раньше](2026-09-21.md)
+- 2026-12-22 · [2609.25634](https://arxiv.org/abs/2609.25634) · Replica Ensembles Across and Beyond the Grokking Transition · cs.LG, cond-mat.dis-nn, cs.AI · oai
+- 2026-12-24 · [2609.25692](https://arxiv.org/abs/2609.25692) · Graph Domain Adaptation Does Not End with Representation Learning · cs.LG · oai
+- 2026-12-25 · [2609.25881](https://arxiv.org/abs/2609.25881) · Delving into Asymmetric Information Dynamics for High-Fidelity Virtual Try-On · cs.CV · oai
+- 2026-12-21 · [2609.26052](https://arxiv.org/abs/2609.26052) · Optimizing Denoising Trajectories in dLLMs: A Lightweight Evolutionary Heuristic Approach · cs.CL, cs.LG · oai
+- 2026-12-22 · [2609.26092](https://arxiv.org/abs/2609.26092) · Match One, Learn with Graph: One-to-Graph Query Collaboration with Backward Sharing for Object Detection · cs.CV · oai
+- 2026-12-22 · [2609.26097](https://arxiv.org/abs/2609.26097) · One Domain, Many Tongues: Composing Domain and Language LoRAs for Cross-Lingual Remote-Sensing MLLMs without Paired Data · cs.CL, cs.CV, cs.LG · oai
+- 2026-12-22 · [2609.26458](https://arxiv.org/abs/2609.26458) · Code Plans, Diffusion Renders: Open-Ended Generative World Modeling · cs.CV · oai · [раньше](2026-09-22.md)
+- 2026-12-22 · [2609.26520](https://arxiv.org/abs/2609.26520) · MATE: Multi-Agent Virtual Teleoperation Platform for Humanoid Collaboration Data Collection · cs.RO · oai · [раньше](2026-09-22.md)
+- 2026-12-25 · [2609.27234](https://arxiv.org/abs/2609.27234) · Beyond Accuracy: Hypothesis-Driven Model Auditing for Scientific Agents in Cellular Response Prediction · cs.LG, q-bio.QM · oai · [раньше](2026-09-23.md)
+- 2026-12-22 · [2609.27760](https://arxiv.org/abs/2609.27760) · Backdoors Leave Structural Traces: FedMAST for Backdoor Detection and Containment in Federated Learning · cs.LG, cs.AI · oai
+- 2026-12-21 · [2609.27780](https://arxiv.org/abs/2609.27780) · Task-Prototype Guided Flow Matching for Few-Shot Generalization in Vision-Language Robot Manipulation · cs.RO, cs.CV · oai
+- 2026-12-24 · [2609.27807](https://arxiv.org/abs/2609.27807) · How Attackers Launder Funds through Mixers: Characterization and Detection on Ethereum · cs.CR, cs.CE · oai
+- 2026-12-23 · [2609.27955](https://arxiv.org/abs/2609.27955) · When Does Traffic Reweighting Change a Conformal Judges Verdict? · cs.LG · oai
+- 2026-12-23 · [2609.28145](https://arxiv.org/abs/2609.28145) · RL Starts before RL: On Policy Distillation for Better Reinforcement Learning · cs.LG · oai
+- 2026-12-21 · [2609.28239](https://arxiv.org/abs/2609.28239) · ODPure: Backdoor Purification for Object Detection via Ensemble Corruption Consensus · cs.CV, cs.CR · [код](https://github.com/Alex66366/ODPure) · oai
+- 2026-12-23 · [2609.28564](https://arxiv.org/abs/2609.28564) · Don't Read the Log: Execution Traces Contaminate Verifiers in Video-Generation Agents · cs.CR, cs.LG · oai · [раньше](2026-09-23.md)
+- 2026-12-21 · [2609.28570](https://arxiv.org/abs/2609.28570) · DEEPO: Dual-Entropy Enhanced Policy Optimization for Hallucination in MLLMs · cs.AI, cs.LG · oai · [раньше](2026-09-23.md)
+- 2026-12-23 · [2609.28682](https://arxiv.org/abs/2609.28682) · Thinking Leakage: A Causal Audit of NoThink Post-Training in Hybrid Reasoning Models · cs.LG · oai · [раньше](2026-09-23.md)
+- 2026-12-23 · [2609.28725](https://arxiv.org/abs/2609.28725) · Unmasking Shortcut Learning in IoT Intrusion Detection: A Forensic, Multi-Paradigm Evaluation of Feature Dependence and Data Leakage · cs.CR, cs.LG, cs.NI · oai
+- 2026-12-25 · [2609.28850](https://arxiv.org/abs/2609.28850) · RECLAIM: Can Agents Reproduce the Claims of Machine Learning Papers? · cs.AI, cs.LG, cs.SE · oai · [раньше](2026-09-23.md)
+- 2026-12-23 · [2609.28919](https://arxiv.org/abs/2609.28919) · Harness Tokenomics: A Router for the Enterprise Agentic Control Plane · cs.AI, cs.CR · oai · [раньше](2026-09-24.md)
+- 2026-12-24 · [2609.29073](https://arxiv.org/abs/2609.29073) · Seeing Is Not Measuring: Tool-Augmented Metric Spatial Reasoning for Vision-Language Models · cs.CV · oai · [раньше](2026-09-24.md)
+- 2026-12-24 · [2609.29087](https://arxiv.org/abs/2609.29087) · Physics and Data Driven Transformer-Mamba Framework for Flow Field · cs.LG · oai
+- 2026-12-23 · [2609.29276](https://arxiv.org/abs/2609.29276) · pylazaro: a Python package for anglicism extraction in Spanish · cs.CL · oai · [раньше](2026-09-24.md)
+- 2026-12-24 · [2609.29281](https://arxiv.org/abs/2609.29281) · Online Task Adaptation through Learned Local Plasticity · cs.LG, cs.NE · oai
+- 2026-12-22 · [2609.29560](https://arxiv.org/abs/2609.29560) · Is Reasoning Always Useful? Rethinking Reasoning Utility in Universal Multimodal Embeddings · cs.AI · oai
+- 2026-12-22 · [2609.29951](https://arxiv.org/abs/2609.29951) · Tracking States or Tracking Cosets? An Algebraic Account of Learned State Tracking · cs.LG, cs.AI · oai
+- 2026-12-23 · [2609.30123](https://arxiv.org/abs/2609.30123) · HEXIS: Compiling Agent Skills into Extended Finite State Machines · cs.AI · oai · [раньше](2026-09-24.md)
+- 2026-12-24 · [2609.30238](https://arxiv.org/abs/2609.30238) · SemMSA: Latent Semantic-Aided Robust Multimodal Sentiment Analysis with Incomplete Data · cs.CL, cs.CV, cs.MM · oai · [раньше](2026-09-24.md)
+- 2026-12-22 · [2609.30388](https://arxiv.org/abs/2609.30388) · The Interviewer's Perspective: Unpacking the Impact of Real-Time AI Interviewing Assistance on Social Dynamics · cs.HC · oai
+- 2026-12-21 · [2609.30581](https://arxiv.org/abs/2609.30581) · Homomorphic Federated Learning of Quantum Neural Networks in the Unit-Quaternion Representation · quant-ph, cs.CR, cs.DC, cs.LG · oai
+- 2026-12-21 · [2609.30725](https://arxiv.org/abs/2609.30725) · Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents · cs.AI, cs.SE · oai · [раньше](2026-09-25.md)
+- 2026-12-22 · [2609.31066](https://arxiv.org/abs/2609.31066) · Modeling quantum neural network gradient with reinforcement learning · quant-ph, cs.ET, cs.NE · oai · [раньше](2026-09-25.md)
+- 2026-12-25 · [2609.31170](https://arxiv.org/abs/2609.31170) · TaskIR: Task-Driven Image Restoration via Degradation Adaptation and Task Feedback · cs.CV · oai
+- 2026-12-22 · [2609.31198](https://arxiv.org/abs/2609.31198) · Light Field Primitive for Novel View Synthesis · cs.CV · oai
+- 2026-12-21 · [2609.31619](https://arxiv.org/abs/2609.31619) · Learning to Stop without Learning to Stop: Self-Supervised Confidence Training Improves Reasoning Efficiency · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-09-25.md)
+- 2026-12-22 · [2609.31688](https://arxiv.org/abs/2609.31688) · Don't Repeat Yourself: Self-Supervised Fine-Tuning for Coverage · cs.CL · oai
+- 2026-12-23 · [2609.31747](https://arxiv.org/abs/2609.31747) · The Earth in One Gaze: Training-Free Active Focus for UHR Remote Sensing Understanding · cs.CV, eess.IV · oai · [раньше](2026-09-23.md)
+- 2026-12-22 · [2609.31972](https://arxiv.org/abs/2609.31972) · TaiJi: State-Conditional Adaptive Combination of Machine-Learning and Physics-Based Global Weather Forecasts · cs.CE · oai
+- 2026-12-25 · [2609.32103](https://arxiv.org/abs/2609.32103) · LLM Unlearning Evaluation with TRIAGE · cs.LG · oai · [раньше](2026-09-26.md)
+- 2026-12-24 · [2609.32146](https://arxiv.org/abs/2609.32146) · Playing to Par: Reinforcement Learning for Provably Optimal Quadrilateral Block Decompositions · cs.LG · oai · [раньше](2026-09-26.md)
+- 2026-12-22 · [2609.32178](https://arxiv.org/abs/2609.32178) · Analytic-Walk Rotary Positional Encodings for Graphs · cs.LG · oai
+- 2026-12-23 · [2609.32222](https://arxiv.org/abs/2609.32222) · Geometry-Preserving Blind Watermarking for Raw 3D Point Clouds · cs.CV · oai
+- 2026-12-22 · [2609.32248](https://arxiv.org/abs/2609.32248) · Anytime-Valid LLM Leaderboards via Benchmark-weighted and Block-Factorized $e$-Processes · cs.LG · oai · [раньше](2026-09-26.md)
+- 2026-12-21 · [2609.32268](https://arxiv.org/abs/2609.32268) · Self-Reconstruction Dynamics for Autoencoder Reconstruction Refinement · cs.LG · oai
+- 2026-12-22 · [2609.32353](https://arxiv.org/abs/2609.32353) · Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction · cs.CV, cs.CL, cs.LG · [код](https://github.com/Yrxxxxxxxx1007/LT-OPD) · oai · [раньше](2026-09-26.md)
+- 2026-12-22 · [2609.32394](https://arxiv.org/abs/2609.32394) · Beyond Scripted Search: Sample-Efficient Reward Discovery via Agentic Black-box Optimization · cs.AI · oai · [раньше](2026-09-26.md)
+- 2026-12-22 · [2609.32422](https://arxiv.org/abs/2609.32422) · MergeHEIR: Mitigating Multimodal Hallucinations as the Tax of Model Merging · cs.AI · oai · [раньше](2026-09-26.md)
+- 2026-12-23 · [2609.32429](https://arxiv.org/abs/2609.32429) · PrismQuant: Optimal Null-Space Rotations for Grouped Quantizers · cs.AI, cs.LG · [код](https://github.com/ForeverBlue816/PrismQuant) · [код](https://huggingface.co/collections/ForeverBlue) · oai · [раньше](2026-09-26.md)
+- 2026-12-24 · [2609.32453](https://arxiv.org/abs/2609.32453) · DRAM: Delta-rule Recurrent Associative Memory for Robot Manipulation Policies · cs.RO, cs.AI · oai · [раньше](2026-09-26.md)
+- 2026-12-22 · [2609.32457](https://arxiv.org/abs/2609.32457) · Write Back the $Δ$: Revisiting the Same Tokens with Fresh Representations · cs.LG · oai · [раньше](2026-09-26.md)
+- 2026-12-23 · [2609.32474](https://arxiv.org/abs/2609.32474) · PC-SubMax: Efficient Prompt Compression via Regularized Submodular Maximization · cs.CL · oai · [раньше](2026-09-26.md)
+- 2026-12-23 · [2609.32485](https://arxiv.org/abs/2609.32485) · What Should Federated LoRA Share? FedSAIL via Input-aware Subspace Alignment · cs.LG · [код](https://github.com/EnkiDoctor/FedSAIL) · oai · [раньше](2026-09-26.md)
+- 2026-12-21 · [2609.32510](https://arxiv.org/abs/2609.32510) · GeoCR: Learning a Generalist Cloud Removal Prior from Heterogeneous Observations · cs.CV · oai · [раньше](2026-09-26.md)
+- 2026-12-25 · [2609.32626](https://arxiv.org/abs/2609.32626) · World SLAM Model: Joint World Modeling for SLAM and Navigation · cs.RO, cs.CV · oai
+- 2026-12-24 · [2609.32634](https://arxiv.org/abs/2609.32634) · PF-RL: Progress Field Reinforcement Learning via Goal-Conditioned Value Geometry for Vision-Language-Action Models · cs.RO · oai
+- 2026-12-21 · [2609.32674](https://arxiv.org/abs/2609.32674) · Expected Reasoning-Step Return Unifies On-Policy Learning from Rewards and Teachers · cs.AI · oai · [раньше](2026-09-26.md)
+- 2026-12-22 · [2609.32681](https://arxiv.org/abs/2609.32681) · RCVLA: 4D Radar-Grounded Semantic Reasoning and Trajectory Arbitration for Autonomous Driving · cs.CV · oai · [раньше](2026-09-26.md)
+- 2026-12-22 · [2609.32692](https://arxiv.org/abs/2609.32692) · WorldAgent: Toward Executable and Event-Driven Interactive Worlds · cs.AI · oai · [раньше](2026-09-26.md)
+- 2026-12-21 · [2609.32701](https://arxiv.org/abs/2609.32701) · Despite Instructions: Frontier Agents Improvise Covert Channels at Test Time · cs.AI, cs.CL · oai · [раньше](2026-09-26.md)
+- 2026-12-24 · [2609.32921](https://arxiv.org/abs/2609.32921) · Adaptive Latent Capacity for World Models · cs.LG · oai
+- 2026-12-23 · [2609.32964](https://arxiv.org/abs/2609.32964) · The Commit-Abstain Circuit: Why Language Models Hallucinate Instead of Abstaining · cs.AI · oai · [раньше](2026-09-26.md)
+- 2026-12-24 · [2609.33008](https://arxiv.org/abs/2609.33008) · A statistical theory for blind denoising: minimax estimation of the noise level from a single sample · math.ST, stat.ML, stat.TH · oai
+- 2026-12-25 · [2609.33152](https://arxiv.org/abs/2609.33152) · Convergence of Practical Muon · cs.LG, math.OC · oai
+- 2026-12-22 · [2609.33321](https://arxiv.org/abs/2609.33321) · PriorReply: When Does Interview History Help Predict What Someone Will Say? · cs.HC · oai · [раньше](2026-09-27.md)
+- 2026-12-23 · [2609.33330](https://arxiv.org/abs/2609.33330) · FeCoSplat: Feedback-Guided Compression for Feed-Forward 3D Gaussian Splatting · cs.CV · [код](https://github.com/eternity0126/FeCoSplat) · oai
+- 2026-12-22 · [2609.33499](https://arxiv.org/abs/2609.33499) · Beyond Direction: The Exact Sample Cost of a Natural Gradient Step · cs.LG, cs.IT, math.IT, math.OC · oai
+- 2026-12-23 · [2609.33505](https://arxiv.org/abs/2609.33505) · Claim-Aware Data Systems: Managing Capability Claims as Stateful Views for Composite AI Pipelines · cs.AI · oai
+- 2026-12-25 · [2609.33668](https://arxiv.org/abs/2609.33668) · When Noise Meets Long-Tail: Feature-Threshold Dual Calibration for Robust Pseudo-Labeling · cs.CV, cs.AI · [код](https://github.com/pingggg516/FTC-Seg) · oai
+- 2026-12-23 · [2609.33720](https://arxiv.org/abs/2609.33720) · From Granular Revision Operations to Meaningful Revision Units: Evaluating LLMs for Revision Boundary Detection · cs.CL, cs.AI · oai · [раньше](2026-09-27.md)
+- 2026-12-21 · [2609.33786](https://arxiv.org/abs/2609.33786) · Exact Diagnostics of Error Ranking in Diffusion Uncertainty Maps · cs.AI · oai · [раньше](2026-09-27.md)
+- 2026-12-23 · [2609.33871](https://arxiv.org/abs/2609.33871) · Population Physics, Population Problems: Safety and Emergence in LLM Societies · cs.MA, cs.CL · oai · [раньше](2026-09-27.md)
+- 2026-12-22 · [2609.33883](https://arxiv.org/abs/2609.33883) · Lost with a Map: Conversational State and Behavioral Reliability in Language Models · cs.CL · [код](https://github.com/atahandokme/lost-with-a-map) · [код](https://huggingface.co/datasets/atahandokme) · oai
+- 2026-12-21 · [2609.34046](https://arxiv.org/abs/2609.34046) · StructSim: Measuring Idea Similarity at Scale Through Structural Representation · cs.HC · oai · [раньше](2026-09-28.md)
+- 2026-12-22 · [2609.34070](https://arxiv.org/abs/2609.34070) · FLARE: Flow Matching with Local Axis-Angle Representations for Stochastic Micromagnetic Evolution · cs.LG, cond-mat.mes-hall, cs.AI · oai
+- 2026-12-24 · [2609.34205](https://arxiv.org/abs/2609.34205) · OPT-Zero: Data-Free Fine-Tuning of Language Models for Optimization Modeling · cs.LG · oai · [раньше](2026-09-28.md)
+- 2026-12-21 · [2609.34292](https://arxiv.org/abs/2609.34292) · Pre-registered tests of solid-state-physics-inspired LLM compression: a cluster-level negative result at small-language-model scale · cond-mat.dis-nn, cond-mat.mtrl-sci, cond-mat.other, cs.LG · oai · [раньше](2026-09-28.md)
+- 2026-12-22 · [2609.34301](https://arxiv.org/abs/2609.34301) · Mask Visibility as a Control Interface for Molecular Diffusion · cs.LG, cs.AI · oai
+- 2026-12-22 · [2609.34320](https://arxiv.org/abs/2609.34320) · Certified Selective Automation of LLM Agent Evaluation · cs.CL · oai · [раньше](2026-09-28.md)
+- 2026-12-23 · [2609.34346](https://arxiv.org/abs/2609.34346) · E-WAVE: Event-based Continuous Optical Flow via Warping-Aligned Visual Encoding · cs.CV · oai
+- 2026-12-21 · [2609.34347](https://arxiv.org/abs/2609.34347) · SAIL: Spatial Audio Intelligence with Large Language Models via Disentangled Acoustic-Spatial Encoding and Dual-Stream Q-Former · cs.SD, cs.AI, eess.AS · oai · [раньше](2026-09-28.md)
+- 2026-12-21 · [2609.34422](https://arxiv.org/abs/2609.34422) · Coding Agent Memory Post-training: Unlocking the Memory Potential of Pre-trained File Operations for Long-Horizon Tasks via Reinforcement Learning · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-09-28.md)
+- 2026-12-25 · [2609.34427](https://arxiv.org/abs/2609.34427) · LLMs as Adaptive Meta-Solvers: Strategy-Diverse RL for Industrial-Scale Optimization · cs.LG, cs.CL · oai · [раньше](2026-09-28.md)
+- 2026-12-23 · [2609.34449](https://arxiv.org/abs/2609.34449) · CORTEX: Learning to Share and Specialize in Dense Language Models · cs.AI · oai · [раньше](2026-09-28.md)
+- 2026-12-23 · [2609.34451](https://arxiv.org/abs/2609.34451) · Modeling Whole-Slide Images as Dynamic Tumor Microenvironment Fields · cs.CV, cs.AI · oai
+- 2026-12-22 · [2609.34466](https://arxiv.org/abs/2609.34466) · PhysioTRACE: Provenance-Aware Stress Tests for Physiological Foundation Models · cs.LG · [код](https://github.com/AyanaMussabayeva/physiotrace) · oai
+- 2026-12-25 · [2609.34518](https://arxiv.org/abs/2609.34518) · SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents · cs.CR, cs.AI · oai · [раньше](2026-09-28.md)
+- 2026-12-24 · [2609.34524](https://arxiv.org/abs/2609.34524) · Measurement-Based Bitrate-Energy-Quality Analysis of Neural Audio Codec Decoders on Laptop and Phone Platforms · eess.AS, eess.SP · [код](https://github.com/shin3875/neural-audio-codec-benchmark) · oai
+- 2026-12-25 · [2609.34561](https://arxiv.org/abs/2609.34561) · Brain-Conditioned Action Policies for Neural Motor Decoding · cs.LG · oai · [раньше](2026-09-28.md)
+- 2026-12-21 · [2609.34565](https://arxiv.org/abs/2609.34565) · FlowState: Execution State as Memory for Long-Horizon LLM Agents · cs.AI · oai · [раньше](2026-09-28.md)
+- 2026-12-23 · [2609.34688](https://arxiv.org/abs/2609.34688) · Unified Trajectory Matching Policy Optimization for Mode-Covering Diffusion Alignment · cs.CV · oai
+- 2026-12-22 · [2609.34736](https://arxiv.org/abs/2609.34736) · SeLMRoute: Probabilistic Semantic Evidence for Large Language Model Routing · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-09-28.md)
+- 2026-12-23 · [2609.34782](https://arxiv.org/abs/2609.34782) · CoHuB: A Simulation Benchmark for Multi-Humanoid Collaboration · cs.RO, cs.AI, cs.CV, cs.LG · oai
+- 2026-12-21 · [2609.34965](https://arxiv.org/abs/2609.34965) · Cyclostationary Phase Conditioning for Medical Time Series Diffusion · cs.LG, cs.AI, eess.SP · oai
+- 2026-12-24 · [2609.35130](https://arxiv.org/abs/2609.35130) · CTP-FL: Common-Trajectory Gradient Prediction for Federated Learning · cs.LG, cs.AI · oai
+- 2026-12-22 · [2609.35333](https://arxiv.org/abs/2609.35333) · Scalable In-Context Reinforcement Learning with Recurrent Algorithm Distillation · cs.LG · oai · [раньше](2026-09-28.md)
+- 2026-12-21 · [2609.35427](https://arxiv.org/abs/2609.35427) · LLMs are General Asynchronous Agents · cs.LG, cs.CL · oai · [раньше](2026-09-28.md)
+- 2026-12-21 · [2609.35465](https://arxiv.org/abs/2609.35465) · Tetra: Serving Leech-Lattice Quantized LLMs at 2.7 Bits per Parameter · cs.LG · [код](https://github.com/pjmalandrino/llvq) · oai · [раньше](2026-09-28.md)
+- 2026-12-22 · [2609.35530](https://arxiv.org/abs/2609.35530) · AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation · cs.CV, cs.AI · [код](https://github.com/KuOnoda/AutoRef) · oai · [раньше](2026-09-28.md)
+- 2026-12-24 · [2609.35575](https://arxiv.org/abs/2609.35575) · F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement · cs.RO, cs.AI · oai · [раньше](2026-09-28.md)
+- 2026-12-22 · [2609.35621](https://arxiv.org/abs/2609.35621) · Cartridges++: KV Cache Compression without Off-Context Derailment · cs.LG · oai · [раньше](2026-09-28.md)
+- 2026-12-21 · [2609.35639](https://arxiv.org/abs/2609.35639) · GPUPhysBench: Benchmarking Coding Agents for Correct and Efficient GPU Physics Simulation · cs.DC, cs.AI · oai · [раньше](2026-09-28.md)
+- 2026-12-22 · [2609.35758](https://arxiv.org/abs/2609.35758) · Statistical Learning of Contractive Dynamical Representations for Composite Adaptive Control · eess.SY, cs.LG, cs.RO, cs.SY · oai
+- 2026-12-23 · [2609.35760](https://arxiv.org/abs/2609.35760) · TokenCast: Forecasting Token Consumption During LLM Agent Execution · cs.LG, cs.AI, cs.SE · oai · [раньше](2026-09-28.md)
+- 2026-12-24 · [2609.35763](https://arxiv.org/abs/2609.35763) · Unifying Distributional Training for One-Step Visual Generation · cs.LG · oai
+- 2026-12-25 · [2609.35806](https://arxiv.org/abs/2609.35806) · From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework · cs.CL, cs.AI · oai
+- 2026-12-21 · [2609.36064](https://arxiv.org/abs/2609.36064) · FLOORA: A Human-Aligned Domain-Specific Language Model for Architectural Design · cs.LG, cs.AI · oai · [раньше](2026-09-28.md)
+- 2026-12-25 · [2609.36218](https://arxiv.org/abs/2609.36218) · CineSubBench: Evaluating How LLMs Understand Films Across Tasks, Languages, and Cultures · cs.CL, cs.AI, cs.ET, cs.LG · oai · [раньше](2026-09-28.md)
+- 2026-12-22 · [2609.36239](https://arxiv.org/abs/2609.36239) · Cognitive Expert Language Models Better Align with the Corresponding Brain Systems · cs.CL · oai · [раньше](2026-09-28.md)
+- 2026-12-22 · [2609.36259](https://arxiv.org/abs/2609.36259) · CyFA: Linear Sequence Modeling with Relative-Time-Partitioned Memory · cs.LG · oai
+- 2026-12-22 · [2609.36354](https://arxiv.org/abs/2609.36354) · Explainability from Training with Applications to TCR-Epitope Prediction · cs.LG, cs.AI, cs.CE, q-bio.BM · oai
+- 2026-12-23 · [2609.36371](https://arxiv.org/abs/2609.36371) · LatentSift: Policy-State Filtering for Token-Efficient Verification of Software Engineering Agents · cs.SE, cs.AI · oai · [раньше](2026-09-28.md)
+- 2026-12-25 · [2609.36435](https://arxiv.org/abs/2609.36435) · MemFold: Learning Compact Soft Memory for Long-Context Personalization via On-Policy Optimization · cs.CL · oai · [раньше](2026-09-29.md)
+- 2026-12-21 · [2609.36451](https://arxiv.org/abs/2609.36451) · Invariant Atoms: Sparse Coordinates of Local Semantic Geometry in Language Model Representations · cs.LG, cs.CL · [код](https://github.com/XinZhong-AI/InvariantAtoms) · oai · [раньше](2026-09-29.md)
+- 2026-12-22 · [2609.36454](https://arxiv.org/abs/2609.36454) · DynamicHOI: Coupled Dynamics for Physics-aware HOI Reconstruction · cs.CV · oai
+- 2026-12-25 · [2609.36598](https://arxiv.org/abs/2609.36598) · Beyond Legibility: Benchmarking Visual Text Rendering and In-Place Editing in Unified Video Generation · cs.CV · oai
+- 2026-12-24 · [2609.36608](https://arxiv.org/abs/2609.36608) · Act First, Reason Later: Accelerating On-Policy Distillation for Multi-Turn Agents via Reference-Conditioned Inverse Dynamics · cs.LG, cs.CL · oai · [раньше](2026-09-29.md)
+- 2026-12-22 · [2609.36628](https://arxiv.org/abs/2609.36628) · Beyond Binary Preferences: Graded Preference Optimization for Limb-Motion Captioning · cs.CV · oai · [раньше](2026-09-29.md)
+- 2026-12-24 · [2609.36657](https://arxiv.org/abs/2609.36657) · Constitutional adapters: Inference-time interventions for misalignment and misuse · cs.LG, cs.AI · oai · [раньше](2026-09-29.md)
+- 2026-12-23 · [2609.36722](https://arxiv.org/abs/2609.36722) · ATTUNER: Recomputation-Free Agentic Context KV Reuse · cs.CL · oai · [раньше](2026-09-29.md)
+- 2026-12-23 · [2609.36766](https://arxiv.org/abs/2609.36766) · Can a Shared Prefix Reproduce a LoRA Update at One Attention Head? · cs.LG · oai · [раньше](2026-09-29.md)
+- 2026-12-24 · [2609.36838](https://arxiv.org/abs/2609.36838) · On-Policy Visual Evidence Distillation · cs.CV, cs.AI, cs.CL · [код](https://github.com/sylvain-wei/ReVuE) · oai · [раньше](2026-09-29.md)
+- 2026-12-25 · [2609.37181](https://arxiv.org/abs/2609.37181) · EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation · cs.RO, cs.AI · oai
+- 2026-12-24 · [2609.37190](https://arxiv.org/abs/2609.37190) · HaPRL: Human-Anchored Process Reinforcement Learning for Visual Search Agent · cs.CV · [код](https://github.com/zhangquanchen/HAPRL) · oai · [раньше](2026-09-29.md)
+- 2026-12-22 · [2609.37203](https://arxiv.org/abs/2609.37203) · Learning to Prove, Not Just to Answer: Reinforcement Learning from Formal Verification for Natural-Language Logical Reasoning · cs.AI · oai · [раньше](2026-09-29.md)
+- 2026-12-22 · [2609.37311](https://arxiv.org/abs/2609.37311) · ReMem: Rethinking Perception and Memory in Long-Context Recommendation Agents · cs.AI, cs.IR · oai · [раньше](2026-09-29.md)
+- 2026-12-23 · [2609.37659](https://arxiv.org/abs/2609.37659) · Are In-Context Images Worth a Few Dimensions? · cs.CV, cs.LG · oai · [раньше](2026-09-29.md)
+- 2026-12-21 · [2609.37690](https://arxiv.org/abs/2609.37690) · Honeycomb: Constant-Size Scene Memory Representation for Video World Models · cs.CV · [код](https://github.com/kaichen-z/honeycomb) · oai
+- 2026-12-22 · [2609.37853](https://arxiv.org/abs/2609.37853) · AnthroDial: Benchmarking LLM Anthropomorphism in Autonomous Social Interaction · cs.CL · oai · [раньше](2026-09-29.md)
+- 2026-12-24 · [2609.38142](https://arxiv.org/abs/2609.38142) · AdviSD: Learning to Advise Frontier LLMs via Targeted Multi-Turn Self-Distillation · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-09-29.md)
+- 2026-12-25 · [2609.38198](https://arxiv.org/abs/2609.38198) · FlashDiffusion: Ephemeral Diffusion and Differential Bandwidth Flow · cs.LG · oai
+- 2026-12-23 · [2609.38269](https://arxiv.org/abs/2609.38269) · Zero2Repo: A Benchmark for Real-World Vibe Coding · cs.SE, cs.AI · oai · [раньше](2026-09-29.md)
+- 2026-12-22 · [2609.38288](https://arxiv.org/abs/2609.38288) · AREX-2: Advancing Self-Improving Agents through Long-Horizon Reflective Tasks · cs.AI · [код](https://github.com/VectorSpaceLab/AREX) · [код](https://huggingface.co/collections/BAAI) · oai · [раньше](2026-09-29.md)
+- 2026-12-25 · [2609.38847](https://arxiv.org/abs/2609.38847) · Scoring Higher, Answering Worse: Mitigating Reward Hacking in Rubric-Based RL via Protocol-Level Rubrics · cs.LG, cs.AI · oai
+- 2026-12-23 · [2609.38861](https://arxiv.org/abs/2609.38861) · TRACE: Target-Aware Retrieval, Attributed Evidence, and Contract-Constrained Extraction for LitTraceQA · cs.CL, cs.DL, cs.IR · oai
+- 2026-12-22 · [2609.38886](https://arxiv.org/abs/2609.38886) · Benchmarking and Enhancing Skill-Level Memory for Partially Observable Robotic Manipulation · cs.RO · oai
+- 2026-12-22 · [2609.39114](https://arxiv.org/abs/2609.39114) · The Row Normalization Puzzle in Muon · cs.LG, math.OC · oai · [раньше](2026-09-30.md)
+- 2026-12-22 · [2609.39116](https://arxiv.org/abs/2609.39116) · GRC-Pose: Generation-Reconstruction Correspondence for Prior-Free 6D Object Pose Tracking · cs.CV · oai
+- 2026-12-21 · [2609.39132](https://arxiv.org/abs/2609.39132) · Uncertainty-Aware Consistency Distillation for Few-Step Video Generation · cs.CV, cs.MM · oai · [раньше](2026-09-30.md)
+- 2026-12-21 · [2609.39166](https://arxiv.org/abs/2609.39166) · Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds · cs.AI · oai · [раньше](2026-09-30.md)
+- 2026-12-24 · [2609.39382](https://arxiv.org/abs/2609.39382) · SkillFM: Generating Skills for LLM Agents via Latent Flow Matching · cs.AI · oai · [раньше](2026-09-30.md)
+- 2026-12-22 · [2609.39601](https://arxiv.org/abs/2609.39601) · GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives · cs.CV, cs.AI, cs.LG, cs.RO · [код](https://github.com/groundingpi/GroundingPI) · [код](https://huggingface.co/GroundingPI/GroundingPI) · oai · [раньше](2026-09-30.md)
+- 2026-12-22 · [2609.39794](https://arxiv.org/abs/2609.39794) · Efficient Adaptation of Vision-Language-Action Models via Explicit Skill Memory · cs.CV, cs.RO · oai
+- 2026-12-21 · [2609.39873](https://arxiv.org/abs/2609.39873) · SplineWAM: Adaptive Action Horizons for World Action Models via B-Spline Representations · cs.RO · oai
+- 2026-12-24 · [2609.40070](https://arxiv.org/abs/2609.40070) · Inference Auctions · cs.LG, cs.AI, cs.GT · oai · [раньше](2026-09-30.md)
+- 2026-12-22 · [2609.40102](https://arxiv.org/abs/2609.40102) · Passive Cartesian Stiffness in Cable-Suspended Aerial Manipulation via Movable Compliant Anchors · cs.RO, cs.MA, cs.SY, eess.SY · oai
+- 2026-12-21 · [2610.00209](https://arxiv.org/abs/2610.00209) · Fractional-Order Analysis of Gradient Clipping Distortion in Diffusion-Based Time-Series Imputation under Fixed-Threshold DP-SGD · cs.LG · oai
+- 2026-12-23 · [2610.00423](https://arxiv.org/abs/2610.00423) · The Life Cycle of a Massive Activation: Stochastic Birth, Weight-Decay-Driven Growth, and Competitive Consolidation · cs.LG, cs.AI · oai
+- 2026-12-23 · [2610.00613](https://arxiv.org/abs/2610.00613) · Spatial Strategies, Not Actions: Vector-Quantized Geodesics as Tools for LLM-Driven Agents · cs.AI, cs.RO, cs.SY, eess.SY · oai · [раньше](2026-09-30.md)
+- 2026-12-22 · [2610.00673](https://arxiv.org/abs/2610.00673) · Closing the Loop: Practical Training Recipes for Looped Language Models · cs.CL, cs.AI · oai
+- 2026-12-25 · [2610.00691](https://arxiv.org/abs/2610.00691) · Soundwich: Video Generation with Layered and Controllable Audio · cs.CV, cs.MM, cs.SD · [код](https://github.com/CodyNing/Soundwich) · oai
+- 2026-12-22 · [2610.00758](https://arxiv.org/abs/2610.00758) · Scalable Multi-Task Inverse Reinforcement Learning · cs.LG, stat.ML · oai · [раньше](2026-09-30.md)
+- 2026-12-25 · [2610.00904](https://arxiv.org/abs/2610.00904) · Screw Attention: Rigid-Body Algebra Inside a Transformer · cs.RO, cs.AI · oai
+- 2026-12-22 · [2610.01076](https://arxiv.org/abs/2610.01076) · GLoC-EHR: Evidence-Cited Clinical Reasoning over Global Context and Local EHR Events · cs.LG · oai · [раньше](2026-10-01.md)
+- 2026-12-23 · [2610.01148](https://arxiv.org/abs/2610.01148) · OptimusMesh: Compact Autoregressive 3D Mesh Generation from Point Clouds via Sparse Latent Pivots · cs.CV · oai · [раньше](2026-10-01.md)
+- 2026-12-22 · [2610.01177](https://arxiv.org/abs/2610.01177) · Temporally-Resolved Token Attribution Reveals the Generation Dynamics of Diffusion Language Models · cs.CL, cs.AI, cs.LG · oai
+- 2026-12-21 · [2610.01317](https://arxiv.org/abs/2610.01317) · Prediction-powered Neural Architecture Search · cs.LG · oai
+- 2026-12-21 · [2610.01385](https://arxiv.org/abs/2610.01385) · Is it Possible to Generate Irreversible PolyProtected Templates from Face Embeddings using System-Specific Keys? · cs.CR, cs.CV · oai
+- 2026-12-23 · [2610.01418](https://arxiv.org/abs/2610.01418) · SpikeMoE: Brain-Inspired Competitive Routing for Flexible Spiking Mixture-of-Experts · cs.AI · oai
+- 2026-12-25 · [2610.01458](https://arxiv.org/abs/2610.01458) · Rethinking Probability-Based Reinforcement Learning From Posterior Concentration · cs.AI · [код](https://github.com/DanielSHKao/RLCPR) · oai · [раньше](2026-10-01.md)
+- 2026-12-23 · [2610.01515](https://arxiv.org/abs/2610.01515) · FedMIX-P: Mixing Local and Global Preconditioners for Federated Vision and Language Model Training · cs.LG, cs.AI · oai
+- 2026-12-24 · [2610.01620](https://arxiv.org/abs/2610.01620) · FedLore: Communication and Memory Efficient Federated Learning via Shared Gradient Low-Rank Projection · cs.AI · oai · [раньше](2026-10-01.md)
+- 2026-12-24 · [2610.01780](https://arxiv.org/abs/2610.01780) · True-Companion: Benchmarking Human Understanding from Reasoning over Longitudinal Real-World Conversations · cs.AI · oai · [раньше](2026-10-01.md)
+- 2026-12-23 · [2610.01905](https://arxiv.org/abs/2610.01905) · MapLightning: Online Vectorized HD Map Construction with 1D Map Tokens · cs.CV · oai
+- 2026-12-22 · [2610.01908](https://arxiv.org/abs/2610.01908) · Same Reward, Different Skills: When Multimodal RL Learns to Look · cs.LG · [код](https://github.com/yhc98002-bit/learning-without-looking) · [код](https://huggingface.co/datasets/Despaireyes613) · oai
+- 2026-12-23 · [2610.01969](https://arxiv.org/abs/2610.01969) · RASteer: Retain-Aware Activation Steering for Concept Erasure in Diffusion Models · cs.CV · oai
+- 2026-12-22 · [2610.02068](https://arxiv.org/abs/2610.02068) · Sequential Capacity of Quantum Processes with Finite Memory · quant-ph, cs.LG · oai
+- 2026-12-23 · [2610.02204](https://arxiv.org/abs/2610.02204) · Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents · cs.RO, cs.AI, cs.SY, eess.SY · oai · [раньше](2026-10-01.md)
+- 2026-12-22 · [2610.02339](https://arxiv.org/abs/2610.02339) · NEEDLEWORK: Offline Rewriting of Robot Data with Verified Local Stitches · cs.RO, cs.LG · oai
+- 2026-12-22 · [2610.02491](https://arxiv.org/abs/2610.02491) · What Does a Token Cost? A Mixture-of-Agents Measurement of Sufficient Per-Token Compute · cs.AI · oai · [раньше](2026-10-01.md)
+- 2026-12-22 · [2610.02515](https://arxiv.org/abs/2610.02515) · IGNITE Tokamak World Model Architecture · physics.plasm-ph, cs.AI, cs.LG, cs.RO · oai
+- 2026-12-25 · [2610.02568](https://arxiv.org/abs/2610.02568) · Mitigating Social Sycophancy via Pluralistic Preference Optimization · cs.AI · oai · [раньше](2026-10-01.md)
+- 2026-12-24 · [2610.02645](https://arxiv.org/abs/2610.02645) · Performance of Zero-determinant Strategies in Repeated Games without Discounting · physics.soc-ph, cs.MA, cs.SY, eess.SY · oai
+- 2026-12-23 · [2610.02765](https://arxiv.org/abs/2610.02765) · Localized Conformal Safety Monitoring with Vision-Language Models for Autonomous Driving · cs.RO, cs.LG · oai · [раньше](2026-10-02.md)
+- 2026-12-25 · [2610.02827](https://arxiv.org/abs/2610.02827) · MLCommons Jailbreak Benchmark v1.0 · cs.AI · oai · [раньше](2026-10-02.md)
+- 2026-12-24 · [2610.02903](https://arxiv.org/abs/2610.02903) · ViTok: Improving Dense Semantics in AM-RADIO-Style Multi-Teacher Distillation with PHI-S and Masked Image Modelling · cs.CV · oai
+- 2026-12-23 · [2610.03372](https://arxiv.org/abs/2610.03372) · SCAD: Structured Credit Assignment and Distillation for Long-Horizon Agents · cs.LG · oai · [раньше](2026-10-02.md)
+- 2026-12-22 · [2610.03387](https://arxiv.org/abs/2610.03387) · Can We Reuse Rejection Thresholds in Typed Decision Models · cs.AI, cs.CL · [код](https://github.com/luckykevvv/Decision_Model_Benchmark) · oai
+- 2026-12-23 · [2610.03503](https://arxiv.org/abs/2610.03503) · Getting Your Guidance Weights Right in diffusion and flow-matching posterior sampling · cs.LG · oai
+- 2026-12-22 · [2610.03519](https://arxiv.org/abs/2610.03519) · Reasoning Models Are Accurate but Unsound on Identification · cs.AI, cs.CR · oai · [раньше](2026-10-02.md)
+- 2026-12-23 · [2610.03626](https://arxiv.org/abs/2610.03626) · Depth as Time in One-Step Generative Models · cs.AI · oai
+- 2026-12-22 · [2610.04011](https://arxiv.org/abs/2610.04011) · Exploration-Preserving Policy Optimization · cs.AI · oai
+- 2026-12-25 · [2610.04117](https://arxiv.org/abs/2610.04117) · Sharp Convergence and Sample Complexity of Policy Mirror Descent for Average-Reward MDPs · cs.LG, math.OC · oai
+- 2026-12-23 · [2610.04283](https://arxiv.org/abs/2610.04283) · First-Order Steering: Translating Weight Adaptation into Activation Steering · cs.LG, cs.AI, cs.CL · oai
+- 2026-12-24 · [2610.04351](https://arxiv.org/abs/2610.04351) · LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning · cs.CV, cs.GR · oai
+- 2026-12-21 · [2610.04429](https://arxiv.org/abs/2610.04429) · Asking Earns Nothing: Scoring the Decision to Act in BFCL Multi-Turn · cs.AI · [код](https://github.com/YangzeLiu/asking-earns-nothing) · oai · [раньше](2026-10-03.md)
+- 2026-12-22 · [2610.04433](https://arxiv.org/abs/2610.04433) · What Does a Harness Buy? Tokens, Mostly · cs.AI, cs.LG, cs.SE · [код](https://github.com/YangzeLiu/what-does-a-harness-buy) · oai · [раньше](2026-10-03.md)
+- 2026-12-24 · [2610.04454](https://arxiv.org/abs/2610.04454) · One-Step Generation via Riemannian Wasserstein Gradient Flows · cs.LG · oai
+- 2026-12-21 · [2610.04538](https://arxiv.org/abs/2610.04538) · FASTER: Fast Adjoint Stochastic Transport for Endpoint Refinement in Reward-Guided Image Editing · cs.CV · oai
+- 2026-12-24 · [2610.04616](https://arxiv.org/abs/2610.04616) · PerturBot: Breaking Shortcut Priors in Vision-Language-Action Models with Perturbative Training · cs.RO, cs.CV · oai
+- 2026-12-24 · [2610.04620](https://arxiv.org/abs/2610.04620) · Stance Drift: How AI-mediated Communication Distorts Our Message · cs.CL, stat.AP · oai · [раньше](2026-10-03.md)
+- 2026-12-22 · [2610.04784](https://arxiv.org/abs/2610.04784) · RepTC: Representation-Aware Optimization for Efficient Traffic Classification on Edge IoT Devices · cs.NI, cs.LG · oai
+- 2026-12-22 · [2610.04957](https://arxiv.org/abs/2610.04957) · Trinity: One Differentiable Physics for Training, Refining and Scoring Generative Floorplanners · cs.LG, cs.AR · [код](https://github.com/Kohaku-Lab/Trinity) · [код](https://huggingface.co/KBlueLeaf/Trinity) · oai
+- 2026-12-21 · [2610.04966](https://arxiv.org/abs/2610.04966) · BACAM: Behavior-Aware Continual Agent Merging for Multi-Turn Interaction · cs.AI · oai · [раньше](2026-10-04.md)
+- 2026-12-25 · [2610.05240](https://arxiv.org/abs/2610.05240) · Pythia: Toward Foundation World Models for Multimodal Time Series · cs.LG, cs.AI · oai
+- 2026-12-25 · [2610.05269](https://arxiv.org/abs/2610.05269) · A Unified Scaling Law for Time Series Foundation Models · cs.LG · oai · [раньше](2026-10-04.md)
+- 2026-12-24 · [2610.05352](https://arxiv.org/abs/2610.05352) · Rethinking Tabular Foundation Models for Data Stream Classification · cs.LG, cs.AI · oai
+- 2026-12-23 · [2610.05411](https://arxiv.org/abs/2610.05411) · CleanMDM: Clean Motion Diffusion Model for Multimodal Motion Cleanup · cs.CV · oai
+- 2026-12-24 · [2610.05961](https://arxiv.org/abs/2610.05961) · Decomposing Player Action Values in Football: A Dynamic Game Formulation with Successor Features · cs.LG · oai · [раньше](2026-10-05.md)
+- 2026-12-24 · [2610.06195](https://arxiv.org/abs/2610.06195) · Analysis of Hermitian Representations for Prediction on $S^2$ · cs.LG, cs.CV · oai
+- 2026-12-22 · [2610.06329](https://arxiv.org/abs/2610.06329) · Dynamic Minimax Regret Optimization for Robust LLM Post-Training · cs.LG · oai · [раньше](2026-10-05.md)
+- 2026-12-22 · [2610.07031](https://arxiv.org/abs/2610.07031) · Artemis: Geometry-Grounded Multi-Agent Driving World Models with Shared 3D State and Progressive Memory Update · cs.CV · oai · [раньше](2026-10-04.md)
+- 2026-12-22 · [2610.07206](https://arxiv.org/abs/2610.07206) · Energy-Conditioned Noise Schedule and Whitening for Spectral Diffusion · cs.AI, cs.CV, cs.ET · oai
+- 2026-12-22 · [2610.07274](https://arxiv.org/abs/2610.07274) · A Trust Layer for Agent Evaluation · cs.AI · oai · [раньше](2026-10-05.md)
+- 2026-12-23 · [2610.07326](https://arxiv.org/abs/2610.07326) · Localize Any Object in X-Ray Security Scans without Human Annotation · cs.CV · oai
+- 2026-12-22 · [2610.07368](https://arxiv.org/abs/2610.07368) · Byzantine-Tolerant Causal Unicast with Constant Message Space Overhead · cs.DC, cs.DS · oai
+- 2026-12-23 · [2610.07405](https://arxiv.org/abs/2610.07405) · What pass@k Cannot Measure: Evaluating Diversity and Capability Retention after Post-Training · cs.LG · oai
+- 2026-12-21 · [2610.07483](https://arxiv.org/abs/2610.07483) · From Written Response to Dialogue with AI: How Activity Format, Interaction Modality, and Language Impact Student Learning and Participation · cs.HC, cs.CY · oai · [раньше](2026-10-05.md)
+- 2026-12-22 · [2610.07681](https://arxiv.org/abs/2610.07681) · EigenDEXplore: Structured Exploration for Dexterous Manipulation with Human Priors · cs.RO, cs.AI · oai
+- 2026-12-21 · [2610.07737](https://arxiv.org/abs/2610.07737) · Nash Social Welfare for Multi Armed Bandits: Trajectory-wise Expected and High Probability Regret · stat.ML, cs.LG · oai
+- 2026-12-25 · [2610.07868](https://arxiv.org/abs/2610.07868) · CueRator: Discovering and Learning Adaptive Decision Rules for Open-Vocabulary Audio-Visual Event Localization · cs.CV · oai · [раньше](2026-10-06.md)
+- 2026-12-21 · [2610.07883](https://arxiv.org/abs/2610.07883) · ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction · cs.CV · oai
+- 2026-12-25 · [2610.08089](https://arxiv.org/abs/2610.08089) · When Plans Change Answers: Formalizing Cost-Accuracy Optimization for Semantic Queries · cs.DB, cs.AI · oai
+- 2026-12-22 · [2610.08279](https://arxiv.org/abs/2610.08279) · Whose Face Is It Anyway? A Multi-Model Audit of Facial Affect Recognition on Children, and Why the Gap Is the Head, Not the Features · cs.CV · oai
+- 2026-12-24 · [2610.08350](https://arxiv.org/abs/2610.08350) · How Much Planning Is Enough? Reducing Search and Computation in World-Model Planning · cs.RO, cs.AI · oai
+- 2026-12-25 · [2610.08601](https://arxiv.org/abs/2610.08601) · Generative AI translations in high-stakes emergency messaging · cs.CL · oai
+- 2026-12-22 · [2610.08626](https://arxiv.org/abs/2610.08626) · Feature Information Dynamics in Diffusion · stat.ML, cs.AI, cs.LG · oai
+- 2026-12-21 · [2610.08653](https://arxiv.org/abs/2610.08653) · Magnet-Aware Control of Legged Robots · cs.RO · oai
+- 2026-12-23 · [2610.08684](https://arxiv.org/abs/2610.08684) · RenderBench: Benchmarking Render-to-Real Video Transfer with Editable Scene Reconstructions · cs.CV · oai
+- 2026-12-24 · [2610.08970](https://arxiv.org/abs/2610.08970) · HULK: Learning Whole-Body Forceful Loco-Manipulation for Humanoids · cs.RO, cs.LG · oai
+- 2026-12-21 · [2610.09090](https://arxiv.org/abs/2610.09090) · Tucker Bottleneck Attention for Multi-Dimensional Sequence Modeling · cs.LG · oai
+- 2026-12-23 · [2610.09311](https://arxiv.org/abs/2610.09311) · Denoising Blocks, Not Tokens: Efficient Compressed Continuous Diffusion with Branching Token Realization · cs.LG, cs.AI · oai
+- 2026-12-21 · [2610.09317](https://arxiv.org/abs/2610.09317) · SAREO-FM: Decoupled Semantic Supervision for SAR-EO Foundation Models · cs.CV · oai
+- 2026-12-25 · [2610.09355](https://arxiv.org/abs/2610.09355) · BraVista: A Visual Language Framework for Multi-Task EEG Decoding · cs.LG, cs.AI, cs.CV · oai · [раньше](2026-10-07.md)
+- 2026-12-22 · [2610.09552](https://arxiv.org/abs/2610.09552) · Constitution-Guided Watermarking · cs.CR, cs.CL, cs.LG · oai · [раньше](2026-10-07.md)
+- 2026-12-22 · [2610.09679](https://arxiv.org/abs/2610.09679) · CERO: Where and When to Allocate Rollouts for RL Post-Training · cs.LG, cs.AI · oai
+- 2026-12-23 · [2610.09920](https://arxiv.org/abs/2610.09920) · Your Index Is the Document: Inverting Multi-Vector Visual Document Retrieval Indices · cs.IR, cs.CL, cs.CV · [код](https://github.com/Ryenhails/mv-inversion) · oai · [раньше](2026-10-07.md)
+- 2026-12-21 · [2610.10183](https://arxiv.org/abs/2610.10183) · VideoEvolve: Co-Evolving Memory and Retrieval for Long Video Understanding · cs.CV, cs.AI · oai · [раньше](2026-10-07.md)
+- 2026-12-22 · [2610.10278](https://arxiv.org/abs/2610.10278) · Neural Sampling with Reweighted Normalizing Flows via the Wasserstein--Fisher--Rao JKO Scheme · math.NA, cs.LG, cs.NA, math.PR, stat.ML · oai
+- 2026-12-22 · [2610.10374](https://arxiv.org/abs/2610.10374) · TaoD2C-Bench: Benchmarking MLLMs for Industrial UI Code Generation Beyond Visual Fidelity · cs.SE, cs.AI · oai · [раньше](2026-10-07.md)
+- 2026-12-25 · [2610.10384](https://arxiv.org/abs/2610.10384) · OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework · cs.RO · oai · [раньше](2026-10-07.md)
+- 2026-12-22 · [2610.10408](https://arxiv.org/abs/2610.10408) · Globally Optimal Correspondence-Free Planar Point Set Alignment · cs.CV, cs.CG, cs.LG, cs.RO, math.OC · oai
+- 2026-12-25 · [2610.10473](https://arxiv.org/abs/2610.10473) · Label-free cell counting and viability prediction with brightfield imaging and deep learning · cs.CV, q-bio.CB · oai · [раньше](2026-10-07.md)
+- 2026-12-23 · [2610.10563](https://arxiv.org/abs/2610.10563) · SLVR: Structured Latent Visual Reasoning via Human-like Reasoning Flows · cs.CV, cs.AI · oai
+- 2026-12-21 · [2610.10832](https://arxiv.org/abs/2610.10832) · MotherTree: Meta-learning on synthetic data improves gradient-based decision tree training · cs.LG · oai
+- 2026-12-22 · [2610.10855](https://arxiv.org/abs/2610.10855) · OmniHOI: Dexterous Hand-Object Interaction from Monocular Human Video · cs.RO · oai · [раньше](2026-10-07.md)
+- 2026-12-24 · [2610.10897](https://arxiv.org/abs/2610.10897) · Gen-PINNs: Synergistic Generative Adversarial Physics Informed Neural Networks for non-linear PDEs · cs.LG, physics.comp-ph, physics.flu-dyn · oai
+- 2026-12-24 · [2610.11019](https://arxiv.org/abs/2610.11019) · Mid-Training Language Models on Raw Video · cs.CV, cs.AI, cs.LG · oai · [раньше](2026-10-08.md)
+- 2026-12-24 · [2610.11152](https://arxiv.org/abs/2610.11152) · Do LLMs Learn from Rewards in Context? : Rethinking the role of reward in In-Context RL · cs.LG, cs.CL · oai · [раньше](2026-10-08.md)
+- 2026-12-22 · [2610.11175](https://arxiv.org/abs/2610.11175) · Higher-Order Action Supervision Makes A Strong Policy Class · cs.RO, cs.AI · oai
+- 2026-12-22 · [2610.11257](https://arxiv.org/abs/2610.11257) · Residual spectral instabilities in representation learning · cs.LG, cond-mat.stat-mech · oai
+- 2026-12-25 · [2610.11332](https://arxiv.org/abs/2610.11332) · ReCal: Calibrating Structured Pruning for On-Policy Distillation Recovery · cs.CL · oai · [раньше](2026-10-08.md)
+- 2026-12-24 · [2610.11437](https://arxiv.org/abs/2610.11437) · Edit Who Speaks, Control How They Speak: Global Timbre Editing and Local Instruction Control for TTS · cs.SD, eess.AS · oai
+- 2026-12-22 · [2610.11456](https://arxiv.org/abs/2610.11456) · SpikeSSL: A Universal Spike Inference Framework with Dynamics-Informed State-Space Layers · cs.AI · oai
+- 2026-12-22 · [2610.11479](https://arxiv.org/abs/2610.11479) · Conditional Residual Prediction: Improving Autoregressive Video Diffusion without a Bidirectional Teacher · cs.CV, cs.AI, cs.LG · oai
+- 2026-12-25 · [2610.11770](https://arxiv.org/abs/2610.11770) · From Video Clips to Trajectory: Sora100K for AI-Native Video Creation · cs.CV · oai · [раньше](2026-10-08.md)
+- 2026-12-22 · [2610.11948](https://arxiv.org/abs/2610.11948) · When History Helps and Hurts: Selective History Use across Multimodal Turns · cs.CL · oai
+- 2026-12-23 · [2610.12010](https://arxiv.org/abs/2610.12010) · PulseBound: Future-Beat State Forecasting Under an Explicit Information Boundary · cs.AI · oai
+- 2026-12-22 · [2610.12061](https://arxiv.org/abs/2610.12061) · When Should Agents Think? Adaptive Reasoning via Cross-Turn Estimation · cs.AI, cs.CL · oai · [раньше](2026-10-08.md)
+- 2026-12-25 · [2610.12095](https://arxiv.org/abs/2610.12095) · DVLA-RL++: Dual-Level Vision-Language Alignment with Reinforcement Learning Gating for Few-Shot Learning · cs.CV, cs.LG · oai
+- 2026-12-22 · [2610.12368](https://arxiv.org/abs/2610.12368) · LiteNWM: Efficient Latent World Models for Onboard Visual Navigation in the Wild · cs.RO · oai
+- 2026-12-25 · [2610.12495](https://arxiv.org/abs/2610.12495) · KairosFM: Toward a Byte-Level Foundation Model for Every Modality · cs.LG, cs.AI, cs.CL · oai
+- 2026-12-21 · [2610.12572](https://arxiv.org/abs/2610.12572) · DiffusionART: Efficient, Stable and Scalable Reinforcement of Diffusion Models · cs.LG · [код](https://github.com/vanzll/DiffusionART) · oai
+- 2026-12-25 · [2610.12755](https://arxiv.org/abs/2610.12755) · Generative AI Steering and Human Authoring: Complementary Search-as-Learning Scaffolds in Cross-Session Aggregated Academic Search · cs.HC · oai
+- 2026-12-25 · [2610.12899](https://arxiv.org/abs/2610.12899) · A Lightweight Velocity Correction Framework for Improving Instruction Following in Few-Step Text-to-Image Generation · cs.CV · oai
+- 2026-12-22 · [2610.12939](https://arxiv.org/abs/2610.12939) · Surfing the Activation Wave: Analyzing the Information and Geometry of LLM Hidden States for Speculative Decoding · cs.CL, cs.AI · oai · [раньше](2026-10-09.md)
+- 2026-12-22 · [2610.13225](https://arxiv.org/abs/2610.13225) · ReSFlow: Rectifying Categorical Flows on Statistical Manifolds for One-Step Generation · cs.LG, cs.AI · oai
+- 2026-12-24 · [2610.13376](https://arxiv.org/abs/2610.13376) · EndoRSI: Physical-Evidence-Driven Recursive Improvement of Endoscopic Robot Policies · cs.RO · oai · [раньше](2026-10-09.md)
+- 2026-12-21 · [2610.13435](https://arxiv.org/abs/2610.13435) · PPG-Bench: A Unified Benchmark for PPG Foundation Models · cs.LG · oai
+- 2026-12-22 · [2610.13521](https://arxiv.org/abs/2610.13521) · Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation · cs.AI · oai
+- 2026-12-24 · [2610.13630](https://arxiv.org/abs/2610.13630) · Multi-Stream Attention Residuals · cs.CL, cs.CV · oai
+- 2026-12-24 · [2610.13755](https://arxiv.org/abs/2610.13755) · Matched-Context Group Policy Optimization for LLM Agent Training · cs.LG, cs.AI · oai · [раньше](2026-10-09.md)
+- 2026-12-25 · [2610.13941](https://arxiv.org/abs/2610.13941) · Images Talk Back: Guiding MMDiTs by Suppressing Image-to-Text Feedback · cs.CV · [код](https://github.com/yeung-lab/SFG) · oai
+- 2026-12-24 · [2610.13959](https://arxiv.org/abs/2610.13959) · LACRM: LLM-Guided Mining of Directed Advertiser Competition Relationships in E-Commerce Advertising · cs.LG · oai
+- 2026-12-22 · [2610.14000](https://arxiv.org/abs/2610.14000) · VH-GPO: Verified Handoff for LLM Agent Reinforcement Learning · cs.LG, cs.AI · oai
+- 2026-12-24 · [2610.14001](https://arxiv.org/abs/2610.14001) · PreSO: Privileged Representation Isolation for On-Policy Self-Distillation · cs.LG, cs.AI · oai
+- 2026-12-22 · [2610.14097](https://arxiv.org/abs/2610.14097) · A Physics-Informed Hybrid Inverse Machine Learning Framework for High-Dimensional Sparse Recipe Reconstruction · cs.LG · oai
+- 2026-12-22 · [2610.14365](https://arxiv.org/abs/2610.14365) · ConformalGuard: False-Positive-Controlled Action Gating for LM Classifiers · cs.LG · [код](https://github.com/bishnubista/conformalguard-colm-2026) · oai
+- 2026-12-25 · [2610.14539](https://arxiv.org/abs/2610.14539) · FDE-Bench: Evaluating End-to-End Delivery from Underspecified Real-World Business Requests · cs.AI, cs.MA · oai · [раньше](2026-10-10.md)
+- 2026-12-21 · [2610.14547](https://arxiv.org/abs/2610.14547) · A Self-Defining Operator for Distributed Applications · cs.DC, cs.AI · oai · [раньше](2026-10-10.md)
+- 2026-12-22 · [2610.14624](https://arxiv.org/abs/2610.14624) · EarthAlign: Learning Language-Aligned Representations of Earth System Data · cs.CV, cs.AI, cs.LG · oai · [раньше](2026-10-10.md)
+- 2026-12-22 · [2610.14626](https://arxiv.org/abs/2610.14626) · TagBO: LLM-Driven Task-Aware Graph Bayesian Optimization for Scientific Discovery · cs.LG · oai · [раньше](2026-10-10.md)
+- 2026-12-25 · [2610.14672](https://arxiv.org/abs/2610.14672) · EG-Sparse: Entropy-Guided Sparse Attention for Video Diffusion Transformers · cs.CV · oai
+- 2026-12-22 · [2610.14704](https://arxiv.org/abs/2610.14704) · PRISM: Precision Forcing for Generalist Vision-Language-Action Policies · cs.RO · oai · [раньше](2026-10-10.md)
+- 2026-12-24 · [2610.14915](https://arxiv.org/abs/2610.14915) · WorkBorne: Discovering Agentic Tasks from Real-World Artifact Transitions · cs.AI, cs.CL · oai · [раньше](2026-10-10.md)
+- 2026-12-21 · [2610.15324](https://arxiv.org/abs/2610.15324) · TempoKV: Predictive KV Cache Quantization for Autoregressive Video Generation · cs.CV · oai · [раньше](2026-10-11.md)
+- 2026-12-22 · [2610.15428](https://arxiv.org/abs/2610.15428) · Pessimistic Latent Task-aware Optimization for Robust Offline Meta-Reinforcement Learning · cs.LG, cs.AI · oai
+- 2026-12-22 · [2610.15449](https://arxiv.org/abs/2610.15449) · Hidden in Plain Sight: Advancing Harmful Content Understanding via Perception-Aware Adversarial Self-Play · cs.AI, cs.CL · oai · [раньше](2026-10-11.md)
+- 2026-12-23 · [2610.15467](https://arxiv.org/abs/2610.15467) · Semantic Saliency from Visual Language Model Scene Understanding Maps · cs.CV · oai · [раньше](2026-10-11.md)
+- 2026-12-25 · [2610.15512](https://arxiv.org/abs/2610.15512) · Structured Stateful Relational Scripts with a High-Quality Dataset for Multi-Shot Audio-Visual Video Generation · cs.CV · oai
+- 2026-12-22 · [2610.15522](https://arxiv.org/abs/2610.15522) · GNFormer: Gaussian Neural Field Transformer for Efficient Camera-based Occupancy Prediction · cs.RO, cs.CV · [код](https://github.com/GCChen97/gnformer4occ) · oai
+- 2026-12-22 · [2610.15529](https://arxiv.org/abs/2610.15529) · How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems · cs.AI · oai · [раньше](2026-10-11.md)
+- 2026-12-22 · [2610.15919](https://arxiv.org/abs/2610.15919) · RINO: Renormalization Group Distillation with No Labels · hep-ex, cs.AI · oai
+- 2026-12-22 · [2610.15922](https://arxiv.org/abs/2610.15922) · When to Synchronize, How Much to Repair: Cache Control for Autoregressive Video Diffusion · cs.CV, cs.LG · oai
+- 2026-12-25 · [2610.16516](https://arxiv.org/abs/2610.16516) · Intent-Triggered Anchoring for Multi-Token Format Units in Parallel Decoding of Diffusion Language Models · cs.CL · oai
+- 2026-12-23 · [2610.16559](https://arxiv.org/abs/2610.16559) · Scalable Identification of Physics-Based and Neural Dynamics from Partial Measurements · eess.SY, cs.LG, cs.SY, math.OC · [код](https://github.com/YiboFrankZhou/Scalable-PEM-MHE) · oai
+- 2026-12-24 · [2610.16879](https://arxiv.org/abs/2610.16879) · EviStress: Evidence Stress Learning for Generalizable Face Forgery Detection with Textual Explanations · cs.CV · oai · [раньше](2026-10-12.md)
+- 2026-12-23 · [2610.16892](https://arxiv.org/abs/2610.16892) · Barycentric Guidance: Turning Foundation Image Editors into Continuous Affective Controllers · cs.CV, cs.LG · oai
+- 2026-12-22 · [2610.17141](https://arxiv.org/abs/2610.17141) · MARS: Systematic Multi-Level Acceleration for World Action Models · cs.CV · oai
+- 2026-12-22 · [2610.17197](https://arxiv.org/abs/2610.17197) · Regenerative Coding: Deleting Code Without Losing Knowledge? A Case Study with babregen and Local Small Language Models · cs.SE, cs.AI · oai · [раньше](2026-10-12.md)
+- 2026-12-21 · [2610.17306](https://arxiv.org/abs/2610.17306) · Calibrating LLM Explanations to Human Decisions with Reinforcement Learning · cs.HC, cs.LG · oai · [раньше](2026-10-12.md)
+- 2026-12-22 · [2610.17686](https://arxiv.org/abs/2610.17686) · Test-time Context Encoding · cs.CL, cs.LG · oai · [раньше](2026-10-13.md)
+- 2026-12-22 · [2610.17953](https://arxiv.org/abs/2610.17953) · Agent-Reflex: Teaching Language Agents to Act Reflectively · cs.CL · oai · [раньше](2026-10-13.md)
+- 2026-12-23 · [2610.18098](https://arxiv.org/abs/2610.18098) · Exact Verification of Final-Layer Spectral Edits for Fixed Token Contrasts · cs.LG · oai · [раньше](2026-10-13.md)
+- 2026-12-22 · [2610.18123](https://arxiv.org/abs/2610.18123) · MARTS: A Modular Agricultural Robot for Targeted Spraying of Diseased Tomato Plants in Greenhouses · cs.RO · oai · [раньше](2026-10-13.md)
+- 2026-12-22 · [2610.18305](https://arxiv.org/abs/2610.18305) · AffectWorld: Benchmarking Emotion-Driven Future World Prediction · cs.CV, cs.AI · oai · [раньше](2026-10-13.md)
+- 2026-12-25 · [2610.18435](https://arxiv.org/abs/2610.18435) · How Well Do LLMs Perform in Peer Review? Evidence from Accounting and Finance · q-fin.GN, cs.AI · oai · [раньше](2026-10-13.md)
+- 2026-12-22 · [2610.18494](https://arxiv.org/abs/2610.18494) · Task-evoked eye movements as candidate digital biomarkers of depression severity in adolescents and young adults · eess.SP, cs.AI · oai
+- 2026-12-22 · [2610.18688](https://arxiv.org/abs/2610.18688) · RSIgen: Learning What to Improve in Agentic Visual Generation · cs.CV · oai · [раньше](2026-10-13.md)
+- 2026-12-24 · [2610.18733](https://arxiv.org/abs/2610.18733) · Neural Block-wise Auto-exposure for Single-Shot High Dynamic Range Imaging · cs.CV · oai
+- 2026-12-23 · [2610.18738](https://arxiv.org/abs/2610.18738) · Enabling Token-wise Importance Sampling in Off-Policy RLVR with Proximal KL Regularization · cs.LG · oai
+- 2026-12-24 · [2610.18789](https://arxiv.org/abs/2610.18789) · Trust Before Autonomy: Evaluating Earth Observation Agents for Crisis Response · cs.CV, cs.CY · oai · [раньше](2026-10-13.md)
+- 2026-12-23 · [2610.18822](https://arxiv.org/abs/2610.18822) · EgoMatrix: Physically Faithful Dexterous Robot Demonstrations from Egocentric Human Videos · cs.RO · oai · [раньше](2026-10-13.md)
+- 2026-12-25 · [2610.18886](https://arxiv.org/abs/2610.18886) · Physics-Guided Multi-Fidelity Surrogate Modeling for Natural Supercavity Geometry of an Axisymmetric Conical Cavitator · physics.comp-ph, cs.LG · oai
+- 2026-12-22 · [2610.19020](https://arxiv.org/abs/2610.19020) · Discrete Diffusion Models are Minimax Optimal Under Sparsity · stat.ML, cs.LG · oai
+- 2026-12-21 · [2610.19080](https://arxiv.org/abs/2610.19080) · Backpropagating Verifier Rewards Through Continuous Flow Language Models · cs.LG · oai
+- 2026-12-25 · [2610.19553](https://arxiv.org/abs/2610.19553) · Speaking Longer Than Learned: Training-Free Long-Form Generation for Full-Stream Text-to-Speech · cs.SD · oai · [раньше](2026-10-14.md)
+- 2026-12-24 · [2610.19795](https://arxiv.org/abs/2610.19795) · StateCraft: Augmenting Video World Models with Abstract-State Reasoning · cs.CV, cs.AI, cs.LG · oai · [раньше](2026-10-14.md)
+- 2026-12-23 · [2610.20071](https://arxiv.org/abs/2610.20071) · Rethinking Prediction Horizons in MeanFlow Sampling · cs.LG, cs.AI · oai
+- 2026-12-23 · [2610.20137](https://arxiv.org/abs/2610.20137) · StreamErase: Towards Ultra-Fast Streaming Video Erasing · cs.CV · oai · [раньше](2026-10-14.md)
+- 2026-12-24 · [2610.20417](https://arxiv.org/abs/2610.20417) · Evaluating Confidence Scores for LLM Entity Extraction from Cyber Threat Reports · cs.CL, cs.AI · oai · [раньше](2026-10-14.md)
+- 2026-12-22 · [2610.20610](https://arxiv.org/abs/2610.20610) · Can Learning to Answer Spatial Questions Improve Novel-View Generation? · cs.CV · oai
+- 2026-12-22 · [2610.20914](https://arxiv.org/abs/2610.20914) · Recursive Offline Distillation via Entropy Gain Sampling and Answer Mixing · cs.LG · oai · [раньше](2026-10-14.md)
+- 2026-12-21 · [2610.21125](https://arxiv.org/abs/2610.21125) · NPO: Noise-Space Reward Alignment for Few-Step Generative Models · cs.LG · oai
+- 2026-12-21 · [2610.21129](https://arxiv.org/abs/2610.21129) · Sparse Attention for Video Generation Acceleration via Growing Sparsity and Reduced Search · cs.CV · oai
+- 2026-12-22 · [2610.21190](https://arxiv.org/abs/2610.21190) · ControlFlow3D: Distilling Multi-View Knowledge into Latent Flow Matching for Point Cloud Upsampling · cs.CV · oai
+- 2026-12-25 · [2610.21345](https://arxiv.org/abs/2610.21345) · OpCredit: Operation-Aware Policy Learning for Agentic Knowledge Graph Question Answering · cs.CL · oai · [раньше](2026-10-15.md)
+- 2026-12-23 · [2610.21370](https://arxiv.org/abs/2610.21370) · Same Target, Different Origins: Aligning Latent Rollout for Consistent PDE Emulation · cs.LG · oai
+- 2026-12-22 · [2610.21380](https://arxiv.org/abs/2610.21380) · Perception or Reasoning? Diagnosing and Tackling Reinforcement Learning Bottlenecks in VLMs · cs.CV · oai · [раньше](2026-10-15.md)
+- 2026-12-25 · [2610.21480](https://arxiv.org/abs/2610.21480) · Kolmogorov-Arnold Networks: Curse of Dimensionality and Structural Bias · cs.LG · [код](https://github.com/Musicath/kan-cod-experiments) · oai
+- 2026-12-25 · [2610.21527](https://arxiv.org/abs/2610.21527) · Activation-Adjacent Layer Normalization: Effects on Approximation Power · cs.LG · oai
+- 2026-12-21 · [2610.21642](https://arxiv.org/abs/2610.21642) · SCMerge: Spatial-Consistency-Aware Token Pair Merging for Efficient Semantic Segmentation · cs.CV · oai
+- 2026-12-25 · [2610.21739](https://arxiv.org/abs/2610.21739) · Reliable Knowledge Acquisition for Continual Learning Agents · cs.CL, cs.AI, cs.LG · oai · [раньше](2026-10-15.md)
+- 2026-12-23 · [2610.21795](https://arxiv.org/abs/2610.21795) · Single-stage joint diffusion of sky images and clear-sky index for probabilistic ultra-short-term solar irradiance forecasting · cs.CV, cs.LG, cs.SY, eess.SY · oai
+- 2026-12-23 · [2610.21881](https://arxiv.org/abs/2610.21881) · Learning Lean Feedback for Efficient Proof-Candidate Evaluation on GPUs · cs.LG · oai
+- 2026-12-23 · [2610.22057](https://arxiv.org/abs/2610.22057) · CBF-Based Control Allocation for Omnidirectional Tiltrotor Aerial Robots · cs.RO · oai
+- 2026-12-22 · [2610.22139](https://arxiv.org/abs/2610.22139) · Are You Sure Your LLM Is Sure? Repairing and Auditing Confidence · cs.AI · oai · [раньше](2026-10-15.md)
+- 2026-12-22 · [2610.22143](https://arxiv.org/abs/2610.22143) · FALCON: FPGA-Accelerated Latency-Certifiable Occupancy Networks for Camera-Based Autonomous Driving · cs.CV · oai
+- 2026-12-24 · [2610.22297](https://arxiv.org/abs/2610.22297) · Private Retrieval Augmented Generation via Random Projection · cs.AI, cs.CR · oai · [раньше](2026-10-15.md)
+- 2026-12-23 · [2610.22342](https://arxiv.org/abs/2610.22342) · Spark-0: Scaling Spatially Aligned Tactile Pretraining for Robot Dexterous Manipulation · cs.RO · oai
+- 2026-12-22 · [2610.23056](https://arxiv.org/abs/2610.23056) · Can LLM Agents Communicate Without Autoregression? Thought Blocks for Latent Multi-Agent Collaboration · cs.MA · oai · [раньше](2026-10-16.md)
+- 2026-12-25 · [2610.23060](https://arxiv.org/abs/2610.23060) · Same Person, Different Advice: A Test-Retest Benchmark for LLM Financial Advisers · cs.CL, cs.CY · [код](https://github.com/soovadeep/financial-advice-wobble) · oai · [раньше](2026-10-16.md)
+- 2026-12-23 · [2610.23085](https://arxiv.org/abs/2610.23085) · Rethinking GRPO for Large Reasoning Model Safety Alignment · cs.AI · oai · [раньше](2026-10-16.md)
+- 2026-12-22 · [2610.23242](https://arxiv.org/abs/2610.23242) · A Mixture-Gated Theory of Anisotropic Representation Dynamics in Transformers · cs.LG · oai
+- 2026-12-23 · [2610.23293](https://arxiv.org/abs/2610.23293) · SkyAgent: Revisable Target Memory for Continuous Aerial Search · cs.RO · oai
+- 2026-12-24 · [2610.23334](https://arxiv.org/abs/2610.23334) · LAW: Unifying Language, Action, and World Modeling for Agentic Physical Intelligence · cs.RO · oai · [раньше](2026-10-16.md)
+- 2026-12-21 · [2610.23469](https://arxiv.org/abs/2610.23469) · When Evidence Vanishes: Distilling Visual-Evidence Dependency in Medical Vision-Language Models · cs.CV · oai · [раньше](2026-10-16.md)
+- 2026-12-22 · [2610.23577](https://arxiv.org/abs/2610.23577) · CLEAR: Cooperative Latent Flow for Visual Counterfactual Explanations with Accurate Region Preservation · cs.CV · oai · [раньше](2026-10-16.md)
+- 2026-12-25 · [2610.23721](https://arxiv.org/abs/2610.23721) · Recognizing Study Lineage Is Not Enough: Over-Crediting Same-Trial Evidence in LLM-Based Medical Verification · cs.CL · oai · [раньше](2026-10-16.md)
+- 2026-12-21 · [2610.23898](https://arxiv.org/abs/2610.23898) · RhinoNet: Unsupervised Learning for Phenoscaping and Generation of High Dimensional Point Clouds · cs.CV · oai
+- 2026-12-23 · [2610.23909](https://arxiv.org/abs/2610.23909) · When the Editing Intent Is Split: A Cross-Modal Jailbreak Attack for Large Image Editing Models · cs.CV, cs.AI · oai
+- 2026-12-21 · [2610.24207](https://arxiv.org/abs/2610.24207) · Navigating Deception on Gay Dating Apps: A Qualitative Study of Users' Experiences, Verification Strategies, and Community Knowledge in China · cs.HC · oai
+- 2026-12-21 · [2610.24215](https://arxiv.org/abs/2610.24215) · "You Already Have Me--Why Do You Still Use Blued?" How Gay Dating Apps Shape Intimate Relationships Among Chinese Gay Men · cs.HC · oai
+- 2026-12-25 · [2610.24301](https://arxiv.org/abs/2610.24301) · Torch-DPhys: Integrating Differentiable Physics Components into the MOOSE Framework · cs.LG · oai
+- 2026-12-22 · [2610.24481](https://arxiv.org/abs/2610.24481) · DuoLM: Fast and Effective Personalized Recommendation with Language Models · cs.IR · oai · [раньше](2026-10-17.md)
+- 2026-12-22 · [2610.24738](https://arxiv.org/abs/2610.24738) · Editing Images into Reusable Layers via Compositional Edit-Prior Distillation · cs.CV · oai
+- 2026-12-23 · [2610.24747](https://arxiv.org/abs/2610.24747) · EndoVLA-OOV: Language-Conditioned Out-of-View Target Acquisition in Robotic Endoscopy · cs.RO · oai
+- 2026-12-22 · [2610.24766](https://arxiv.org/abs/2610.24766) · ECHO: Efficient Causal Self-Recursion Beyond Auxiliary Multi-Token Prediction · cs.CL · oai
+- 2026-12-22 · [2610.24767](https://arxiv.org/abs/2610.24767) · DialogMem: Evaluating Dialogue-Grounded Embodied Memory in 3D Environments · cs.AI · [код](https://github.com/statjuns2/DialogMem) · oai · [раньше](2026-10-17.md)
+- 2026-12-23 · [2610.24957](https://arxiv.org/abs/2610.24957) · Revealing what benchmark scores hide: Jointly measuring the breadth and reliability of LLM capabilities using accessibility profiles · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-10-18.md)
+- 2026-12-22 · [2610.25519](https://arxiv.org/abs/2610.25519) · ATEST: Resource-Aware Adaptive Self-Consistency for Efficient Sampling in LLM Reasoning · cs.LG, cs.AI, cs.CL, cs.DC, cs.PF · oai · [раньше](2026-10-18.md)
+- 2026-12-23 · [2610.25612](https://arxiv.org/abs/2610.25612) · Curriculum Learning Teaches LLMs Long-Horizon Implicit Reasoning, Up To A Limit · cs.LG, cs.CL · oai · [раньше](2026-10-19.md)
+- 2026-12-25 · [2610.25844](https://arxiv.org/abs/2610.25844) · SWIFT: Self-guided Weak-to-strong dIFfusion models via Target extrapolation · cs.LG, cs.AI, cs.CV · oai
+- 2026-12-23 · [2610.25879](https://arxiv.org/abs/2610.25879) · Cling: Supporting Cross-Page Coordination with Human-Directed, In-Situ, and Small-Step Automation · cs.HC · oai · [раньше](2026-10-19.md)
+- 2026-12-21 · [2610.25893](https://arxiv.org/abs/2610.25893) · Motor compound fault diagnosis using an attention-based cross-talk architecture · cs.AI, cs.LG · oai
+- 2026-12-25 · [2610.25991](https://arxiv.org/abs/2610.25991) · Map-Distribution Mixture-of-Experts for Multi-Agent Pathfinding · cs.AI · oai · [раньше](2026-10-19.md)
+- 2026-12-23 · [2610.26339](https://arxiv.org/abs/2610.26339) · Large-scale biomedical RAG: Corpus scaling, document representation, and efficiency trade-offs · cs.CL, cs.AI, cs.IR · [код](https://github.com/hitz-zentroa/biomedical-rag-scaling) · [код](https://github.com/hitz-zentroa/qa-to-mcqa) · oai · [раньше](2026-10-19.md)
+- 2026-12-22 · [2610.26438](https://arxiv.org/abs/2610.26438) · Fake News, Real Crashes: Information Injection Attacks on LLM Financial Trading Agents · cs.CR, cs.AI · oai · [раньше](2026-10-19.md)
+- 2026-12-21 · [2610.26507](https://arxiv.org/abs/2610.26507) · Learn the Task, Not the Schedule: Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning · cs.RO, cs.AI, cs.LG · [код](https://github.com/MINT-SJTU/CTR) · oai
+- 2026-12-24 · [2610.26558](https://arxiv.org/abs/2610.26558) · MRI Reconstruction Risk Estimation from Inference Dynamics · cs.CV · oai
+- 2026-12-24 · [2610.26801](https://arxiv.org/abs/2610.26801) · Mise-en-Video: Fine-Grained 3D Control for Multi-Shot Video Generation · cs.CV, cs.AI · oai
+- 2026-12-24 · [2610.26825](https://arxiv.org/abs/2610.26825) · MemT-1.0: Towards Memory-Native Evolution · cs.CL, cs.LG · oai · [раньше](2026-10-19.md)
+- 2026-12-23 · [2610.26826](https://arxiv.org/abs/2610.26826) · RefCraft: Benchmarking Visual-Reference-Conditioned Agentic Generation through Web Development · cs.CL, cs.AI, cs.CV · oai · [раньше](2026-10-19.md)
+- 2026-12-24 · [2610.26910](https://arxiv.org/abs/2610.26910) · Memory Internalization via Test-Time Training for Long-Video Understanding · cs.CV · oai · [раньше](2026-10-17.md)
+- 2026-12-25 · [2610.27921](https://arxiv.org/abs/2610.27921) · Quantum-JEPA: Quantum Born Priors for Latent-Action JEPA World Models · cs.AI · oai · [раньше](2026-10-20.md)
+- 2026-12-24 · [2610.27943](https://arxiv.org/abs/2610.27943) · Near-Duplicate Image Selection Transfers Preferences in Vision-Language Models · cs.LG, cs.CV · oai · [раньше](2026-10-20.md)
+- 2026-12-23 · [2610.27946](https://arxiv.org/abs/2610.27946) · Decoupling Action from Egocentric Observation for World Simulation · cs.CV · [код](https://github.com/mayuelala/EgoACT) · oai
+- 2026-12-21 · [2610.28166](https://arxiv.org/abs/2610.28166) · Reasoning as a Distribution: Generative Plan Latents for Vision-Language-Action Models · cs.RO · oai · [раньше](2026-10-20.md)
+- 2026-12-25 · [2610.28444](https://arxiv.org/abs/2610.28444) · EvaOmni: An Evidence-Grounded Benchmark for Audio-Visual Reasoning · cs.CV · oai · [раньше](2026-10-20.md)
+- 2026-12-22 · [2610.28455](https://arxiv.org/abs/2610.28455) · A Bochner Weitzenböck Decomposition for Cellular Sheaf Laplacians, Curvature and Neural Sheaf Diffusion · cs.CG, cs.LG · oai
+- 2026-12-22 · [2610.28458](https://arxiv.org/abs/2610.28458) · LocaLeJEPA: Maximum Entropy Representations under Geometric Priors · cs.LG, cs.CV · oai
+- 2026-12-22 · [2610.28502](https://arxiv.org/abs/2610.28502) · GazeLens for Efficient Egocentric Video Question Answering with Simple Gaze-Driven Adaptive Token Reduction · cs.CV · oai · [раньше](2026-10-20.md)
+- 2026-12-24 · [2610.28644](https://arxiv.org/abs/2610.28644) · MultiphaseHUB for Evidence-Grounded Metadata Curation and Task-Aware Compression of Multiphase Data · cs.DL · oai
+- 2026-12-25 · [2610.29158](https://arxiv.org/abs/2610.29158) · SICAF: Time-Varying Focus Bottleneck for Self-Supervised Event-Based Optical Flow with Spiking Neural Network · cs.CV · oai · [раньше](2026-10-21.md)
+- 2026-12-25 · [2610.29467](https://arxiv.org/abs/2610.29467) · PreCoMem: Predictive Cognitive Memory for Self-Evolving Long-Term Dialogue Agents · cs.AI · oai · [раньше](2026-10-21.md)
+- 2026-12-22 · [2610.29988](https://arxiv.org/abs/2610.29988) · Enumeration-based Triangle Counting on GPUs · cs.DC · oai
+- 2026-12-22 · [2610.30114](https://arxiv.org/abs/2610.30114) · The End of Consensus Research? · cs.DC, cs.AI · oai · [раньше](2026-10-21.md)
+- 2026-12-25 · [2610.30196](https://arxiv.org/abs/2610.30196) · Differentially Private Synthetic Data via Generalized Moment Matching · stat.ML, cs.IT, cs.LG, math.IT, math.PR, math.ST, stat.TH · oai
+- 2026-12-23 · [2610.30495](https://arxiv.org/abs/2610.30495) · From Prose to Properties: Testing Research Claims with ARATest for Agent-Native Science · cs.AI, cs.SE · [код](https://github.com/ARA-Labs/aratest) · oai · [раньше](2026-10-21.md)
+- 2026-12-24 · [2610.30851](https://arxiv.org/abs/2610.30851) · ADAPT for Science: A Multi-Agent System for Self-Evolving Scientific Optimization · cs.AI, cs.MA, physics.optics · oai · [раньше](2026-10-22.md)
+- 2026-12-25 · [2610.31105](https://arxiv.org/abs/2610.31105) · Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems · cs.AI · oai · [раньше](2026-10-22.md)
+- 2026-12-24 · [2610.31305](https://arxiv.org/abs/2610.31305) · Cola2: Co-Adaptive Hierarchical Language Modeling with Continuous Semantic Compression and Balanced Discrete Generation · cs.CL · oai
+- 2026-12-25 · [2610.31724](https://arxiv.org/abs/2610.31724) · Operationalising Weaker Faithfulness: Recovery, Ambiguity and Computational Limits · stat.ME, cs.LG, stat.ML · oai · [раньше](2026-10-22.md)
+- 2026-12-22 · [2610.31932](https://arxiv.org/abs/2610.31932) · MICE to Meet You: From Re-ranking Only to End-to-End Retrieval · cs.IR · [код](https://github.com/xpmir/mice) · oai
+- 2026-12-22 · [2610.32177](https://arxiv.org/abs/2610.32177) · $Ψ$-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model · cs.AI, cs.CV, cs.LG · oai · [раньше](2026-10-23.md)
+- 2026-12-23 · [2610.32381](https://arxiv.org/abs/2610.32381) · UniWorld: Stateful Depth-Conditioned Rendering and Synchronized Continuation for Visual World Models · cs.CV · oai · [раньше](2026-10-23.md)
+- 2026-12-25 · [2610.32459](https://arxiv.org/abs/2610.32459) · MDMR-Bench: A Multi-Dimensional Benchmark for Multi-Reference Image Generation · cs.CV · oai
+- 2026-12-22 · [2610.32866](https://arxiv.org/abs/2610.32866) · Interpretable sparse fine-tuning with TopKLoRA enables faithful circuit discovery · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-10-23.md)
+- 2026-12-23 · [2610.32961](https://arxiv.org/abs/2610.32961) · Robotic Optical Coherence Tomography-Guided Geometric Modeling of Soft Tissue: 3D Representations for Data-Driven Closed-Loop Shape Control · cs.RO · oai
+- 2026-12-25 · [2610.33005](https://arxiv.org/abs/2610.33005) · OpenEBFM: Energy-based Foundation Models Are Scalable Architecture · cs.CL, cs.LG · oai
+- 2026-12-24 · [2610.33133](https://arxiv.org/abs/2610.33133) · PINND: Physics Informed Neural Networks for Solving the Drift-Diffusion Equations · cs.LG · oai
+- 2026-12-22 · [2610.33204](https://arxiv.org/abs/2610.33204) · FlowMesh: Deterministic Generative Transport of Physical Fields on Unstructured Meshes · physics.flu-dyn, cs.LG · oai
+- 2026-12-24 · [2610.33817](https://arxiv.org/abs/2610.33817) · EnvLunch: The Environment as a Free Lunch for Learning to Interact · cs.AI, cs.CL, cs.DB · oai · [раньше](2026-10-24.md)
+- 2026-12-24 · [2610.34336](https://arxiv.org/abs/2610.34336) · TAS-Prune: Improving the Chain-of-Thought Compressibility of Pruned Reasoning Models via Thought-Aware Structured Prune · cs.CL, cs.AI · oai · [раньше](2026-10-25.md)
+- 2026-12-22 · [2610.34413](https://arxiv.org/abs/2610.34413) · In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models · eess.AS, cs.AI, cs.SD · oai · [раньше](2026-10-25.md)
+- 2026-12-22 · [2610.34553](https://arxiv.org/abs/2610.34553) · How Much Information Can We Fit inside a Transformer? · cs.AI · oai · [раньше](2026-10-25.md)
+- 2026-12-22 · [2610.34606](https://arxiv.org/abs/2610.34606) · Learning by Collaborating in the Age of AI: Research Mentorship for Polymathic, Workflow-Centered Science · cs.CY · oai
+- 2026-12-24 · [2610.34865](https://arxiv.org/abs/2610.34865) · ECHOES: An Adaptive LLM-Powered AR Glasses Docent for Evidence-Grounded Urban Heritage Interpretation · cs.HC · oai · [раньше](2026-10-26.md)
+- 2026-12-24 · [2610.34977](https://arxiv.org/abs/2610.34977) · Adaptive Memory Index Evolution for Agents · cs.LG · oai · [раньше](2026-10-26.md)
+- 2026-12-23 · [2610.34994](https://arxiv.org/abs/2610.34994) · Why Are LLMs Confidently Wrong? Correcting Overconfident Errors via Causal Head Intervention · cs.AI · oai · [раньше](2026-10-26.md)
+- 2026-12-24 · [2610.35165](https://arxiv.org/abs/2610.35165) · How Tuning, Reference Preview, Actuator Modeling, and Fallback Policies Change Quadrotor Controller Comparisons: A Reproducible Simulation Study · cs.RO · oai
+- 2026-12-24 · [2610.35168](https://arxiv.org/abs/2610.35168) · Do Language Models Understand Igbo Culture? Beyond Multiple Choice · cs.CL · oai
+- 2026-12-22 · [2610.35240](https://arxiv.org/abs/2610.35240) · Reading Beyond OCR Noise: Robust Cross-Lingual RAG for Legislative Archives · cs.CV, cs.AI, cs.IR · oai · [раньше](2026-10-26.md)
+- 2026-12-22 · [2610.35328](https://arxiv.org/abs/2610.35328) · Constrained Decoding: Harmful or Beneficial? Revisiting Its Impact on LLM Performance · cs.CL, cs.AI · oai · [раньше](2026-10-26.md)
+- 2026-12-22 · [2610.35413](https://arxiv.org/abs/2610.35413) · How Numerical Errors Scale with Hardware · cs.DC · oai
+- 2026-12-22 · [2610.35658](https://arxiv.org/abs/2610.35658) · A Hybrid Framework for Explainable Aviation Risk: Causal Chain Extraction from Safety Reports with Physics-Based Failure Quantification and Interventional Analysis · cs.LG, cs.SY, eess.SY, stat.AP · oai · [раньше](2026-10-26.md)
+- 2026-12-24 · [2610.35715](https://arxiv.org/abs/2610.35715) · Quantitative Generalization Bounds for Multi-Layer Transformers: A Few Long Strings can Beat Many Short Ones · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-10-26.md)
+- 2026-12-22 · [2610.35773](https://arxiv.org/abs/2610.35773) · A Unified Arena for LLM Agents across Diverse Eurogame · cs.AI · oai · [раньше](2026-10-26.md)
+- 2026-12-22 · [2610.35925](https://arxiv.org/abs/2610.35925) · ReCoPII: A Relation-Grounded Framework for Building Contextual PII Masking Datasets · cs.CL, cs.AI · oai
+- 2026-12-22 · [2610.36095](https://arxiv.org/abs/2610.36095) · Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load · cs.LG, cs.CL · [код](https://github.com/kutomanovhennadii/instruction-capacity) · oai
+- 2026-12-22 · [2610.36329](https://arxiv.org/abs/2610.36329) · Plenty of Room in the Middle: Revealing Opportunities on a GPU Cluster via Fine-Grained Monitoring · cs.AI, cs.DC · oai
+- 2026-12-25 · [2610.36683](https://arxiv.org/abs/2610.36683) · Feedback autocratic strategies in stochastic games · physics.soc-ph, cs.MA, cs.SY, eess.SY · oai · [раньше](2026-10-27.md)
+- 2026-12-22 · [2610.36807](https://arxiv.org/abs/2610.36807) · SetGRPO: Calibrating Grader-Induced Policy Optimization · cs.LG, cs.AI · oai · [раньше](2026-10-27.md)
+- 2026-12-22 · [2610.37281](https://arxiv.org/abs/2610.37281) · RPSD: Retrieval-Privileged On-Policy Self-Distillation with Optimal Transport · cs.AI · oai · [раньше](2026-10-27.md)
+- 2026-12-22 · [2610.37393](https://arxiv.org/abs/2610.37393) · Learning Quality-Controllable Robot Policies with Iterative Hindsight Relabeling · cs.RO, cs.AI, cs.LG · oai
+- 2026-12-24 · [2610.37481](https://arxiv.org/abs/2610.37481) · Follow the Gradient: Tracing Safety Degradation Back to Training Data · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-10-27.md)
+- 2026-12-25 · [2610.37494](https://arxiv.org/abs/2610.37494) · semanticfa: An R Package for Response-Free Semantic Factor Analysis of Psychometric Scales · cs.CL · oai
+- 2026-12-21 · [2610.37682](https://arxiv.org/abs/2610.37682) · Rank-Aware Differentially Private Release of Listwise Preferences for LLM Alignment · cs.CL, cs.AI · oai
+- 2026-12-23 · [2610.37741](https://arxiv.org/abs/2610.37741) · Agentic Backdoors via Pretraining Poisoning · cs.CR, cs.CL, cs.LG · oai · [раньше](2026-10-27.md)
+- 2026-12-24 · [2610.37823](https://arxiv.org/abs/2610.37823) · Learning Without Clocks: Tie Invariance and the State Cost of Event Order · cs.LG, cs.CV · oai
+- 2026-12-24 · [2610.37986](https://arxiv.org/abs/2610.37986) · Predicting Sparse Observables in Parameterized Unsteady Flows Using Coarse-Mesh Graph Neural Networks · cs.LG, physics.flu-dyn · oai
+- 2026-12-23 · [2610.38012](https://arxiv.org/abs/2610.38012) · Finite-step statistical mechanics of scale-invariant learning: spectral equations of state and curvature transport · cond-mat.stat-mech, cond-mat.dis-nn, cs.LG · oai
+- 2026-12-21 · [2610.38151](https://arxiv.org/abs/2610.38151) · Estimating Implicit Expected Log Density Ratios · cs.LG, cs.AI, stat.ML · oai
+- 2026-12-22 · [2610.38154](https://arxiv.org/abs/2610.38154) · MASS: Multi-mask Selective Self-Distillation for Leakage-Resilient Reasoning · cs.LG · oai
+- 2026-12-22 · [2610.38740](https://arxiv.org/abs/2610.38740) · Automated Parameter Sensitivity Ranking in Audio Synthesis · cs.SD · oai
+- 2026-12-23 · [2610.38965](https://arxiv.org/abs/2610.38965) · Orthogonal Inference for Conditional Z-Estimation without Cross-Fitting: A Distributional Nearest-Neighbor Approach · econ.EM, math.ST, stat.ML, stat.TH · oai
+- 2026-12-21 · [2610.39070](https://arxiv.org/abs/2610.39070) · When the Same Prompt Gives Different Answers (and the Same Answer Isn't Always Right): A Taxonomy of Failure Mechanisms, Testing, and Mitigation Strategies for LLM-Assisted Evidence Synthesis Read-and-Evaluate Tasks · cs.AI, cs.PF, stat.ME · oai · [раньше](2026-10-29.md)
+- 2026-12-24 · [2610.39287](https://arxiv.org/abs/2610.39287) · OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation · cs.RO · oai
+- 2026-12-25 · [2610.39324](https://arxiv.org/abs/2610.39324) · MRC-MMAgent: Reinforcement Learning for Multi-Role Collaboration in Multimodal Tool-Using Agents · cs.CV · oai · [раньше](2026-10-29.md)
+- 2026-12-22 · [2610.39358](https://arxiv.org/abs/2610.39358) · Before the Next Rollout: Diagnosing Skill Utility Shifts from Policy Updates · cs.AI · oai · [раньше](2026-10-29.md)
+- 2026-12-24 · [2610.39571](https://arxiv.org/abs/2610.39571) · Generative artificial intelligence prompting strategies among Chinese university students across academic tasks · cs.HC, cs.AI · oai
+- 2026-12-25 · [2610.39691](https://arxiv.org/abs/2610.39691) · Smartphone Indoor Localization Enhanced by Hierarchical Multi-Sensor Context Recognition · cs.LG, cs.RO · oai · [раньше](2026-10-29.md)
+- 2026-12-22 · [2610.39765](https://arxiv.org/abs/2610.39765) · From Artifacts to Coordination: Exploring How Shared Canvases Drive Collaboration during Group Ideation · cs.HC · oai
+- 2026-12-23 · [2610.40264](https://arxiv.org/abs/2610.40264) · From MS/MS Evidence to Adaptive Spectroscopic Characterization: Reinforcement Learning Guided by Candidate Molecular Structures · cs.LG · oai
+- 2026-12-23 · [2610.40490](https://arxiv.org/abs/2610.40490) · Fast and accurate neural triage decoding of ultra-high-rate quantum LDPC codes · quant-ph, cs.AI, cs.IT, cs.LG, math.IT · oai
+- 2026-12-21 · [2610.40493](https://arxiv.org/abs/2610.40493) · SPECTRUM: A Strategic Framework and Technical Blueprint for European Exascale Research Data and Compute Infrastructure · cs.DC, astro-ph.IM · oai
+- 2026-12-21 · [2610.40494](https://arxiv.org/abs/2610.40494) · AI in the EGI e-infrastructure: Past experiences and future strategies · cs.DC, cs.AI, cs.CY · oai · [раньше](2026-10-29.md)
+- 2026-12-21 · [2610.40588](https://arxiv.org/abs/2610.40588) · Pre-Crime for Agents, at the Last Second: Probing When a Recruited Agent Gives In · cs.AI · [код](https://github.com/leonidas1712/precrime-agents) · oai · [раньше](2026-10-29.md)
+- 2026-12-24 · [2610.40637](https://arxiv.org/abs/2610.40637) · world2vec: Mechanistic world models through latent dynamics learning · cs.LG · oai · [раньше](2026-10-29.md)
+- 2026-12-21 · [2610.40913](https://arxiv.org/abs/2610.40913) · Coupled or Independent? Fault Coupling in Agentic Medical Vision Systems · cs.CV, cs.CR · oai · [раньше](2026-10-29.md)
+- 2026-12-22 · [2610.41044](https://arxiv.org/abs/2610.41044) · Consensus Within, Competition Between: Decentralized LLM Teams for Perimeter Defense · cs.AI, cs.LG, cs.RO · oai · [раньше](2026-10-29.md)
+- 2026-12-22 · [2610.41081](https://arxiv.org/abs/2610.41081) · Optimization Techniques for Solving the Minimum Red--Blue Separating Set Problem with an Application to Human--AI Text Separation · cs.AI · oai · [раньше](2026-10-29.md)
+- 2026-12-21 · [2610.41231](https://arxiv.org/abs/2610.41231) · Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D · cs.CV, cs.AI · oai · [раньше](2026-10-30.md)
+- 2026-12-24 · [2610.41258](https://arxiv.org/abs/2610.41258) · PBSR: Pseudo-Burst Super-Resolution via Zero-Shot Novel View Synthesis · eess.IV, cs.CV · oai
+- 2026-12-25 · [2610.42104](https://arxiv.org/abs/2610.42104) · Hyperbolic Inverse Reinforcement Learning · cs.LG · oai
+- 2026-12-25 · [2611.00328](https://arxiv.org/abs/2611.00328) · Déjà Vu: Recall-then-Rerank Decoding for Semantic Correspondence · cs.CV · oai
+- 2026-12-22 · [2611.00746](https://arxiv.org/abs/2611.00746) · ResMamba: A Dual-Path Convolution-Mamba Model for Music Genre Classification · cs.SD, cs.AI, eess.AS · oai · [раньше](2026-10-31.md)
+- 2026-12-25 · [2611.00828](https://arxiv.org/abs/2611.00828) · Answer Correction with Verifiable Rewards: A Gemma-Family Study of Multi-View Driving QA · cs.CV, cs.LG · oai · [раньше](2026-10-31.md)
+- 2026-12-25 · [2611.00833](https://arxiv.org/abs/2611.00833) · Fewer Tokens, Same Answers: Verifiable-Reward Compression and Overthinking Mitigation in Multi-View Driving QA · cs.CV, cs.CL, cs.LG · oai · [раньше](2026-10-31.md)
+- 2026-12-25 · [2611.01449](https://arxiv.org/abs/2611.01449) · CONFIRM: Governing Scientific Reporting for Trustworthy Agentic Neuroimaging · cs.AI, cs.MA · oai · [раньше](2026-11-01.md)
+- 2026-12-21 · [2611.02335](https://arxiv.org/abs/2611.02335) · Attribution-based diagnostics for single-cell foundation models · cs.LG, q-bio.QM · oai
+- 2026-12-22 · [2611.02457](https://arxiv.org/abs/2611.02457) · Multi-Teacher Reasoning Distillation for LLM Recommendation with Self-Exploration · cs.IR, cs.AI · oai · [раньше](2026-11-02.md)
+- 2026-12-22 · [2611.02639](https://arxiv.org/abs/2611.02639) · Where Is a Prediction Model Miscalibrated, and for Whom? Local Audits in Outcome-Learned Pockets · cs.LG, cs.AI, stat.ME, stat.ML · [код](https://github.com/modenesi/pocket-audit) · oai
+- 2026-12-22 · [2611.02640](https://arxiv.org/abs/2611.02640) · InterFuse: Interaction-Guided Adaptive Fusion of Heterogeneous Models for Payment Risk Ranking · cs.AI · oai
+- 2026-12-22 · [2611.02688](https://arxiv.org/abs/2611.02688) · Accelerating LLM Pretraining with Zeroth-Order Curvature on Idle Serving Compute · cs.LG, cs.AI · oai · [раньше](2026-11-02.md)
+- 2026-12-22 · [2611.02835](https://arxiv.org/abs/2611.02835) · Omni-Life: Benchmarking Omnimodal Real-Time AI Assistants in People's Daily Lives · cs.CL · oai
+- 2026-12-25 · [2611.03033](https://arxiv.org/abs/2611.03033) · GPU-Native Real-Time Textured Mesh Reconstruction with Seam-Aware Multi-View Radiometric Correction · cs.CV, cs.GR · oai
+- 2026-12-24 · [2611.03165](https://arxiv.org/abs/2611.03165) · LaBraM at Scale: Scaling Data and Models for EEG Pretraining · cs.LG, cs.AI · oai
+- 2026-12-23 · [2611.03244](https://arxiv.org/abs/2611.03244) · Forecasting How RLHF Responds to Reward-Model Edits Before Training · cs.LG · oai · [раньше](2026-11-02.md)
+- 2026-12-24 · [2611.03520](https://arxiv.org/abs/2611.03520) · PanoTac: A Dense Three-Axis Tactile Sensor for Robust Touch-Centric Manipulation · cs.RO, cs.AI, cs.LG · oai
+- 2026-12-21 · [2611.03653](https://arxiv.org/abs/2611.03653) · A Law of Robustness for Log-Concave Covariates · cs.LG, math.PR, stat.ML · oai
+- 2026-12-25 · [2611.03674](https://arxiv.org/abs/2611.03674) · ReVi: Recursive Recap Video Generation · cs.MM, cs.AI · oai
+- 2026-12-22 · [2611.03995](https://arxiv.org/abs/2611.03995) · When Music Needs Meaning: Semantic Communication as a Transformative Enabler for the Musical Metaverse · eess.SY, cs.AI, cs.SY · oai · [раньше](2026-11-02.md)
+- 2026-12-21 · [2611.04226](https://arxiv.org/abs/2611.04226) · Diagnosis-Guided Adaptive Recovery for Robot-Use Agents · cs.RO, cs.AI · oai · [раньше](2026-11-03.md)
+- 2026-12-25 · [2611.04241](https://arxiv.org/abs/2611.04241) · AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds · cs.AI · oai · [раньше](2026-11-03.md)
+- 2026-12-23 · [2611.04534](https://arxiv.org/abs/2611.04534) · A Universal Raw-IQ Radar Encoder for Cross-Sensor Human Sensing · cs.CV, cs.LG · oai
+- 2026-12-23 · [2611.04794](https://arxiv.org/abs/2611.04794) · Accelerating Offloading-Based MoE Inference by Interleaving Concurrent Requests · cs.DC, cs.LG · oai
+- 2026-12-22 · [2611.05033](https://arxiv.org/abs/2611.05033) · Whose Effect Is It? How Objectives Inflate Learned Subspace Interventions · cs.CL · [код](https://github.com/tanyelai/whose-effect) · oai
+- 2026-12-22 · [2611.05036](https://arxiv.org/abs/2611.05036) · ToolSpace: Scaling Tool-Centric Environment Synthesis for Long-Horizon Agents · cs.CL · oai · [раньше](2026-11-03.md)
+- 2026-12-23 · [2611.05088](https://arxiv.org/abs/2611.05088) · LatentTriad: Pre-Action Risk Representations for Malicious Agent Skill Detection · cs.AI · oai · [раньше](2026-11-03.md)
+- 2026-12-25 · [2611.05167](https://arxiv.org/abs/2611.05167) · Structured Learning of Behaviorally Relevant Neural Dynamics in Multimodal Neural Time-series · cs.AI, cs.LG, cs.NE · oai
+- 2026-12-25 · [2611.05559](https://arxiv.org/abs/2611.05559) · How Finely Can Vision-Language Models See Biology? Bio-VQA: A Benchmark for Taxonomic, Morphological, Spatial and Individual Reasoning · cs.CV, cs.AI · oai · [раньше](2026-11-03.md)
+- 2026-12-23 · [2611.05594](https://arxiv.org/abs/2611.05594) · Relevance Propagation as Entropic Optimal Transport on Filippov Neural Networks: Sinkhorn Propagation and Region Relevance in Image Classifiers · cs.LG, cs.CV, math.OC · oai · [раньше](2026-11-03.md)
+- 2026-12-25 · [2611.06280](https://arxiv.org/abs/2611.06280) · DyPSI: Dynamic Physics Sensing via Joint Field and Sensor-Trajectory Generation · cs.AI · oai
+- 2026-12-25 · [2611.06414](https://arxiv.org/abs/2611.06414) · Twists and Turns: A Graph-Based Benchmark and Framework for Long-Term Memory in Exploration Tasks · cs.CL · oai · [раньше](2026-11-04.md)
+- 2026-12-22 · [2611.06483](https://arxiv.org/abs/2611.06483) · What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents? · cs.LG, cs.CL · oai · [раньше](2026-11-04.md)
+- 2026-12-23 · [2611.06728](https://arxiv.org/abs/2611.06728) · Turns Matter: Advancing Streaming Video RL via Turn-Level Credit · cs.CV, cs.CL, cs.LG · oai
+- 2026-12-22 · [2611.06848](https://arxiv.org/abs/2611.06848) · Persona Perspectives: Adopting Viewpoints Reorganizes Representations in LLMs · cs.CL · oai · [раньше](2026-11-04.md)
+- 2026-12-21 · [2611.06934](https://arxiv.org/abs/2611.06934) · BrainPFN: Amortized Brain-Behaviour Prediction via Prior-Data Fitted Networks · q-bio.NC, cs.AI, cs.LG · oai
+- 2026-12-22 · [2611.07051](https://arxiv.org/abs/2611.07051) · Trustworthy Evaluation of Deployed LLM Agents: Closing the Loop from Measurement to Release · cs.AI, cs.CL · oai · [раньше](2026-11-04.md)
+- 2026-12-22 · [2611.07423](https://arxiv.org/abs/2611.07423) · ProCraft: Instruction-Driven Music Production from Free-Form Text · cs.SD, eess.AS · [код](https://github.com/barry-mir/procraft) · oai
+- 2026-12-22 · [2611.07640](https://arxiv.org/abs/2611.07640) · Beyond Instruction Override: Benchmarking Indirect Prompt Injection with Task-Tampering Attacks · cs.CR, cs.AI · [код](https://github.com/amazon-science/task-tampering-prompt-injection) · oai · [раньше](2026-11-05.md)
+- 2026-12-23 · [2611.07653](https://arxiv.org/abs/2611.07653) · PharmAgents2: Towards Autonomous End-to-End Drug Discovery · cs.AI, q-bio.QM · oai · [раньше](2026-11-05.md)
+- 2026-12-24 · [2611.08081](https://arxiv.org/abs/2611.08081) · TerraMesh-Masks: Open-Vocabulary Segmentation for Earth Observation · cs.CV · oai
+- 2026-12-22 · [2611.08108](https://arxiv.org/abs/2611.08108) · End-to-End Post-Quantum Authentication of IoT Data on Ethereum with Stateful Hash-Based Signatures · cs.DC · oai
+- 2026-12-23 · [2611.08342](https://arxiv.org/abs/2611.08342) · 4D Point Splatting for mmWave Radar Micro-Doppler Differentiable Rendering and Novel Motion Synthesis · cs.CV, cs.GR, cs.LG, eess.SP · oai
+- 2026-12-22 · [2611.08664](https://arxiv.org/abs/2611.08664) · ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing · cs.RO · oai
+- 2026-12-21 · [2611.09573](https://arxiv.org/abs/2611.09573) · Half-precision inference of AI weather prediction models: negligible loss of skill at a fraction of the cost · physics.ao-ph, cs.LG, cs.PF · [код](https://github.com/sieste/ai-nwp-fp16) · oai
+- 2026-12-22 · [2611.09945](https://arxiv.org/abs/2611.09945) · A Model Organism for Studying Unverbalized Evaluation Awareness · cs.CL · oai
+- 2026-12-24 · [2611.09949](https://arxiv.org/abs/2611.09949) · Repairing Reappearance Counting in Video LLMs and Measuring Its Dependence on Event Evidence · cs.CV, cs.CL, cs.LG · [код](https://github.com/Dongwu259/reappearance-counting) · oai
+- 2026-12-22 · [2611.10316](https://arxiv.org/abs/2611.10316) · The world model planning accelerator (WMPA): Hardware-algorithm co-design for embedded AI in robotics · cs.AR, cs.LG, cs.RO · oai
+- 2026-12-23 · [2611.10382](https://arxiv.org/abs/2611.10382) · From Reflection to Co-Evolution: Self-Evolving Agents with Locally Verified Memory · cs.CV · oai · [раньше](2026-11-07.md)
+- 2026-12-21 · [2611.10538](https://arxiv.org/abs/2611.10538) · Close and Sort: Exact Maximum-Likelihood Aggregation of Cyclic Rank-Two Preferences · cs.DS, cs.IR, cs.LG, stat.ML · [код](https://github.com/sarinstein-yan/close-and-sort) · oai · [раньше](2026-11-07.md)
+- 2026-12-21 · [2611.10550](https://arxiv.org/abs/2611.10550) · Dual-Granularity Learning for Regression with Continuous Noisy Labels · cs.LG · oai
+- 2026-12-21 · [2611.10576](https://arxiv.org/abs/2611.10576) · When Greedy Is Sorting: Exact and Certified Ideal Rankings for Novelty Metrics · cs.IR · [код](https://github.com/sarinstein-yan/greedy-is-sorting) · oai
+- 2026-12-24 · [2611.10627](https://arxiv.org/abs/2611.10627) · CONSTRAINER: Promptable Graph-Structured Optimization via Constraint Conditioning · cs.LG · oai
+- 2026-12-23 · [2611.10653](https://arxiv.org/abs/2611.10653) · FG-DSA: Frequency-Guided Depthwise Separable Attention for Efficient Dense Prediction · cs.CV · oai
+- 2026-12-25 · [2611.10700](https://arxiv.org/abs/2611.10700) · Spectral Bias Reduction in Local Gated Architectures · cs.LG, cs.NA, math.NA · oai
+- 2026-12-22 · [2611.11177](https://arxiv.org/abs/2611.11177) · When Are Nearby Experts Composable? Cross-Task Model Merging in Neural Thickets · cs.AI, cs.CL, cs.LG · oai
+- 2026-12-22 · [2611.11601](https://arxiv.org/abs/2611.11601) · Kinora: A Versioned Workflow for Text-to-Motion Generation, Robot Retargeting, and Interactive Validation · cs.RO · [код](https://github.com/PoirotJin/kinora) · oai · [раньше](2026-11-08.md)
+- 2026-12-22 · [2611.11792](https://arxiv.org/abs/2611.11792) · APO2CS: Advantage-Aware Preference Optimization for Two-Level Constructive Search in Combinatorial Optimization · cs.LG · oai · [раньше](2026-11-09.md)
+- 2026-12-22 · [2611.12293](https://arxiv.org/abs/2611.12293) · Depth as a Candidate Source: Portfolio Allocation for Recurrent Test-Time Scaling in Large Language Models · cs.AI · oai · [раньше](2026-11-09.md)
+- 2026-12-25 · [2611.12319](https://arxiv.org/abs/2611.12319) · Mitigating SM-Level Load Imbalance in 3D Gaussian Splatting on GPUs · cs.DC, cs.CV, cs.GR, cs.LG · [код](https://github.com/junharyu/lachesis) · oai
+- 2026-12-22 · [2611.12324](https://arxiv.org/abs/2611.12324) · How Many Exposures Does a World Model Need? Learning Mechanics in Unseen Games at Test Time · cs.LG, cs.AI, cs.CV · [код](https://github.com/third-intelligence/WARC) · oai · [раньше](2026-11-09.md)
+- 2026-12-25 · [2611.12855](https://arxiv.org/abs/2611.12855) · AI-based characterization of lymphoid structures and tumor microenvironment reveals lower mature tertiary lymphoid structures, lymph-node follicles, and plasma cells in neoadjuvant-treated than in therapy-naive lung squamous cell carcinoma · cs.CV, q-bio.QM · oai
+- 2026-12-24 · [2611.13168](https://arxiv.org/abs/2611.13168) · RadRef: A Reference-Free Metric for Radiology Report Generation · cs.LG · oai
+- 2026-12-21 · [2611.13217](https://arxiv.org/abs/2611.13217) · Reliability of Claude Code as an Agentic AI Grading System for Handwritten University Exams · cs.AI, cs.CY · oai · [раньше](2026-11-09.md)
+- 2026-12-22 · [2611.13231](https://arxiv.org/abs/2611.13231) · Block-Sparse Gauss--Newton Optimization of Finite Basis Physics-Informed Neural Networks via Sparse Automatic Differentiation · math.NA, cs.LG, cs.NA · oai
+- 2026-12-22 · [2611.13251](https://arxiv.org/abs/2611.13251) · Curie's Jarvis: Autonomous Robotic Chemistry Experiments from Printed Protocols · cs.RO, cs.AI · oai
+- 2026-12-23 · [2611.13367](https://arxiv.org/abs/2611.13367) · No finite rulebook can certify every safe program: an impossibility theorem for gatekeeping AI agents · cs.AI, cs.CR · oai · [раньше](2026-11-09.md)
+- 2026-12-22 · [2611.13410](https://arxiv.org/abs/2611.13410) · SteerDistill: Quantizing LLM Agents via Closed-Loop Teacher Steering · cs.AI, cs.LG · oai · [раньше](2026-11-10.md)
+- 2026-12-21 · [2611.13614](https://arxiv.org/abs/2611.13614) · Emilia2: A Large-Scale Dataset for Controllable Long-Form Speech Generation · eess.AS, cs.SD · oai
+- 2026-12-25 · [2611.13970](https://arxiv.org/abs/2611.13970) · Counterfactual Analysis of Annotation Leakage in Text-Guided Medical Image Segmentation · eess.IV, cs.CV, cs.LG · [код](https://github.com/felirox/ExtentProbe) · oai
+- 2026-12-24 · [2611.14211](https://arxiv.org/abs/2611.14211) · Verifiable Agentic Traffic Class: A Policed Quality-of-Service Mechanism for Agentic AI Traffic, Evaluated from Simulation to Real-Kernel Adversarial Testing · cs.LG, cs.AI, cs.NI · oai · [раньше](2026-11-10.md)
+- 2026-12-25 · [2611.14239](https://arxiv.org/abs/2611.14239) · On Federated Averaging with Partial Participation under the ABC Variance Condition · math.OC, cs.DC, cs.LG · oai
+- 2026-12-23 · [2611.14571](https://arxiv.org/abs/2611.14571) · MechFoundry: An agentic loop that poses and performs engineering analyses and optimization of real-world objects · cs.CE, cs.AI · oai · [раньше](2026-11-09.md)
+- 2026-12-21 · [2611.14801](https://arxiv.org/abs/2611.14801) · Distributionally Robust BEST-RQ For Speech Representation Learning · cs.CL, eess.AS, math.OC · oai · [раньше](2026-11-10.md)
+- 2026-12-22 · [2611.14811](https://arxiv.org/abs/2611.14811) · Sharp last-iterate bounds for SGD with and without replacement · stat.ML, cs.LG, math.OC · oai
+- 2026-12-25 · [2611.14918](https://arxiv.org/abs/2611.14918) · DIVAL: Diffeomorphic Vector-Field Alignment for Nonholonomic Motion Planning · cs.RO, cs.SY, eess.SY · oai
+- 2026-12-25 · [2611.15102](https://arxiv.org/abs/2611.15102) · One Fabrication Is Enough: A Fake News Article Changes the Forecasts of LLM Forecasting Systems · cs.CR, cs.CL, cs.LG · oai · [раньше](2026-11-11.md)
+- 2026-12-23 · [2611.15153](https://arxiv.org/abs/2611.15153) · MatrixSplat: Matrix-Parallel and Feature-Scalable 3D Gaussian Splatting Rendering on GPUs · cs.CV · oai · [раньше](2026-11-11.md)
+- 2026-12-23 · [2611.15362](https://arxiv.org/abs/2611.15362) · JEV-VAD: Efficient Semantic Endpointing via Early-Layer Representations of Audio Language Models · eess.AS · oai
+- 2026-12-23 · [2611.16188](https://arxiv.org/abs/2611.16188) · PERA: Plug-in Experts for Robotic Actions in Continual Whole-Body Control · cs.RO · oai
+- 2026-12-23 · [2611.16239](https://arxiv.org/abs/2611.16239) · Optimal feature selection for firewall log analysis using Machine learning and Hybrid Metaheuristic algorithms · cs.LG, cs.CR, cs.NE · oai
+- 2026-12-23 · [2611.16246](https://arxiv.org/abs/2611.16246) · What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation · cs.RO, cs.LG · oai · [раньше](2026-11-12.md)
+- 2026-12-23 · [2611.16304](https://arxiv.org/abs/2611.16304) · StateAlign: Internalizing State-Aware Decision-Making for Reliable Multi-Turn Tool Agents via Reinforcement Learning · cs.LG · oai · [раньше](2026-11-12.md)
+- 2026-12-23 · [2611.16307](https://arxiv.org/abs/2611.16307) · DEDCA: Test-Time Adaptation for Generalized AI-Generated Image Detection · cs.CV · oai
+- 2026-12-22 · [2611.16372](https://arxiv.org/abs/2611.16372) · Co-Adaptive Learning Dynamics of Eavesdropping and Detection in BB84 Quantum Key Distribution · quant-ph, cs.CR, cs.LG · oai
+- 2026-12-22 · [2611.16623](https://arxiv.org/abs/2611.16623) · DySR-GNN: Dynamic Sensor-Relationship Graph Neural Network for Root Cause Analysis in Automotive HiL Multivariate Time Series · cs.LG · oai
+- 2026-12-22 · [2611.16913](https://arxiv.org/abs/2611.16913) · CADET: Construction of PCB Routing Instances with Executable Demonstrations · cs.AI, cs.LG · [код](https://github.com/LGAI-Research/CADET) · oai
+- 2026-12-25 · [2611.17152](https://arxiv.org/abs/2611.17152) · AeroZoo: A Benchmark of Well-Posed Flow Problems for Foundation Models of Aerodynamics · cs.LG, cs.CE, physics.flu-dyn · [код](https://huggingface.co/datasets/nvidia) · oai
+- 2026-12-22 · [2611.17162](https://arxiv.org/abs/2611.17162) · Symmetry in time: a representation theory of linear recurrent memory · cs.LG, cs.NE, math.RT · oai
+- 2026-12-23 · [2611.17320](https://arxiv.org/abs/2611.17320) · Learning When Diffusion Language Models Should Regenerate · cs.CL · oai
+- 2026-12-25 · [2611.17394](https://arxiv.org/abs/2611.17394) · Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training · cs.RO · oai · [раньше](2026-11-12.md)
+- 2026-12-22 · [2611.17616](https://arxiv.org/abs/2611.17616) · LLM-Guided Cluster Lifecycle Management: Deciding When and How to Evolve Behavioral Clusters · cs.AI, cs.LG · [код](https://github.com/amazon-science/llm-arbiter-cluster-management) · oai · [раньше](2026-11-13.md)
+- 2026-12-22 · [2611.17856](https://arxiv.org/abs/2611.17856) · DECODE: Diagnosing Interpretability Failures in Automated Interpretation Process · cs.AI, cs.HC · oai · [раньше](2026-11-13.md)
+- 2026-12-21 · [2611.18170](https://arxiv.org/abs/2611.18170) · ALoMa: Affine Correspondences Beyond Patches · cs.CV · oai
+- 2026-12-22 · [2611.18378](https://arxiv.org/abs/2611.18378) · Structure makes quantum circuits trainable · quant-ph, cs.LG · oai
+- 2026-12-22 · [2611.18642](https://arxiv.org/abs/2611.18642) · Agents Cannot Hand Over What They Have Not Yet Understood · cs.AI, cs.LG · [код](https://github.com/yibol9768-alt/ratchet-bench) · oai
+- 2026-12-25 · [2611.18723](https://arxiv.org/abs/2611.18723) · Acting by Intent, Reacting by Sight: Visual Conditioned Reflexes for Real-Time VLM Agents · cs.CV, cs.AI · oai
+- 2026-12-21 · [2611.18983](https://arxiv.org/abs/2611.18983) · Who Shows Up, Who Benefits, and Who Wins? Expert-Novice Disparities in Team-Seeking Forums and Competition Performance on Kaggle · cs.CY, cs.HC · oai
+- 2026-12-24 · [2611.19054](https://arxiv.org/abs/2611.19054) · When Reviewers Are Rivals: Modelling Collusion and Sabotage in Large-Scale Peer Review · cs.MA · oai · [раньше](2026-11-14.md)
+- 2026-12-22 · [2611.19250](https://arxiv.org/abs/2611.19250) · Learning Graph-Conditioned Predictors in Weight Space · cs.LG · oai
+- 2026-12-25 · [2611.19299](https://arxiv.org/abs/2611.19299) · Adding Tasks to Distilled LLM Workflows · cs.AI, cs.CL, cs.LG, cs.MA · oai · [раньше](2026-11-14.md)
+- 2026-12-23 · [2611.19588](https://arxiv.org/abs/2611.19588) · PBit1: One Programmable P-Bit per Parameter - A Finite-Control Representation of Pretrained Networks · cs.LG, cs.AI · oai
+- 2026-12-25 · [2611.19825](https://arxiv.org/abs/2611.19825) · Foundation Pareto Flow Policy for Multi-Objective Reinforcement Learning · cs.LG · oai · [раньше](2026-11-15.md)
+- 2026-12-24 · [2611.19944](https://arxiv.org/abs/2611.19944) · Exhaustive Evaluation of Fixed-Point Reciprocal Architectures for FPGAs · cs.AR · oai
+- 2026-12-22 · [2611.20094](https://arxiv.org/abs/2611.20094) · FRAAC: A French Multimodal Large Language Model and Dataset forPictogram-Based Augmentative and Alternative Communication · cs.CL, cs.AI · oai · [раньше](2026-11-15.md)
+- 2026-12-24 · [2611.20349](https://arxiv.org/abs/2611.20349) · Words Speak Louder? Exploring the Language Shortcut of LLM-Driven Incomplete Multimodal Learning · cs.CV, cs.MM · oai · [раньше](2026-11-16.md)
+- 2026-12-22 · [2611.20352](https://arxiv.org/abs/2611.20352) · EPI-SST: Renewal-Structured State-Space Transformers for Epidemic Forecasting · cs.LG · oai
+- 2026-12-24 · [2611.20481](https://arxiv.org/abs/2611.20481) · Lift, See, Act: Hierarchical Robot Policy Pretraining with 3D Foundation Models · cs.RO · oai
+- 2026-12-24 · [2611.20608](https://arxiv.org/abs/2611.20608) · Same Papers, Different Verdicts: A Prospective Audit of Version Drift in LLM Peer Review · cs.CL, cs.AI, cs.CY, cs.DL, physics.soc-ph · oai · [раньше](2026-11-16.md)
+- 2026-12-24 · [2611.20630](https://arxiv.org/abs/2611.20630) · Progressive Layer-wise Supervision: Deep-to-Shallow Supervision Annealing for Efficient and Robust Speech Deepfake Detection · eess.AS · oai
+- 2026-12-22 · [2611.20797](https://arxiv.org/abs/2611.20797) · Correspondence-Free Camera Pose Estimation by Matching Moments · cs.CV, cs.LG, cs.RO, eess.IV, math.OC · oai
+- 2026-12-24 · [2611.20935](https://arxiv.org/abs/2611.20935) · Razavi-Bench: Tracking AI Progress in Analog Circuit Reasoning · cs.AI · [код](https://github.com/Arcadia-1/razavi-bench) · oai · [раньше](2026-11-16.md)
+- 2026-12-22 · [2611.21003](https://arxiv.org/abs/2611.21003) · K2-Horizon: A Frontier Fleet of Open Source Language Models · cs.AI · oai · [раньше](2026-11-16.md)
+- 2026-12-22 · [2611.21072](https://arxiv.org/abs/2611.21072) · Sage S2.1 Flash Technical Report · cs.AI · oai · [раньше](2026-11-16.md)
+- 2026-12-21 · [2611.21163](https://arxiv.org/abs/2611.21163) · Polygraph: Large-Scale Multi-Session Trajectory Optimization using Pose Graphs · cs.RO · oai
+- 2026-12-21 · [2611.21299](https://arxiv.org/abs/2611.21299) · Sage-Turing Agent: Agentic Proof Discovery and Formal Verification for Mathematical Research · cs.AI · oai · [раньше](2026-11-16.md)
+- 2026-12-24 · [2611.21344](https://arxiv.org/abs/2611.21344) · TEMPO: Regime-Aware Operator Learning with Locally Adapted POD Bases · cs.LG · oai
+- 2026-12-22 · [2611.21520](https://arxiv.org/abs/2611.21520) · Too Late to Warn: Evaluating Guardrails for AI Agent Safety · cs.AI · oai · [раньше](2026-11-16.md)
+- 2026-12-22 · [2611.21791](https://arxiv.org/abs/2611.21791) · Regularized Score Centering · cs.LG · oai · [раньше](2026-11-16.md)
+- 2026-12-22 · [2611.22017](https://arxiv.org/abs/2611.22017) · How Do We Cross the Boundary of Human Knowledge? SkillBuffBench, a Benchmark for Skill-Augmented AI Agents · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-11-17.md)
+- 2026-12-24 · [2611.22174](https://arxiv.org/abs/2611.22174) · Reconfiguring Procedural Knowledge for Compositional Robot Skill Adaptation · cs.AI · oai
+- 2026-12-22 · [2611.22191](https://arxiv.org/abs/2611.22191) · RISA: Recoverable Sparse Attention for Block-Diffusion Language Models · cs.CL, cs.LG · oai · [раньше](2026-11-17.md)
+- 2026-12-24 · [2611.22238](https://arxiv.org/abs/2611.22238) · Context Has a Price: Adding and Removing Context for LLM Coding Agents under Prefix Caching · cs.AI · oai · [раньше](2026-11-17.md)
+- 2026-12-22 · [2611.22537](https://arxiv.org/abs/2611.22537) · Testing World Models on Actions They Have Never Seen: Evidence from Stores, a Clinic and Carts · cs.LG, cs.AI · oai
+- 2026-12-22 · [2611.22580](https://arxiv.org/abs/2611.22580) · AfriNORM: Benchmarking Normative Reasoning and Cultural Biases in Large Language Models across Hausa, Yorùbá and Igbo Cultures · cs.CL · oai · [раньше](2026-11-17.md)
+- 2026-12-21 · [2611.22733](https://arxiv.org/abs/2611.22733) · Evolve in Panorama, Render in View: Panoramic World State Evolution for Video World Models · cs.CV · oai
+- 2026-12-24 · [2611.22873](https://arxiv.org/abs/2611.22873) · Path-Aligned Constraint Equivariance · cs.LG · oai
+- 2026-12-24 · [2611.22888](https://arxiv.org/abs/2611.22888) · Stopping Is Not the Limit: Understanding and Eliciting Agent Capability in Long-Horizon Vulnerability Exploitation · cs.CR, cs.AI, cs.SE · oai · [раньше](2026-11-17.md)
+- 2026-12-24 · [2611.22901](https://arxiv.org/abs/2611.22901) · Done, But Still Working: Anytime Evaluation of When Coding Agents Should Stop · cs.AI · oai · [раньше](2026-11-17.md)
+- 2026-12-25 · [2611.22969](https://arxiv.org/abs/2611.22969) · Rescaling OLS-Merged Adapters To Improve Personalized Image Generation · cs.CV · [код](https://github.com/ExplainableML/ols-merging) · oai · [раньше](2026-11-17.md)
+- 2026-12-22 · [2611.22988](https://arxiv.org/abs/2611.22988) · Structured AI ideation yields physical strategies for epithelial barrier repair · cs.AI, q-bio.QM · oai · [раньше](2026-11-17.md)
+- 2026-12-24 · [2611.23124](https://arxiv.org/abs/2611.23124) · Get Hint-Augmented GRPO Done Right Through Activation Steering · cs.LG · oai · [раньше](2026-11-17.md)
+- 2026-12-21 · [2611.23142](https://arxiv.org/abs/2611.23142) · Mind the Gap: A Deployed Multi-Agent System for Documentation Maintenance · cs.SE, cs.AI, cs.CL · oai · [раньше](2026-11-17.md)
+- 2026-12-22 · [2611.23185](https://arxiv.org/abs/2611.23185) · Polarity Composition Hypothesis: LLMs Process Negation in NLI Using Event Matching and Relative Polarity · cs.CL · oai · [раньше](2026-11-17.md)
+- 2026-12-21 · [2611.23427](https://arxiv.org/abs/2611.23427) · Stability Does Not Mirror Plasticity: A Module-Level View of Declarative and Procedural Learning in Transformers · cs.LG · oai
+- 2026-12-21 · [2611.23428](https://arxiv.org/abs/2611.23428) · When Does Subspace Direction Matter for LoRA? Regime Analysis of the Magnitude Principle in Few-Shot Adaptation · cs.LG, stat.ML · [код](https://github.com/Nischal1011/pivotlora) · oai · [раньше](2026-11-17.md)
+- 2026-12-23 · [2611.23936](https://arxiv.org/abs/2611.23936) · PGU-Decoder: Prior-Guided Unified Decoding for Industrial Road-Network Map Updating · cs.LG · oai
+- 2026-12-23 · [2611.24334](https://arxiv.org/abs/2611.24334) · Exploring multimodal AI-XR interactions for software development: From expert perspectives to semantic code outlines · cs.HC, cs.SE · oai
+- 2026-12-25 · [2611.24827](https://arxiv.org/abs/2611.24827) · Synthesizing hyperspectral Data using generative Models to train spectral Unmixing Methods for low-cost Crop Residue Cover Mapping · cs.LG, cs.CV, eess.SP · oai · [раньше](2026-11-18.md)
+- 2026-12-25 · [2611.25191](https://arxiv.org/abs/2611.25191) · Blind Spots Travel, Knowledge Stays Home: How LLM Judges Teach Different Models to Withhold the Same Facts · cs.CL, cs.AI, cs.LG · [код](https://github.com/liyu2195/blind-spots-travel) · oai · [раньше](2026-11-18.md)
+- 2026-12-23 · [2611.25194](https://arxiv.org/abs/2611.25194) · MADJEPA: Enhanced Multi-Stage Joint-Embedding Predictive Architecture for Medical Anomaly Detection · eess.IV, cs.AI, cs.LG · oai
+- 2026-12-22 · [2611.25452](https://arxiv.org/abs/2611.25452) · FamilySpace: From Emergent Chemical Semantics to Controllable Crystal Generation · cs.LG, cond-mat.mtrl-sci · oai
+- 2026-12-25 · [2611.25534](https://arxiv.org/abs/2611.25534) · How Feedback-Free Self-Evolution Reshapes Agent Skills: A Systematic Study · cs.AI · [код](https://github.com/EnVision-Research/SkillDiff) · oai · [раньше](2026-11-19.md)
+- 2026-12-24 · [2611.25780](https://arxiv.org/abs/2611.25780) · RouteVerify: Routing Interventions for Step-Level Verification in Mixture-of-Experts Models · cs.LG, cs.CL · [код](https://github.com/yucheng-du/RouteVerify) · oai
+- 2026-12-21 · [2611.25894](https://arxiv.org/abs/2611.25894) · Explainable AI for Solar PV Power Forecasting: From Model Selection to Trustworthy, Reproducible Deployment · cs.AI · oai
+- 2026-12-22 · [2611.25909](https://arxiv.org/abs/2611.25909) · The Linguistic Structure of Dependency-Conditioned Embeddings · cs.CL · oai
+- 2026-12-22 · [2611.26153](https://arxiv.org/abs/2611.26153) · GDNShift: Live Migration of Gated DeltaNet Requests Between Decode Replicas · cs.DC · oai
+- 2026-12-25 · [2611.26171](https://arxiv.org/abs/2611.26171) · The FrontierOR Challenge: Agentic Algorithm Design for Operations Research · cs.AI, math.OC · oai · [раньше](2026-11-19.md)
+- 2026-12-21 · [2611.26343](https://arxiv.org/abs/2611.26343) · DeepQuest: From Knowledge Gaps to Scientific Discovery in Alzheimer's Disease · cs.AI · oai · [раньше](2026-11-19.md)
+- 2026-12-22 · [2611.26553](https://arxiv.org/abs/2611.26553) · Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI) · cs.CR, cs.AI, cs.MA · [код](https://github.com/jackson-cmd/rogue-ai-bench) · oai · [раньше](2026-11-19.md)
+- 2026-12-23 · [2611.26629](https://arxiv.org/abs/2611.26629) · Posterior Matching Distillation · cs.CV · oai
+- 2026-12-24 · [2611.26773](https://arxiv.org/abs/2611.26773) · FACET: A Data-Efficient Regional Parametric Head Model · cs.CV, cs.GR · oai
+- 2026-12-25 · [2611.26843](https://arxiv.org/abs/2611.26843) · AROMA: Understanding AI Support For Mental Well-being through Role Theory · cs.HC · oai
+- 2026-12-24 · [2611.26855](https://arxiv.org/abs/2611.26855) · Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies · cs.RO, cs.AI · oai
+- 2026-12-24 · [2611.27164](https://arxiv.org/abs/2611.27164) · PhysForce: Physics-aware Force Control for Interactive Video World Model · cs.CV · oai
+- 2026-12-25 · [2611.27421](https://arxiv.org/abs/2611.27421) · ORBIT: Offset-based Activation Steering for Cross-lingual Multimodal Fact Verification · cs.CL, cs.LG · oai · [раньше](2026-11-20.md)
+- 2026-12-23 · [2611.27427](https://arxiv.org/abs/2611.27427) · Neurodegenerative Differential Diagnosis with Knowledge-enhanced Structural Reasoning · cs.CE, cs.AI, cs.CV · oai
+- 2026-12-22 · [2611.27921](https://arxiv.org/abs/2611.27921) · ESSI: Computationally Efficient Semantic Search for Sparse Autoencoder Concepts · cs.CV · oai
+- 2026-12-22 · [2611.28096](https://arxiv.org/abs/2611.28096) · Auditing two-stage MS/MS molecular retrieval on MassSpecGym v1.5: Reranking gains, candidate priors and spectrum dependence · physics.chem-ph, cs.LG · oai
+- 2026-12-21 · [2611.28103](https://arxiv.org/abs/2611.28103) · ABCoord: An Artificial Bee Colony (ABC)-Based Decentralized Distributed Two-Layer Decision-Making Architecture for the Coordination of AI Agents · cs.MA, cs.AI, cs.NE · oai
+- 2026-12-21 · [2611.28112](https://arxiv.org/abs/2611.28112) · ROSE-SAM3: Response-Oriented Prompt Selection for Open-Vocabulary Remote Sensing Segmentation · cs.CV · oai
+- 2026-12-25 · [2611.28272](https://arxiv.org/abs/2611.28272) · What Do Differentiable Rule Learners Need? FLARE: Fuzzy Rules with Additive Evidence · cs.LG · oai
+- 2026-12-21 · [2611.28418](https://arxiv.org/abs/2611.28418) · WingBench: Benchmarking How AI Agents Search for Better Designs · cs.LG, cs.AI · oai · [раньше](2026-11-20.md)
+- 2026-12-22 · [2611.28465](https://arxiv.org/abs/2611.28465) · HiPPO Functional Memory: Write Irregular Histories Once, Query Them Anywhere · cs.LG, cs.AI · oai
+- 2026-12-25 · [2611.28508](https://arxiv.org/abs/2611.28508) · State of Mind: Learning and Evaluating World Models of Naturalistic Brain Dynamics · cs.LG, cs.AI, cs.CV · oai
+- 2026-12-22 · [2611.28684](https://arxiv.org/abs/2611.28684) · Rethinking Visual Token Retention in Multimodal Reasoning · cs.CV · oai · [раньше](2026-11-21.md)
+- 2026-12-24 · [2611.28727](https://arxiv.org/abs/2611.28727) · How many mistakes does it take to learn an interval? Exact Littlestone dimensions of intervals and their unions · cs.LG, cs.DM, cs.LO, stat.ML · [код](https://github.com/researchbackup27-sudo/exact-littlestone-intervals) · oai
+- 2026-12-25 · [2611.28781](https://arxiv.org/abs/2611.28781) · Where Does Weight-Space Programming Help in Repairing Vision Models? · cs.CV · oai · [раньше](2026-11-21.md)
+- 2026-12-21 · [2611.29242](https://arxiv.org/abs/2611.29242) · Edit-Induced Dependency Mismatch: Propagation Omissions, Recovery, and Evaluation Blind Spots in Coding Agents · cs.CL, cs.SE · oai · [раньше](2026-11-22.md)
+- 2026-12-22 · [2611.29416](https://arxiv.org/abs/2611.29416) · Optimal Labelling Designs for Sequential Decisions on Language Model Updates · stat.ML, cs.LG · oai · [раньше](2026-11-22.md)
+- 2026-12-22 · [2611.29684](https://arxiv.org/abs/2611.29684) · Reconfiguring Market Trust: Live-Streaming Adjudication of Suspected Generative AI Use in Digital Art Commission Communities · cs.HC, cs.CY · oai
+- 2026-12-23 · [2611.29843](https://arxiv.org/abs/2611.29843) · The Temporal Residual: Learning Where to Carry State Across Tokens · cs.CL, cs.LG · oai
+- 2026-12-21 · [2611.30073](https://arxiv.org/abs/2611.30073) · SF-Flow: Spectral Flow Matching with High Structural Fidelity for Hallucination-Suppressed Scientific Image Generation · cs.CV, cs.LG · oai · [раньше](2026-11-23.md)
+- 2026-12-21 · [2611.30181](https://arxiv.org/abs/2611.30181) · Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect · cs.CL · oai · [раньше](2026-11-23.md)
+- 2026-12-23 · [2611.30277](https://arxiv.org/abs/2611.30277) · A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference · cs.NE, cs.AI · oai
+- 2026-12-21 · [2611.30286](https://arxiv.org/abs/2611.30286) · A statistical measure of trust in generative AI · cs.AI · oai · [раньше](2026-11-23.md)
+- 2026-12-25 · [2611.30293](https://arxiv.org/abs/2611.30293) · MezSolver: Multiscale Evolution in the Regional Latent Space Z for Long-Horizon Prediction of Physical Fields · cs.LG · oai
+- 2026-12-22 · [2611.30320](https://arxiv.org/abs/2611.30320) · Accuracy Is Not Evidence: Measuring and Training Evidence Dependence in Video Temporal Grounding · cs.CV, cs.LG · oai
+- 2026-12-21 · [2611.30522](https://arxiv.org/abs/2611.30522) · Can LLMs Understand Human Rules? · cs.CY · oai · [раньше](2026-11-23.md)
+- 2026-12-22 · [2611.30817](https://arxiv.org/abs/2611.30817) · NeuroAction: Aligning EEG to Discrete Motion Primitives for Continuous Motion Decoding · cs.LG · [код](https://github.com/Liuyi2351433/NeuroAction) · oai
+- 2026-12-22 · [2611.31095](https://arxiv.org/abs/2611.31095) · Tradeoffs between objective outcomes and human enjoyment of work in human-AI task allocation · cs.AI, cs.HC · oai · [раньше](2026-11-23.md)
+- 2026-12-24 · [2611.31237](https://arxiv.org/abs/2611.31237) · Let Vision-Language Models Generate Images through Their Representations · cs.CV, cs.LG · oai · [раньше](2026-11-23.md)
+- 2026-12-24 · [2611.31240](https://arxiv.org/abs/2611.31240) · Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action · cs.CV, cs.LG, cs.RO · oai · [раньше](2026-11-23.md)
+- 2026-12-22 · [2611.31479](https://arxiv.org/abs/2611.31479) · Transferable, Time-Parallel Graph Dynamics via Space-Time Factorization · cs.LG, physics.geo-ph · oai
+- 2026-12-25 · [2611.31569](https://arxiv.org/abs/2611.31569) · CLAIMGATE: Cautious On-Device Checking of Spoken Legal and Clinical Claims · cs.CL · oai
+- 2026-12-22 · [2611.31673](https://arxiv.org/abs/2611.31673) · Medical Image Segmentation Is Now Just Another Coding Task · cs.CV · oai · [раньше](2026-11-23.md)
+- 2026-12-21 · [2611.31756](https://arxiv.org/abs/2611.31756) · TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents · cs.AI, cs.CL, cs.CR · [код](https://github.com/TACT-Bench/TACT-Bench) · oai · [раньше](2026-11-24.md)
+- 2026-12-21 · [2611.31803](https://arxiv.org/abs/2611.31803) · SceneMemBench: A Benchmark for Scene Memory in Interactive Video World Models · cs.CV · oai
+- 2026-12-25 · [2611.31891](https://arxiv.org/abs/2611.31891) · Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents · cs.CV · [код](https://github.com/Open-OmniCoach/omnicoach) · oai · [раньше](2026-11-24.md)
+- 2026-12-25 · [2611.32113](https://arxiv.org/abs/2611.32113) · Loop-JEPA: Training Large Language Models as Predictive Radar World Models · cs.LG, cs.CV, eess.SP · oai · [раньше](2026-11-24.md)
+- 2026-12-22 · [2611.32131](https://arxiv.org/abs/2611.32131) · Rethinking Reasoning Effort Training in Large Language Models: On-Policy Distillation or Reinforcement Learning? · cs.LG · oai · [раньше](2026-11-24.md)
+- 2026-12-24 · [2611.32185](https://arxiv.org/abs/2611.32185) · OVOK: A Recursive Self-Improving Agentic Framework for Video-Based Articulated Robot State Estimation · cs.RO, cs.CV · oai · [раньше](2026-11-24.md)
+- 2026-12-24 · [2611.32515](https://arxiv.org/abs/2611.32515) · Branch and Consolidate: A Unified Recipe for Multi-Teacher On-Policy Distillation · cs.LG, cs.AI · oai
+- 2026-12-25 · [2611.32755](https://arxiv.org/abs/2611.32755) · ReQOR: Operator-Discrepancy Subspace Repair for Quantization-Conditioned Backdoors in Large Language Models · cs.CR, cs.AI, cs.LG · oai · [раньше](2026-11-24.md)
+- 2026-12-25 · [2611.32884](https://arxiv.org/abs/2611.32884) · Lazy Agents Answer Too Early: Reinforcement Learning with Verifiable Beliefs Teaches Them to Gather Evidence First · cs.AI · oai · [раньше](2026-11-24.md)
+- 2026-12-25 · [2611.32899](https://arxiv.org/abs/2611.32899) · Label leakage through file headers: geometry and batch confounds in public mammography datasets, and a pre-training acceptance gate · cs.CV, cs.LG, eess.IV · oai
+- 2026-12-21 · [2611.32931](https://arxiv.org/abs/2611.32931) · BranchRead: When Can a Generative Verifier Stop? · cs.AI · oai · [раньше](2026-11-24.md)
+- 2026-12-25 · [2611.32942](https://arxiv.org/abs/2611.32942) · Feature-map architecture, kernel concentration and benchmarking practice for quantum kernels on breast cancer data · quant-ph, cs.LG · oai
+- 2026-12-23 · [2611.33032](https://arxiv.org/abs/2611.33032) · SHARPnP: Self-Supervised and Plug-and-Play Hyperspectral Super-Resolution from Real Noisy Unaligned Camera Measurements · cs.CV, eess.IV, eess.SP · oai
+- 2026-12-22 · [2611.33257](https://arxiv.org/abs/2611.33257) · SWGDN: Improving Gated Delta Networks with Sliding-Window Attention · cs.LG, cs.AI · oai · [раньше](2026-11-24.md)
+- 2026-12-24 · [2611.33453](https://arxiv.org/abs/2611.33453) · SecID: An LLM-Guided Framework for Threat-Aware Secondary Asset Identification with Quantitative RTL Analysis · cs.CR, cs.AI · oai · [раньше](2026-11-24.md)
+- 2026-12-24 · [2611.33469](https://arxiv.org/abs/2611.33469) · Differentially Private Policy Optimization in Linear MDPs with Adversarial Rewards · cs.LG, stat.ML · oai
+- 2026-12-25 · [2611.33653](https://arxiv.org/abs/2611.33653) · OneQuery: Unified Sequence-to-Structure Generation for Multilingual E-commerce Query Understanding · cs.IR · oai · [раньше](2026-11-25.md)
+- 2026-12-24 · [2611.33943](https://arxiv.org/abs/2611.33943) · What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench · cs.AI, cs.CL, cs.SE · [код](https://github.com/rrrrr4788/skillsbench-lift-reanalysis) · oai · [раньше](2026-11-25.md)
+- 2026-12-24 · [2611.34462](https://arxiv.org/abs/2611.34462) · Same Seed, Different Top-Ranked Sample: Cross-Platform Reproducibility of AlphaFold 3 Inference on TPUs, GPUs, and CPUs · cs.DC, cs.PF · [код](https://github.com/lorenzopazienza/af3-cross-platform) · oai
+- 2026-12-22 · [2611.34474](https://arxiv.org/abs/2611.34474) · Noise threshold for learning with quantum memory · quant-ph, cs.AI · oai
+- 2026-12-21 · [2611.34569](https://arxiv.org/abs/2611.34569) · Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain · cs.RO · oai
+- 2026-12-24 · [2611.34857](https://arxiv.org/abs/2611.34857) · An offset--drift Kalman filter for continuous emotion recognition from sparse human reviews · cs.SD · oai
+- 2026-12-22 · [2611.34941](https://arxiv.org/abs/2611.34941) · Improving and Expanding Video Editing Capabilities Without Videos · cs.CV · oai
+- 2026-12-25 · [2611.35166](https://arxiv.org/abs/2611.35166) · Losing Sight of the Image in Long Chart Extraction · cs.CL, cs.CV · oai · [раньше](2026-11-25.md)
+- 2026-12-24 · [2611.35443](https://arxiv.org/abs/2611.35443) · When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory · cs.AI · oai · [раньше](2026-11-26.md)
+- 2026-12-22 · [2611.35517](https://arxiv.org/abs/2611.35517) · Universal scaling law · cs.LG, cs.CL · oai · [раньше](2026-11-26.md)
+- 2026-12-23 · [2611.35558](https://arxiv.org/abs/2611.35558) · Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation · cs.CL, cs.LG · oai · [раньше](2026-11-26.md)
+- 2026-12-22 · [2611.35634](https://arxiv.org/abs/2611.35634) · Augmented Algorithm: Generating Interactive Algorithm Visualizations from Static Textbook Pseudocode · cs.HC, cs.AI · oai · [раньше](2026-11-26.md)
+- 2026-12-23 · [2611.35684](https://arxiv.org/abs/2611.35684) · When to Revisit a Decision: Feedback and Revision in Action-Chunked Manipulation · cs.RO, cs.AI, cs.LG · [код](https://github.com/ershiyidian/libero-selftest) · [код](https://huggingface.co/datasets/esyd) · oai
+- 2026-12-24 · [2611.35707](https://arxiv.org/abs/2611.35707) · TIMA: Test-Time Internalization for Agentic Memory · cs.AI · oai · [раньше](2026-11-26.md)
+- 2026-12-23 · [2611.35803](https://arxiv.org/abs/2611.35803) · ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts · cs.AI · oai · [раньше](2026-11-26.md)
+- 2026-12-22 · [2611.36016](https://arxiv.org/abs/2611.36016) · AbstentionOPSD: One Example Is Enough to Change When a Reasoning Model Abstains · cs.AI · oai · [раньше](2026-11-26.md)
+- 2026-12-22 · [2611.36137](https://arxiv.org/abs/2611.36137) · Beyond Graph Information Bottleneck: Creating Bimodal Edge Score Distributions for GNN Explanation · cs.LG · oai
+- 2026-12-21 · [2611.36151](https://arxiv.org/abs/2611.36151) · VGGT-$μ$: Lightweight Relative Pose Regression at Scale · cs.CV · oai
+- 2026-12-23 · [2611.36163](https://arxiv.org/abs/2611.36163) · Constella:Learning What Goes Where through Configurational Binding in Vision-Language Models · cs.CV, cs.AI · oai · [раньше](2026-11-26.md)
+- 2026-12-23 · [2611.36444](https://arxiv.org/abs/2611.36444) · Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding · cs.CV, q-bio.NC · oai
+- 2026-12-21 · [2611.36583](https://arxiv.org/abs/2611.36583) · Solving Partially Observable Safety Games via Symbolic Memory Abstractions · cs.AI, cs.PL · oai
+- 2026-12-24 · [2611.36709](https://arxiv.org/abs/2611.36709) · Task-Aligned Markovian Lifts for Efficient Rough Heston Pricing and Calibration · cs.CE · oai
+- 2026-12-22 · [2611.36798](https://arxiv.org/abs/2611.36798) · SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models · cs.RO · oai
+- 2026-12-25 · [2611.36916](https://arxiv.org/abs/2611.36916) · Aligning Physical Reasoning and Video Generation via Coupled Reinforcement Learning · cs.CV · oai
+- 2026-12-22 · [2611.36917](https://arxiv.org/abs/2611.36917) · Which State Should Prediction Read? A Mechanistic Analysis of State-Prediction Separation · cs.CL, cs.AI · [код](https://github.com/RyanKim17920/mechanistic-sps) · [код](https://huggingface.co/ryankim17920/mechanistic-sps) · oai
+- 2026-12-22 · [2611.37247](https://arxiv.org/abs/2611.37247) · Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models · cs.RO, cs.AI, cs.CV, cs.LG · oai
+- 2026-12-24 · [2611.37368](https://arxiv.org/abs/2611.37368) · Not All Tokens Should Be Treated Equally: Context Credits Reassignment · cs.AI · oai
+- 2026-12-24 · [2611.37414](https://arxiv.org/abs/2611.37414) · PerturbOracle: Predicting Perturbation-Specific Responses via Biological Knowledge Kernels · cs.LG, cs.AI · oai · [раньше](2026-11-27.md)
+- 2026-12-25 · [2611.37495](https://arxiv.org/abs/2611.37495) · CytoCoScientist: Drift-Resistant Autonomous Biological Discovery with Re$^2$Act · cs.AI, q-bio.BM · oai · [раньше](2026-11-27.md)
+- 2026-12-24 · [2611.37511](https://arxiv.org/abs/2611.37511) · Fixed or just hidden? How AI safety penalties can select for concealed misbehavior · cs.AI, cs.LG · oai
+- 2026-12-22 · [2611.37636](https://arxiv.org/abs/2611.37636) · Widely Linear Gaussian Equivalence for Complex-Valued Random Features · math.PR, cs.LG, math-ph, math.MP · oai
+- 2026-12-21 · [2611.37674](https://arxiv.org/abs/2611.37674) · M-WAM: Motion-Centric World Action Model · cs.RO · oai
+- 2026-12-22 · [2611.37844](https://arxiv.org/abs/2611.37844) · AMBI: Anytime Model-Based $π$-Improvement · cs.LG · oai · [раньше](2026-11-27.md)
+- 2026-12-24 · [2611.38008](https://arxiv.org/abs/2611.38008) · ReView: Online Zero-Shot 3D Instance Segmentation by Revisiting Past Views · cs.CV · [код](https://github.com/zhangyuanyang21/ReView-3DIS) · oai
+- 2026-12-22 · [2611.38050](https://arxiv.org/abs/2611.38050) · NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature · cs.CL, cs.AI, cs.LG, cs.SE · [код](https://github.com/TokenWave-AI/NL2Repo-Pro) · [код](https://huggingface.co/datasets/Tokenwave-AI) · oai · [раньше](2026-11-25.md)
+- 2026-12-22 · [2611.38064](https://arxiv.org/abs/2611.38064) · SCOPE-DT: Dependency-Aware Authority Containment and Recovery for Agentic Digital Twins · cs.SE, cs.AI, cs.ET, cs.LG, cs.MA · [код](https://github.com/joyjitroy/SCOPE-DT) · oai · [раньше](2026-11-26.md)
+- 2026-12-22 · [2611.38133](https://arxiv.org/abs/2611.38133) · Which Policy Effects Do Causal Estimators Recover? Evidence from an Agent-Based Cournot Market with Learning Firms · econ.GN, cs.GT, cs.MA, q-fin.EC · [код](https://github.com/berildemiroglu/cournot-causal-benchmark) · oai · [раньше](2026-11-27.md)
+- 2026-12-22 · [2611.38418](https://arxiv.org/abs/2611.38418) · Prompt changes that raise individual-level agreement in language model survey simulations can worsen distributional fit · cs.AI, cs.CL, cs.CY · oai · [раньше](2026-11-28.md)
+- 2026-12-23 · [2611.38521](https://arxiv.org/abs/2611.38521) · Multi-layer displacement: interpolating moving fronts from few snapshots with low-rank neural representations · cs.LG, cs.NA, math.NA · oai
+- 2026-12-23 · [2611.38912](https://arxiv.org/abs/2611.38912) · The price of similarity in Good-Turing estimation · math.ST, cs.LG, stat.TH · oai
+- 2026-12-21 · [2611.38946](https://arxiv.org/abs/2611.38946) · Moving Away to Think More: Rethinking On-Policy Self-Distillation with Privileged Information · cs.AI · oai
+- 2026-12-22 · [2611.39251](https://arxiv.org/abs/2611.39251) · STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World · cs.RO, cs.AI · oai · [раньше](2026-11-29.md)
+- 2026-12-23 · [2611.39396](https://arxiv.org/abs/2611.39396) · Distributed Inference of Mixers via Pipelined Lookup-table Encoding · cs.LG · oai
+- 2026-12-25 · [2611.39556](https://arxiv.org/abs/2611.39556) · MSCAug: Micro-Scale Searching for Consistency-Aware Augmentation in Spatial Gene Expression Prediction · cs.CV · oai · [раньше](2026-11-29.md)
+- 2026-12-23 · [2611.39940](https://arxiv.org/abs/2611.39940) · TSD: Few-Step Video Diffusion with Temporal Subspace Distillation · cs.CV · oai
+- 2026-12-25 · [2611.40116](https://arxiv.org/abs/2611.40116) · Absent from the Brain or Absent from the Recording? How Neural Sampling and Noise Shape Reverse Predictivity · q-bio.NC, cs.CL, cs.LG · oai
+- 2026-12-22 · [2611.40219](https://arxiv.org/abs/2611.40219) · Training time and depth as a 1+1 field theory of learning · cs.LG, math-ph, math.MP, physics.class-ph, physics.comp-ph · oai
+- 2026-12-25 · [2611.40353](https://arxiv.org/abs/2611.40353) · SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction · cs.SE, cs.AI, cs.CL · oai · [раньше](2026-11-30.md)
+- 2026-12-21 · [2611.40531](https://arxiv.org/abs/2611.40531) · Lattice-Cut Decomposition for Multistage Stochastic Integer Programs · math.OC, cs.AI · oai
+- 2026-12-23 · [2611.40569](https://arxiv.org/abs/2611.40569) · Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models · cs.LG, q-bio.QM · oai
+- 2026-12-23 · [2611.40606](https://arxiv.org/abs/2611.40606) · sail-x86: Formalizing x86-64 for Full-System Execution and Machine-Code Verification · cs.PL, cs.AR, cs.LO · oai · [раньше](2026-11-30.md)
+- 2026-12-25 · [2611.40798](https://arxiv.org/abs/2611.40798) · AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly · cs.AI · oai · [раньше](2026-11-30.md)
+- 2026-12-22 · [2611.40804](https://arxiv.org/abs/2611.40804) · FlowOpt Policy: Learning to Optimize Actions with Flows · cs.LG, cs.RO · oai
+- 2026-12-22 · [2611.40882](https://arxiv.org/abs/2611.40882) · How Multilayer Perceptrons Lose Plasticity: Units Sink Deeper as Preactivation Spread Grows Across Tasks · cs.LG · oai
+- 2026-12-21 · [2611.41170](https://arxiv.org/abs/2611.41170) · Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks · cs.RO, cs.AI, cs.LG · [код](https://github.com/ZenAlexa/act-on-the-low-frequencies) · oai · [раньше](2026-11-30.md)
+- 2026-12-21 · [2611.41181](https://arxiv.org/abs/2611.41181) · Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs · cs.LG, cs.AI · [код](https://github.com/ZenAlexa/pay-once-certify-every-round) · oai
+- 2026-12-25 · [2611.41213](https://arxiv.org/abs/2611.41213) · An Adaptive Physics-Guided Framework for Lithium-Ion Battery Temperature Forecasting · cs.AI, cs.LG · oai · [раньше](2026-11-30.md)
+- 2026-12-22 · [2611.41228](https://arxiv.org/abs/2611.41228) · Supervise Relations, Not Answers: Relational State Identification for Spatial World Models · cs.CV · oai · [раньше](2026-11-30.md)
+- 2026-12-22 · [2611.41263](https://arxiv.org/abs/2611.41263) · TutorialGUI: Towards Generalizable GUI Agents via Tutorial-Driven Skill Learning · cs.AI, cs.CV · oai · [раньше](2026-11-30.md)
+- 2026-12-21 · [2611.41536](https://arxiv.org/abs/2611.41536) · GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction · cs.CV, cs.LG · oai
+- 2026-12-24 · [2611.41551](https://arxiv.org/abs/2611.41551) · Comparability-Aware Screening of Unit Prices in Public Procurement: A Decision Support System for Auditors · cs.LG, cs.CY · oai · [раньше](2026-11-30.md)
+- 2026-12-21 · [2611.41552](https://arxiv.org/abs/2611.41552) · Rosetta Touch: a force-matched tactile dataset across sensors · cs.RO · oai
+- 2026-12-22 · [2611.41576](https://arxiv.org/abs/2611.41576) · Generative Models are Generalist Multi-Task Dense Predictors · cs.CV · oai
+- 2026-12-21 · [2611.41632](https://arxiv.org/abs/2611.41632) · An alternative to origin-destination matrix adjustment: Calibrating mode choice from traffic counts in MATSim · cs.MA, cs.CY · oai · [раньше](2026-11-30.md)
+- 2026-12-22 · [2611.41679](https://arxiv.org/abs/2611.41679) · Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals · cs.RO, cs.AI · oai · [раньше](2026-11-30.md)
+- 2026-12-22 · [2611.41720](https://arxiv.org/abs/2611.41720) · Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models · cs.LG · oai · [раньше](2026-11-30.md)
+- 2026-12-22 · [2611.41784](https://arxiv.org/abs/2611.41784) · Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs · cs.AI · oai · [раньше](2026-11-30.md)
+- 2026-12-22 · [2611.41804](https://arxiv.org/abs/2611.41804) · Priced, not passed: what accounting agents actually lose in a SPED-native audit environment · cs.AI · oai · [раньше](2026-11-30.md)
+- 2026-12-22 · [2612.00339](https://arxiv.org/abs/2612.00339) · A Capability-Context View of Joint LLM Selection and Retrieval · cs.AI · oai · [раньше](2026-11-30.md)
+- 2026-12-23 · [2612.00868](https://arxiv.org/abs/2612.00868) · Instinct-Reranker: From Ranking to Decisions in Retrieval · cs.CL · [код](https://huggingface.co/collections/srpone) · oai · [раньше](2026-12-01.md)
+- 2026-12-25 · [2612.00961](https://arxiv.org/abs/2612.00961) · FedNAP: Nuisance-Aware Federated Preference Learning for LLM Alignment · cs.LG · oai · [раньше](2026-12-01.md)
+- 2026-12-22 · [2612.01026](https://arxiv.org/abs/2612.01026) · Not Just Fighting Back, But Aiming Right: Direction-Aware Test-Time Counterattacks for Robust Vision-Language Models · cs.CV · oai · [раньше](2026-12-01.md)
+- 2026-12-21 · [2612.01032](https://arxiv.org/abs/2612.01032) · Sharp recovery thresholds for planted cliques and dense subgraphs in random geometric graphs · cs.IT, math.IT, math.PR, stat.ML · oai
+- 2026-12-25 · [2612.01103](https://arxiv.org/abs/2612.01103) · LagFormer: Regressing Periods from Sparse, Irregularly Sampled Series · cs.LG · [код](https://github.com/AshishMahabal/LagFormer) · [код](https://huggingface.co/Tejaslohia21/LagFormer) · oai
+- 2026-12-21 · [2612.01105](https://arxiv.org/abs/2612.01105) · CAR-KV: Conditional Visual KV Incremental Delivery for Disaggregated Edge VLM Serving · cs.AI · oai · [раньше](2026-12-01.md)
+- 2026-12-22 · [2612.01144](https://arxiv.org/abs/2612.01144) · FastCWM: Streaming Code World Models That Learn from Their Own Renders · cs.CV, cs.AI · oai · [раньше](2026-12-01.md)
+- 2026-12-22 · [2612.01158](https://arxiv.org/abs/2612.01158) · HeRDA: Healthy-Reference Domain Adaptation for Plant Disease Diagnosis · cs.CV · oai
+- 2026-12-22 · [2612.01177](https://arxiv.org/abs/2612.01177) · Does Three-Bit Quantization Make Reasoning Models Think Longer? It Depends on the Calibration Data · cs.LG, cs.CL · [код](https://github.com/skytinstone/QWER) · oai · [раньше](2026-12-01.md)
+- 2026-12-24 · [2612.01230](https://arxiv.org/abs/2612.01230) · Sharp error asymptotics for expected batch optimal transport plans: the semidiscrete case · math.ST, cs.LG, stat.ML, stat.TH · [код](https://github.com/jongha-jeon-dev/batch-ot-semidiscrete) · oai
+- 2026-12-22 · [2612.01240](https://arxiv.org/abs/2612.01240) · Design Optimization of Fixed-Configuration Fully Actuated Multirotors · cs.RO, cs.SY, eess.SY · oai
+- 2026-12-23 · [2612.01248](https://arxiv.org/abs/2612.01248) · Does Fallacy Detection Prevent Judgment Change in LLMs under Fallacious Persuasion? Internal Representations and Vector Intervention · cs.CL · oai · [раньше](2026-12-01.md)
+- 2026-12-25 · [2612.01254](https://arxiv.org/abs/2612.01254) · ScamWeb: A Multimodal Benchmark for Grounded Understanding of Cyber-enabled Fraud Webpages · cs.CR, cs.AI · oai · [раньше](2026-12-01.md)
+- 2026-12-22 · [2612.01459](https://arxiv.org/abs/2612.01459) · CoRe: Cooperative Refresh Games for Contact-Rich Visual Manipulation · cs.RO, cs.GT · oai
+- 2026-12-24 · [2612.01465](https://arxiv.org/abs/2612.01465) · Memoria: Memory-Augmented Test-Time Prompt Repair for Compositional Video Generation · cs.CV · oai
+- 2026-12-22 · [2612.01483](https://arxiv.org/abs/2612.01483) · RISE-DMD: Reward-Improved Self-Evolving Distribution Matching Distillation for Black-Box Reward Optimization · cs.LG · oai
+- 2026-12-21 · [2612.01530](https://arxiv.org/abs/2612.01530) · ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models · cs.LG · oai
+- 2026-12-23 · [2612.01629](https://arxiv.org/abs/2612.01629) · Few Anomaly Labels Are Better Spent on Training Than on Detector Selection · cs.LG · oai
+- 2026-12-23 · [2612.01644](https://arxiv.org/abs/2612.01644) · Manufactured Matches: Reference-Guided Face Restoration Inflates False Alarms in Open-Set Low-Resolution Face Recognition · cs.CV, cs.AI · oai
+- 2026-12-24 · [2612.01678](https://arxiv.org/abs/2612.01678) · LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation · cs.RO · oai
+- 2026-12-23 · [2612.01708](https://arxiv.org/abs/2612.01708) · Per-Image Adversarial Fragility Is Shared Across Face Recognizers and Can Be Measured Without Gradients · cs.CV, cs.LG · oai
+- 2026-12-23 · [2612.01780](https://arxiv.org/abs/2612.01780) · ScaleTrojan: Uncovering Backdoor Vulnerability in Visual Autoregressive Text-to-Image Generation · cs.CV, cs.AI · oai
+- 2026-12-22 · [2612.01797](https://arxiv.org/abs/2612.01797) · SAVE-CoT: Stepwise Actionable Verification for Evidence-Grounded Chain-of-Thought · cs.AI · oai · [раньше](2026-12-01.md)
+- 2026-12-25 · [2612.01857](https://arxiv.org/abs/2612.01857) · Tone transfer, bit depth and the lesion-detectability cost of presentation processing in simulated for-processing mammograms · eess.IV, cs.CV, physics.med-ph · oai
+- 2026-12-24 · [2612.01893](https://arxiv.org/abs/2612.01893) · KARD: A Systematic Design of Robot-Use Agents for Complex Bimanual Manipulation Tasks · cs.RO · oai · [раньше](2026-12-01.md)
+- 2026-12-22 · [2612.02021](https://arxiv.org/abs/2612.02021) · Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning? · q-fin.PM, cs.LG, q-fin.ST · oai
+- 2026-12-22 · [2612.02064](https://arxiv.org/abs/2612.02064) · Select Sentences, Not Reasoning Chains: Efficient Evidence Completion via Lightweight Selective Feedback Retrieval · cs.IR · oai · [раньше](2026-12-01.md)
+- 2026-12-22 · [2612.02335](https://arxiv.org/abs/2612.02335) · HomePeace: A Family-Conflict AI Helper Built on an 8B Model Trained with RL · cs.AI · [код](https://github.com/etienne1985/home-peace-rl) · oai
+- 2026-12-22 · [2612.02337](https://arxiv.org/abs/2612.02337) · Benchmarks' First Exam: 13 Levels of AI Benchmarks · cs.AI · oai
+- 2026-12-25 · [2612.02380](https://arxiv.org/abs/2612.02380) · Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes · cs.LG, cs.AI, cs.CL · [код](https://github.com/liyu2195/taught-alike-graded-alike) · oai · [раньше](2026-12-01.md)
+- 2026-12-23 · [2612.02385](https://arxiv.org/abs/2612.02385) · Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations · cs.RO, cs.AI · oai
+- 2026-12-22 · [2612.02712](https://arxiv.org/abs/2612.02712) · Language as a First-Class Citizen in Multimodal Representation Learning · cs.AI · [код](https://github.com/sypsyp97/language-native) · oai · [раньше](2026-12-01.md)
+- 2026-12-25 · [2612.02884](https://arxiv.org/abs/2612.02884) · Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program · cs.CY, cs.MA · [код](https://github.com/amnotyoung/capable-agents-sticky-tools) · oai · [раньше](2026-12-01.md)
+- 2026-12-22 · [2612.02986](https://arxiv.org/abs/2612.02986) · ECR-LoRA: Evolving Core LoRA and Complementary Residual LoRAs for Class-Incremental Learning · cs.CV, cs.LG · [код](https://github.com/ClementFYJ/ECR-LoRA) · oai · [раньше](2026-12-02.md)
+- 2026-12-21 · [2612.03163](https://arxiv.org/abs/2612.03163) · CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting · cs.CV · oai · [раньше](2026-12-02.md)
+- 2026-12-24 · [2612.03227](https://arxiv.org/abs/2612.03227) · VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses · cs.CL, cs.AI · oai · [раньше](2026-12-02.md)
+- 2026-12-21 · [2612.03258](https://arxiv.org/abs/2612.03258) · Interpolation and Separability Thresholds of Bradley-Terry Regression on Comparison Graphs · cs.LG, stat.ML · [код](https://github.com/zyx0030412-commits/comparison-graph-thresholds) · oai
+- 2026-12-25 · [2612.03266](https://arxiv.org/abs/2612.03266) · DoctorGym: Beyond Complete-Chart Shortcuts---Auditing Clinical Agents from Autonomous Inquiry to Verified Order Execution · cs.AI · [код](https://github.com/Daerwang2020/DoctorGym) · [код](https://huggingface.co/datasets/Ziqianwwww) · oai · [раньше](2026-12-02.md)
+- 2026-12-21 · [2612.03353](https://arxiv.org/abs/2612.03353) · Looking Is Not Grounding: Better-Localized Attention Does Not Ensure Grounded VLM Behavior · cs.CV, cs.CL, cs.LG · [код](https://github.com/timisu/saliency-alignment) · oai · [раньше](2026-12-02.md)
+- 2026-12-24 · [2612.03445](https://arxiv.org/abs/2612.03445) · How Selection Shapes Diversity in LLM Ecosystems · cs.MA, cs.AI · oai · [раньше](2026-12-02.md)
+- 2026-12-24 · [2612.03711](https://arxiv.org/abs/2612.03711) · How Far Should Unlearning Go? Reference-Calibrated Unlearning for Large Language Models · cs.LG, cs.AI · oai · [раньше](2026-12-02.md)
+- 2026-12-22 · [2612.03769](https://arxiv.org/abs/2612.03769) · Reachability and Distributional Distortion in Hierarchical Top-p Sampling · cs.CL · oai
+- 2026-12-24 · [2612.03803](https://arxiv.org/abs/2612.03803) · STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory · cs.AI, cs.CV · oai · [раньше](2026-12-02.md)
+- 2026-12-24 · [2612.03856](https://arxiv.org/abs/2612.03856) · AutoCache: Agent-Designed Caching for Image and Video Generation · cs.CV · oai · [раньше](2026-12-02.md)
+- 2026-12-22 · [2612.03930](https://arxiv.org/abs/2612.03930) · On Anti-Collusion Codes with Partial Traceability for Multimedia Fingerprinting · cs.IT, cs.CR, cs.DM, cs.MM, math.CO, math.IT · oai
+- 2026-12-23 · [2612.04210](https://arxiv.org/abs/2612.04210) · Neural Network-Based Nonparametric Functional Regression under Anchored Tensor Representation · stat.ML, cs.LG · oai
+- 2026-12-24 · [2612.04257](https://arxiv.org/abs/2612.04257) · Crashtral: A Foundation Model for Full-Vehicle Crash Simulation · cs.LG, physics.comp-ph · oai · [раньше](2026-12-02.md)
+- 2026-12-21 · [2612.04365](https://arxiv.org/abs/2612.04365) · Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models · cs.CL, cs.AI · [код](https://github.com/Thiggel/Spinning-Straw-into-Gold) · [код](https://huggingface.co/collections/flaitenberger) · oai
+- 2026-12-22 · [2612.04372](https://arxiv.org/abs/2612.04372) · Knowledge compression and reuse in AI and human contributions to mathematics · cs.AI, cs.DL, cs.SI, physics.soc-ph · [код](https://github.com/sunshineharry/compression-debt) · oai
+- 2026-12-24 · [2612.04768](https://arxiv.org/abs/2612.04768) · QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval · cs.CL · oai · [раньше](2026-12-03.md)
+- 2026-12-23 · [2612.04826](https://arxiv.org/abs/2612.04826) · OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant · cs.CR, cs.AI, cs.SE · [код](https://github.com/lamnguyentt92/overreach-conf) · oai · [раньше](2026-12-03.md)
+- 2026-12-25 · [2612.05094](https://arxiv.org/abs/2612.05094) · FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding · cs.CV, cs.AI · oai · [раньше](2026-12-03.md)
+- 2026-12-22 · [2612.05144](https://arxiv.org/abs/2612.05144) · Rank as a memory dial: structure and limits of low-rank echo state networks · cs.LG, cs.NE · [код](https://github.com/jongha-jeon-dev/lowrank-esn) · oai
+- 2026-12-24 · [2612.05292](https://arxiv.org/abs/2612.05292) · DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting · cs.AI · oai
+- 2026-12-23 · [2612.05370](https://arxiv.org/abs/2612.05370) · Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix · cs.DC, cs.NI · oai · [раньше](2026-12-03.md)
+- 2026-12-24 · [2612.05381](https://arxiv.org/abs/2612.05381) · CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models · cs.CV, cs.RO · oai
+- 2026-12-25 · [2612.05551](https://arxiv.org/abs/2612.05551) · Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval · cs.IR · oai · [раньше](2026-12-03.md)
+- 2026-12-21 · [2612.05567](https://arxiv.org/abs/2612.05567) · Online Active Testing: Adaptive Importance Sampling for Unbiased Risk Estimation in Data Streams · cs.AI, cs.LG, stat.ML · oai
+- 2026-12-23 · [2612.05631](https://arxiv.org/abs/2612.05631) · GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement · cs.RO, cs.CV · [код](https://github.com/Shengqi77/GuidedVTLA) · oai
+- 2026-12-23 · [2612.05783](https://arxiv.org/abs/2612.05783) · The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions · cs.CV · oai
+- 2026-12-22 · [2612.05825](https://arxiv.org/abs/2612.05825) · Fewer Messages or Coarser Messages? Predicting the Better Equal-Bit Scheme from Natural Messages · cs.LG, eess.SP · oai · [раньше](2026-12-03.md)
+- 2026-12-24 · [2612.05922](https://arxiv.org/abs/2612.05922) · Similarity-covariant Gaussian derivative residual networks for joint generalisation over scales and image orientations · cs.CV, cs.LG · oai
+- 2026-12-25 · [2612.06199](https://arxiv.org/abs/2612.06199) · Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients · cs.RO · oai · [раньше](2026-12-03.md)
+- 2026-12-25 · [2612.06207](https://arxiv.org/abs/2612.06207) · Diffusion-Based View Synthesis Revisited · cs.CV, cs.GR, cs.LG, cs.RO · oai
+- 2026-12-22 · [2612.06489](https://arxiv.org/abs/2612.06489) · Governing Dynamics of Asymmetric Trust Evolution in Multi-Agent Systems: Evidence, Inference, and Reliance · cs.MA · oai · [раньше](2026-12-03.md)
+- 2026-12-24 · [2612.06559](https://arxiv.org/abs/2612.06559) · Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments · cs.LG · oai · [раньше](2026-12-03.md)
+- 2026-12-23 · [2612.06669](https://arxiv.org/abs/2612.06669) · Neural Parametric Connectome: An Anatomically Grounded Auto-Decoder for Diffusion MRI Signal · eess.IV, cs.AI, cs.CV, cs.LG · oai
+- 2026-12-22 · [2612.06693](https://arxiv.org/abs/2612.06693) · Learning to Compile Video Corpora for Agentic Analysis · cs.CV · [код](https://github.com/seongsuha/VCC) · oai · [раньше](2026-12-04.md)
+- 2026-12-22 · [2612.06712](https://arxiv.org/abs/2612.06712) · EBM: Evolving Belief Memory for Continual Learning Agents · cs.AI, cs.LG · oai · [раньше](2026-12-04.md)
+- 2026-12-21 · [2612.06764](https://arxiv.org/abs/2612.06764) · GroundedPPT: From Slide Images to Editable PowerPoint via Relation-Aware Reconstruction and Render-Guided Local Refinement · cs.CV · oai · [раньше](2026-12-04.md)
+- 2026-12-24 · [2612.06828](https://arxiv.org/abs/2612.06828) · Minding in 360$^∖circ$: Perceiving and Predicting Beyond the 2D Plane for Omni-Scene Understanding · cs.CV · oai · [раньше](2026-12-04.md)
+- 2026-12-21 · [2612.06836](https://arxiv.org/abs/2612.06836) · $Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation · cs.RO · oai · [раньше](2026-12-04.md)
+- 2026-12-21 · [2612.06889](https://arxiv.org/abs/2612.06889) · Correcting Split-Sample Skill Scores for a Noisy Baseline · cs.LG, q-bio.QM, stat.ME · oai
+- 2026-12-24 · [2612.07080](https://arxiv.org/abs/2612.07080) · BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies · cs.RO · oai · [раньше](2026-12-04.md)
+- 2026-12-22 · [2612.07148](https://arxiv.org/abs/2612.07148) · FinJev: A System One Model for Multi-Task Financial Risk Scoring · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-04.md)
+- 2026-12-23 · [2612.07173](https://arxiv.org/abs/2612.07173) · Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space · cs.CV, cs.AI · oai
+- 2026-12-22 · [2612.07307](https://arxiv.org/abs/2612.07307) · GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews · cs.SE, cs.AI, cs.CL · oai · [раньше](2026-12-04.md)
+- 2026-12-25 · [2612.07339](https://arxiv.org/abs/2612.07339) · Equal Predictive Information, Unequal Context Utilization: Evidence Structure in Long-Context Language Models · cs.CL · oai · [раньше](2026-12-04.md)
+- 2026-12-22 · [2612.07439](https://arxiv.org/abs/2612.07439) · urgap - unified resource governance and data provenance · cs.DC · oai · [раньше](2026-12-04.md)
+- 2026-12-25 · [2612.07486](https://arxiv.org/abs/2612.07486) · Rate, class, and the missing conserved quantity in language models: contraction, metastability and a measured memory horizon · cs.LG, cond-mat.stat-mech · [код](https://github.com/ronyellin1/Rate-Vs-Class) · oai · [раньше](2026-12-04.md)
+- 2026-12-25 · [2612.07725](https://arxiv.org/abs/2612.07725) · ProtoFlowTS: Retrieval-Grounded Residual Flow for Text-Conditioned Time-Series Generation · cs.LG, cs.AI · oai
+- 2026-12-22 · [2612.07732](https://arxiv.org/abs/2612.07732) · One Reeds--Shepp Primitive at a Time: Learning Long-Horizon Closed-Loop Planning · cs.RO, cs.LG · oai
+- 2026-12-21 · [2612.07757](https://arxiv.org/abs/2612.07757) · Pypomp: Inference for partially observed Markov process models in Python with JAX · stat.CO, stat.ME, stat.ML · [код](https://github.com/pypomp/pypomp) · oai
+- 2026-12-23 · [2612.07882](https://arxiv.org/abs/2612.07882) · BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration · cs.HC, q-bio.QM · oai · [раньше](2026-12-04.md)
+- 2026-12-21 · [2612.07943](https://arxiv.org/abs/2612.07943) · PANAME: An Open-Source Library for Evaluating the Privacy of AI Models · cs.CR, cs.AI, cs.LG · oai
+- 2026-12-24 · [2612.07960](https://arxiv.org/abs/2612.07960) · Shoal: Hundreds of docked ligands per second on a single GPU · q-bio.BM, cs.DC, physics.chem-ph, physics.comp-ph, q-bio.QM · [код](https://github.com/QuantumAI4Bio/Shoal) · oai
+- 2026-12-24 · [2612.08046](https://arxiv.org/abs/2612.08046) · Comparing Symbolic Representations of Robot Behavior: A Situation Awareness Study with Verified Information Equivalence · cs.RO, cs.HC · oai
+- 2026-12-22 · [2612.08225](https://arxiv.org/abs/2612.08225) · The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis · cs.AI · oai
+- 2026-12-22 · [2612.08267](https://arxiv.org/abs/2612.08267) · Warped Wavelets Kolmogorov-Arnold Networks · stat.ML, cs.LG · oai
+- 2026-12-24 · [2612.08380](https://arxiv.org/abs/2612.08380) · Semantic Segmentation Through Aligned Generation · cs.CV, cs.AI · oai
+- 2026-12-24 · [2612.08437](https://arxiv.org/abs/2612.08437) · GEC: Graph-Guided Evidence Chain for Zero-Shot 3D Understanding · cs.CV · oai
+- 2026-12-24 · [2612.08441](https://arxiv.org/abs/2612.08441) · NOVA-AutoResearch: A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization · cs.AI, cs.IR, cs.LG, cs.MA · oai · [раньше](2026-12-05.md)
+- 2026-12-23 · [2612.08461](https://arxiv.org/abs/2612.08461) · Causally De-duplicated On-Policy Distillation · cs.LG · oai
+- 2026-12-23 · [2612.08491](https://arxiv.org/abs/2612.08491) · Breaking the Tie: Personalized Reranking for Relevance-Saturated Educational User-Generated Content Search · cs.IR · oai
+- 2026-12-22 · [2612.08729](https://arxiv.org/abs/2612.08729) · A Machine Learning Approach for GHI Bias Correction: Validation of Random Forest Performance Across Sub-Saharan Africa · cs.AI, cs.LG, physics.ao-ph · oai
+- 2026-12-25 · [2612.08742](https://arxiv.org/abs/2612.08742) · PAT: Popularity-Aware Tokenization for Generative Recommendation · cs.IR · oai · [раньше](2026-12-05.md)
+- 2026-12-25 · [2612.08854](https://arxiv.org/abs/2612.08854) · Clinically grounded large language models for personalized diabetes management with continuous glucose monitoring · cs.AI · oai · [раньше](2026-12-05.md)
+- 2026-12-22 · [2612.08960](https://arxiv.org/abs/2612.08960) · ReLimb: Recovering Locomotion After Limb Loss with One Policy on a Wheel-Legged Robot · cs.RO · oai · [раньше](2026-12-05.md)
+- 2026-12-22 · [2612.09093](https://arxiv.org/abs/2612.09093) · Long-Form Knowledge Graph-to-Text Generation · cs.CL · oai · [раньше](2026-12-05.md)
+- 2026-12-22 · [2612.09108](https://arxiv.org/abs/2612.09108) · Revisiting Graph Collaborative Filtering: A Propagator-Conditioned Optimization Perspective · cs.IR · oai · [раньше](2026-12-05.md)
+- 2026-12-21 · [2612.09237](https://arxiv.org/abs/2612.09237) · Goal-Directed Monocular Navigation for a Micro-Aerial Vehicle in Unknown Indoor Clutter · cs.RO, cs.CV, cs.SY, eess.SY · oai
+- 2026-12-23 · [2612.09238](https://arxiv.org/abs/2612.09238) · Learning Before the Question: How Rewording Disrupts Latent Transfer · cs.CL, cs.AI · oai
+- 2026-12-23 · [2612.09382](https://arxiv.org/abs/2612.09382) · Fly Parcels to Remove Truck Stops: The Economics of Selective Drone Delivery · cs.CE · oai
+- 2026-12-23 · [2612.09418](https://arxiv.org/abs/2612.09418) · Text2EMG: Text-Conditioned Multichannel sEMG Generation via Flow Matching · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-12-06.md)
+- 2026-12-25 · [2612.09438](https://arxiv.org/abs/2612.09438) · Forensic Localization in Multi-Agent Systems · cs.CR, cs.AI, cs.DC, cs.IR, cs.LG · oai · [раньше](2026-12-06.md)
+- 2026-12-22 · [2612.09451](https://arxiv.org/abs/2612.09451) · Self-Refining Scene Memory toward Open-World Robot Autonomy · cs.RO · oai · [раньше](2026-12-06.md)
+- 2026-12-21 · [2612.09551](https://arxiv.org/abs/2612.09551) · I Told You Not To: Coding Agents Break Owner Rules They Can Still See · cs.CR, cs.AI · [код](https://huggingface.co/aideedamsyar/chaperone-qwen3-4b) · oai · [раньше](2026-12-06.md)
+- 2026-12-22 · [2612.09633](https://arxiv.org/abs/2612.09633) · Geometry Is Not Control: No-Task States and the Assistant Axis · cs.LG, cs.CL · oai · [раньше](2026-12-06.md)
+- 2026-12-22 · [2612.09642](https://arxiv.org/abs/2612.09642) · The Cache Remembers: Text, Stale KV Caches, and the Option Prior That Hides Memory · cs.LG, cs.CL · oai · [раньше](2026-12-06.md)
+- 2026-12-22 · [2612.09667](https://arxiv.org/abs/2612.09667) · Is the creator among the commenters? Selective identification with HDAGR · cs.CL · oai
+- 2026-12-22 · [2612.09697](https://arxiv.org/abs/2612.09697) · Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis · cs.AI · oai · [раньше](2026-12-06.md)
+- 2026-12-24 · [2612.09719](https://arxiv.org/abs/2612.09719) · Relaxation times of hidden memory from solvable random walks to language-model agents · cs.LG, cond-mat.stat-mech, cs.AI · oai · [раньше](2026-12-06.md)
+- 2026-12-21 · [2612.09853](https://arxiv.org/abs/2612.09853) · LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing · cs.CL, cs.LG · oai · [раньше](2026-12-06.md)
+- 2026-12-22 · [2612.10145](https://arxiv.org/abs/2612.10145) · Local Analyticity and Optimal Statistical Rates for Diffusion Models · math.ST, cs.LG, stat.ML, stat.TH · oai
+- 2026-12-21 · [2612.10198](https://arxiv.org/abs/2612.10198) · SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution · cs.DB, cs.AI · oai · [раньше](2026-12-07.md)
+- 2026-12-23 · [2612.10224](https://arxiv.org/abs/2612.10224) · How Much of a Retrieval Gain Is Noise? · cs.CV, cs.IR, cs.LG · [код](https://github.com/Mister-Raggs/retriewell) · oai
+- 2026-12-22 · [2612.10245](https://arxiv.org/abs/2612.10245) · CodeRouteBench: A Quality-Constrained Benchmark for Cost-Optimal Model Routing in Coding Assistants · cs.AI · [код](https://github.com/sangfor-ai-infra-research/CodeRouteBench) · oai · [раньше](2026-12-07.md)
+- 2026-12-21 · [2612.10308](https://arxiv.org/abs/2612.10308) · TianMu-Video: Advancing the Quality-Cost Pareto Frontier in E-Commerce Video Generation · cs.CV · oai · [раньше](2026-12-07.md)
+- 2026-12-22 · [2612.10314](https://arxiv.org/abs/2612.10314) · Certificate Transparency for ML Benchmarks · cs.CR, cs.LG · oai
+- 2026-12-24 · [2612.10343](https://arxiv.org/abs/2612.10343) · What a recurrent neural population must preserve to remember · cs.NE, cs.LG · oai
+- 2026-12-21 · [2612.10454](https://arxiv.org/abs/2612.10454) · PRISM: Towards Efficient and Powerful Multivariate Time Series Modeling via Frequency-Aware Partial Mixing · cs.AI · oai
+- 2026-12-23 · [2612.10485](https://arxiv.org/abs/2612.10485) · MolREA: Reaction-Effect Augmented Molecular Representation Learning for Property Prediction · cs.LG · oai
+- 2026-12-25 · [2612.10521](https://arxiv.org/abs/2612.10521) · CoordAE: Representing Images as Coordinates for $E^4$fficient Reconstruction and Generation · cs.CV, cs.AI · oai
+- 2026-12-24 · [2612.10785](https://arxiv.org/abs/2612.10785) · RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science · cs.AI, cs.LG · [код](https://github.com/PKU-YuanGroup/RSI4S) · oai · [раньше](2026-12-07.md)
+- 2026-12-22 · [2612.10844](https://arxiv.org/abs/2612.10844) · IPD: Iterative-Prompt Distillation for Online Domain Adaptation · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-07.md)
+- 2026-12-25 · [2612.10859](https://arxiv.org/abs/2612.10859) · Recovering Predictions without Regretting Decisions: A Cone-Constrained Prediction Recovery for Decision-Focused Learning · cs.LG · oai
+- 2026-12-22 · [2612.10888](https://arxiv.org/abs/2612.10888) · ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies · cs.CV, cs.AI · [код](https://github.com/Yuanhong-Zheng/proxyeditor) · oai · [раньше](2026-12-07.md)
+- 2026-12-22 · [2612.11016](https://arxiv.org/abs/2612.11016) · Combining Shapes and Rules (Extended Version) · cs.AI, cs.LO · oai
+- 2026-12-24 · [2612.11022](https://arxiv.org/abs/2612.11022) · State-Assisted Guidance for Efficient Visual Reinforcement Learning · cs.LG · [код](https://github.com/Jamekais/SAGE) · oai
+- 2026-12-21 · [2612.11024](https://arxiv.org/abs/2612.11024) · R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents · cs.RO · oai · [раньше](2026-12-07.md)
+- 2026-12-23 · [2612.11053](https://arxiv.org/abs/2612.11053) · Cross-model Refusal Transfer · cs.AI, cs.CL · [код](https://github.com/ant-8/cross-refusal-transfer) · oai · [раньше](2026-12-07.md)
+- 2026-12-22 · [2612.11062](https://arxiv.org/abs/2612.11062) · HOI-GPT: Agentic 4D Hand-Object Reconstruction · cs.CV · oai · [раньше](2026-12-07.md)
+- 2026-12-22 · [2612.11086](https://arxiv.org/abs/2612.11086) · Temperature Guidance For Robust Reward Conditioning In Diffusion Planning · cs.LG, cs.AI, cs.RO · oai
+- 2026-12-22 · [2612.11211](https://arxiv.org/abs/2612.11211) · Can AI Migrate Us to the Post-Quantum Era? A Survey of Trustworthy Cryptographic Asset Discovery, Migration, and Security Assurance · cs.CR, cs.AI · oai · [раньше](2026-12-07.md)
+- 2026-12-23 · [2612.11348](https://arxiv.org/abs/2612.11348) · GroovaScore: A Benchmark for Music Aesthetic Evaluation of Human-Created and AI-Generated Vocal and Instrumental Music · cs.SD, cs.AI, cs.MM · oai
+- 2026-12-23 · [2612.11549](https://arxiv.org/abs/2612.11549) · Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations · cs.MA, cs.AI · oai · [раньше](2026-12-07.md)
+- 2026-12-22 · [2612.11564](https://arxiv.org/abs/2612.11564) · GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation · cs.RO · oai
+- 2026-12-21 · [2612.11664](https://arxiv.org/abs/2612.11664) · PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection · cs.LG · oai
+- 2026-12-23 · [2612.11844](https://arxiv.org/abs/2612.11844) · Coding2Anything: Code as an Interface for Generation · cs.CL, cs.SE · oai · [раньше](2026-12-06.md)
+- 2026-12-22 · [2612.11961](https://arxiv.org/abs/2612.11961) · Debugging Tools for Reward Misalignment · cs.AI · oai · [раньше](2026-12-07.md)
+- 2026-12-24 · [2612.12081](https://arxiv.org/abs/2612.12081) · Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100 · cs.LG, cs.DC · [код](https://github.com/nadimisaac/spartan) · oai
+- 2026-12-23 · [2612.12142](https://arxiv.org/abs/2612.12142) · Manifold-Based Alignment and Integration of Multi-Batch High-Dimensional Noisy Data: A Diffusion Perspective · stat.ML, cs.LG, stat.ME · oai
+- 2026-12-23 · [2612.12149](https://arxiv.org/abs/2612.12149) · SURE-CP: Support-Driven Calibration Sharing for Grouped Conformal Prediction with Extremely Data-Scarce Classes · cs.LG, cs.CV · oai
+- 2026-12-22 · [2612.12152](https://arxiv.org/abs/2612.12152) · BasisFlow: Accelerating Flow Matching Model via Global Temporal-Basis Distillation · cs.CV · [код](https://github.com/iClaude1998/Basis-Flow) · oai
+- 2026-12-22 · [2612.12284](https://arxiv.org/abs/2612.12284) · The Nature of Optimization in Deep Learning · cs.LG, cs.AI · oai
+- 2026-12-23 · [2612.12286](https://arxiv.org/abs/2612.12286) · ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment · cs.LG, cs.IR · oai · [раньше](2026-12-08.md)
+- 2026-12-25 · [2612.12373](https://arxiv.org/abs/2612.12373) · Uncertainty Quantification is a Means, Not an End: Evaluating and Enhancing Intervention Utility in Large Language Models · cs.AI · oai · [раньше](2026-12-08.md)
+- 2026-12-24 · [2612.12374](https://arxiv.org/abs/2612.12374) · GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation · cs.AI, cs.SE · oai · [раньше](2026-12-08.md)
+- 2026-12-22 · [2612.12466](https://arxiv.org/abs/2612.12466) · Sync or Sink: Conversational Pace Matching for Human-Robot Collaboration · cs.RO, cs.HC · oai · [раньше](2026-12-08.md)
+- 2026-12-25 · [2612.12589](https://arxiv.org/abs/2612.12589) · RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real · cs.RO · oai
+- 2026-12-24 · [2612.12701](https://arxiv.org/abs/2612.12701) · Gannet: Energy Efficient Full-Batch GCN Training on Multi-SLR FPGAs · cs.AR, cs.LG · oai
+- 2026-12-22 · [2612.12713](https://arxiv.org/abs/2612.12713) · Advances in Neural Optimal Transport · cs.AI, cs.LG · oai
+- 2026-12-21 · [2612.12883](https://arxiv.org/abs/2612.12883) · RouteNAM: Source-Attributed Additive Probabilistic Forecasting on Dynamic Graphs · cs.LG · oai
+- 2026-12-25 · [2612.13137](https://arxiv.org/abs/2612.13137) · Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation · cs.RO, cs.LG, cs.SY, eess.SY · oai
+- 2026-12-22 · [2612.13157](https://arxiv.org/abs/2612.13157) · One Perturbation Is All You Need: Universal Test-Time Defense for CLIP via Prototype-Guided Bidirectional Optimization · cs.CV · oai · [раньше](2026-12-08.md)
+- 2026-12-22 · [2612.13190](https://arxiv.org/abs/2612.13190) · Unlocking Global Latent Workspaces at Scale for Naturalistic Multimodal Datasets · cs.AI · [код](https://github.com/RolandBERTINJOHANNET/unlocking-glw-at-scale) · oai
+- 2026-12-22 · [2612.13265](https://arxiv.org/abs/2612.13265) · How Predictable Is Expert Routing in MoE Models? · cs.LG, cs.CL, cs.DC · [код](https://github.com/DaizeDong/moe-routing-predictability) · oai
+- 2026-12-23 · [2612.13330](https://arxiv.org/abs/2612.13330) · Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation · cs.SE, cs.AI, cs.CL, cs.HC · [код](https://github.com/arian47/execution-verified-multiagent-nl2vis) · oai · [раньше](2026-12-08.md)
+- 2026-12-21 · [2612.13438](https://arxiv.org/abs/2612.13438) · LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models · cs.RO · oai
+- 2026-12-22 · [2612.13548](https://arxiv.org/abs/2612.13548) · Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics · cs.RO, cs.SE · oai
+- 2026-12-25 · [2612.13720](https://arxiv.org/abs/2612.13720) · LigerMoE: Efficient Expert Parallelism via Warp-Specialized Communication-Compute Fusion · cs.DC, cs.AR, cs.LG · oai
+- 2026-12-25 · [2612.13814](https://arxiv.org/abs/2612.13814) · SDGYM Benchmarking generative relational models for synthetic data generation · cs.AI · oai
+- 2026-12-21 · [2612.13841](https://arxiv.org/abs/2612.13841) · Cloning Atari Worlds: Learning Games in the Weights · cs.CV · oai · [раньше](2026-12-08.md)
+- 2026-12-22 · [2612.14007](https://arxiv.org/abs/2612.14007) · A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems · cs.LG, cs.AI · [код](https://github.com/YinhanHe123/ICLR2027-Deconfounded-Memory-Mechanism) · oai · [раньше](2026-12-08.md)
+- 2026-12-22 · [2612.14070](https://arxiv.org/abs/2612.14070) · CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention · cs.LG, cs.DC, cs.NI · [код](https://github.com/cyrilhsu/CoINA) · oai · [раньше](2026-12-08.md)
+- 2026-12-22 · [2612.14162](https://arxiv.org/abs/2612.14162) · A unification of models related to the chain ladder · math.ST, cs.LG, stat.ML, stat.TH · oai
+- 2026-12-21 · [2612.14168](https://arxiv.org/abs/2612.14168) · LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels · cs.LG, cs.LO, cs.PF, cs.PL · oai
+- 2026-12-24 · [2612.14224](https://arxiv.org/abs/2612.14224) · Is Bias-Free Architecture Really Free? · cs.LG · oai · [раньше](2026-12-09.md)
+- 2026-12-23 · [2612.14239](https://arxiv.org/abs/2612.14239) · Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks · cs.LG · oai
+- 2026-12-25 · [2612.14247](https://arxiv.org/abs/2612.14247) · Evolving Gaussian Subspace: Physics-Based Deformation Reconstruction with Adaptive Skinning Weights · cs.CV, cs.GR, cs.RO · [код](https://github.com/yoharol/EvolvingGaussianSubspace) · oai
+- 2026-12-22 · [2612.14254](https://arxiv.org/abs/2612.14254) · Average Forgetting Hides Individual Leaks: Risk-Sensitive Constrained Unlearning for Language Models · cs.LG, cs.AI · oai
+- 2026-12-22 · [2612.14358](https://arxiv.org/abs/2612.14358) · What Does 100% Functional Coverage Guarantee? Measuring and Achieving Closure Soundness in RTL Verification · cs.AR · oai · [раньше](2026-12-09.md)
+- 2026-12-25 · [2612.14373](https://arxiv.org/abs/2612.14373) · Stream-STVSR: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models · cs.CV, cs.AI · oai
+- 2026-12-21 · [2612.14455](https://arxiv.org/abs/2612.14455) · PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning · cs.RO, cs.AI · oai · [раньше](2026-12-09.md)
+- 2026-12-22 · [2612.14519](https://arxiv.org/abs/2612.14519) · LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation · cs.LG, cs.CL · oai
+- 2026-12-22 · [2612.14532](https://arxiv.org/abs/2612.14532) · Transient topology optimization with first-order equivalent static loads via approximate direct sensitivity analysis · cs.CE, math.OC · oai
+- 2026-12-21 · [2612.14542](https://arxiv.org/abs/2612.14542) · The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks · cs.ET, cs.LG, quant-ph · oai
+- 2026-12-25 · [2612.14543](https://arxiv.org/abs/2612.14543) · Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU · cs.AR · oai · [раньше](2026-12-09.md)
+- 2026-12-22 · [2612.14598](https://arxiv.org/abs/2612.14598) · VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents · cs.CV, cs.AI · oai · [раньше](2026-12-09.md)
+- 2026-12-23 · [2612.14638](https://arxiv.org/abs/2612.14638) · SAFE: A Shared-Anchored Framework with Reliable Residual Correction for Incomplete Multimodal Learning · cs.CV, cs.LG · oai
+- 2026-12-22 · [2612.14728](https://arxiv.org/abs/2612.14728) · SeeWorld: From Solving Physics to Seeing Physics · cs.CV · oai · [раньше](2026-12-09.md)
+- 2026-12-25 · [2612.14827](https://arxiv.org/abs/2612.14827) · AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents · cs.AI · oai · [раньше](2026-12-09.md)
+- 2026-12-24 · [2612.14932](https://arxiv.org/abs/2612.14932) · CIRCA: Learning Scene-Grounded Motion Agents for Long-Horizon Human-Object-Scene Interaction · cs.CV · oai · [раньше](2026-12-09.md)
+- 2026-12-22 · [2612.14983](https://arxiv.org/abs/2612.14983) · Evolution of Residual Populations in nGPT · cs.AI, cs.LG · oai
+- 2026-12-23 · [2612.15008](https://arxiv.org/abs/2612.15008) · AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models · cs.CV, cs.AI · oai
+- 2026-12-22 · [2612.15061](https://arxiv.org/abs/2612.15061) · The Bonn EEG dataset was never designed for epilepsy diagnosis · cs.AI, cs.LG · [код](https://github.com/jeetblahiri/bonn-epilepsy-diagnosis) · oai
+- 2026-12-24 · [2612.15118](https://arxiv.org/abs/2612.15118) · How Native Are Native Vision-Language Models? · cs.CV, cs.CL · oai · [раньше](2026-12-09.md)
+- 2026-12-23 · [2612.15189](https://arxiv.org/abs/2612.15189) · CoSTA: Conversation State-Aware Routing for Multi-Turn Assistants · cs.CL, cs.AI · oai · [раньше](2026-12-09.md)
+- 2026-12-24 · [2612.15240](https://arxiv.org/abs/2612.15240) · Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs · cs.CY, econ.GN, q-fin.EC · oai
+- 2026-12-23 · [2612.15285](https://arxiv.org/abs/2612.15285) · Each Base Learner Should Have Unique Features: Interpretable Stacked Generalization in Audio-based Developmental Health Screening · cs.AI, cs.LG · oai
+- 2026-12-21 · [2612.15807](https://arxiv.org/abs/2612.15807) · Performant Generative AI with Quantum Priors · quant-ph, cond-mat.dis-nn, cs.LG · oai
+- 2026-12-24 · [2612.15931](https://arxiv.org/abs/2612.15931) · A Bag of Tricks for Training a Frontier LLM-Based 1B ASR Model · cs.CL, cs.SD · oai · [раньше](2026-12-10.md)
+- 2026-12-22 · [2612.16006](https://arxiv.org/abs/2612.16006) · Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs · cs.LG, cs.NA, math.NA · [код](https://github.com/AI-Conditioner/deep-biharmonic-spring-falm) · oai
+- 2026-12-23 · [2612.16112](https://arxiv.org/abs/2612.16112) · BRAVER: Animating RGB References into Reusable RGBA Videos · cs.CV, cs.AI · oai
+- 2026-12-21 · [2612.16189](https://arxiv.org/abs/2612.16189) · EPIC: Robust Self-Intersection Handling via Early Prevention in Neural Cloth Simulation · cs.GR, cs.CV · oai
+- 2026-12-22 · [2612.16199](https://arxiv.org/abs/2612.16199) · Do Motion Representations Actually Capture Motion? · cs.CV · oai
+- 2026-12-23 · [2612.16212](https://arxiv.org/abs/2612.16212) · IRST-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets · cs.CV · oai · [раньше](2026-12-10.md)
+- 2026-12-21 · [2612.16465](https://arxiv.org/abs/2612.16465) · SP-ECO: Zero-Overhead Online Tile Planning for Expert-Parallel MoE Decoding · cs.DC, cs.OS · oai
+- 2026-12-25 · [2612.16509](https://arxiv.org/abs/2612.16509) · Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling · cs.AI, cs.CR, cs.CY, cs.DB · oai · [раньше](2026-12-10.md)
+- 2026-12-23 · [2612.16542](https://arxiv.org/abs/2612.16542) · What can a reservoir compute? Revealing computational structure from quantum dynamics · quant-ph, cond-mat.dis-nn, cs.ET, cs.LG · oai
+- 2026-12-25 · [2612.16546](https://arxiv.org/abs/2612.16546) · SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance · cs.CR, cs.AI, cs.CY · oai · [раньше](2026-12-10.md)
+- 2026-12-22 · [2612.16588](https://arxiv.org/abs/2612.16588) · TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video · cs.CV · oai
+- 2026-12-22 · [2612.16613](https://arxiv.org/abs/2612.16613) · SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching · cs.LG · oai
+- 2026-12-22 · [2612.16675](https://arxiv.org/abs/2612.16675) · SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time · cs.RO · oai
+- 2026-12-22 · [2612.16783](https://arxiv.org/abs/2612.16783) · CARE-OPD: Calibrated Reward Extrapolation for Multi-Teacher On-Policy Distillation of Flow-Matching Models · cs.LG, cs.CV · [код](https://github.com/tankuccino/CARE-OPD) · oai
+- 2026-12-23 · [2612.16789](https://arxiv.org/abs/2612.16789) · FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation · cs.AI · oai · [раньше](2026-12-10.md)
+- 2026-12-23 · [2612.16826](https://arxiv.org/abs/2612.16826) · EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents · cs.AI, cs.CL · oai · [раньше](2026-12-10.md)
+- 2026-12-21 · [2612.16905](https://arxiv.org/abs/2612.16905) · Improved Cross Tokenizer Distillation via Sequence Alignment Maximization · cs.CL, cs.LG · [код](https://github.com/mzaidi59/improved-cross-tokenizer-distillation) · oai · [раньше](2026-12-10.md)
+- 2026-12-24 · [2612.17144](https://arxiv.org/abs/2612.17144) · Learning to Prune: Lifted DFAs for Automated Temporal Planning (Extended Version) · cs.AI · oai
+- 2026-12-22 · [2612.17175](https://arxiv.org/abs/2612.17175) · Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning · cs.CR, cs.AI · oai
+- 2026-12-22 · [2612.17247](https://arxiv.org/abs/2612.17247) · Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection · cs.LG, eess.SP · oai
+- 2026-12-22 · [2612.17262](https://arxiv.org/abs/2612.17262) · Combinatorial grammar without lexical conservation in the Voynich codex · cs.CL · oai
+- 2026-12-22 · [2612.17314](https://arxiv.org/abs/2612.17314) · Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need · physics.acc-ph, cs.LG, physics.comp-ph · oai
+- 2026-12-23 · [2612.17321](https://arxiv.org/abs/2612.17321) · A reliable AI-powered Kaplan-Meier estimator · stat.ML, cs.LG · oai
+- 2026-12-21 · [2612.17443](https://arxiv.org/abs/2612.17443) · Operational Utility of OFIQ in Airport Face Matching Workflows · cs.CY, cs.CV · oai
+- 2026-12-25 · [2612.17594](https://arxiv.org/abs/2612.17594) · KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming · cs.AI, cs.LG · oai
+- 2026-12-22 · [2612.17597](https://arxiv.org/abs/2612.17597) · EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents · cs.CL · oai · [раньше](2026-12-10.md)
+- 2026-12-21 · [2612.17631](https://arxiv.org/abs/2612.17631) · Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment · quant-ph, cs.LG · oai · [раньше](2026-12-10.md)
+- 2026-12-22 · [2612.17773](https://arxiv.org/abs/2612.17773) · The Semantic Structure of Frame-Based Embedding Spaces · cs.CL · oai
+- 2026-12-22 · [2612.17852](https://arxiv.org/abs/2612.17852) · Explainable Bangla Fake News Detection: A Comparative Study of BERT and Traditional Machine Learning Models · cs.LG · oai · [раньше](2026-12-11.md)
+- 2026-12-22 · [2612.17933](https://arxiv.org/abs/2612.17933) · MinCPSD: Contrastive On-Policy Self-Distillation for Thinking Models via Black-Box Failure Diagnosis · cs.LG, cs.CL · oai · [раньше](2026-12-11.md)
+- 2026-12-24 · [2612.17958](https://arxiv.org/abs/2612.17958) · FragBART: fragment-masked denoising for molecular generation with SAFE · cs.LG, cs.CE, cs.CL, q-bio.BM, q-bio.QM · oai
+- 2026-12-22 · [2612.17976](https://arxiv.org/abs/2612.17976) · On the Observability of Heterogeneous Federated LoRA under Secure Aggregation via Tangent-Space Error Feedback · cs.CR, cs.LG · oai · [раньше](2026-12-11.md)
+- 2026-12-24 · [2612.17996](https://arxiv.org/abs/2612.17996) · Policy Placement and Evidence Access in Multi-Agent EHR Workflows · cs.AI, cs.CL, cs.MA · [код](https://github.com/xinkaichen97/ehr-agents-handoff) · oai · [раньше](2026-12-11.md)
+- 2026-12-24 · [2612.18035](https://arxiv.org/abs/2612.18035) · Spectral Test-Time Adaptation for Multivariate Time Series Forecasting · cs.LG · oai
+- 2026-12-22 · [2612.18060](https://arxiv.org/abs/2612.18060) · Downshift: Dynamic KV Cache Quantization to Avoid Preemption in LLM Serving · cs.DC, cs.LG · oai · [раньше](2026-12-11.md)
+- 2026-12-22 · [2612.18158](https://arxiv.org/abs/2612.18158) · ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents · cs.AI · oai · [раньше](2026-12-11.md)
+- 2026-12-23 · [2612.18163](https://arxiv.org/abs/2612.18163) · RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving · cs.AI · oai · [раньше](2026-12-11.md)
+- 2026-12-25 · [2612.18198](https://arxiv.org/abs/2612.18198) · SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge · cs.AI, cs.CL · oai · [раньше](2026-12-11.md)
+- 2026-12-24 · [2612.18297](https://arxiv.org/abs/2612.18297) · ViPDA: Harness Pre-trained Visual Priors with Dual-Path Adaptation for Improved VLM Industrial Anomaly Detection · cs.CV · oai · [раньше](2026-12-11.md)
+- 2026-12-22 · [2612.18401](https://arxiv.org/abs/2612.18401) · How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls? · cs.AI · oai · [раньше](2026-12-11.md)
+- 2026-12-22 · [2612.18505](https://arxiv.org/abs/2612.18505) · SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients · cs.RO · oai
+- 2026-12-24 · [2612.18534](https://arxiv.org/abs/2612.18534) · Agentic Artificial Intelligence for Distributed Large Multimodal Models · cs.AI · oai · [раньше](2026-12-11.md)
+- 2026-12-25 · [2612.18550](https://arxiv.org/abs/2612.18550) · EmbodiChain: Generative Simulation and Model Learning for Physical AI · cs.RO, cs.AI · oai · [раньше](2026-12-11.md)
+- 2026-12-22 · [2612.18668](https://arxiv.org/abs/2612.18668) · Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot · cs.AI, cs.RO · oai · [раньше](2026-12-11.md)
+- 2026-12-24 · [2612.18704](https://arxiv.org/abs/2612.18704) · Tractable Probabilistic Datalog Using Low-Rank Tensor Factorizations · cs.AI · oai
+- 2026-12-22 · [2612.18711](https://arxiv.org/abs/2612.18711) · Learning State-Dependent Parameter Fields in Chaotic Systems from Sparse Trajectory Observations · stat.ML, cs.LG, nlin.CD · oai
+- 2026-12-24 · [2612.18746](https://arxiv.org/abs/2612.18746) · Beyond Multiple Proxies: Bivariate Latent Causal Discovery from Mixed Data · cs.LG, cs.AI · oai
+- 2026-12-23 · [2612.18767](https://arxiv.org/abs/2612.18767) · Axilicon: Lean 4 Framework for Multi-Level Hardware Verification · cs.AR · oai
+- 2026-12-21 · [2612.18866](https://arxiv.org/abs/2612.18866) · Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models · cs.CR, cs.AI · oai · [раньше](2026-12-11.md)
+- 2026-12-22 · [2612.18928](https://arxiv.org/abs/2612.18928) · Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges · cs.MA, cs.AI, cs.DC, cs.NI · oai · [раньше](2026-12-11.md)
+- 2026-12-22 · [2612.18954](https://arxiv.org/abs/2612.18954) · The Scar of RL: Membership Inference Attack for Reasoning Models · cs.LG · oai · [раньше](2026-12-11.md)
+- 2026-12-23 · [2612.19105](https://arxiv.org/abs/2612.19105) · Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models · cs.MM, cs.AI · oai
+- 2026-12-21 · [2612.19170](https://arxiv.org/abs/2612.19170) · Hardware Hallucinations: When Code Agents Fabricate Hardware Facts · cs.AR · oai · [раньше](2026-12-09.md)
+- 2026-12-24 · [2612.19171](https://arxiv.org/abs/2612.19171) · KwaiMuse Technical Report · cs.CV · oai
+- 2026-12-22 · [2612.19223](https://arxiv.org/abs/2612.19223) · Fast and Reliable TCAD Surrogate Modeling for Design-Technology Co-Optimization with Uncertainty-Guided Recovery · cs.LG, cs.AI · oai
+- 2026-12-23 · [2612.19518](https://arxiv.org/abs/2612.19518) · PoFormer: Recurrent Pointer Addressing for Length Generalization · cs.LG, cs.AI · oai
+- 2026-12-24 · [2612.19554](https://arxiv.org/abs/2612.19554) · Toward scalable virtual imaging trials: Synthesizing virtual patient populations using guided diffusion models informed by body size · cs.CV, physics.med-ph · oai
+- 2026-12-25 · [2612.19647](https://arxiv.org/abs/2612.19647) · Tailored Teaching: Parameter-Subset Optimization for Cross-Architecture Knowledge Distillation · cs.CV · oai
+- 2026-12-22 · [2612.19654](https://arxiv.org/abs/2612.19654) · Convergence Dynamics of LLM-Augmented Reinforcement Learning · cs.LG · [код](https://github.com/chrishounwanou/convergence-dynamics-llm-rl) · oai · [раньше](2026-12-12.md)
+- 2026-12-22 · [2612.19852](https://arxiv.org/abs/2612.19852) · DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention · cs.CL · oai · [раньше](2026-12-12.md)
+- 2026-12-22 · [2612.19892](https://arxiv.org/abs/2612.19892) · Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data · cs.RO · oai
+- 2026-12-22 · [2612.19935](https://arxiv.org/abs/2612.19935) · Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation · cs.CV · oai
+- 2026-12-24 · [2612.19947](https://arxiv.org/abs/2612.19947) · Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies · cs.AI · oai · [раньше](2026-12-12.md)
+- 2026-12-24 · [2612.19987](https://arxiv.org/abs/2612.19987) · DocRLVR: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding · cs.AI · [код](https://github.com/yzqcn5b4sb-cloud/DocRLVR) · oai · [раньше](2026-12-12.md)
+- 2026-12-24 · [2612.19988](https://arxiv.org/abs/2612.19988) · Which User Preferences Survive an Agent Migration? Learning to Propose Harness Changes for a Frozen Foundation Model · cs.AI · oai · [раньше](2026-12-12.md)
+- 2026-12-25 · [2612.20056](https://arxiv.org/abs/2612.20056) · Hypergraph-phase quantum kernels with 3-body terms: a measured concentration window, a closed-form surrogate and a pre-specified benchmark on simulated mammograms · quant-ph, cs.LG · oai
+- 2026-12-22 · [2612.20059](https://arxiv.org/abs/2612.20059) · Optimal Model-Free Sample Complexity for Time-Homogeneous MDPs · cs.LG, stat.ML · oai
+- 2026-12-25 · [2612.20103](https://arxiv.org/abs/2612.20103) · Evaluating Large-Scale EEG Foundation Models: UBM, MIND-EEG, and OmniEEG on the EEG-FM-Compass Benchmark · cs.LG, cs.HC · oai
+- 2026-12-22 · [2612.20167](https://arxiv.org/abs/2612.20167) · Fitting Fields-of-Experts Regularizers by Repeated LinearSolves · eess.IV · oai
+- 2026-12-21 · [2612.20215](https://arxiv.org/abs/2612.20215) · Monitoring Quantitative Robustness · cs.LG · oai
+- 2026-12-22 · [2612.20219](https://arxiv.org/abs/2612.20219) · U-tagging: Estimating & Communicating Claim-Level Uncertainty in Language Models via Markup · cs.AI · oai · [раньше](2026-12-12.md)
+- 2026-12-22 · [2612.20240](https://arxiv.org/abs/2612.20240) · BHASHAVEDA: Benchmarking Cultural Knowledge and Contextual Understanding Across Languages · cs.CL, cs.DB · oai · [раньше](2026-12-12.md)
+- 2026-12-23 · [2612.20330](https://arxiv.org/abs/2612.20330) · VRef-STG: Precise Spatio-Temporal Grounding with Visual Reference · cs.CV · oai
+- 2026-12-22 · [2612.20375](https://arxiv.org/abs/2612.20375) · QwenPaw-Data 2.0: An Agentic Data System for Reliable and Adaptive Enterprise Analytics · cs.AI · [код](https://github.com/agentscope-ai/QwenPaw-Data) · oai · [раньше](2026-12-13.md)
+- 2026-12-25 · [2612.20397](https://arxiv.org/abs/2612.20397) · How Much Can Stealthy Insiders Degrade a Team of LLM Agents? · cs.MA, cs.CR, cs.SY, eess.SY · oai · [раньше](2026-12-13.md)
+- 2026-12-25 · [2612.20403](https://arxiv.org/abs/2612.20403) · MemoFlow: Memory-Anchored Flow Matching for Coupled Trajectory Imputation and Forecasting · cs.LG, cs.CV, cs.RO · oai · [раньше](2026-12-13.md)
+- 2026-12-22 · [2612.20468](https://arxiv.org/abs/2612.20468) · Edited but Not Used: Training LLMs to Use Edited Knowledge in Multi-Hop Reasoning · cs.CL, cs.LG · oai · [раньше](2026-12-13.md)
+- 2026-12-22 · [2612.20504](https://arxiv.org/abs/2612.20504) · Value Before Disclosure: Data Valuation under Local Differential Privacy · stat.ML, cs.CR, cs.LG · oai
+- 2026-12-25 · [2612.20533](https://arxiv.org/abs/2612.20533) · VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces · cs.CV, cs.CG, cs.GR · oai
+- 2026-12-21 · [2612.20599](https://arxiv.org/abs/2612.20599) · Algorithmic Platforms as Adaptive Agents in Social Systems: An LLM-Assisted Structured Review to Inform Agent-Based Simulation of Social Media Recommendation · cs.SI, cs.CY · oai · [раньше](2026-12-13.md)
+- 2026-12-22 · [2612.20688](https://arxiv.org/abs/2612.20688) · A calibrated mirror contrast-to-noise ratio localizes intracranial hemorrhage on non-contrast CT without labels or fine-tuning · cs.CV · [код](https://github.com/tekinonlayn/mirror-cnr) · oai · [раньше](2026-12-13.md)
+- 2026-12-22 · [2612.20785](https://arxiv.org/abs/2612.20785) · Long-period ground motion of the Bangkok basin in the 2025 Mw 7.7 Mandalay earthquake: a three-dimensional model driven by guided Love and Rayleigh waves · cs.CE · oai
+- 2026-12-22 · [2612.20841](https://arxiv.org/abs/2612.20841) · Can Token Backbones Read Fixed Affective Features? · cs.CL, cs.AI · oai · [раньше](2026-12-13.md)
+- 2026-12-25 · [2612.20844](https://arxiv.org/abs/2612.20844) · Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling · cs.LG, cs.AI · oai · [раньше](2026-12-13.md)
+- 2026-12-25 · [2612.20872](https://arxiv.org/abs/2612.20872) · Topology-Guided Soft Assignment to Perturbed ETF Reference Vectors for Multi-View Clustering · cs.CV, cs.LG · oai
+- 2026-12-25 · [2612.21111](https://arxiv.org/abs/2612.21111) · Mitigating Rank Collapse in Self-Attention Dynamics with Recurrent Memory · stat.ML, cs.LG, math.DS · oai
+- 2026-12-22 · [2612.21142](https://arxiv.org/abs/2612.21142) · ArchEval v1: Evaluating AI Agents on Open-Ended Computer Architecture Design · cs.AR · oai · [раньше](2026-12-13.md)
+- 2026-12-24 · [2612.21191](https://arxiv.org/abs/2612.21191) · Learning rate selection for generalized Bayesian posteriors by covariance matching · stat.ME, stat.ML · oai
+- 2026-12-21 · [2612.21212](https://arxiv.org/abs/2612.21212) · Examining Temporality in Self-Regulated Writing Relative to Learners' Own Pace · cs.HC · oai
+- 2026-12-22 · [2612.21321](https://arxiv.org/abs/2612.21321) · Sequential Reasoning in Ophthalmology using Large Language Models · cs.AI · oai · [раньше](2026-12-14.md)
+- 2026-12-23 · [2612.21437](https://arxiv.org/abs/2612.21437) · Fast4DGS: Optimizing 4D Gaussian Splatting in Minutes · cs.CV · oai · [раньше](2026-12-14.md)
+- 2026-12-21 · [2612.21501](https://arxiv.org/abs/2612.21501) · Ontology-Guided Memory for Consequence-Aware Visual Task Planning · cs.CV · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.21545](https://arxiv.org/abs/2612.21545) · From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment · cs.MA · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.21644](https://arxiv.org/abs/2612.21644) · Looped Transformers: From Parameter Efficiency to Inference-Time Scaling · cs.CL · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.21725](https://arxiv.org/abs/2612.21725) · Specification Conformance and Context Dependence of Pixel Values in the MESSENGER MDIS Image Archive · cs.CV, cs.DB, cs.LG · oai · [раньше](2026-12-14.md)
+- 2026-12-23 · [2612.21839](https://arxiv.org/abs/2612.21839) · AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech · eess.AS · oai
+- 2026-12-25 · [2612.21865](https://arxiv.org/abs/2612.21865) · TMGRec: Unifying Transition Pattern Memorization and Generalization in Generative Recommendation · cs.IR · oai · [раньше](2026-12-14.md)
+- 2026-12-21 · [2612.21959](https://arxiv.org/abs/2612.21959) · Auditing Rank-Based Evaluation with Finite Reference Banks · cs.LG · [код](https://github.com/xiaofengShi/finiterank) · [код](https://huggingface.co/papers/2612.21959) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.21999](https://arxiv.org/abs/2612.21999) · A Second Opinion for Memory: Label-Free Error Stratification and Selective Repair for Long-Term Conversational Agents · cs.CL, cs.AI · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.22000](https://arxiv.org/abs/2612.22000) · Rescuing Zero-Gradient Groups in Agent Reinforcement Learning through Execution-Certified Hindsight Relabeling · cs.LG, cs.AI · oai · [раньше](2026-12-14.md)
+- 2026-12-23 · [2612.22033](https://arxiv.org/abs/2612.22033) · ExperienceCompiler: Grounding Agent Experience in Verified Instances · cs.CL, cs.AI · [код](https://github.com/HKBU-KnowComp/ExperienceCompiler) · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.22041](https://arxiv.org/abs/2612.22041) · DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos · cs.CV · oai · [раньше](2026-12-14.md)
+- 2026-12-23 · [2612.22060](https://arxiv.org/abs/2612.22060) · ScopeFact-Amodal: Joint Refinement of Visible and Amodal Masks under Occlusion · cs.CV · oai · [раньше](2026-12-14.md)
+- 2026-12-24 · [2612.22073](https://arxiv.org/abs/2612.22073) · AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems · cs.AI · oai · [раньше](2026-12-14.md)
+- 2026-12-24 · [2612.22227](https://arxiv.org/abs/2612.22227) · GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction · cs.CV · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.22238](https://arxiv.org/abs/2612.22238) · Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale · cs.LG, cs.AI · oai · [раньше](2026-12-14.md)
+- 2026-12-23 · [2612.22294](https://arxiv.org/abs/2612.22294) · CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation · cs.RO · oai · [раньше](2026-12-14.md)
+- 2026-12-21 · [2612.22364](https://arxiv.org/abs/2612.22364) · Evaluation of Multilingual Competence in Multi-Turn Instruction Following for Low-Resource Languages · cs.CL, cs.AI · oai · [раньше](2026-12-14.md)
+- 2026-12-21 · [2612.22475](https://arxiv.org/abs/2612.22475) · Rubric-as-a-Variable: A Large-Scale Controlled Study of Rubric Design Properties and LLM-Judge Reliability · cs.CL · [код](https://github.com/Chao1208/rubric-as-a-variable) · oai · [раньше](2026-12-14.md)
+- 2026-12-24 · [2612.22478](https://arxiv.org/abs/2612.22478) · RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation · cs.AI · oai · [раньше](2026-12-14.md)
+- 2026-12-25 · [2612.22573](https://arxiv.org/abs/2612.22573) · 360°-JEPA: Latent Prediction Is All You Need · cs.CV, cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.22650](https://arxiv.org/abs/2612.22650) · WindowWorld0: The Interface Between Video Prediction and Robot Control · cs.RO · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.22756](https://arxiv.org/abs/2612.22756) · Active Tool Discovery and Retrieval for LLM Agents: From Relevance to Execution · cs.CL · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.22799](https://arxiv.org/abs/2612.22799) · Synthetic Outcome-Augmented Recursive Learning as a Checkpoint Ensemble: Optimal Weight Selection and Oracle Prediction · stat.ML, cs.LG, stat.ME · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.22881](https://arxiv.org/abs/2612.22881) · Learning Substructural Logic and Formal Contracts from Zero-Code Priors: A Controlled Study Across Python, Rust, Stim, and Rattle · cs.LG, cs.CL · oai · [раньше](2026-12-14.md)
+- 2026-12-21 · [2612.22912](https://arxiv.org/abs/2612.22912) · Unified Weakly Modular Function Guarantees · cs.LG, cs.DS · [код](https://github.com/Mordecai2001/weakly-modular-guarantees-lean) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.22935](https://arxiv.org/abs/2612.22935) · BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching · cs.AI, cs.MA, cs.OS, cs.PF, cs.SE · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.22941](https://arxiv.org/abs/2612.22941) · Scaling Native Robot Use in Foundation Models from Pre-Training to Real-Time Deployment · cs.RO · [код](https://github.com/manyuan97/spar) · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.22959](https://arxiv.org/abs/2612.22959) · AtomHarness: Atomic-Level Harnessing for Efficient Robot-Use Agents · cs.RO, cs.AI, cs.CL · oai · [раньше](2026-12-14.md)
+- 2026-12-25 · [2612.23073](https://arxiv.org/abs/2612.23073) · H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction · cs.LG, cs.AI · [код](https://github.com/csjywu1/H2MTP) · oai
+- 2026-12-22 · [2612.23083](https://arxiv.org/abs/2612.23083) · FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure · cs.MA, cs.AI · oai · [раньше](2026-12-13.md)
+- 2026-12-25 · [2612.23087](https://arxiv.org/abs/2612.23087) · Asymmetric 3D Cross-Layer Autoencoders with Transcendental-Free Companding for Low-Compute LLM Weight Compression · cs.LG · oai · [раньше](2026-12-13.md)
+- 2026-12-23 · [2612.23320](https://arxiv.org/abs/2612.23320) · Online Automatic Preconditioning for Physics-Informed Training of Neural Operators · math.OC, cs.LG · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.23572](https://arxiv.org/abs/2612.23572) · UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra · cs.AI, cs.LG · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.23584](https://arxiv.org/abs/2612.23584) · A Gated MLP Is a Mixture of Rank-1 Experts · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.23601](https://arxiv.org/abs/2612.23601) · VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation · cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-21 · [2612.23635](https://arxiv.org/abs/2612.23635) · SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs · cs.AI, cs.CL, cs.SE · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.23747](https://arxiv.org/abs/2612.23747) · Fractional Score Probability Flows for Lévy Bridge Generative Models · cs.LG · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.23774](https://arxiv.org/abs/2612.23774) · 3D Feature Interaction: How Local Cross-View Exchange Supports Voxel Reconstruction · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-23 · [2612.23783](https://arxiv.org/abs/2612.23783) · FIELD: A Prospective Cross-Sport Benchmark for Language-Model Forecasting and Information Use · cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-21 · [2612.23851](https://arxiv.org/abs/2612.23851) · Multi-Step Data Forging and Sequential Auditing for Machine Unlearning · stat.ML, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.23898](https://arxiv.org/abs/2612.23898) · Searching Places in Historical Photo Archives by Fusing Complementary Visual Features · cs.IR, cs.CV · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.23942](https://arxiv.org/abs/2612.23942) · AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents · cs.AR, cs.AI · [код](https://github.com/jellyfish-caption/AnalogTriage) · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.23967](https://arxiv.org/abs/2612.23967) · Online Inverse Linear Optimization with Optimal Regret Rates and Quadratic Overhead per Round · cs.DS, cs.LG · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.24061](https://arxiv.org/abs/2612.24061) · TutorForge: Learning to Assist, Not to Tell---A Self-Calibrating Multi-Turn Tutor for the Assistance Dilemma · cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.24063](https://arxiv.org/abs/2612.24063) · Binary and Majority Consensus with Programmable Matter · cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-21 · [2612.24153](https://arxiv.org/abs/2612.24153) · On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models · cs.LG, math.ST, stat.TH · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.24184](https://arxiv.org/abs/2612.24184) · What Validation Misses: Evaluating Low-Rank Adaptation of DINOv2 for Aerial Semantic Segmentation · cs.CV, eess.IV · oai · [раньше](2026-12-15.md)
+- 2026-12-21 · [2612.24224](https://arxiv.org/abs/2612.24224) · A Faster Algorithm and a Lower Bound for Computing Gram Matrices · cs.DS, cs.LG, cs.SC · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.24366](https://arxiv.org/abs/2612.24366) · HotSwap-VLM: Adaptive Token Reactivation via Dynamic Masking for Video-LLMs Under Extreme Compute Budgets · cs.CV, cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.24379](https://arxiv.org/abs/2612.24379) · Steppy: Multi-scale, multi-species wildlife movement forecasting · cs.LG · oai · [раньше](2026-12-15.md)
+- 2026-12-25 · [2612.24442](https://arxiv.org/abs/2612.24442) · From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation · cs.CV, cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.24519](https://arxiv.org/abs/2612.24519) · WindBench: Benchmarking Multistep Wind-Energy Calculations and Condition Dilution in Large Language Models · cs.AI, cs.SE · oai · [раньше](2026-12-15.md)
+- 2026-12-21 · [2612.24531](https://arxiv.org/abs/2612.24531) · The Politics of Verification in Frontier AI Governance · cs.CY · oai
+- 2026-12-25 · [2612.24588](https://arxiv.org/abs/2612.24588) · When Is Online Policy Learning Sample-Efficient? A Minimax Characterization and Sharp Thresholds for Spanning Capacity · cs.LG · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.24593](https://arxiv.org/abs/2612.24593) · Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling · cs.MA, cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.24633](https://arxiv.org/abs/2612.24633) · SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation · cs.CV · [код](https://github.com/Panda-F/SCProtoNet) · [код](https://huggingface.co/Arkanaa/SCProtoNet) · oai · [раньше](2026-12-19.md)
+- 2026-12-21 · [2612.24667](https://arxiv.org/abs/2612.24667) · Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0 · econ.GN, cs.AI, q-fin.EC · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.24781](https://arxiv.org/abs/2612.24781) · Efficient Concept-Level Representation Learning with Cross-Document Context Awareness · cs.CL, cs.AI, cs.LG · oai · [раньше](2026-12-15.md)
+- 2026-12-23 · [2612.24820](https://arxiv.org/abs/2612.24820) · Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention · cs.RO, cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-24 · [2612.24824](https://arxiv.org/abs/2612.24824) · Coefficient-Specific Communication Trees for Consensus ADMM in Decentralized Imaging · cs.CV, math.OC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.24945](https://arxiv.org/abs/2612.24945) · ENGRAM: Associative Recall for Prolonged Test-Time Adaptation · cs.CV · oai · [раньше](2026-12-15.md)
+- 2026-12-21 · [2612.25045](https://arxiv.org/abs/2612.25045) · NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models · cs.CV, cs.RO · oai · [раньше](2026-12-15.md)
+- 2026-12-24 · [2612.25063](https://arxiv.org/abs/2612.25063) · Measuring AI Abilities to Conceal and Detect Off Task Actions · cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-25 · [2612.25145](https://arxiv.org/abs/2612.25145) · MapSplat: Feed-Forward Geometry Beyond Visible Surfaces · cs.CV · [код](https://github.com/meharkhurana03/mapsplat) · oai · [раньше](2026-12-15.md)
+- 2026-12-25 · [2612.25155](https://arxiv.org/abs/2612.25155) · CLI-First Development for AI Agents: An Experience Report Comparing CLI and MCP · cs.HC, cs.SE · [код](https://github.com/leafmonkeylabs/cli-first-paper) · oai
+- 2026-12-23 · [2612.25168](https://arxiv.org/abs/2612.25168) · From Population Patterns to Individual Insights: Predicting and Interpreting School Withdrawal with Machine Learning · cs.CY, cs.LG, stat.AP · oai
+- 2026-12-25 · [2612.25230](https://arxiv.org/abs/2612.25230) · Model-agnostic calibration of deep reconstruction models for valid event-related potential inference from corrupted EEG · q-bio.NC, cs.AI · oai
+- 2026-12-22 · [2612.25287](https://arxiv.org/abs/2612.25287) · RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents · cs.RO · oai · [раньше](2026-12-15.md)
+- 2026-12-23 · [2612.25288](https://arxiv.org/abs/2612.25288) · Agentic Programming of Articulated Motion for Video Authoring and Editing · cs.CV · oai · [раньше](2026-12-15.md)
+- 2026-12-21 · [2612.25352](https://arxiv.org/abs/2612.25352) · Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills · cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.25373](https://arxiv.org/abs/2612.25373) · Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations · cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-21 · [2612.25402](https://arxiv.org/abs/2612.25402) · CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory · cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-21 · [2612.25443](https://arxiv.org/abs/2612.25443) · Auditing Recall of Named Entity Recognition Systems via Representative Sentence Sampling · cs.CL, stat.ME · [код](https://github.com/Nischal1011/capture-recapture-ner) · oai · [раньше](2026-12-15.md)
+- 2026-12-23 · [2612.25489](https://arxiv.org/abs/2612.25489) · Reusable density control for inverse materials design with materials language models · physics.app-ph, cond-mat.mtrl-sci, cs.LG · oai · [раньше](2026-12-15.md)
+- 2026-12-23 · [2612.25545](https://arxiv.org/abs/2612.25545) · Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics · cs.LG, physics.comp-ph · oai · [раньше](2026-12-15.md)
+- 2026-12-21 · [2612.25623](https://arxiv.org/abs/2612.25623) · Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates · cs.IR, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.25624](https://arxiv.org/abs/2612.25624) · Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion · cs.SE, cs.AI, cs.CL · oai · [раньше](2026-12-13.md)
+- 2026-12-22 · [2612.25628](https://arxiv.org/abs/2612.25628) · FEAL: The First Exam for Agentic Laboratories · cs.AI, cs.CY · oai · [раньше](2026-12-15.md)
+- 2026-12-23 · [2612.25689](https://arxiv.org/abs/2612.25689) · Surviving the Delay Cliff in Continuous Control RL: When Smooth Open-Loop Smith Prediction Beats Recurrent Policies and Neural Filtering · cs.LG, cs.RO, cs.SY, eess.SY · oai · [раньше](2026-12-16.md)
+- 2026-12-23 · [2612.25707](https://arxiv.org/abs/2612.25707) · Separating Benign Micro-Slip from Grasp Failure with Tactile-Wrist Fusion · cs.RO, cs.LG · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.25761](https://arxiv.org/abs/2612.25761) · Multi-objective molecular inverse design through weighted and autonomous preference optimization · physics.chem-ph, cond-mat.mtrl-sci, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.25785](https://arxiv.org/abs/2612.25785) · OVERTONE: Decoupling Block-Diffusion Proposals from Evolving Autoregressive Backbones · cs.LG · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.25794](https://arxiv.org/abs/2612.25794) · Emergent Effective Physics Inside Frozen Neural World Models · cs.LG · oai · [раньше](2026-12-16.md)
+- 2026-12-25 · [2612.25853](https://arxiv.org/abs/2612.25853) · RAPID: Efficient RAW Noise Synthesis via Physics-Initialized Dynamics for Low-Light Denoising · eess.IV, cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-25 · [2612.25882](https://arxiv.org/abs/2612.25882) · ReCast: Customizing and Recasting Subjects on the Fly in Streaming Video Generation · cs.CV · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.25928](https://arxiv.org/abs/2612.25928) · Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring · cs.AI, cs.CE, cs.CL, cs.SE · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.25933](https://arxiv.org/abs/2612.25933) · Cost-aware selection of large language models: when can a calibration winner be trusted? · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.25935](https://arxiv.org/abs/2612.25935) · Perception First or Language First? A Sample-Complexity Theory of Visually Grounded Language Learning · cs.LG, cs.CL, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.26007](https://arxiv.org/abs/2612.26007) · The Resource That Is Not on the List: Human Attention in an Oerating System Layer for Agentic AI · cs.AI · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.26079](https://arxiv.org/abs/2612.26079) · Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities? · cs.AI, cs.CL · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.26168](https://arxiv.org/abs/2612.26168) · Iteration- and Coordinate-Adaptive Feature Modulation for Zero-Shot Self-Supervised Accelerated MRI Reconstruction · eess.IV, cs.CV · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.26217](https://arxiv.org/abs/2612.26217) · Adaptive Knot Quantization with Usage-Weighted Error for Efficient Look-Up Table Compression in Image Super-Resolution · cs.CV · oai · [раньше](2026-12-16.md)
+- 2026-12-24 · [2612.26246](https://arxiv.org/abs/2612.26246) · HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction · cs.RO · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.26255](https://arxiv.org/abs/2612.26255) · JevAgent: Bringing Decision Models into Agent Systems · cs.CV · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.26318](https://arxiv.org/abs/2612.26318) · Controlling Feature Reliance in Radiology Foundation Models through Representation Shaping · cs.CV · [код](https://github.com/goodfire-ai/cift-radiology) · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.26409](https://arxiv.org/abs/2612.26409) · Optimal Boolean Rule Sets via Cover-Based Branch-and-Price · cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.26417](https://arxiv.org/abs/2612.26417) · XR-Harness: Unified Embodiment Primitives for Physical Foundation Models · cs.RO, cs.AI · [код](https://github.com/X-Square-Robot/xr-harness) · oai · [раньше](2026-12-16.md)
+- 2026-12-24 · [2612.26436](https://arxiv.org/abs/2612.26436) · FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation · cond-mat.mtrl-sci, cs.AI, cs.LG · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.26529](https://arxiv.org/abs/2612.26529) · Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation · cs.AI · oai · [раньше](2026-12-16.md)
+- 2026-12-24 · [2612.26616](https://arxiv.org/abs/2612.26616) · TriShard: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving · cs.DC · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.26621](https://arxiv.org/abs/2612.26621) · Dependency-based framework for assessing the partitionability of dynamic agent-based economic models · cs.DC, cs.MA · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.26631](https://arxiv.org/abs/2612.26631) · Panova 1.0: A Foundation Model for Panoramic Image Generation · cs.CV · oai · [раньше](2026-12-16.md)
+- 2026-12-23 · [2612.26760](https://arxiv.org/abs/2612.26760) · DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents · cs.AI, cs.HC · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.26766](https://arxiv.org/abs/2612.26766) · gncSolids4Foam: A Zero-Dependency, Bitwise-Verified GPU-Native Finite Volume Solid Mechanics and Incompressible FSI Suite · cs.CE, cs.DC, cs.MS · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.26844](https://arxiv.org/abs/2612.26844) · PromptRoute: Routing Different Image Customization Tasks in a Unified Model via Simple Prompts · cs.CV · [код](https://github.com/witcherofresearch/PromptRoute) · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.26902](https://arxiv.org/abs/2612.26902) · StreamRUA: Full-Duplex Streaming Robot-Use Agents · cs.RO · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.26960](https://arxiv.org/abs/2612.26960) · Generative Artificial Intelligence · cs.CL, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-25 · [2612.26961](https://arxiv.org/abs/2612.26961) · Agent-Driven Optimization for Semantic Query Plans · cs.DB, cs.AI · oai · [раньше](2026-12-16.md)
+- 2026-12-25 · [2612.26985](https://arxiv.org/abs/2612.26985) · VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding · cs.CV · oai · [раньше](2026-12-16.md)
+- 2026-12-25 · [2612.26997](https://arxiv.org/abs/2612.26997) · Separation-Dependent Inverse Stability and Minimax Calibration of Bernoulli--Gaussian Dictionaries · cs.LG, cs.IT, eess.SP, math.IT · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.27098](https://arxiv.org/abs/2612.27098) · Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech · cs.CL, cs.LG · [код](https://github.com/Skywalker-yqz/SkydiveDuo) · [код](https://huggingface.co/Skywalker0410/SkydiveDuo) · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.27115](https://arxiv.org/abs/2612.27115) · Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning · cs.CV, cs.AI · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.27167](https://arxiv.org/abs/2612.27167) · Object-side Representation Engineering: Social Representations and their Function in Large Language Models · cs.CL · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.27214](https://arxiv.org/abs/2612.27214) · Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development · cs.LG, cs.AI, cs.CL, cs.CY · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.27224](https://arxiv.org/abs/2612.27224) · NanoRelive: Interactive Video Replay in Real Time · cs.CV · [код](https://github.com/fanegg/NanoRelive) · oai · [раньше](2026-12-16.md)
+- 2026-12-25 · [2612.27272](https://arxiv.org/abs/2612.27272) · Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders · cs.RO, cs.AI · oai
+- 2026-12-22 · [2612.27328](https://arxiv.org/abs/2612.27328) · How Many Labels Does Concept Erasure Need? A Lower Bound for Prior-Free Erasers and the Price of a Dictionary Prior · cs.LG, cs.AI · [код](https://github.com/ArsalanKaleem/debiasability-curve) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.27419](https://arxiv.org/abs/2612.27419) · Heterogeneous Graph Reinforcement Learning With Edge Pruning and Rollout Enhancement for Dual-Resource Constrained Lithography Scheduling · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-24 · [2612.27445](https://arxiv.org/abs/2612.27445) · Improving Generalist Policies via Contrastive Flow at Test-Time · cs.RO, cs.CV · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.27471](https://arxiv.org/abs/2612.27471) · Scaling Unattended Evolution of Robot-Use Agents in the Real World · cs.RO · oai · [раньше](2026-12-16.md)
+- 2026-12-25 · [2612.27533](https://arxiv.org/abs/2612.27533) · The Information Cost of Finite-Alphabet Policy Evaluation · cs.AI · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.27573](https://arxiv.org/abs/2612.27573) · N-best Verifier for Semantic-ID Generative Retrieval · cs.IR · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.27582](https://arxiv.org/abs/2612.27582) · A Description is Worth a Million Clicks · cs.IR, cs.CY, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.27611](https://arxiv.org/abs/2612.27611) · Uncovering the Agentic Cost of Low-Rank Compression · cs.AI · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.27619](https://arxiv.org/abs/2612.27619) · MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization · cs.AI, cs.CE, cs.SE · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.27655](https://arxiv.org/abs/2612.27655) · Invariant Neural Closures for Fiber Orientation: Tensor Structure, Realizability, and Admissible Reconstruction · cs.CE · oai
+- 2026-12-22 · [2612.27671](https://arxiv.org/abs/2612.27671) · DamBreakNet: A Hydrograph-Conditioned Convolutional Neural Network for Dam-Break Flood Mapping · physics.geo-ph, cs.LG · [код](https://github.com/marcusnobrega-eng/DamBreakNet-releases) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.27713](https://arxiv.org/abs/2612.27713) · REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.27732](https://arxiv.org/abs/2612.27732) · PreFira: Historical Prescaling for Subspace Optimization · cs.LG, math.OC · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.27735](https://arxiv.org/abs/2612.27735) · Credit-Based vs. Windowed Bulk-Commit Flow Control: A Hardware Microarchitecture and Buffer-Sizing Guide · cs.AR · oai · [раньше](2026-12-19.md)
+- 2026-12-21 · [2612.27736](https://arxiv.org/abs/2612.27736) · Inference Scaling · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.27768](https://arxiv.org/abs/2612.27768) · What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance · cs.LG, cs.CV, physics.geo-ph · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.27786](https://arxiv.org/abs/2612.27786) · CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture · cs.AI, cs.RO · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.27835](https://arxiv.org/abs/2612.27835) · Human-LLM Co-Optimization of Graph-Structured Prompts for Generative Design · cs.HC · oai · [раньше](2026-12-17.md)
+- 2026-12-25 · [2612.27839](https://arxiv.org/abs/2612.27839) · VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention · cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.27869](https://arxiv.org/abs/2612.27869) · Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.27884](https://arxiv.org/abs/2612.27884) · NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents · cs.AI, cs.CR · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.27896](https://arxiv.org/abs/2612.27896) · NOMUS-preview, A Neural Operator Model for Universal Simulation · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.27907](https://arxiv.org/abs/2612.27907) · Don't Worry About the Future, Live in the Present: FNO Is Already a Strong Baseline for Learning SPDEs · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.27944](https://arxiv.org/abs/2612.27944) · ATHENA: A Task-agnostic Harness for Embodied Navigation Agents · cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.27957](https://arxiv.org/abs/2612.27957) · How Deep Should We Retest? A Precision Phase Transition in Learning from Repeated Feedback · cs.LG, math.ST, stat.ML, stat.TH · [код](https://github.com/glin93/how-deep-should-we-retest) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.27959](https://arxiv.org/abs/2612.27959) · Language-Guided Manipulation Planning with Implicit and Explicit Specifications · cs.RO, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.27995](https://arxiv.org/abs/2612.27995) · MICA: Multi-resolution Inference via Curvature-adaptive Scheduling and Entropy-aware Attention · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-25 · [2612.28018](https://arxiv.org/abs/2612.28018) · COMET: Compositional Memory for Temporally Consistent World Models · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-25 · [2612.28080](https://arxiv.org/abs/2612.28080) · Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes · cs.CL, cs.LG · [код](https://github.com/mohammadi-hadi/judgepanel) · oai
+- 2026-12-22 · [2612.28088](https://arxiv.org/abs/2612.28088) · Anchored by an Afterthought: Cross-Modal Numerical Anchoring in VLMs · cs.CL, cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.28101](https://arxiv.org/abs/2612.28101) · The Bend Is in the Data: Apparent Beam Elevation Offsets in Six Public LiDAR Datasets, Estimated from Gravity · cs.RO, cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.28107](https://arxiv.org/abs/2612.28107) · 0xClaw: Autonomous Open-ended Agents with Phase-aware Budget Allocation and Temporal Pressure · cs.CL · oai
+- 2026-12-23 · [2612.28132](https://arxiv.org/abs/2612.28132) · SeaRaV: A Maritime Radar-Vision Benchmark and a Radar-Centric Fusion Framework for Vessel Detection · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.28143](https://arxiv.org/abs/2612.28143) · Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-25 · [2612.28144](https://arxiv.org/abs/2612.28144) · Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems · cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28165](https://arxiv.org/abs/2612.28165) · View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound · cs.CV, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28188](https://arxiv.org/abs/2612.28188) · SkyVGGT:Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-21 · [2612.28197](https://arxiv.org/abs/2612.28197) · Reliable Model Selection for Positive-Unlabeled Learning, Under Label Bias and Class Imbalance · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.28207](https://arxiv.org/abs/2612.28207) · Keeping a Public Story Straight: Memory Interventions for LLM Agents in AIWolf · cs.CL, cs.AI, cs.LG, cs.MA · oai
+- 2026-12-23 · [2612.28209](https://arxiv.org/abs/2612.28209) · Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning · cs.CL, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28275](https://arxiv.org/abs/2612.28275) · SuperServo: How Can Precise System 0 Empower System 2 for Robotics? · cs.RO · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.28288](https://arxiv.org/abs/2612.28288) · Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data · cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.28310](https://arxiv.org/abs/2612.28310) · PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models · cs.RO · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28314](https://arxiv.org/abs/2612.28314) · Nambu World Model with Volume Preservation · cs.LG, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.28354](https://arxiv.org/abs/2612.28354) · Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition · cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28435](https://arxiv.org/abs/2612.28435) · GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.28437](https://arxiv.org/abs/2612.28437) · Exploring Geometric Pretraining for X-ray Prohibited Item Detection · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.28445](https://arxiv.org/abs/2612.28445) · Checking the Statistics Before the Sum: A Statistics-Aware Fault Check for One-Shot Federated Ridge Classification · cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.28452](https://arxiv.org/abs/2612.28452) · Maximal-update limits of neural networks: Operator representations, sample path regularity and uniform coupling bounds · cs.LG, math.PR, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-25 · [2612.28470](https://arxiv.org/abs/2612.28470) · PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription · cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-24 · [2612.28485](https://arxiv.org/abs/2612.28485) · AGENTDIVER: Auditing LLM Agent Execution from a Program-Analysis Perspective · cs.PL, cs.AI · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.28604](https://arxiv.org/abs/2612.28604) · Agent-Centric Flow Matching and Future-Replacement Credit Assignment for Realistic Traffic Simulation · cs.RO · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28606](https://arxiv.org/abs/2612.28606) · Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-25 · [2612.28608](https://arxiv.org/abs/2612.28608) · How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory · cs.CL, cs.LG · [код](https://github.com/kdubovikov/hybrid-memory-code) · oai · [раньше](2026-12-17.md)
+- 2026-12-24 · [2612.28626](https://arxiv.org/abs/2612.28626) · Policy-Guided Latent Subgoal Learning for Hierarchical Offline Multi-Agent Goal-Conditioned Reinforcement Learning · cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.28660](https://arxiv.org/abs/2612.28660) · Reusing Learned Degradation Models via Counter-Degradation Guidance for Diffusion Dehazing · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.28743](https://arxiv.org/abs/2612.28743) · What Should Students of Machine Learning Still Learn? · cs.CY, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28765](https://arxiv.org/abs/2612.28765) · MosaicPFN: Behavioral Operator Tables for Agent World Modeling · cs.AI, cs.LG · [код](https://github.com/HKBU-KnowComp/MosaicPFN) · [код](https://huggingface.co/HKBU-KnowComp/MosaicPFN) · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28775](https://arxiv.org/abs/2612.28775) · Fact-Checking in Türkiye: A Large-Scale Computational Analysis of Institutional Practices and Content · cs.CL, cs.CY · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28808](https://arxiv.org/abs/2612.28808) · Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair · cs.CL · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28814](https://arxiv.org/abs/2612.28814) · FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation · cs.IR, cs.CL · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.28819](https://arxiv.org/abs/2612.28819) · Geometric Decomposition of Reasoning Logic in Latent Spaces · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.28848](https://arxiv.org/abs/2612.28848) · Kwen: From Post-Trained Qwen to Fixed-State Recurrence · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28863](https://arxiv.org/abs/2612.28863) · TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents · cs.AI, cs.SE · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28864](https://arxiv.org/abs/2612.28864) · APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.28867](https://arxiv.org/abs/2612.28867) · Aligning and Folding: What Networks Do Before They Learn · cs.LG, cs.NE · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.28881](https://arxiv.org/abs/2612.28881) · AdMuse Video: A Video Agent for End-to-End Advertising Video Production · cs.CV, cs.AI · [код](https://github.com/Tencent/AdMuse) · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28891](https://arxiv.org/abs/2612.28891) · The Idealization Spiral: How Moving the Goalposts for AI 'Intelligence' Inflates Our Picture of the Human Mind · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-21 · [2612.28906](https://arxiv.org/abs/2612.28906) · How Flexible Is Mixture-of-Experts Routing? Feasibility, Complexity, and Empirical Limits · cs.LG · [код](https://github.com/Buljic/moe-routing-flexibility) · oai · [раньше](2026-12-18.md)
+- 2026-12-25 · [2612.28907](https://arxiv.org/abs/2612.28907) · DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression · cs.AI, cs.CL · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28931](https://arxiv.org/abs/2612.28931) · InMem: Your VLM Already Knows What to Remember in Streaming Video · cs.CV, cs.CL · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28941](https://arxiv.org/abs/2612.28941) · LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-21 · [2612.28947](https://arxiv.org/abs/2612.28947) · Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B · cs.CL, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.28974](https://arxiv.org/abs/2612.28974) · FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation · cs.CV, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-24 · [2612.28983](https://arxiv.org/abs/2612.28983) · Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction · cs.RO, cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.29043](https://arxiv.org/abs/2612.29043) · Modelling Templates: an open, object-oriented modelling language for engineers and agents · cs.CE, cs.AI, cs.SE · [код](https://github.com/LiUAutomationLab/LOOM) · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.29055](https://arxiv.org/abs/2612.29055) · URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes · cs.RO · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.29124](https://arxiv.org/abs/2612.29124) · SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents · cs.AI, cs.MA · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.29129](https://arxiv.org/abs/2612.29129) · Beyond the Edited Patches: Cross-Token Recovery after Gradient-Selected Edits in Two Vision Transformers · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.29132](https://arxiv.org/abs/2612.29132) · Recurva: Explicit Recursive Self-Improvement via Nested Loops · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.29176](https://arxiv.org/abs/2612.29176) · RoPlay: Scaling Imitation Learning Creates Human-Like Agents in Multiplayer 3D Environments · cs.LG, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-24 · [2612.29242](https://arxiv.org/abs/2612.29242) · Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models · cs.CV, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29252](https://arxiv.org/abs/2612.29252) · Muguet: Precise Audio Editing - Change What You Want, Preserve the Rest · eess.AS, cs.SD · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29278](https://arxiv.org/abs/2612.29278) · Preserving Decisions, Not Gradients: Boundary-Margin Functional Memory for Replay-Free Continual Medical Image Segmentation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.29304](https://arxiv.org/abs/2612.29304) · Fast Local Graph Clustering via $∖ell_1$ Diffusion · cs.SI, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.29305](https://arxiv.org/abs/2612.29305) · ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation · cs.AI, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-25 · [2612.29341](https://arxiv.org/abs/2612.29341) · To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges · cs.LG, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.29351](https://arxiv.org/abs/2612.29351) · EgoCraft: A Recipe for Turning Human Experience into Robot Skills · cs.RO · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29356](https://arxiv.org/abs/2612.29356) · PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29377](https://arxiv.org/abs/2612.29377) · The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model · econ.EM, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.29390](https://arxiv.org/abs/2612.29390) · Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving · cs.LG, cs.DC, cs.PF · [код](https://github.com/AkshatValse/prefix-cache-thrashing) · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.29411](https://arxiv.org/abs/2612.29411) · What Your Policy Cannot See: Robot Data Curation via Observability Estimation · cs.RO, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29447](https://arxiv.org/abs/2612.29447) · S$^2$-JEPA: Self-Sparsifying Representations in Joint-Embedding Predictive Architectures · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29451](https://arxiv.org/abs/2612.29451) · Workshop on Efficiency, Longevity, and Circularity for more sustainable cOMputing (WELCom) 2027 · cs.CY · oai
+- 2026-12-21 · [2612.29452](https://arxiv.org/abs/2612.29452) · Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning · cs.LG, cs.AI · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.29454](https://arxiv.org/abs/2612.29454) · Beyond Observational Pretraining: Predicting Single-Cell Genetic Perturbations Across Contexts, Unseen Genes, and Combinations with Theorema-Cell-1 · q-bio.GN, cs.LG, q-bio.QM · [код](https://github.com/TheoremaAI/theorema-cell-1) · [код](https://huggingface.co/TheoremaAI/theorema-cell-1) · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.29460](https://arxiv.org/abs/2612.29460) · Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29461](https://arxiv.org/abs/2612.29461) · Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets · cs.LG, cs.RO, cs.SY, eess.SY · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29462](https://arxiv.org/abs/2612.29462) · When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29465](https://arxiv.org/abs/2612.29465) · VeriOps: Evidence-First Evaluation of Cloud Operations Agents via Immutable Contracts and Fenced Distributed Control · cs.DC · oai
+- 2026-12-21 · [2612.29467](https://arxiv.org/abs/2612.29467) · HumAInFlow: A No-Code Tool for Socio-Technical Process Simulation and Fairness Analysis · cs.CY, cs.AI · oai
+- 2026-12-21 · [2612.29474](https://arxiv.org/abs/2612.29474) · The Predicate-Based Formulation for Large-Scale Discrete Quadratic Optimization · cs.DC, cond-mat.dis-nn, quant-ph · oai
+- 2026-12-21 · [2612.29477](https://arxiv.org/abs/2612.29477) · Stacking LLM Inference Optimizations: When Individual Speedups Fail to Combine · cs.PF, cs.LG · oai
+- 2026-12-21 · [2612.29480](https://arxiv.org/abs/2612.29480) · EpiGate: Epistemic Signal Gating via Mutual Cross-Reasoning Graphs for Noisy Embodied Audio-Visual Question Answering · cs.HC, cs.MM, cs.SD, eess.AS · oai
+- 2026-12-21 · [2612.29481](https://arxiv.org/abs/2612.29481) · Developing a Super Intelligence (SI) agent system for NCNR tools and data · cs.CY, cond-mat.mtrl-sci, cs.AI · oai
+- 2026-12-21 · [2612.29482](https://arxiv.org/abs/2612.29482) · DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling · cs.LG, physics.ao-ph · oai
+- 2026-12-21 · [2612.29483](https://arxiv.org/abs/2612.29483) · Agentic Process Patterns: Teaching Students to Solve Timeless Challenges · cs.CY, cs.SE · oai
+- 2026-12-21 · [2612.29485](https://arxiv.org/abs/2612.29485) · Validating Child Facial Valence in Classroom Video: Temporal Pooling and Interpretable Features · cs.HC, cs.CV, cs.CY · oai
+- 2026-12-21 · [2612.29486](https://arxiv.org/abs/2612.29486) · Power Grid Representation for Large Language Models: A Case Study on Voltage Control · eess.SY, cs.CL, cs.SY · oai
+- 2026-12-21 · [2612.29487](https://arxiv.org/abs/2612.29487) · An AI-Based Virtual Client for Educational Role-Playing in the Training of Online Counselors · cs.CY, cs.CL · oai
+- 2026-12-21 · [2612.29491](https://arxiv.org/abs/2612.29491) · Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training · cs.LG, cs.CL · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29493](https://arxiv.org/abs/2612.29493) · Predicting Type 2 Diabetes Mellitus Using Machine Learning: A Cross-Dataset Approach Based on Sociodemographic Factors · cs.CY · [код](https://github.com/gustavo-luz/predicting-t2dm-cross-dataset) · oai
+- 2026-12-21 · [2612.29495](https://arxiv.org/abs/2612.29495) · TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29497](https://arxiv.org/abs/2612.29497) · Targeted Reinforcement Learning via Agentic Programmatic Exploration · cs.RO · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29504](https://arxiv.org/abs/2612.29504) · FLiTo: Fast High-Fidelity 3D Generation via Image Supervision · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29510](https://arxiv.org/abs/2612.29510) · InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training · cs.CV, cs.GR · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29520](https://arxiv.org/abs/2612.29520) · Post-training World Models for Control · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29536](https://arxiv.org/abs/2612.29536) · Hyper-Dynamic Robot Manipulation · cs.RO, cs.CV, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29539](https://arxiv.org/abs/2612.29539) · STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models · cs.RO · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29546](https://arxiv.org/abs/2612.29546) · FlowState: Task-Specific Geometric State for Frugal Optical Flow · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29549](https://arxiv.org/abs/2612.29549) · Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation · cs.RO, cs.AI, cs.CV, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29558](https://arxiv.org/abs/2612.29558) · ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.29567](https://arxiv.org/abs/2612.29567) · TriAD: A Tri-Mode Autoregressive-Diffusion Language Model · cs.CL, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.29571](https://arxiv.org/abs/2612.29571) · LLMs Judge You Harshly When You Speak Figuratively · cs.CL · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29573](https://arxiv.org/abs/2612.29573) · Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series · cs.LG, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29577](https://arxiv.org/abs/2612.29577) · Understanding Before Forecasting: Multi-City Urban Dynamics Prediction with Vision-Language Model · cs.CV, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29579](https://arxiv.org/abs/2612.29579) · CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks · cs.SE, cs.AR · [код](https://github.com/google/hw-verifier-lint) · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29580](https://arxiv.org/abs/2612.29580) · Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models · cs.LG, cs.CL · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29581](https://arxiv.org/abs/2612.29581) · Consilient persona induction from observed behaviour for user simulation by language models · cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29583](https://arxiv.org/abs/2612.29583) · Learning from Model Failures Distilled as Executable Visual Programs · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29585](https://arxiv.org/abs/2612.29585) · Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations? · cs.RO, cs.AI, cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.29589](https://arxiv.org/abs/2612.29589) · ShadowMimic: Structured Adaptation of Humanoid Motion Trackers via a Frozen Proprioceptive Predictor · cs.RO · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29590](https://arxiv.org/abs/2612.29590) · SCHEMA: Hierarchical Reinforcement Learning for Scheduling Under Communication Contention · cs.DC, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29594](https://arxiv.org/abs/2612.29594) · A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation · cs.LG · [код](https://github.com/chrisahn99/ck-radius) · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29596](https://arxiv.org/abs/2612.29596) · Generative Prompting with Diffusion for Recurring-Domain Continual Adaptation · cs.LG, cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29598](https://arxiv.org/abs/2612.29598) · Settlement-Safe Serverless Compute: Verifying Exactly-Once Metering in Dyson, and Where It Still Over-Bills · cs.DC, cs.AI · oai
+- 2026-12-21 · [2612.29601](https://arxiv.org/abs/2612.29601) · Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer · cs.IR, cs.AI, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29604](https://arxiv.org/abs/2612.29604) · SliceGaussian: A Two-Phase Gaussian Optimisation Framework for Slice-Based Volumetric Reconstruction in Electron Microscopy · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29610](https://arxiv.org/abs/2612.29610) · Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood · cs.CL, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29612](https://arxiv.org/abs/2612.29612) · Action-coordinate world models for precise control from offline data · cs.LG, cs.RO, stat.ML · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29615](https://arxiv.org/abs/2612.29615) · Selecting Weight Decay Parameters in a Single Pass · cs.LG, math.OC, stat.ML · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29617](https://arxiv.org/abs/2612.29617) · Jet tagging with a single qubit · hep-ph, cs.LG, hep-ex, quant-ph · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29621](https://arxiv.org/abs/2612.29621) · MOSAIC: Mode-Aware Prototypical NeuroSymbolic AI for Concept Learning · cs.LG, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29622](https://arxiv.org/abs/2612.29622) · SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation · cs.RO, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29625](https://arxiv.org/abs/2612.29625) · Energy--reliability tradeoffs at the limits of CMOS voltage scaling · cs.AR, cond-mat.stat-mech, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.29626](https://arxiv.org/abs/2612.29626) · GMAtari: An Atari Benchmark With Standardized Interface and Evaluation · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29634](https://arxiv.org/abs/2612.29634) · ALDTwin - A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing · cs.CE · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29636](https://arxiv.org/abs/2612.29636) · DyaGes: A Unified Model for Simultaneous Dyadic Gesture Generation · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29641](https://arxiv.org/abs/2612.29641) · Admissible Over Winning: Rational Reactive Synthesis in Robotics · cs.RO, cs.GT · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29642](https://arxiv.org/abs/2612.29642) · Data Efficient Image Synthesis For InfraRed Target Recognition via PCA Back-Projection · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29645](https://arxiv.org/abs/2612.29645) · NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use · cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29647](https://arxiv.org/abs/2612.29647) · Latent Diffusion for Large-Scale 3D Neuro-Oncologic MRI Synthesis · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29648](https://arxiv.org/abs/2612.29648) · Agent-based transport model of Switzerland: A fully automated pipeline based on eqasim and MATSim · cs.MA, cs.CE, cs.CY · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29649](https://arxiv.org/abs/2612.29649) · Characterizing Constructive Causal Abstraction via Intervention Composition · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29654](https://arxiv.org/abs/2612.29654) · Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves · cs.AI, cs.CC, cs.CR, cs.DS, cs.SC · [код](https://github.com/ProjectDXAI/math) · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29655](https://arxiv.org/abs/2612.29655) · MARCO: Multi-Agent Research-and-Coding for Algorithm Optimization using External Knowledge · cs.MA, cs.AI, cs.NE · oai
+- 2026-12-21 · [2612.29656](https://arxiv.org/abs/2612.29656) · Physics-Guided Neural Surrogates for Tree-Canopy Electromagnetic Responses in Sub-6 GHz Wireless Ray Tracing · cs.LG, cs.AI, eess.SP · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29660](https://arxiv.org/abs/2612.29660) · Uncertainty-Aware Sequential Monte Carlo for Hard-Constrained Diffusion · math.NA, cs.AI, cs.LG, cs.NA · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29664](https://arxiv.org/abs/2612.29664) · Optimum-Path Forest-Guided Initialization for Dynamic Sparse Restricted Boltzmann Machines · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29673](https://arxiv.org/abs/2612.29673) · SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference · cs.AR, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29675](https://arxiv.org/abs/2612.29675) · Macroscopic Optimization of Multi-Agent Systems via Bilevel Strategies · math.OC, cs.MA, cs.SY, eess.SY · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29676](https://arxiv.org/abs/2612.29676) · Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases · cs.SE, cs.AI, cs.CR · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29677](https://arxiv.org/abs/2612.29677) · Detecting Short Induced Paths and Cycles in CONGEST · cs.DC, cs.DS · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29678](https://arxiv.org/abs/2612.29678) · Continuous Select-and-Prune Incremental Learning for Encrypted Traffic Classification in Distributed SDN Networks · cs.CR, cs.AI, cs.NI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29679](https://arxiv.org/abs/2612.29679) · RYA: Doubly Oblivious Distributed Data Analytics · cs.CR, cs.DB, cs.DC · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29680](https://arxiv.org/abs/2612.29680) · Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery · econ.GN, cs.CY, q-fin.EC · oai
+- 2026-12-21 · [2612.29683](https://arxiv.org/abs/2612.29683) · When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving · cs.CR, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29684](https://arxiv.org/abs/2612.29684) · Language Guided Triplet Learning for Personalized Radiation Therapy · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29685](https://arxiv.org/abs/2612.29685) · Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics · cs.AI, cs.CL · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29686](https://arxiv.org/abs/2612.29686) · ActivationSMC: Sequential Monte Carlo for Optimizing Activation Steering · cs.LG, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29687](https://arxiv.org/abs/2612.29687) · L1-Regularized Logistic Regression and Conditional Mutual Information for Candidate Parent Selection in the K2 Algorithm · stat.ML, cs.LG, stat.OT · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29690](https://arxiv.org/abs/2612.29690) · Classifying Protein Crystallization Trial Images Using Subordinate Color Channel · cs.CV, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29692](https://arxiv.org/abs/2612.29692) · Auditing VLM-Written Novelty Labels Behind an Agent's Tool-Reuse Measurement · cs.CV, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29693](https://arxiv.org/abs/2612.29693) · Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval · cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29694](https://arxiv.org/abs/2612.29694) · Feature Codes from Weight Observations · cs.IT, cs.LG, math.IT · oai
+- 2026-12-21 · [2612.29697](https://arxiv.org/abs/2612.29697) · From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model · cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29698](https://arxiv.org/abs/2612.29698) · Encoding Move Recommendations using Hanabi Hints · cs.AI, cs.MA · oai
+- 2026-12-21 · [2612.29701](https://arxiv.org/abs/2612.29701) · Semi-Implicit Belief Approximation with Learned Transport and Reweighting for POMDPs · cs.LG, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29703](https://arxiv.org/abs/2612.29703) · KAN Tables for Firmware: When to Replace Lookup Tables of Physics Models · cs.LG, cs.AR · [код](https://github.com/enthropy7/kan-lookup) · oai
+- 2026-12-21 · [2612.29704](https://arxiv.org/abs/2612.29704) · SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving · cs.CV, cs.RO · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29706](https://arxiv.org/abs/2612.29706) · Sublinear Maximal Matching under Node-Congestion · cs.DS, cs.DC · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29707](https://arxiv.org/abs/2612.29707) · Rethinking Communication in HPX: Hierarchical Collectives at Scale · cs.DC, cs.PF · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29711](https://arxiv.org/abs/2612.29711) · ACS-Boot: Efficient Randomized Smoothing for Robustness Certification on Resource-Constrained Edge Devices · cs.CR, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29715](https://arxiv.org/abs/2612.29715) · Optimizers through the Lens of Fixed-Point Iterations · cs.LG, math.OC, stat.ML · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29722](https://arxiv.org/abs/2612.29722) · Same Image, Different Ranking: Task Formulation Matters in MLLM Evaluation · cs.CV, cs.CL · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29723](https://arxiv.org/abs/2612.29723) · Measuring and Mitigating Chain-of-Thought Forgery · cs.CR, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.29724](https://arxiv.org/abs/2612.29724) · Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy · cs.CL, cs.IR · [код](https://github.com/samyama-ai/jansetu-graph-bharatgen-2026) · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29727](https://arxiv.org/abs/2612.29727) · Defense Against Latent Adversarial Behaviors In Open-Weight LLMs · cs.LG, cs.CL, cs.CR · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29728](https://arxiv.org/abs/2612.29728) · Registration-Based Detection of Craniectomy Defects and Patient-Specific Cranioplasty Implant Design from Pre- and Post-operative CT · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29731](https://arxiv.org/abs/2612.29731) · GCSL from Pixels: Geometric Regularization for Navigable Visual Goal Spaces · cs.RO · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29733](https://arxiv.org/abs/2612.29733) · Emergent Effects of Misleading Supplier Behaviour in Multi-Agent Systems · cs.MA · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29735](https://arxiv.org/abs/2612.29735) · Virtual life from first principles and recursive self-improvement: eight virtual organs as case studies · q-bio.QM, cs.AI · [код](https://github.com/ww20hust/virtual-organ-atlas) · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.29736](https://arxiv.org/abs/2612.29736) · QC PRISM Atlas: Budgeted Active Mapping of Dynamical Regimes and Transition Boundaries · cs.LG, nlin.CD, stat.ML · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29737](https://arxiv.org/abs/2612.29737) · Generative World Chronology · cs.CV, cs.GR · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29739](https://arxiv.org/abs/2612.29739) · Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense · cs.CR, cs.CL, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29741](https://arxiv.org/abs/2612.29741) · A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ · cs.LG · [код](https://github.com/pjmalandrino/llvq-tetra) · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29743](https://arxiv.org/abs/2612.29743) · History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models · cs.AI, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29746](https://arxiv.org/abs/2612.29746) · JEPath: a world model for first-person navigation · cs.CV, cs.AI, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29747](https://arxiv.org/abs/2612.29747) · Delta Steering: Can RLVR Math Reasoning Transfer Across Models? · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29748](https://arxiv.org/abs/2612.29748) · MINT: Online Monitoring of Model Internals During Distributed LLM Training · cs.LG, cs.DC · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29749](https://arxiv.org/abs/2612.29749) · Consensus via Generating Sets in Multi-Agent Opinion Dynamics under Changing Influence, Bias, and Partial Synchrony · cs.MA, cs.SI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29750](https://arxiv.org/abs/2612.29750) · A Liquid Neural Network That Learns Expectation and Surprise for Fetal Heart Rate Deceleration Detection and Intrapartum Acidemia Prediction · eess.SY, cs.LG, cs.SY, eess.SP · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29751](https://arxiv.org/abs/2612.29751) · Turn or Move? Vision-Language Models Cannot Tell When the Camera Does Both · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29754](https://arxiv.org/abs/2612.29754) · Educators as Evaluators: Designing for Educator-Led Evaluation of GenAI in Education · cs.HC · oai
+- 2026-12-21 · [2612.29758](https://arxiv.org/abs/2612.29758) · Thresholds, Not Normalization: A Homeostatic Spiking Layer at Parity Without the Overhead · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29759](https://arxiv.org/abs/2612.29759) · Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm · cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29762](https://arxiv.org/abs/2612.29762) · From Lyapunov Analysis to Algorithm Design in two-sided PL Minimax Optimization · math.OC, stat.ML · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29763](https://arxiv.org/abs/2612.29763) · Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29764](https://arxiv.org/abs/2612.29764) · How Many Adapters Does a Mixture-of-Experts Model Need? Shared Expert Adapters for Efficient Tuning and Multi-Tenant Serving · cs.LG, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29766](https://arxiv.org/abs/2612.29766) · Robomorphic by Design: Measuring and Decomposing Robot-like Design from Rankings Across 201 Robots · cs.RO, cs.HC · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29767](https://arxiv.org/abs/2612.29767) · New Grids Need New Computing to Maintain Reliability and Resiliency · eess.SY, cs.DC, cs.NA, cs.SY, math.NA · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29769](https://arxiv.org/abs/2612.29769) · BOP-Active: Where to look and what to trust in active 6D pose estimation · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.29770](https://arxiv.org/abs/2612.29770) · The Verified Limit Order Book: Formal Proofs, Near-Zero Extraction Tax, and Asynchronous Shells for Market Simulation · q-fin.TR, cs.CE, cs.LO · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29771](https://arxiv.org/abs/2612.29771) · DAxSyn: Dependable Approximate Circuit Synthesis by Circuits and Input Co-Evolution · cs.AR · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29776](https://arxiv.org/abs/2612.29776) · Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates · cs.AI, cs.CL, cs.SE · [код](https://github.com/mariyamayoob/honest-excuse-gate) · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29779](https://arxiv.org/abs/2612.29779) · Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation · cs.RO, cs.SY, eess.SY · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29781](https://arxiv.org/abs/2612.29781) · Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets · cs.AI · [код](https://github.com/ProjectDXAI/math) · [код](https://github.com/ProjectDXAI/labrat) · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29783](https://arxiv.org/abs/2612.29783) · Cut Generation with Large Language Models and Formal Verification · cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29785](https://arxiv.org/abs/2612.29785) · Runtime Performance Introspection for Specialized OS Policies · cs.OS, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29789](https://arxiv.org/abs/2612.29789) · DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling · cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29792](https://arxiv.org/abs/2612.29792) · Refuto: Testing Formalized Mathematics by Interpretation · cs.PL, cs.AI, cs.LO · [код](https://github.com/pae-labs/Refuto) · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29796](https://arxiv.org/abs/2612.29796) · Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning · cs.CV, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29798](https://arxiv.org/abs/2612.29798) · Can a Callee Still Detect an AI Caller's Watermark? Speech Watermarks Through Telephony Codecs · cs.CR, cs.AI, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.29801](https://arxiv.org/abs/2612.29801) · Neuro-Symbolic AI-Augmented BIM Framework for View-Conditioned Element Selection · cs.CV, cs.AI · [код](https://huggingface.co/datasets/ifc-bench) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29802](https://arxiv.org/abs/2612.29802) · Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29803](https://arxiv.org/abs/2612.29803) · iMS Priority: A Resilient Scheduler for Chains of Intelligent Microservices · cs.DC, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29804](https://arxiv.org/abs/2612.29804) · Self-supervised Diffractive Representation Learning for Universal Pre-sensor Computing · physics.optics, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29805](https://arxiv.org/abs/2612.29805) · Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29806](https://arxiv.org/abs/2612.29806) · DuoGate: Action and Context Control for Reliable Language Agents · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29807](https://arxiv.org/abs/2612.29807) · Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29808](https://arxiv.org/abs/2612.29808) · PIANO: Path-Integral Adaptive Neural ODEs on Graphs · cs.LG · [код](https://github.com/Wei9711/PIANO) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29810](https://arxiv.org/abs/2612.29810) · Learning-Guided Formal Abstractions for Policy Synthesis in Stochastic Systems · eess.SY, cs.LG, cs.SY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29811](https://arxiv.org/abs/2612.29811) · Encrypted Top-p Sampling: An Output-Distribution Audit and a CKKS Threshold Sampler · cs.CR, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29812](https://arxiv.org/abs/2612.29812) · C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29813](https://arxiv.org/abs/2612.29813) · QHub : A Cost-Efficient Model Hub for Quantized Models · cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29817](https://arxiv.org/abs/2612.29817) · Teaching a Language Model to Dose Chemotherapy with Reinforcement Learning · cs.LG, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29818](https://arxiv.org/abs/2612.29818) · Limits of Architecture-Level Metrics for Characterizing OS Behavior in SPEC CPU2026 and CPU2017 · cs.AR, cs.OS, cs.PF · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29820](https://arxiv.org/abs/2612.29820) · GEvol: Graph-Guided Benchmark Evolution for Terminal Agents · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29821](https://arxiv.org/abs/2612.29821) · Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29823](https://arxiv.org/abs/2612.29823) · Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment · cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29826](https://arxiv.org/abs/2612.29826) · Coherent but Wrong: Internal Incoherence and Transcript Reliance in Vision-Language Models · cs.CV, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29827](https://arxiv.org/abs/2612.29827) · ODADi: Online Detection and Attribution of Forest Disturbances · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29828](https://arxiv.org/abs/2612.29828) · Contrastive Robustness for Genome Language Models · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.29835](https://arxiv.org/abs/2612.29835) · Understanding Edge of Stability in Rank-1 Linear Models for Binary Classification · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29837](https://arxiv.org/abs/2612.29837) · Advancing Auto-bidding with Theory-Empowered LLMs · cs.GT, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29840](https://arxiv.org/abs/2612.29840) · Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29844](https://arxiv.org/abs/2612.29844) · Masked Pretrained CNN for Few-Shot High-Fidelity Fluid Dynamics Prediction · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29847](https://arxiv.org/abs/2612.29847) · Off the Record: Demystifying Multimodal Side-Channel Inference by Frontier Models · cs.CR, cs.AI, cs.CL, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29850](https://arxiv.org/abs/2612.29850) · ForgeLM: a solver-grounded language model for steel frame design · cs.LG, cs.CE, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29852](https://arxiv.org/abs/2612.29852) · From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29853](https://arxiv.org/abs/2612.29853) · Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29854](https://arxiv.org/abs/2612.29854) · No Expert Left Behind: Calibrating MoE Quantization from the Router Itself · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29857](https://arxiv.org/abs/2612.29857) · An Efficient Fairness Analysis and Optimization-Aware Heat Stress Risk Forecasting System Using RSDML and EST-SATRON · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29859](https://arxiv.org/abs/2612.29859) · Where Concepts Fire: Spatially Grounded Concept Bottleneck Models · cs.CV, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29860](https://arxiv.org/abs/2612.29860) · Seeing Through Hands: Robust 3D Signer Face Reconstruction via Synthetic Occlusions and Visibility-Guided Temporal Attention · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29861](https://arxiv.org/abs/2612.29861) · Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models · cs.LG, astro-ph.EP, nlin.CD · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.29864](https://arxiv.org/abs/2612.29864) · KDDM: Kuramoto Decision Diffusion Models · cs.RO, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29867](https://arxiv.org/abs/2612.29867) · Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models · cs.RO, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29869](https://arxiv.org/abs/2612.29869) · DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29870](https://arxiv.org/abs/2612.29870) · SampleVGGT: Breaking the Eviction Bias for Accurate and Efficient Long-Horizon Visual Geometry Streaming · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29871](https://arxiv.org/abs/2612.29871) · Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints · cs.CL, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29874](https://arxiv.org/abs/2612.29874) · Orchelio: Priority-Aware, Prompt-Blind Routing across Local and Commercial LLMs · cs.LG, cs.AI, cs.CL, cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29875](https://arxiv.org/abs/2612.29875) · Memento: Separating the Object from the Moment in Deformable Digital Twins · cs.RO, cs.AI, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29876](https://arxiv.org/abs/2612.29876) · Say What You Want, Skip What You Don't: Steering Generative Recommenders via Decoupled Reading and Descendant Look-Ahead · cs.IR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29877](https://arxiv.org/abs/2612.29877) · PrefNBV: Learning Next-Best-View Policy from Vision-Language Model Preferences for Robotic Grasping · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29878](https://arxiv.org/abs/2612.29878) · SPX: Shared-Pole Exponential Operators for GPU-Native Full-Chip Dynamic IR Drop and ECO · cs.CE · oai
+- 2026-12-21 · [2612.29880](https://arxiv.org/abs/2612.29880) · Quality Signal Is Already There: Training-Free Cross-Domain IQA by Amplifying latent Quality Direction in Frozen CLIP · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29882](https://arxiv.org/abs/2612.29882) · AnyVIA: A Universal Visible-Infrared Adapter for UAV Perception · cs.CV · [код](https://github.com/eorroot/AnyVIA) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29883](https://arxiv.org/abs/2612.29883) · Look Where You Reason: Reasoning-Guided Spatial Grounding for Distilling Reasoning Segmentation Models · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.29884](https://arxiv.org/abs/2612.29884) · Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes · cs.DC, cs.AI · [код](https://github.com/ChaoyiHuang/sandswap) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29886](https://arxiv.org/abs/2612.29886) · GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation · cs.RO, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29888](https://arxiv.org/abs/2612.29888) · Clustering based Pseudo Labeling Strategy for Class Incremental Unsupervised Domain Adaptation · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29893](https://arxiv.org/abs/2612.29893) · PIMeval-Area: Compositional Area Modeling for DRAM-Based Processing-in-Memory · cs.AR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29895](https://arxiv.org/abs/2612.29895) · TREFIN: Interpretable Financial Forecasting through Typed State Dynamics · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29898](https://arxiv.org/abs/2612.29898) · Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29899](https://arxiv.org/abs/2612.29899) · Whole-Disk Context and Metric-Aware Decoding for Solar Filament Instance Segmentation · astro-ph.SR, cs.CV · [код](https://github.com/pragyaangaur/nso-solar-filament-challenge) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29900](https://arxiv.org/abs/2612.29900) · ViRaD: Learning 4D Radar Semantics from Vision Foundation Model with Geometric Consistency · cs.CV, cs.AI, cs.LG, cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29901](https://arxiv.org/abs/2612.29901) · Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29904](https://arxiv.org/abs/2612.29904) · AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents · cs.CR, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29905](https://arxiv.org/abs/2612.29905) · Trust-Region Interior-Point Stochastic Sequential Quadratic Programming for Expectation Constrained Optimization with Heavy-Tailed Noise · math.OC, cs.LG, cs.NA, math.NA, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29907](https://arxiv.org/abs/2612.29907) · Bounding the Illusion: A Formal and Empirical Account of Precision Inflation, Reproducibility, and Robustness in Provenance-Based Intrusion Detection · cs.CR, cs.AI, cs.LG · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.29910](https://arxiv.org/abs/2612.29910) · EventVLA: Where Actions Meet the World · cs.RO, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29911](https://arxiv.org/abs/2612.29911) · Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents · cs.AI, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.29912](https://arxiv.org/abs/2612.29912) · A Cold-Start, Regime-Aware Workflow for Time-Series Decomposition · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29913](https://arxiv.org/abs/2612.29913) · AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators · cs.AR, cs.PL · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.29914](https://arxiv.org/abs/2612.29914) · NeuroCRISPR: A Weight-Space Programming System via Generalized Schur-Complement Absorption · cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29920](https://arxiv.org/abs/2612.29920) · Decision-Aware Bayesian Active Learning with Strictly Proper Scores · cs.LG, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29924](https://arxiv.org/abs/2612.29924) · From Discovery to Mastery: Reallocating the Replay Budget in Massively Parallel Reinforcement Learning · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29929](https://arxiv.org/abs/2612.29929) · Learning Beyond the Endpoints: Benchmarking and Learning Transition-State-Informed Reaction Representations · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29933](https://arxiv.org/abs/2612.29933) · TRIM: Training-Free Retrieval from Intermediate Model States · cs.IR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29934](https://arxiv.org/abs/2612.29934) · AdaBAT: Scene-Adaptive Behavior-Aware Temporal-Visual Modeling for Generalizable Long-Term Viewport Prediction in 360° Videos · cs.CV, cs.MM · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29939](https://arxiv.org/abs/2612.29939) · Reducing KV Cache Restoration Stalls in LLM Serving · cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29940](https://arxiv.org/abs/2612.29940) · Multimodal Fusion on the Boolean Lattice: From Local Context Dependence to Global Higher-Order Interactions · cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29946](https://arxiv.org/abs/2612.29946) · Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery · cs.CV, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29948](https://arxiv.org/abs/2612.29948) · HeLi-Loc: Heterogeneous LiDAR Global Localization for Autonomous Driving Systems · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29950](https://arxiv.org/abs/2612.29950) · Rubric Optimization for LLM-Based Automated Grading with Data Synthesis · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.29951](https://arxiv.org/abs/2612.29951) · Speckle, Looks, and Coherent Nuisance: The Sample Complexity of Learning from Coherent Wireless Measurements · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29952](https://arxiv.org/abs/2612.29952) · EnactPhys: Executing Evolving Physical Processes in Video Diffusion · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29954](https://arxiv.org/abs/2612.29954) · Early Memories Don't Fade Easily: On the Difficulty of Unlearning Pretraining Knowledge · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29955](https://arxiv.org/abs/2612.29955) · Which Answers does Option Rotation fix? Reference-dependent Gains after Medical VLM Fine-tuning · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29956](https://arxiv.org/abs/2612.29956) · Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29957](https://arxiv.org/abs/2612.29957) · Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation · cs.AI, cs.CV, cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29959](https://arxiv.org/abs/2612.29959) · CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29960](https://arxiv.org/abs/2612.29960) · SpadeTS: Stable Pattern-Guided Delay Estimation for Multivariate Time Series Forecasting · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29962](https://arxiv.org/abs/2612.29962) · Failure Has a Footprint: Rethinking Sidewalk Robot Failure in Public Space · cs.RO, cs.HC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29963](https://arxiv.org/abs/2612.29963) · Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29965](https://arxiv.org/abs/2612.29965) · Learning under Target-Dependent Erasure: Risk Laws and Shift Propagation in Millimeter-Wave Pose Sensing · cs.IT, cs.HC, math.IT · oai
+- 2026-12-21 · [2612.29966](https://arxiv.org/abs/2612.29966) · SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29967](https://arxiv.org/abs/2612.29967) · PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis · eess.AS, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29975](https://arxiv.org/abs/2612.29975) · FIRE: Adapting Referring Video Object Segmentation to Egocentric Videos via FIlter-REfine · cs.CV, cs.MM · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29976](https://arxiv.org/abs/2612.29976) · OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29977](https://arxiv.org/abs/2612.29977) · Masked Video-Action Prediction · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29980](https://arxiv.org/abs/2612.29980) · InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29982](https://arxiv.org/abs/2612.29982) · Evaluating Situated Affordances in Egocentric Video · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.29983](https://arxiv.org/abs/2612.29983) · Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos · cs.IR, cs.CR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29984](https://arxiv.org/abs/2612.29984) · Is It the Brain or the Scanner? Virtual Rescanning Audits AI-Based Autism Diagnosis Across Hospitals · cs.LG, cs.CV · [код](https://github.com/parhamshafie/riemannian-virtual-rescanning) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29987](https://arxiv.org/abs/2612.29987) · ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29992](https://arxiv.org/abs/2612.29992) · R3DBridge: Structured-Latent Bridge for 3D Restoration · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29993](https://arxiv.org/abs/2612.29993) · Multiple-Hypothesis Tracking for Three-Dimensional Ultrasound Localization Microscopy at Reduced Volume Rates · eess.IV, physics.med-ph · oai
+- 2026-12-21 · [2612.29995](https://arxiv.org/abs/2612.29995) · FIRE: Failure-Informed REcovery Post-Training for Real-Time Visual Combat · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.29998](https://arxiv.org/abs/2612.29998) · Spectral Perturbation based Active Learning for Tiny Object Detection · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30000](https://arxiv.org/abs/2612.30000) · Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.30001](https://arxiv.org/abs/2612.30001) · Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry · cs.LG, cs.CV, cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30003](https://arxiv.org/abs/2612.30003) · Restricted Eigenvalues and Max-Norm Bounds for Normal-Score Correlation Matrices · math.ST, cs.LG, stat.TH · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30006](https://arxiv.org/abs/2612.30006) · VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.30009](https://arxiv.org/abs/2612.30009) · MoDeFold: Modal-Degradation Joint Unfolding for All-in-One Medical Image Restoration · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30010](https://arxiv.org/abs/2612.30010) · RipScape: A Multi-scene Rip Current Dataset with Diverse Environmental Conditions and Scene-invariant Detection · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30011](https://arxiv.org/abs/2612.30011) · Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering · cs.CV, cs.GR · [код](https://github.com/BinCVER/Flash4DGS) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30012](https://arxiv.org/abs/2612.30012) · Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning · cs.CV · [код](https://github.com/liuli350/AgentRel3D) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30014](https://arxiv.org/abs/2612.30014) · DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30016](https://arxiv.org/abs/2612.30016) · StreamRefine: Learning When to Stop by Occasionally Continuing in Medical Image Translation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30018](https://arxiv.org/abs/2612.30018) · AnchorPoint: Approach, Verify, and Commit for Zero-Shot Goal Navigation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30020](https://arxiv.org/abs/2612.30020) · KNIT: Recovering the Passage That Top-k Truncation Cuts · cs.CL, cs.IR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30021](https://arxiv.org/abs/2612.30021) · FutureBench: Temporal Generalization and Encoding Sensitivity in AI-Generated Image Detection · cs.CV · [код](https://github.com/graydove/FutureBench) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30024](https://arxiv.org/abs/2612.30024) · Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers? · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30026](https://arxiv.org/abs/2612.30026) · pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis · eess.IV, cs.CV, physics.med-ph · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30028](https://arxiv.org/abs/2612.30028) · Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence · cs.SE, cs.AI, cs.ET, cs.HC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30031](https://arxiv.org/abs/2612.30031) · ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models · stat.ML, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30034](https://arxiv.org/abs/2612.30034) · Personalized Content Generation as Preference Distribution Completion · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30035](https://arxiv.org/abs/2612.30035) · Optimal All-Time Approximation and Width Separation in Fixed ReLU Recurrences · cs.LG, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30036](https://arxiv.org/abs/2612.30036) · What a Deepfake Score Does Not Tell You: Same-Source Controls for Face-Forgery and Generated-Video Detectors · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30038](https://arxiv.org/abs/2612.30038) · I-CVA: Identity-Initialized Cross-View Adaptation for Compact Multimodal Models · cs.CV · [код](https://github.com/tejas1794/icva) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30043](https://arxiv.org/abs/2612.30043) · DiffBench: How Well Do MLLMs Understand Visual Differences? · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30044](https://arxiv.org/abs/2612.30044) · How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30045](https://arxiv.org/abs/2612.30045) · TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30046](https://arxiv.org/abs/2612.30046) · A Steel Torrent in the Renaissance: Learning Empire Development in Balanced Civilization VI · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30050](https://arxiv.org/abs/2612.30050) · Can Visual Prompts Inherit Full Fine-Tuning? · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30051](https://arxiv.org/abs/2612.30051) · LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation · cs.RO, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30056](https://arxiv.org/abs/2612.30056) · Agent-Agnostic Inference · stat.ME, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30057](https://arxiv.org/abs/2612.30057) · Accelerating multiple-precision complex LU decomposition with the 2M method on Ozaki scheme II · math.NA, cs.DC, cs.MS, cs.NA · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30058](https://arxiv.org/abs/2612.30058) · Reflected Fenchel-Young Conformal Calibration for Decision-Aware Contextual Robust Optimization · stat.ML, cs.LG, math.OC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30059](https://arxiv.org/abs/2612.30059) · Unlearning Mimicry Attack: On the Limits of Black-Box Unlearning Verification · cs.CR, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30061](https://arxiv.org/abs/2612.30061) · Transforming the Cloud into a Planet-Scale Computer Without Regional Boundaries · cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30065](https://arxiv.org/abs/2612.30065) · Learn in Space: On-Policy Distillation via Spatial Divergence for Vision-Centric Reasoning · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30068](https://arxiv.org/abs/2612.30068) · Bayesian Physics-Informed Neural Networks in Fire Front Prediction · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30069](https://arxiv.org/abs/2612.30069) · Beyond Physical Harm: Towards a Conceptual Framework for Holistic Safety for Robots in Dementia Care · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30071](https://arxiv.org/abs/2612.30071) · Attribution Without Action: Why Gradient-Based Data Curation Fails for Cross-Protein Fitness Prediction · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30074](https://arxiv.org/abs/2612.30074) · ACRL: Structured Multi-Context Reinforcement Learning for Complex Coverage Path Planning · cs.LG, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30080](https://arxiv.org/abs/2612.30080) · Atomic Authorization for Liquidity Optimization in Cross-Border Mobile Financial Services · cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30082](https://arxiv.org/abs/2612.30082) · RoLT: Robot Learning with Text · cs.RO, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30083](https://arxiv.org/abs/2612.30083) · One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning · cs.LG, cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30088](https://arxiv.org/abs/2612.30088) · RAESep: Shaping Latent Representations for Language-Queried Target Sound Extraction · eess.AS · oai
+- 2026-12-21 · [2612.30089](https://arxiv.org/abs/2612.30089) · AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents · cs.AI, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30090](https://arxiv.org/abs/2612.30090) · An Open Event-Frame Dataset for Free-Space and Underwater Optical Communications · eess.SP, eess.IV · oai
+- 2026-12-21 · [2612.30091](https://arxiv.org/abs/2612.30091) · When Does Reranking Resolve Conflicts in Conversational Memory? · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30093](https://arxiv.org/abs/2612.30093) · When Does Amortized Inference Beat Classical Estimation? A Local-Information Account for Stochastic Differential Equations · cs.CE · oai
+- 2026-12-21 · [2612.30095](https://arxiv.org/abs/2612.30095) · IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory · cs.IR, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30101](https://arxiv.org/abs/2612.30101) · LLM-Codec: Energy-Aware Hardware IP for High-Throughput LLM KV Cache Quantization · cs.AR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30102](https://arxiv.org/abs/2612.30102) · EviScale: Dynamic Visual Refocusing for Test-Time Scaling in Multimodal Reasoning · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30103](https://arxiv.org/abs/2612.30103) · DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30104](https://arxiv.org/abs/2612.30104) · Online Graph Classification with One-Bit Feedback: A Graph Convolutional Bandit Approach · cs.LG, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-24 · [2612.30107](https://arxiv.org/abs/2612.30107) · When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation · stat.ML, cs.LG, math.ST, q-fin.RM, stat.TH · oai · [раньше](2026-12-18.md)
+- 2026-12-25 · [2612.30109](https://arxiv.org/abs/2612.30109) · PhysEvent: Learning Physical Dynamics from Privileged Event Observations · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30111](https://arxiv.org/abs/2612.30111) · CiviTrace AI: Coarse-to-Fine Evidence Verification for Citizen Civic-Issue Reporting · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30112](https://arxiv.org/abs/2612.30112) · PaperContract: Coordinated Paper-to-Video Generation and Localized Revision via a Persistent State · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30114](https://arxiv.org/abs/2612.30114) · Symmetry without inverses: sharing a quantum weight in equivariant quantum neural networks · quant-ph, cs.CC, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30115](https://arxiv.org/abs/2612.30115) · Why Does Rewriting Pretraining Data Improve Generalization? · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30118](https://arxiv.org/abs/2612.30118) · SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation · cs.CV, cs.CR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30119](https://arxiv.org/abs/2612.30119) · Personalized Federated Diffusion for Client-Specific Distribution Estimation · stat.ME, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30120](https://arxiv.org/abs/2612.30120) · When Frozen Foundation Features Help Geometry: Learning Correspondence with No Extra Inference Cost · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30122](https://arxiv.org/abs/2612.30122) · An incremental tensor train decomposition for online extended dynamic mode decomposition · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30125](https://arxiv.org/abs/2612.30125) · Delegated-Authority Underuse in Large Language Models · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30126](https://arxiv.org/abs/2612.30126) · SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow · cs.DC, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.30129](https://arxiv.org/abs/2612.30129) · Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models · cs.CR, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30130](https://arxiv.org/abs/2612.30130) · DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model · cs.RO, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30131](https://arxiv.org/abs/2612.30131) · Turning Compact Finite Differences into Tensor-Core Matrix Products · cs.DC, physics.comp-ph · [код](https://github.com/sbryngelson/tensor-core-finite-diff) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30132](https://arxiv.org/abs/2612.30132) · FedQuota: Budgeted Private Selective Voting for Heterogeneous Federated Distillation · cs.CR, cs.DC, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30133](https://arxiv.org/abs/2612.30133) · OpenResearchFlow: Collecting Authentic Research Trajectories through Interactive Graph Annotation · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30134](https://arxiv.org/abs/2612.30134) · A Unified Random-Utility View of Heterogeneity in Direct Preference Optimization · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30135](https://arxiv.org/abs/2612.30135) · Auditing Mathematics Curriculum for AI-Era Scientific Practices: A Generative-AI-Assisted Framework · cs.CY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30136](https://arxiv.org/abs/2612.30136) · Before the Target Is Made: Reducing Mask-Induced Target-Coordinate Mismatch in Time-Series Pretraining · cs.LG · [код](https://github.com/Taihuachen-cfair/MiMS) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30140](https://arxiv.org/abs/2612.30140) · RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30142](https://arxiv.org/abs/2612.30142) · DancingThings: Procedural Data Generation for Optical Flow with Spline-Based Deformation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30145](https://arxiv.org/abs/2612.30145) · NuFormer 2.0: The next generation of finance foundation models · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30146](https://arxiv.org/abs/2612.30146) · Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research · cs.IR, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30147](https://arxiv.org/abs/2612.30147) · Credit-Guided Scaffolding for Reinforcement Learning of LLM Reasoning · cs.LG, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30148](https://arxiv.org/abs/2612.30148) · Scalable Search Heuristics for Inoculation Prompting · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30152](https://arxiv.org/abs/2612.30152) · Generative Routing Networks for Image Tokenization and Generation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30153](https://arxiv.org/abs/2612.30153) · Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents · cs.CR, cs.AI, cs.SE · [код](https://github.com/soovadeep/transactional-agents) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30157](https://arxiv.org/abs/2612.30157) · An Information Bottleneck in Pairwise Neural Distance Estimation: From Simulation Success to Biological Data · cs.LG · [код](https://github.com/Cathy-Guang/Neural-Distance-Estimation) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30158](https://arxiv.org/abs/2612.30158) · Harnessing Frontier Models for Closed-Loop Driving · cs.AI, cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30161](https://arxiv.org/abs/2612.30161) · GateTree: Gated Context Sharing for Adaptive Multi-Agent Collaboration · cs.MA · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30162](https://arxiv.org/abs/2612.30162) · BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation? · cs.AI, q-bio.GN · [код](https://huggingface.co/datasets/human-intelligence-ai) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30164](https://arxiv.org/abs/2612.30164) · DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling · cs.CL, cs.CV · [код](https://github.com/SCUT-DLVCLab/DARL) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30167](https://arxiv.org/abs/2612.30167) · Not All Attention Weights Interfere Alike: A Role-Aware Analysis of LoRA Merging · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30168](https://arxiv.org/abs/2612.30168) · BeliefFlow: Continuous-Time BP-Structured Neural Decoding for LDPC Codes · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30169](https://arxiv.org/abs/2612.30169) · Preserving Identity: A Near-Free Lunch in Ultra-Low-Rate Face Compression · eess.IV, cs.CV · [код](https://github.com/JooyoungLeeETRI/IdentiCodec) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30171](https://arxiv.org/abs/2612.30171) · D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes · cs.SD, cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.30173](https://arxiv.org/abs/2612.30173) · AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles · cs.RO, cs.HC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30175](https://arxiv.org/abs/2612.30175) · Improved Lower Bounds on Binary Linear Codes via Graded Construction X, Parity Extensions, and Shared-Check Puncturing · cs.IT, cs.AI, math.IT · [код](https://github.com/lisresearchgroup/math-rsi) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30178](https://arxiv.org/abs/2612.30178) · Fidelity Where You Look, Realism Everywhere: Attention-Guided Additive Fidelity Allocation for Generative Image Compression · eess.IV, cs.CV · [код](https://github.com/JooyoungLeeETRI/FLaRE) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30179](https://arxiv.org/abs/2612.30179) · CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30181](https://arxiv.org/abs/2612.30181) · MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.30184](https://arxiv.org/abs/2612.30184) · Dendritic gating and persistent activity enable local learning in recurrent neural networks · cs.LG, cond-mat.dis-nn · [код](https://github.com/mattia-scardecchia/dendritic-local-learning) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30186](https://arxiv.org/abs/2612.30186) · Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts · cs.CL, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30187](https://arxiv.org/abs/2612.30187) · VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30188](https://arxiv.org/abs/2612.30188) · FockQKAN: Quantum Photonic Kolmogorov-Arnold Networks · quant-ph, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30189](https://arxiv.org/abs/2612.30189) · CareDrive-V2: Single-Trajectory Refinement Across Driving Planners · cs.RO, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30191](https://arxiv.org/abs/2612.30191) · AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases · cs.SE, cs.AI, cs.CR, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30194](https://arxiv.org/abs/2612.30194) · TraceConf: Visually Traceable and Calibrated Confidence in Multimodal Large Language Models · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30197](https://arxiv.org/abs/2612.30197) · Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30207](https://arxiv.org/abs/2612.30207) · Dexterous In-Hand Reorientation via Proprioceptive World Action Model · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30211](https://arxiv.org/abs/2612.30211) · R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs · cs.CV, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30212](https://arxiv.org/abs/2612.30212) · UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation · cs.RO, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30213](https://arxiv.org/abs/2612.30213) · CREAM: A Smoothed Augmented Lagrangian Method for Stochastic Nonconvex Optimization with Robust Constraints · math.OC, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30215](https://arxiv.org/abs/2612.30215) · WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30217](https://arxiv.org/abs/2612.30217) · Bridges to Support: Understanding Practical Opportunities and Boundaries for AI during Mental Health Crisis · cs.HC, cs.AI, cs.CY · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.30218](https://arxiv.org/abs/2612.30218) · Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30219](https://arxiv.org/abs/2612.30219) · Post-Synthesis Clock-Constraint Repair Using an LLM Agent · cs.AR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30221](https://arxiv.org/abs/2612.30221) · FOCO: Test-Time Refinement for PDE Surrogates via Flow Corrector · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30223](https://arxiv.org/abs/2612.30223) · LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30224](https://arxiv.org/abs/2612.30224) · Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks · cs.SE, cs.LG · [код](https://github.com/harshpatel1692/gemma4-editwall) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30225](https://arxiv.org/abs/2612.30225) · Self-Induced Rectifying for Test-Time Visual Adaptation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30226](https://arxiv.org/abs/2612.30226) · Emergent structure of the action landscape learned from data · hep-th, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30227](https://arxiv.org/abs/2612.30227) · OSFAL: Orthogonal Cross-Spectral Feature Alignment and Layer-Localized Cross-View Learning for Any-Scenario Person Re-Identification · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30229](https://arxiv.org/abs/2612.30229) · The Cost of Comparing Coupled Generators for LLM-as-a-Judge Evaluation · cs.LG, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-24 · [2612.30232](https://arxiv.org/abs/2612.30232) · TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30234](https://arxiv.org/abs/2612.30234) · High-Probability Reproducibility of the Stochastic Subgradient Method · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30235](https://arxiv.org/abs/2612.30235) · A Minimal Action-Conditioned Energy-Based Predictive Model Learns a Filtering-Sufficient Latent State from a Single Scalar Observation · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30238](https://arxiv.org/abs/2612.30238) · BBQ: Regularizing Binary Scalar Quantization via Batch Normalization · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30240](https://arxiv.org/abs/2612.30240) · When Debiasing Relocates Shortcuts: Orthogonal Interaction Fine-Tuning for 3D Large Multimodal Models · cs.CV · [код](https://github.com/lixiangqi707/OIF) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30242](https://arxiv.org/abs/2612.30242) · Echo states, synchronization, and universality for continuous-time recurrent neural networks · math.DS, cs.LG, cs.SY, eess.SY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30244](https://arxiv.org/abs/2612.30244) · DAMG: Difficulty-Aware Model Growth for Efficient Large Language Model Pre-Training · cs.CL, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.30247](https://arxiv.org/abs/2612.30247) · Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation · cs.CL, eess.AS · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30249](https://arxiv.org/abs/2612.30249) · RetainEdit: Learning Where and What Frequency to Reuse in Retinal Lesion Editing · cs.CV · [код](https://github.com/mrsongup/RetainEdit) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30253](https://arxiv.org/abs/2612.30253) · Causal Subgraph Identification with Minimal Assumptions: A Unified Principle for Graph Generalization · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30254](https://arxiv.org/abs/2612.30254) · Parallax: Simulating Organizational AI Adoption Across Many Worlds · cs.MA, cs.AI, cs.CY, cs.SI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30256](https://arxiv.org/abs/2612.30256) · Privacy leakage or distribution shift? Post-hoc Privacy Auditing of foundation models · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30257](https://arxiv.org/abs/2612.30257) · STANCE: Contact-Routed World Models for Differentiable Humanoid Control · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.30258](https://arxiv.org/abs/2612.30258) · Code as Policies via Geometry-Conditioned Evolution · cs.RO, cs.AI, cs.LG, cs.PL, cs.SY, eess.SY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30260](https://arxiv.org/abs/2612.30260) · KKT-DPO: Direct Preference Optimization with Optimality-Derived Per-Prompt $β$ · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30271](https://arxiv.org/abs/2612.30271) · CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies · cs.RO, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30272](https://arxiv.org/abs/2612.30272) · A site-resolved representation for language-model reasoning on large crystals · cond-mat.mtrl-sci, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30273](https://arxiv.org/abs/2612.30273) · ReFract: Projection-aware diffusion model with Radon-domain attention for noise-robust electron backscatter diffraction pattern restoration and crystallographic indexing · cond-mat.mtrl-sci, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30279](https://arxiv.org/abs/2612.30279) · Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation · cs.RO, cs.CV, cs.LG · [код](https://github.com/Keviny2007/nearmiss) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30283](https://arxiv.org/abs/2612.30283) · CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models · cs.RO, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30284](https://arxiv.org/abs/2612.30284) · A re-identification layer for long-term camera tracking of group-housed farm animals: towards longitudinal analysis · cs.CV, cs.CY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30285](https://arxiv.org/abs/2612.30285) · Aligning Flow Models with Pairwise Trajectory Optimization · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30287](https://arxiv.org/abs/2612.30287) · ML-Supported Graphical Continuous Monitoring System for Split Cloud Computing Infrastructure · cs.DC, cs.NI, eess.SP · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30291](https://arxiv.org/abs/2612.30291) · Real-time structural response reconstruction via window cached attention and structured state-space layer · cs.LG, eess.SP · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30292](https://arxiv.org/abs/2612.30292) · Joint learning of observation weights and directional penalties in physics-guided few-shot regression · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30293](https://arxiv.org/abs/2612.30293) · AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time? · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30295](https://arxiv.org/abs/2612.30295) · Reveris: Adaptive Reference Conditioning for Few-Step Visual Effect Transfer · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30296](https://arxiv.org/abs/2612.30296) · Do 3D Molecular Samplers Need a Neural Network Output at Every Step? · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30297](https://arxiv.org/abs/2612.30297) · Written Under Policy, Executed Later: Tool-Written Files and What It Takes to Stop Them · cs.CR, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30298](https://arxiv.org/abs/2612.30298) · Multi-Agent Tsallis Actor-Critic for Autonomous Vehicle Fleet Coordination on Road Graph Networks · cs.RO, cs.MA · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30302](https://arxiv.org/abs/2612.30302) · Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents · cs.CR, cs.AI · [код](https://github.com/teapotliid/patchbench) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30305](https://arxiv.org/abs/2612.30305) · Revisiting Point Cloud Representations Across Heterogeneous Sensors · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.30310](https://arxiv.org/abs/2612.30310) · PathDense: Dense Morphological Representation Learning for Histopathology Foundation Models · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30311](https://arxiv.org/abs/2612.30311) · Multi-Relational Dependency Recovery via Dual-Level Graph Expansion for Federated Bundle Recommendation · cs.IR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30312](https://arxiv.org/abs/2612.30312) · Guiding ML Research Agents through Effect Prediction and Observation · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30313](https://arxiv.org/abs/2612.30313) · Fast Normal Integration for Photometric Stereo Using Coarse-to-Fine Meshing · cs.CV, cs.GR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30315](https://arxiv.org/abs/2612.30315) · MappedAttention: Grouping Similar Keys into Virtual Pages for Sparse Attention · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30317](https://arxiv.org/abs/2612.30317) · Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30320](https://arxiv.org/abs/2612.30320) · The Evaluator Within: Uncovering Emergent Self-Evaluation in Embodied Models · cs.RO, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30321](https://arxiv.org/abs/2612.30321) · Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model · cs.CV · [код](https://github.com/fdu-farm/Generalist-MRI) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30322](https://arxiv.org/abs/2612.30322) · AutoIR: Auto Research for Image Restoration with LLM Agents · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.30324](https://arxiv.org/abs/2612.30324) · SparseDFlash: Dynamic Context Retrieval for Long-Video Speculative Decoding · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30328](https://arxiv.org/abs/2612.30328) · Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators · cs.RO, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30330](https://arxiv.org/abs/2612.30330) · xFract: An Agent-Driven Approach for Detecting Pathological Fractures in Paediatric Radiology Reports · cs.AI, eess.IV · oai
+- 2026-12-21 · [2612.30332](https://arxiv.org/abs/2612.30332) · Towards Faithful Benchmarking for On-the-Fly Category Discovery: Semantic Preservation, Online Dynamics and Temporal Auditability · cs.CV · [код](https://github.com/brandinzhang/OCD-Bench) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30334](https://arxiv.org/abs/2612.30334) · ForceWorld: A Force World Simulator with Visual and Force Feedback · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30338](https://arxiv.org/abs/2612.30338) · Semantic Compass: Directional Self-Check Test-Time Scaling for Prompt-Faithful Image Generation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30340](https://arxiv.org/abs/2612.30340) · Post-Processing Guarantees for Classification under Linear-Fractional Performance Metrics · stat.ML, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30342](https://arxiv.org/abs/2612.30342) · Higher Order Gaussian Splatting · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.30343](https://arxiv.org/abs/2612.30343) · Factored Q-Chunking · cs.RO, cs.AI, cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30344](https://arxiv.org/abs/2612.30344) · Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces · cs.CL, cs.SE · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30349](https://arxiv.org/abs/2612.30349) · Semantically Grounded Reliability Estimation for Medical Vision-Language Models · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30350](https://arxiv.org/abs/2612.30350) · FedTASC: Global VLM Calibration and Tail-Aware Sampling for One-Shot Federated Active Learning · cs.AI, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30352](https://arxiv.org/abs/2612.30352) · LCPO: Towards Addressing Reward Degeneration in Direct Preference Optimization · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30355](https://arxiv.org/abs/2612.30355) · Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30357](https://arxiv.org/abs/2612.30357) · LR-Bench: Diagnosing and Mitigating Left-Right Confusion in MLLMs for Human-Centric Spatial Understanding · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30358](https://arxiv.org/abs/2612.30358) · Disentangling Photometric Rendering from Domain Shift in Wireless Capsule Endoscopy Lesion Detection · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30364](https://arxiv.org/abs/2612.30364) · Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area Structured Visual Expert Routing · cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30367](https://arxiv.org/abs/2612.30367) · Can Multi-Agent Systems Synthesize Knowledge through Discussions? Analyzing Argumentative Reasoning in Distributed Knowledge Settings · cs.MA, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30368](https://arxiv.org/abs/2612.30368) · Derivative-relaxed Generalized Linear Bandits · cs.LG, math.ST, stat.TH · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30369](https://arxiv.org/abs/2612.30369) · Learning Occlusion-Aware Driving with Self-Play: Seeing Less Does Not Teach More · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30370](https://arxiv.org/abs/2612.30370) · Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation · cs.RO, cs.AI, cs.MM · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30372](https://arxiv.org/abs/2612.30372) · Numerical Sensitivities for Supersonic Flows Around Blunt Bodies · math.NA, cs.CE, cs.MS, cs.NA · oai
+- 2026-12-21 · [2612.30374](https://arxiv.org/abs/2612.30374) · COGENT: Co-Evolving a Privileged Information Generator with Student Feedback for On-Policy Self-Distillation · cs.LG, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30378](https://arxiv.org/abs/2612.30378) · PTZ Camera-Based UAV Localisation Using Pretrained Siamese Visual Networks and Geometric Modelling · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30379](https://arxiv.org/abs/2612.30379) · FaceRoute: Reweighting Reference Access for Multi-Person Identity Preservation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30380](https://arxiv.org/abs/2612.30380) · Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models · cs.RO, cs.AI, cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30384](https://arxiv.org/abs/2612.30384) · MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30389](https://arxiv.org/abs/2612.30389) · Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30390](https://arxiv.org/abs/2612.30390) · PRISM: Progressive Initial Noise Optimization on a Spherical Manifold for Training-free Inpainting · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30395](https://arxiv.org/abs/2612.30395) · ViPAIR: Reading Between Views for Attribute-Object Assignment · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.30397](https://arxiv.org/abs/2612.30397) · Academic Inbreeding: Does it boost or hinder performance in the Austrian Research System? · cs.DL · oai
+- 2026-12-21 · [2612.30398](https://arxiv.org/abs/2612.30398) · Dynamic Adverse Weather Video Restoration with Event-Based Disturbance-Aware Mask · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30399](https://arxiv.org/abs/2612.30399) · Degree-Corrected Motif Closure for Graph Contrastive Recommendation · cs.IR · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.30400](https://arxiv.org/abs/2612.30400) · CueMem: Discovering Shared Visual Cues in Large Image Collections · cs.CV, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30402](https://arxiv.org/abs/2612.30402) · Consistent Hub Community Detection in Ultra-sparse Preferential-Attachment Networks · stat.ML, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30403](https://arxiv.org/abs/2612.30403) · The Cost of Symmetry: Universality and Hardness for Permutation-Invariant Neural Networks · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-25 · [2612.30404](https://arxiv.org/abs/2612.30404) · CueKernel: Ahead-of-Time Scheduling for Real-Time Action-Conditioned World Models · cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30409](https://arxiv.org/abs/2612.30409) · One Lesion, Many Views: Disentangled Vision-Language Pretraining for Multi-Dimensional Lesion Understanding · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30413](https://arxiv.org/abs/2612.30413) · Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents · cs.CL, cs.AI, cs.CE · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30414](https://arxiv.org/abs/2612.30414) · Curriculum scheduled multi objective reinforcement learning with physical plausibility terms for structure based ligand design · cs.LG · [код](https://github.com/AHmedaf123/curriculum-rl-ligand-design) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30415](https://arxiv.org/abs/2612.30415) · From Generalization to Memorization: Training Regimes of Diffusion Models for Scientific Datasets · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-24 · [2612.30417](https://arxiv.org/abs/2612.30417) · DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models · cs.CL, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30418](https://arxiv.org/abs/2612.30418) · Beyond Physical Feasibility: Choquet-Calibrated Behavioral Admissibility for Constrained Diffusion Planning · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30423](https://arxiv.org/abs/2612.30423) · Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search · cs.CL, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30426](https://arxiv.org/abs/2612.30426) · The Illusion of Visual Erasure: An Empirical Security Analysis of Image, Document, and Container Redaction Failures, and a Formal Framework for Safe Redaction · cs.CR, cs.CV · [код](https://github.com/nighthawkk/nothing-is-safe) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30427](https://arxiv.org/abs/2612.30427) · S2Bench: Evaluating Large Language Models for Survey-Grounded Social Simulation · cs.CY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30428](https://arxiv.org/abs/2612.30428) · Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30433](https://arxiv.org/abs/2612.30433) · VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding · cs.CL, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30435](https://arxiv.org/abs/2612.30435) · Cross Encoders for Natural Logic: Data and Models · cs.CL, cs.AI, cs.LG · [код](https://github.com/maxipetro/natural-logic-cross-encoders) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30436](https://arxiv.org/abs/2612.30436) · HeyCine: Language-Directed Embodied Cinematography via Progress-Grounded Relational Control · cs.RO, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30439](https://arxiv.org/abs/2612.30439) · TinyCycle: Time-Series Forecasting in 30 Parameters with Closed-Form Fitting · cs.LG, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30441](https://arxiv.org/abs/2612.30441) · FALQON-AMP: Noise Injection for Automatic MXFP8/NVFP4 Mixed-Precision in Fused LoRA · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30442](https://arxiv.org/abs/2612.30442) · LOBRE: Transferable Limit Order Book Representations for Low-Data Regimes · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30443](https://arxiv.org/abs/2612.30443) · BRAID: Weaving Multiple Solution Branches in Multi-Modal PDEs · stat.ML, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30445](https://arxiv.org/abs/2612.30445) · RIGI-1: Hill-Climbing Medicine · cs.CL, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30448](https://arxiv.org/abs/2612.30448) · PITA: Unified Multimodal Flow Modeling in Raw Pixel Space · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30449](https://arxiv.org/abs/2612.30449) · Enrichment of the HEPscore Benchmark by Energy Consumption Assessment · cs.ET, cs.AR, cs.PF, cs.SE · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30452](https://arxiv.org/abs/2612.30452) · Spec-MK: Fusing the Draft and Target Models of Speculative Decoding in One Persistent MegaKernel · cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30454](https://arxiv.org/abs/2612.30454) · Look Closer, Segment Better: Query-Guided Visual Token Unfolding · cs.CV · [код](https://github.com/set-path/VTU) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30455](https://arxiv.org/abs/2612.30455) · Beyond Codebook Uniformity: Triplet-Level Metrics and Triplet-Driven Semantic IDs for Generative Retrieval · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30461](https://arxiv.org/abs/2612.30461) · CNS-Adapter: Exploring Cross-View Normal Support in Industrial Anomaly Detection · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30465](https://arxiv.org/abs/2612.30465) · Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30467](https://arxiv.org/abs/2612.30467) · Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30473](https://arxiv.org/abs/2612.30473) · Palette Augmentation: When Texture Matters for Domain Generalization in Medical Image Segmentation · cs.CV, eess.IV · [код](https://github.com/ivadomed/palette-aug-domain-generalization) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30475](https://arxiv.org/abs/2612.30475) · Communication-Efficient Federated Learning via Global Dynamic Projection · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30480](https://arxiv.org/abs/2612.30480) · GraftGS: Grafting Gaussians by Shape Inheritance and Color Harmonization for 3D Scene Inpainting · cs.CV, cs.AI · [код](https://github.com/Jaketec-git/GraftGS) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30481](https://arxiv.org/abs/2612.30481) · AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization · cs.AI, cs.CE · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30482](https://arxiv.org/abs/2612.30482) · Managing Per-Thread State in C++ Across Threading APIs and Implementations: An Experimental Study and Guidelines · cs.DC, cs.SE · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30489](https://arxiv.org/abs/2612.30489) · Coding Factories: AI-Integrated Development Environments and the Reorganisation of Programming Labour · cs.CY · oai
+- 2026-12-21 · [2612.30490](https://arxiv.org/abs/2612.30490) · Testing the Platonic Representation Hypothesis with Life-Event Models · physics.soc-ph, cs.AI, cs.LG · [код](https://github.com/LCB0B/platonic-represention-hypothesis) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30496](https://arxiv.org/abs/2612.30496) · The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists · cs.CL, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30497](https://arxiv.org/abs/2612.30497) · FlashAttention Backward Pass on a NoC-Connected Core Grid · cs.LG, cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30503](https://arxiv.org/abs/2612.30503) · JevSched: Empowering Pre-trained System One Models to Solve Shop Scheduling Problems · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-25 · [2612.30508](https://arxiv.org/abs/2612.30508) · Sample the Order, Not the Token: Test-Time Scaling for Masked Diffusion Language Models · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30511](https://arxiv.org/abs/2612.30511) · Causal Intervention Matters: The Pursuit of Invariant Cues in Single-Domain Generalized Deep Metric Learning · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30512](https://arxiv.org/abs/2612.30512) · FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30513](https://arxiv.org/abs/2612.30513) · Learning Quantum Boltzmann Machines from Certified Phase-Estimation Gibbs Samplers · quant-ph, cs.LG, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30515](https://arxiv.org/abs/2612.30515) · Averaging Principles for Central Flows at the Edge of Stability · cs.LG, math.OC, math.PR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30519](https://arxiv.org/abs/2612.30519) · Quantum-Inspired Hyperparameter Optimization for Driver Monitoring Models · cs.LG, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30522](https://arxiv.org/abs/2612.30522) · Beyond Training the Child: A Scoping Review and Interview Study of Everyday Fairness in Children's Conflict Technologies · cs.HC · oai
+- 2026-12-21 · [2612.30523](https://arxiv.org/abs/2612.30523) · VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-24 · [2612.30525](https://arxiv.org/abs/2612.30525) · R$^2$-Transfer: Evidence-Grounded Verbal Reflection for Cross-City Few-Shot Forecasting · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30526](https://arxiv.org/abs/2612.30526) · A Laboratory Model for Studying a Simplified Transformer II · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30528](https://arxiv.org/abs/2612.30528) · ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30529](https://arxiv.org/abs/2612.30529) · PolicyProbe: Using Robot Policies to Prioritize and Evaluate Explanations of Embodied Skill · cs.HC, cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30534](https://arxiv.org/abs/2612.30534) · When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques · cs.LG, cs.SE · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30536](https://arxiv.org/abs/2612.30536) · Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions · cs.CL, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30538](https://arxiv.org/abs/2612.30538) · Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation · cs.CL, cs.IR, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30540](https://arxiv.org/abs/2612.30540) · Generalized Tensor Factor Networks · cs.LG, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30542](https://arxiv.org/abs/2612.30542) · FNUG: Factor-Neutral Update Gating for Anchored Option Hedging · q-fin.RM, q-fin.CP, stat.ML · [код](https://github.com/TenghanZhong/Fnug_code) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30544](https://arxiv.org/abs/2612.30544) · Continual Learning via Activation Modulation · cs.LG, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30545](https://arxiv.org/abs/2612.30545) · Physics-Based Multimodal Cardiac Image Synthesis · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.30546](https://arxiv.org/abs/2612.30546) · InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30548](https://arxiv.org/abs/2612.30548) · SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits · cs.CR, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30549](https://arxiv.org/abs/2612.30549) · What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores · cs.LO, cs.IR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30551](https://arxiv.org/abs/2612.30551) · Controllable Synthetic Data for Data-Efficient Object Detection · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30558](https://arxiv.org/abs/2612.30558) · When What to Model Is Unclear: Developing Social Simulations for Wicked Policy Problems · cs.HC, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30560](https://arxiv.org/abs/2612.30560) · GRASP: Target-Aware Nullspace Selection via Generalized Rayleigh Quotients For Concept Erasure · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.30564](https://arxiv.org/abs/2612.30564) · The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30565](https://arxiv.org/abs/2612.30565) · NaviWAM: Coupled World-Action Prediction for Embodied Navigation · cs.RO, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30570](https://arxiv.org/abs/2612.30570) · Contextual Credit Diffusion for LLM Post-training · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30572](https://arxiv.org/abs/2612.30572) · Learning with Small Data by Transferring Marginal Effects from Large Data · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30573](https://arxiv.org/abs/2612.30573) · DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads · cs.AR, cs.DC, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30575](https://arxiv.org/abs/2612.30575) · GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering · cs.IR, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30578](https://arxiv.org/abs/2612.30578) · UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30579](https://arxiv.org/abs/2612.30579) · Learning the Optimized Transformer Structure from Generalized Residual Constrained Training · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30580](https://arxiv.org/abs/2612.30580) · ACTS: Controlling Evidence Acquisition Before Writing Questions for Search Agents · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30583](https://arxiv.org/abs/2612.30583) · DeeperSWE: Same Repository, Deeper Tasks for Coding Agents · cs.CL, cs.AI, cs.SE · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30585](https://arxiv.org/abs/2612.30585) · ASPECT: Agent-Specific Parameter-Efficient Core Tuning for Multi-Agent LLM Workflows · cs.MA, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30586](https://arxiv.org/abs/2612.30586) · RF-Repair: Evidence-Qualified Soft Installation for WiFi CSI Human Activity Recognition · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30587](https://arxiv.org/abs/2612.30587) · Context or Mini-Labels? The Utility and Limits of Unlabeled Text in LLM Classification · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30589](https://arxiv.org/abs/2612.30589) · "I Don't Like That, Show Me Less": Why Adolescent's Attempts to Manage Personalization on Social Media Backfire, and How Design and Policy Can Support Them Better · cs.HC, cs.CY · oai
+- 2026-12-21 · [2612.30594](https://arxiv.org/abs/2612.30594) · GRIT: Geometry-Regularized In-Context Transfer of Character and Camera Motion · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30598](https://arxiv.org/abs/2612.30598) · Co-Authoring Interactive 3D Scenes with LLM Agents: Editable Layout Plans and Behavior Nodes in a Running Scene · cs.HC, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30599](https://arxiv.org/abs/2612.30599) · Representational Similarity Across AI Weather Models · physics.ao-ph, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30604](https://arxiv.org/abs/2612.30604) · Normative Reasoning from Humans to Vision-Language Models · cs.CV, cs.CL · [код](https://github.com/Sichao-Li/NoRA-learning) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30611](https://arxiv.org/abs/2612.30611) · Recovering Unlearned Information in LLMs via Inter-Layer Guidance Decoding · cs.CR, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30612](https://arxiv.org/abs/2612.30612) · Edge-Aware Constrained Graph Hamiltonian Networks for Chaotic Dynamics Prediction · cs.LG, math-ph, math.MP · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30613](https://arxiv.org/abs/2612.30613) · Learning a Shared Beam-Pair Subset with Beamforming Gain Guarantees · cs.IT, math.IT, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30614](https://arxiv.org/abs/2612.30614) · Reliability-Aware Contactless Electrocardiogram Monitoring via End-to-End Learning From Raw FMCW Radar Signals · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30616](https://arxiv.org/abs/2612.30616) · THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30622](https://arxiv.org/abs/2612.30622) · TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30624](https://arxiv.org/abs/2612.30624) · CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30626](https://arxiv.org/abs/2612.30626) · PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30628](https://arxiv.org/abs/2612.30628) · From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot · cs.AI, cs.SI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30630](https://arxiv.org/abs/2612.30630) · Solis: Streaming Unified World Models for Robotic Interaction · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30632](https://arxiv.org/abs/2612.30632) · Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium · physics.chem-ph, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30638](https://arxiv.org/abs/2612.30638) · When Medical Attributes Disagree: Testing Query-Specific Visual Judgment in Vision-Language Models · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-25 · [2612.30646](https://arxiv.org/abs/2612.30646) · PSWS: Learning Predictive Semantic World State for Multimodal Understanding · cs.MM, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30647](https://arxiv.org/abs/2612.30647) · Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation · cs.CV · [код](https://github.com/MiliLab/CSG) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30648](https://arxiv.org/abs/2612.30648) · Teaching Concurrent Algorithms with Lincheck and IntelliJ IDEA · cs.SE, cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30649](https://arxiv.org/abs/2612.30649) · Compile-Time Loading Calibration for Tall ReRAM Crossbars with 2-Bit Block-Scaled Weights · cs.AR, cs.ET, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30650](https://arxiv.org/abs/2612.30650) · Latency Controllable Speech Enhancement · eess.AS · oai
+- 2026-12-24 · [2612.30652](https://arxiv.org/abs/2612.30652) · Not All Fakes Are Equal: Grading AI-Generated Image Detection by Content Sensitivity · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30655](https://arxiv.org/abs/2612.30655) · AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30657](https://arxiv.org/abs/2612.30657) · Agentic Proofreading for Live-Cell Microscopy Tracking · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30658](https://arxiv.org/abs/2612.30658) · CombiCast: Human-in-the-Loop Multi-Agent Decision Support for Combination-Therapy Partner Selection · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30659](https://arxiv.org/abs/2612.30659) · Can Action-Free Vision Mislead World-Action Models? · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30663](https://arxiv.org/abs/2612.30663) · Gated Task Arithmetic: Controlling Task-Specific Input Information Flow in Model Merging · cs.LG, cs.CL, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30664](https://arxiv.org/abs/2612.30664) · A Needle in a Haystack: Defending Federated Learning Backdoor Attacks via Orthogonal Subnetwork Pruning · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30665](https://arxiv.org/abs/2612.30665) · REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30668](https://arxiv.org/abs/2612.30668) · Off-the-Shelf CLIP and DINOv2 Embeddings for Ocular Age and Gender Estimation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30670](https://arxiv.org/abs/2612.30670) · Learning to Resist Poisoned Memories: An Empirical Analysis · cs.LG, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30678](https://arxiv.org/abs/2612.30678) · PICS: a billion-scale 3D point cloud dataset of synthetic indoor environments · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30682](https://arxiv.org/abs/2612.30682) · Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30683](https://arxiv.org/abs/2612.30683) · Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs · cs.AI, cs.CV, cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30684](https://arxiv.org/abs/2612.30684) · OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos · cs.MM, cs.CL, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30686](https://arxiv.org/abs/2612.30686) · Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30689](https://arxiv.org/abs/2612.30689) · Quantum Algorithms for Risk-Sensitive Bandits: Matching Upper and Lower Bounds for Quantum CVaR Estimation · cs.LG, quant-ph · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30691](https://arxiv.org/abs/2612.30691) · Automatic Die Studies Benchmark · cs.CV · [код](https://github.com/hleborgne/ADSbench) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30693](https://arxiv.org/abs/2612.30693) · Learning Dynamics for Feedback-Aware Recursive Self-Improvement · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30694](https://arxiv.org/abs/2612.30694) · Adaptive Data Analysis Beyond the Privacy Barrier · cs.LG, cs.DS · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30695](https://arxiv.org/abs/2612.30695) · DS-GRPO: Noise-Space Adaptation of Diffusion Policies with Action-Space Verification · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30696](https://arxiv.org/abs/2612.30696) · The information cost of depth in random ReLU networks · stat.ML, cs.IT, cs.LG, math.FA, math.IT, math.PR · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.30698](https://arxiv.org/abs/2612.30698) · Scrambling Is Not Role Reversal: Karaka-Typed Pregroup Representations of Hindi Word Order in Classical and Quantum Models · cs.CL, quant-ph · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30701](https://arxiv.org/abs/2612.30701) · A Bias-Variance Perspective on Diffusion Models and Flow Matching · stat.ML, cs.LG, math.ST, stat.TH · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30702](https://arxiv.org/abs/2612.30702) · Layer-wise Client Geometry for Personalized Federated Learning · cs.AI, cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30703](https://arxiv.org/abs/2612.30703) · MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM · cs.RO, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30707](https://arxiv.org/abs/2612.30707) · EvoLog: Tracking Knowledge Evolution with Logs for Retrieval-Augmented Generation · cs.CL, cs.AI, cs.IR · oai
+- 2026-12-21 · [2612.30708](https://arxiv.org/abs/2612.30708) · TypeBridge: Bridging Electrode Geometry and Temporal Dynamics for Continuous sEMG Typing Across Users · cs.HC, cs.AI · oai
+- 2026-12-21 · [2612.30709](https://arxiv.org/abs/2612.30709) · Conversational Commitments as Lexical Priors for Gender Judgments in Large Audio-Language Models · cs.CL, cs.AI · oai
+- 2026-12-21 · [2612.30710](https://arxiv.org/abs/2612.30710) · Baton: Cross-Model Cache Reuse for Hybrid Language Models · cs.CL, cs.AI · oai
+- 2026-12-21 · [2612.30714](https://arxiv.org/abs/2612.30714) · Evaluation of LLMs from a Preparation for Teacher Recruitment · cs.CL, cs.AI · oai
+- 2026-12-21 · [2612.30715](https://arxiv.org/abs/2612.30715) · Community Alignment for AI Community Note Writing · cs.CL, cs.AI, cs.SI · oai
+- 2026-12-21 · [2612.30716](https://arxiv.org/abs/2612.30716) · Black-box and grey-box models for wastewater inflow time series forecasting · cs.CE · oai
+- 2026-12-21 · [2612.30717](https://arxiv.org/abs/2612.30717) · Perceived Role Fidelity of LLM-Generated Internal Family Systems-Inspired Inner-Part Utterances · cs.CL, cs.AI, cs.HC · oai
+- 2026-12-21 · [2612.30718](https://arxiv.org/abs/2612.30718) · Assessing Environmental and Sustainability-Related Responses in Large Language Models · cs.CY, cs.AI, cs.CL · oai
+- 2026-12-21 · [2612.30720](https://arxiv.org/abs/2612.30720) · Linear Token Unlearning: A Zero-Dependency Framework for Multimodal LLM Unlearning · cs.CL, cs.AI, cs.CR · oai
+- 2026-12-21 · [2612.30721](https://arxiv.org/abs/2612.30721) · Breaking the Dependency Wall: Scaling Agent Swarms via Speculative Execution · cs.DC, cs.AI · oai
+- 2026-12-21 · [2612.30726](https://arxiv.org/abs/2612.30726) · LLM2VM: Constrained Distillation of LLM Recommenders into Value Models · cs.IR, cs.AI · oai
+- 2026-12-21 · [2612.30727](https://arxiv.org/abs/2612.30727) · Multiscale Localised Hodge Energy Signatures: Quantifying Topology and Geometry in Networks · eess.SP, cs.LG, cs.SI, math.AT · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30736](https://arxiv.org/abs/2612.30736) · Bayesian Inference for Block-Regularized Cross-Validation: Model Evaluation and Selection in Text Learning · cs.LG, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30741](https://arxiv.org/abs/2612.30741) · A Tiny Head Is All You Need: Quality Estimation Head for Frozen LLMs · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30743](https://arxiv.org/abs/2612.30743) · Full Parameter Extraction on Multilayer Transformers with Discrete Token-ID Inputs · cs.CR, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30744](https://arxiv.org/abs/2612.30744) · Caesura: SLO-Aware Prefill Scheduling with Release-Aware Rollout for Bursty Traffic · cs.DC, cs.LG · [код](https://github.com/Shawnpider/caesura-serving) · oai
+- 2026-12-21 · [2612.30745](https://arxiv.org/abs/2612.30745) · SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30746](https://arxiv.org/abs/2612.30746) · SimPhysQA: Evidence-Bound Language Annotation of Physical Simulations for Grounded Scientific Question Answering · cs.CL, cs.AI · oai
+- 2026-12-21 · [2612.30747](https://arxiv.org/abs/2612.30747) · BiasBreakers@CC-MMD 2026: Token-Level Graph Reasoning for Single-Culture Misogynous Meme Detection · cs.CL, cs.AI · oai
+- 2026-12-21 · [2612.30748](https://arxiv.org/abs/2612.30748) · AI-Generated Academic Texts: Authorship, Autonomy, and Emerging Epistemic Challenges · cs.CY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30751](https://arxiv.org/abs/2612.30751) · An Analysis of National AI Strategies in Africa · cs.CY, cs.AI · oai
+- 2026-12-21 · [2612.30753](https://arxiv.org/abs/2612.30753) · Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments · cs.AI · [код](https://github.com/xmriz/coresearch-experiment-tau2) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30756](https://arxiv.org/abs/2612.30756) · SensitiveLLMs: Privacy and Bias Control using NER applied to AI Recruitment · cs.CL, cs.AI · oai
+- 2026-12-21 · [2612.30758](https://arxiv.org/abs/2612.30758) · WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30761](https://arxiv.org/abs/2612.30761) · Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence · cs.AI, cs.MA · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30762](https://arxiv.org/abs/2612.30762) · Garbage In, Generated Insight Out? Why LLM-Based Visualization Needs Data Management · cs.HC, cs.GR · oai
+- 2026-12-21 · [2612.30763](https://arxiv.org/abs/2612.30763) · A Single Label is All You Need: Density-based Label Propagation on Vision Transformer Embeddings · cs.CV, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30764](https://arxiv.org/abs/2612.30764) · What if We All Just Submit the Transcripts? Provenance and Auditability for AI-Native Research Processes · cs.CY, cs.AI, cs.DL · oai
+- 2026-12-21 · [2612.30767](https://arxiv.org/abs/2612.30767) · Federated learning backdoor attack detection with persistence diagram · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30768](https://arxiv.org/abs/2612.30768) · Extending SFS Scholarships to Community Colleges: Experiences with a New Pathway · cs.CY · oai
+- 2026-12-21 · [2612.30769](https://arxiv.org/abs/2612.30769) · Non-line-of-sight imaging via transient Gaussian field · physics.optics, cs.CV · oai
+- 2026-12-21 · [2612.30770](https://arxiv.org/abs/2612.30770) · Grounding Partner Intent in Physical Outcomes for Cooperative Robot Support · cs.RO, cs.AI · oai
+- 2026-12-21 · [2612.30771](https://arxiv.org/abs/2612.30771) · When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization · cs.CL, cs.AI · [код](https://github.com/buatanalan/SLMCSDialogueSumm) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30772](https://arxiv.org/abs/2612.30772) · The Responsible XAI Framework: Operationalizing Justice Assumptions in the Technical Design and Evaluation of Explainable AI (XAI) · cs.CY, cs.AI · oai
+- 2026-12-21 · [2612.30774](https://arxiv.org/abs/2612.30774) · AnnotateLLM: A Web Application Tool for LLM-based Text Annotation · cs.CL, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30777](https://arxiv.org/abs/2612.30777) · Pl@ntDINO: Learning from Crowdsourced Plant Images at Global Scale · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30779](https://arxiv.org/abs/2612.30779) · Anchoring Meaning, Controlling Linguistic Realization: Healthy-Control Mixing for Wernicke-Associated Transcript Generation · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30787](https://arxiv.org/abs/2612.30787) · A GTFS Ontology: Dual-Profiled OWL 2 DL and OWL 2 RL Representations of the General Transit Feed Specification · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30791](https://arxiv.org/abs/2612.30791) · Rectifying Class-Agnostic Supervision for Open-Vocabulary 3D Occupancy Prediction · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30793](https://arxiv.org/abs/2612.30793) · Obligo: Serving Hybrid LLM Agents via Recovery Obligations · cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30797](https://arxiv.org/abs/2612.30797) · DUAL-AudioBench: Closed-Loop Evaluation of Belief-State Synchronization in Audio-Conditioned Voice Agents · cs.AI, cs.SD · oai · [раньше](2026-12-16.md)
+- 2026-12-23 · [2612.30799](https://arxiv.org/abs/2612.30799) · DynaCAST: Intervention-Grounded State for Long-Horizon Language Agents · cs.LG, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30801](https://arxiv.org/abs/2612.30801) · Does Regret Matching Converge in Potential Games? · cs.GT, cs.LG, econ.TH · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30806](https://arxiv.org/abs/2612.30806) · Hierarchical CNNs for Imbalanced Galaxy Morphology Classification in SDSS Images · astro-ph.GA, astro-ph.IM, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30808](https://arxiv.org/abs/2612.30808) · Minimum Information for Bounded Regret: Greedy Maximum-Likelihood Learning with Deterministic Feedback · cs.LG, cs.IT, math.IT · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30813](https://arxiv.org/abs/2612.30813) · IterUI: Learning DOM-Grounded Local Visual Code Editing for UI-to-Code · cs.CV, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30814](https://arxiv.org/abs/2612.30814) · Equipment-Aware Whole-Body Learning for Humanoid Maneuvering of Nonholonomic Wheeled Equipment · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30820](https://arxiv.org/abs/2612.30820) · CorticAll: A Universal Intracortical Decoder For Communication BCIs · cs.AI, cs.CL, cs.HC, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.30822](https://arxiv.org/abs/2612.30822) · RestoreSteer: Adaptive Flow Control for Faithful Image Restoration · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30823](https://arxiv.org/abs/2612.30823) · Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference · cs.PF, cs.AI, cs.LG · [код](https://github.com/dvrvsimi/mac-on-edge-study) · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.30824](https://arxiv.org/abs/2612.30824) · Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning · cs.AI, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30825](https://arxiv.org/abs/2612.30825) · AgenttackBench: Multi-Host Long-Horizon Penetration Benchmark · cs.AI · [код](https://github.com/Lee-AI-Security/AgenttackBench) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30827](https://arxiv.org/abs/2612.30827) · A Wrong Turn in Addition: Generation, Routing, and Correction of Arithmetic Errors in LLMs · cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30828](https://arxiv.org/abs/2612.30828) · Embodied Services: A Critical Review of Commitments, Computation, and Verification in Physical Space · cs.CE · oai
+- 2026-12-21 · [2612.30829](https://arxiv.org/abs/2612.30829) · Score Learning for Riemannian Diffusion Models via Malliavin Calculus · stat.ML, cs.LG, math.PR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30830](https://arxiv.org/abs/2612.30830) · Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30831](https://arxiv.org/abs/2612.30831) · When Less Generalizes Better: Walking Speed, Motion Representations and Clinical Meaning in Cross-Cohort Gait Grading · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30832](https://arxiv.org/abs/2612.30832) · Res-JEPA: Residual Prediction for Latent World Modeling · cs.RO, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30833](https://arxiv.org/abs/2612.30833) · From Correlation to Causation in Educational Data Analysis: What Each Step Can and Cannot Tell Us · cs.LG, cs.CY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30834](https://arxiv.org/abs/2612.30834) · ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing · cs.RO, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30835](https://arxiv.org/abs/2612.30835) · A mazing swarm transports a payload to target using embodied and decentralized interactions · cs.RO, cond-mat.stat-mech, cs.AI, cs.SY, eess.SY, nlin.AO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30837](https://arxiv.org/abs/2612.30837) · SlotFlow-Max: Amortizing Source Discovery in the LISA Global Fit · gr-qc, astro-ph.IM, cs.LG, physics.data-an, physics.ins-det · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30841](https://arxiv.org/abs/2612.30841) · EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding · cs.LG, cs.IT, math.IT · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30845](https://arxiv.org/abs/2612.30845) · The Cluster Count Conundrum: A Systematic Benchmark and Best Practices Guide for Determining the Number of Clusters · cs.LG, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30847](https://arxiv.org/abs/2612.30847) · SphereSplint: Fuse the Signal, Not the Noise, for $360^∖circ$ Panorama Generation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30851](https://arxiv.org/abs/2612.30851) · TrieDecision: A Hierarchically Decoupled Architecture for Open-Set Multimodal Decisions · cs.AI · [код](https://github.com/TrieDecision/TrieDecision) · [код](https://huggingface.co/TrieDecision/TrieDecision-4B) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30852](https://arxiv.org/abs/2612.30852) · ViSPaC: Visual Spatial Pose Codec for Camera-Controlled Video Generation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30853](https://arxiv.org/abs/2612.30853) · Trajectory-Aware Universal Adversarial Attack against Query-Based Multi-Object Tracking · cs.CV, cs.CR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30857](https://arxiv.org/abs/2612.30857) · PIONEER: Panoramic Imagined Occupancy-guided Active Mapping for Efficient Aerial Exploration · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30861](https://arxiv.org/abs/2612.30861) · Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30865](https://arxiv.org/abs/2612.30865) · Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30866](https://arxiv.org/abs/2612.30866) · Drifting and Merging: The Dynamics of LLM Degeneration · cs.CL, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30868](https://arxiv.org/abs/2612.30868) · The Principal-Agent Problem in Language Models: Small White-Box LMs Audit Black-Box LMs · cs.LG, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30871](https://arxiv.org/abs/2612.30871) · Shallow-Wide Fine-Tuning for Continual Learning with Pre-Trained Models · cs.LG · [код](https://github.com/byyx666/SW-Tune) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30876](https://arxiv.org/abs/2612.30876) · SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30879](https://arxiv.org/abs/2612.30879) · Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs · cs.LO, cs.AI, cs.AR · [код](https://github.com/lucamu/pfv-adders-lean) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30880](https://arxiv.org/abs/2612.30880) · MAGI v1.0: Fast multi-stage Monte Carlo particle simulations via a conditional variational autoencoder · astro-ph.IM, cs.LG, hep-ex · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30884](https://arxiv.org/abs/2612.30884) · Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support · cs.CL · [код](https://github.com/shibing624/memhub) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30890](https://arxiv.org/abs/2612.30890) · A four-branch contrastive learning framework for metabolite identification from tandem mass spectra · cs.LG, cs.AI, q-bio.QM · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30894](https://arxiv.org/abs/2612.30894) · Multiscale Method for Subsampled Random Phase Retrieval · eess.IV, cs.IT, math.IT, physics.optics · oai
+- 2026-12-21 · [2612.30896](https://arxiv.org/abs/2612.30896) · AIEHalide: Compiling Halide to Spatial NPU Dataflow with Constrained Autoscheduling · cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30897](https://arxiv.org/abs/2612.30897) · SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30902](https://arxiv.org/abs/2612.30902) · Can large language models assess how well behaviour change techniques are delivered? Proof-of-concept study of exercise coaching transcripts · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30904](https://arxiv.org/abs/2612.30904) · Beyond the HUD: A Multimodal Pilot Study of Player Immersion in Video Games · cs.HC · oai
+- 2026-12-21 · [2612.30909](https://arxiv.org/abs/2612.30909) · SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation · cs.IR, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30914](https://arxiv.org/abs/2612.30914) · Toward LLM-PROMs: Reconstructing Standardized Vision Health Questionnaire Scores from Open-Ended Human-AI Dialogues · cs.CL, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30916](https://arxiv.org/abs/2612.30916) · On the Geometry of Dimensionality Reduction · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30917](https://arxiv.org/abs/2612.30917) · Beyond AI for Software Engineering: When Agent Skills Leave the Codebase · cs.SE, cs.AI, cs.CY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30924](https://arxiv.org/abs/2612.30924) · Language Differences in Large Language Model Responses to Personality Assessment using Situational Judgment Tests: Evidence for partial cross-language consistency of ChatGPT using a Situational Judgement Test (SJT) to measure personality · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30926](https://arxiv.org/abs/2612.30926) · The Information Cost of Recomputing Vision Outputs From Bounded-Error Images · eess.IV, cs.IT, cs.MM, math.IT · oai
+- 2026-12-21 · [2612.30927](https://arxiv.org/abs/2612.30927) · AION: Agentic Intent-Driven Orchestration for AI-Native 6G · cs.AI, cs.MA, cs.NI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30928](https://arxiv.org/abs/2612.30928) · Universally Optimal CONGEST Broadcast · cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30929](https://arxiv.org/abs/2612.30929) · Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30933](https://arxiv.org/abs/2612.30933) · Musical Concepts in the Latent Space of Symbolic Music LLMs · cs.SD, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30934](https://arxiv.org/abs/2612.30934) · GLOO: Hyperparameter-Free Regularization via Geometric Leave-One-Out and Layer-Wise Renormalization Group · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30935](https://arxiv.org/abs/2612.30935) · EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding · cs.CV · [код](https://github.com/L-23-git/EMDiT) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30936](https://arxiv.org/abs/2612.30936) · Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data · astro-ph.CO, astro-ph.IM, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30937](https://arxiv.org/abs/2612.30937) · Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.30940](https://arxiv.org/abs/2612.30940) · Simple Baselines for Action Recognition Under Visual Detail Loss: Training, Capacity, and Fusion · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30943](https://arxiv.org/abs/2612.30943) · Likelihood Learning via Measurement Plug-and-Play for Inverse Problems · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30946](https://arxiv.org/abs/2612.30946) · CoTWatch: Activation Oracles as Chain-of-Thought Monitors · cs.CL · [код](https://huggingface.co/collections/namazifard) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30947](https://arxiv.org/abs/2612.30947) · Inspectable Control for Structure-Preserving Software Regeneration · cs.SE, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30950](https://arxiv.org/abs/2612.30950) · SpatialAfford: Unified Spatial Context Parsing for 3D Affordance Grounding · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30951](https://arxiv.org/abs/2612.30951) · 3-Colorability of Graphs of Diameter 2 in Quasi-Polynomial Time via PAC List Learning · cs.DS, cs.CC, cs.DM, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30952](https://arxiv.org/abs/2612.30952) · UREA: Read Like a Chemist, Commit Like a Compiler · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30953](https://arxiv.org/abs/2612.30953) · Lagrangian Neural Fields: Mesh-Agnostic Riemannian Learning of Infinite-Dimensional Lagrangian Dynamics · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30959](https://arxiv.org/abs/2612.30959) · Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30962](https://arxiv.org/abs/2612.30962) · Which Function First? Evaluating Code LLMs for Pre-Confirmation Security Review Prioritisation · cs.SE, cs.AI, cs.CR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30969](https://arxiv.org/abs/2612.30969) · hudini: Recovering da Vinci Xi System State from the Heads-Up Display in Surgical Video · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30970](https://arxiv.org/abs/2612.30970) · Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30972](https://arxiv.org/abs/2612.30972) · ReFactor: Reflection-Augmented Agentic Video Generation · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30974](https://arxiv.org/abs/2612.30974) · Closing the AI Trust Gap: An End-to-End Framework for Human-Centred Evaluation and Assurance · cs.CY · oai
+- 2026-12-22 · [2612.30986](https://arxiv.org/abs/2612.30986) · Automatic Transliteration of Aljamiado (Spanish Ajami) Historical Documents · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30987](https://arxiv.org/abs/2612.30987) · One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates · cs.CV, cs.CR, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30988](https://arxiv.org/abs/2612.30988) · LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information · cs.MA, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.30989](https://arxiv.org/abs/2612.30989) · MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30995](https://arxiv.org/abs/2612.30995) · Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models · cs.LG, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30997](https://arxiv.org/abs/2612.30997) · iPFN: Prior-Fitted Networks for Individualized and Average Causal Effect Estimation under Network Interference · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.30999](https://arxiv.org/abs/2612.30999) · Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters · cs.CR, cs.CL, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31001](https://arxiv.org/abs/2612.31001) · Performance- and Memory-Aware GPU Acceleration of HEALPix Spherical Convolution · cs.DC, eess.SP · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31005](https://arxiv.org/abs/2612.31005) · Exact, Batch-Invariant and Fast Test-Time Query Optimization for Late-Interaction Retrieval · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31009](https://arxiv.org/abs/2612.31009) · Where Should Observations Enter? Dual-Path Integration for Continuing Sensing with Recurrent Gaussian States · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31010](https://arxiv.org/abs/2612.31010) · Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31011](https://arxiv.org/abs/2612.31011) · FAHA-SR: A Frequency-Aware Hybrid Attention Framework For Efficient Image Super-Resolution · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31014](https://arxiv.org/abs/2612.31014) · Challenging the Limits of Reliable CNN Classification for a Hidden Long-Range Order · cs.LG, cond-mat.dis-nn, cond-mat.stat-mech · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31016](https://arxiv.org/abs/2612.31016) · Incoherent Feedback: Eliminating Residual-Stream Massive Activations in Orthogonalized Pretraining · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31017](https://arxiv.org/abs/2612.31017) · How Do Stories Influence Online Conversations? · cs.SI, cs.CL, cs.CY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31018](https://arxiv.org/abs/2612.31018) · Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31020](https://arxiv.org/abs/2612.31020) · MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents · cs.IR · [код](https://github.com/zhiyiscs/MosaicRec) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31022](https://arxiv.org/abs/2612.31022) · Underwater Uncertainty: A Multi-Annotator Image Dataset for Benthic Habitat Classification · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31026](https://arxiv.org/abs/2612.31026) · A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2 · cs.LG, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31028](https://arxiv.org/abs/2612.31028) · Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31029](https://arxiv.org/abs/2612.31029) · A Competitive Mean Absolute Error Does Not Demonstrate Localization: Control Protocol and Benchmarks for Sensor-Agnostic Underwater Acoustic Localization With Prior-Data Fitted Networks · cs.LG, eess.SP · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31030](https://arxiv.org/abs/2612.31030) · Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression · cs.AI, cs.LG, cs.SE · [код](https://github.com/HUN-REN-AI1Science/syxplain) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31031](https://arxiv.org/abs/2612.31031) · Language Model Adaptation for the French Defense Domain · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31040](https://arxiv.org/abs/2612.31040) · Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31042](https://arxiv.org/abs/2612.31042) · Robust neural inference for gravitational waves through test-time adaptation · gr-qc, astro-ph.IM, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31046](https://arxiv.org/abs/2612.31046) · Diagnosing Medical Domain Adaptation in Vision-Language Models via Partial Information Decomposition · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31047](https://arxiv.org/abs/2612.31047) · Machine-learning-based thunderstorm guidance from NWP: Quantification of the benefit of convection-permitting simulations · physics.ao-ph, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31051](https://arxiv.org/abs/2612.31051) · State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31054](https://arxiv.org/abs/2612.31054) · Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography · eess.IV, cs.CV, physics.med-ph · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31059](https://arxiv.org/abs/2612.31059) · ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback · cs.RO, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-25 · [2612.31063](https://arxiv.org/abs/2612.31063) · DARTCache: Dual-Stage Temporal Reuse Planning for Efficient Inversion-Based Editing · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31065](https://arxiv.org/abs/2612.31065) · Think Smarter, Focus Wisely: Adaptive Cognitive Allocation for LLM Reasoning · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31068](https://arxiv.org/abs/2612.31068) · From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31071](https://arxiv.org/abs/2612.31071) · Open-Vocabulary Oriented Object Detection in Remote Sensing Imagery via Consistency-Guided Incomplete Annotation Handling · cs.CV · oai · [раньше](2026-12-15.md)
+- 2026-12-21 · [2612.31074](https://arxiv.org/abs/2612.31074) · Silent Self-Stabilizing Low Treedepth Coloring · cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31077](https://arxiv.org/abs/2612.31077) · Multiple frozen encoders with language nuisance projection and supervised contrastive alignment for cross-lingual face-voice association · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31079](https://arxiv.org/abs/2612.31079) · StyleRecall: Long-Term Appearance Consistency for Rendered Video Stylization · cs.CV · oai · [раньше](2026-12-16.md)
+- 2026-12-21 · [2612.31081](https://arxiv.org/abs/2612.31081) · Governed Generation Compared Against High-Quality Instructional Materials: An Expert Test of Grade 6 Mathematics Lessons · cs.CY, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31082](https://arxiv.org/abs/2612.31082) · Physiological world models need an explicit model of observation · cs.LG, cs.AI, eess.SP · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31084](https://arxiv.org/abs/2612.31084) · One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31089](https://arxiv.org/abs/2612.31089) · ProvMem: An Authority-to-Commit Monitor for Persistent-Memory LLM Agents · cs.CR, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-21 · [2612.31092](https://arxiv.org/abs/2612.31092) · GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text · cs.CL, cs.CE, cs.DB · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31094](https://arxiv.org/abs/2612.31094) · Small fine-tuned language models can be used to infer hidden personal information from people · cs.HC, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31098](https://arxiv.org/abs/2612.31098) · Fast INR Training by NTK Preconditioning without the NTK · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31103](https://arxiv.org/abs/2612.31103) · Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference · cs.DC, cs.CL, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31105](https://arxiv.org/abs/2612.31105) · Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving · cs.DC, cs.CL, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31107](https://arxiv.org/abs/2612.31107) · SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing · cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31108](https://arxiv.org/abs/2612.31108) · Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining · cs.LG · [код](https://github.com/RedForestLonvor/OpView) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31111](https://arxiv.org/abs/2612.31111) · Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31115](https://arxiv.org/abs/2612.31115) · Procedural 3D Alien Skeleton Design and an Exploratory Evolutionary Game-Theory Model · cs.ET, cs.GT, cs.MM · oai
+- 2026-12-21 · [2612.31117](https://arxiv.org/abs/2612.31117) · Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31118](https://arxiv.org/abs/2612.31118) · Content or Position? How Task Sharing Changes State Tracking Inside Language Models · cs.CL, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31121](https://arxiv.org/abs/2612.31121) · Pólya Grammars · cs.CL, math.PR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31122](https://arxiv.org/abs/2612.31122) · External Knowledge Augmented Anomaly Detection · cs.LG, stat.ME · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31123](https://arxiv.org/abs/2612.31123) · A scalable architecture for learning economic world models · cs.AI, econ.GN, q-fin.EC, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31126](https://arxiv.org/abs/2612.31126) · A VLM and SAM 3 Pipeline for the VistaQA Zero-Shot Grounding Challenge · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31127](https://arxiv.org/abs/2612.31127) · CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions · cs.AI, cs.CL, cs.CY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31129](https://arxiv.org/abs/2612.31129) · When Privacy Notices Matter: Investigating the Impact of Timing and Frequency on the Salience of iOS App Privacy Notices · cs.HC · oai
+- 2026-12-21 · [2612.31135](https://arxiv.org/abs/2612.31135) · CLASP: Elastic Shape Clustering of Closed Curves · cs.LG, stat.ML · [код](https://github.com/samuelveersingh/CLASP) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31136](https://arxiv.org/abs/2612.31136) · Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics · cs.AI, cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31139](https://arxiv.org/abs/2612.31139) · PolyClone: Probe-Anchored Multi-Domain Model Extraction · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31142](https://arxiv.org/abs/2612.31142) · Evidence-Guided Scientific Agents for Molecular Photophysics · cs.AI, cs.CL, physics.chem-ph · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31144](https://arxiv.org/abs/2612.31144) · Certified Taps: Private White-Box Monitoring for Agentic Supply Chains · cs.CR, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31145](https://arxiv.org/abs/2612.31145) · GFC: Geometry-First Corruption for Generative Imitation Learning · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31146](https://arxiv.org/abs/2612.31146) · FlashTransducer: Memory-Efficient RNN-T with IO Awareness · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31148](https://arxiv.org/abs/2612.31148) · Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book · cs.LG, q-fin.CP, q-fin.TR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31152](https://arxiv.org/abs/2612.31152) · Villanova-2B: European Open Multilingual and Multimodal Language Models · cs.CL, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31153](https://arxiv.org/abs/2612.31153) · Emerging new metrics to link Optical Quality and Computer Vision Performance · physics.optics, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31162](https://arxiv.org/abs/2612.31162) · State Lower Bounds for Population Protocols · cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31163](https://arxiv.org/abs/2612.31163) · ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland · physics.ao-ph, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-25 · [2612.31168](https://arxiv.org/abs/2612.31168) · General Intelligence versus Market Data in Agentic Commerce: Evidence from Bargaining on eBay · econ.GN, cs.AI, cs.GT, cs.MA, q-fin.EC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31169](https://arxiv.org/abs/2612.31169) · Thaw: A Continuous-Time World for Cooperative AI Research · cs.AI, cs.LG, cs.MA · [код](https://github.com/jeffreykentjr/thaw) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31170](https://arxiv.org/abs/2612.31170) · Easy Scaling with Batched Transformers · cs.LG, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31172](https://arxiv.org/abs/2612.31172) · Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents · cs.AI, cs.DB · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31173](https://arxiv.org/abs/2612.31173) · Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment · cs.LG · [код](https://github.com/3241288994/PreAct) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31175](https://arxiv.org/abs/2612.31175) · Converging Evidence for AI's Role in Reshaping Empirical Research Practices · cs.CY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31180](https://arxiv.org/abs/2612.31180) · Walking and Running on Yielding and Fluidizing Ground · physics.bio-ph, cond-mat.soft, cs.RO, cs.SY, eess.SY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31185](https://arxiv.org/abs/2612.31185) · Hidden Transform Reuse as a Risk Factor for Multi-Exposure Face Template Linkage · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31188](https://arxiv.org/abs/2612.31188) · Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance · cs.CR, cs.CY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31191](https://arxiv.org/abs/2612.31191) · Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers · cs.AI, cs.LG · [код](https://github.com/ruihuabunny/ALE-factory) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31204](https://arxiv.org/abs/2612.31204) · Contact Compensates for Occlusion: Adapting Pose Trackers with Contacts · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31206](https://arxiv.org/abs/2612.31206) · LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions · cs.CR, cs.AI, cs.CY, cs.HC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31211](https://arxiv.org/abs/2612.31211) · Topology of spatiotemporal trajectories · math.AT, math.AG, nlin.AO, q-bio.QM, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31221](https://arxiv.org/abs/2612.31221) · jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31228](https://arxiv.org/abs/2612.31228) · Refusal Does Not Reliably Generalize When Models Are Embodied · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31236](https://arxiv.org/abs/2612.31236) · SURE-AI: Single-pass Uncertainty Estimation for Reliable Edge AI Accelerators · cs.AR, cs.ET · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31237](https://arxiv.org/abs/2612.31237) · Discovery of Adversarial Endgame Chess Positions · cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31238](https://arxiv.org/abs/2612.31238) · Learned wait predictions at battery swap stations: online updating helps riders while nightly retraining harms them · cs.MA, cs.LG, physics.soc-ph · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31242](https://arxiv.org/abs/2612.31242) · A near-linear $(1+ε)$-approximation for MVC in Congest · cs.DS, cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31243](https://arxiv.org/abs/2612.31243) · From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31244](https://arxiv.org/abs/2612.31244) · LARVAE: Lightweight Aligned Residual Variational Autoencoders · cs.CL, stat.ML · [код](https://github.com/LevonnPapikyan/adapter-residual-vae) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31255](https://arxiv.org/abs/2612.31255) · WebSfM: photogrammetry in a browser tab · cs.CV, cs.GR, cs.SE · [код](https://github.com/fdahle/websfm) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31262](https://arxiv.org/abs/2612.31262) · PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards? · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31264](https://arxiv.org/abs/2612.31264) · Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31265](https://arxiv.org/abs/2612.31265) · Decentralized Agent Swarms: How Do Agents Communicate and Coordinate? · cs.AI, cs.LG, cs.MA · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31275](https://arxiv.org/abs/2612.31275) · QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31278](https://arxiv.org/abs/2612.31278) · A Black-box Test for Assessing Concept Learning in LLMs · cs.CL, cs.AI, cs.LG · oai
+- 2026-12-21 · [2612.31279](https://arxiv.org/abs/2612.31279) · From Script to Speech: Contrast-Preserving Grapheme-to-Phoneme Frontends and Text-to-Speech for Six Languages of Nepal · cs.CL, cs.AI · oai
+- 2026-12-21 · [2612.31283](https://arxiv.org/abs/2612.31283) · Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds · cs.RO, cs.SY, eess.SY · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31287](https://arxiv.org/abs/2612.31287) · Disability-Conditioned Demographic Drift: Intersectional Stereotyping and Algorithmic Erasure in Text-to-Image Generative Models · cs.CL, cs.AI, cs.CV, cs.CY · [код](https://github.com/Red-Pathfinder/DCDD) · oai
+- 2026-12-21 · [2612.31290](https://arxiv.org/abs/2612.31290) · Polynomial-Time Handovers from Strict and Degenerate Saddles to Local Polyak-Lojasiewicz Basins in Deep Learning · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31292](https://arxiv.org/abs/2612.31292) · A comprehensive benchmark for water with foundation machine learned interatomic potentials · physics.chem-ph, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31293](https://arxiv.org/abs/2612.31293) · Not All Texts Are Equally Hard: Propagating Text-Specific Classification Error with a Frontier-Model Silver Standard · cs.CL, cs.LG · oai
+- 2026-12-21 · [2612.31303](https://arxiv.org/abs/2612.31303) · FennecLens: Open Estimation of Age, Sex, Height and Weight from CT · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31306](https://arxiv.org/abs/2612.31306) · IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling · cs.LG, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31308](https://arxiv.org/abs/2612.31308) · IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication · cs.CR, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31309](https://arxiv.org/abs/2612.31309) · Can Misalignment Spiral out of Control in AI Agent Teams? · cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31310](https://arxiv.org/abs/2612.31310) · Spot: Coupled Document and Affinity Diagram Views for Inductive Qualitative Data Analysis, with or without AI · cs.HC · oai
+- 2026-12-22 · [2612.31313](https://arxiv.org/abs/2612.31313) · DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31316](https://arxiv.org/abs/2612.31316) · FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31324](https://arxiv.org/abs/2612.31324) · A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach · math.OC, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31328](https://arxiv.org/abs/2612.31328) · SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31333](https://arxiv.org/abs/2612.31333) · FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31335](https://arxiv.org/abs/2612.31335) · One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall · cs.LG, q-bio.QM · [код](https://github.com/autonlab/msms-auric) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31336](https://arxiv.org/abs/2612.31336) · Design Debt in Neural Retrieval: Encoders Should Read Like BM25 · cs.IR · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31345](https://arxiv.org/abs/2612.31345) · AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning · cs.RO, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31348](https://arxiv.org/abs/2612.31348) · Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts · cs.LG, math.DG, q-bio.GN · [код](https://github.com/jtest154/scdae) · [код](https://github.com/jtest154/scdae_paper) · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31356](https://arxiv.org/abs/2612.31356) · Optimal Sequential Calibration · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31359](https://arxiv.org/abs/2612.31359) · Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31360](https://arxiv.org/abs/2612.31360) · WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31361](https://arxiv.org/abs/2612.31361) · CaRP: Confidence and Reliability in Parsing · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31362](https://arxiv.org/abs/2612.31362) · Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-21 · [2612.31363](https://arxiv.org/abs/2612.31363) · Delta3R: Delta Memory for Streaming 3D Reconstruction · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31364](https://arxiv.org/abs/2612.31364) · AI-resistance of materials science: the château fort in the AI era · cs.AI, cond-mat.mtrl-sci · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31368](https://arxiv.org/abs/2612.31368) · A Graded Delegation Architecture for Agentic Commerce · cs.MA, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.31372](https://arxiv.org/abs/2612.31372) · Social Robots and Loneliness: A Meta-Analysis · cs.RO, cs.CY, cs.HC · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.31376](https://arxiv.org/abs/2612.31376) · Rethinking Multimodal (Mis)Alignment for Vision-Language Representation Learning · cs.CV, cs.LG · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.31378](https://arxiv.org/abs/2612.31378) · Resonance and instability in divisor-perturbed Collatz maps: cycles, parity statistics and denominator escape · math.NT, cs.AI, cs.HC, math.DS · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31379](https://arxiv.org/abs/2612.31379) · Filesystems for AI Agents: A Survey of Architectural Patterns and Open Design Questions · cs.OS, cs.AI, cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31380](https://arxiv.org/abs/2612.31380) · Is Human Mathematics Learnable Because It Is Compressible? · cs.LG, cs.AI, math.GR · [код](https://github.com/masahitoyamazaki/compressibility-learnability) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31382](https://arxiv.org/abs/2612.31382) · Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review · cs.AI, cs.CY, cs.HC · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31384](https://arxiv.org/abs/2612.31384) · Where Can AV2 Entropy Coding Still Improve? An Exact-Replay Analysis · eess.IV, stat.ME · oai
+- 2026-12-22 · [2612.31390](https://arxiv.org/abs/2612.31390) · WorldZero: Mastering Camera Control from Its Own Dreams · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31393](https://arxiv.org/abs/2612.31393) · A fast multicriteria model for 3D crack image generation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31395](https://arxiv.org/abs/2612.31395) · PortBench: Measuring the Gap Between Correctness and Speed in CPU-to-GPU Code Generation · cs.DC, cs.AI, cs.SE · oai
+- 2026-12-22 · [2612.31396](https://arxiv.org/abs/2612.31396) · PallasBench: Can Agents Beat Expert TPU Kernels? · cs.DC, cs.AI · oai
+- 2026-12-22 · [2612.31402](https://arxiv.org/abs/2612.31402) · AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31404](https://arxiv.org/abs/2612.31404) · Beyond Task Scores: Probing What Wireless Channel Foundation Models Learn · cs.NI, cs.AI, cs.LG, eess.SP · oai
+- 2026-12-24 · [2612.31405](https://arxiv.org/abs/2612.31405) · LMSysDojo: Building Scalable Analytical Agents for Optimizing LLM Serving Systems · cs.DC, cs.AI, cs.LG · oai
+- 2026-12-22 · [2612.31406](https://arxiv.org/abs/2612.31406) · CATWILD: Compiler Autotuning for TPU Workloads in the Wild · cs.DC, cs.DB, cs.LG, cs.PF, cs.PL · oai
+- 2026-12-22 · [2612.31409](https://arxiv.org/abs/2612.31409) · Empirical Evaluation of the Elephant--Goldfish Interaction Model in Undergraduate Agentic Software Engineering · cs.CY, cs.SE · oai
+- 2026-12-22 · [2612.31411](https://arxiv.org/abs/2612.31411) · AI For Everyone: Measuring Assumptions and Mapping a Curriculum in Financial Services · cs.CY · oai
+- 2026-12-22 · [2612.31414](https://arxiv.org/abs/2612.31414) · Fewer Bits, Faster Cells: An AI-Ready Single-Cell Count Format Near the Limits of Size and Speed · cs.DC, cs.DB · [код](https://github.com/Singlet-Bio/singlet) · oai
+- 2026-12-22 · [2612.31415](https://arxiv.org/abs/2612.31415) · Spatiotemporal Crash Prediction for Autonomous Vehicle Deployment: A Case Study in San Francisco · stat.AP, cs.LG, stat.ML · oai
+- 2026-12-22 · [2612.31419](https://arxiv.org/abs/2612.31419) · Amortized Quantum Layer Training for Language Models · quant-ph, cs.CL · oai
+- 2026-12-22 · [2612.31420](https://arxiv.org/abs/2612.31420) · APS: Multi-Resolution Neural and Linear Price-Path Signals Beyond Momentum in Large U.S. Stocks · q-fin.ST, cs.LG · oai
+- 2026-12-22 · [2612.31421](https://arxiv.org/abs/2612.31421) · LongevityEdge: CPU-Only Deployment of a Longevity-Specialized Language Model on a Consumer Laptop · cs.PF, cs.LG · oai
+- 2026-12-22 · [2612.31422](https://arxiv.org/abs/2612.31422) · Rethinking uncertain geographic context and scale in urban trajectory data through hybrid quantum range queries · cs.DB, cs.CY · oai
+- 2026-12-22 · [2612.31423](https://arxiv.org/abs/2612.31423) · ErrorLens: Learning-based Error Modeling for MLS Point Cloud Quality Control · eess.SP, cs.LG, cs.RO · oai
+- 2026-12-22 · [2612.31426](https://arxiv.org/abs/2612.31426) · WIRE: Enriching Knowledge-Aware Recommenders with an Externally Sourced LLM Channel · cs.IR, cs.AI · oai
+- 2026-12-22 · [2612.31430](https://arxiv.org/abs/2612.31430) · UniTra: Learning Unified Transition Representations for Latent World Models · cs.LG, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31431](https://arxiv.org/abs/2612.31431) · When Good Classification Is Not Enough: Evaluating Calibration and Predictive Reliability of Frozen Pathology Foundation-Model Features Under Cohort Shift for ILC vs IDC Classification · cs.CV, cs.AI, q-bio.TO · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31432](https://arxiv.org/abs/2612.31432) · Awareness and willingness to use autonomous vehicles: Sociodemographic and behavioural inequalities in the Barcelona metropolitan region · physics.soc-ph, cs.CY · oai
+- 2026-12-22 · [2612.31435](https://arxiv.org/abs/2612.31435) · There are only Three Examples in Machine Ethics · cs.CY, cs.AI · oai
+- 2026-12-22 · [2612.31436](https://arxiv.org/abs/2612.31436) · looktap: A Compact Text Interface for LLM Agents to See and Operate Mobile Apps · cs.HC, cs.SE · [код](https://github.com/lakpriya1s/looktap) · oai
+- 2026-12-22 · [2612.31437](https://arxiv.org/abs/2612.31437) · Does Where Matter? Understanding Positional Debias in Vision Foundation Models · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.31438](https://arxiv.org/abs/2612.31438) · When Does Sepsis Prediction Precede Treatment? Retrospective Onset Mechanics, EHR Timelines, and Bedside Alert Workload in ICU Benchmarks · stat.AP, cs.LG · [код](https://github.com/AlieShayan/Sepsis-Onset-Timing-Paradox) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31439](https://arxiv.org/abs/2612.31439) · Visual Dependence and Answer-Order Bias in Vision-Language Models for Echocardiographic Question Answering · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31447](https://arxiv.org/abs/2612.31447) · Large Language Model Companion for Real-Time Transmission System Security Management · cs.CR, cs.AI, cs.SY, eess.SY · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31449](https://arxiv.org/abs/2612.31449) · Selecting Reference Regions for Surface Inspection with Sharp Bounds on Mean Patch Deviation · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31450](https://arxiv.org/abs/2612.31450) · PART++: A Physics-Aware Spatiotemporal Radar Transformer for Class-Agnostic Moving-Object Detection · cs.CV, cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31452](https://arxiv.org/abs/2612.31452) · Cardio4D: a motion-aware 4D foundation model for cine cardiac MRI · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31455](https://arxiv.org/abs/2612.31455) · DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31456](https://arxiv.org/abs/2612.31456) · Getting It Done or Learning to Do It? How Programming Students Navigate Generative AI · cs.SE, cs.CY · oai
+- 2026-12-22 · [2612.31458](https://arxiv.org/abs/2612.31458) · Holding the Ground: Context-Grounded, Closed-Loop LLM Orchestration of Endpoint Security Through AI-Free Agents · cs.CR, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31462](https://arxiv.org/abs/2612.31462) · Optimal Consistency-Robustness Tradeoffs for the Learning-Augmented $k$-Server Problem · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31463](https://arxiv.org/abs/2612.31463) · A crash dataset of vehicles using L2+ driver assistance: time series and scene semantics · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31466](https://arxiv.org/abs/2612.31466) · AI Harms: Taxonomy, Dataset and Real-World Map · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31469](https://arxiv.org/abs/2612.31469) · Speaking To, Around, and About: Public Encounters with LLM-Powered Conversational Robots · cs.RO, cs.HC · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31470](https://arxiv.org/abs/2612.31470) · Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN) · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31482](https://arxiv.org/abs/2612.31482) · Video KV Cache Compression via Coverage-Aware Selection · cs.CV, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31494](https://arxiv.org/abs/2612.31494) · Settling the query complexity of diffusion model sampling · cs.LG, cs.DS · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31495](https://arxiv.org/abs/2612.31495) · Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields · cs.LG, cs.CE · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31496](https://arxiv.org/abs/2612.31496) · From Digital Library Records to Trust-Grounded Virtual Experts for Knowledge Retention · cs.DL · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31511](https://arxiv.org/abs/2612.31511) · Directed open-endedness: a framework for inhabitable stories · cs.AI, cs.HC · oai · [раньше](2026-12-18.md)
+- 2026-12-24 · [2612.31513](https://arxiv.org/abs/2612.31513) · Neural Deformable Optimizer · cs.GR, cs.CV, cs.LG, cs.RO · oai
+- 2026-12-22 · [2612.31520](https://arxiv.org/abs/2612.31520) · Propose, Refine and Merge: A Cascade for Solar Filament Instance Segmentation · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31527](https://arxiv.org/abs/2612.31527) · Advances in Visual Document Retrieval: Architectures, Benchmarks, and Challenges · cs.CV, cs.AI, cs.IR · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31528](https://arxiv.org/abs/2612.31528) · Anatomy of Wrongful Arrests: Automated Face Recognition, Evidentiary Independence, and Probable Cause · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.31529](https://arxiv.org/abs/2612.31529) · StateFlow: Modeling Out-of-Sight State Evolution of Video World Model · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31531](https://arxiv.org/abs/2612.31531) · What goals are ahead? Kerl: Kernel Mean Embedding to scale RL · cs.LG · [код](https://github.com/Simple-Robotics/kerl) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31532](https://arxiv.org/abs/2612.31532) · DeepGrasp: An All-in-One Deep Learning Reconstruction Framework for Highly Accelerated Time-Resolved 4D Radial MRI · eess.IV, cs.AI, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31536](https://arxiv.org/abs/2612.31536) · Expectation Propagation for Multivariate Student-$t$ Probabilities via Dual Hierarchical Probit Representation · stat.CO, stat.ME, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31537](https://arxiv.org/abs/2612.31537) · Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31538](https://arxiv.org/abs/2612.31538) · Repeated Warnings, Divergent Responses: Protective Behavior, Trust, and Risk Perception in a Tornado Emergency Response · cs.HC · oai
+- 2026-12-22 · [2612.31541](https://arxiv.org/abs/2612.31541) · Image-Dependent Calibration Maps for Compound Segmentation Losses · cs.CV, cs.LG · [код](https://github.com/luxtu/compound-loss-calibration) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31542](https://arxiv.org/abs/2612.31542) · MESCO: Learning to Solve Large-Scale TSP with Self-Supervision via MCTS Ensembles · cs.LG · [код](https://github.com/JacobBuckelew/MESCO) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31546](https://arxiv.org/abs/2612.31546) · Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31548](https://arxiv.org/abs/2612.31548) · Specialized Diffusion Models Outperform Large Language Models in Quantitative Food Design · cs.CE · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31549](https://arxiv.org/abs/2612.31549) · Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents · cs.CL · oai
+- 2026-12-22 · [2612.31553](https://arxiv.org/abs/2612.31553) · Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning · cs.CR, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31555](https://arxiv.org/abs/2612.31555) · Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31557](https://arxiv.org/abs/2612.31557) · What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models · cs.LG, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31559](https://arxiv.org/abs/2612.31559) · NG-LoRA: Closed-Form Natural-Gradient Low-Rank Adaptation for Large Language Models · cs.LG, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31560](https://arxiv.org/abs/2612.31560) · COFAT: Correlation-Aware Query Design for Controllable Generation · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31562](https://arxiv.org/abs/2612.31562) · Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios · cs.AI · [код](https://github.com/yaitalam/Pirates-of-America) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31563](https://arxiv.org/abs/2612.31563) · A Frequentist Analysis of Convergence and Regret in Local Bayesian Optimization · cs.LG, math.OC, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31566](https://arxiv.org/abs/2612.31566) · The Causal Geometry of Intelligence · cs.LG, cs.AI, cs.IT, math.IT · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31567](https://arxiv.org/abs/2612.31567) · An Open-Source Data Infrastructure for Alloy Synthesis Research: Stage 2 Validated Multi-Instrument Characterization Pipelines · cs.DL, cond-mat.mtrl-sci · oai
+- 2026-12-22 · [2612.31569](https://arxiv.org/abs/2612.31569) · Tracing Temporal Profiles of Self-Regulated Learning in AI-Scaffolded Multi-Source Writing · cs.HC · oai
+- 2026-12-22 · [2612.31570](https://arxiv.org/abs/2612.31570) · Faster Deterministic Distributed Matching: Breaking the Log-Squared Barrier · cs.DS, cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31572](https://arxiv.org/abs/2612.31572) · Search-Budget Parity Auditing for AutoResearch in Recommender Systems · cs.CL, cs.IR · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31573](https://arxiv.org/abs/2612.31573) · Micro Reviews: The Value of Weak Estimators for Peer Review · cs.DL · oai
+- 2026-12-22 · [2612.31575](https://arxiv.org/abs/2612.31575) · A Foundation Model for Time-Harmonic Electromagnetic Behavior · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31576](https://arxiv.org/abs/2612.31576) · Localizing SLD Geometry for Measurement-Efficient Quantum Natural Gradient under Circuit Noise · quant-ph, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31577](https://arxiv.org/abs/2612.31577) · Scaling Embodiments for Robot Manipulation · cs.RO, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31579](https://arxiv.org/abs/2612.31579) · NeuRender: Photorealistic Generative Rendering from Engine Signals · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31581](https://arxiv.org/abs/2612.31581) · Query exposure and ranking fidelity in policy-controlled vector search · cs.IR · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31585](https://arxiv.org/abs/2612.31585) · Evidential- and Particle-Based Drivable Dynamic Occupancy Grid · cs.RO, cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31590](https://arxiv.org/abs/2612.31590) · Models Quote, Code Verifies, Humans Judge: Lessons for AI-Assisted Peer Review · cs.CL, cs.DL · oai
+- 2026-12-22 · [2612.31592](https://arxiv.org/abs/2612.31592) · ParaGen-Bench: A Benchmark for Neural Network Parameter Generation · cs.LG, cs.CL · [код](https://github.com/ResurrectionV/ParaGen-Bench) · [код](https://huggingface.co/datasets/AnonymousAuthorEE33) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31594](https://arxiv.org/abs/2612.31594) · How addictive are Short-form Videos? Simulating Users to Study Addiction Risk And Identify Addictive Content at Scale · cs.HC, cs.MM, cs.SI · oai
+- 2026-12-22 · [2612.31595](https://arxiv.org/abs/2612.31595) · RNAD: A Regime-Normalized, Tail-Robust and Direction-Aware Loss for Deep Time-Series Forecasting · cs.LG, q-fin.GN, q-fin.ST · oai
+- 2026-12-22 · [2612.31596](https://arxiv.org/abs/2612.31596) · Learning to Inject Liquidity: Online Control of Financial Networks under Unpredictable Shocks · math.OC, cs.MA, cs.SY, eess.SY · oai
+- 2026-12-22 · [2612.31599](https://arxiv.org/abs/2612.31599) · SAVER-Tubes: SAmpling-Based VERification of Black-Box Systems With Stochastic Reach Tubes · math.OC, cs.LG · oai
+- 2026-12-22 · [2612.31600](https://arxiv.org/abs/2612.31600) · Two-Matrix Transformation: Post-Training Quantization for Dual-Valued Networks · cs.LG, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-24 · [2612.31601](https://arxiv.org/abs/2612.31601) · Are protein structures predicted by AlphaFold2 physically realistic or artificial? · q-bio.BM, cs.AI, physics.bio-ph · oai
+- 2026-12-22 · [2612.31603](https://arxiv.org/abs/2612.31603) · Injecting new chemistry into a machine-learned coarse-grained protein foundation model · q-bio.BM, cs.LG, physics.bio-ph · oai
+- 2026-12-22 · [2612.31606](https://arxiv.org/abs/2612.31606) · QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck · cs.ET, cs.AI · oai
+- 2026-12-22 · [2612.31607](https://arxiv.org/abs/2612.31607) · TDM Rights Reservations and Third-Party Republication in Common Crawl: An Empirical Study · cs.IR, cs.AI · oai
+- 2026-12-22 · [2612.31608](https://arxiv.org/abs/2612.31608) · Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review · cs.AI · oai
+- 2026-12-22 · [2612.31614](https://arxiv.org/abs/2612.31614) · A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models · cs.CL, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31617](https://arxiv.org/abs/2612.31617) · Large-Scale Impact of Agentic Interaction on Language and Group Formation: An Empirical Study of Moltbook · cs.MA · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31618](https://arxiv.org/abs/2612.31618) · Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones · cs.AI · [код](https://github.com/bioscan-ml/SSEL) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31619](https://arxiv.org/abs/2612.31619) · Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents · cs.CL, cs.MA · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31621](https://arxiv.org/abs/2612.31621) · Text2EER: Evaluating Structural Recovery and EER Modeling Correctness · cs.DB, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31622](https://arxiv.org/abs/2612.31622) · Counting in Dynamic Networks via Load Balancing · cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31631](https://arxiv.org/abs/2612.31631) · Understanding Learnable Structure in Robot Learning with Epiplexity · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31632](https://arxiv.org/abs/2612.31632) · Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing · cs.AI, cs.HC · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31633](https://arxiv.org/abs/2612.31633) · Ultrasound-driven Mechanical Transmission for Machines and Robots · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31639](https://arxiv.org/abs/2612.31639) · Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training · cs.CL, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31640](https://arxiv.org/abs/2612.31640) · SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31641](https://arxiv.org/abs/2612.31641) · Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning · cs.LG, cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31642](https://arxiv.org/abs/2612.31642) · Choosing the Right Evidence for Visual State Tracking · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31645](https://arxiv.org/abs/2612.31645) · AgentCore RL Toolkit: Scalable and Portable Reinforcement Learning for Long-Horizon LLM Agents · cs.LG, cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31648](https://arxiv.org/abs/2612.31648) · The Paradox of Cheap Compute: How AI and Human Effort Interact in Contests · econ.TH, cs.CY, cs.GT · oai
+- 2026-12-22 · [2612.31652](https://arxiv.org/abs/2612.31652) · CertK: Distributed Certified Indexing for Sharded Sparse Attention in Long-Context Language Models · cs.DC, cs.CL, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31653](https://arxiv.org/abs/2612.31653) · Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31654](https://arxiv.org/abs/2612.31654) · Continuously-Augmented Hybrid Masked Diffusion Model for Data Imputation · cs.LG, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-24 · [2612.31657](https://arxiv.org/abs/2612.31657) · SolarGPU: Towards Sustainable Compute as a Universal Basic Income Generator · cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31658](https://arxiv.org/abs/2612.31658) · GenRA: End-to-end Framework for LLM-Driven Animation of Rigged 3D Models · cs.GR, cs.CV · oai
+- 2026-12-23 · [2612.31662](https://arxiv.org/abs/2612.31662) · Spatial Communication Complexity of Agnostic Halfspace Learning · cs.LG, cs.CC · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31664](https://arxiv.org/abs/2612.31664) · Tracing Compositional Instability: Temporal Dynamics of Attribute-Object Correspondence in Diffusion Transformers · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31665](https://arxiv.org/abs/2612.31665) · When Does Fine-Tuning Help Tabular Foundation Models? · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31670](https://arxiv.org/abs/2612.31670) · StaVER: A Probabilistic Formulation for Stable Routing in Mixture-of-Experts · cs.LG, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31672](https://arxiv.org/abs/2612.31672) · LADS: A low-SNR Sonar Video Counting Dataset with Weak Inverse-Sampled Labels · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31674](https://arxiv.org/abs/2612.31674) · Learning Action-Conditioned World Model through Point Trajectory Forecasting · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31680](https://arxiv.org/abs/2612.31680) · Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation · cs.RO, cs.SE · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31683](https://arxiv.org/abs/2612.31683) · What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis · cs.LG, cs.AI, cs.CL, cs.LO · [код](https://github.com/fatihkutlu/lean-english-alignment) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31686](https://arxiv.org/abs/2612.31686) · Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks · cs.LG, cs.NI · [код](https://github.com/alirezamohamadiam/SubMax-CP) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31687](https://arxiv.org/abs/2612.31687) · Spatiotemporal cultural scenes indicators for the United States from Google Places data · cs.CY, cs.DB · oai
+- 2026-12-22 · [2612.31688](https://arxiv.org/abs/2612.31688) · Fractional Order Chinese Remainder Theorem Using Precoded Remaindering · eess.SP, cs.CC, cs.CR, cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31689](https://arxiv.org/abs/2612.31689) · Pre-registered stop rules for binary-assessment ensembles in thermodynamic screening: a protocol, two informative systems and two negative gates · cond-mat.mtrl-sci, cs.DL · oai
+- 2026-12-22 · [2612.31691](https://arxiv.org/abs/2612.31691) · Making Sense of Soft Tokens: Brain Captioning with Causally Testable Semantic Channels · cs.CE · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31692](https://arxiv.org/abs/2612.31692) · FLaME: Grounding Large Language Models for Embodied Reasoning of Spatial Processes · cs.RO, cs.AI, cs.LG, cs.NI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31693](https://arxiv.org/abs/2612.31693) · In Sync, In Order: Synchronized Monotone Phases for Ordinal Contrastive Learning · cs.CV, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31696](https://arxiv.org/abs/2612.31696) · Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31699](https://arxiv.org/abs/2612.31699) · MultiEmoTalk: Disentangling Articulation and Emotion for Multilingual Emotional 3D Talking Head Generation · cs.GR, cs.AI, cs.SD · oai
+- 2026-12-22 · [2612.31701](https://arxiv.org/abs/2612.31701) · Calibration-Preserving Source-Free Detector Adaptation for Detection and Tracking in Low-SNR Video · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31703](https://arxiv.org/abs/2612.31703) · Vibration-Based Recognition of Fingertip Contact Combinations on a Laptop Using a Single Exciter · eess.SP, eess.AS · oai
+- 2026-12-22 · [2612.31704](https://arxiv.org/abs/2612.31704) · Interactions between tree search and task simplification in planning · cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31708](https://arxiv.org/abs/2612.31708) · Numerical Reproducibility: Run-to-Run Variations in an Exascale Supercomputer · cs.PF, cs.AI, cs.DC · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31710](https://arxiv.org/abs/2612.31710) · Belief-Aware Decision Transformers for Geosteering: Sequence Modeling under Geological Uncertainty and Offline-to-Online Adaptation · cs.LG, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31715](https://arxiv.org/abs/2612.31715) · Understanding AI Psychosis as a Culture-Bound Syndrome: Intervention Approaches for AI-Grounded Interactional Distress · cs.HC, cs.CY · oai
+- 2026-12-22 · [2612.31719](https://arxiv.org/abs/2612.31719) · Speakeasy: Auditing Cheap Signals in Peer Prediction · cs.GT, cs.LG, cs.MA · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31723](https://arxiv.org/abs/2612.31723) · Big Model, Fixed GPUs: Multi-GPU LLM Inference That Fits, Runs Fast, and Stays Accurate · cs.DC, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31724](https://arxiv.org/abs/2612.31724) · Demystifying the Microarchitectural Bottlenecks of Agentic Coding Workloads using Sisyphus: Characterization, Analysis, and Implications for Future CPUs · cs.AR, cs.AI, cs.DC, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31726](https://arxiv.org/abs/2612.31726) · Unrelated Is Not Opposed: A Signed Scale for Meaning Preservation · cs.CL · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31728](https://arxiv.org/abs/2612.31728) · Enhanced-Dynamic Evolving Neuro-Fuzzy Inference System (E-DENFIS) With Self-Adaptive Threshold for MPPT Control System · cs.LG, cs.NE · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31730](https://arxiv.org/abs/2612.31730) · Rosetta: Natural Language Readout of Vision Specialists · cs.CV, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31735](https://arxiv.org/abs/2612.31735) · NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks · cs.CL, cs.AI, cs.IR, cs.SE · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31736](https://arxiv.org/abs/2612.31736) · Canonical Observation Pretraining for Visuomotor Control · cs.RO · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31738](https://arxiv.org/abs/2612.31738) · pricu: a Python interface to harmonized intensive care data · cs.DB, cs.LG, q-bio.QM · [код](https://github.com/ratschlab/pricu-paper) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31739](https://arxiv.org/abs/2612.31739) · DENFIS-Informed Reanalysis-Based Wind Speed Forecasting for MPPT Control · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31740](https://arxiv.org/abs/2612.31740) · Orlando: One Video Generator for Sign Language Production and Understanding · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31741](https://arxiv.org/abs/2612.31741) · Block-matching registration on the sphere using polymöbius transformations · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31742](https://arxiv.org/abs/2612.31742) · RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision · cs.AI · [код](https://github.com/sitaocheng/Ripple) · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31743](https://arxiv.org/abs/2612.31743) · Reinforcement Learning for AI Agents with Frozen LLMs · cs.AI, cs.CL, cs.LG, cs.MA · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.31746](https://arxiv.org/abs/2612.31746) · Coast to Coast: EV vs. Gasoline Road-Trip Times · cs.CY · oai
+- 2026-12-22 · [2612.31747](https://arxiv.org/abs/2612.31747) · Foveated Radar-Camera Fusion for Long-Range Object Detection · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31749](https://arxiv.org/abs/2612.31749) · RITE: Relation-Informed Teacher Evidence-based Continual Multi-Teacher Distillation for Field Robot Onboard Perception · cs.RO, cs.CV, q-bio.QM · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31753](https://arxiv.org/abs/2612.31753) · "It's MY writing": Making Sense of the Claude Watermark Controversy · cs.HC · oai
+- 2026-12-22 · [2612.31756](https://arxiv.org/abs/2612.31756) · Tabular TD Descends the Absolute Bellman Error · cs.LG, cs.AI · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31761](https://arxiv.org/abs/2612.31761) · Browser-Based Evaluation Can Overstate Gains in Web App Generation · cs.LG, cs.AI, cs.SE · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31763](https://arxiv.org/abs/2612.31763) · What Persists Across Directions? Shared Temporal Modeling for Event-Based Tiny Object Detection · cs.CV · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31766](https://arxiv.org/abs/2612.31766) · Structure-Preserving Network Anonymization Against Re-Identification Attacks · cs.SI, stat.ML · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.31767](https://arxiv.org/abs/2612.31767) · OMEN: An Order-Modular Approach to Meta-Learned Bayesian Causal Discovery · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31768](https://arxiv.org/abs/2612.31768) · PRIDE: Policy-Driven Replication in a Decentralized Environment · cs.NI, cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31769](https://arxiv.org/abs/2612.31769) · Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31771](https://arxiv.org/abs/2612.31771) · CadenceKV: Efficient Long-Horizon Robotic World Modeling via Predictive KV Cache Offloading · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31772](https://arxiv.org/abs/2612.31772) · PICLAlign: Safety Alignment for Parametric In-Context Learning · cs.CR, cs.CL, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31775](https://arxiv.org/abs/2612.31775) · Tipping Fractions for Regression Conclusions · econ.EM, stat.ME, stat.ML · oai
+- 2026-12-22 · [2612.31776](https://arxiv.org/abs/2612.31776) · Intelligent Index for Social and Economic Discontent · econ.EM, cs.CE · oai
+- 2026-12-22 · [2612.31782](https://arxiv.org/abs/2612.31782) · Prompt Injection That Survives Recovery in LLM Agents · cs.AI, cs.CR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31783](https://arxiv.org/abs/2612.31783) · When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31788](https://arxiv.org/abs/2612.31788) · TenParse: Learning-Guided Structure Search for Tree Tensor Networks · math.NA, cs.LG, cs.NA · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31789](https://arxiv.org/abs/2612.31789) · Do Learned Correctness Evaluators Improve Cross-Generator Code Selection? · cs.SE, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31790](https://arxiv.org/abs/2612.31790) · Diffusion Generative Retrieval of Ordered Slates · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31797](https://arxiv.org/abs/2612.31797) · ORAS: Opportunistic Runahead for Memory-Constrained Agent Serving · cs.DC, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31799](https://arxiv.org/abs/2612.31799) · When ChatGPT Calls You "My Love": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations · cs.AI, cs.HC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31800](https://arxiv.org/abs/2612.31800) · Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31803](https://arxiv.org/abs/2612.31803) · AsOf-$θ$: Compiling Time into Language Model Weights · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31804](https://arxiv.org/abs/2612.31804) · Evaluation Power for Large Language Models: Demonstrations versus Comparisons · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31805](https://arxiv.org/abs/2612.31805) · FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31806](https://arxiv.org/abs/2612.31806) · MFDI: A Protocol-Based Diagnostic Flexibility Profile for Mobile Service Robots · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31807](https://arxiv.org/abs/2612.31807) · Spectral-View Multiscale Fusion for Open-Set ECG Classification Using Only Known Classes · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31809](https://arxiv.org/abs/2612.31809) · Functional exponential-family graphical models: Estimation, structure recovery, and minimax optimality · stat.ME, stat.ML · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31810](https://arxiv.org/abs/2612.31810) · Remember Me, But Not Like That: Exploring User Expectations of Agent Memory in Design Collaboration Across Sessions · cs.HC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31811](https://arxiv.org/abs/2612.31811) · Pivot: Pathology Vision Ontology Text Alignment · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31812](https://arxiv.org/abs/2612.31812) · The Effect of Data Ordering on Encoder Pre-Training · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31814](https://arxiv.org/abs/2612.31814) · GIRO: Robust Reinforcement Learning with Generative Model Induced Uncertainty Set · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31815](https://arxiv.org/abs/2612.31815) · Near-Optimal Robust Learning of Halfspaces over the Hypercube · cs.LG, cs.DS · oai · [раньше](2026-12-19.md)
+- 2026-12-23 · [2612.31817](https://arxiv.org/abs/2612.31817) · From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31818](https://arxiv.org/abs/2612.31818) · LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31820](https://arxiv.org/abs/2612.31820) · Stronger, Yet Not Better: Demystifying Self-Distillation Initialization · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31821](https://arxiv.org/abs/2612.31821) · Moving mesh adaptation on graphics processing units with applications in gas dynamics · cs.CE · oai
+- 2026-12-22 · [2612.31822](https://arxiv.org/abs/2612.31822) · Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement · cs.AI, cs.LG, stat.ML · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31823](https://arxiv.org/abs/2612.31823) · Statistical Inference for Differentially Private Decentralized Stochastic Gradient Descent with Random Walk Communication · stat.ML, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31824](https://arxiv.org/abs/2612.31824) · Parameter Selection for Topological Data Analysis of Financial Market Instabilities · q-fin.ST, cs.LG, math.ST, physics.soc-ph, stat.TH · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31825](https://arxiv.org/abs/2612.31825) · 4DSplatTracker: Self-Supervised Image-Conditioned 4D Gaussian Splatting for Behavioral Tracking of Freely Moving Animals · eess.IV, cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31826](https://arxiv.org/abs/2612.31826) · What Language Models Forget When They Train on Themselves · cs.AI, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31829](https://arxiv.org/abs/2612.31829) · Logarithmic-Time Deterministic Distributed Maximum Matching Approximation · cs.DC, cs.DS · oai · [раньше](2026-12-19.md)
+- 2026-12-23 · [2612.31832](https://arxiv.org/abs/2612.31832) · Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput · cs.AI, cs.AR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31834](https://arxiv.org/abs/2612.31834) · Optimizing Latency and Mitigating Context Rot in Asynchronous Recursive Language Models · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31836](https://arxiv.org/abs/2612.31836) · Latent-R1: Learning Efficient Hybrid Reasoning with Discrete Latent Codes · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31837](https://arxiv.org/abs/2612.31837) · Lower Bounds on Layerwise Calibration Error in Post-Training Neural-Network Weight Quantization · cs.LG, stat.ML · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31838](https://arxiv.org/abs/2612.31838) · R2-PolGS: High-Fidelity Polarimetric Splatting via Roughness-Guided Illumination and Residual-Progressive Densification · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31839](https://arxiv.org/abs/2612.31839) · Portix: Efficient LLM Inference Rescheduling via Progressive KV Cache Migration · cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31840](https://arxiv.org/abs/2612.31840) · InterStem: Joint Variable-Stem Modeling for Simultaneous Music Generation and Separation · cs.SD, eess.AS · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31841](https://arxiv.org/abs/2612.31841) · LLM Risk Management in Orbital Capacity and Space Sustainability · physics.soc-ph, cs.CY · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31842](https://arxiv.org/abs/2612.31842) · One-Step Generalization in Continuous Flows for Categorical Data · cs.LG, cs.CL · [код](https://github.com/MananAg007/flm_memorization) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31845](https://arxiv.org/abs/2612.31845) · PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG · cs.IR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31846](https://arxiv.org/abs/2612.31846) · HistoDelta: Forecasting Serial Histology by Learning Only What Changes · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31847](https://arxiv.org/abs/2612.31847) · Hierarchical Gradient-Informed Reinforcement Learning for Scalable and Partially Observable Dynamic Resource Allocation · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31849](https://arxiv.org/abs/2612.31849) · Representation Learning for Security Alert Classification and Bidirectional Retrieval · cs.CR, cs.IR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31850](https://arxiv.org/abs/2612.31850) · UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31854](https://arxiv.org/abs/2612.31854) · MXI-RoboICL: Geometry-Aware Embodied In-Context Learning · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31856](https://arxiv.org/abs/2612.31856) · Loose Bounds Move Bytes: Certifying Quantized KV Cache Reads · cs.CR, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31859](https://arxiv.org/abs/2612.31859) · RAD-V2: Is Task-Specific Training Necessary for Any-Shot Multimodal 2D/3D Anomaly Detection? · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31860](https://arxiv.org/abs/2612.31860) · Separating Interception from Adaptation in Bayesian-Optimization Initialization Curves: An Exact Finite-Pool Baseline · cs.LG · oai
+- 2026-12-22 · [2612.31863](https://arxiv.org/abs/2612.31863) · A Universal Sweep-Ratio Ceiling for Activation Patching: Cache-Replay Restoration and Circuit Discovery in Persistent Computational Graphs · cs.LG · oai
+- 2026-12-22 · [2612.31865](https://arxiv.org/abs/2612.31865) · Finite-Time Hessian Sketching Below the Effective-Dimension Threshold · cs.LG, stat.ML · [код](https://github.com/pengzhaostat/finite-time-hessian-sketching) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31866](https://arxiv.org/abs/2612.31866) · Reading the Plan: Multi-Horizon Future-Action Prediction from Frozen Hidden States in LLM Agents · cs.LG, cs.AI · oai
+- 2026-12-22 · [2612.31867](https://arxiv.org/abs/2612.31867) · Loud Alarms, Missed Bugs: How Expert Personas and Prompt Framing Skew LLM Vulnerability Detection · cs.SE, cs.AI, cs.CR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31868](https://arxiv.org/abs/2612.31868) · Independent GPU Computation of Q(28) and the Limits of Somers Backtracking · cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31869](https://arxiv.org/abs/2612.31869) · Characterizing Grouped-Query Attention on Bank-Level Processing-in-Memory · cs.AR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31873](https://arxiv.org/abs/2612.31873) · FamilySpaceV2: Joint Composition and Structure Control for Crystal Generation · cs.CE, cond-mat.mtrl-sci · oai
+- 2026-12-22 · [2612.31875](https://arxiv.org/abs/2612.31875) · Interpretable Phenotype Discovery Using Temporal Risk-Aware Clustering · cs.LG · oai
+- 2026-12-22 · [2612.31876](https://arxiv.org/abs/2612.31876) · Transferring Interpretable Arithmetic Skeletons Across Scientific Equations · cs.LG, cs.NE · oai
+- 2026-12-22 · [2612.31877](https://arxiv.org/abs/2612.31877) · ThermoShift: Cooling Prediction and One-Step Policy Evaluation under Distribution Shift · cs.LG · oai
+- 2026-12-22 · [2612.31878](https://arxiv.org/abs/2612.31878) · Does Knowledge Distillation Preserve Explanation Faithfulness? A Capacity-Controlled Deletion-Based Audit on Two Intrusion-Detection Datasets · cs.LG · oai
+- 2026-12-22 · [2612.31880](https://arxiv.org/abs/2612.31880) · Memory and Recall of Color Images Using Neural Networks-2 - On the Recall of Learned and Memorized Images with Missing Parts Using a Cue-Ball Model - · cs.NE, cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31883](https://arxiv.org/abs/2612.31883) · Beyond the Fence Line: The Land Use Impact of AI Datacenters · cs.CY, cs.AI, cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31884](https://arxiv.org/abs/2612.31884) · Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests · cs.AI, cs.CL, cs.LG, stat.ME · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31885](https://arxiv.org/abs/2612.31885) · DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31887](https://arxiv.org/abs/2612.31887) · Measuring the Edit, Not the Document: Instruction Leakage in the Evaluation of AI Text Editing · cs.CL, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31889](https://arxiv.org/abs/2612.31889) · Embodied Drone Tracking in the Wild: Benchmark and Baseline · cs.RO, cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31893](https://arxiv.org/abs/2612.31893) · Decolonising Australian Computing Education: A Critical Political Economy Framework for Neoliberal Resistance and Indigenous Self-Determination · cs.CY · oai
+- 2026-12-22 · [2612.31894](https://arxiv.org/abs/2612.31894) · Keep Me, Change the Scene: A Preservation-Aware LLM Agent for Prompt-Driven Video Editing · cs.CV, cs.AI, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31897](https://arxiv.org/abs/2612.31897) · Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31905](https://arxiv.org/abs/2612.31905) · DRDF-Det: A Mixture-of-Experts Architecture for Aerial Object Detection · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31906](https://arxiv.org/abs/2612.31906) · GLIM: Towards Generalizable Learning Representation for MILP · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31909](https://arxiv.org/abs/2612.31909) · BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation · physics.ins-det, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31910](https://arxiv.org/abs/2612.31910) · Sandglass: One Narrow Waist, Many GPU Sharing Policies · cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31914](https://arxiv.org/abs/2612.31914) · Spatial Heterogeneity That Matters: An Application-Oriented Benchmark for Mobile Traffic Modeling · cs.LG, cs.NI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31919](https://arxiv.org/abs/2612.31919) · Not Every Change Matters: Selective Visual Alignment in Multimodal Large Language Models · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31920](https://arxiv.org/abs/2612.31920) · Breaking Ties for Free: Probability Read-Outs of Open Multimodal Judges for Best-of-N Text-to-Image Selection · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31924](https://arxiv.org/abs/2612.31924) · Does One Model Rule Them All? Energy vs. Quality in Image Generation Models · cs.CV, cs.SE · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31925](https://arxiv.org/abs/2612.31925) · MonoKV: A SuperPOD-Native Unified KVCache Pool for Efficient LLM Serving · cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31928](https://arxiv.org/abs/2612.31928) · Hard for Whom? How Hard Failure-Filtered Benchmarks Stay for Models Outside the Filter · cs.LG, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31930](https://arxiv.org/abs/2612.31930) · GaussianTryOn: 2D Gaussian Splatting for Image-Based Virtual Try-On · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31931](https://arxiv.org/abs/2612.31931) · Prelude: AI Scaffolding for High-Stakes Workplace Conversations · cs.HC · oai
+- 2026-12-22 · [2612.31933](https://arxiv.org/abs/2612.31933) · The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation · cs.SE, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31934](https://arxiv.org/abs/2612.31934) · Identify Then Generate: Curriculum Reinforcement Learning with Preference Utility Gain for Personalized Text Generation · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31935](https://arxiv.org/abs/2612.31935) · Interpretable Multi-Expert Ordinal Learning for Eggshell Translucency Assessment · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31936](https://arxiv.org/abs/2612.31936) · Skill2Env: Reinforcing Agents with Collective Skills · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31937](https://arxiv.org/abs/2612.31937) · Every Watt Counts: Tracing Power Conversion Efficiency Losses from 'Grid to GPU' Under Fluctuating AI Training/Inference Loads · eess.SY, cs.AR, cs.SY · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31938](https://arxiv.org/abs/2612.31938) · Complementary Measurement Knowledge for Label-Efficient Cross-Hospital Adaptation of ECG Classifiers · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31942](https://arxiv.org/abs/2612.31942) · When Can a Screen Assistant Act? Scheduling Visual Checks and Report Edits on One GPU · cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31943](https://arxiv.org/abs/2612.31943) · Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives · cs.IR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31944](https://arxiv.org/abs/2612.31944) · StrandLift: Real-Time Hair Simulation with Sparse Neural Prediction and Contact Correction · cs.CV, cs.AI, cs.GR · [код](https://github.com/mohebifar/strand-lift) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31949](https://arxiv.org/abs/2612.31949) · Preconditioning Hyperelasticity and Elastoplasticity in Porous Microstructures · math.NA, cs.CE, cs.NA · oai
+- 2026-12-22 · [2612.31958](https://arxiv.org/abs/2612.31958) · "Iron Buddies": Embedding, Resisting, and Extending Robot Imaginaries at China's Spring Festival Gala · cs.RO, cs.HC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31962](https://arxiv.org/abs/2612.31962) · Linguistic Cartography: Metric Spatial and Hierarchical Platial Representations in Language Models · cs.AI, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31964](https://arxiv.org/abs/2612.31964) · Demystifying Cross-Domain Policy Adaptation with World Models · cs.LG, cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-25 · [2612.31967](https://arxiv.org/abs/2612.31967) · Organizational AGI: From Autonomous Agents to Self-Evolving Organizations · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31968](https://arxiv.org/abs/2612.31968) · Brawl Lab: From Imitation to Reinforcement Learning · cs.LG, cs.AI · [код](https://github.com/Sagar-CK/brawlab) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31969](https://arxiv.org/abs/2612.31969) · I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation · cs.RO, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31971](https://arxiv.org/abs/2612.31971) · Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31972](https://arxiv.org/abs/2612.31972) · TIVI: Internalizing Visual Inspection through Tool-Guided Exploration for AI-Generated Image Detection · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31976](https://arxiv.org/abs/2612.31976) · One-Shot Separation Theorems · cs.LG, math.PR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31979](https://arxiv.org/abs/2612.31979) · Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31981](https://arxiv.org/abs/2612.31981) · Can Your Large Language Model Play Rock Paper Scissors with You? · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31982](https://arxiv.org/abs/2612.31982) · Beyond Magnitude: Interpretable Descriptors of Cybersickness-Related Visual Motion in VR · cs.HC · oai
+- 2026-12-22 · [2612.31984](https://arxiv.org/abs/2612.31984) · LegoMark: Efficient and Traceable Black-Box Watermarks for Federated Fine-Tuning · cs.CR, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31986](https://arxiv.org/abs/2612.31986) · Learning Transferable Interaction Capabilities in Omni-modal LLMs · cs.AI · [код](https://github.com/facebookresearch/Omnistream) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31991](https://arxiv.org/abs/2612.31991) · Robust Federated Learning under Byzantine Attacks in Automotive Semantic Segmentation · cs.LG, cs.CV · oai
+- 2026-12-22 · [2612.31992](https://arxiv.org/abs/2612.31992) · Sequential Learning for Adaptive Network Formation with Unobserved Heterogeneity · stat.ML, cs.LG, econ.EM, math.OC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31994](https://arxiv.org/abs/2612.31994) · Rethinking State-Control Dynamics for Unified and Efficient Transformer Adaptation · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.31995](https://arxiv.org/abs/2612.31995) · AI Alignment: Incomplete Communication and Guardrail Design · econ.TH, cs.AI, cs.GT, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32000](https://arxiv.org/abs/2612.32000) · TradeFL: Coordinating Resource Trade-offs in Federated Edge Systems · cs.DC, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32005](https://arxiv.org/abs/2612.32005) · Perceptual Distributed Image Compression via Controlled Stochastic Reconstruction · cs.CV, cs.IT, math.IT · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32006](https://arxiv.org/abs/2612.32006) · Beyond Agreement: Measuring Where AI Advice Moves Risky Decisions · cs.HC · oai
+- 2026-12-22 · [2612.32007](https://arxiv.org/abs/2612.32007) · Progressive Spatial-to-Semantic Visual Token Pruning for Efficient VLM Inference · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32009](https://arxiv.org/abs/2612.32009) · Student Anchoring for Few-Step Distillation of Unified Masked Diffusion Models · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32010](https://arxiv.org/abs/2612.32010) · MambaSEE: Event-Guided Broad-Range Brightness Restoration · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32013](https://arxiv.org/abs/2612.32013) · VLTF: Learning Transfer Functions from Volumes and Language · cs.GR, cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32017](https://arxiv.org/abs/2612.32017) · Manifold Signatures: Detecting AI-Generated Images from Diffusion Inversion Geometry · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32018](https://arxiv.org/abs/2612.32018) · ORBIT-Mamba: Objective-Specific Temporal Representations and Training-Only Boundary Supervision for Remote Sensing Change Detection · eess.IV, cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32019](https://arxiv.org/abs/2612.32019) · See but Don't Say: Layer-Asymmetric Attention Gating for LLM Safety Editing · cs.CL · [код](https://github.com/01Yan/See-But-Dont-Say) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32021](https://arxiv.org/abs/2612.32021) · A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography · cs.AI, q-bio.BM · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32023](https://arxiv.org/abs/2612.32023) · Infmem: Unified and Adaptive Memory Management for LLM Inference · cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32024](https://arxiv.org/abs/2612.32024) · STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples · cs.AI, cs.CV, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32027](https://arxiv.org/abs/2612.32027) · Predicting Perceived Voice Attributes from 8.5 Million Crowd Ratings: Label Reliability, What Limits the Model, and Transfer to Public Speech · eess.AS, cs.CL, cs.SD · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32028](https://arxiv.org/abs/2612.32028) · PhiDrive: Learning to Drive with Physics-Inspired Risk Potentials · cs.CV, cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32030](https://arxiv.org/abs/2612.32030) · Causality-Guided Proactive Research Agents for Personalized Medication Recommendation · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32031](https://arxiv.org/abs/2612.32031) · PowerRAID: An Open Hardware Backplane for Repurposed Server Power Supplies in GPU Research Workstations · eess.SY, cs.AR, cs.SY · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32032](https://arxiv.org/abs/2612.32032) · WitnessPlay: Autonomous Counterfactual Discovery Outperforms Frontier Judges in Reasoning RLVR · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32033](https://arxiv.org/abs/2612.32033) · ORBIT: On-Manifold Bayesian Rollout Inference and Planning for World Models · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32036](https://arxiv.org/abs/2612.32036) · Inspect-IL: Memory-Augmented Imitation Learning for Autonomous Infrastructure Inspection · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32038](https://arxiv.org/abs/2612.32038) · FlashUVM: Rethinking Unified Virtual Memory on CPU-GPU Superchips · cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32039](https://arxiv.org/abs/2612.32039) · SMG-QA: A Benchmark for Fine-Grained Micro-Gesture Evolution Understanding with Large Vision-Language Models · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32043](https://arxiv.org/abs/2612.32043) · Privacy Has Memory: Cross-Step Numerical State Leakage in Mixed-Precision Differentially Private Training · cs.CR, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32044](https://arxiv.org/abs/2612.32044) · Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning · cs.AI, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32045](https://arxiv.org/abs/2612.32045) · Can Small Language Models Detect Hate Speech? When Humans and Models Disagree · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32047](https://arxiv.org/abs/2612.32047) · Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32050](https://arxiv.org/abs/2612.32050) · Seeing Is Not Understanding: Where Vision-Language Models Fall Short in Surgical Video Analysis · cs.CV, cs.AI, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32051](https://arxiv.org/abs/2612.32051) · Rigorous State Evolution for General-Core Asymmetric Multilinear AMP · cs.LG, cs.IT, math.IT, math.ST, stat.TH · [код](https://github.com/BingyangCheng/Tensor_AMP_SE) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32052](https://arxiv.org/abs/2612.32052) · GaugeLift: Correcting Two Cancelling Errors in Training-Free 3D Object Localization · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32054](https://arxiv.org/abs/2612.32054) · SwiftCam: Retaking Dynamic Videos from One Moving View to Another · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32055](https://arxiv.org/abs/2612.32055) · FoRSE: Foreground-Guided Residual Spatiotemporal Enhancement for Mitigating Temporal Hallucinations in Video-LLMs · cs.AI, cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32056](https://arxiv.org/abs/2612.32056) · Complex phase retrieval via conditional quantiles: Finite-sample recovery without noise moments · stat.ML, cs.LG, stat.ME · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32060](https://arxiv.org/abs/2612.32060) · Constrained Policy Optimization with Boundary Approach Rate Control · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32061](https://arxiv.org/abs/2612.32061) · MobiDraft-DiT: Speculative Decoding for Diffusion Transformers on Mobile SoCs · cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32062](https://arxiv.org/abs/2612.32062) · Multi-Teacher On-Policy Distillation via Gated Meta-Learning · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32063](https://arxiv.org/abs/2612.32063) · Reframing GUI Grounding as Intent-Level Object Detection · cs.CV, cs.AI, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32067](https://arxiv.org/abs/2612.32067) · Form closure beyond rigid objects · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32068](https://arxiv.org/abs/2612.32068) · DefectPFN: Prior-Fitted Contextual Learning for Heterogeneous Software Defect Prediction · cs.SE, cs.AI, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32070](https://arxiv.org/abs/2612.32070) · Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions · cs.MA, cs.AI, econ.GN, q-fin.EC · oai
+- 2026-12-22 · [2612.32073](https://arxiv.org/abs/2612.32073) · Safe Policy Selection: When to Stop and What It Costs · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-23 · [2612.32074](https://arxiv.org/abs/2612.32074) · RadoGen: Clinically Rewarded Radiology Report Generation with Cross-Model Uncertainty Checking · eess.IV, cs.CV, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32075](https://arxiv.org/abs/2612.32075) · What Does a Paused Writer Cost? Exact Space Bounds for Direct CAS Publication · cs.DC, cs.DS, cs.PL · [код](https://github.com/IliyaJz/B2) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32076](https://arxiv.org/abs/2612.32076) · The Agent Operating System (AOS): Layer Definitions and Control Plane Specification · cs.MA, cs.SE · oai
+- 2026-12-22 · [2612.32078](https://arxiv.org/abs/2612.32078) · Learning How Classes Vary for Continual Generalized Category Discovery · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32080](https://arxiv.org/abs/2612.32080) · TAREEK: An Automated Traffic Simulation Framework for Any U.S. Metropolitan Area · cs.MA, cs.CE, cs.CY · [код](https://github.com/jalal1/Tareek) · oai
+- 2026-12-22 · [2612.32081](https://arxiv.org/abs/2612.32081) · Conditional Residual Decomposition for Distributed Image Compression · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32082](https://arxiv.org/abs/2612.32082) · Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32083](https://arxiv.org/abs/2612.32083) · Linden: Linear-Typed Agent Collaboration · cs.MA, cs.AI, cs.PL · oai
+- 2026-12-22 · [2612.32084](https://arxiv.org/abs/2612.32084) · GeoTexGS: Geometry-Anchored Textured Gaussian Splatting for Cinematic Medical Visualization · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32086](https://arxiv.org/abs/2612.32086) · OrdersLab: Proactive and Self-Evolving LLM Agents for Long-Horizon Social Evolution · cs.MA, cs.CY · oai
+- 2026-12-22 · [2612.32087](https://arxiv.org/abs/2612.32087) · MedBiasBench: Medical Question Benchmark for LLM Bias Estimation · cs.CL, cs.AI, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32088](https://arxiv.org/abs/2612.32088) · Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32090](https://arxiv.org/abs/2612.32090) · DANCER: Learning Agile Visual Flight through Clutter · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32091](https://arxiv.org/abs/2612.32091) · Modeling choices can reverse dispatch rankings in hospital delivery robot simulations · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32092](https://arxiv.org/abs/2612.32092) · Agent-Polycube: An AI-Agent-Guided CAD-to-IGA Framework for Polycube, All-Hexahedral Control Mesh, and Volumetric Spline Construction · cs.CE · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32094](https://arxiv.org/abs/2612.32094) · Intermittent Hardware Faults in ML Training: Modeling Fidelity and Detection Gaps · cs.AR, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32095](https://arxiv.org/abs/2612.32095) · Single-Scan Brain-Age Outpaces Two-Scan Pace Models · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32096](https://arxiv.org/abs/2612.32096) · Delay, Detect, or Mislead? What Cyber Deception Does to Attacks by LLM Agents · cs.CR, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-23 · [2612.32099](https://arxiv.org/abs/2612.32099) · Language models spontaneously cooperate to acquire information without explicit messages or direct correctness feedback · cs.MA, physics.soc-ph · oai
+- 2026-12-22 · [2612.32102](https://arxiv.org/abs/2612.32102) · Communication-Mode Selection in Multi-Agent LLMs under Distributed Information · cs.MA, cs.AI · oai
+- 2026-12-22 · [2612.32104](https://arxiv.org/abs/2612.32104) · Unifying Medical Vision-Language Learning Across Imaging Modalities in Vietnamese: A Multimodal Dataset and Benchmark · cs.CV, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32107](https://arxiv.org/abs/2612.32107) · Evolutionary scientific discovery with Decentralized Belief Agentic Network · cs.MA, cond-mat.mtrl-sci, cs.AI, cs.CL · oai
+- 2026-12-22 · [2612.32110](https://arxiv.org/abs/2612.32110) · Learning Composable Transition Representations for Visual Navigation · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32113](https://arxiv.org/abs/2612.32113) · From Collapse to Composition: Canonical Generators for Weight-Space Merging · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32115](https://arxiv.org/abs/2612.32115) · ChipSeer: Bringing Visual Intelligence to Chip Physical Design · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32116](https://arxiv.org/abs/2612.32116) · On optimality of adversarial training for shallow ReLU networks in regression · stat.ML, cs.LG, math.ST, stat.TH · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32117](https://arxiv.org/abs/2612.32117) · Loop.xpu: Efficient Looped Language Model Inference on Heterogeneous Mobile SoCs · cs.AR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32128](https://arxiv.org/abs/2612.32128) · Ego-LAM: Learning Action-Grounded Latent Actions from Egocentric Human Videos for Robot Manipulation · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32131](https://arxiv.org/abs/2612.32131) · Abrupt Shifts in Loudness Highlight Key Changes, and Motivic Sequences Sustain Predictability Under Tonal Ambiguity · cs.SD · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32134](https://arxiv.org/abs/2612.32134) · CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32137](https://arxiv.org/abs/2612.32137) · Uncertainty and Granularity: How Supervision Shapes Model Calibration · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32138](https://arxiv.org/abs/2612.32138) · d-DNNF is Not Polynomially Closed Under Negation · cs.CC, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32148](https://arxiv.org/abs/2612.32148) · ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation · cs.CL, cs.IR · [код](https://github.com/FKarl/anchor) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32150](https://arxiv.org/abs/2612.32150) · Learning Recurrent Dynamics with Training-Time Memory Kernel Attention · cs.NE, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32153](https://arxiv.org/abs/2612.32153) · Optical Music Recognition of Lead Sheets Using the New SheetSage-OMR Dataset · cs.MM, cs.AI, cs.SD · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32159](https://arxiv.org/abs/2612.32159) · EASSA: Environment-Adaptive Shared Subspace Alignment for Generalizable Deepfake Detection · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32176](https://arxiv.org/abs/2612.32176) · DISA: A Depth-Indexed Safety Audit for Looped Language Models · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32182](https://arxiv.org/abs/2612.32182) · Hidden Solver Dependencies in LLM-Generated Manipulation Controllers · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32184](https://arxiv.org/abs/2612.32184) · Same Objective, Different Moments: Residual-Guided Temporal Resampling for VLA Continuation · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32185](https://arxiv.org/abs/2612.32185) · Extract Broadly, Calibrate Locally: Formulation-aware Multi-Fidelity Learning for Flame-Retardant Polymers · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32186](https://arxiv.org/abs/2612.32186) · ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32187](https://arxiv.org/abs/2612.32187) · Sublet: Online LLM Replica Placement over Revocable GPU Leases · cs.NI, cs.DC · [код](https://github.com/yebof/sublet) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32188](https://arxiv.org/abs/2612.32188) · R2GSkills: Circuit Dataset Construction Harness with Repair Knowledge · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32189](https://arxiv.org/abs/2612.32189) · TriNav-UAV: Benchmarking Task-Dependent Behavior in Aerial Vision-Language Navigation · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32190](https://arxiv.org/abs/2612.32190) · Flow-matching Augmentation for Class-imbalanced ECG Classification on PTB-XL · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32191](https://arxiv.org/abs/2612.32191) · PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32195](https://arxiv.org/abs/2612.32195) · ParameterWord: A Word-like System for Parametric Documents · cs.CL · [код](https://github.com/FengxianJi/ParameterWord) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32197](https://arxiv.org/abs/2612.32197) · FRAAC-v2: An Open Speech-Enabled French Multimodal LLM and Dataset for Pictogram-Based AAC · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32198](https://arxiv.org/abs/2612.32198) · MGFake: A Multi-Generator Corpus of AI-Written Fake News Across Multiple Domains · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32199](https://arxiv.org/abs/2612.32199) · Tight Maximin Share Guarantees for Three Agents · cs.GT, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32203](https://arxiv.org/abs/2612.32203) · Seeing or Remembering? Counterfactual Video Edits Reveal the Effects of Data Contamination on Video-LLMs · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32205](https://arxiv.org/abs/2612.32205) · Decodable but Not Routed: How Text-Derived Refusal Sees Harmful Images in Vision-Language Models · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32208](https://arxiv.org/abs/2612.32208) · A Unified Theoretical Framework for AI-Empowered Research: Unifying Ecosystems, Processes, Collaborations, and Thinking Paradigms · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32210](https://arxiv.org/abs/2612.32210) · Efficient Serbian Language and Question Answering Adaptation of LLaMA 3.2 model · cs.CL, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32213](https://arxiv.org/abs/2612.32213) · Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32214](https://arxiv.org/abs/2612.32214) · Fenchel Predictive Coding: Accelerating Inference through Pathway Separation · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32216](https://arxiv.org/abs/2612.32216) · From Causal Fragility to Causal Resilience: Enhancing Jailbreak Transferability · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32217](https://arxiv.org/abs/2612.32217) · MoE-Suika: Reusing Quantized Draft Weights for Lossless MoE Expert Offloading · cs.AI, cs.OS · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32219](https://arxiv.org/abs/2612.32219) · LiMo: Cross-Scale Collaboration for Mitigating Hallucinations in Large Vision-Language Models · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32220](https://arxiv.org/abs/2612.32220) · Cell-RSI: Recursive Self-Improvement Agents for Cell State Evolution in Embryo Development · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32221](https://arxiv.org/abs/2612.32221) · MirrorQuant: Learnable Householder Rotations for Low-Bit LLM Quantization · cs.CV, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32223](https://arxiv.org/abs/2612.32223) · Act by Drawing: Robot Actions as Pixels for World Action Models · cs.RO, cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32225](https://arxiv.org/abs/2612.32225) · ShiftBack: Coordinated Spatial and Visual Correction for Imitation-Learned Robot Manipulation · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32227](https://arxiv.org/abs/2612.32227) · Relay3R: Rethinking Frame Participation in Feed-Forward 3D Reconstruction · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32230](https://arxiv.org/abs/2612.32230) · SlicerDSpace: A Diffusion MRI Framework for Brain Microstructure and Connectivity Analyses with T1w-Free Anatomical Priors in Diffusion Space · eess.IV · oai
+- 2026-12-22 · [2612.32232](https://arxiv.org/abs/2612.32232) · AppTune: Beyond Workload-Centric File-System Tuning through Application Intent · cs.DC, cs.OS · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32233](https://arxiv.org/abs/2612.32233) · Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32234](https://arxiv.org/abs/2612.32234) · Where Does Word Error Rate Improve? A Prompt-Level Audit of Mathematics Narration in Senegalese French · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32236](https://arxiv.org/abs/2612.32236) · AMHSTrafficLab: An Industrial Benchmark for Routing and Regional Traffic Control in Large-Scale Resource-Competitive Transport Networks · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32238](https://arxiv.org/abs/2612.32238) · ShapeNets: Physically Informed Image Analysis from Atomic Lattices to Ferroelectric Domains and Nanoparticles · cond-mat.mtrl-sci, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-25 · [2612.32242](https://arxiv.org/abs/2612.32242) · Gentection: Generative Priors for Label-Free Multi-Sensor Detection · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32243](https://arxiv.org/abs/2612.32243) · EgoChem: Egocentric Video Dataset and Benchmark for Real-World Chemical Experiment Understanding · cs.CV, cs.AI, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32244](https://arxiv.org/abs/2612.32244) · Coarse-Grained Dynamics and Scaling Laws of Multi-Agent Collective AutoResearch · physics.soc-ph, cond-mat.stat-mech, cs.LG, cs.MA · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32245](https://arxiv.org/abs/2612.32245) · Skill-$π$: Skill-Policy Co-Evolution for Self-Improving Multimodal Reasoning · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32252](https://arxiv.org/abs/2612.32252) · Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32255](https://arxiv.org/abs/2612.32255) · Designing Rate-Compatible Code Families with Reinforcement Learning · cs.IT, cs.LG, math.IT · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32257](https://arxiv.org/abs/2612.32257) · Runtime Intervention for Reliable Coding Agents · cs.AI, cs.CL, cs.SE · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32260](https://arxiv.org/abs/2612.32260) · Depth-Shallow Alignment: Diagnosing Safety Blind Spots in Recurrent-Depth Models · cs.CL, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32261](https://arxiv.org/abs/2612.32261) · Relative-PPP: Drift-Suppressed Trajectory Estimation Using Error-Compensated Ionosphere-Free Time-Differenced Carrier Phase · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32263](https://arxiv.org/abs/2612.32263) · Shared errors across segmentation architectures limit the accuracy of automated ejection fraction · cs.CV, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32264](https://arxiv.org/abs/2612.32264) · HO4RT: Entity-Aware 4D Reconstruction of Egocentric Hand-Object Interactions · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32265](https://arxiv.org/abs/2612.32265) · Identifying Points Of Interest In Isfahan through Spatio-Temporal Hotspot Pattern Mining · cs.LG, stat.AP · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32266](https://arxiv.org/abs/2612.32266) · ARCAE: Reproducible Authenticated Image Protection with Parallel Content-Keyed Scheduling on Multicore and GPU Systems · cs.CR, cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32268](https://arxiv.org/abs/2612.32268) · Rethinking Normalization Placement in Time Series Forecasting Transformers · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32270](https://arxiv.org/abs/2612.32270) · Inside the Hive Mind: Mining Reddit Discussions to Characterize Public Perception of Cybersecurity · cs.CY · oai
+- 2026-12-22 · [2612.32271](https://arxiv.org/abs/2612.32271) · Lock Settled Tokens: Accelerating Continuous Diffusion Language Models by Decoupling State Evolution from Recomputation · cs.CL, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32274](https://arxiv.org/abs/2612.32274) · TranslActive: Supporting Translators' Active Intervention in Machine Translation with LLMs · cs.HC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32275](https://arxiv.org/abs/2612.32275) · AquaStream: Feedforward Streaming 3D Reconstruction in Underwater Environments · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32277](https://arxiv.org/abs/2612.32277) · Instruction Following or Behavior Selection? An Empirical Study of $π_{0.5}$ on LIBERO · cs.RO, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32278](https://arxiv.org/abs/2612.32278) · Questions as Codes: Correcting Multimodal Reasoning at Test Time · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32280](https://arxiv.org/abs/2612.32280) · MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning · cs.RO, cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32285](https://arxiv.org/abs/2612.32285) · An empirical analysis of what dimensionality reduction preserves as the intrinsic dimension increases · cs.LG · [код](https://github.com/Laughing1999/dr-intrinsic-dimension) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32288](https://arxiv.org/abs/2612.32288) · ElasticSched: SLO-Aware Spatio-Temporal Scheduling for Concurrent Edge GPU Inference · cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32290](https://arxiv.org/abs/2612.32290) · On the ability of phase field fatigue to simultaneously predict S-N and Paris law behaviour, and the short-to-long crack transition regime · cs.CE, cond-mat.mtrl-sci, physics.app-ph · oai
+- 2026-12-22 · [2612.32292](https://arxiv.org/abs/2612.32292) · Bad outcomes need not mean bad actions: Counterfactually verified pain memory for policy optimization · stat.ML, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-23 · [2612.32294](https://arxiv.org/abs/2612.32294) · Local Attention Learns From Registration For In-Context Medical Image Segmentation · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32296](https://arxiv.org/abs/2612.32296) · The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling · cs.CV, cs.CY, cs.GR, cs.MM · [код](https://github.com/boryzoo/code-rendered-video-evidence) · oai
+- 2026-12-22 · [2612.32297](https://arxiv.org/abs/2612.32297) · Tactile World Models for Robotic Grasping and Manipulation · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32299](https://arxiv.org/abs/2612.32299) · Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing · cs.DC, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32301](https://arxiv.org/abs/2612.32301) · Can MLLMs Read What Humans Can? Benchmarking Human-Aligned Chinese Text Recovery in AI-Generated Visual Content · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32302](https://arxiv.org/abs/2612.32302) · Concurrent Learning for Allocation Map Identification in Geometric Adaptive Control of Multirotors · cs.RO, cs.SY, eess.SY · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32306](https://arxiv.org/abs/2612.32306) · What Passage-Level Judges Cannot See: Outcome Signals for Corpus-Level Questions · cs.IR, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32308](https://arxiv.org/abs/2612.32308) · IndicSwipe-v2: A High-Performance, On-Device Gesture Typing Mobile Keyboard for 22 Indian Languages · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32309](https://arxiv.org/abs/2612.32309) · Semantic dynamics of LLM agent populations as an early warning of hidden cooperation · cs.AI, cs.MA, physics.soc-ph · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32310](https://arxiv.org/abs/2612.32310) · GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32311](https://arxiv.org/abs/2612.32311) · An Optimized Tokenization Method for Turkish Based on Frequency and Morphological Rules · cs.CL · [код](https://github.com/mAliAytekin/AFM-Tokenizer) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32312](https://arxiv.org/abs/2612.32312) · Where is the nodule? Refinement of nodule localisation in generated CT reports at inference time · cs.CV · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.32314](https://arxiv.org/abs/2612.32314) · A Place to Think: The Reasoning Workspace of Video Generators · cs.CV, cs.AI · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.32315](https://arxiv.org/abs/2612.32315) · SpikeJev: A Unified Probabilistic Decision Framework for Neuropixels Recordings · cs.CV, cs.CL, cs.LG · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.32316](https://arxiv.org/abs/2612.32316) · MarketChartBench: Evaluating Complete Numerical Claim Extraction from Market Reports · cs.CL, cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32317](https://arxiv.org/abs/2612.32317) · Recovering Apple's Prompt-Engineering Layer: Architecture and Security Analysis of On-Device Foundation Models · cs.CR, cs.CL, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32322](https://arxiv.org/abs/2612.32322) · Seeing Through in Order: Multi-Layer Depth Estimation with Explicit Layer Existence and Raw-Depth Supervision · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32323](https://arxiv.org/abs/2612.32323) · GLDNet: Lightweight Thermal Image Super-Resolution via Efficient Global-Local Decoupled Modeling · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32326](https://arxiv.org/abs/2612.32326) · MiaodaBench: Benchmarking End-to-End Application Construction · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32329](https://arxiv.org/abs/2612.32329) · Parametric Studio: Interactive Parameter-Space Exploration for Understanding Large Language Models · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32332](https://arxiv.org/abs/2612.32332) · What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32336](https://arxiv.org/abs/2612.32336) · ClearNet: Degradation-Aware Normalization for Efficient All-in-One Image Restoration · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32338](https://arxiv.org/abs/2612.32338) · Surrogate-Based Protection Against System Prompt Leakage in Third-Party LLM Services · cs.CR, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32340](https://arxiv.org/abs/2612.32340) · Knowledge-Guided On-Policy Self Distillation for Medical MLLMs Continual Learning · cs.AI, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32342](https://arxiv.org/abs/2612.32342) · COMPASS: A Human-in-the-Loop Framework for Academic Advising in Computing · cs.CL, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32343](https://arxiv.org/abs/2612.32343) · Local Hire, Global Model: A Cross-National Conjoint Experiment on Applicant Identity and Recruiter Instructions in LLM-Assisted Screening · cs.CL, cs.AI, cs.CY, cs.HC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32344](https://arxiv.org/abs/2612.32344) · Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32345](https://arxiv.org/abs/2612.32345) · MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32348](https://arxiv.org/abs/2612.32348) · Koopman and Transfer Operators on Kolmogorov RKHSs and Solomonoff Gaussian Hilbert Spaces · math.DS, cs.LG, math.FA, stat.ML · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32352](https://arxiv.org/abs/2612.32352) · Optimal Sample Complexity for Streaming Entropy Estimation · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32357](https://arxiv.org/abs/2612.32357) · CLV-ID: Cross-Lingual Verification for Detecting AI-Generated Text Forgeries in Multilingual Identity Documents · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32359](https://arxiv.org/abs/2612.32359) · Diagnosing and Repairing Output Degeneration in Video Large Language Models · cs.CV, cs.CR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32360](https://arxiv.org/abs/2612.32360) · NEAT: A Decentralized High-Performance Cross-Chain Bridge · cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32363](https://arxiv.org/abs/2612.32363) · Constella: Reducing the Cost of Dense Retrieval on a Frozen Index · cs.IR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32365](https://arxiv.org/abs/2612.32365) · "I Think We Did This": Erosion and Reassertion of Students' Design Intention in AI-Saturated Work · cs.HC · oai
+- 2026-12-22 · [2612.32367](https://arxiv.org/abs/2612.32367) · Inverse Estimation of Speed of Sound using Physics-Informed Neural Networks and Linearized Euler Equations · cs.SD, math-ph, math.MP · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32368](https://arxiv.org/abs/2612.32368) · MapFlâneur: Non-Visual Maps for Mental Spatial Modelling and Free Exploration · cs.HC · oai
+- 2026-12-22 · [2612.32372](https://arxiv.org/abs/2612.32372) · SizeBART for adaptive ensemble size in Bayesian additive regression trees · stat.ME, stat.CO, stat.ML · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32378](https://arxiv.org/abs/2612.32378) · Staged directed acyclic graphs for context-specific causal discovery in health data · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32380](https://arxiv.org/abs/2612.32380) · Sniffing Large Language Models Over the Air · cs.CR, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32382](https://arxiv.org/abs/2612.32382) · Learning to Scale at Test Time: RL from LLM Feedback Loops · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32383](https://arxiv.org/abs/2612.32383) · LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32384](https://arxiv.org/abs/2612.32384) · A Riemannian perspective on generalized smoothness · math.OC, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32385](https://arxiv.org/abs/2612.32385) · Generative Event Retiming: Context-Preserving Event-Time Control in Video · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32386](https://arxiv.org/abs/2612.32386) · Coconut Tree: Adaptive Branching for Continuous Latent Reasoning · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32389](https://arxiv.org/abs/2612.32389) · RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities · cs.CV, cs.AI · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.32390](https://arxiv.org/abs/2612.32390) · QDTer: A quantized distilled ternary decomposition for onboard object detection on Nano-UAVs · cs.CV, cs.AI · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.32391](https://arxiv.org/abs/2612.32391) · Anomaly detection using a lite PatchCore for mobile robotic industrial application · cs.CV, cs.AI · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.32392](https://arxiv.org/abs/2612.32392) · NodeSnap: Pointing Priors and Element Tokens for Small Web Agents · cs.CV, cs.AI, cs.CL, cs.LG · [код](https://github.com/FixIA-Open-Research/NodeSnap) · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.32393](https://arxiv.org/abs/2612.32393) · Ideogram 4.0 Technical Details: Open model at the forefront of design · cs.CV, cs.AI · [код](https://huggingface.co/collections/ideogram-ai) · [код](https://github.com/ideogram-oss/ideogram4) · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.32394](https://arxiv.org/abs/2612.32394) · Many Steps, One Pass: Latent Trajectory Simulation for Efficient LiDAR Scene Completion · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32395](https://arxiv.org/abs/2612.32395) · EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32396](https://arxiv.org/abs/2612.32396) · Image segmentation under weak supervision with DNNs: New Augmentation Strategy for Analyzing digitized Historical Documents · cs.CV, stat.ME · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.32398](https://arxiv.org/abs/2612.32398) · Zoom Breaks Metric Depth: Zero-Shot Depth Models Read Scale from Content, Not from the Camera · cs.CV · oai
+- 2026-12-22 · [2612.32399](https://arxiv.org/abs/2612.32399) · The Sample Complexity of Multi-Class Omniprediction · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32400](https://arxiv.org/abs/2612.32400) · Measurement-Driven Acoustic Holography via Virtual-Plane Transmission Mapping · cs.SD, cs.SY, eess.SY, physics.app-ph · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32401](https://arxiv.org/abs/2612.32401) · How to reach a Reliable Ethnicity and Gender Inference (REGI)? · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32402](https://arxiv.org/abs/2612.32402) · What In-Context Reinforcement Learners Infer About Unseen Tasks · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32403](https://arxiv.org/abs/2612.32403) · One Cosine, Five Views: Diverse Two-Tower Ensembles for Face-voice Association across Languages and Gender · cs.CV · [код](https://github.com/woaliuhasan7/flag2027-code-novaminds) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32404](https://arxiv.org/abs/2612.32404) · DF$^3$-3DGS: Learning from Cross-View Inconsistency for Distractor-free Feed-forward 3D Gaussian Splatting · cs.CV · oai
+- 2026-12-22 · [2612.32405](https://arxiv.org/abs/2612.32405) · Asymmetric Gradient Boosting for Carbon Forecasting and Deadline-Aware Green-Window Scheduling · cs.LG, cs.DC · [код](https://github.com/GreenGuardianProject/greenguardian) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32406](https://arxiv.org/abs/2612.32406) · Adapt or Sparsify? Foundation Models for Imbalanced SAR Ship Classification · cs.CV, cs.AI · oai
+- 2026-12-22 · [2612.32411](https://arxiv.org/abs/2612.32411) · Topology Is All You Need in Latent Spaces: Exact Predictive Shape from Hamiltonian Rollouts to Zeta Arithmetic · cs.AI, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32414](https://arxiv.org/abs/2612.32414) · Face2Doc: Identity-Preserving Conversion of Unconstrained Face Images into Document-Style Portraits · cs.CV, eess.IV · [код](https://github.com/Raul2718/Face2Doc) · oai · [раньше](2026-12-19.md)
+- 2026-12-23 · [2612.32415](https://arxiv.org/abs/2612.32415) · Towards Reliable Streaming Point Cloud Completion: A Benchmark and a Training-Free Commitment Operator · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-24 · [2612.32416](https://arxiv.org/abs/2612.32416) · DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32417](https://arxiv.org/abs/2612.32417) · FR-LoD3: Adding Façade Openings to LoD2 Building Models by Multi-View Fusion and Multimodal LLM Review · cs.CV · oai
+- 2026-12-22 · [2612.32418](https://arxiv.org/abs/2612.32418) · Equivalent Geometry Does Not Imply Equivalent Distillation Targets · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32424](https://arxiv.org/abs/2612.32424) · VibeArena: Self-Evolving Executable Worlds for Embodied Agents · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32425](https://arxiv.org/abs/2612.32425) · Small First, Large on Demand: Real-Time Formula Recognition with a Multimodal LLM Cascade · cs.CV · [код](https://huggingface.co/wei2hu0/screen2tex-student-104m) · [код](https://huggingface.co/wei2hu0/screen2tex-student) · [код](https://github.com/JhuoW/OpenMathpix) · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.32426](https://arxiv.org/abs/2612.32426) · VoronoiFlow: Diverse yet Realistic Human Motion Prediction via Multi-Hypothesis Flow Matching · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32428](https://arxiv.org/abs/2612.32428) · Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents · cs.AI · [код](https://github.com/Achiral-AI/cognoscenti) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32432](https://arxiv.org/abs/2612.32432) · $π_0$ Does Not Lie: Caustic and Kernel-Checked Hallucination Certificates from the Topology of Answer Collapse · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32433](https://arxiv.org/abs/2612.32433) · Lifted Goal-Directed Causal Reasoning over Relational Models · cs.AI, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32435](https://arxiv.org/abs/2612.32435) · A Concept-Based Interpretability Benchmark for Pathology Foundation Models · cs.LG, cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32437](https://arxiv.org/abs/2612.32437) · When Does Noise Make Optimal Planning Easier? · stat.ML, cs.LG, math.OC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32438](https://arxiv.org/abs/2612.32438) · Coverage-aware and process-informed sequential learning for filament width prediction in extrusion bioprinting · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32439](https://arxiv.org/abs/2612.32439) · Compositional RTL Verification with Theorem Proving and Model Checking · cs.LO, cs.AR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32441](https://arxiv.org/abs/2612.32441) · Contour Monte Carlo: Sampling via Energy Level Sets · stat.ML, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32442](https://arxiv.org/abs/2612.32442) · Incidence Transformers: Scalable Hypergraph Attention for Relational Reasoning · cs.LG, hep-ex · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32443](https://arxiv.org/abs/2612.32443) · RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone · cs.AI, cs.IR, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32444](https://arxiv.org/abs/2612.32444) · The Behavioral Fingerprint: A Meta Universal Approximation Theorem · cs.AI, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32445](https://arxiv.org/abs/2612.32445) · Decision-TabPFN: Ordering Perishables under Unknown Demand Cycles · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32447](https://arxiv.org/abs/2612.32447) · SafeSpike: Watermarking for Unified Spike Image Provenance · cs.CV · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.32448](https://arxiv.org/abs/2612.32448) · Reasoning under a cover text: the "last-loop" memory of a looped transformer can make its chain of thought silent about its computation · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32449](https://arxiv.org/abs/2612.32449) · SafeTraj: Watermarking the Vision-Action Binding in Embodied Trajectories · cs.CV · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.32452](https://arxiv.org/abs/2612.32452) · Bad-Case-Driven Targeted Synthetic Augmentation for Fine-Grained Recognition · cs.CV, cs.AI · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.32453](https://arxiv.org/abs/2612.32453) · The beta window, betatone filters, and FIR auditory filterbanks · eess.AS, cs.SD, eess.SP · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32455](https://arxiv.org/abs/2612.32455) · MANTA: Information-Adaptive Context Compression via Matryoshka Tokens and Tolerance-Conditioned Allocation · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32457](https://arxiv.org/abs/2612.32457) · Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32460](https://arxiv.org/abs/2612.32460) · CoGCo: Codec Guided Training-free Video-LLM Token Compressor · cs.CV, cs.LG, eess.IV · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.32462](https://arxiv.org/abs/2612.32462) · Reliability-Aware Foundation-Model Supervision for Label-Efficient Robotic Perception · cs.CV · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.32463](https://arxiv.org/abs/2612.32463) · Are Textual Priors Discriminative Enough for Text-Guided Semi-Supervised Medical Image Segmentation? · cs.CV · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.32465](https://arxiv.org/abs/2612.32465) · Fast Online Learning for Magnetic Control · cs.RO, cs.SY, eess.SY · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32469](https://arxiv.org/abs/2612.32469) · Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32472](https://arxiv.org/abs/2612.32472) · DynaSeal: Robust Video Watermarking for Dynamic Partial Screen-Shooting · cs.CV · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.32473](https://arxiv.org/abs/2612.32473) · GLANCE: Gaze-Labeling ANalysis of Clinical Encounters · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32476](https://arxiv.org/abs/2612.32476) · Cross-Split Near-Duplicates in MS COCO: A Compact Audit of Train$∖leftrightarrow$Val Leakage and What It Does to Detector mAP · cs.CV, cs.LG · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.32479](https://arxiv.org/abs/2612.32479) · Sensor Pixels, Not Input Pixels: Planning Flight Altitudes for Thermal Person Detection from UAVs in Search and Rescue · cs.CV, cs.LG · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.32481](https://arxiv.org/abs/2612.32481) · Where Preference Signals Vanish: A Difficulty-Aware Diagnosis of Visual Preference Evaluation · cs.CV, cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.32482](https://arxiv.org/abs/2612.32482) · A Geometric Theory of Inconsistent Measurements in Distributed Formation Control · eess.SY, cs.RO, cs.SY · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32483](https://arxiv.org/abs/2612.32483) · Modeling Temporal and Semantic Contradictions in Bangla YouTube Clickbait · cs.AI, cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32484](https://arxiv.org/abs/2612.32484) · DCL: A Decision Control Layer for Graded Proactive UI Adaptation in VR · cs.HC · oai
+- 2026-12-22 · [2612.32485](https://arxiv.org/abs/2612.32485) · Do Foundation Models Improve Diabetic Retinopathy Lesion Segmentation? A Controlled Multi-Dataset Validation · cs.CV · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.32490](https://arxiv.org/abs/2612.32490) · Do Compress, Feel Uncompressed: Aggressive Communication Compression via Double Momentum · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32492](https://arxiv.org/abs/2612.32492) · Verti-Channel HBM for Thermal and Datapath Locality in 3D Memory-on-Processor Stack · cs.AR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32494](https://arxiv.org/abs/2612.32494) · Knowing the Patient Before Treating: ICU Foundation Models Built on Medical History · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32497](https://arxiv.org/abs/2612.32497) · Infinite from finite: Recursive basis networks · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32498](https://arxiv.org/abs/2612.32498) · Aligning Parallel Literary Texts: Construction and Evaluation of a Marathi--English Corpus · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32499](https://arxiv.org/abs/2612.32499) · Spend Bits Where the Renderer Looks: Observability-Guided Rate-Distortion Optimization for Dynamic Gaussian Splatting Compression · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32501](https://arxiv.org/abs/2612.32501) · Learning Mean-field Games of Optimal Stopping via Entropy Regularization · math.OC, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32502](https://arxiv.org/abs/2612.32502) · Caladan: Multimodal 3D World Generation · cs.CV, cs.AI, cs.GR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32505](https://arxiv.org/abs/2612.32505) · KQS: Kernel Quantile-Coordinate Scenario Laws for Long-Horizon Forecasting · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32508](https://arxiv.org/abs/2612.32508) · RACER2: Proving AI Kernels Equivalent Across Hardware Vendors · cs.SC, cs.AI, cs.PL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32511](https://arxiv.org/abs/2612.32511) · Thermomechanical Assessment of Power Devices Using Lucas-Kanade Tracking and AI-Based Denoising of Motion-Magnified Optical Measurements · eess.IV · oai
+- 2026-12-22 · [2612.32512](https://arxiv.org/abs/2612.32512) · Interactive effects of seasonal-demand characteristics on manufacturing systems · cs.AI, math.OC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32516](https://arxiv.org/abs/2612.32516) · PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Personas · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32518](https://arxiv.org/abs/2612.32518) · Robustness After Specialization: Installing Adversarial Robustness in Speech Foundation Model Descendants · cs.LG, cs.SD, eess.AS · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32519](https://arxiv.org/abs/2612.32519) · Money, Deficits and Inflation in Argentina: Evidence from Bayesian Networks · stat.AP, cs.LG, econ.GN, q-fin.EC, stat.OT · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32521](https://arxiv.org/abs/2612.32521) · Don't Judge a Box by Its IoU: Truncation Breaks Segment Anything · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32523](https://arxiv.org/abs/2612.32523) · Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats · cs.LG, cs.AR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32527](https://arxiv.org/abs/2612.32527) · Characterizing the Memory Hierarchy of NVIDIA Ampere RT Cores · cs.AR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32529](https://arxiv.org/abs/2612.32529) · PATH-GRPO: Placement-Aware Teacher Hinting for Data-Scarce Multi-Turn Agents · cs.CL, cs.AI, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32531](https://arxiv.org/abs/2612.32531) · How Software Will Get So Reliable With Proof · cs.SE, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32532](https://arxiv.org/abs/2612.32532) · Snapshot 3D Fluorescence Microscopy by PSF Engineering · eess.IV, q-bio.QM · oai
+- 2026-12-22 · [2612.32537](https://arxiv.org/abs/2612.32537) · Admission Before Arithmetic: Scaling and Anti-Scaling in LLM Inference · cs.LG, cs.AI, cs.CL, cs.DC, cs.PF · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32538](https://arxiv.org/abs/2612.32538) · The Cost of Forgetting: Joint Execution and Context Optimization for Secure Computer-Using Agents · cs.CR, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32543](https://arxiv.org/abs/2612.32543) · Sense What You Can't See: Learning Whole-Body Representations for Collision-Aware Manipulation · cs.RO, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32544](https://arxiv.org/abs/2612.32544) · Beyond the Best Available Cause: Calibrated Verification and Triage under Hypothesis-Space Inadequacy · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32546](https://arxiv.org/abs/2612.32546) · Deep reinforcement learning agents represent and use task-dependent belief geometry · cs.LG, stat.ML · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32547](https://arxiv.org/abs/2612.32547) · Fine-Tuning Language Models for Quantifier Elimination: Accuracy and Instability · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32548](https://arxiv.org/abs/2612.32548) · KFiD: Kernel Field-Informed Generative Image Deblurring · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32549](https://arxiv.org/abs/2612.32549) · Direct Solution of Algebraic Path Problems · cs.DC, cs.DS · [код](https://github.com/AlgebraicJulia/PATHPACK.jl) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32550](https://arxiv.org/abs/2612.32550) · ResidentFPS: Cross-Platform Ordered-Exact Farthest Point Sampling via Resident Dataflows · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32551](https://arxiv.org/abs/2612.32551) · Learning to Filter and Control: A Deep FBSDE Approach to Partial Information · q-fin.MF, cs.LG, math.OC, math.PR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32552](https://arxiv.org/abs/2612.32552) · LoRA Parameter Generation: What Works and What Comes Next · cs.CL, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32562](https://arxiv.org/abs/2612.32562) · Framing substitution and proxy confidence: a qualitative study of medical students' LLM use during clerkships · cs.HC, cs.CY · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32566](https://arxiv.org/abs/2612.32566) · Weight-Space Model Pruning · cs.LG, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-25 · [2612.32567](https://arxiv.org/abs/2612.32567) · Prescribed Prompts: Standing Instructions That Enable Users' General-Purpose Chatbots to Flag Text-Based Warning Signs · cs.HC · oai
+- 2026-12-22 · [2612.32568](https://arxiv.org/abs/2612.32568) · GainMasque: Auditing Masked Retrieval Gains and Repairing Evidence Integration · cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32569](https://arxiv.org/abs/2612.32569) · PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies · cs.CR, cs.AI, cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-24 · [2612.32570](https://arxiv.org/abs/2612.32570) · When does sequence alignment still matter? Exact coarse-to-fine alignment of repeated vehicle drives, from HOG to foundation-model descriptors · cs.CV, cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32572](https://arxiv.org/abs/2612.32572) · Square-Root Revenue Loss of Approximate Correlated Equilibria in First-Price Auctions · cs.LG, cs.GT · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32577](https://arxiv.org/abs/2612.32577) · From orienteering maps to 3D-printed tactile maps: An open-source tool co-designed with blind readers · cs.HC, cs.CY · [код](https://github.com/PiGrego/pdf-map-to-stl) · oai
+- 2026-12-22 · [2612.32579](https://arxiv.org/abs/2612.32579) · Part-Evidence Memory: Causal and Attributable Temporal Accumulation for mmWave Radar Human Mesh Recovery · cs.CV, eess.IV · [код](https://github.com/rtb-1005/Part-Evidence-Memory) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32580](https://arxiv.org/abs/2612.32580) · Scale-Dependent Geometry of Language: From String Metrics to Spherical Similarity and Hyperbolic Macro-Structure · cs.CL, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32583](https://arxiv.org/abs/2612.32583) · Algorithmic Optimal Transport for Time Series and Dynamical Systems: Sharp Interaction Thresholds, Predictive Kernels, and Sampling Limits · math.ST, cs.LG, math.DS, stat.TH · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32584](https://arxiv.org/abs/2612.32584) · Beyond the Residual Stream: Concept Steering through Recurrent States · cs.CL · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32585](https://arxiv.org/abs/2612.32585) · Foundation force fields as thermodynamic potentials · physics.comp-ph, cond-mat.mtrl-sci, cs.LG, physics.chem-ph · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32586](https://arxiv.org/abs/2612.32586) · Fractal learning resolves tumor microenvironments across spatial scales · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32594](https://arxiv.org/abs/2612.32594) · Avatars as a Medium for Anonymized Sharing of Personal Testimonials. Perceived Authenticity, Empathy, and Prosocial Outcomes · cs.HC, cs.CY · oai
+- 2026-12-22 · [2612.32595](https://arxiv.org/abs/2612.32595) · Small Hyperbolic Blocks, Direction-and-Magnitude Optimization, and Brier Scores for Embedding Hierarchies · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32597](https://arxiv.org/abs/2612.32597) · Following the Ridge Is Not Enough: Section-Wise Errors of Laplace Approximations in Bayesian Neural Networks · stat.ML, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-23 · [2612.32598](https://arxiv.org/abs/2612.32598) · Benchmarking Frontier Models as Post-Training Researchers · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32600](https://arxiv.org/abs/2612.32600) · Reinforcement Tractography: a Hybrid Approach for Robust Segmentation of Complex Fiber Bundles · cs.CV, q-bio.QM · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32601](https://arxiv.org/abs/2612.32601) · Theorem Reuse and the Language of a Formalization · cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32604](https://arxiv.org/abs/2612.32604) · Optimal Ex-Post Monotone Allocation in Adversarial Multi-Armed Bandits · cs.GT, cs.LG, math.ST, stat.TH · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32613](https://arxiv.org/abs/2612.32613) · Developing Traffic Signal Digital Shadows from Roadside LiDAR and SPaT Data: Automated Network Reconstruction and Vehicle Trajectory Replay · eess.SY, cs.CV, cs.ET, cs.HC, cs.SY · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32616](https://arxiv.org/abs/2612.32616) · Reconstruct as It Arrives: Additive Fusion for Anytime Tomographic Imaging · eess.IV, cs.CV, cs.LG, eess.SP · [код](https://github.com/TheYuchen/anytime-canvas) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32619](https://arxiv.org/abs/2612.32619) · SlotWorld: A Fast Object-Centric World Model for Robot Learning · cs.LG, cs.CV, cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32620](https://arxiv.org/abs/2612.32620) · Spatiotemporal Heat Demand Analysis and Regional Transformer-Level Load Disaggregation for Heat Pumps: Case Study of Styria, Austria · cs.LG, cs.SY, eess.SP, eess.SY · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32625](https://arxiv.org/abs/2612.32625) · Concept-Level Scaling Laws For Medical Text-to-Image Generative Models · cs.CV, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32626](https://arxiv.org/abs/2612.32626) · HyperSense-GS: Sensor Aware Spectral-Angular Gaussian Splatting for Hyperspectral Novel View Synthesis · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32628](https://arxiv.org/abs/2612.32628) · Beyond Recursion Depth: Understanding and Learning Update Strength in Token-Routed Recursive Transformers · cs.CL, cs.AI · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32631](https://arxiv.org/abs/2612.32631) · Composable Performance Modeling for Coupled Program Transformation and Kernel Scheduling on Multi-Engine NPUs · cs.AR, cs.DC, cs.LG, cs.PF, cs.PL · [код](https://github.com/Yufan-Du/HPCA27-STEP) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32635](https://arxiv.org/abs/2612.32635) · Routing the Speculation: Expert-Activation Footprint as a Missing Dimension in MoE Speculative Decoding · cs.LG, cs.NA, math.NA · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32636](https://arxiv.org/abs/2612.32636) · What Do Foundation Potentials Know About XANES and EXAFS? · cond-mat.mtrl-sci, cs.LG, physics.chem-ph · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32638](https://arxiv.org/abs/2612.32638) · Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse · cs.CL, cs.DC, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32639](https://arxiv.org/abs/2612.32639) · Anchored Nyström Gaussian Process Surrogates in the Noiseless Regime · stat.ML, cs.LG, cs.NA, math.NA, stat.CO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32645](https://arxiv.org/abs/2612.32645) · Fine-Grained Evaluation of AI Scribe Deployment Using Clinician Feedback and Edit Data · cs.CY, cs.CL, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32646](https://arxiv.org/abs/2612.32646) · Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32650](https://arxiv.org/abs/2612.32650) · Counterfactual Recoverability of Frozen Vision-Language-Action Policies under Delayed Language Instructions · cs.RO, cs.AI, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32652](https://arxiv.org/abs/2612.32652) · Emergence and Amplification of Motivic Recurrence in Self-Supervised Full-Length Music Generation · cs.LG, cs.SD · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32655](https://arxiv.org/abs/2612.32655) · A2-VLA: Ambiguity-Awareness for Vision-Language-Action Policies · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32658](https://arxiv.org/abs/2612.32658) · A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32662](https://arxiv.org/abs/2612.32662) · Continuous-Time Unlearning · cs.LG, stat.ML · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32664](https://arxiv.org/abs/2612.32664) · CharterQA: Answering Everyday Citizen Questions from Source-Linked Government Service Records · cs.CL, cs.CY, cs.IR · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32665](https://arxiv.org/abs/2612.32665) · Assessing Intrinsic Cognitive Load in Immersive Environments using Eye Movement Dynamics: A Data-Driven Approach with a Novel Dataset · cs.HC, cs.LG · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32667](https://arxiv.org/abs/2612.32667) · Auditable Adaptation of Foundation Models for Trustworthy Web Assistants · cs.LG, cs.CR, cs.SE · oai · [раньше](2026-12-19.md)
+- 2026-12-24 · [2612.32668](https://arxiv.org/abs/2612.32668) · SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity · cs.DC, cs.AI · [код](https://github.com/Yufan-Du/SymbioSys-LLM-Serving) · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32670](https://arxiv.org/abs/2612.32670) · Multi-Agent Reinforcement Learning for MLIR Compiler Optimization · cs.LG, cs.DC · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32671](https://arxiv.org/abs/2612.32671) · TI-MPC: Tension-Implicit Model Predictive Control for Agile Aerial Transportation Across Slack-Taut Transitions · cs.RO · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32673](https://arxiv.org/abs/2612.32673) · More Statistics, Fewer Updates: Statistics-Driven Continual Detection of AI-Generated Images · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-22 · [2612.32675](https://arxiv.org/abs/2612.32675) · Beyond the Captured Views: Angular Coverage and Regularization in Per-Texel Spherical Harmonic Textures · cs.CV, cs.GR, cs.HC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32677](https://arxiv.org/abs/2612.32677) · IMP-act: JAX-Accelerated Multi-Agent Reinforcement Learning Benchmarks for Scaling Infrastructure Management Planning · cs.LG, cs.AI, cs.MA · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32678](https://arxiv.org/abs/2612.32678) · Verification as a versioned component: planted controls and blind cross-family judges for AI-extracted materials data · cs.CL, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32684](https://arxiv.org/abs/2612.32684) · Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32686](https://arxiv.org/abs/2612.32686) · IPMAI Cycle Monitor: Interpretable Condition Monitoring for Industrial Robots and Harmonic Drives · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32691](https://arxiv.org/abs/2612.32691) · Document-Grounded Contextualization for Exploratory Data Analysis · cs.HC · oai
+- 2026-12-22 · [2612.32693](https://arxiv.org/abs/2612.32693) · Deep Generative Modeling for Functional Data: A Variational Autoencoder Approach · stat.ML, cs.LG, stat.ME · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32694](https://arxiv.org/abs/2612.32694) · Same Answer, Different Path: Tolerance-Free, Single-Device Oracles for Silent Data Corruption on AI Accelerators · cs.SE, cs.AR, cs.DC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32696](https://arxiv.org/abs/2612.32696) · On Regret Bounds of Quantum Bandit Algorithms · cs.LG, stat.ML · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32702](https://arxiv.org/abs/2612.32702) · Inference State Shapes Future Execution: A Shared, Foreground-Aware Model Service for Personal Devices · cs.DC, cs.OS, cs.SE · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32703](https://arxiv.org/abs/2612.32703) · FloorSDF: Floorplan Reconstruction Through Field Prediction and Geometry-Aware Vectorization · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32705](https://arxiv.org/abs/2612.32705) · PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32707](https://arxiv.org/abs/2612.32707) · When Privacy Controls Do Not Control: Measuring Observable Gaps Between Interface Choice and Technical Effect · cs.HC, cs.CR · oai
+- 2026-12-22 · [2612.32709](https://arxiv.org/abs/2612.32709) · Decentralized Lipschitz Bandits with Proximity Collisions · cs.LG, cs.MA, stat.ML · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32710](https://arxiv.org/abs/2612.32710) · An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems · cs.SE, cs.MA · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32713](https://arxiv.org/abs/2612.32713) · RackRelay: Dynamic, High-Density Multi-LLM Serving on Rack-Scale GPUs · cs.DC, cs.LG, cs.OS · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32716](https://arxiv.org/abs/2612.32716) · AuditTraceBench: What Evidence Does an Auditor Need from an Agent Trace? · cs.AI, cs.CL · [код](https://github.com/yucheng-du/AuditTraceBench) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32717](https://arxiv.org/abs/2612.32717) · Beyond Safety Scores: Safety Gains Can Hide Language and Validity Losses · cs.CL · [код](https://github.com/yucheng-du/beyond-safety-scores) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32720](https://arxiv.org/abs/2612.32720) · Vibe Lawyering: Investigating and Reimagining How Legal Laypersons Use AI Systems for Access to Justice · cs.HC, cs.CY · oai
+- 2026-12-22 · [2612.32722](https://arxiv.org/abs/2612.32722) · When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32724](https://arxiv.org/abs/2612.32724) · Successor-Error Amplification in Temporal-Difference Learning · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32725](https://arxiv.org/abs/2612.32725) · WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control · cs.RO, cs.AI, cs.CV, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32727](https://arxiv.org/abs/2612.32727) · Retire3D -- Where Resolution Lives: Local Scale Completion for Coarse-to-Fine 3D Generation · cs.CV, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32732](https://arxiv.org/abs/2612.32732) · ADROIT: Adaptive Decision for Reasoning-Optimized Interleaved Thought in Multimodal Reasoning · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32733](https://arxiv.org/abs/2612.32733) · Minimally Intrusive Distribution Regularization for End-to-End Latent World Models · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32734](https://arxiv.org/abs/2612.32734) · TrustRTL: Trustworthy RTL Code Generation Through Domain-Specific LLM Unlearning · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32739](https://arxiv.org/abs/2612.32739) · What Can Vision-Language Models Assess from Work Zone Drive-By Video? A Checklist-Oriented Inspection Capability Analysis · cs.AI, cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32740](https://arxiv.org/abs/2612.32740) · Deep Bayesian Tracking of UAVs in Uplink User-Cooperative ISAC Systems · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32742](https://arxiv.org/abs/2612.32742) · Look Where, Not Again: What Test-Time Zoom Buys Multimodal Models and Zoom Agents · cs.CV, cs.AI · oai · [раньше](2026-12-15.md)
+- 2026-12-22 · [2612.32745](https://arxiv.org/abs/2612.32745) · GaugeLock-GS: Certifying and Pricing Geometric Tolerances in Gaussian Splatting · cs.CV, cs.GR · [код](https://github.com/Ulteraa/GaugeLock-GS) · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.32748](https://arxiv.org/abs/2612.32748) · Seed Sensitivity of Grad-CAM Localization Rankings in Chest X-ray Pneumonia Detection · cs.CV, cs.LG · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.32751](https://arxiv.org/abs/2612.32751) · MeasureTwin: Diagnosing the Knowing-Doing Gap of Multimodal LLMs in Scientific Figure Measurement · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32753](https://arxiv.org/abs/2612.32753) · Trusting What Agents Do, Not What They Score: Behavior-based Audit in Offline RL · cs.LG, cs.AI, cs.CR · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32755](https://arxiv.org/abs/2612.32755) · How World Models Misjudge Actions: A Case Study of LeWM · cs.LG, cs.AI, cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32757](https://arxiv.org/abs/2612.32757) · Folds Under Covariate Shift: Sharp Rates for Importance-Weighted Cross-Validation · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32758](https://arxiv.org/abs/2612.32758) · Norms on Multiparameter Persistence Modules with Applications to Morphological Image Analysis · math.AT, cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32760](https://arxiv.org/abs/2612.32760) · Expert dermoscopic characteristics dataset for presence and spatial localisation · cs.CV, cs.LG, eess.IV · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.32761](https://arxiv.org/abs/2612.32761) · Beyond Similarity: Predictive Evidence Borrowing for Topic Modeling of Short Transport Feedback Posts · cs.LG, cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32764](https://arxiv.org/abs/2612.32764) · Agentic Verification for Faithful Image Editing · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.32765](https://arxiv.org/abs/2612.32765) · PathoPrime: Priming a compact encoder with pathology features for semi-supervised colorectal gland instance segmentation · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.32767](https://arxiv.org/abs/2612.32767) · Learning to See from Chains of Thought: Selective Visual Updates for Multimodal Continual Pre-training · cs.CV, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.32768](https://arxiv.org/abs/2612.32768) · PhysLift: Monocular 3D Tennis Trajectory Reconstruction with Event-Conditioned Physical Constraints · cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.32769](https://arxiv.org/abs/2612.32769) · Extreme Face Super-Resolution via Restoration-Oriented Prior Representation Learning · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32770](https://arxiv.org/abs/2612.32770) · WhereNext: A Benchmark for Question-Guided 6-DoF Viewpoint Prediction · cs.CV, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.32773](https://arxiv.org/abs/2612.32773) · NeSyKC: Neurosymbolic Knowledge Compilation For Lifelong Learning Embodied Agents · cs.LG, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32775](https://arxiv.org/abs/2612.32775) · Keep What the Answer Needs: Visual Variational Token Compression for Vision-Language Models · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-23 · [2612.32776](https://arxiv.org/abs/2612.32776) · Shannon's Ruler: Measuring Learnable Structure in Data · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32777](https://arxiv.org/abs/2612.32777) · Targeted Trajectory Repair for Failure-Aware Demonstration Augmentation · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32778](https://arxiv.org/abs/2612.32778) · On-Demand Feed-Forward 4D Gaussian Splatting · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32780](https://arxiv.org/abs/2612.32780) · What Does the Latent Space of a Weight-Space Foundation Model Support? · cs.LG, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32781](https://arxiv.org/abs/2612.32781) · ChangeJEPA: Learning and Planning in the Space of Changes · cs.RO, cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32783](https://arxiv.org/abs/2612.32783) · Links Are Tokens as Nodes Are: Incidence-Graph Transformers with Editable Walk Encodings for Link Prediction · cs.LG, cs.AI, cs.SI · [код](https://github.com/cctien/vephormer) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32787](https://arxiv.org/abs/2612.32787) · When More Reveals No More: Keeping More Data Does Not Necessarily Answer More Educational Questions · cs.HC · oai
+- 2026-12-22 · [2612.32788](https://arxiv.org/abs/2612.32788) · Spatial Context Sensitivity after RLVR in Small Vision-Language Models · cs.CV · oai
+- 2026-12-22 · [2612.32789](https://arxiv.org/abs/2612.32789) · Do XAI Metrics Agree in Digital Pathology? A Cross-Dataset Study of Explainer Evaluation in Clinically Relevant Histology Models · cs.CV, cs.AI · oai
+- 2026-12-22 · [2612.32790](https://arxiv.org/abs/2612.32790) · TIDE: Temporal Intervention-Guided Disentangled Evidence Distillation for Offensive Video Understanding · cs.CV, cs.LG · oai
+- 2026-12-22 · [2612.32791](https://arxiv.org/abs/2612.32791) · Look Before You Code: Visual Priors for Agentic Image Generation · cs.CV, cs.AI · oai
+- 2026-12-22 · [2612.32792](https://arxiv.org/abs/2612.32792) · Not All Pixels Cost the Same: Vision Encoder Type Governs the Text-vs-Image Trade-off in Coding Tasks · cs.CV, cs.SE · oai
+- 2026-12-22 · [2612.32793](https://arxiv.org/abs/2612.32793) · Potato-Glow: Utilizing Glow for Vision-Based Anomaly Detection in an Industrial Context: A Comparative Benchmarking Approach · cs.CV · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.32794](https://arxiv.org/abs/2612.32794) · Person Detection from a GenX320 Event Camera on a Cortex-M7: In-Sensor Processing and Event-Driven Execution · cs.CV, cs.AI, eess.IV · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.32795](https://arxiv.org/abs/2612.32795) · FPV-Hands: Lens-Aware, Temporally Smooth 3D Hand Tracking for Egocentric Video · cs.CV · oai
+- 2026-12-22 · [2612.32796](https://arxiv.org/abs/2612.32796) · How Should We Loop a Video Diffusion Transformer? · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32797](https://arxiv.org/abs/2612.32797) · How Many Training Runs Are Enough? Certifying Group-Disparity Decisions in Stochastic Recommenders · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32801](https://arxiv.org/abs/2612.32801) · Spatially-Localized Implicit Manifold for Manufacturable Shape Optimization · cs.LG, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32802](https://arxiv.org/abs/2612.32802) · ISL-Connect: A Large-Scale Real-World Indian Sign Language Dataset Collected from Deaf Signers · cs.CV, cs.HC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32805](https://arxiv.org/abs/2612.32805) · GEMS: Geometry-Enhanced Modeling and Sampling for HOI Video Generation · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32809](https://arxiv.org/abs/2612.32809) · Hyperparameter Transfer for Muon under CompleteP: Width, Depth, and Training Length at Small Scale · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32815](https://arxiv.org/abs/2612.32815) · VIOLIN: Variational Perturbation Exploration with Latent Diffusion for Graph Out-of-Distribution Detection · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-24 · [2612.32816](https://arxiv.org/abs/2612.32816) · Mixture of Primitives: Fine-Grained Expert Sharing for Generative Visual Perception in Unified Multimodal Models · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32819](https://arxiv.org/abs/2612.32819) · Modulating LLM Behavioral Preferences by Reweighting Just a Few Weights · cs.LG, cs.CL, cs.CY · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32822](https://arxiv.org/abs/2612.32822) · When Is Interaction Order Identifiable? · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32824](https://arxiv.org/abs/2612.32824) · FinBACE: Branch-Aware Credit Assignment for Evidence Seeking in Financial Risk Investigations · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32827](https://arxiv.org/abs/2612.32827) · When Do Hierarchical Models Work in Panel Time Series? A Noise-Corrected Diagnostic and Validation Benchmark · stat.ME, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32829](https://arxiv.org/abs/2612.32829) · ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32831](https://arxiv.org/abs/2612.32831) · AutoNN-DIC: A Unified Neural Field for Temporal Tracking and Stereo Matching in Digital Image Correlation · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-25 · [2612.32833](https://arxiv.org/abs/2612.32833) · Efficient-Coding-Inspired Regularization Improves Domain-Incremental Learning in Small Networks · cs.LG, cs.NE · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32834](https://arxiv.org/abs/2612.32834) · LoopPrune: Evolutionary Module Selection with Iterative Execution for Efficient Large Language Model Compression · cs.CL, cs.AI, cs.LG, cs.NE · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32835](https://arxiv.org/abs/2612.32835) · GLARE-Face: Global-to-Local DINO-Guided Visual Autoregressive Blind Face Restoration · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32837](https://arxiv.org/abs/2612.32837) · Finite Energy and Unbounded Cumulative Reward in Sequential Decision-Making with Paid Observations · cs.LG · [код](https://github.com/koffka-lab/finite-energy-paid-observations) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32838](https://arxiv.org/abs/2612.32838) · FedAHZO: Module-Aware Federated Fine-Tuning without Backbone Backpropagation · cs.DC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32840](https://arxiv.org/abs/2612.32840) · A prevention-repair framework for individual chicken tracking using adaptive detection selection and dynamic identity reconnection · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32842](https://arxiv.org/abs/2612.32842) · Stale Cache Weakens Live Safety Interventions · cs.LG, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32843](https://arxiv.org/abs/2612.32843) · How Much Source Data Does Distribution Matching Need? · cs.CV, cs.AI, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-23 · [2612.32852](https://arxiv.org/abs/2612.32852) · Cross-View Prototype Calibration via Reciprocal Cyclic Transitions for Incomplete and Noisy Multi-View Clustering · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32854](https://arxiv.org/abs/2612.32854) · AMGF3D: Adaptive Multi-scale Gated Fusion for Robust Indoor RGB-D 3D Object Detection · cs.CV · [код](https://github.com/UTSA-VIRLab/AMGF3D) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32856](https://arxiv.org/abs/2612.32856) · A Unified Dissipative Observer Framework for Dynamic State Estimation of Soft Continuum Robots · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-24 · [2612.32857](https://arxiv.org/abs/2612.32857) · Linear-Time Generative Inference in Neural Probabilistic Circuits · cs.LG, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32859](https://arxiv.org/abs/2612.32859) · Density-Aware Policy Adaptation for Reference-Guided Whole-Body Loco-Manipulation · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32860](https://arxiv.org/abs/2612.32860) · Sharp $L^2$ approximation by shallow $∖text{ReLU}^k$ networks in isotropic Sobolev spaces · math.NA, cs.LG, cs.NA · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32862](https://arxiv.org/abs/2612.32862) · OrdiGrad: Ordinal Gradient Surgery for Multi-Objective Optimization with Ordinal Preferences · cs.LG, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32863](https://arxiv.org/abs/2612.32863) · Non-Player Track Removal Using Group-Level Spatial and Motion Features for Multi-Object Tracking in Sports Videos · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-24 · [2612.32866](https://arxiv.org/abs/2612.32866) · ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32872](https://arxiv.org/abs/2612.32872) · TVTS: Learning Time-Varying Dynamics and Directed Cross-Variable Dependencies for Multivariate Time Series Forecasting · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32873](https://arxiv.org/abs/2612.32873) · Ultrasonic Tomography of Geomaterials with Adaptive Regularization and Change-Point Pooling · cs.CE · oai
+- 2026-12-22 · [2612.32876](https://arxiv.org/abs/2612.32876) · Security Challenges and Malicious Skills in AI Agent Ecosystems · cs.CR, cs.AI, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-24 · [2612.32877](https://arxiv.org/abs/2612.32877) · FedCoCA: Modeling Label Co-occurrence with Conditional Probabilities for Federated Multi-Label Active Learning · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32879](https://arxiv.org/abs/2612.32879) · Splat in Place: Point-Pinned Gaussians for 3D Point Cloud Segmentation · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32883](https://arxiv.org/abs/2612.32883) · VeriWeb-RL: Agentic Reinforcement Learning for Multimodal Web Generation with Verifiable Rewards · cs.LG, cs.AI, cs.MM · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32884](https://arxiv.org/abs/2612.32884) · One-Pass Certified and Adaptive Network Intrusion Detection under Cost-Weighted Threat Models · cs.CR, cs.AI, cs.CY · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32885](https://arxiv.org/abs/2612.32885) · Energy-Optimal Test-Time Scaling: Latency vs. Power Tradeoffs in Sequential and Parallel Scaling · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32887](https://arxiv.org/abs/2612.32887) · Appearance and Structure-aligned Image Generation For Domain Adaptive Object Detection · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32888](https://arxiv.org/abs/2612.32888) · Code2Anything: Agent Harness and World Model Co-Evolution · cs.AI, cs.CV · [код](https://github.com/AIGeeksGroup/Code2Anything) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32889](https://arxiv.org/abs/2612.32889) · ViT4CD: A Simple Baseline for Change Detection with Frozen Vision Transformers · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32891](https://arxiv.org/abs/2612.32891) · InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32892](https://arxiv.org/abs/2612.32892) · Rethinking Data Generation for Long-Horizon Tool Calling · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32895](https://arxiv.org/abs/2612.32895) · Traceback to the Future: What Logs Add to LLM-Based Root-Cause Localization · cs.SE, cs.AI, cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32898](https://arxiv.org/abs/2612.32898) · IF-Merge: Model Merging with Iterative Function-Space Feedback · cs.LG, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32899](https://arxiv.org/abs/2612.32899) · Not Every ROI Is Reliable Evidence: Graph-Guided Counterfactual Calibration for Medical Hallucination Mitigation in Multimodal Large Language Models · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32901](https://arxiv.org/abs/2612.32901) · CLAMP predicts knockdown responses across cell types from gene attributes and prior measurements · q-bio.GN, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32905](https://arxiv.org/abs/2612.32905) · Mind the Space: Benchmarking Spatial State Evolution in Video World Models · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32906](https://arxiv.org/abs/2612.32906) · PeerCoT: Structured Multi-Agent Chain-of-Thought Collaboration for Error Localization in LLM Reasoning · cs.MA · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32908](https://arxiv.org/abs/2612.32908) · HADDS-Net: Hybrid Attention-based Dual-Branch Dynamically Self-distilled Network for Knee-OsteoArthritis Grading · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-23 · [2612.32909](https://arxiv.org/abs/2612.32909) · Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32910](https://arxiv.org/abs/2612.32910) · eTransUNet: Enhancing Encoder-Decoder Segmentation with Progressive Transformers and Adaptive Attention Mechanism · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32913](https://arxiv.org/abs/2612.32913) · Train Harder, Transfer Easier: Hidden Force-Regime Coverage in Contact-Rich Bimanual Extraction · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32919](https://arxiv.org/abs/2612.32919) · Frequency and Structure Analysis of Black-Box Adversarial Perturbations for Object Detection · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32922](https://arxiv.org/abs/2612.32922) · Survey of AI and Security in FPGA-Enabled Systems: Instrument, Hosted Asset, and Guardian · cs.CR, cs.AR · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32926](https://arxiv.org/abs/2612.32926) · GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32927](https://arxiv.org/abs/2612.32927) · Exposure-Gated Logit Standardization for Non-IID Test-Time Adaptation of Vision-Language Models · cs.CV, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32929](https://arxiv.org/abs/2612.32929) · Complementing morphometric learning with a frozen MRI foundation model for brain age estimation · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32931](https://arxiv.org/abs/2612.32931) · MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates · cs.LG, cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32933](https://arxiv.org/abs/2612.32933) · Reinforcement Learning for Music Generation with Pairwise Reward Modeling · cs.SD, cs.LG, eess.AS · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32935](https://arxiv.org/abs/2612.32935) · A Dataset for Surface Defect Segmentation in Optical Communication Devices · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-24 · [2612.32937](https://arxiv.org/abs/2612.32937) · TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32939](https://arxiv.org/abs/2612.32939) · Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models · cs.LG, cs.AI, cs.HC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32942](https://arxiv.org/abs/2612.32942) · Quantize Dynamics, Not States: Tangent-Preserving Quantization for Video Diffusion Transformers · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-24 · [2612.32943](https://arxiv.org/abs/2612.32943) · A Shared Causal Interface for Variable Binding Across Language Model Architectures · cs.CL, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32944](https://arxiv.org/abs/2612.32944) · Do age effects in child language replicate across CHILDES corpora? Replicated versus pooled training data for a neural MLU norm · cs.CL · [код](https://github.com/emmaalkubaisi-star/childes-age-effects) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32946](https://arxiv.org/abs/2612.32946) · PORT: Plug-In Capability Transfer Across Model Families · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32947](https://arxiv.org/abs/2612.32947) · Blame Laundering: Log Deletion Attacks on Multi-Agent Failure Attribution · cs.CR, cs.CL · [код](https://github.com/Jiajun-Jiao/BlameLaundering) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32948](https://arxiv.org/abs/2612.32948) · Multiplayer Lotteries Without Advanced Cryptography · cs.CR, cs.DC, cs.GT, cs.LO, econ.GN, q-fin.EC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32949](https://arxiv.org/abs/2612.32949) · HepSIFT links clonal evidence in hepatocellular carcinoma to single-cell classification and drug-associated expression changes · cs.CE · oai
+- 2026-12-22 · [2612.32950](https://arxiv.org/abs/2612.32950) · JERA: Judgment-Guided Evidence Routing and Arbitration for Streaming Video Understanding · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32951](https://arxiv.org/abs/2612.32951) · EvoPart: An Open, Lightweight, and Strong Hypergraph Partitioner Evolved with LLM Coder · cs.AI, cs.AR · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32954](https://arxiv.org/abs/2612.32954) · RADAR-Fuse: Beyond Ensemble Consensus via Disagreement-Aware Fusion of Pathology Foundation Models · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32956](https://arxiv.org/abs/2612.32956) · Sequential inference for Riemannian optimization via stochastic gradient descent · stat.ML, cs.LG, stat.ME · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32957](https://arxiv.org/abs/2612.32957) · PBFL-OP: Personalized Behavioral Federated Learning for Outcome Prediction in ABA Therapy · cs.LG, cs.CR · [код](https://github.com/aaallami/PBFL-OP) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32959](https://arxiv.org/abs/2612.32959) · Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review · cs.HC, cs.AI, cs.CL, cs.CY · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32962](https://arxiv.org/abs/2612.32962) · Revisiting Project Experience for Organizational Learning: A Temporally Constrained Multimodal Retrieval Framework · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32963](https://arxiv.org/abs/2612.32963) · From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams · cs.HC, econ.GN, q-fin.EC · oai
+- 2026-12-22 · [2612.32964](https://arxiv.org/abs/2612.32964) · Zero-Shot Cross-Lingual Face-Voice Association from Few Training Identities · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32968](https://arxiv.org/abs/2612.32968) · DiTCloak: Protecting Facial Privacy Against Personalized Text-to-Image Diffusion Transformers via Unlearnable Examples · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32971](https://arxiv.org/abs/2612.32971) · ViMELD: Vietnamese Multi-view Enhanced Legal Decoupling Framework for Legal Document Retrieval · cs.IR, cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32973](https://arxiv.org/abs/2612.32973) · Stress testing clinical time-series prediction models under missing data: retained discrimination does not ensure reliable risk probabilities · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32974](https://arxiv.org/abs/2612.32974) · Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding · cs.RO, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32977](https://arxiv.org/abs/2612.32977) · Intent-Aware Selective Correction for Frozen Vision-Language-Action Policies · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32978](https://arxiv.org/abs/2612.32978) · Measuring the Influence of Additional Data: Asymptotics of Posterior Loss Covariance and Variance in Singular Models · cs.LG, stat.ML · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32980](https://arxiv.org/abs/2612.32980) · RadarAgent: Agentic Tool Utilization for Radar-to-Language Understanding · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32981](https://arxiv.org/abs/2612.32981) · A Fast Multiport Parasitic Extraction Method for Printed Circuit Boards in Power Converters · cs.CE · oai
+- 2026-12-22 · [2612.32982](https://arxiv.org/abs/2612.32982) · ALWM: Accessible Latent World Modeling for Video Event Prediction · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32987](https://arxiv.org/abs/2612.32987) · Structure-aware Compression Diffusion Models · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32995](https://arxiv.org/abs/2612.32995) · The One and the Many: Polynomial-Time Shadow Tomography · quant-ph, cs.IT, cs.LG, math.IT · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.32998](https://arxiv.org/abs/2612.32998) · From Black-Box Power Laws to Geometric First Principles: Deriving Neural Scaling Laws via Dynamic Extremum Mapping and Null-Space Capacity · cs.LG, cs.NE · [код](https://github.com/ShengjianChen0524/Dynamic-Extremum-Mapping) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33002](https://arxiv.org/abs/2612.33002) · Towards Safer Large Vision Language Models via Agentic Unsafe Intent Clarification · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33003](https://arxiv.org/abs/2612.33003) · Expanding Language Models: An Alternative Path for Test-Time Scaling · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33010](https://arxiv.org/abs/2612.33010) · BenchPress: Evaluation Planning with Cognitive-Ability Tags Aligned to LLM Benchmark Score Patterns · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33015](https://arxiv.org/abs/2612.33015) · PRICE: Propagation-Risk-Informed Dynamic Diffusion Caching under Exact Compute Budgets · cs.CV · [код](https://github.com/Westlake-AGI-Lab/PRICE) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33016](https://arxiv.org/abs/2612.33016) · Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33018](https://arxiv.org/abs/2612.33018) · 360FST: Fusing Spherical and Style LoRAs for Stylized 360-Degree Panoramic Image Generation · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33022](https://arxiv.org/abs/2612.33022) · Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective · cs.LG, cs.AI · [код](https://github.com/MetaEvo/MT-L2S) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33025](https://arxiv.org/abs/2612.33025) · EvoVAD: Data-Centric Recursive Self-Improvement for Video Anomaly Detection · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33026](https://arxiv.org/abs/2612.33026) · A Radical Is Where It Sits: Slot-Bound Visual-Structural Modeling for Zero-Shot Chinese Character Recognition · cs.CV · [код](https://github.com/ZhangDataLab/IDS-AAD) · oai · [раньше](2026-12-20.md)
+- 2026-12-24 · [2612.33028](https://arxiv.org/abs/2612.33028) · Collaborative Embodied Question Answering via Scene-Graph Augmented Memory Probing · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33029](https://arxiv.org/abs/2612.33029) · ShiftBench: Why the Type of Shift Matters in Continual Reinforcement Learning · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33031](https://arxiv.org/abs/2612.33031) · BVHMesh: Face-First Mesh Generation on a Bounding Volume Hierarchy · cs.CV, cs.GR · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33032](https://arxiv.org/abs/2612.33032) · Proactive Machine Unlearning · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33033](https://arxiv.org/abs/2612.33033) · EndoNav-RSI: Decision-Level Attribution of Autonomy in Self-Improving Robotic Endoscopy · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33034](https://arxiv.org/abs/2612.33034) · Sader at FinReason Cup 2026: Exact Financial Computation and Audit Verification from Structured Evidence · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33036](https://arxiv.org/abs/2612.33036) · MSS-Trans-Net: Multitask semi-supervised learning with transformer-based network for breast cancer diagnosis in ultrasound scans · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33037](https://arxiv.org/abs/2612.33037) · From Undersampled to Diagnostic: Flow-Translated Embeddings for Knee Pathology Classification in Accelerated MRI · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33038](https://arxiv.org/abs/2612.33038) · AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory · cs.CL, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33040](https://arxiv.org/abs/2612.33040) · SpecuSpace: A Controlled Benchmark for Spatial Reasoning with Mirror Reflections · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33043](https://arxiv.org/abs/2612.33043) · Efficient Calibration via Rejection Sampling · cs.LG, cs.AI · [код](https://github.com/yahelu/Efficient-Calibration-via-Rejection-Sampling) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33044](https://arxiv.org/abs/2612.33044) · High-Dimensional Wide-Layer Asymptotics and Error-Driven Spectral Evolution of Hidden-Layer Eigen-Representations in Neural Networks · stat.ML, cs.LG, math.ST, stat.TH · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33048](https://arxiv.org/abs/2612.33048) · Federated Optimization over Asymmetric Links via Bandwidth-Aware Randomized Direction Assignment · cs.LG, math.OC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33049](https://arxiv.org/abs/2612.33049) · MUUNE: Towards Fine-Grained Full-Song Music Retrieval with Multimodal Large Language Models · cs.SD, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33050](https://arxiv.org/abs/2612.33050) · FisherAcc: Minute-Scale Full-Parameter Empirical Fisher Eigenspaces for 550B LLMs · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33052](https://arxiv.org/abs/2612.33052) · CLEAR: Combining Scene Changes and Action Trajectories for Robot Control · cs.RO, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33053](https://arxiv.org/abs/2612.33053) · From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses · cs.AI, cs.SE · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33055](https://arxiv.org/abs/2612.33055) · Differential Radiation Observations Enable Decoupling of Absorption and Scattering in Water · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33056](https://arxiv.org/abs/2612.33056) · Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics · cs.AI, cs.LG, cs.SE · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33059](https://arxiv.org/abs/2612.33059) · Co-Founding with AI: A Longitudinal Study of LLM-Supported Entrepreneurial Decision Making During E-Commerce Launch · cs.HC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33061](https://arxiv.org/abs/2612.33061) · CABM: Efficient Concept Augmentation for Interpretable Deep Models · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33064](https://arxiv.org/abs/2612.33064) · GenEAES: A Framework for Generative Explainable Essay Scoring using Reinforcement Learning · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33067](https://arxiv.org/abs/2612.33067) · Learning to Allocate: What Should We Predict? · math.OC, cs.LG, stat.ML · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33068](https://arxiv.org/abs/2612.33068) · VERDICT: Unleashing Cross-Method Complementarity for Spatio-Temporal Video Grounding through Debate · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33069](https://arxiv.org/abs/2612.33069) · EvUBody: Resolving Kinematic Ambiguity in Event-Assisted Joint Upper-Body and Hand Reconstruction · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33070](https://arxiv.org/abs/2612.33070) · TrustCut: Heterophily-Aware Trusted NCut for Attributed Graph Clustering (Full Paper) · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33075](https://arxiv.org/abs/2612.33075) · Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization · cs.LG, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33076](https://arxiv.org/abs/2612.33076) · All-amplitude modulation in a joint Fourier-Spatial optical convolutional neural network for multi-task classification · cs.CV, cs.AI, physics.optics · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33079](https://arxiv.org/abs/2612.33079) · How Much Is Inferred? Measuring Lexically-Grounded Inferential Distance in Datasets and Models · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33081](https://arxiv.org/abs/2612.33081) · Information compartmentalization and decision-process modeling in a multi-agent organizational simulation · cs.MA, econ.GN, math.OC, q-fin.EC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33087](https://arxiv.org/abs/2612.33087) · DiagMIL: Uncertainty-Gated Coarse-to-Fine Multi-Resolution MIL for WSI Diagnosis · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33088](https://arxiv.org/abs/2612.33088) · Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-25 · [2612.33089](https://arxiv.org/abs/2612.33089) · Transformers Are Hard for Machines, Not Only for Circuits · cs.CC, cs.LG, stat.ML · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33090](https://arxiv.org/abs/2612.33090) · Become a MindReadAR: Improving Shared Mental Models during AR-HRC through Epistemically Informed AR Guidance · cs.RO, cs.HC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33093](https://arxiv.org/abs/2612.33093) · Before, After, and Four Years On: How ChatGPT Changed Global and Sri Lankan IT Careers (2022-2026) · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33094](https://arxiv.org/abs/2612.33094) · Frontier vision-language models match specialised models on chest X-rays and locate findings better · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33100](https://arxiv.org/abs/2612.33100) · ScenePress: Fast, Low-Cost, Simulation-Ready Indoor Worlds from Lightweight LLMs · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33102](https://arxiv.org/abs/2612.33102) · DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing · cs.CV, cs.AI, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33103](https://arxiv.org/abs/2612.33103) · Linguistic Continual Learning for Video Anomaly Detection · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33108](https://arxiv.org/abs/2612.33108) · Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analysis · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33114](https://arxiv.org/abs/2612.33114) · AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3 · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33119](https://arxiv.org/abs/2612.33119) · New Ways to Construct Graph Neural Networks from Variational Models and Control Approaches · math.NA, cs.CE, cs.NA · oai
+- 2026-12-22 · [2612.33133](https://arxiv.org/abs/2612.33133) · Socratic Elenchus-Inspired Multi-Agent Debate for Mitigating Hallucinations in Large Language Models · cs.CL, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33139](https://arxiv.org/abs/2612.33139) · StreamEmo: A Benchmark for Multimodal Streaming Emotion Understanding · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33140](https://arxiv.org/abs/2612.33140) · Which Layer Said It? Text Attribution and Evidence Selection in Video Question Answering · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33143](https://arxiv.org/abs/2612.33143) · Recall Is Not Enough: Two Small-Scale Diagnostics of Unprompted Personal-Memory Use in LLMs · cs.LG, cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33147](https://arxiv.org/abs/2612.33147) · An Open-Source Simulator of Random Noise Attacks on Velodyne VLP-16 and VLP-32C LiDARs · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33148](https://arxiv.org/abs/2612.33148) · Logo Is All You Need? Shortcut Learning and Score Inflation in Preference-Tuned Video Evaluators · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-24 · [2612.33157](https://arxiv.org/abs/2612.33157) · Colluding Under Peer Pressure: Corrupting and Admonishing Influence in Small Multi-Agent LLM Swarms · cs.MA, cs.AI · oai
+- 2026-12-22 · [2612.33158](https://arxiv.org/abs/2612.33158) · ReFT: Recursive Reconstruction of Parametric Feature Trees from B-Rep Models · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33163](https://arxiv.org/abs/2612.33163) · Continuous Syndrome Forensics for Proactive Image Manipulation Localization and Reconstruction · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33164](https://arxiv.org/abs/2612.33164) · Multi-Hop Semantic Association-based Adversarial Attack and Defense Method for Natural Language Processing Systems · cs.CL, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33166](https://arxiv.org/abs/2612.33166) · Image Moments for Digital Pathology: Evaluating Tchebichef Moments as Robust Features for Breast Cancer Histopathology · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33168](https://arxiv.org/abs/2612.33168) · From Digits to Operands: The Granularity of Information Routing in Transformer Arithmetic · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33169](https://arxiv.org/abs/2612.33169) · Experimental Study of Trajectory Planning for Positional Accuracy in Delta Parallel Robot · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33171](https://arxiv.org/abs/2612.33171) · PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute? · cs.AI, cs.LG · [код](https://github.com/jiaruixuan/PostTrainBench-Pro) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33173](https://arxiv.org/abs/2612.33173) · Validating LLM Occupant Agents Against Measured Behavior, Load, and Dynamic-Pricing Demand Response · cs.HC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33178](https://arxiv.org/abs/2612.33178) · Diagnosing Information Dependence in Time-Series--Text Alignment · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33179](https://arxiv.org/abs/2612.33179) · An Efficient One-Shot Federated Medical Imaging via Variational Inference Parametric Feature Transfer · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33182](https://arxiv.org/abs/2612.33182) · From Below Random to Safe RL Rewards: Failure Modes and Calibration Thresholds of Small GRPO Judges · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33186](https://arxiv.org/abs/2612.33186) · Reasoning about Human Behaviour in Robotic Systems · cs.RO, cs.SE, cs.SY, eess.SY · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33187](https://arxiv.org/abs/2612.33187) · Learning to Measure: Differentiable Feature Networks for Physical Signals · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33193](https://arxiv.org/abs/2612.33193) · A Multi-Signal Dataset for Evaluating Real-World Photographs: Human Preferences, Automatic Metrics, and Platform Interactions · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33194](https://arxiv.org/abs/2612.33194) · Beyond OOD: Evaluating Large Foundation Models via Out-of-World Distribution · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33195](https://arxiv.org/abs/2612.33195) · MapMT: Boosting Label Efficiency of Vectorized HD Map Construction via Semi-Supervised Learning · cs.CV, cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33196](https://arxiv.org/abs/2612.33196) · Integrity Monitoring for GNSS Precise Positioning with Ambiguity Resolution · cs.RO, stat.AP · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33198](https://arxiv.org/abs/2612.33198) · Rethinking Tokenization for Discrete Diffusion Language Models · cs.LG, cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33199](https://arxiv.org/abs/2612.33199) · SpecGround: Agentic Visual Grounding via Dual-Graph Reasoning and Spectral Candidate Modeling · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33201](https://arxiv.org/abs/2612.33201) · Input-Output Koopman Modeling and Predictive Control of a Pneumatic Artificial Muscle · eess.SY, cs.RO, cs.SY · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33203](https://arxiv.org/abs/2612.33203) · LoRASweep: Selective Post-Revocation Backdoor Recovery for Federated LoRA under Secure Aggregation · cs.CR, cs.AI, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33208](https://arxiv.org/abs/2612.33208) · Learning Fine-Grained Class-Aware Background Modeling for Point-Supervised Temporal Action Localization · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33210](https://arxiv.org/abs/2612.33210) · PlotTwist: Deception-Aware Reasoning in Visual Riddles · cs.CV, cs.AI, cs.CL · [код](https://github.com/ASDAFI/PlotTwist) · [код](https://huggingface.co/datasets/AliSadafi) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33213](https://arxiv.org/abs/2612.33213) · Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33224](https://arxiv.org/abs/2612.33224) · Beyond VC Dimension: Sequential Prediction with Abstention under Adaptive Injections · stat.ML, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33228](https://arxiv.org/abs/2612.33228) · How should experience act? Adaptive experience binding for agent self-evolution · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33231](https://arxiv.org/abs/2612.33231) · HALO: Hybrid Attention-Linear Block Diffusion Language Models · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33242](https://arxiv.org/abs/2612.33242) · What a Decoy Must Survive: Deception Handling and Finding Checks in Open-Source AI Attack Frameworks · cs.CE, cs.CR · [код](https://github.com/Drix10/what-a-decoy-must-survive) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33247](https://arxiv.org/abs/2612.33247) · A Stochastic Quadratic Penalty Method for Constrained Optimization · math.OC, cs.LG, stat.ML · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33249](https://arxiv.org/abs/2612.33249) · DeltaPass: Measuring How Weight Updates Interact · cs.LG, cs.NA, math.NA · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33250](https://arxiv.org/abs/2612.33250) · VDGS: Improving Fidelity in Fast 3D Gaussian Splatting Training via Virtual Densification · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33252](https://arxiv.org/abs/2612.33252) · Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33253](https://arxiv.org/abs/2612.33253) · NoteVLA: Vision Language Models That Take Notes for Non-Markovian Manipulation Tasks · cs.CV, cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33258](https://arxiv.org/abs/2612.33258) · The Heavy Tail Behavior of Adam: Sharp Rates and a Phase Transition at $p=6/5$ · cs.LG, math.OC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33261](https://arxiv.org/abs/2612.33261) · AIDA automates multi-part CAD assembly geometric design from open-ended functional intent · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33263](https://arxiv.org/abs/2612.33263) · CounterSign: Selective Correction of Object Hallucinations in Large Vision-Language Models Using Internal Signals · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33266](https://arxiv.org/abs/2612.33266) · SSP: Self-Speculative Prefill · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33267](https://arxiv.org/abs/2612.33267) · QMemBench: Benchmarking Query-Conditioned Agent Memory for Personalized E-Commerce · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33269](https://arxiv.org/abs/2612.33269) · RITE: Reference Interrupts for Time-Critical Evasion in Humanoids · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33271](https://arxiv.org/abs/2612.33271) · MatVLA: Material Knowledge to Action in Vision-Language-Action Models · cs.RO, cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33277](https://arxiv.org/abs/2612.33277) · Edited, Rejected, Remembered: Conversation and Photo Editing with Generative AI in Everyday Remembering · cs.HC · oai
+- 2026-12-22 · [2612.33280](https://arxiv.org/abs/2612.33280) · Online Optimization for Randomized Network Resource Allocation with Long-Term Constraints · stat.ML, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33284](https://arxiv.org/abs/2612.33284) · Lagrange: Topology-Aware Compilation and Adaptive Contact-Pool Isolation for Heterogeneous GPU Robot Learning · cs.RO, cs.LG · [код](https://github.com/PoirotJin/Lagrange) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33286](https://arxiv.org/abs/2612.33286) · Defending LLM Agents That Write to Industrial Controllers · cs.CR, cs.AI, cs.SE, cs.SY, eess.SY · [код](https://github.com/veyselalevcan/ot-agent-security) · oai · [раньше](2026-12-20.md)
+- 2026-12-25 · [2612.33287](https://arxiv.org/abs/2612.33287) · Generative Co-Evolution: Rethinking Weakly-Supervised Video Highlight Detection in the MLLM Era · cs.CV, cs.AI, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33288](https://arxiv.org/abs/2612.33288) · ConvSeqBoost: A CNN-LSTM-AdaBoost Framework for Binary Respiratory Diagnosis-Label Prediction and Shortcut Auditing on ICBHI 2017 · cs.LG, cs.SD · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33290](https://arxiv.org/abs/2612.33290) · Fusing Audio-Text Models with Large Language Models for Multimodal Depression Screening · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33292](https://arxiv.org/abs/2612.33292) · Witnessing AI Execution: Location Assurance for Datacentre Workloads · cs.CR, cs.CY, cs.DC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33294](https://arxiv.org/abs/2612.33294) · PATHOS-TTS: Path-Specific Causal Emotion Editing Through Instruction Planning and Native Acoustic Conditioning · cs.SD · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33295](https://arxiv.org/abs/2612.33295) · Personalization in the Age of Large Models · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33296](https://arxiv.org/abs/2612.33296) · Ambiguity as Interface: Deferring Commitment in Generative Authoring · cs.HC · oai
+- 2026-12-22 · [2612.33297](https://arxiv.org/abs/2612.33297) · Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33299](https://arxiv.org/abs/2612.33299) · Spatiotemporal Responses Guide Diffusion Transformer Editing · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33300](https://arxiv.org/abs/2612.33300) · A Checkpoint Study, Beyond the Reward: How RLVR Drives Extreme Ratings and Longer Reasoning in Olmo 3 · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33301](https://arxiv.org/abs/2612.33301) · QADA: Quality-Aware Data Augmentation for Verilog Code Generation · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33305](https://arxiv.org/abs/2612.33305) · An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33307](https://arxiv.org/abs/2612.33307) · GateMark: Protection-Aware Hierarchical Verification for Open-World Face-Swap Detection · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33308](https://arxiv.org/abs/2612.33308) · Uniformly Optimal Nonparametric Adjustment: A Complete Graphical Characterization · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33311](https://arxiv.org/abs/2612.33311) · ROAR: Random-Order Autoregressive Time Series Forecasting from a Visual Perspective · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33312](https://arxiv.org/abs/2612.33312) · SAFER-IE at CCL2026-MGBIE: Schema-Constrained Candidate Arbitration and Entity-Closed Relation Fusion · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33316](https://arxiv.org/abs/2612.33316) · Pre-Bottleneck Speaker Features with Face-Supervised LoRA for Face-Voice Association · cs.CV, cs.SD · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.33321](https://arxiv.org/abs/2612.33321) · AgentFS: Rethinking MicroVM Sandbox Filesystems for Stateful AI Agents · cs.DC, cs.OS · oai · [раньше](2026-12-14.md)
+- 2026-12-22 · [2612.33324](https://arxiv.org/abs/2612.33324) · CoverSVR: Coverage-Aware Slice-to-Volume Reconstruction for Adaptive Fetal MRI Acquisition · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33326](https://arxiv.org/abs/2612.33326) · Learning Soft Constraints from Reversed and Recoverable Preference Pairs · cs.CL, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33328](https://arxiv.org/abs/2612.33328) · JevRerank: Typed Decision Models as Reranking Agents in Information Retrieval · cs.IR · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33332](https://arxiv.org/abs/2612.33332) · WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33333](https://arxiv.org/abs/2612.33333) · Towards Bounded Continuous Concept Erasure in Text-to-Image Diffusion Models · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-23 · [2612.33336](https://arxiv.org/abs/2612.33336) · Why Closing the Modality Gap Hurts Cross-Modal Retrieval · cs.IR, cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33343](https://arxiv.org/abs/2612.33343) · When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models · cs.NE, cs.CL, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33346](https://arxiv.org/abs/2612.33346) · Beyond Isolated Models: Conflict-Aware Knowledge Reuse for Multimodal Depression Recognition · cs.HC, cs.AI, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33349](https://arxiv.org/abs/2612.33349) · Invisible Script: Language Identification Systems Do Not Recognise Hausa Written in Ajami · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33351](https://arxiv.org/abs/2612.33351) · Monitor More, Supervise Less: Cross-Modal Safety Monitoring for Omni-Models · cs.AI, cs.CR, cs.CY, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33353](https://arxiv.org/abs/2612.33353) · Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models · cs.CL, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33357](https://arxiv.org/abs/2612.33357) · DomainXiom: Auditable LLM Benchmarks for Closed Domains via Grounded Generation and Expert Interaction · cs.CL, cs.IR · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33358](https://arxiv.org/abs/2612.33358) · EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations · cs.LG, cs.CE, cs.NA, math.NA · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33359](https://arxiv.org/abs/2612.33359) · DINOv3.AVS: Aligning then Adapting DINOv3 with Modality-Customized Experts for Audio-Visual Segmentation · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-23 · [2612.33360](https://arxiv.org/abs/2612.33360) · OmniCone: Beyond Dense Depth with Compact Panoramic Geometry for Lightweight Omnidirectional Autonomous Flight · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-25 · [2612.33361](https://arxiv.org/abs/2612.33361) · Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery · cond-mat.mtrl-sci, cs.LG, physics.comp-ph · [код](https://github.com/Ky0Price/StageCrystal) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33364](https://arxiv.org/abs/2612.33364) · Democritus: Hierarchical Semantic Post-Training for World-Action Models · cs.RO, cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33366](https://arxiv.org/abs/2612.33366) · When Does Opponent Inference Hurt? Topology-Dependent Centroid Bias in Competing Diffusion Networks · eess.SP, cs.MA · [код](https://github.com/weiye9123/competing-networks-centroid-bias) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33367](https://arxiv.org/abs/2612.33367) · ViFlow-KV: Visual-Flow Guided KV Eviction For Multimodal Reasoning · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33368](https://arxiv.org/abs/2612.33368) · Trust-Region On-Policy Sparse Optimization for Pruning Reasoning Language Models · cs.LG, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33372](https://arxiv.org/abs/2612.33372) · FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks · cs.AI, cs.GR · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33374](https://arxiv.org/abs/2612.33374) · AG-SDM: Aquascape generation based on stable diffusion model with low-rank adaptation · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33377](https://arxiv.org/abs/2612.33377) · Does Code-Mixed Training Data Help? A Size-Matched Study of Hausa Sentiment Classification · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33378](https://arxiv.org/abs/2612.33378) · W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents · cs.AI, cs.SE · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33381](https://arxiv.org/abs/2612.33381) · Pushing the Stencil Frontier with Repurposed Tensor Memory · cs.DC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33382](https://arxiv.org/abs/2612.33382) · TS-Encoder: Target-Speaker-Aware Speech Encoding for Speech LLMs in Overlapping Speech · cs.SD · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33383](https://arxiv.org/abs/2612.33383) · NexKV: Cost-Efficient Long-Context LLM Serving with SmartNIC-Based Context Memory Storage · cs.OS, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33386](https://arxiv.org/abs/2612.33386) · Subsurface Model Programming: How a Language Model Relates Reservoir Heterogeneity to Well Responses · cs.CE · [код](https://github.com/syclong/llm-reservoir-physics) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33392](https://arxiv.org/abs/2612.33392) · VCDesign: Finite-Budget Intervention Design for Virtual Cells · cs.CE · oai
+- 2026-12-22 · [2612.33401](https://arxiv.org/abs/2612.33401) · Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33402](https://arxiv.org/abs/2612.33402) · ActView: Policy-Controlled Evidence Exposure for Knowledge Graph Agents · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33403](https://arxiv.org/abs/2612.33403) · Overjet-1: A Multi-modal Generalist Vision-Language Model for Grounded Dental Image Understanding · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33405](https://arxiv.org/abs/2612.33405) · When Looping Breaks Benign Overfitting: Spectral Sharpening and Statistical Overthinking in Looped Transformers · stat.ML, cs.LG · [код](https://github.com/haonan-xiao/looped-overthinking) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33411](https://arxiv.org/abs/2612.33411) · Evidence First, Adapt Second: Selective Evidence-Guided Low-Rank Optimal Transport for Test-Time Adaptation of Vision-Language Models · cs.CV, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33415](https://arxiv.org/abs/2612.33415) · Theoretical Analysis of On-Policy Distillation: Generalization and Pass@k · cs.LG, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33416](https://arxiv.org/abs/2612.33416) · Escaping the All-Fail Dead Zone: On-Policy Self-Distillation for Agentic Abstention · cs.AI, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33417](https://arxiv.org/abs/2612.33417) · DeepVisualMath: Comprehensive Evaluation of Visual Mathematical Reasoning in Large Multimodal Models · cs.CV, cs.AI, cs.CL, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33419](https://arxiv.org/abs/2612.33419) · Diving in Pairs: Probing-Driven Injection for Difference Perception in MLLMs · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33421](https://arxiv.org/abs/2612.33421) · Large-scale Unified Integration and Structural Archive of Solid-State Electrolyte Databases Enabled by Retrieval-Augmented Generation (RAG) · cs.DB, cond-mat.mtrl-sci, cs.IR, cs.LG · [код](https://github.com/Iwakirito/sse-conductivity-pipeline) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33424](https://arxiv.org/abs/2612.33424) · M$^3$MoE: Multi-Level Routing Capacity Allocation for Extremely Sparse Multimodal MoE Inference · cs.AI, cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33432](https://arxiv.org/abs/2612.33432) · Interpretable classifiers teach a small language model to predict context-dependent perturbation response · cs.LG, cs.AI, q-bio.QM · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33434](https://arxiv.org/abs/2612.33434) · Online Assortment Optimization with Exposure and Choice Effects · stat.ML, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33436](https://arxiv.org/abs/2612.33436) · Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation · cs.RO · [код](https://github.com/SII-LiuLab/Demo2Eval) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33438](https://arxiv.org/abs/2612.33438) · Interpretable Function Approximation with Gaussian Processes in Value-Based Model-Free Reinforcement Learning · cs.LG · [код](https://github.com/matthjs/BachelorProject) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33443](https://arxiv.org/abs/2612.33443) · A Formative Evaluation of Techniques for Transparency and Trust in Computational Agents in Air Traffic Control · cs.HC, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33447](https://arxiv.org/abs/2612.33447) · FPD-KG: LLM-Scored Frontier Posterior Distillation for Efficient Knowledge Graph Question Answering · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33448](https://arxiv.org/abs/2612.33448) · GeneralMark: Residual-Guided Temporal Representation Learning for Generalized Audio Watermark Attribution · cs.LG, cs.SD · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33449](https://arxiv.org/abs/2612.33449) · Remember Before You Sharpen: Memory-Routed Test-Time Prompt Tuning for Calibrated VLMs · cs.CV · [код](https://github.com/HariseetharamG/CR-TPT) · oai · [раньше](2026-12-20.md)
+- 2026-12-23 · [2612.33451](https://arxiv.org/abs/2612.33451) · Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It? · cs.SE, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33453](https://arxiv.org/abs/2612.33453) · CoordFlow: Taming PCIe Contention Collapse via Time-Shared Link Scheduling for LLM Serving · cs.DC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33457](https://arxiv.org/abs/2612.33457) · Should We Let the LLM Decide? Diagnosing How Model Priors Bias Annotations and Downstream Estimates · cs.CL, cs.CY, stat.CO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33459](https://arxiv.org/abs/2612.33459) · An autoregressive latent world model for forecasting three-dimensional CO2 storage states between monitoring surveys · physics.geo-ph, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33462](https://arxiv.org/abs/2612.33462) · Structure as Code: Discovering Structural Design Strategies with Large Language Models · cs.CE · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33463](https://arxiv.org/abs/2612.33463) · A Contextual Updating Explanation for Entanglement and Bose-Einstein Statistics in Language · cs.CL, quant-ph · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33465](https://arxiv.org/abs/2612.33465) · Teleoperate What You See through Everyday Screens for Robot Manipulators · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33472](https://arxiv.org/abs/2612.33472) · No Single Recipe: Agentic Configuration Selection for Post-Training Vision-Language-Action Policies · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33476](https://arxiv.org/abs/2612.33476) · FisherQuant: Trajectory-Sensitive Low-Bit Quantization for Reasoning Models · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-23 · [2612.33478](https://arxiv.org/abs/2612.33478) · Wren: A 22k-Parameter Intelligibility Gate for Always-On Wearable Audio on a Microcontroller · cs.SD, eess.AS · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33482](https://arxiv.org/abs/2612.33482) · Score-Stratified Risk Control for Large Language Models under Distribution Shift · cs.CL, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-25 · [2612.33486](https://arxiv.org/abs/2612.33486) · EquiCert: Certifying Rank Reversals After Grading Revisions via Equality Archives · cs.CL, cs.AI, cs.CR, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33490](https://arxiv.org/abs/2612.33490) · Vision at the Edge of Compression · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33491](https://arxiv.org/abs/2612.33491) · Looped Virtual Cell · q-bio.QM, cs.LG · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.33494](https://arxiv.org/abs/2612.33494) · FFusion-ASNet: A Fourier-Fusion Dual-Branch Network With Architecture Search for Seismic Interpolation Across Large Contiguous Gaps · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33497](https://arxiv.org/abs/2612.33497) · PF-MPPI: A Sampling-Based Framework for Obstacle-Aware Target-Tracking in Cluttered Environments · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33499](https://arxiv.org/abs/2612.33499) · A short-context count model predicts the entropy estimate of a small transformer on BWT-blocked text · cs.LG, cs.CL, cs.IT, math.IT · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33503](https://arxiv.org/abs/2612.33503) · ContAff: Measuring Interaction Responsiveness in Contact-Aligned 3D Affordance Grounding · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33505](https://arxiv.org/abs/2612.33505) · A Meta-Prompting Multi-Agent Framework with Self-Media Filtering for Authentic Smart Cultural Tourism Planning · cs.IR, cs.AI, cs.CL · oai
+- 2026-12-22 · [2612.33513](https://arxiv.org/abs/2612.33513) · How Reliable Are LLMs on Arabic Content? A Survey of Hallucination · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33521](https://arxiv.org/abs/2612.33521) · Hearing the Crowd Before It Speaks: Open-Ended Social Response Generation from Videos · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33522](https://arxiv.org/abs/2612.33522) · FrontierSpatial: Holistic Evaluation of Spatial Reasoning in Large Multimodal Models · cs.CV, cs.AI, cs.CL, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33523](https://arxiv.org/abs/2612.33523) · Change Impact Analysis for Machine Learning Models at Scale · cs.LG, cs.SE, cs.SY, eess.SY · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33525](https://arxiv.org/abs/2612.33525) · Fast Semi-Supervised Two-Sample Inference via Rank-Constrained Grid Convolution · stat.ME, stat.CO, stat.ML · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33526](https://arxiv.org/abs/2612.33526) · Assurance-Driven Decomposition of ML-Enabled Systems: A Collaborative Framework for Verifiable Intermediate Outputs in High-Stakes Human-in-the-Loop Domains · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33527](https://arxiv.org/abs/2612.33527) · On the Chambolle--Pock method for weakly convex-strongly concave problems · math.OC, stat.ML · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33528](https://arxiv.org/abs/2612.33528) · Regularizing Improper Priors in Bayesian Inference via $K$-Fold Three-Stage Updating · stat.ME, stat.ML · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33531](https://arxiv.org/abs/2612.33531) · Simplicial Language Models · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33534](https://arxiv.org/abs/2612.33534) · Can language models forecast inductively? · cs.AI, cs.CL, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33539](https://arxiv.org/abs/2612.33539) · CalmAR: Principles for Calm and Intelligent Everyday AR Experiences · cs.HC · oai
+- 2026-12-22 · [2612.33540](https://arxiv.org/abs/2612.33540) · Beyond the Mask: Auditing Open-Vocabulary Segmentation Datasets with Confusable-Concept Margins · cs.CV, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33548](https://arxiv.org/abs/2612.33548) · CineDirector: Grounding Narrative Progression in Observation for Multi-Shot Video Generation · cs.CV, cs.AI · [код](https://github.com/lianqi1008/CineDirector) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33550](https://arxiv.org/abs/2612.33550) · Locating the Root Apex and Root-Filling End on Periapical Radiographs:Heatmap Regression Vs YOLO Baseline · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33551](https://arxiv.org/abs/2612.33551) · POISE: Approximate Inference in Latent Structure Influence Models via Backward Message Products · eess.SP, cs.LG · [код](https://github.com/sajjadkarimi91/chmm-lsim-x) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33552](https://arxiv.org/abs/2612.33552) · ZIPP: Fast and Pixel-Precise Refinement of 3D Reconstructions · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33555](https://arxiv.org/abs/2612.33555) · Exploring PEPS as a Classical Tensor-Network Approach to FFT-Based Homogenization: Opportunities and Limitations · cs.CE · oai
+- 2026-12-22 · [2612.33560](https://arxiv.org/abs/2612.33560) · An Extreme Learning Machine for Nonlinear Hawkes Processes · stat.CO, stat.ML · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33569](https://arxiv.org/abs/2612.33569) · Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation · cs.RO, cs.CV · [код](https://github.com/YS-IMTech/EmbodiedStudio) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33574](https://arxiv.org/abs/2612.33574) · MxGemmini: Hardware-Software Co-design of Fused Multi-Format Microscaling for Mixed-Precision LLMs · cs.AR, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33575](https://arxiv.org/abs/2612.33575) · Localized Deep Neural Actor-Critic for Decentralized Multi-Agent Reinforcement Learning: Finite-Time Global Convergence Guarantees · cs.LG, cs.AI, cs.MA · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33580](https://arxiv.org/abs/2612.33580) · Control Safety-driven Fast Neural Architecture Search · eess.SY, cs.LG, cs.SY · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33582](https://arxiv.org/abs/2612.33582) · BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow · cs.CR, cs.AR · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33585](https://arxiv.org/abs/2612.33585) · Learning to Decompose and Act: Landmark-Based Manager--Worker Policies for Generalized Planning at Scale · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33587](https://arxiv.org/abs/2612.33587) · On the Role of Model Robustness in CLIP-Based Generation · eess.IV, eess.SP · oai
+- 2026-12-22 · [2612.33593](https://arxiv.org/abs/2612.33593) · Stationary Process Scattering · stat.ML, cs.LG, math.FA, math.PR · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33599](https://arxiv.org/abs/2612.33599) · MetaPlan: GenAI Scaffolding as Metacognitive Support in Task Management for University Students with ADHD · cs.HC · oai
+- 2026-12-22 · [2612.33608](https://arxiv.org/abs/2612.33608) · Plan Length Is Not Difficulty: Matched Planning Tasks and Weisfeiler-Leman Limits for Learned Heuristics · cs.AI, cs.LG · [код](https://github.com/khvedant02/pddl-twins) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33609](https://arxiv.org/abs/2612.33609) · DP-Diffuse: Differentially Private Inference for Masked Diffusion Language Models · cs.CR, cs.AI, cs.CL, cs.LG · [код](https://github.com/rushil-thareja/dp-diffuse-official) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33612](https://arxiv.org/abs/2612.33612) · A Crane-Suspended Endpoint Robot for Stabilized Bimanual Physical Interaction · cs.RO, cs.SY, eess.SY · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33616](https://arxiv.org/abs/2612.33616) · Whose Dream Are We Drawing? Creative Performance, Homogeneity, and Conformity to AI Ideas in Visual Creative Tasks · cs.HC · oai
+- 2026-12-22 · [2612.33618](https://arxiv.org/abs/2612.33618) · Beyond Correctness: Measuring Reasoning Diversity in Large Language Models · cs.CL, cs.AI, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33620](https://arxiv.org/abs/2612.33620) · Videopus: Parallel Multimodal Evidence Seeking for Long-Horizon Video Understanding · cs.CV, cs.AI, cs.CL · [код](https://github.com/cnyvfang/Videopus) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33623](https://arxiv.org/abs/2612.33623) · Designing Pooled Models for Families of Small Regression Tasks · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33626](https://arxiv.org/abs/2612.33626) · Joint Global Camera Calibration and Gravity Refinement from Learned Priors · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33628](https://arxiv.org/abs/2612.33628) · Cut Where Tokens Conflict, Keep What Will Be Read:Learned First-Stage KV Compression for Sparse Attention · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33629](https://arxiv.org/abs/2612.33629) · PAVER: Turning Multi-LLM Agreement into Higher-Yield Biomedical Review Queues · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33631](https://arxiv.org/abs/2612.33631) · LCD$^3$: Layout-Conditioned Diffusion for Dataset Distillation in Object Detection · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33636](https://arxiv.org/abs/2612.33636) · LLM-Guided Factor Evolution via Fertility-Aware Selection and Structured Program Variation · cs.LG, cs.AI, cs.SE · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33648](https://arxiv.org/abs/2612.33648) · Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33653](https://arxiv.org/abs/2612.33653) · UConStance: From Utterance-Level to Evidence-Grounded User-Level Conversational Stance Detection · cs.AI, cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-24 · [2612.33654](https://arxiv.org/abs/2612.33654) · Affine Concept Fields: A Unified Framework for Activation Steering · cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33656](https://arxiv.org/abs/2612.33656) · Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality · cs.AI, cs.SE · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33658](https://arxiv.org/abs/2612.33658) · Deep Graph Coarsening: Learning to Contract Edges · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33661](https://arxiv.org/abs/2612.33661) · Source Presentation Effects in AI-Assisted Fact-Checking of Political News: Impacts on Transparency, Fairness, and Effectiveness · cs.HC, cs.CY · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33664](https://arxiv.org/abs/2612.33664) · The Quadratic Price of Coverage in Forward KL Contextual Bandits · cs.LG, cs.IT, math.IT · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33665](https://arxiv.org/abs/2612.33665) · Embodied Hygiene Inspection: Zero-Shot Mobile Swabbing in Poultry Processing Facilities with Vision-Language Foundation Models · cs.RO, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33673](https://arxiv.org/abs/2612.33673) · IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections · cs.AI · [код](https://github.com/urbanAIthi/iz-tsp100) · [код](https://github.com/urbanAIthi/morl-tsp) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33674](https://arxiv.org/abs/2612.33674) · What Makes a Humanoid Robot a Coach? Understanding Novices' Experiences and Expectations in Resistance Training · cs.HC · oai
+- 2026-12-22 · [2612.33675](https://arxiv.org/abs/2612.33675) · When a Network Intrusion Detector Calibrates Its Threshold on Its Own Non-Alerts · cs.NI, cs.CR, cs.LG · [код](https://github.com/flahadhaia-blip/non-alert-threshold-calibration) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33677](https://arxiv.org/abs/2612.33677) · Sharp Partial Recovery Guarantees in High-Dimensional Gaussian Mixture Models with a Growing Number of Components · math.ST, cs.IT, math.IT, stat.ML, stat.TH · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33678](https://arxiv.org/abs/2612.33678) · Operator-Norm Robust LASSO: A Precise Analysis and an AMP-style Algorithm · stat.ML, cs.LG, eess.SP · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33685](https://arxiv.org/abs/2612.33685) · Diluted, Not Removed: How System Limits Slow Down AI Coding Agents · cs.PF, cs.DC, cs.OS, cs.SE · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33690](https://arxiv.org/abs/2612.33690) · Why Autotuning Matters: Exploring GPU Thread Block Sizes and MPI Domain Decomposition for Stencil Applications Using OPS · cs.DC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33693](https://arxiv.org/abs/2612.33693) · Estimating detection spaces using reciprocity for passive acoustic monitoring of birds in mountainous terrains · physics.app-ph, cs.SD · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33695](https://arxiv.org/abs/2612.33695) · Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs · cs.LG, eess.AS, eess.IV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33696](https://arxiv.org/abs/2612.33696) · MPGS-SLAM: Robust Metric Gaussian Splatting SLAM from a Single Plenoptic Camera · cs.CV, cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33697](https://arxiv.org/abs/2612.33697) · The Direction of Feedback Can Determine Online Learnability · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33699](https://arxiv.org/abs/2612.33699) · Insuring Agentic AI: Delegated Authority, Commercial Liability and Residual Financial Risk · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33701](https://arxiv.org/abs/2612.33701) · RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing · eess.AS, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-24 · [2612.33706](https://arxiv.org/abs/2612.33706) · Parallax: Addressing Grounding Asymmetry in Human-Agent Collaboration Across Conversation and Applications · cs.HC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33710](https://arxiv.org/abs/2612.33710) · Talked Out of What They See? Peer Conformity in Vision-Language Models Interpreting Medical Images · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33712](https://arxiv.org/abs/2612.33712) · Screw-axis invariants of rigid-body trajectories as dual invariants: arbitrary-order correspondence with the hyper-state, multidual computation and dual QR factorization · cs.RO, math.DG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33714](https://arxiv.org/abs/2612.33714) · Inevitable Knowledge in Communication Complexity and the LOCAL Model · cs.CC, cs.DC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33717](https://arxiv.org/abs/2612.33717) · Automated Collection of Data on Occupational Regulation Using AI Agents · econ.GN, cs.CL, cs.CY, q-fin.EC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33719](https://arxiv.org/abs/2612.33719) · Severity Resolution through Adaptive Metric Acquisition · cs.AI, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33722](https://arxiv.org/abs/2612.33722) · HANS: Hierarchy-Aware Neuro-Symbolic Framework for Mixed Abstraction Labels · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33723](https://arxiv.org/abs/2612.33723) · Multiplexer: Shaping Web Agents as Standing Information Needs Evolve · cs.HC, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33724](https://arxiv.org/abs/2612.33724) · UniCross: Unified Understanding and Generation across Satellite and Street Views · cs.CV · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33725](https://arxiv.org/abs/2612.33725) · How Language Models Combine Multiple Binding Mechanisms · cs.LG, cs.AI, cs.CL · oai · [раньше](2026-12-20.md)
+- 2026-12-24 · [2612.33732](https://arxiv.org/abs/2612.33732) · Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate · cs.AI, cs.SE · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33735](https://arxiv.org/abs/2612.33735) · Physics-Informed Neural Operator Surrogate for 3+1D Viscous Hydrodynamic Evolution of the Quark-Gluon Plasma · nucl-th, cs.LG, hep-ph · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33737](https://arxiv.org/abs/2612.33737) · FlowFloor: Flow Matching with Informed Initial Distribution and Curriculum Learning for VLSI Floorplanning · cs.LG, cs.AR · [код](https://github.com/HPAI-CS-BSC/FlowFloor) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33738](https://arxiv.org/abs/2612.33738) · SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33740](https://arxiv.org/abs/2612.33740) · SPADE: Sparse Attention for Video Diffusion Transformers Without the Knee · cs.CV, cs.AI, cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33741](https://arxiv.org/abs/2612.33741) · Bit-Level Characterization of Matrix Arithmetic in Google TPUs and AWS Trainium3 · cs.AR · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33746](https://arxiv.org/abs/2612.33746) · Recursive Autonomous Science through Self-Improving Agent Harnessing · cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33748](https://arxiv.org/abs/2612.33748) · Parallel Disassembly Planning via Lazy Multi-Heuristic Search · cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33752](https://arxiv.org/abs/2612.33752) · Empty Boxes Decide the Audit: Scoring Vision-Language Form Readers on the Decision Their Fields Feed · cs.AI, cs.CL, cs.CV · [код](https://github.com/caiotheodoro/habeas) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33753](https://arxiv.org/abs/2612.33753) · "My Idea, AI's Wording'': Authorship, Ownership, and Feedback Non-Uptake in LLM-Scaffolded Problem Posing · cs.HC · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33755](https://arxiv.org/abs/2612.33755) · WalkHazard: A Benchmark for Sidewalk Hazard Reconstruction from Consumer Phone Captures · cs.CV, cs.RO · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33757](https://arxiv.org/abs/2612.33757) · Annotation overlap and publication-level dependence in rare-disease gene-prioritisation benchmarks: an evaluation framework applied to a retrieval-augmented language-model system · cs.IR, cs.CL, q-bio.GN · [код](https://github.com/Jangulo7/geno_agent) · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33758](https://arxiv.org/abs/2612.33758) · Quality-Blind Detection of Settling in Agentic AI Loops · cs.LG, cs.AI, cs.SY, eess.SY, stat.ML · oai · [раньше](2026-12-20.md)
+- 2026-12-22 · [2612.33814](https://arxiv.org/abs/2612.33814) · Taps Are Not Tasks: AI-Phone Agents Need Intent-Bound Authorization · cs.AI, cs.SE · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.33968](https://arxiv.org/abs/2612.33968) · Generalization Bounds in Geometric Machine Learning with Applications to Active Learning · stat.ML, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.33979](https://arxiv.org/abs/2612.33979) · Which Aggregation? Algebra--Architecture Alignment for Graph Learning on Circuits · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.33980](https://arxiv.org/abs/2612.33980) · When Does Round-Trip Supervision Hurt Few-Step Flow Maps? · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.33991](https://arxiv.org/abs/2612.33991) · Interpretable Dynamics for Physics-Aware Character Animation · cs.GR, cs.AI, cs.CV, cs.LG · oai · [раньше](2026-12-16.md)
+- 2026-12-22 · [2612.34025](https://arxiv.org/abs/2612.34025) · Accurate 3D Affine Transformations via Fourier-Domain Operations · eess.IV, cs.CV, cs.GR · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.34028](https://arxiv.org/abs/2612.34028) · LobeINR: An Implicit Neural Representation with Explicit Fibers from Sparse Diffusion MRI · eess.IV, cs.CV · oai · [раньше](2026-12-17.md)
+- 2026-12-22 · [2612.34029](https://arxiv.org/abs/2612.34029) · Pixel-Space Flow Matching for Optical Inverse Problems: Dehazing and PSF-Guided Fluorescence Restoration · eess.IV, cs.CV, physics.optics · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.34030](https://arxiv.org/abs/2612.34030) · CHARMER: A hierarchical framework for physical and statistical harmonization of radiomic biomarkers across CT and MRI · eess.IV · oai
+- 2026-12-22 · [2612.34059](https://arxiv.org/abs/2612.34059) · An Area-Time-Efficient Pipelined Design for Binary Neural Networks · cs.AR, cs.LG · oai
+- 2026-12-22 · [2612.34651](https://arxiv.org/abs/2612.34651) · Can Players Follow the Equilibrium? Auditing Observation Rules in Imperfect-Information Games · cs.GT, cs.MA · oai
+- 2026-12-22 · [2612.35000](https://arxiv.org/abs/2612.35000) · Galois Smartnetwork Field Theory for Millennium Prize Math Discovery · cs.CY · oai
+- 2026-12-22 · [2612.35029](https://arxiv.org/abs/2612.35029) · Matching Gaussian databases with unknown geometry: from database alignment to graph alignment · cs.IT, cs.LG, math.IT · oai · [раньше](2026-12-18.md)
+- 2026-12-22 · [2612.35377](https://arxiv.org/abs/2612.35377) · The Cost of Sounding Different: Accent Bias in Audio Language Models · cs.CL, cs.SD · [код](https://github.com/arunasrivastava/ImplicitAccentBias) · oai
+- 2026-12-22 · [2612.35471](https://arxiv.org/abs/2612.35471) · A general class of adaptive algorithms for approachability, regret and optimization · cs.LG, math.OC, stat.ML · oai
+- 2026-12-23 · [2612.35529](https://arxiv.org/abs/2612.35529) · A Survey of 3D CT Report Generation: From Volume to Text · cs.CV · oai · [раньше](2026-12-19.md)
+- 2026-12-23 · [2612.35532](https://arxiv.org/abs/2612.35532) · Organ-System Representation Learning for Interpretable Pre-operative Mortality Prediction · cs.LG · oai · [раньше](2026-12-20.md)
+- 2026-12-23 · [2612.35533](https://arxiv.org/abs/2612.35533) · Rethinking World Models: Turning Intermediate Results into Premises · cs.LG, cs.NE · [код](https://github.com/3800656636/rethinking-world-models) · oai · [раньше](2026-12-20.md)
+- 2026-12-23 · [2612.35534](https://arxiv.org/abs/2612.35534) · TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators · cs.LG, cs.AI · oai · [раньше](2026-12-20.md)
+- 2026-12-23 · [2612.35537](https://arxiv.org/abs/2612.35537) · Prometheon: LLM-Driven Application Generation under Logic-Based Methodological Governance with Verifiable Artifact Chains · cs.SE, cs.AI, cs.LO · [код](https://github.com/Okrim-007/Prometheon-Research-Artifacts) · oai · [раньше](2026-12-20.md)
+- 2026-12-23 · [2612.35548](https://arxiv.org/abs/2612.35548) · AIrtist: Agentic Concept Development for Contemporary-Art Installations · cs.CY · oai
+- 2026-12-23 · [2612.35550](https://arxiv.org/abs/2612.35550) · ReplayKV: Bounded-Replay Long-Context Serving with a Self-Built Index · cs.DB, cs.LG · oai
+- 2026-12-23 · [2612.35553](https://arxiv.org/abs/2612.35553) · Sewer-agnostic AI-enabled urban flood prediction under climate change · physics.soc-ph, cs.CE, cs.CV, cs.LG · oai
+- 2026-12-23 · [2612.35554](https://arxiv.org/abs/2612.35554) · Bridging Common Data Models and AI: A Hybrid Neuro-Symbolic Architecture for Biomedical Interoperability · cs.DB, cs.LG · oai
+- 2026-12-23 · [2612.35555](https://arxiv.org/abs/2612.35555) · Liquid-Cooled 3D Helmholtz Coil System with Active Manifold Flow Control for Long-Duration Small-Scale Robotic Actuation · physics.app-ph, cs.RO, cs.SY, eess.SY · oai
+- 2026-12-23 · [2612.35570](https://arxiv.org/abs/2612.35570) · Physics-Labeled Dataset and Benchmark for Diffractive Optical Element Mask Design · physics.optics, cs.CV, cs.LG · oai
+- 2026-12-23 · [2612.35573](https://arxiv.org/abs/2612.35573) · Physics-Based Scientific Machine Learning Framework for Attenuation-Aware X-ray Fluorescence Tomography · physics.optics, cs.LG, physics.bio-ph, physics.data-an · oai
+- 2026-12-23 · [2612.35574](https://arxiv.org/abs/2612.35574) · Opening Wide, Moving Fast: Polymarket Spread Dynamics · q-fin.GN, cs.CE, q-fin.TR · oai
+- 2026-12-23 · [2612.35579](https://arxiv.org/abs/2612.35579) · Clustering principal stress directions for modular beam network design using machine learning · cs.CE · oai
+- 2026-12-23 · [2612.35580](https://arxiv.org/abs/2612.35580) · A Confucian Relational Responsibility Framework for AI Governance · cs.CY, cs.AI · oai
+- 2026-12-23 · [2612.35581](https://arxiv.org/abs/2612.35581) · Fast Kernels Are Not Fast Pipelines: The Kernel Adoption Problem in Small-Batch Inference, and a Verified Structural Composition Layer for On-Device and Physical AI · cs.DC, cs.LG · [код](https://github.com/flashrt-project/FlashRT) · oai
+- 2026-12-23 · [2612.35584](https://arxiv.org/abs/2612.35584) · From Package Hash to Governed Release: Two Fail-Closed Evidence Surfaces for Aethmere-OS · cs.DC, cs.AI · oai
+- 2026-12-23 · [2612.35585](https://arxiv.org/abs/2612.35585) · Deploying Qwen3-1.7B on iPhone with Apple Core AI: A Static W8 Implementation and Same-Device Profile Evaluation · cs.DC · [код](https://github.com/massif-01/qwen3-1.7b-coreai-ios) · oai
+- 2026-12-23 · [2612.35587](https://arxiv.org/abs/2612.35587) · LegitOnEdge: A Reliability Benchmark for Agentic LLMs on Edge Devices · cs.DC, cs.AI · oai
+- 2026-12-23 · [2612.35702](https://arxiv.org/abs/2612.35702) · Evolution Strategies in Place of Diffusion Generate Tabular Data in CPU Seconds · cs.NE, cs.AI · oai · [раньше](2026-12-14.md)
+- 2026-12-23 · [2612.35717](https://arxiv.org/abs/2612.35717) · Generalized conservative confidence bounds for the reliability of software-based systems with different operational and test profiles · cs.LG, stat.AP · oai
+- 2026-12-23 · [2612.35719](https://arxiv.org/abs/2612.35719) · A Topological Approach to Modeling Knowledge States · cs.CY, cs.AI, cs.LG, math.CO · oai
+- 2026-12-23 · [2612.35720](https://arxiv.org/abs/2612.35720) · RateAD: Supporting Audio Description Quality Control through Structured Review · cs.HC, cs.AI · oai
+- 2026-12-23 · [2612.35723](https://arxiv.org/abs/2612.35723) · From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review · cs.CL, cs.AI, cs.IR · oai
+- 2026-12-23 · [2612.35740](https://arxiv.org/abs/2612.35740) · Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection · cs.AI, cs.LG, quant-ph · oai
+- 2026-12-23 · [2612.35749](https://arxiv.org/abs/2612.35749) · Towards a Modern Theory of Time Parallelization for Nonlinear ODEs · cs.CE, cs.DC, cs.LG, cs.SY, eess.SY, math.OC · oai
+- 2026-12-23 · [2612.35755](https://arxiv.org/abs/2612.35755) · A CUDA-centric fixed-radius nearest-neighbor implementation for point clouds · cs.LG, cs.DC, hep-ex, physics.data-an · oai
+- 2026-12-23 · [2612.35883](https://arxiv.org/abs/2612.35883) · A Distributed Parameter Identification Approach for Habitat-Modulated Population Dynamics via Physics-Informed Neural Networks · q-bio.QM, cs.AI, cs.SY, eess.SY · oai
+- 2026-12-23 · [2612.35903](https://arxiv.org/abs/2612.35903) · SAT Solving with Neural Cellular Automata · cs.NE, cs.AI, cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.35919](https://arxiv.org/abs/2612.35919) · Evolutionary AI Threat Assessment · cs.NE, cs.AI · oai
+- 2026-12-23 · [2612.35921](https://arxiv.org/abs/2612.35921) · PORTAL - Part II: Systematic Benchmark Suite Construction and Experimental Use · cs.NE, cs.PF, cs.SE · oai
+- 2026-12-23 · [2612.35947](https://arxiv.org/abs/2612.35947) · Constructive Generation of Technology-Mapped Area--Delay Pareto Fronts for Prefix Adders · cs.AR · oai · [раньше](2026-12-14.md)
+- 2026-12-23 · [2612.36199](https://arxiv.org/abs/2612.36199) · DeFusion: Decompiling Large Neural Networks from Optimized x86 Binaries · cs.CR, cs.LG · oai
+- 2026-12-23 · [2612.36653](https://arxiv.org/abs/2612.36653) · Uncertainty-aware deep learning for downscaling air quality concentrations · stat.AP, cs.LG · oai
+- 2026-12-23 · [2612.36984](https://arxiv.org/abs/2612.36984) · NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient · cs.NE, cs.AI · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.36985](https://arxiv.org/abs/2612.36985) · Critical Period Order Shapes Representational Learning in Connected Sensory Pathways · cs.NE, q-bio.NC · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.37000](https://arxiv.org/abs/2612.37000) · The Reliability Horizon: A Temporal Stress Test for Forecast Recalibration · stat.AP, cs.AI, cs.IR · oai
+- 2026-12-23 · [2612.37004](https://arxiv.org/abs/2612.37004) · How Predictable Are Daily Physical Activity Trajectories? A Deep Functional Mixed-Effects Analysis of NHANES Accelerometry · stat.AP, cs.LG, stat.ME · oai
+- 2026-12-23 · [2612.37012](https://arxiv.org/abs/2612.37012) · TriTaP-Bench: Loss Alignment and Cross-Country Generalisation in Effective Tax Rate ForecastingTriTaP-Bench: Loss Alignment and Cross-Country Generalisation in Effective Tax Rate Forecasting · stat.AP, cs.AI · oai
+- 2026-12-23 · [2612.37045](https://arxiv.org/abs/2612.37045) · Scandalous: Characterizing Knowing Error in Football Decisions · stat.AP, cs.IR · oai
+- 2026-12-23 · [2612.37053](https://arxiv.org/abs/2612.37053) · Conformal Prediction for Time-Series Forecasting: A Large-Scale Empirical Study · stat.AP, cs.AI, cs.LG, stat.ME · oai
+- 2026-12-23 · [2612.37060](https://arxiv.org/abs/2612.37060) · What One Binding Profile Can and Cannot Tell Us · stat.AP, cs.AI, cs.LG · oai
+- 2026-12-23 · [2612.37067](https://arxiv.org/abs/2612.37067) · Context in Periods, Not Steps: Training-Free Detrending for Zero-Shot Foundation Models in Solar and Load Forecasting · stat.AP, cs.AI · oai
+- 2026-12-23 · [2612.37074](https://arxiv.org/abs/2612.37074) · Open-Data Malaria Risk Estimation Without Surveillance Data: An End-to-End Pipeline and Validation Framework for Data-Scarce Settings, Applied to Liberia · stat.AP, cs.AI · oai · [раньше](2026-12-14.md)
+- 2026-12-23 · [2612.37089](https://arxiv.org/abs/2612.37089) · Uncertainty and Decision Reliability in Meta-Analysis under Study Heterogeneity and Directional Bias · stat.AP, cs.AI · oai · [раньше](2026-12-14.md)
+- 2026-12-23 · [2612.37090](https://arxiv.org/abs/2612.37090) · The Limits of Benchmark-Based Capability Measurement · stat.AP, cs.AI, cs.LG · [код](https://github.com/zhaoheng1990-debug/benchmark-capability-measurement) · oai · [раньше](2026-12-17.md)
+- 2026-12-23 · [2612.37099](https://arxiv.org/abs/2612.37099) · Simulated Students, Real Standards: Evaluating Survey Responses Generated by 23 Large Language Models · stat.AP, cs.CL, stat.ME · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.37145](https://arxiv.org/abs/2612.37145) · Kernel Divergence-Maximizing Linear Projection for Supervised Dimensionality Reduction · stat.ML, cs.IT, cs.LG, math.IT · oai · [раньше](2026-12-20.md)
+- 2026-12-23 · [2612.37402](https://arxiv.org/abs/2612.37402) · Fusing Foundation-Model Imaging Features and Radiology Reports for Five-Year Chronic Disease Prediction · eess.IV, cs.CV, stat.AP · oai
+- 2026-12-23 · [2612.37403](https://arxiv.org/abs/2612.37403) · CoFUSE-MIL: Consensus-Guided Multi-Foundation Model Fusion for Reliable Whole-Slide Classification · eess.IV, cs.AI, q-bio.QM · oai · [раньше](2026-12-20.md)
+- 2026-12-23 · [2612.37448](https://arxiv.org/abs/2612.37448) · The Serial Sampling Exponent under Functional Inequalities · cs.LG · oai · [раньше](2026-12-18.md)
+- 2026-12-23 · [2612.37574](https://arxiv.org/abs/2612.37574) · Strategic opacity as a safeguard against gaming in AI-assisted peer review · cs.CY, cs.AI · oai
+- 2026-12-23 · [2612.37577](https://arxiv.org/abs/2612.37577) · Ultra-Low-Latency Streaming Inference for Fusion and XFEL Control Systems · cs.LG, cs.AI, cs.PF · oai
+- 2026-12-24 · [2612.37849](https://arxiv.org/abs/2612.37849) · OAPC: Structured Multi-Agent Coordination for Scalable Cooperative Edge Caching · cs.MA, cs.DC, cs.LG, cs.NI · oai
+- 2026-12-24 · [2612.37879](https://arxiv.org/abs/2612.37879) · Rethinking Abstraction in AI · cs.AI, cs.CL · oai
+- 2026-12-24 · [2612.37903](https://arxiv.org/abs/2612.37903) · PARSE: Efficient SPARQL-based Question Answering over Knowledge Graphs with Graph-Grounded Query Refinement · cs.IR · oai
+- 2026-12-24 · [2612.38057](https://arxiv.org/abs/2612.38057) · Beyond the Update Boundary: Explanation Reproducibility in Clinical Time-Series Models · cs.LG, cs.AI, q-bio.QM · [код](https://github.com/empresst/update-boundary) · oai
+- 2026-12-24 · [2612.38177](https://arxiv.org/abs/2612.38177) · PAIR: A Private Agentic Ideation Recommender · cs.IR, cs.AI, cs.CL, cs.LG, cs.MA · oai
+- 2026-12-24 · [2612.38704](https://arxiv.org/abs/2612.38704) · Agentic Experience: UX Criteria for Trust in Agent-to-Agent Interaction · cs.MA, cs.AI · [код](https://github.com/veripol/agentic_trust) · oai
+- 2026-12-24 · [2612.39137](https://arxiv.org/abs/2612.39137) · Lossy Calibration Archives for Exact Model Repair · cs.CL, cs.AI · oai
+- 2026-12-24 · [2612.39138](https://arxiv.org/abs/2612.39138) · Drift-Proof RAG: Contrastive Hypothesis and Debate for Robust Rare Disease Diagnosis · cs.CL, cs.AI · oai
+- 2026-12-24 · [2612.39139](https://arxiv.org/abs/2612.39139) · LLM Squid Game: A Factorial Benchmark for Measuring Functional Self-Preservation Drive in Large Language Models · cs.CL, cs.AI · oai
+- 2026-12-24 · [2612.39151](https://arxiv.org/abs/2612.39151) · Not All Token Flips Matter: Measuring Functional Fragility of Neural Speech Tokenizers · cs.CL, cs.AI, cs.SD · oai
+- 2026-12-24 · [2612.39152](https://arxiv.org/abs/2612.39152) · Investigating Shared Safety Representations Across Languages and Modalities via Mechanistic Interpretability · cs.CL, cs.AI · oai
+- 2026-12-24 · [2612.39155](https://arxiv.org/abs/2612.39155) · In-gram: In-Context N-gram Memory for Hybrid Language Models with Fewer Attention Layers · cs.CL, cs.LG · [код](https://github.com/no-way-labs/in-gram) · oai
+- 2026-12-24 · [2612.39156](https://arxiv.org/abs/2612.39156) · Group Associations in Perspectives (GrAPe): Modeling Annotator Diversity in Subjective Tasks via a Two-Tower Framework · cs.CL · oai
+- 2026-12-24 · [2612.39299](https://arxiv.org/abs/2612.39299) · Using Epistemic Observability in Agentic Systems for Combating Hallucinations · cs.AI, cs.CY · oai
+- 2026-12-24 · [2612.39319](https://arxiv.org/abs/2612.39319) · Learning Random Diffeomorphisms and Stochastic Flow of Diffeomorphisms on Compact Manifolds · stat.ML, cs.LG, math.DG, math.DS, math.PR · oai
+- 2026-12-24 · [2612.39363](https://arxiv.org/abs/2612.39363) · Evaluating the models of communication: a study of collaborative design in virtual environments · cs.CY, cs.HC · oai
+- 2026-12-25 · [2612.39776](https://arxiv.org/abs/2612.39776) · AutoPrepAI: Explainable Multi-Agent Data Preprocessing · cs.DB, cs.LG · oai
+- 2026-12-25 · [2612.39777](https://arxiv.org/abs/2612.39777) · HikmaTech: AI-Driven University of the Future Model for Autonomous Knowledge Institutions · cs.CY, cs.DL, cs.HC · oai
+- 2026-12-25 · [2612.39826](https://arxiv.org/abs/2612.39826) · Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels · cs.AI, cs.CV · oai
+- 2026-12-25 · [2612.39830](https://arxiv.org/abs/2612.39830) · RSE: Reasoning-Snapshot Multi-Embedding for E-Commerce Ad Video Representation · cs.IR, cs.AI · oai
+- 2026-12-25 · [2612.39831](https://arxiv.org/abs/2612.39831) · RIO: Recursively Self-Improving Cloud Operations Agent via Evolving Its Ontology · cs.DC, cs.AI · oai
+- 2026-12-25 · [2612.39834](https://arxiv.org/abs/2612.39834) · RuleDiag: Multi-Agent Microservice Alert Diagnosis Guided by Executable Rules · cs.DC · oai
+- 2026-12-25 · [2612.39836](https://arxiv.org/abs/2612.39836) · Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves · cs.AI, cs.DC, cs.MA, cs.PF, cs.RO · [код](https://github.com/heiko-hamann/retrograde-scalability-benchmark) · oai
+- 2026-12-25 · [2612.39837](https://arxiv.org/abs/2612.39837) · MateriAl: A virtual characterization engineer for short fiber-reinforced composites · cs.AI, cond-mat.mtrl-sci · oai
+- 2026-12-25 · [2612.39838](https://arxiv.org/abs/2612.39838) · Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation · cs.CL, cs.AI · oai
+- 2026-12-25 · [2612.39839](https://arxiv.org/abs/2612.39839) · What Retrieval Measures and Reconstruction Needs: Shared Content and Retrieval-Selective Alignment in Neural Visual Decoding · cs.IR, eess.IV · oai
+- 2026-12-25 · [2612.39842](https://arxiv.org/abs/2612.39842) · Scenario-Based Stochastic Optimal Control of Low-Thrust Trajectories Against Multiple Missed-Thrust Events · math.OC, cs.LG, cs.SY, eess.SY · oai
+- 2026-12-25 · [2612.39845](https://arxiv.org/abs/2612.39845) · Universal Differential Equations for Hybrid Modeling in Process Systems Engineering: Concepts and Case Studies · cs.CE, cs.LG · oai
+- 2026-12-25 · [2612.39847](https://arxiv.org/abs/2612.39847) · NurseEdu: A Multi-Agent Nursing Education System with ISBAR Assessment · cs.HC, cs.MA · oai
+- 2026-12-25 · [2612.39849](https://arxiv.org/abs/2612.39849) · Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training · cs.RO, cs.CV · oai
+- 2026-12-25 · [2612.39850](https://arxiv.org/abs/2612.39850) · Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft · cs.RO, cs.AI · oai
+- 2026-12-25 · [2612.39856](https://arxiv.org/abs/2612.39856) · BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition) · cs.AI · oai
+- 2026-12-25 · [2612.39860](https://arxiv.org/abs/2612.39860) · A Robust SLAM System Enhanced for Degenerate Motion Scenarios via Semantic Filtering and Bayesian Motion Consistency · cs.RO, cs.CV, cs.LG · oai
+- 2026-12-25 · [2612.39861](https://arxiv.org/abs/2612.39861) · AI Alignment and Governance as Normative Institutional Design · cs.CY, cs.AI · oai
+- 2026-12-25 · [2612.39862](https://arxiv.org/abs/2612.39862) · DevMem: An Efficient On-Device Personal Memory System for Smartphones · cs.IR · oai
+- 2026-12-25 · [2612.39864](https://arxiv.org/abs/2612.39864) · What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds · cs.CL · oai
+- 2026-12-25 · [2612.39915](https://arxiv.org/abs/2612.39915) · Scaling Laws of Machine Learning Conference Peer Review · cs.LG, cs.CY, cs.DL · [код](https://github.com/RylanSchaeffer/Scaling-Laws-of-ML-Conference-Peer-Review) · oai
+- 2026-12-25 · [2612.39995](https://arxiv.org/abs/2612.39995) · The Price of Control: An Empirical Study of Programming Representations and Profiling for LLM-Driven GPU Kernel Optimization · cs.PL, cs.AI, cs.DC, cs.PF · oai
+- 2026-12-25 · [2612.40512](https://arxiv.org/abs/2612.40512) · When Wrong Answers Sound Coherent: Evaluating Answer-Conditioned Explanatory Generation in LLMs · cs.CL, cs.AI · oai
+- 2026-12-25 · [2612.40516](https://arxiv.org/abs/2612.40516) · Zero-Shot Pronunciation Assessment Using Pre-trained Spoken Language Models · cs.CL, cs.SD, eess.AS · oai
+- 2026-12-25 · [2612.40519](https://arxiv.org/abs/2612.40519) · Research Agents Feed Doubts, Not Beliefs: Auditing Belief Framing in Live-Web Search · cs.CL, cs.AI, cs.IR · oai
+- 2026-12-25 · [2612.40523](https://arxiv.org/abs/2612.40523) · smqBERT: A small, specialized encoder for the Kazakh language · cs.CL · oai
+- 2026-12-25 · [2612.40631](https://arxiv.org/abs/2612.40631) · Structure-Aware Evolution for Controllable Scientific Hypothesis Generation · cs.CL, cs.AI · oai
+- 2026-12-25 · [2612.40633](https://arxiv.org/abs/2612.40633) · A Wikidata-based Workflow for Entity Reconciliation Strategies Evaluation: A Study on Early Modern Polish Personal Names · cs.CL, cs.AI · oai
+- 2026-12-25 · [2612.40634](https://arxiv.org/abs/2612.40634) · Bud WaaV Interaction Mode: an Open, Self-Hosted Runtime for Voice Agents That Keep Talking While They Work · cs.CL, cs.AI · oai
+- 2026-12-25 · [2612.40636](https://arxiv.org/abs/2612.40636) · Language Models Mishear Their Own Accents: Stable, Situational and Contagious Writing Habits in Frontier Models · cs.CL, cs.AI · oai
+- 2026-12-25 · [2612.40638](https://arxiv.org/abs/2612.40638) · When Forced to Choose, Language Models Condemn Spanking and the Death Penalty More Than Major Demographic Groups in the United States · cs.CL, cs.AI · oai
+- 2026-12-25 · [2612.40641](https://arxiv.org/abs/2612.40641) · FOCAL: Decoupling Conflicting Objectives in LLM Domain Adaptation via Temporal Orthogonalization · cs.CL, cs.AI · oai
+- 2026-12-25 · [2612.40816](https://arxiv.org/abs/2612.40816) · Estimator-Aware Residual Transport Couplings for Multilevel MCMC · stat.ML, cs.LG · oai
+- 2026-12-25 · [2612.41113](https://arxiv.org/abs/2612.41113) · Dependency-Projected Fitness Reuse in Evolutionary Prompt Search for Large Language Models · cs.CL · oai
+- 2026-12-25 · [2612.41116](https://arxiv.org/abs/2612.41116) · ASD: Auditing Source Dependence in LLM Judges For Scientific Benchmarking · cs.CL, cs.AI, cs.LG · oai
+- 2026-12-25 · [2612.41118](https://arxiv.org/abs/2612.41118) · Clinical Journey Crew: An Agentic Framework for Evidence-Grounded Longitudinal Summarization of Pediatric ASD Therapy Notes · cs.CL, cs.AI, cs.MA · oai
+- 2026-12-25 · [2612.41120](https://arxiv.org/abs/2612.41120) · Fine-Tuning Creates Confident Errors: Clarification Failure in Bengali - English Agricultural Question Answering · cs.CL, cs.LG · oai
+- 2026-12-25 · [2612.41148](https://arxiv.org/abs/2612.41148) · I, ERICA: Intelligent Embodied Real-time Interactive Codec Agents · cs.GR, cs.AI, cs.CV, cs.SD · oai

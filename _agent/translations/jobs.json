@@ -9061,11 +9061,9 @@
       "source_url": "https://news.ycombinator.com/item?id=51000025",
       "original_path": "_documents/originals/mesmer-tts/mesmer-tts.original.md",
       "sha256": "d75415727566dbb7566b4113e9c0317dae6aa258639047ce14aa0ee5201c117d",
-      "also_at": [
-        "https://mesmer.tools/free-tools/tts-generator"
-      ],
+      "also_at": [],
       "existing_translation": "_documents/originals/mesmer-tts/mesmer-tts.ru.md",
-      "existing_scope": "full",
+      "existing_scope": "partial",
       "delivery": null,
       "destination": "_documents/originals/mesmer-tts/mesmer-tts.ru.md",
       "articles": [
@@ -9074,9 +9072,9 @@
       "retrieved_at": "2026-12-26T12:17:30+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/51000025",
       "original_check": {
-        "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Короткие реплики, ответы других участников и их имена опущены, вопросы процитированы в сокращении. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
-        "checked": "2026-12-26"
+        "verdict": "fragment",
+        "note": "Переведены пост и выбранные реплики. Дискуссия сохранена частично.",
+        "checked": "2026-12-27"
       },
       "translated": "2026-12-26"
     },
@@ -10746,7 +10744,7 @@
       "sha256": "03a906bf22a5a87da2595c8a9d5f2bb007501edf670b6c6cbd27d6db6ec4674f",
       "also_at": [],
       "existing_translation": "_documents/originals/open-models-start/open-models-start.ru.md",
-      "existing_scope": "full",
+      "existing_scope": "partial",
       "delivery": null,
       "destination": "_documents/originals/open-models-start/open-models-start.ru.md",
       "articles": [
@@ -10755,9 +10753,9 @@
       "retrieved_at": "2026-12-26T20:13:31+00:00",
       "retrieved_from": "https://hn.algolia.com/api/v1/items/50991550",
       "original_check": {
-        "verdict": "complete",
-        "note": "Пост автора и его ответы в обсуждении на Hacker News. Отзывы читателей отобраны скриптом, имена опущены. Само руководство на GitHub Gist не прочитано. Структура, числа, таблицы и ссылки перевода сверены скриптом. Текст после перевода прочитан выборочно.",
-        "checked": "2026-12-26"
+        "verdict": "fragment",
+        "note": "Переведены пост и выбранные реплики. Дискуссия сохранена частично.",
+        "checked": "2026-12-27"
       },
       "translated": "2026-12-26"
     },
@@ -10789,6 +10787,206 @@
         "checked": "2026-12-26"
       },
       "translated": "2026-12-26"
+    },
+    {
+      "id": "mesm-doc",
+      "status": "ready",
+      "source_card": "_sources/mesm-doc.md",
+      "language": "en",
+      "original_title": "mesm-tts: ten tiny English voices, up to 1,300× faster than real time in WebAssembly",
+      "source_date": "2026-12-22",
+      "source_url": "https://huggingface.co/mesmertech/mesm-tts",
+      "original_path": "_documents/originals/mesm-doc/mesm-doc.original.md",
+      "sha256": "f20a5c977f238ed646b710ed7b506fc80c43b7742e25cf807d8ba5c12197a158",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/mesm-doc.ru.md",
+      "destination": "_documents/originals/mesm-doc/mesm-doc.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-27T13:09:53+00:00",
+      "retrieved_from": "https://huggingface.co/mesmertech/mesm-tts/raw/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/README.md",
+      "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-27",
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
+      }
+    },
+    {
+      "id": "mesm-tests",
+      "status": "ready",
+      "source_card": "_sources/mesm-tests.md",
+      "language": "en",
+      "original_title": "Benchmarks: data and methodology",
+      "source_date": "2026-12-22",
+      "source_url": "https://huggingface.co/mesmertech/mesm-tts/blob/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/benchmarks/README.md",
+      "original_path": "_documents/originals/mesm-tests/mesm-tests.original.md",
+      "sha256": "fe83e37cd42ad1dcdfab19a997f5b28cb68fcf100a67dcd62bfffa0d64756091",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/mesm-tests.ru.md",
+      "destination": "_documents/originals/mesm-tests/mesm-tests.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-27T13:09:57+00:00",
+      "retrieved_from": "https://huggingface.co/mesmertech/mesm-tts/raw/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/benchmarks/README.md",
+      "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-27",
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
+      }
+    },
+    {
+      "id": "kokoro82",
+      "status": "ready",
+      "source_card": "_sources/kokoro82.md",
+      "language": "en",
+      "original_title": "Kokoro-82M",
+      "source_date": null,
+      "source_url": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "original_path": "_documents/originals/kokoro82/kokoro82.original.md",
+      "sha256": "91dcabced89db6f109b8786642f50402d3ee87450e8189589b6f85520e7f4d78",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/kokoro82.ru.md",
+      "destination": "_documents/originals/kokoro82/kokoro82.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-27T13:12:38+00:00",
+      "retrieved_from": "https://huggingface.co/hexgrad/Kokoro-82M/raw/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md",
+      "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-27",
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
+      }
+    },
+    {
+      "id": "phonon31",
+      "status": "ready",
+      "source_card": "_sources/phonon31.md",
+      "language": "en",
+      "original_title": "Phonon-31M-EN",
+      "source_date": null,
+      "source_url": "https://huggingface.co/gradium/phonon-31m-en",
+      "original_path": "_documents/originals/phonon31/phonon31.original.md",
+      "sha256": "41f22ca54ceb6c892588d38ce7c886092f88d20c5bc36545ee12f0f7d9ea7ff9",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/phonon31.ru.md",
+      "destination": "_documents/originals/phonon31/phonon31.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-27T13:12:41+00:00",
+      "retrieved_from": "https://huggingface.co/gradium/phonon-31m-en/raw/a924866d9e6e2ad91fc3c797d3ef28587f021026/README.md",
+      "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-27",
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
+      }
+    },
+    {
+      "id": "paradee8",
+      "status": "ready",
+      "source_card": "_sources/paradee8.md",
+      "language": "en",
+      "original_title": "Paradee-8M-v1.1",
+      "source_date": null,
+      "source_url": "https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1",
+      "original_path": "_documents/originals/paradee8/paradee8.original.md",
+      "sha256": "671939848e4f669b7015d67f07c333232f855d1b247fe72d7560379b5363d453",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/paradee8.ru.md",
+      "destination": "_documents/originals/paradee8/paradee8.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-27T13:12:41+00:00",
+      "retrieved_from": "https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1/raw/330617ad1f097b4f6b02c103e54b39006c090b45/README.md",
+      "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-27",
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
+      }
+    },
+    {
+      "id": "qwen38-27",
+      "status": "ready",
+      "source_card": "_sources/qwen38-27.md",
+      "language": "en",
+      "original_title": "Qwen3.8-27B",
+      "source_date": null,
+      "source_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "original_path": "_documents/originals/qwen38-27/qwen38-27.original.md",
+      "sha256": "7c24f46af1e0024e6ce9b799df6f4865f9200acf3b6f92b6530c37248cc9e821",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/qwen38-27.ru.md",
+      "destination": "_documents/originals/qwen38-27/qwen38-27.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-27T13:12:41+00:00",
+      "retrieved_from": "https://huggingface.co/Qwen/Qwen3.8-27B/raw/37561816e66b5b9153b1b64c10968c18c1e6f4a0/README.md",
+      "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-27",
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
+      }
+    },
+    {
+      "id": "hy41",
+      "status": "ready",
+      "source_card": "_sources/hy41.md",
+      "language": "en",
+      "original_title": "Hy4.1 flash",
+      "source_date": "2026-12-24",
+      "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "original_path": "_documents/originals/hy41/hy41.original.md",
+      "sha256": "b6314582e5f827eb751ae73de920afac09510f5ecf58b2bc85b8f7a29a3d69e4",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/hy41.ru.md",
+      "destination": "_documents/originals/hy41/hy41.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-27T13:14:49+00:00",
+      "retrieved_from": "https://huggingface.co/tencent/Hy4.1-flash/raw/e08355106a4203e212bc512c809912a28d2509ff/README.md",
+      "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-27",
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
+      }
+    },
+    {
+      "id": "hy41-zh",
+      "status": "ready",
+      "source_card": "_sources/hy41-zh.md",
+      "language": "zh",
+      "original_title": "Hy4.1 flash · 模型介绍",
+      "source_date": "2026-12-24",
+      "source_url": "https://huggingface.co/tencent/Hy4.1-flash/blob/e08355106a4203e212bc512c809912a28d2509ff/README_CN.md",
+      "original_path": "_documents/originals/hy41-zh/hy41-zh.original.md",
+      "sha256": "28822d45a51acd88922815ab62b7407e773bb0259dd6a275b564124433900c7f",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/hy41-zh.ru.md",
+      "destination": "_documents/originals/hy41-zh/hy41-zh.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-27T13:15:29+00:00",
+      "retrieved_from": "https://huggingface.co/tencent/Hy4.1-flash/raw/e08355106a4203e212bc512c809912a28d2509ff/README_CN.md",
+      "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-27",
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
+      }
     }
   ]
 }

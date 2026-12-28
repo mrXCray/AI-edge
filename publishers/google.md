@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Разработчики моделей  
 **Страна или язык** · США, Великобритания  
-**Сайты** · [deepmind.google](../_sources/deepmind.google.md) · [blog.google](../_sources/blog.google.md) · [storage.googleapis.com](../_sources/storage.googleapis.com.md) · [www.research.google](../_sources/www.research.google.md) · [lh3.googleusercontent.com](../_sources/lh3.googleusercontent.com.md)
+**Сайты** · [deepmind.google](../_sources/deepmind.google.md) · [blog.google](../_sources/blog.google.md) · [storage.googleapis.com](../_sources/storage.googleapis.com.md) · [www.research.google](../_sources/www.research.google.md) · [research.google](../_sources/research.google.md) · [lh3.googleusercontent.com](../_sources/lh3.googleusercontent.com.md)
 
 ## Как читать
 
@@ -36,10 +36,12 @@ generated_by: publishers.py
 | [Google Research](https://research.google/blog/rss/) | исследования | — |
 | [Google, блог разработчиков](https://developers.googleblog.com/feeds/posts/default/) | модели, продукты и ИТ | в ленте нет дат |
 
-## В книге · 34
+## В книге · 36
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
+| 2026-12-22 | [Как Google Shopping группирует запросы без векторного поиска](../_sources/gshop.md) | — |
+| 2026-12-21 | [Контроль действий агентов в момент выполнения](../_sources/guard-google.md) | — |
 | 2026-12-18 | [Google выпустила Gemini Helium](../_sources/helium.md) | [Gemini Helium обходит Hydrogen и тратит меньше токенов, а максимальное усилие стоит в семь раз дороже среднего](../articles/2026/helium.md) |
 | 2026-12-17 | [Векторные представления медицинских текстов и изображений](../_sources/embed.md) | [EmbeddingGemma для поиска по медицинским текстам и изображениям](../articles/2026/embed.md) |
 | 2026-12-16 | [Применение Gemini Titanium в киберзащите](../_sources/titan.md) | [Как Google оценивает результат применения ИИ в защитной разработке](../articles/2026/titanium.md) |

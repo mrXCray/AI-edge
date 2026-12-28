@@ -108,3 +108,9 @@ tags:
 <!-- /source-ledger -->
 
 Прежние снимки трёх страниц Seedance от 21 декабря неполные, без описания параметров. 23 декабря сохранены полные редакции: [Seedance 2.5](../_documents/originals/doc-d1e609c816e1/doc-d1e609c816e1.825a851dfe5e.original.md) · [Перевод](../_documents/originals/doc-d1e609c816e1/doc-d1e609c816e1.825a851dfe5e.ru.md), [Seedance 2.5 Flash](../_documents/originals/doc-40074ce7e72c/doc-40074ce7e72c.5a7052ea9935.original.md) · [Перевод](../_documents/originals/doc-40074ce7e72c/doc-40074ce7e72c.5a7052ea9935.ru.md), [Seedance 2.5 Draft](../_documents/originals/doc-30e88c0f72fb/doc-30e88c0f72fb.cf5ff8c3cccb.original.md) · [Перевод](../_documents/originals/doc-30e88c0f72fb/doc-30e88c0f72fb.cf5ff8c3cccb.ru.md). Прежние файлы оставлены: [2.5](../_documents/originals/doc-d1e609c816e1/doc-d1e609c816e1.original.md), [Flash](../_documents/originals/doc-40074ce7e72c/doc-40074ce7e72c.original.md), [Draft](../_documents/originals/doc-30e88c0f72fb/doc-30e88c0f72fb.original.md).
+
+## [W52](../catalog/services/2026-W52.md)
+
+Редакция этой недели не сохранена целиком. Статический ответ пуст. Сверены фрагменты журнала и документация, повторить рендеринг страниц. Старая редакция сохранена отдельно.
+
+[Схема перехода с черновика на видео](https://docs.kie.ai/market/kling/v4-5-preview-draft-to-video.md). Текст доступен, права на перепубликацию уточнить.

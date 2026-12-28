@@ -42,6 +42,8 @@ license: apache-2.0
 languages:
 - en
 readme_url: https://huggingface.co/gradium/phonon-31m-en/blob/main/README.md
+revision: a924866d9e6e2ad91fc3c797d3ef28587f021026
+readme: readme.md
 ---
 
 # phonon-31m-en
@@ -60,3 +62,5 @@ readme_url: https://huggingface.co/gradium/phonon-31m-en/blob/main/README.md
 [gradium/phonon-31m-en](https://huggingface.co/gradium/phonon-31m-en) · [Файлы](https://huggingface.co/gradium/phonon-31m-en/tree/main) · [Проверить README](https://huggingface.co/gradium/phonon-31m-en/blob/main/README.md)
 
 Предварительная карточка. Дата относится к созданию репозитория. Наличие и состав файлов по отдельности не сверены.
+
+[Картотека](../../_sources/phonon31.md) · [Описание](readme.md) · [Лицензия](LICENSE)

@@ -24,5 +24,5 @@ sources: ["https://civitai.com/api/v1/models?limit=100&sort=Newest"]
 <!-- source-ledger -->
 ## Копии и доступ
 
-[civitai.com](civitai.com.md)
+[civitai.com](civitai.com.md) · [JSON · civitai-w51](../_documents/feeds/catalogs/civitai-w52/01.json)
 <!-- /source-ledger -->

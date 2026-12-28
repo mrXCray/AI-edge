@@ -43,6 +43,8 @@ languages:
 - en
 library: onnx
 readme_url: https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1/blob/main/README.md
+revision: 330617ad1f097b4f6b02c103e54b39006c090b45
+readme: readme.md
 ---
 
 # Paradee-8M-v1.1
@@ -63,3 +65,5 @@ readme_url: https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1/blob/main/RE
 [sahilmahendrakar/Paradee-8M-v1.1](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1) · [Файлы](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1/tree/main) · [Проверить README](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1/blob/main/README.md)
 
 Предварительная карточка. Дата относится к созданию репозитория. Наличие и состав файлов по отдельности не сверены.
+
+[Картотека](../../_sources/paradee8.md) · [Описание](readme.md) · [Лицензия](LICENSE)

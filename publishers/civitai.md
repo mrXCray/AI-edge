@@ -25,9 +25,10 @@ generated_by: publishers.py
 
 Картинки с меткой NSFW в книгу не сохраняются.
 
-## В книге · 2
+## В книге · 3
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
+| — | [Civitai · версии за 21–27 декабря](../_sources/civitai-w52.md) | — |
 | — | [Civitai · версии за 14–20 декабря](../_sources/civitai-w51.md) | — |
 | — | [Карточка версии адаптера 3466796, пометка NSFW](../_sources/civarch.md) | [Версия LoRA для SD 1.5 в каталоге Civitai](../articles/2026/civitai.md) |

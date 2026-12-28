@@ -17,4 +17,5 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Kie.ai · Журнал обновлений API](https://kie.ai/changelog) | [Снимок журнала](../_documents/originals/kie-log/kie-log.original.md) | Нет | 163 записи с датами, 15.07.2025 — 18.12.2026, 9 страниц. Страница строится скриптом, снята в браузере | [kie-log](kie-log.md) | 2026-12-21 |
+| [Kie.ai · Журнал обновлений API](https://kie.ai/changelog) | [Снимок журнала](../_documents/originals/kie-log/kie-log.original.md) | Нет | Снимок до W52. Свежий журнал без рендеринга пуст. Повторить. | [kie-log](kie-log.md) | 2026-12-27 |
+| [changelog](https://kie.ai/ja/changelog) | Нет | Нет | Данные импортированы | [в книге](../catalog/services/2026-W52.md) | 2026-12-19 |

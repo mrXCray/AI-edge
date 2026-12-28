@@ -7772,5 +7772,41 @@
     "retrieved_at": "2026-12-27T13:15:29+00:00",
     "revision": "e08355106a4203e212bc512c809912a28d2509ff",
     "note": "Полный Markdown этой редакции. Tencent Hy License 1.0. Дата правки на площадке 2026-12-24T08:06:30.000Z."
+  },
+  {
+    "id": "hy41-int4",
+    "status": "verified",
+    "source_url": "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+    "author": "Tencent",
+    "language": "en",
+    "page_title": "Hy4.1 flash INT4",
+    "path": "_documents/originals/hy41-int4/hy41-int4.original.md",
+    "format": "markdown",
+    "sha256": "09b2ffa8b46a79f521c4101452c10c72d9e1e5f3fce69493ed3a8be23a1ad95d",
+    "bytes": 17084,
+    "retrieved_from": "https://huggingface.co/tencent/Hy4.1-flash-INT4/raw/511b3709fccd1889fbc2f5abb8b957fbdbaf1872/README.md",
+    "retrieved_at": "2026-12-27T13:23:27+00:00",
+    "attempts": [],
+    "revision": "511b3709fccd1889fbc2f5abb8b957fbdbaf1872",
+    "note": "Tencent Hy License 1.0. Английский файл в редакции репозитория INT4."
+  },
+  {
+    "id": "apple-match",
+    "status": "verified",
+    "source_url": "https://arxiv.org/pdf/2609.00638",
+    "author": "Runpeng Dai, Kaili Huang, Changsung Kang, Ciya Liao",
+    "language": "en",
+    "page_title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+    "path": "_documents/originals/apple-match/apple-match.original.pdf",
+    "format": "pdf",
+    "sha256": "8e428cd2a1ac64ddb00565c7a6ff65fb759c4f5975535105761227c384e22510",
+    "bytes": 1020522,
+    "retrieved_from": "https://arxiv.org/pdf/2609.00638",
+    "retrieved_at": "2026-12-27T13:23:43+00:00",
+    "attempts": [],
+    "pages": 17,
+    "note": "CC BY 4.0. 17 страниц, проверены сигнатура PDF, таблица страниц и извлечение текста.",
+    "text_path": "_documents/originals/apple-match/apple-match.text.md",
+    "text_sha256": "91818d38cd7e2812ba8a75a92d989637136e645d4ca2fa9e642c7a4578054197"
   }
 ]

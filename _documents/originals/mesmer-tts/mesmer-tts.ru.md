@@ -7,7 +7,7 @@ original_title: "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS"
 date: '2026-12-22'
 added: '2026-12-26'
 languages: [en, ru]
-translation_scope: full
+translation_scope: partial
 original_path: _documents/originals/mesmer-tts/mesmer-tts.original.md
 original_sha256: d75415727566dbb7566b4113e9c0317dae6aa258639047ce14aa0ee5201c117d
 sources:

@@ -1,0 +1,37 @@
+---
+kind: source
+title: Обновление ChatGPT для финансовых организаций
+added: '2026-12-27'
+sources:
+- https://openai.com/index/chatgpt-financial-services-updates
+tags:
+- source
+author: OpenAI
+language: en
+original_title: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+date: '2026-12-22'
+---
+
+# Обновление ChatGPT для финансовых организаций
+
+OpenAI · 2026-12-22 · en
+
+[The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
+
+Анонс функций и внутреннее сравнение. Доступ к внешним источникам зависит от контракта и прав пользователя.
+
+Текст прочитан. Право на открытую перепечатку не подтверждено. Повторить проверку условий и редакции при следующем сборе.
+
+## Где используется
+
+[Выпуск](../weeks/2026-W52.md)
+
+<!-- publisher -->
+Издатель · [OpenAI](../publishers/openai.md)
+<!-- /publisher -->
+
+<!-- source-ledger -->
+## Копии и доступ
+
+[openai.com](openai.com.md)
+<!-- /source-ledger -->

@@ -1,0 +1,295 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest",
+      "sha256_response": "6bf6e5e100fe1c15a8a74759ce0f5a870c26f1cc85e2c0dd4389a3401b9e4e9b",
+      "count": 100,
+      "retained": 94
+    },
+    {
+      "page": 2,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-27%2009%3A01%3A01.715%7C2110795",
+      "sha256_response": "72b383b9a5fa6bee0c8866bacb9f13b06f1eb8d5665aa54b108e558352334c2a",
+      "count": 100,
+      "retained": 91
+    },
+    {
+      "page": 3,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-27%2005%3A31%3A24.013%7C3095310",
+      "sha256_response": "8c366eeaed422f125471d386d64f1277df362eca65f915858d40f5887192f32a",
+      "count": 100,
+      "retained": 95
+    },
+    {
+      "page": 4,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-27%2001%3A06%3A44.602%7C3095537",
+      "sha256_response": "3ca5593db098fa9da7c7e7814d8358fbea8f93cca1081120614bacb62f0e3f0b",
+      "count": 100,
+      "retained": 94
+    },
+    {
+      "page": 5,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-26%2020%3A00%3A11.985%7C3094742",
+      "sha256_response": "1b10b6ec6bf82c167a802f9a7c0d98495f859e0415c99b4ed596120cbf3856e0",
+      "count": 100,
+      "retained": 95
+    },
+    {
+      "page": 6,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-26%2015%3A30%3A05.808%7C3094529",
+      "sha256_response": "790d7cec17dc9eb1edfce0ec389242534fd944b92e1478e1082c655f3b12fc1a",
+      "count": 100,
+      "retained": 96
+    },
+    {
+      "page": 7,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-26%2012%3A29%3A23.191%7C3094980",
+      "sha256_response": "2ac4013fc146cd03233e3613bc75a8a70382d2524749a5ea620d9d097eaff979",
+      "count": 100,
+      "retained": 96
+    },
+    {
+      "page": 8,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-26%2008%3A41%3A59.372%7C3094828",
+      "sha256_response": "dd7f1cd1f00b5c9c9724ab00bfda9e794536e71a3d9ae6439c53f8507584a995",
+      "count": 100,
+      "retained": 99
+    },
+    {
+      "page": 9,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-26%2005%3A26%3A53.022%7C3094675",
+      "sha256_response": "0d343082d403b00929af832d53d9513b619af22ed87be2dd50b8745e6d2f9676",
+      "count": 100,
+      "retained": 97
+    },
+    {
+      "page": 10,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-26%2001%3A17%3A25.716%7C3094506",
+      "sha256_response": "164633269b0135dd359f6be3d5a43baa47b0a02198d2129d184e31cc15288653",
+      "count": 100,
+      "retained": 95
+    },
+    {
+      "page": 11,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-25%2022%3A30%3A14.803%7C3094319",
+      "sha256_response": "38e6530ad2ef8bc33757a0df13476b93ce2288b7162afe28e35c2c202f9e48ec",
+      "count": 100,
+      "retained": 96
+    },
+    {
+      "page": 12,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-25%2016%3A08%3A44.805%7C3094164",
+      "sha256_response": "3b9687d482afbe8ebe957a6c8724b737c615e4a53a1dfd0fe22306dd8be62ed0",
+      "count": 100,
+      "retained": 97
+    },
+    {
+      "page": 13,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-25%2011%3A50%3A29.91%7C3093992",
+      "sha256_response": "f7b0116c55d1d7aee077e175a8476b5a67b4958ccd248d3bedeeaf41950aea69",
+      "count": 100,
+      "retained": 97
+    },
+    {
+      "page": 14,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-25%2007%3A35%3A42.241%7C3093806",
+      "sha256_response": "08322a8f6dc49aabe7ec885b8dfae640b9672e2945d3913a3fbe59d928687524",
+      "count": 100,
+      "retained": 98
+    },
+    {
+      "page": 15,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-25%2002%3A58%3A47.845%7C3093640",
+      "sha256_response": "6463061c171a1ebf6cbcdc0ad7629b9a0b46f0dd693eae2756cbf16bdb2208db",
+      "count": 100,
+      "retained": 97
+    },
+    {
+      "page": 16,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-24%2020%3A39%3A26.761%7C3093442",
+      "sha256_response": "e6e71015991d9d26320a71c85c2cf929ecb7d3322de27f39ae33d84b4ebe4988",
+      "count": 100,
+      "retained": 97
+    },
+    {
+      "page": 17,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-24%2017%3A00%3A03.134%7C3079030",
+      "sha256_response": "25c97609b53ba48bdc4236db434e001f29cb9687f2cb223e303300a5307a3d07",
+      "count": 99,
+      "retained": 94
+    },
+    {
+      "page": 18,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-24%2013%3A40%3A06.09%7C3069372",
+      "sha256_response": "0aa1c25ff996911863cf332009e5fcc7d29c80fa4ef237c5b3f70c40e3edac3a",
+      "count": 100,
+      "retained": 99
+    },
+    {
+      "page": 19,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-24%2010%3A43%3A43.727%7C3092976",
+      "sha256_response": "ea5b1144888d8bea54a3e2ff74ca07ae9b054227495f5fab647bb4d554de5230",
+      "count": 100,
+      "retained": 96
+    },
+    {
+      "page": 20,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-24%2006%3A23%3A39.106%7C2644372",
+      "sha256_response": "62ba940f7094c52753a3c783e80f8bea2a2a5d1c8d9185bc511b2903375aef90",
+      "count": 100,
+      "retained": 96
+    },
+    {
+      "page": 21,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-24%2001%3A51%3A42.523%7C3092615",
+      "sha256_response": "e76e371037221175c703fbda991595a6e6512f6ce710698f857c57d8fa0a4d7d",
+      "count": 100,
+      "retained": 96
+    },
+    {
+      "page": 22,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-23%2021%3A52%3A03.742%7C3092495",
+      "sha256_response": "09ef234e09bef973a0ca2ce7e76d96ec53f80344a1f8ca71b37ce66e6640234f",
+      "count": 100,
+      "retained": 94
+    },
+    {
+      "page": 23,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-23%2017%3A11%3A54.975%7C3092331",
+      "sha256_response": "2ff94e56935ca8bb6d9dd23f5e435f77acba27bef5a1c14ab0f41bcfd0372f9b",
+      "count": 100,
+      "retained": 95
+    },
+    {
+      "page": 24,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-23%2013%3A49%3A57.002%7C3081672",
+      "sha256_response": "20475b8115d7c4ce67c1952254249a8facd49e51483f081a57d8d8898a99dc2a",
+      "count": 100,
+      "retained": 97
+    },
+    {
+      "page": 25,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-23%2010%3A33%3A20.579%7C3091988",
+      "sha256_response": "17c6cb1e0df81405b232b271d9a76713d95324cabc747f54c9e09c896f4362c9",
+      "count": 100,
+      "retained": 99
+    },
+    {
+      "page": 26,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-23%2006%3A47%3A06.172%7C3091844",
+      "sha256_response": "3aaacecaba18a22191d4740d7812eb1507ac82cf54d0d644f00d7cf7345b056f",
+      "count": 100,
+      "retained": 93
+    },
+    {
+      "page": 27,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-23%2001%3A32%3A35.661%7C774671",
+      "sha256_response": "5e2f94fac899a32912b6d25df8201d5f2394d7cf78deb75fac66aa391898f71c",
+      "count": 100,
+      "retained": 93
+    },
+    {
+      "page": 28,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-22%2021%3A06%3A38.958%7C3091409",
+      "sha256_response": "f420cac45eeb61e8140e6aa5964ed9fca523048713017e61e1d59181053f4f8c",
+      "count": 100,
+      "retained": 99
+    },
+    {
+      "page": 29,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-22%2016%3A24%3A55.938%7C3091162",
+      "sha256_response": "056a0582d627bf4e836cb4965922fe3999ff1f02ec97ab6aace01ea9cedd7416",
+      "count": 100,
+      "retained": 99
+    },
+    {
+      "page": 30,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-22%2013%3A40%3A09.479%7C3069383",
+      "sha256_response": "f501f4100d13434580e5c1a707a483049ce0e05b4f78da3c6e85e71521404d6b",
+      "count": 100,
+      "retained": 91
+    },
+    {
+      "page": 31,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-22%2009%3A38%3A17.999%7C3090891",
+      "sha256_response": "b015c754c849fc5d90df039dafb2d9c5c0c0b00d152c055522dfd10e2759d2d0",
+      "count": 100,
+      "retained": 97
+    },
+    {
+      "page": 32,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-22%2003%3A11%3A26.831%7C3090646",
+      "sha256_response": "2ac6a5b86453502f316f9af1dea509e0ef8124e8ee26bfc267f3825cfba2c7f0",
+      "count": 99,
+      "retained": 91
+    },
+    {
+      "page": 33,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-21%2021%3A45%3A48.665%7C1737019",
+      "sha256_response": "71280ead856dddf3d33471dc8c6ed85f0d9ba2ab36c3c520f01794b712941eff",
+      "count": 100,
+      "retained": 96
+    },
+    {
+      "page": 34,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-21%2016%3A44%3A27.612%7C2944716",
+      "sha256_response": "cdc136ab67e8995810629c7ebc83ea925b39e1ada8a52d22a0fc2819be2a3d70",
+      "count": 100,
+      "retained": 92
+    },
+    {
+      "page": 35,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-21%2012%3A41%3A10.393%7C3090068",
+      "sha256_response": "185835995d15f64a052644ab8594c8459db174df3820b3d039da5f0fc5d21978",
+      "count": 100,
+      "retained": 97
+    },
+    {
+      "page": 36,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-21%2007%3A31%3A36.367%7C3089857",
+      "sha256_response": "e042774f60e64dc24b071a77dbdecb4ec3a4acade54bf645071a72a74002ed47",
+      "count": 100,
+      "retained": 97
+    },
+    {
+      "page": 37,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-21%2002%3A32%3A27.538%7C1998816",
+      "sha256_response": "79f170ac99a3a533cd10c06d5503f524ab5492d7dbce7842a37465f965b1c170",
+      "count": 100,
+      "retained": 100
+    },
+    {
+      "page": 38,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-20%2022%3A44%3A17.233%7C3089569",
+      "sha256_response": "02d1a023a4e78cc7d9cb018f5a600a977d545b7d0f16899dde1096b2ca254170",
+      "count": 100,
+      "retained": 32
+    },
+    {
+      "page": 39,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-20%2017%3A55%3A05.479%7C2368203",
+      "sha256_response": "4df997b30d150121d0958eb0705087dd4c4de3fb7faae824ed8a097730dc5666",
+      "count": 100,
+      "retained": 0
+    }
+  ],
+  "stats": {
+    "models": 3577,
+    "catalog": 3577,
+    "media": 3577,
+    "versions": 4196,
+    "existing": 179,
+    "lora": 3401,
+    "new": 3398,
+    "nsfw": 74
+  },
+  "excluded": {
+    "Workflows": 115,
+    "Wildcards": 11,
+    "Other": 25,
+    "no_matching_version": 170
+  },
+  "last_page": "На последней странице нет первых версий в периоде",
+  "scope": "Технические поля без изображений и описаний"
+}

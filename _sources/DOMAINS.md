@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-27 в реестре 4517 адресов по 169 доменам. Ссылок с локальным файлом, включая метаданные — 4425. Без файла — 92, из них с ошибкой загрузки — 4. В число адресов входят 2255 исходных CSV из GHLists.
+На 2026-12-27 в реестре 4581 адресов по 171 доменам. Ссылок с локальным файлом, включая метаданные — 4478. Без файла — 103, из них с ошибкой загрузки — 4. В число адресов входят 2255 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -26,7 +26,7 @@ generated_by: domains.py
 | [allenai.org](allenai.org.md) | 10 | 10 | 0 | 0 | 0 |
 | [anthropic.com](anthropic.com.md) | 93 | 93 | 0 | 0 | 0 |
 | [api-docs.deepseek.com](api-docs.deepseek.com.md) | 15 | 15 | 0 | 0 | 0 |
-| [arxiv.org](arxiv.org.md) | 174 | 174 | 0 | 0 | 0 |
+| [arxiv.org](arxiv.org.md) | 177 | 175 | 0 | 0 | 1 |
 | [assets.claude.com](assets.claude.com.md) | 20 | 20 | 0 | 0 | 0 |
 | [aws.amazon.com](aws.amazon.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [benchmarkheaven.com](benchmarkheaven.com.md) | 1 | 1 | 0 | 0 | 0 |
@@ -43,7 +43,7 @@ generated_by: domains.py
 | [cdn.prod.website-files.com](cdn.prod.website-files.com.md) | 11 | 11 | 0 | 0 | 0 |
 | [cdn.sanity.io](cdn.sanity.io.md) | 17 | 17 | 0 | 0 | 0 |
 | [civarchive.com](civarchive.com.md) | 1 | 1 | 0 | 0 | 0 |
-| [civitai.com](civitai.com.md) | 5 | 5 | 0 | 0 | 0 |
+| [civitai.com](civitai.com.md) | 43 | 43 | 0 | 0 | 0 |
 | [cloud.google.com](cloud.google.com.md) | 4 | 4 | 0 | 0 | 0 |
 | [cms.jina.ai](cms.jina.ai.md) | 6 | 6 | 0 | 0 | 0 |
 | [cohere.com](cohere.com.md) | 1 | 1 | 0 | 0 | 0 |
@@ -53,24 +53,24 @@ generated_by: domains.py
 | [d2908q01vomqb2.cloudfront.net](d2908q01vomqb2.cloudfront.net.md) | 11 | 11 | 0 | 0 | 0 |
 | [d3i6fh83elv35t.cloudfront.net](d3i6fh83elv35t.cloudfront.net.md) | 1 | 1 | 0 | 0 | 0 |
 | [data.stat.gov.rs](data.stat.gov.rs.md) | 4 | 4 | 0 | 0 | 0 |
-| [deepmind.google](deepmind.google.md) | 11 | 9 | 0 | 0 | 2 |
+| [deepmind.google](deepmind.google.md) | 13 | 9 | 0 | 0 | 2 |
 | [deploymentsafety.openai.com](deploymentsafety.openai.com.md) | 303 | 303 | 0 | 0 | 0 |
 | [dev.meta.ai](dev.meta.ai.md) | 3 | 3 | 0 | 0 | 0 |
 | [digital-strategy.ec.europa.eu](digital-strategy.ec.europa.eu.md) | 2 | 2 | 0 | 0 | 0 |
 | [digital.ai](digital.ai.md) | 2 | 2 | 0 | 0 | 0 |
 | [dis.org.rs](dis.org.rs.md) | 2 | 0 | 2 | 0 | 2 |
 | [docs.digital.ai](docs.digital.ai.md) | 7 | 7 | 0 | 0 | 0 |
-| [docs.kie.ai](docs.kie.ai.md) | 54 | 54 | 0 | 0 | 0 |
+| [docs.kie.ai](docs.kie.ai.md) | 55 | 54 | 0 | 0 | 0 |
 | [dserver.bundestag.de](dserver.bundestag.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [ec.europa.eu](ec.europa.eu.md) | 14 | 14 | 0 | 0 | 0 |
 | [fairs.pks.rs](fairs.pks.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [fieldeffect.com](fieldeffect.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [fosspost.org](fosspost.org.md) | 1 | 1 | 0 | 0 | 0 |
 | [gist.github.com](gist.github.com.md) | 2 | 0 | 0 | 0 | 1 |
-| [github.com](github.com.md) | 2392 | 2346 | 0 | 0 | 45 |
+| [github.com](github.com.md) | 2402 | 2356 | 0 | 0 | 45 |
 | [habr.com](habr.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [habrastorage.org](habrastorage.org.md) | 20 | 20 | 0 | 0 | 0 |
-| [huggingface.co](huggingface.co.md) | 120 | 115 | 0 | 0 | 3 |
+| [huggingface.co](huggingface.co.md) | 122 | 117 | 0 | 0 | 3 |
 | [images.ctfassets.net](images.ctfassets.net.md) | 25 | 25 | 0 | 0 | 0 |
 | [info.arxiv.org](info.arxiv.org.md) | 1 | 1 | 0 | 0 | 0 |
 | [intranetproxy.alipay.com](intranetproxy.alipay.com.md) | 3 | 3 | 0 | 0 | 0 |
@@ -82,7 +82,7 @@ generated_by: domains.py
 | [jev-pokemon.vercel.app](jev-pokemon.vercel.app.md) | 1 | 0 | 0 | 0 | 1 |
 | [jina.ai](jina.ai.md) | 1 | 1 | 0 | 0 | 0 |
 | [keydealer.ru](keydealer.ru.md) | 1 | 1 | 0 | 0 | 0 |
-| [kie.ai](kie.ai.md) | 1 | 1 | 0 | 0 | 0 |
+| [kie.ai](kie.ai.md) | 2 | 1 | 0 | 0 | 0 |
 | [kobi.music](kobi.music.md) | 1 | 1 | 0 | 0 | 0 |
 | [kovapi.com](kovapi.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [kw.beijing.gov.cn](kw.beijing.gov.cn.md) | 1 | 1 | 0 | 0 | 0 |
@@ -91,6 +91,7 @@ generated_by: domains.py
 | [lists.osgeo.org](lists.osgeo.org.md) | 4 | 1 | 0 | 0 | 3 |
 | [llmspeed.dev](llmspeed.dev.md) | 1 | 1 | 0 | 0 | 0 |
 | [macaubusiness.com](macaubusiness.com.md) | 1 | 1 | 0 | 0 | 0 |
+| [machinelearning.apple.com](machinelearning.apple.com.md) | 1 | 0 | 0 | 0 | 0 |
 | [memdoor.ai](memdoor.ai.md) | 1 | 1 | 0 | 0 | 0 |
 | [mesmer.tools](mesmer.tools.md) | 1 | 0 | 0 | 0 | 0 |
 | [metallicheckiy-portal.ru](metallicheckiy-portal.ru.md) | 1 | 0 | 0 | 0 | 1 |
@@ -99,7 +100,7 @@ generated_by: domains.py
 | [mitncpulse.dev](mitncpulse.dev.md) | 1 | 0 | 0 | 0 | 1 |
 | [mlcommons.org](mlcommons.org.md) | 1 | 1 | 0 | 0 | 0 |
 | [model-spec.openai.com](model-spec.openai.com.md) | 1 | 1 | 0 | 0 | 0 |
-| [modelscope.cn](modelscope.cn.md) | 2 | 2 | 0 | 0 | 0 |
+| [modelscope.cn](modelscope.cn.md) | 4 | 4 | 0 | 0 | 0 |
 | [news.mit.edu](news.mit.edu.md) | 1 | 1 | 0 | 0 | 0 |
 | [news.siemens.com](news.siemens.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [news.ycombinator.com](news.ycombinator.com.md) | 58 | 40 | 0 | 0 | 16 |
@@ -108,7 +109,7 @@ generated_by: domains.py
 | [nvlpubs.nist.gov](nvlpubs.nist.gov.md) | 1 | 1 | 0 | 0 | 0 |
 | [oaipmh.arxiv.org](oaipmh.arxiv.org.md) | 1 | 1 | 0 | 0 | 0 |
 | [omk.ru](omk.ru.md) | 1 | 1 | 0 | 0 | 0 |
-| [openai.com](openai.com.md) | 22 | 22 | 0 | 0 | 0 |
+| [openai.com](openai.com.md) | 24 | 22 | 0 | 0 | 0 |
 | [pinggy.io](pinggy.io.md) | 4 | 4 | 0 | 0 | 0 |
 | [portal.tesla.rgf.bg.ac.rs](portal.tesla.rgf.bg.ac.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [presscentar.uns.org.rs](presscentar.uns.org.rs.md) | 1 | 1 | 0 | 0 | 0 |
@@ -117,6 +118,7 @@ generated_by: domains.py
 | [qianwen-res.oss-cn-beijing.aliyuncs.com](qianwen-res.oss-cn-beijing.aliyuncs.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [raw.githubusercontent.com](raw.githubusercontent.com.md) | 11 | 11 | 0 | 0 | 0 |
 | [reflection.ai](reflection.ai.md) | 1 | 1 | 0 | 0 | 0 |
+| [research.google](research.google.md) | 1 | 0 | 0 | 0 | 0 |
 | [research.ibm.com](research.ibm.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [research.meta.ai](research.meta.ai.md) | 2 | 2 | 0 | 0 | 0 |
 | [runaihome.com](runaihome.com.md) | 1 | 1 | 0 | 0 | 0 |
@@ -144,7 +146,7 @@ generated_by: domains.py
 | [www.acn.gov.it](www.acn.gov.it.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.adriankrebs.ch](www.adriankrebs.ch.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.aisi.gov.uk](www.aisi.gov.uk.md) | 4 | 4 | 0 | 0 | 0 |
-| [www.anthropic.com](www.anthropic.com.md) | 256 | 256 | 0 | 0 | 0 |
+| [www.anthropic.com](www.anthropic.com.md) | 257 | 256 | 0 | 0 | 0 |
 | [www.bacs.admin.ch](www.bacs.admin.ch.md) | 3 | 3 | 0 | 0 | 0 |
 | [www.beck-aktuell.de](www.beck-aktuell.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.bleepingcomputer.com](www.bleepingcomputer.com.md) | 1 | 1 | 0 | 0 | 0 |
@@ -190,7 +192,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 4517 | 4425 | 4 | 0 | 85 |
+| **Всего** | 4581 | 4478 | 4 | 0 | 86 |
 
 ## Границы учёта
 

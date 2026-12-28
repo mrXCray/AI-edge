@@ -57,3 +57,7 @@ tags:
 [Как SpicyAPI считает секунды видео в Seedance 2.6 Flash](../articles/2026/flash-billing.md)
 
 [Два маршрута Seedance 2.6 в календаре KovAPI](../articles/2026/kov-seedance.md)
+
+## [W52](../catalog/services/2026-W52.md)
+
+[Календарь на 27 декабря](../_documents/feeds/catalogs/kov-20261227.json). Даты поставщика в UTC.

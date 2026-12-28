@@ -131,6 +131,72 @@
       "checked": "2026-12-27",
       "paid": false,
       "note": "Открыт полный Gist. Разрешение на открытую перепечатку не указано."
+    },
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+      "checked": "2026-12-27",
+      "paid": false,
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "note": "Текст прочитан. Право на открытую перепечатку не подтверждено."
+    },
+    "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/": {
+      "checked": "2026-12-27",
+      "paid": false,
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "note": "Текст прочитан. Право на открытую перепечатку не подтверждено."
+    },
+    "https://arxiv.org/pdf/2610.28797": {
+      "checked": "2026-12-27",
+      "paid": false,
+      "title": "shop · PDF",
+      "note": "PDF прочитан. Издатель не подтвердил право выложить файл в публичном Git."
+    },
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": {
+      "checked": "2026-12-27",
+      "paid": false,
+      "title": "Bringing real-time security oversight to AI agents",
+      "note": "Текст прочитан. Право на открытую перепечатку не подтверждено."
+    },
+    "https://deepmind.google/documents/63/SecurityOversightAgent.pdf": {
+      "checked": "2026-12-27",
+      "paid": false,
+      "title": "security · PDF",
+      "note": "PDF прочитан. Издатель не подтвердил право выложить файл в публичном Git."
+    },
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+      "checked": "2026-12-27",
+      "paid": false,
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "note": "Текст прочитан. Право на открытую перепечатку не подтверждено."
+    },
+    "https://openai.com/index/chatgpt-financial-services-updates": {
+      "checked": "2026-12-27",
+      "paid": false,
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "note": "Текст прочитан. Право на открытую перепечатку не подтверждено."
+    },
+    "https://machinelearning.apple.com/research/co-evolving-generative-retriever": {
+      "checked": "2026-12-27",
+      "paid": false,
+      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+      "note": "Страница Apple содержит описание и ссылку на статью. Полная работа сохранена отдельно."
+    },
+    "https://spicyapi.ai/changelog": {
+      "checked": "2026-12-27",
+      "paid": false,
+      "title": "Changelog",
+      "note": "Редакция этой недели не сохранена целиком. Пять записей W52 проверены. Условия публикации всего текста в открытом Git не подтверждены."
+    },
+    "https://kie.ai/changelog": {
+      "checked": "2026-12-27",
+      "paid": false,
+      "title": "Changelog",
+      "note": "Редакция этой недели не сохранена целиком. Статический ответ пуст. Сверены фрагменты журнала и документация, повторить рендеринг страниц."
+    },
+    "https://docs.kie.ai/market/kling/v4-5-preview-draft-to-video.md": {
+      "checked": "2026-12-27",
+      "paid": false,
+      "title": "Kling 4.5 Preview Draft To Video",
+      "note": "Текст прочитан. Право на открытую перепечатку не подтверждено."
     }
   }
 }

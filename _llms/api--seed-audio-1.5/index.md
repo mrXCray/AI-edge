@@ -27,10 +27,15 @@ history:
   event: provider_update
   provider: Kie.ai
   detail: Совместная генерация голосов, эффектов и музыки.
+- date: '2026-12-22'
+  event: provider_update
+  provider: KovAPI
+  detail: Голос, музыка и эффекты по текстовому запросу. Тариф $0,15 за минуту.
 sources:
 - https://spicyapi.ai/changelog
 - https://kie.ai/changelog
 - https://docs.kie.ai/market/bytedance/seed-audio-1-5-text-to-audio
+- https://kovapi.com/new.json
 tags:
 - models
 - catalog
@@ -51,3 +56,5 @@ providers:
 - [2026-11-30](../../catalog/services/2026-W49.md) · [SpicyAPI](../../_sources/spicy.md) · Пополнение генераторов звука, саундтреков и 3D.
 
 - [2026-12-01](../../catalog/services/2026-W49.md) · [Kie.ai](../../_sources/kie-log.md) · Совместная генерация голосов, эффектов и музыки. [Документация по анонсу](https://docs.kie.ai/market/bytedance/seed-audio-1-5-text-to-audio)
+
+2026-12-22 · [KovAPI](../../catalog/services/2026-W52.md) · Голос, музыка и эффекты по текстовому запросу. Тариф $0,15 за минуту.

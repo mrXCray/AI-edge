@@ -4,6 +4,15 @@ title: Компьютерное зрение и робототехника
 added: '2026-12-19'
 author: Vincentqyw / CV ArXiv Daily
 sources:
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/3D-Reconstruction.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/Gaussian-Splatting.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/Image-Matching.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/NeRF.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/SFM.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/SLAM.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/VLA-and-VLN.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/Visual-Localization.md
+- https://github.com/Vincentqyw/cv-arxiv-daily/blob/21aeeeda1af1f75f407912ff388b84b1e41f133a/docs/archive/2026/World-Model.md
 - https://github.com/Vincentqyw/cv-arxiv-daily/blob/389dd8175c9c2f26ce93c22ac6d6e386d23d166d/docs/archive/2026/3D-Reconstruction.md
 - https://github.com/Vincentqyw/cv-arxiv-daily/blob/389dd8175c9c2f26ce93c22ac6d6e386d23d166d/docs/archive/2026/Gaussian-Splatting.md
 - https://github.com/Vincentqyw/cv-arxiv-daily/blob/389dd8175c9c2f26ce93c22ac6d6e386d23d166d/docs/archive/2026/Image-Matching.md
@@ -71,7 +80,7 @@ tags:
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [Markdown · 3D-Reconstruction.md](../_documents/feeds/catalogs/3D-Reconstruction.md) · [Markdown · Gaussian-Splatting.md](../_documents/feeds/catalogs/Gaussian-Splatting.md) · [Markdown · Image-Matching.md](../_documents/feeds/catalogs/Image-Matching.md) · [Markdown · Keypoint-Detection.md](../_documents/feeds/catalogs/Keypoint-Detection.md) · [Markdown · NeRF.md](../_documents/feeds/catalogs/NeRF.md) · [Markdown · SFM.md](../_documents/feeds/catalogs/SFM.md) · [Markdown · SLAM.md](../_documents/feeds/catalogs/SLAM.md) · [Markdown · VLA-and-VLN.md](../_documents/feeds/catalogs/VLA-and-VLN.md) · [Markdown · Visual-Localization.md](../_documents/feeds/catalogs/Visual-Localization.md) · [Markdown · World-Model.md](../_documents/feeds/catalogs/World-Model.md)
+[github.com](github.com.md) · [Markdown · 3D-Reconstruction.md](../_documents/feeds/catalogs/3D-Reconstruction.md) · [Markdown · Gaussian-Splatting.md](../_documents/feeds/catalogs/Gaussian-Splatting.md) · [Markdown · Image-Matching.md](../_documents/feeds/catalogs/Image-Matching.md) · [Markdown · Keypoint-Detection.md](../_documents/feeds/catalogs/Keypoint-Detection.md) · [Markdown · NeRF.md](../_documents/feeds/catalogs/NeRF.md) · [Markdown · SFM.md](../_documents/feeds/catalogs/SFM.md) · [Markdown · SLAM.md](../_documents/feeds/catalogs/SLAM.md) · [Markdown · VLA-and-VLN.md](../_documents/feeds/catalogs/VLA-and-VLN.md) · [Markdown · Visual-Localization.md](../_documents/feeds/catalogs/Visual-Localization.md) · [Markdown · World-Model.md](../_documents/feeds/catalogs/World-Model.md) · [Markdown · 3D-Reconstruction.md](../_documents/feeds/catalogs/21aeeeda1af1/3D-Reconstruction.md) · [Markdown · Gaussian-Splatting.md](../_documents/feeds/catalogs/21aeeeda1af1/Gaussian-Splatting.md) · [Markdown · Image-Matching.md](../_documents/feeds/catalogs/21aeeeda1af1/Image-Matching.md) · [Markdown · NeRF.md](../_documents/feeds/catalogs/21aeeeda1af1/NeRF.md) · [Markdown · SFM.md](../_documents/feeds/catalogs/21aeeeda1af1/SFM.md) · [Markdown · SLAM.md](../_documents/feeds/catalogs/21aeeeda1af1/SLAM.md) · [Markdown · VLA-and-VLN.md](../_documents/feeds/catalogs/21aeeeda1af1/VLA-and-VLN.md) · [Markdown · Visual-Localization.md](../_documents/feeds/catalogs/21aeeeda1af1/Visual-Localization.md) · [Markdown · World-Model.md](../_documents/feeds/catalogs/21aeeeda1af1/World-Model.md)
 <!-- /source-ledger -->
 
 [21.12 · 3D-Reconstruction.md](../_documents/feeds/catalogs/389dd8175c9c/3D-Reconstruction.md)
@@ -91,3 +100,7 @@ tags:
 [21.12 · Visual-Localization.md](../_documents/feeds/catalogs/389dd8175c9c/Visual-Localization.md)
 
 [21.12 · World-Model.md](../_documents/feeds/catalogs/389dd8175c9c/World-Model.md)
+
+## Сверка 27 декабря
+
+[W52](../catalog/papers/2026-W52.md) · 9 файлов. Ревизия `21aeeeda1af1f75f407912ff388b84b1e41f133a`. Дата в тематической подборке может относиться к обновлению.

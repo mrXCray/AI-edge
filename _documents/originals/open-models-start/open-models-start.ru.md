@@ -7,7 +7,7 @@ original_title: "Getting Started with Open Models"
 date: '2026-12-21'
 added: '2026-12-26'
 languages: [en, ru]
-translation_scope: full
+translation_scope: partial
 original_path: _documents/originals/open-models-start/open-models-start.original.md
 original_sha256: 03a906bf22a5a87da2595c8a9d5f2bb007501edf670b6c6cbd27d6db6ec4674f
 sources:

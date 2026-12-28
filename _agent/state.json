@@ -10,22 +10,22 @@
     "2026-12-27"
   ],
   "current_through_by_feed": {
-    "nlp_arxiv_daily": "2026-12-20",
-    "spicyapi_changelog": "2026-12-20",
-    "kovapi_launches": "2026-12-20",
+    "nlp_arxiv_daily": "2026-12-24",
+    "spicyapi_changelog": "2026-12-27",
+    "kovapi_launches": "2026-12-27",
     "hf_model_watcher_snapshot": "2026-12-27",
     "ghlists_last_csv_utc": "2026-12-27T12:20:16Z",
-    "civitai_direct": "2026-12-20",
-    "cv_arxiv_daily": "2026-12-18",
-    "arxiv_oai_pmh": "2026-12-20",
+    "civitai_direct": "2026-12-27",
+    "cv_arxiv_daily": "2026-12-24",
+    "arxiv_oai_pmh": "2026-12-25",
     "hf_api_before_utc": "2026-12-27T13:07:00Z"
   },
   "catalog_snapshots": {
-    "monologg/nlp-arxiv-daily": "8f689f52a8c53e4dd956726326879a7fbada10bb",
-    "Vincentqyw/cv-arxiv-daily": "04d027e314a3aece99f89e8085682366c608f1dc",
+    "monologg/nlp-arxiv-daily": "09b651c08665beb6a12657e923ada3873dec911c",
+    "Vincentqyw/cv-arxiv-daily": "21aeeeda1af1f75f407912ff388b84b1e41f133a",
     "GHLists/new-huggingface-models": "105fa640d721128d55fef57aace7de05c4a00412",
     "arielshakaramiro/hf-model-watcher": "57b13709dfc67cdc1d829a9e52d561ce27b3b798",
-    "arXiv OAI-PMH": "2026-12-23T15:43:55Z"
+    "arXiv OAI-PMH": "2026-12-27"
   },
   "weeks": {
     "2026-W38": {
@@ -156,7 +156,13 @@
     },
     "2026-W52": {
       "articles": 3,
-      "status": "partial"
+      "status": "partial",
+      "papers": 3032,
+      "additional_hf": 36191,
+      "civitai": 3577,
+      "events": 11,
+      "models": 15,
+      "kie_events": 2
     }
   },
   "initial_totals": {
@@ -211,17 +217,17 @@
   "current_totals": {
     "articles": 207,
     "week_indexes": 15,
-    "models_and_routes": 3395,
-    "arxiv_ids": 31908,
-    "code_links": 2924,
-    "provider_events": 192,
+    "models_and_routes": 3407,
+    "arxiv_ids": 34940,
+    "code_links": 3304,
+    "provider_events": 203,
     "primary_search_queries": 216,
     "search_hits_before_deduplication": 2285,
-    "source_cards": 344,
+    "source_cards": 352,
     "unverified_search_links": 47,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
-    "model_cards_in_git": 366017
+    "model_cards_in_git": 369427
   },
   "ghlists": {
     "files": 2096,
@@ -336,5 +342,15 @@
     "new_nsfw": 68,
     "gh_files": 160,
     "new_csv": 159
+  },
+  "civitai_w52": {
+    "models": 3577,
+    "catalog": 3398,
+    "media": 3577,
+    "versions": 4196,
+    "existing": 179,
+    "lora": 3401,
+    "new": 3398,
+    "nsfw": 74
   }
 }

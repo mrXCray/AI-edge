@@ -1,0 +1,11 @@
+{
+  "Name": "Hy4.1-flash",
+  "CreatedTime": 1797948731,
+  "LastUpdatedTime": 1798099642,
+  "Id": 1678623,
+  "Path": "Tencent-Hunyuan",
+  "Architectures": [
+    "HYV4FlashForConditionalGeneration"
+  ],
+  "License": ""
+}

@@ -1,0 +1,92 @@
+{
+  "request": "https://oaipmh.arxiv.org/oai?verb=ListRecords&metadataPrefix=arXiv&from=2026-12-21&until=2026-12-27&set=",
+  "sets": [
+    "cs",
+    "stat",
+    "eess"
+  ],
+  "records": [
+    {
+      "set": "cs",
+      "page": "cs-000.xml",
+      "count": 1300,
+      "retrieved": "2026-12-27",
+      "sha256": "16f82d2d9d203a7cddb316afe1718c834a0fa09343ddf2c25b8631eb74a4e593",
+      "resume": true
+    },
+    {
+      "set": "cs",
+      "page": "cs-001.xml",
+      "count": 1300,
+      "retrieved": "2026-12-27",
+      "sha256": "cb8f3e68ae33eca2ad9fae5508e6613d3f755e6d9963bc63f86943d7c7cc66ed",
+      "resume": true
+    },
+    {
+      "set": "cs",
+      "page": "cs-002.xml",
+      "count": 1300,
+      "retrieved": "2026-12-27",
+      "sha256": "6cbfa5f5d24b09acc70e99eb69de7b2345e3bf8aa55ef5589a6531807b0329ef",
+      "resume": true
+    },
+    {
+      "set": "cs",
+      "page": "cs-003.xml",
+      "count": 1300,
+      "retrieved": "2026-12-27",
+      "sha256": "266600e2eaaba4754506837d0249c704ec3ac058aec1353c2d4b1368d71705fe",
+      "resume": true
+    },
+    {
+      "set": "cs",
+      "page": "cs-004.xml",
+      "count": 1300,
+      "retrieved": "2026-12-27",
+      "sha256": "93bacde64f271e96d2c84d770a84a9068882c01e08debaca74c3cb7ded2d725f",
+      "resume": true
+    },
+    {
+      "set": "cs",
+      "page": "cs-005.xml",
+      "count": 1300,
+      "retrieved": "2026-12-27",
+      "sha256": "2ad28a53d8cf4f6e92d61e26cb8f7b5ba58de82afbe87077f9a26fa96169bd9a",
+      "resume": true
+    },
+    {
+      "set": "cs",
+      "page": "cs-006.xml",
+      "count": 1300,
+      "retrieved": "2026-12-27",
+      "sha256": "4363b4af1b1c908d28a7c4c9c416e9acf8b6d0373ad8a0c8552441d6e25aada6",
+      "resume": true
+    },
+    {
+      "set": "cs",
+      "page": "cs-007.xml",
+      "count": 228,
+      "retrieved": "2026-12-27",
+      "sha256": "466ce8849b78c92b63c701f8b68ea508bb80158fb1700ec3adcdc30e6ff9eda7",
+      "resume": false
+    },
+    {
+      "set": "eess",
+      "page": "eess-000.xml",
+      "count": 702,
+      "retrieved": "2026-12-27",
+      "sha256": "7ec6a7a243fc608e51d35caadf4b50216840309f781e5542a47878024cc6e83a",
+      "resume": false
+    },
+    {
+      "set": "stat",
+      "page": "stat-000.xml",
+      "count": 884,
+      "retrieved": "2026-12-27",
+      "sha256": "627ccad685ea81d9491c4bf7ea6cb095317a2c036cb2301c74ec36e6717b9332",
+      "resume": false
+    }
+  ],
+  "consolidated": 3032,
+  "other": 4788
+}
