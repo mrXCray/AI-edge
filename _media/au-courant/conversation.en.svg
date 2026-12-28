@@ -1,0 +1,303 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="t d">
+<title id="t">With au-courant: Alice&#x27;s decision reaches Bob&#x27;s agent</title><desc id="d">Alice talks about authentication; the classifier picks this subject from a closed list and code records it in the tuple space. Bob talks about the same subject. Alice decides: GitHub account, no password. The classifier answers impact yes, Alice&#x27;s agent fills in a form whose subject comes from the same list, and code publishes the decision. At Bob&#x27;s next message, a hook passes it to Bob&#x27;s agent, which corrects the welcome message.</desc>
+<style>text{font-family:-apple-system,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}text.mono{font-family:ui-monospace,Menlo,Consolas,'Noto Sans Mono',monospace}
+.k1{opacity:0;animation:k1 56s linear infinite}@keyframes k1{0.000%{opacity:0}0.000%{opacity:0}0.625%{opacity:1}5.893%{opacity:1}6.250%{opacity:0}100.000%{opacity:0}}
+.k2{opacity:0;animation:k2 56s linear infinite}@keyframes k2{0.000%{opacity:0}6.250%{opacity:0}6.875%{opacity:1}17.500%{opacity:1}17.857%{opacity:0}100.000%{opacity:0}}
+.k3{opacity:0;animation:k3 56s linear infinite}@keyframes k3{0.000%{opacity:0}17.857%{opacity:0}18.482%{opacity:1}25.536%{opacity:1}25.893%{opacity:0}100.000%{opacity:0}}
+.k4{opacity:0;animation:k4 56s linear infinite}@keyframes k4{0.000%{opacity:0}25.893%{opacity:0}26.518%{opacity:1}44.286%{opacity:1}44.643%{opacity:0}100.000%{opacity:0}}
+.k5{opacity:0;animation:k5 56s linear infinite}@keyframes k5{0.000%{opacity:0}44.643%{opacity:0}45.268%{opacity:1}58.571%{opacity:1}58.929%{opacity:0}100.000%{opacity:0}}
+.k6{opacity:0;animation:k6 56s linear infinite}@keyframes k6{0.000%{opacity:0}58.929%{opacity:0}59.554%{opacity:1}67.500%{opacity:1}67.857%{opacity:0}100.000%{opacity:0}}
+.k7{opacity:0;animation:k7 56s linear infinite}@keyframes k7{0.000%{opacity:0}67.857%{opacity:0}68.482%{opacity:1}74.643%{opacity:1}75.000%{opacity:0}100.000%{opacity:0}}
+.k8{opacity:0;animation:k8 56s linear infinite}@keyframes k8{0.000%{opacity:0}75.000%{opacity:0}75.625%{opacity:1}85.357%{opacity:1}85.714%{opacity:0}100.000%{opacity:0}}
+.k9{opacity:1;animation:k9 56s linear infinite}@keyframes k9{0.000%{opacity:0}85.714%{opacity:0}86.339%{opacity:1}100.000%{opacity:1}}
+.k10{opacity:1;animation:k10 56s linear infinite}@keyframes k10{0.000%{opacity:0}20.179%{opacity:0}20.804%{opacity:1}100.000%{opacity:1}}
+.k11{opacity:1;animation:k11 56s linear infinite}@keyframes k11{0.000%{opacity:0}36.786%{opacity:0}37.411%{opacity:1}100.000%{opacity:1}}
+.k12{opacity:1;animation:k12 56s linear infinite}@keyframes k12{0.000%{opacity:0}70.714%{opacity:0}71.339%{opacity:1}100.000%{opacity:1}}
+.k13{opacity:1;animation:k13 56s linear infinite}@keyframes k13{0.000%{opacity:0}0.893%{opacity:0}1.518%{opacity:1}100.000%{opacity:1}}
+.k14{transform:translate(345px,142px);animation:k14 56s ease-in-out infinite}@keyframes k14{0.000%{transform:translate(290px,142px)}7.143%{transform:translate(290px,142px)}8.750%{transform:translate(345px,142px)}100.000%{transform:translate(345px,142px)}}
+.k15{opacity:0;animation:k15 56s linear infinite}@keyframes k15{0.000%{opacity:0}6.786%{opacity:0}7.411%{opacity:1}9.018%{opacity:1}9.375%{opacity:0}100.000%{opacity:0}}
+.k16{opacity:0;animation:k16 56s linear infinite}@keyframes k16{0.000%{opacity:0}9.286%{opacity:0}9.911%{opacity:1}9.821%{opacity:1}10.179%{opacity:0}100.000%{opacity:0}}
+.k17{opacity:0;animation:k17 56s linear infinite}@keyframes k17{0.000%{opacity:0}10.000%{opacity:0}10.625%{opacity:1}10.536%{opacity:1}10.893%{opacity:0}100.000%{opacity:0}}
+.k18{opacity:0;animation:k18 56s linear infinite}@keyframes k18{0.000%{opacity:0}10.714%{opacity:0}11.339%{opacity:1}11.250%{opacity:1}11.607%{opacity:0}100.000%{opacity:0}}
+.k19{opacity:0;animation:k19 56s linear infinite}@keyframes k19{0.000%{opacity:0}11.786%{opacity:0}12.411%{opacity:1}25.536%{opacity:1}25.893%{opacity:0}100.000%{opacity:0}}
+.k20{opacity:0;animation:k20 56s linear infinite}@keyframes k20{0.000%{opacity:0}13.214%{opacity:0}13.839%{opacity:1}25.536%{opacity:1}25.893%{opacity:0}100.000%{opacity:0}}
+.k21{transform:translate(480px,450px);animation:k21 56s ease-in-out infinite}@keyframes k21{0.000%{transform:translate(480px,197px)}18.571%{transform:translate(480px,197px)}20.179%{transform:translate(480px,450px)}100.000%{transform:translate(480px,450px)}}
+.k22{opacity:0;animation:k22 56s linear infinite}@keyframes k22{0.000%{opacity:0}18.214%{opacity:0}18.839%{opacity:1}20.446%{opacity:1}20.804%{opacity:0}100.000%{opacity:0}}
+.k23{opacity:1;animation:k23 56s linear infinite}@keyframes k23{0.000%{opacity:0}21.786%{opacity:0}22.411%{opacity:1}100.000%{opacity:1}}
+.k24{opacity:1;animation:k24 56s linear infinite}@keyframes k24{0.000%{opacity:0}26.786%{opacity:0}27.411%{opacity:1}100.000%{opacity:1}}
+.k25{transform:translate(615px,142px);animation:k25 56s ease-in-out infinite}@keyframes k25{0.000%{transform:translate(670px,142px)}29.286%{transform:translate(670px,142px)}30.893%{transform:translate(615px,142px)}100.000%{transform:translate(615px,142px)}}
+.k26{opacity:0;animation:k26 56s linear infinite}@keyframes k26{0.000%{opacity:0}28.929%{opacity:0}29.554%{opacity:1}31.161%{opacity:1}31.518%{opacity:0}100.000%{opacity:0}}
+.k27{opacity:0;animation:k27 56s linear infinite}@keyframes k27{0.000%{opacity:0}30.714%{opacity:0}31.339%{opacity:1}31.250%{opacity:1}31.607%{opacity:0}100.000%{opacity:0}}
+.k28{opacity:0;animation:k28 56s linear infinite}@keyframes k28{0.000%{opacity:0}31.429%{opacity:0}32.054%{opacity:1}31.964%{opacity:1}32.321%{opacity:0}100.000%{opacity:0}}
+.k29{opacity:0;animation:k29 56s linear infinite}@keyframes k29{0.000%{opacity:0}32.143%{opacity:0}32.768%{opacity:1}32.679%{opacity:1}33.036%{opacity:0}100.000%{opacity:0}}
+.k30{opacity:0;animation:k30 56s linear infinite}@keyframes k30{0.000%{opacity:0}33.214%{opacity:0}33.839%{opacity:1}44.286%{opacity:1}44.643%{opacity:0}100.000%{opacity:0}}
+.k31{opacity:0;animation:k31 56s linear infinite}@keyframes k31{0.000%{opacity:0}34.643%{opacity:0}35.268%{opacity:1}44.286%{opacity:1}44.643%{opacity:0}100.000%{opacity:0}}
+.k32{transform:translate(480px,505px);animation:k32 56s ease-in-out infinite}@keyframes k32{0.000%{transform:translate(480px,197px)}35.179%{transform:translate(480px,197px)}36.786%{transform:translate(480px,505px)}100.000%{transform:translate(480px,505px)}}
+.k33{opacity:0;animation:k33 56s linear infinite}@keyframes k33{0.000%{opacity:0}34.821%{opacity:0}35.446%{opacity:1}37.054%{opacity:1}37.411%{opacity:0}100.000%{opacity:0}}
+.k34{transform:translate(670px,215px);animation:k34 56s ease-in-out infinite}@keyframes k34{0.000%{transform:translate(615px,455px)}37.679%{transform:translate(615px,455px)}39.286%{transform:translate(670px,215px)}100.000%{transform:translate(670px,215px)}}
+.k35{opacity:0;animation:k35 56s linear infinite}@keyframes k35{0.000%{opacity:0}37.321%{opacity:0}37.946%{opacity:1}39.554%{opacity:1}39.911%{opacity:0}100.000%{opacity:0}}
+.k36{opacity:1;animation:k36 56s linear infinite}@keyframes k36{0.000%{opacity:0}39.286%{opacity:0}39.911%{opacity:1}100.000%{opacity:1}}
+.k37{opacity:1;animation:k37 56s linear infinite}@keyframes k37{0.000%{opacity:0}41.071%{opacity:0}41.696%{opacity:1}100.000%{opacity:1}}
+.k38{opacity:1;animation:k38 56s linear infinite}@keyframes k38{0.000%{opacity:0}45.536%{opacity:0}46.161%{opacity:1}100.000%{opacity:1}}
+.k39{transform:translate(345px,300px);animation:k39 56s ease-in-out infinite}@keyframes k39{0.000%{transform:translate(290px,300px)}50.357%{transform:translate(290px,300px)}51.964%{transform:translate(345px,300px)}100.000%{transform:translate(345px,300px)}}
+.k40{opacity:0;animation:k40 56s linear infinite}@keyframes k40{0.000%{opacity:0}50.000%{opacity:0}50.625%{opacity:1}52.232%{opacity:1}52.589%{opacity:0}100.000%{opacity:0}}
+.k41{opacity:0;animation:k41 56s linear infinite}@keyframes k41{0.000%{opacity:0}52.143%{opacity:0}52.768%{opacity:1}52.679%{opacity:1}53.036%{opacity:0}100.000%{opacity:0}}
+.k42{opacity:0;animation:k42 56s linear infinite}@keyframes k42{0.000%{opacity:0}52.857%{opacity:0}53.482%{opacity:1}53.393%{opacity:1}53.750%{opacity:0}100.000%{opacity:0}}
+.k43{opacity:0;animation:k43 56s linear infinite}@keyframes k43{0.000%{opacity:0}53.571%{opacity:0}54.196%{opacity:1}54.107%{opacity:1}54.464%{opacity:0}100.000%{opacity:0}}
+.k44{opacity:0;animation:k44 56s linear infinite}@keyframes k44{0.000%{opacity:0}54.643%{opacity:0}55.268%{opacity:1}74.643%{opacity:1}75.000%{opacity:0}100.000%{opacity:0}}
+.k45{opacity:0;animation:k45 56s linear infinite}@keyframes k45{0.000%{opacity:0}56.071%{opacity:0}56.696%{opacity:1}74.643%{opacity:1}75.000%{opacity:0}100.000%{opacity:0}}
+.k46{transform:translate(290px,400px);animation:k46 56s ease-in-out infinite}@keyframes k46{0.000%{transform:translate(560px,331px)}59.643%{transform:translate(560px,331px)}61.250%{transform:translate(290px,400px)}100.000%{transform:translate(290px,400px)}}
+.k47{opacity:0;animation:k47 56s linear infinite}@keyframes k47{0.000%{opacity:0}59.286%{opacity:0}59.911%{opacity:1}61.518%{opacity:1}61.875%{opacity:0}100.000%{opacity:0}}
+.k48{opacity:1;animation:k48 56s linear infinite}@keyframes k48{0.000%{opacity:0}61.429%{opacity:0}62.054%{opacity:1}100.000%{opacity:1}}
+.k49{transform:translate(345px,575px);animation:k49 56s ease-in-out infinite}@keyframes k49{0.000%{transform:translate(290px,440px)}68.750%{transform:translate(290px,440px)}70.357%{transform:translate(345px,575px)}100.000%{transform:translate(345px,575px)}}
+.k50{opacity:0;animation:k50 56s linear infinite}@keyframes k50{0.000%{opacity:0}68.393%{opacity:0}69.018%{opacity:1}70.625%{opacity:1}70.982%{opacity:0}100.000%{opacity:0}}
+.k51{opacity:1;animation:k51 56s linear infinite}@keyframes k51{0.000%{opacity:0}75.714%{opacity:0}76.339%{opacity:1}100.000%{opacity:1}}
+.k52{transform:translate(670px,460px);animation:k52 56s ease-in-out infinite}@keyframes k52{0.000%{transform:translate(615px,575px)}78.571%{transform:translate(615px,575px)}80.179%{transform:translate(670px,460px)}100.000%{transform:translate(670px,460px)}}
+.k53{opacity:0;animation:k53 56s linear infinite}@keyframes k53{0.000%{opacity:0}78.214%{opacity:0}78.839%{opacity:1}80.446%{opacity:1}80.804%{opacity:0}100.000%{opacity:0}}
+.k54{opacity:1;animation:k54 56s linear infinite}@keyframes k54{0.000%{opacity:0}80.357%{opacity:0}80.982%{opacity:1}100.000%{opacity:1}}
+.k55{opacity:1;animation:k55 56s linear infinite}@keyframes k55{0.000%{opacity:0}86.786%{opacity:0}87.411%{opacity:1}100.000%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="958" height="638" rx="14" fill="#fff" stroke="#c3ccd5" stroke-width="1.5"/>
+<rect x="16" y="72" width="296" height="552" rx="10" fill="#f5f7fa" stroke="#c3ccd5" stroke-width="1.5"/>
+<text x="164" y="95" font-size="16" fill="#1f2933" font-weight="700" text-anchor="middle">Alice and an agent</text>
+<rect x="648" y="72" width="296" height="552" rx="10" fill="#f5f7fa" stroke="#c3ccd5" stroke-width="1.5"/>
+<text x="796" y="95" font-size="16" fill="#1f2933" font-weight="700" text-anchor="middle">Bob and an agent</text>
+<g class="k1">
+<circle cx="38" cy="39" r="16" fill="#2b6cb0"/>
+<text x="38" y="45" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="66" y="46" font-size="20" fill="#1f2933" font-weight="600" text-anchor="start">Alice talks about a subject with an agent.</text>
+</g>
+<g class="k2">
+<circle cx="38" cy="39" r="16" fill="#2b6cb0"/>
+<text x="38" y="45" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="66" y="46" font-size="20" fill="#1f2933" font-weight="600" text-anchor="start">A hook gives the message to the classifier, which picks from a closed list.</text>
+</g>
+<g class="k3">
+<circle cx="38" cy="39" r="16" fill="#2b6cb0"/>
+<text x="38" y="45" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="66" y="46" font-size="20" fill="#1f2933" font-weight="600" text-anchor="start">Code records the subject in the space: Alice is on authentication.</text>
+</g>
+<g class="k4">
+<circle cx="38" cy="39" r="16" fill="#2b6cb0"/>
+<text x="38" y="45" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<text x="66" y="46" font-size="20" fill="#1f2933" font-weight="600" text-anchor="start">Bob, in a separate session, talks about the same subject.</text>
+</g>
+<g class="k5">
+<circle cx="38" cy="39" r="16" fill="#2b6cb0"/>
+<text x="38" y="45" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<text x="66" y="46" font-size="20" fill="#1f2933" font-weight="600" text-anchor="start">Alice decides. The classifier spots it and reminds Alice&#x27;s agent.</text>
+</g>
+<g class="k6">
+<circle cx="38" cy="39" r="16" fill="#2b6cb0"/>
+<text x="38" y="45" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+<text x="66" y="46" font-size="20" fill="#1f2933" font-weight="600" text-anchor="start">Alice&#x27;s agent fills in a form. The subject comes from the same list.</text>
+</g>
+<g class="k7">
+<circle cx="38" cy="39" r="16" fill="#2b6cb0"/>
+<text x="38" y="45" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">7</text>
+<text x="66" y="46" font-size="20" fill="#1f2933" font-weight="600" text-anchor="start">Code checks the form and publishes the decision.</text>
+</g>
+<g class="k8">
+<circle cx="38" cy="39" r="16" fill="#2b6cb0"/>
+<text x="38" y="45" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">8</text>
+<text x="66" y="46" font-size="20" fill="#1f2933" font-weight="600" text-anchor="start">Bob sends a message: a hook passes the decision to Bob&#x27;s agent.</text>
+</g>
+<g class="k9">
+<circle cx="38" cy="39" r="16" fill="#2b6cb0"/>
+<text x="38" y="45" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">9</text>
+<text x="66" y="46" font-size="20" fill="#1f2933" font-weight="600" text-anchor="start">Bob&#x27;s agent corrects in time. Nobody had to pass the word on.</text>
+</g>
+<rect x="328" y="72" width="304" height="290" rx="10" fill="#fff" stroke="#2b6cb0" stroke-width="2"/>
+<text x="344" y="96" font-size="17" fill="#2b6cb0" font-weight="700" text-anchor="start">Classifier</text>
+<text x="344" y="115" font-size="13" fill="#52606d" font-weight="400" text-anchor="start">small model or computation: it picks</text>
+<text x="344" y="131" font-size="13" fill="#52606d" font-weight="400" text-anchor="start">from the list, and answers yes or no</text>
+<text x="344" y="160" font-size="14" fill="#1f2933" font-weight="700" text-anchor="start" class="mono">subjects</text>
+<text x="616" y="160" font-size="13" fill="#52606d" font-weight="400" text-anchor="end">closed list (enum)</text>
+<rect x="344" y="169" width="272" height="28" rx="7" fill="#f5f7fa" stroke="#c3ccd5" stroke-width="1.2"/>
+<circle cx="360" cy="183" r="5.5" fill="#fff" stroke="#52606d" stroke-width="1.3"/>
+<text x="376" y="188" font-size="14" fill="#1f2933" font-weight="400" text-anchor="start" class="mono">authentication</text>
+<rect x="344" y="202" width="272" height="28" rx="7" fill="#f5f7fa" stroke="#c3ccd5" stroke-width="1.2"/>
+<circle cx="360" cy="216" r="5.5" fill="#fff" stroke="#52606d" stroke-width="1.3"/>
+<text x="376" y="221" font-size="14" fill="#1f2933" font-weight="400" text-anchor="start" class="mono">storage</text>
+<rect x="344" y="235" width="272" height="28" rx="7" fill="#f5f7fa" stroke="#c3ccd5" stroke-width="1.2"/>
+<circle cx="360" cy="249" r="5.5" fill="#fff" stroke="#52606d" stroke-width="1.3"/>
+<text x="376" y="254" font-size="14" fill="#1f2933" font-weight="400" text-anchor="start" class="mono">classifier</text>
+<rect x="344" y="268" width="272" height="28" rx="7" fill="#f5f7fa" stroke="#c3ccd5" stroke-width="1.2"/>
+<circle cx="360" cy="282" r="5.5" fill="#fff" stroke="#52606d" stroke-width="1.3"/>
+<text x="376" y="287" font-size="14" fill="#1f2933" font-weight="400" text-anchor="start" class="mono">documentation</text>
+<text x="344" y="331" font-size="14" fill="#1f2933" font-weight="700" text-anchor="start" class="mono">impact</text>
+<text x="344" y="348" font-size="13" fill="#52606d" font-weight="400" text-anchor="start">new and firm?</text>
+<rect x="480" y="316" width="64" height="30" rx="15" fill="#f5f7fa" stroke="#c3ccd5" stroke-width="1.2"/>
+<text x="512" y="336" font-size="14" fill="#52606d" font-weight="400" text-anchor="middle" class="mono">no</text>
+<rect x="552" y="316" width="64" height="30" rx="15" fill="#f5f7fa" stroke="#c3ccd5" stroke-width="1.2"/>
+<text x="584" y="336" font-size="14" fill="#52606d" font-weight="400" text-anchor="middle" class="mono">yes</text>
+<rect x="328" y="378" width="304" height="246" rx="10" fill="#e8f1fb" stroke="#2b6cb0" stroke-width="2"/>
+<text x="344" y="402" font-size="17" fill="#2b6cb0" font-weight="700" text-anchor="start">Tuple space</text>
+<text x="344" y="421" font-size="13" fill="#52606d" font-weight="400" text-anchor="start">written by code, never by the model</text>
+<g class="k10">
+<rect x="338" y="432" width="284" height="46" rx="10" fill="#fff" stroke="#c3ccd5" stroke-width="1.5"/>
+<text x="348" y="451" font-size="13" fill="#1f2933" font-weight="400" text-anchor="start" class="mono">(&quot;subscription&quot;, Alice,</text>
+<text x="348" y="469" font-size="13" fill="#1f2933" font-weight="400" text-anchor="start" class="mono"> &quot;authentication&quot;)</text>
+</g>
+<g class="k11">
+<rect x="338" y="484" width="284" height="46" rx="10" fill="#fff" stroke="#c3ccd5" stroke-width="1.5"/>
+<text x="348" y="503" font-size="13" fill="#1f2933" font-weight="400" text-anchor="start" class="mono">(&quot;subscription&quot;, Bob,</text>
+<text x="348" y="521" font-size="13" fill="#1f2933" font-weight="400" text-anchor="start" class="mono"> &quot;authentication&quot;)</text>
+</g>
+<g class="k12">
+<rect x="338" y="536" width="284" height="80" rx="10" fill="#fff6e5" stroke="#9a5b00" stroke-width="2"/>
+<text x="348" y="555" font-size="13" fill="#9a5b00" font-weight="700" text-anchor="start" class="mono">(&quot;decision&quot;, Alice,</text>
+<text x="348" y="573" font-size="13" fill="#1f2933" font-weight="400" text-anchor="start" class="mono"> &quot;authentication&quot;,</text>
+<text x="356" y="591" font-size="13" fill="#1f2933" font-weight="400" text-anchor="start">Sign in with a GitHub account,</text>
+<text x="356" y="608" font-size="13" fill="#1f2933" font-weight="400" text-anchor="start">no password.</text>
+</g>
+<g class="k13">
+<rect x="28" y="108" width="272" height="68" rx="10" fill="#fff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="40" y="127" font-size="13" fill="#52606d" font-weight="700" text-anchor="start">Alice</text>
+<text x="40" y="147" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">How will teams sign in</text>
+<text x="40" y="166" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">to the shared space?</text>
+</g>
+<g class="k15">
+<g class="k14"><circle r="15" fill="#2b6cb0" opacity=".2"/><circle r="8" fill="#2b6cb0"/></g>
+</g>
+<g class="k16">
+<rect x="344" y="202" width="272" height="28" rx="7" fill="none" stroke="#2b6cb0" stroke-width="2.5"/>
+</g>
+<g class="k17">
+<rect x="344" y="235" width="272" height="28" rx="7" fill="none" stroke="#2b6cb0" stroke-width="2.5"/>
+</g>
+<g class="k18">
+<rect x="344" y="268" width="272" height="28" rx="7" fill="none" stroke="#2b6cb0" stroke-width="2.5"/>
+</g>
+<g class="k19">
+<rect x="344" y="169" width="272" height="28" rx="7" fill="#2b6cb0" stroke="#2b6cb0" stroke-width="1.2"/>
+<circle cx="360" cy="183" r="5.5" fill="#fff"/>
+<text x="376" y="188" font-size="14" fill="#fff" font-weight="700" text-anchor="start" class="mono">authentication</text>
+</g>
+<g class="k20">
+<rect x="480" y="316" width="64" height="30" rx="15" fill="#52606d" stroke="#52606d" stroke-width="1.2"/>
+<text x="512" y="336" font-size="14" fill="#fff" font-weight="700" text-anchor="middle" class="mono">no</text>
+</g>
+<g class="k22">
+<g class="k21"><circle r="15" fill="#2b6cb0" opacity=".2"/><circle r="8" fill="#2b6cb0"/></g>
+</g>
+<g class="k23">
+<rect x="28" y="184" width="272" height="68" rx="10" fill="#e8f1fb" stroke="#9dc1e6" stroke-width="1.5"/>
+<text x="40" y="203" font-size="13" fill="#2b6cb0" font-weight="700" text-anchor="start">Agent</text>
+<text x="40" y="223" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">One password per team, or</text>
+<text x="40" y="242" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">everyone&#x27;s GitHub account?</text>
+</g>
+<g class="k24">
+<rect x="660" y="108" width="272" height="68" rx="10" fill="#fff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="672" y="127" font-size="13" fill="#52606d" font-weight="700" text-anchor="start">Bob</text>
+<text x="672" y="147" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">Write the welcome message:</text>
+<text x="672" y="166" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">how do people sign in?</text>
+</g>
+<g class="k26">
+<g class="k25"><circle r="15" fill="#2b6cb0" opacity=".2"/><circle r="8" fill="#2b6cb0"/></g>
+</g>
+<g class="k27">
+<rect x="344" y="202" width="272" height="28" rx="7" fill="none" stroke="#2b6cb0" stroke-width="2.5"/>
+</g>
+<g class="k28">
+<rect x="344" y="235" width="272" height="28" rx="7" fill="none" stroke="#2b6cb0" stroke-width="2.5"/>
+</g>
+<g class="k29">
+<rect x="344" y="268" width="272" height="28" rx="7" fill="none" stroke="#2b6cb0" stroke-width="2.5"/>
+</g>
+<g class="k30">
+<rect x="344" y="169" width="272" height="28" rx="7" fill="#2b6cb0" stroke="#2b6cb0" stroke-width="1.2"/>
+<circle cx="360" cy="183" r="5.5" fill="#fff"/>
+<text x="376" y="188" font-size="14" fill="#fff" font-weight="700" text-anchor="start" class="mono">authentication</text>
+</g>
+<g class="k31">
+<rect x="480" y="316" width="64" height="30" rx="15" fill="#52606d" stroke="#52606d" stroke-width="1.2"/>
+<text x="512" y="336" font-size="14" fill="#fff" font-weight="700" text-anchor="middle" class="mono">no</text>
+</g>
+<g class="k33">
+<g class="k32"><circle r="15" fill="#2b6cb0" opacity=".2"/><circle r="8" fill="#2b6cb0"/></g>
+</g>
+<g class="k35">
+<g class="k34"><circle r="15" fill="#9a5b00" opacity=".2"/><circle r="8" fill="#9a5b00"/></g>
+</g>
+<g class="k36">
+<rect x="660" y="184" width="272" height="68" rx="10" fill="#fff6e5" stroke="#9a5b00" stroke-width="1.5"/>
+<text x="672" y="203" font-size="13" fill="#9a5b00" font-weight="700" text-anchor="start">Hook</text>
+<text x="672" y="223" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">Alice is also working</text>
+<text x="672" y="242" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">on authentication.</text>
+</g>
+<g class="k37">
+<rect x="660" y="260" width="272" height="68" rx="10" fill="#e8f1fb" stroke="#9dc1e6" stroke-width="1.5"/>
+<text x="672" y="279" font-size="13" fill="#2b6cb0" font-weight="700" text-anchor="start">Agent</text>
+<text x="672" y="299" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">“Welcome! Step 1:</text>
+<text x="672" y="318" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">choose a password.”</text>
+</g>
+<g class="k38">
+<rect x="28" y="260" width="272" height="87" rx="10" fill="#fff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="40" y="279" font-size="13" fill="#52606d" font-weight="700" text-anchor="start">Alice</text>
+<text x="40" y="299" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">It&#x27;s settled: people sign in</text>
+<text x="40" y="318" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">with their GitHub account,</text>
+<text x="40" y="337" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">no password.</text>
+</g>
+<g class="k40">
+<g class="k39"><circle r="15" fill="#2b6cb0" opacity=".2"/><circle r="8" fill="#2b6cb0"/></g>
+</g>
+<g class="k41">
+<rect x="344" y="202" width="272" height="28" rx="7" fill="none" stroke="#2b6cb0" stroke-width="2.5"/>
+</g>
+<g class="k42">
+<rect x="344" y="235" width="272" height="28" rx="7" fill="none" stroke="#2b6cb0" stroke-width="2.5"/>
+</g>
+<g class="k43">
+<rect x="344" y="268" width="272" height="28" rx="7" fill="none" stroke="#2b6cb0" stroke-width="2.5"/>
+</g>
+<g class="k44">
+<rect x="344" y="169" width="272" height="28" rx="7" fill="#2b6cb0" stroke="#2b6cb0" stroke-width="1.2"/>
+<circle cx="360" cy="183" r="5.5" fill="#fff"/>
+<text x="376" y="188" font-size="14" fill="#fff" font-weight="700" text-anchor="start" class="mono">authentication</text>
+</g>
+<g class="k45">
+<rect x="552" y="316" width="64" height="30" rx="15" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.2"/>
+<text x="584" y="336" font-size="14" fill="#fff" font-weight="700" text-anchor="middle" class="mono">yes</text>
+</g>
+<g class="k47">
+<g class="k46"><circle r="15" fill="#9a5b00" opacity=".2"/><circle r="8" fill="#9a5b00"/></g>
+</g>
+<g class="k48">
+<rect x="28" y="355" width="272" height="164" rx="10" fill="#fff6e5" stroke="#9a5b00" stroke-width="2"/>
+<text x="40" y="376" font-size="13" fill="#9a5b00" font-weight="700" text-anchor="start">The agent&#x27;s form</text>
+<text x="40" y="400" font-size="14" fill="#1f2933" font-weight="700" text-anchor="start" class="mono">subject</text>
+<text x="288" y="400" font-size="13" fill="#52606d" font-weight="400" text-anchor="end">same list</text>
+<rect x="40" y="408" width="248" height="28" rx="7" fill="#2b6cb0" stroke="#2b6cb0" stroke-width="1.2"/>
+<text x="52" y="427" font-size="14" fill="#fff" font-weight="700" text-anchor="start" class="mono">authentication</text>
+<text x="274" y="427" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">▾</text>
+<text x="40" y="460" font-size="14" fill="#1f2933" font-weight="700" text-anchor="start" class="mono">decision</text>
+<text x="40" y="482" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">Sign in with a GitHub account,</text>
+<text x="40" y="501" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">no password.</text>
+</g>
+<g class="k50">
+<g class="k49"><circle r="15" fill="#9a5b00" opacity=".2"/><circle r="8" fill="#9a5b00"/></g>
+</g>
+<g class="k51">
+<rect x="660" y="336" width="272" height="68" rx="10" fill="#fff" stroke="#9aa5b1" stroke-width="1.5"/>
+<text x="672" y="355" font-size="13" fill="#52606d" font-weight="700" text-anchor="start">Bob</text>
+<text x="672" y="375" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">Perfect, finalise the welcome</text>
+<text x="672" y="394" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">message.</text>
+</g>
+<g class="k53">
+<g class="k52"><circle r="15" fill="#9a5b00" opacity=".2"/><circle r="8" fill="#9a5b00"/></g>
+</g>
+<g class="k54">
+<rect x="660" y="412" width="272" height="87" rx="10" fill="#fff6e5" stroke="#9a5b00" stroke-width="1.5"/>
+<text x="672" y="431" font-size="13" fill="#9a5b00" font-weight="700" text-anchor="start">Hook</text>
+<text x="672" y="451" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">Alice&#x27;s decision: sign in</text>
+<text x="672" y="470" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">with a GitHub account,</text>
+<text x="672" y="489" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">no password.</text>
+</g>
+<g class="k55">
+<rect x="660" y="507" width="272" height="68" rx="10" fill="#e8f6ee" stroke="#1a7f4b" stroke-width="1.5"/>
+<text x="672" y="526" font-size="13" fill="#1a7f4b" font-weight="700" text-anchor="start">Agent</text>
+<text x="672" y="546" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">Correcting it. “Step 1: sign in</text>
+<text x="672" y="565" font-size="15" fill="#1f2933" font-weight="400" text-anchor="start">with your GitHub account.”</text>
+</g>
+</svg>

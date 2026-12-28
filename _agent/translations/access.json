@@ -198,6 +198,60 @@
       "paid": false,
       "title": "Kling 4.5 Preview Draft To Video",
       "note": "Текст прочитан. Право на открытую перепечатку не подтверждено."
+    },
+    "https://github.com/anatolykoptev/oxmcp/blob/c279ad0c122f29d7d69d3c6f4855fbf926e00780/README.md": {
+      "checked": "2026-12-28",
+      "title": "Как открыть инструменты MCP через файловую систему",
+      "paid": false,
+      "note": "Полный авторский Markdown, Apache-2.0."
+    },
+    "https://github.com/owulveryck/au-courant/blob/a30b233c94fda9f05a1fa392336ed674b9dc094d/README.md": {
+      "checked": "2026-12-28",
+      "title": "Как передавать решения между сеансами агентов",
+      "paid": false,
+      "note": "Полный авторский Markdown, MIT."
+    },
+    "https://github.com/owulveryck/au-courant/blob/a30b233c94fda9f05a1fa392336ed674b9dc094d/README.fr.md": {
+      "checked": "2026-12-28",
+      "title": "Обмен решениями между сеансами агентов. Французская версия",
+      "paid": false,
+      "note": "Полный авторский Markdown, MIT."
+    },
+    "https://github.com/max337-228/HyperTreeSearch/blob/8acfe8dc26942b9e6de4c1d563b2a15f64793d13/README.md": {
+      "checked": "2026-12-28",
+      "title": "Как проект HyperTreeSearch сжимает иерархический индекс",
+      "paid": false,
+      "note": "Полный авторский Markdown, MIT."
+    },
+    "https://github.com/anthod0/fast-prompt-guard/blob/df75066be4d331b8d432b76ee2189e300d8f0b7f/README.md": {
+      "checked": "2026-12-28",
+      "title": "Локальная проверка англоязычных запросов в TypeScript",
+      "paid": false,
+      "note": "Полный авторский Markdown, MIT."
+    },
+    "https://github.com/anthod0/fast-prompt-guard/blob/df75066be4d331b8d432b76ee2189e300d8f0b7f/docs/benchmark-public-2026.md": {
+      "checked": "2026-12-28",
+      "title": "Проверка фильтров на открытых наборах за декабрь",
+      "paid": false,
+      "note": "Полный авторский Markdown, MIT."
+    },
+    "https://github.com/Jalendar10/argus-guard/blob/0c6ff1fa7b54be77fa5956eddab2b80957bcb402/README.md": {
+      "checked": "2026-12-28",
+      "title": "Код и ограничения локальной модели проверки текста",
+      "paid": false,
+      "note": "Полный авторский Markdown, Apache-2.0."
+    },
+    "https://huggingface.co/jalendarreddy/argus-guard-4b/blob/62718cbe8e3a3c9859216477f0184d88ffd62d9b/README.md": {
+      "checked": "2026-12-28",
+      "title": "Модель проверки текста, форматы весов и испытания",
+      "paid": false,
+      "note": "Полный авторский Markdown, Apache-2.0."
+    },
+    "https://github.com/yeufonic/yeufonic/blob/8b37c52714df14110ecff9615077a741ef740874/LICENSE.md": {
+      "title": "Yeufonic · условия использования",
+      "checked": "2026-12-28",
+      "paid": false,
+      "note": "Доступ открыт. Условия публичной перепечатки документации не подтверждены."
     }
   }
 }

@@ -18433,5 +18433,235 @@
     "basis": "Только технические поля версий W52. Описания, подсказки, вложения, персональные данные пользователей и примеры исключены.",
     "response_sha256": "d48cb2b5104766a3afe8bbe4d3ffe16080c923b606bb772ed74205aa938eeaae",
     "page": 7
+  },
+  {
+    "path": "_documents/originals/oxmcp/LICENSE",
+    "url": "https://raw.githubusercontent.com/anatolykoptev/oxmcp/c279ad0c122f29d7d69d3c6f4855fbf926e00780/LICENSE",
+    "author": "anatolykoptev",
+    "added": "2026-12-28",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358,
+    "basis": "Условия распространения и атрибуция, Apache-2.0",
+    "revision": "c279ad0c122f29d7d69d3c6f4855fbf926e00780"
+  },
+  {
+    "path": "_documents/originals/oxmcp/NOTICE",
+    "url": "https://raw.githubusercontent.com/anatolykoptev/oxmcp/c279ad0c122f29d7d69d3c6f4855fbf926e00780/NOTICE",
+    "author": "anatolykoptev",
+    "added": "2026-12-28",
+    "sha256": "d6f2469d34aee86c4bbac33d0dc00bffdfc337771f5330597cabfc45deefb3a4",
+    "bytes": 1317,
+    "basis": "Условия распространения и атрибуция, Apache-2.0",
+    "revision": "c279ad0c122f29d7d69d3c6f4855fbf926e00780"
+  },
+  {
+    "path": "_documents/originals/oxmcp/LICENSE-GPL-3.0.txt",
+    "url": "https://raw.githubusercontent.com/anatolykoptev/oxmcp/c279ad0c122f29d7d69d3c6f4855fbf926e00780/LICENSE-GPL-3.0.txt",
+    "author": "anatolykoptev",
+    "added": "2026-12-28",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "bytes": 35149,
+    "basis": "Условия распространения и атрибуция, Apache-2.0",
+    "revision": "c279ad0c122f29d7d69d3c6f4855fbf926e00780"
+  },
+  {
+    "path": "_media/oxmcp/oxmcp-discovery.png",
+    "url": "https://raw.githubusercontent.com/anatolykoptev/oxmcp/c279ad0c122f29d7d69d3c6f4855fbf926e00780/docs/images/oxmcp-discovery.png",
+    "author": "anatolykoptev",
+    "added": "2026-12-28",
+    "sha256": "f164c89b9d7fd205be99af2706037885cf6a23e2fb4bdcee2d996d3f0658e675",
+    "bytes": 56892,
+    "basis": "Apache-2.0. Иллюстрация разработчика, проверены тип и Git SHA.",
+    "revision": "c279ad0c122f29d7d69d3c6f4855fbf926e00780"
+  },
+  {
+    "path": "_media/oxmcp/oxmcp-docs-route.png",
+    "url": "https://raw.githubusercontent.com/anatolykoptev/oxmcp/c279ad0c122f29d7d69d3c6f4855fbf926e00780/docs/images/oxmcp-docs-route.png",
+    "author": "anatolykoptev",
+    "added": "2026-12-28",
+    "sha256": "84f2e6a830bfae7fa0dc55a13e1268809ce1c1cbdd828175bf1f52dcbfa142e9",
+    "bytes": 49824,
+    "basis": "Apache-2.0. Иллюстрация разработчика, проверены тип и Git SHA.",
+    "revision": "c279ad0c122f29d7d69d3c6f4855fbf926e00780"
+  },
+  {
+    "path": "_media/oxmcp/oxmcp-header-light.png",
+    "url": "https://raw.githubusercontent.com/anatolykoptev/oxmcp/c279ad0c122f29d7d69d3c6f4855fbf926e00780/docs/images/oxmcp-header-light.png",
+    "author": "anatolykoptev",
+    "added": "2026-12-28",
+    "sha256": "62d5534d18bbb282992f328963336f8737d48dad9d952728be0010fae89abc23",
+    "bytes": 9147,
+    "basis": "Apache-2.0. Иллюстрация разработчика, проверены тип и Git SHA.",
+    "revision": "c279ad0c122f29d7d69d3c6f4855fbf926e00780"
+  },
+  {
+    "path": "_documents/originals/au-courant/LICENSE",
+    "url": "https://raw.githubusercontent.com/owulveryck/au-courant/a30b233c94fda9f05a1fa392336ed674b9dc094d/LICENSE",
+    "author": "owulveryck",
+    "added": "2026-12-28",
+    "sha256": "2e9d8b77978f86d682e6747df0bc2e51cfc4948da5b0bb0a3fe049bfbccddf18",
+    "bytes": 1074,
+    "basis": "Условия распространения и атрибуция, MIT",
+    "revision": "a30b233c94fda9f05a1fa392336ed674b9dc094d"
+  },
+  {
+    "path": "_media/au-courant/architecture.en.svg",
+    "url": "https://raw.githubusercontent.com/owulveryck/au-courant/a30b233c94fda9f05a1fa392336ed674b9dc094d/docs/assets/architecture.en.svg",
+    "author": "owulveryck",
+    "added": "2026-12-28",
+    "sha256": "58bd702a8b5cd6ef677f6467d130395ddeaabef607eae0ac3946bfb282e03672",
+    "bytes": 6052,
+    "basis": "MIT. Иллюстрация разработчика, проверены тип и Git SHA.",
+    "revision": "a30b233c94fda9f05a1fa392336ed674b9dc094d"
+  },
+  {
+    "path": "_media/au-courant/conversation.en.svg",
+    "url": "https://raw.githubusercontent.com/owulveryck/au-courant/a30b233c94fda9f05a1fa392336ed674b9dc094d/docs/assets/conversation.en.svg",
+    "author": "owulveryck",
+    "added": "2026-12-28",
+    "sha256": "7d61dde4212cd9df99b2e29dc961c49b4bc7d55709f26b99037bc748c8b273dc",
+    "bytes": 27918,
+    "basis": "MIT. Иллюстрация разработчика, проверены тип и Git SHA.",
+    "revision": "a30b233c94fda9f05a1fa392336ed674b9dc094d"
+  },
+  {
+    "path": "_media/au-courant/demo-claude-copilot.en.webp",
+    "url": "https://raw.githubusercontent.com/owulveryck/au-courant/a30b233c94fda9f05a1fa392336ed674b9dc094d/docs/assets/demo-claude-copilot.en.webp",
+    "author": "owulveryck",
+    "added": "2026-12-28",
+    "sha256": "3038d73c6172435c586d2253e3c82018ab919ee0284441796c43d15ac79cc20c",
+    "bytes": 2682336,
+    "basis": "MIT. Иллюстрация разработчика, проверены тип и Git SHA.",
+    "revision": "a30b233c94fda9f05a1fa392336ed674b9dc094d"
+  },
+  {
+    "path": "_documents/originals/au-courant-fr/LICENSE",
+    "url": "https://raw.githubusercontent.com/owulveryck/au-courant/a30b233c94fda9f05a1fa392336ed674b9dc094d/LICENSE",
+    "author": "owulveryck",
+    "added": "2026-12-28",
+    "sha256": "2e9d8b77978f86d682e6747df0bc2e51cfc4948da5b0bb0a3fe049bfbccddf18",
+    "bytes": 1074,
+    "basis": "Условия распространения и атрибуция, MIT",
+    "revision": "a30b233c94fda9f05a1fa392336ed674b9dc094d"
+  },
+  {
+    "path": "_media/au-courant-fr/architecture.fr.svg",
+    "url": "https://raw.githubusercontent.com/owulveryck/au-courant/a30b233c94fda9f05a1fa392336ed674b9dc094d/docs/assets/architecture.fr.svg",
+    "author": "owulveryck",
+    "added": "2026-12-28",
+    "sha256": "0741f5fb05834dcc57a54dc34ac06efbe2b153af1591c8e8f958003a5df140c2",
+    "bytes": 6169,
+    "basis": "MIT. Иллюстрация разработчика, проверены тип и Git SHA.",
+    "revision": "a30b233c94fda9f05a1fa392336ed674b9dc094d"
+  },
+  {
+    "path": "_media/au-courant-fr/conversation.fr.svg",
+    "url": "https://raw.githubusercontent.com/owulveryck/au-courant/a30b233c94fda9f05a1fa392336ed674b9dc094d/docs/assets/conversation.fr.svg",
+    "author": "owulveryck",
+    "added": "2026-12-28",
+    "sha256": "8e9d694b8ecf606d4a4984e6a4a19a13d9a84ba2e840d8cc76b69ba835e9e6e5",
+    "bytes": 28150,
+    "basis": "MIT. Иллюстрация разработчика, проверены тип и Git SHA.",
+    "revision": "a30b233c94fda9f05a1fa392336ed674b9dc094d"
+  },
+  {
+    "path": "_media/au-courant-fr/demo-claude-copilot.fr.webp",
+    "url": "https://raw.githubusercontent.com/owulveryck/au-courant/a30b233c94fda9f05a1fa392336ed674b9dc094d/docs/assets/demo-claude-copilot.fr.webp",
+    "author": "owulveryck",
+    "added": "2026-12-28",
+    "sha256": "6451876ddcbb0dc7590032b365fc42fe7bc052cd25a8530adc6e5b30d58f9aca",
+    "bytes": 3127692,
+    "basis": "MIT. Иллюстрация разработчика, проверены тип и Git SHA.",
+    "revision": "a30b233c94fda9f05a1fa392336ed674b9dc094d"
+  },
+  {
+    "path": "_documents/originals/hypertree-search/LICENSE",
+    "url": "https://raw.githubusercontent.com/max337-228/HyperTreeSearch/8acfe8dc26942b9e6de4c1d563b2a15f64793d13/LICENSE",
+    "author": "max337-228",
+    "added": "2026-12-28",
+    "sha256": "42fcb2f975d02f685ffa53aa8a386a43863946e625128659c1329b64e9de5f6b",
+    "bytes": 1067,
+    "basis": "Условия распространения и атрибуция, MIT",
+    "revision": "8acfe8dc26942b9e6de4c1d563b2a15f64793d13"
+  },
+  {
+    "path": "_documents/originals/fast-guard/LICENSE",
+    "url": "https://raw.githubusercontent.com/anthod0/fast-prompt-guard/df75066be4d331b8d432b76ee2189e300d8f0b7f/LICENSE",
+    "author": "anthod0",
+    "added": "2026-12-28",
+    "sha256": "a1197b867b0a92f835f0a9a05b6a5e88b15f6bad00bf4e7338e8b4374127bda9",
+    "bytes": 1063,
+    "basis": "Условия распространения и атрибуция, MIT",
+    "revision": "df75066be4d331b8d432b76ee2189e300d8f0b7f"
+  },
+  {
+    "path": "_documents/originals/fast-guard-tests/LICENSE",
+    "url": "https://raw.githubusercontent.com/anthod0/fast-prompt-guard/df75066be4d331b8d432b76ee2189e300d8f0b7f/LICENSE",
+    "author": "anthod0",
+    "added": "2026-12-28",
+    "sha256": "a1197b867b0a92f835f0a9a05b6a5e88b15f6bad00bf4e7338e8b4374127bda9",
+    "bytes": 1063,
+    "basis": "Условия распространения и атрибуция, MIT",
+    "revision": "df75066be4d331b8d432b76ee2189e300d8f0b7f"
+  },
+  {
+    "path": "_media/fast-guard-tests/benchmark-overview.png",
+    "url": "https://raw.githubusercontent.com/anthod0/fast-prompt-guard/df75066be4d331b8d432b76ee2189e300d8f0b7f/docs/benchmark-overview.png",
+    "author": "anthod0",
+    "added": "2026-12-28",
+    "sha256": "c0a2dd12895cc059491cf4495102011c68bf67630caab5e13d57224f744779e9",
+    "bytes": 313456,
+    "basis": "MIT. Иллюстрация разработчика, проверены тип и Git SHA.",
+    "revision": "df75066be4d331b8d432b76ee2189e300d8f0b7f"
+  },
+  {
+    "path": "_media/fast-guard-tests/benchmark-pareto.png",
+    "url": "https://raw.githubusercontent.com/anthod0/fast-prompt-guard/df75066be4d331b8d432b76ee2189e300d8f0b7f/docs/benchmark-pareto.png",
+    "author": "anthod0",
+    "added": "2026-12-28",
+    "sha256": "db44445d5717ea2175b5794f56ec2a32e6c6abf6aba54ef8da24a6a9d24ab912",
+    "bytes": 729173,
+    "basis": "MIT. Иллюстрация разработчика, проверены тип и Git SHA.",
+    "revision": "df75066be4d331b8d432b76ee2189e300d8f0b7f"
+  },
+  {
+    "path": "_documents/originals/argus-repo/LICENSE",
+    "url": "https://raw.githubusercontent.com/Jalendar10/argus-guard/0c6ff1fa7b54be77fa5956eddab2b80957bcb402/LICENSE",
+    "author": "Jalendar Reddy",
+    "added": "2026-12-28",
+    "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "bytes": 11343,
+    "basis": "Условия распространения и атрибуция, Apache-2.0",
+    "revision": "0c6ff1fa7b54be77fa5956eddab2b80957bcb402"
+  },
+  {
+    "path": "_documents/originals/argus-repo/NOTICE",
+    "url": "https://raw.githubusercontent.com/Jalendar10/argus-guard/0c6ff1fa7b54be77fa5956eddab2b80957bcb402/NOTICE",
+    "author": "Jalendar Reddy",
+    "added": "2026-12-28",
+    "sha256": "7c1e8679ac09b9ed50bd0578dbb088f8d888c628d98cb43fe76cc3678fae22bf",
+    "bytes": 550,
+    "basis": "Условия распространения и атрибуция, Apache-2.0",
+    "revision": "0c6ff1fa7b54be77fa5956eddab2b80957bcb402"
+  },
+  {
+    "path": "_documents/originals/argus-hf/LICENSE",
+    "url": "https://huggingface.co/jalendarreddy/argus-guard-4b/raw/62718cbe8e3a3c9859216477f0184d88ffd62d9b/LICENSE",
+    "author": "Jalendar Reddy",
+    "added": "2026-12-28",
+    "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "bytes": 11343,
+    "basis": "Условия распространения и атрибуция, Apache-2.0",
+    "revision": "62718cbe8e3a3c9859216477f0184d88ffd62d9b"
+  },
+  {
+    "path": "_documents/originals/argus-hf/NOTICE",
+    "url": "https://huggingface.co/jalendarreddy/argus-guard-4b/raw/62718cbe8e3a3c9859216477f0184d88ffd62d9b/NOTICE",
+    "author": "Jalendar Reddy",
+    "added": "2026-12-28",
+    "sha256": "7c1e8679ac09b9ed50bd0578dbb088f8d888c628d98cb43fe76cc3678fae22bf",
+    "bytes": 550,
+    "basis": "Условия распространения и атрибуция, Apache-2.0",
+    "revision": "62718cbe8e3a3c9859216477f0184d88ffd62d9b"
   }
 ]

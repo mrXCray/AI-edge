@@ -1,0 +1,12 @@
+ARGUS Guard 4B
+Copyright 2026 Jalendar Reddy
+
+This work is a modified version of Qwen3-4B-Instruct-2507,
+Copyright 2024 Alibaba Cloud, licensed under the Apache License, Version 2.0.
+https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507
+
+Changes: the weights were fine-tuned with LoRA for SAFE / UNSAFE security verdicts
+and merged, and the chat template was replaced by a fixed security instruction.
+
+Training data attributions (CC-BY-4.0): OR-Bench (bench-llm), Aegis AI Content
+Safety Dataset 2.0 (NVIDIA). Other sources are listed in FINETUNING.md.
