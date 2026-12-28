@@ -27,6 +27,10 @@ history:
   event: repository_created
 - date: '2026-12-18'
   event: catalog_seen
+- date: '2026-12-22'
+  utc: '2026-12-22T00:08:45.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/sh0wie/NemoChonk-Nano-95B-A7B-Preview-Q8_0-MXFP4-MTP-GGUF
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/llm-indonesia.csv

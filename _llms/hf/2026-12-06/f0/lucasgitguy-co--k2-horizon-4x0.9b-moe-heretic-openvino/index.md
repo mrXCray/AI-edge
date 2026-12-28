@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: "Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic"
 license: "apache-2.0"
-history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T09:47:20Z"}]
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T09:47:20Z"},{"date":"2026-12-22","utc":"2026-12-22T13:54:39.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Lucasgitguy-co/K2-Horizon-4x0.9B-MoE-heretic-OpenVINO","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T10-20-43-83748Z.csv"]
 tags: ["models","catalog"]

@@ -3234,3 +3234,30 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zrgong/pogo-g1-ppo](2c/zrgong--pogo-g1-ppo/index.md)
 - [zyh200727/PEARL-Qwen3-VL-8B-LoRA](43/zyh200727--pearl-qwen3-vl-8b-lora/index.md) · LoRA
 - [zyh200727/PEARL-Retriever-Qwen3-VL-Embedding-2B-LoRA](9c/zyh200727--pearl-retriever-qwen3-vl-embedding-2b-lora/index.md) · LoRA
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 24 новых карточек
+
+- [algerian-nlp/EL-HARRACHI-Lite](61/algerian-nlp--el-harrachi-lite/index.md)
+- [CancerCenterAI/macrotome-sam2.1](5e/cancercenterai--macrotome-sam2.1/index.md)
+- [CancerCenterAI/macrotome-sam3](8f/cancercenterai--macrotome-sam3/index.md)
+- [CancerCenterAI/macrotome-segformer-fast](f4/cancercenterai--macrotome-segformer-fast/index.md)
+- [latentport/LPBridge-Qwen3.5-4b-Qwen3.8-27b](18/latentport--lpbridge-qwen3.5-4b-qwen3.8-27b/index.md)
+- [latentport/LPCompact-Qwen3.5-4B](5b/latentport--lpcompact-qwen3.5-4b/index.md)
+- [latentport/LPCompact-Qwen3.5-9B](ce/latentport--lpcompact-qwen3.5-9b/index.md)
+- [Lucasgitguy-co/LvW-Dictate-1.5B-GGUF](b2/lucasgitguy-co--lvw-dictate-1.5b-gguf/index.md)
+- [rusting-studio/Spark3D-v0.1](e1/rusting-studio--spark3d-v0.1/index.md)
+- [SZLHOLDINGS/salad-flagship54-v2](67/szlholdings--salad-flagship54-v2/index.md)
+- [SZLHOLDINGS/salad-ring-serve-llama1](b4/szlholdings--salad-ring-serve-llama1/index.md)
+- [SZLHOLDINGS/salad-ring-serve-mistral1](51/szlholdings--salad-ring-serve-mistral1/index.md)
+- [SZLHOLDINGS/salad-ring-v2](de/szlholdings--salad-ring-v2/index.md)
+- [voyager-so/TRELLIS.2-Turbo](24/voyager-so--trellis.2-turbo/index.md)
+- [wallawalla47/Qwen3.8-Flash-Next-NVIDIA-NVFP4-QAD-Dense8-Infernix](e8/wallawalla47--qwen3.8-flash-next-nvidia-nvfp4-qad-dense8-infernix/index.md)
+- [wallawalla47/Qwen3.8-Flash-Next-NVIDIA-NVFP4-QAD-Infernix](23/wallawalla47--qwen3.8-flash-next-nvidia-nvfp4-qad-infernix/index.md)
+- [Xylolabs/Llama-3.2-3B-Instruct-Tenstorrent-Tensix](3b/xylolabs--llama-3.2-3b-instruct-tenstorrent-tensix/index.md)
+- [Xylolabs/Llama-3.2-3B-Tenstorrent-Tensix](59/xylolabs--llama-3.2-3b-tenstorrent-tensix/index.md)
+- [Xylolabs/Ornith-1.5-9B-Tenstorrent-Tensix](3e/xylolabs--ornith-1.5-9b-tenstorrent-tensix/index.md)
+- [Xylolabs/Qwen3-1.7B-Tenstorrent-Tensix](cb/xylolabs--qwen3-1.7b-tenstorrent-tensix/index.md)
+- [Xylolabs/Qwen3-VL-4B-Instruct-Tenstorrent-Tensix](34/xylolabs--qwen3-vl-4b-instruct-tenstorrent-tensix/index.md)
+- [Xylolabs/Qwen3-VL-8B-Instruct-Tenstorrent-Tensix](92/xylolabs--qwen3-vl-8b-instruct-tenstorrent-tensix/index.md)
+- [Xylolabs/Qwen3.5-27B-Tenstorrent-Tensix](ba/xylolabs--qwen3.5-27b-tenstorrent-tensix/index.md)
+- [Xylolabs/Qwen3.5-2B-Tenstorrent-Tensix](61/xylolabs--qwen3.5-2b-tenstorrent-tensix/index.md)

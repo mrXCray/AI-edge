@@ -1,0 +1,35 @@
+---
+kind: "model"
+id: "hf/2026-12-25/db/laputazz--r-splatting"
+title: "R-Splatting"
+name: "R-Splatting"
+author: "laputazz"
+author_role: "repository_owner"
+hf_id: "laputazz/R-Splatting"
+info_url: "https://huggingface.co/laputazz/R-Splatting"
+research: ["https://arxiv.org/abs/2509.17789"]
+repositories: ["https://huggingface.co/laputazz/R-Splatting"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "other"
+history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T18:59:14.000Z"},{"date":"2026-12-25","utc":"2026-12-25T19:08:41.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/laputazz/R-Splatting","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-25T19-21-20-188654Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# R-Splatting
+
+Задача не указана · 2026-12-25 · laputazz
+
+[Карточка и README](https://huggingface.co/laputazz/R-Splatting) · [Файлы](https://huggingface.co/laputazz/R-Splatting/tree/main) · [День](../../README.md)
+
+[arXiv 2509.17789](https://arxiv.org/abs/2509.17789)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-25T19:08:41.000Z. Состав изменений не установлен.

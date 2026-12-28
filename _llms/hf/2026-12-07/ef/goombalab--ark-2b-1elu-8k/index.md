@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-07","event":"repository_created","utc":"2026-12-07T16:56:21Z"}]
+history: [{"date":"2026-12-07","event":"repository_created","utc":"2026-12-07T16:56:21Z"},{"date":"2026-12-20","utc":"2026-12-20T23:51:59.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/goombalab/ark-2b-1elu-8k","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-07T17-18-52-382228Z.csv"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: []
 base_model: "baidu/Unlimited-OCR-2"
 license: null
-history: [{"date":"2026-11-04","event":"repository_created","utc":"2026-11-04T04:29:35Z"}]
+history: [{"date":"2026-11-04","event":"repository_created","utc":"2026-11-04T04:29:35Z"},{"date":"2026-12-25","utc":"2026-12-25T05:13:58.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/litert-community/Unlimited-OCR-2","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-04T05-19-33-012558Z.csv"]
 tags: ["models","catalog","multimodal"]

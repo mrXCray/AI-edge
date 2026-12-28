@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "openbmb/MiniCPM5-2B"
 license: "apache-2.0"
-history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T17:40:51Z"}]
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T17:40:51Z"},{"date":"2026-12-26","utc":"2026-12-26T11:26:41.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T18-20-10-357496Z.csv"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "tencent/Hy4-flash"
 license: null
-history: [{"date":"2026-11-19","event":"repository_created","utc":"2026-11-19T07:14:15Z"}]
+history: [{"date":"2026-11-19","event":"repository_created","utc":"2026-11-19T07:14:15Z"},{"date":"2026-12-26","utc":"2026-12-26T14:38:17.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Xylolabs/Hy4-flash-MLX-4bit","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-19T07-19-28-585596Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

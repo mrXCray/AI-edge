@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-07-04/cb/wav--maua-weights"
+title: "maua-weights"
+name: "maua-weights"
+author: "wav"
+author_role: "repository_owner"
+hf_id: "wav/maua-weights"
+info_url: "https://huggingface.co/wav/maua-weights"
+research: []
+repositories: ["https://huggingface.co/wav/maua-weights"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-07-04","event":"repository_created","utc":"2026-07-04T19:18:37.000Z"},{"date":"2026-12-23","utc":"2026-12-23T20:17:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/wav/maua-weights","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# maua-weights
+
+Задача не указана · 2026-07-04 · wav
+
+[Карточка и README](https://huggingface.co/wav/maua-weights) · [Файлы](https://huggingface.co/wav/maua-weights/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-23T20:17:05.000Z. Состав изменений не установлен.

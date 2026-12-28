@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: []
 base_model: "google/gemma-4-26B-A4B"
 license: null
-history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T18:11:44Z"}]
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T18:11:44Z"},{"date":"2026-12-26","utc":"2026-12-26T04:38:38.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/karwin7664/gemma-4-26B-A4B-FITQ-3.25bpw","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-11T18-20-55-991228Z.csv"]
 tags: ["models","catalog","multimodal"]

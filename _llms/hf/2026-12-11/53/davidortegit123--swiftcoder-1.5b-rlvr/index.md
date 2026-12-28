@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen2.5-Coder-1.5B-Instruct"
 license: null
-history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T04:33:55Z"}]
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T04:33:55Z"},{"date":"2026-12-22","utc":"2026-12-22T03:16:34.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/DavidOrtegit123/SwiftCoder-1.5B-RLVR","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-11T05-19-26-260164Z.csv"]
 tags: ["models","catalog","weights"]

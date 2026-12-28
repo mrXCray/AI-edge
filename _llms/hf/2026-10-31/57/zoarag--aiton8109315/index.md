@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-10-31","event":"repository_created","utc":"2026-10-31T06:55:06Z"}]
+history: [{"date":"2026-10-31","event":"repository_created","utc":"2026-10-31T06:55:06Z"},{"date":"2026-12-21","utc":"2026-12-21T13:02:41.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/zoarag/aiton8109315","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-31T07-20-36-860219Z.csv"]
 tags: ["models","catalog"]

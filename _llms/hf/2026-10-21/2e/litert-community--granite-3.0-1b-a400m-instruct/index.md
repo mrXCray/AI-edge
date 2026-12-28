@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: "ibm-granite/granite-3.0-1b-a400m-instruct"
 license: null
-history: [{"date":"2026-10-21","event":"repository_created","utc":"2026-10-21T16:33:23Z"}]
+history: [{"date":"2026-10-21","event":"repository_created","utc":"2026-10-21T16:33:23Z"},{"date":"2026-12-24","utc":"2026-12-24T16:27:15.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/litert-community/granite-3.0-1b-a400m-instruct","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-21T17-20-43-247691Z.csv"]
 tags: ["models","catalog"]

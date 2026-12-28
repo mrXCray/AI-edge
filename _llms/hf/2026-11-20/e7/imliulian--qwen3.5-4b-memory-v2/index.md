@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "Qwen/Qwen3.5-4B"
 license: null
-history: [{"date":"2026-11-20","event":"repository_created","utc":"2026-11-20T09:52:52Z"}]
+history: [{"date":"2026-11-20","event":"repository_created","utc":"2026-11-20T09:52:52Z"},{"date":"2026-12-25","utc":"2026-12-25T05:23:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/IMLIULIAN/qwen3.5-4b-memory-v2","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-20T10-19-56-283129Z.csv"]
 tags: ["models","catalog","lora","weights"]

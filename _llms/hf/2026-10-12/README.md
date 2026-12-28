@@ -3766,3 +3766,21 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zyr-AGENT/ZY-S1](b7/zyr-agent--zy-s1/index.md)
 - [zyxtai/pi05_red_block](68/zyxtai--pi05_red_block/index.md)
 - [zzhaoeric96/retrieval](1e/zzhaoeric96--retrieval/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 15 новых карточек
+
+- [AI4PH/EpiQwen3.5-9B](3d/ai4ph--epiqwen3.5-9b/index.md) · LORA
+- [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1](8a/chatrlabs--qwen-image-2.1-uncensored-omni-lora-v0.1/index.md) · LORA
+- [erenextlabs/pusula](1c/erenextlabs--pusula/index.md) · LORA
+- [fideus-labs/fidopt-registration](30/fideus-labs--fidopt-registration/index.md)
+- [fideus-labs/fidopt-segmentation](c1/fideus-labs--fidopt-segmentation/index.md)
+- [jcwang0602/Seg2Click-Qwen2.5-VL-3B](b7/jcwang0602--seg2click-qwen2.5-vl-3b/index.md)
+- [jcwang0602/Seg2Click-Qwen3.5-0.8B](cb/jcwang0602--seg2click-qwen3.5-0.8b/index.md)
+- [jcwang0602/Seg2Click-Qwen3.5-2B](59/jcwang0602--seg2click-qwen3.5-2b/index.md)
+- [jcwang0602/Seg2Click-Qwen3.5-4B](b0/jcwang0602--seg2click-qwen3.5-4b/index.md)
+- [jcwang0602/Seg2Click-Qwen3.5-9B](22/jcwang0602--seg2click-qwen3.5-9b/index.md)
+- [kieltech-models/kiel-3-Omni](8e/kieltech-models--kiel-3-omni/index.md)
+- [SaFFire/sge-goal](56/saffire--sge-goal/index.md)
+- [trymirai/Qwen3.8-27B-XS](91/trymirai--qwen3.8-27b-xs/index.md)
+- [wesjos/Qwen3.5-4B-HTML](69/wesjos--qwen3.5-4b-html/index.md)
+- [zodumair/sifta-fake-news-detector-v2](e5/zodumair--sifta-fake-news-detector-v2/index.md)

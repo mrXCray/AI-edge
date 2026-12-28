@@ -31,6 +31,10 @@ history:
 - date: '2026-12-07'
   event: related_publication
   note: articles/2026/ling-flash.md
+- date: '2026-12-23'
+  utc: '2026-12-23T13:45:39.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/inclusionAI/Ling-3.2-flash
 tags:

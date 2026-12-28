@@ -28,6 +28,10 @@ history:
   event: repository_created
 - date: '2026-12-05'
   event: catalog_seen
+- date: '2026-12-25'
+  utc: '2026-12-25T14:26:33.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

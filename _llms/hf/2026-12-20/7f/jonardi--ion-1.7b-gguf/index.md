@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "LiquidAI/LFM3-1.7B"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T17:36:29Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T17:36:29Z"},{"date":"2026-12-21","utc":"2026-12-21T00:47:54.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/jonardi/Ion-1.7B-GGUF","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T18-19-15-910658Z.csv"]
 tags: ["models","catalog","weights"]

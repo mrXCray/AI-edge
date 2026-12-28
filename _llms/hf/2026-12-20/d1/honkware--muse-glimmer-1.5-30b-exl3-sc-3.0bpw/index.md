@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T02:38:24Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T02:38:24Z"},{"date":"2026-12-25","utc":"2026-12-25T07:49:24.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-exl3-SC-3.0bpw","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T03-21-41-570835Z.csv"]
 tags: ["models","catalog"]

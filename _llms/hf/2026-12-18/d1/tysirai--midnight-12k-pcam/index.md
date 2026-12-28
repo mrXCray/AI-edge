@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: "mit"
-history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T07:10:21Z"}]
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T07:10:21Z"},{"date":"2026-12-26","utc":"2026-12-26T13:59:54.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/tysirai/Midnight-12k-PCam","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-18T07-22-17-207868Z.csv"]
 tags: ["models","catalog","weights"]

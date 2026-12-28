@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-27/f8/xsdgm--farlink"
+title: "FARLINK"
+name: "FARLINK"
+author: "xsdgm"
+author_role: "repository_owner"
+hf_id: "xsdgm/FARLINK"
+info_url: "https://huggingface.co/xsdgm/FARLINK"
+research: []
+repositories: ["https://huggingface.co/xsdgm/FARLINK"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["pytorch"]
+base_model: null
+license: "mit"
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T08:21:51.000Z"},{"date":"2026-12-27","utc":"2026-12-27T08:22:25.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/xsdgm/FARLINK","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-27T08-22-32-435157Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# FARLINK
+
+Задача не указана · 2026-12-27 · xsdgm
+
+[Карточка и README](https://huggingface.co/xsdgm/FARLINK) · [Файлы](https://huggingface.co/xsdgm/FARLINK/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-27T08:22:25.000Z. Состав изменений не установлен.

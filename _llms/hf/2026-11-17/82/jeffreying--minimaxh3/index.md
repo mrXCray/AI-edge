@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-11-17","event":"repository_created","utc":"2026-11-17T15:22:48Z"}]
+history: [{"date":"2026-11-17","event":"repository_created","utc":"2026-11-17T15:22:48Z"},{"date":"2026-12-22","utc":"2026-12-22T15:54:34.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/jeffreying/MinimaxH3","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-17T16-20-13-054409Z.csv"]
 tags: ["models","catalog"]

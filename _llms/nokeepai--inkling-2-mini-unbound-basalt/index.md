@@ -25,6 +25,10 @@ history:
   event: repository_created
 - date: '2026-11-24'
   event: catalog_seen
+- date: '2026-12-26'
+  utc: '2026-12-26T11:13:34.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound-Basalt
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-27 в реестре 4352 адресов по 169 доменам. Ссылок с локальным файлом, включая метаданные — 4261. Без файла — 91, из них с ошибкой загрузки — 4. В число адресов входят 2096 исходных CSV из GHLists.
+На 2026-12-27 в реестре 4517 адресов по 169 доменам. Ссылок с локальным файлом, включая метаданные — 4425. Без файла — 92, из них с ошибкой загрузки — 4. В число адресов входят 2255 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -67,10 +67,10 @@ generated_by: domains.py
 | [fieldeffect.com](fieldeffect.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [fosspost.org](fosspost.org.md) | 1 | 1 | 0 | 0 | 0 |
 | [gist.github.com](gist.github.com.md) | 2 | 0 | 0 | 0 | 1 |
-| [github.com](github.com.md) | 2229 | 2184 | 0 | 0 | 45 |
+| [github.com](github.com.md) | 2392 | 2346 | 0 | 0 | 45 |
 | [habr.com](habr.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [habrastorage.org](habrastorage.org.md) | 20 | 20 | 0 | 0 | 0 |
-| [huggingface.co](huggingface.co.md) | 118 | 113 | 0 | 0 | 3 |
+| [huggingface.co](huggingface.co.md) | 120 | 115 | 0 | 0 | 3 |
 | [images.ctfassets.net](images.ctfassets.net.md) | 25 | 25 | 0 | 0 | 0 |
 | [info.arxiv.org](info.arxiv.org.md) | 1 | 1 | 0 | 0 | 0 |
 | [intranetproxy.alipay.com](intranetproxy.alipay.com.md) | 3 | 3 | 0 | 0 | 0 |
@@ -190,7 +190,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 4352 | 4261 | 4 | 0 | 85 |
+| **Всего** | 4517 | 4425 | 4 | 0 | 85 |
 
 ## Границы учёта
 

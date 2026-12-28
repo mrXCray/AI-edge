@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["text"]}
 weights: ["onnx"]
 base_model: null
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T20:10:10Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T20:10:10Z"},{"date":"2026-12-21","utc":"2026-12-21T19:56:00.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/mammadsh/cohere-transcribe-2.0-nano-az-ONNX","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T20-19-33-52012Z.csv"]
 tags: ["models","catalog","weights"]

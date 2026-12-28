@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen3.6-27B"
 license: null
-history: [{"date":"2026-10-30","event":"repository_created","utc":"2026-10-30T07:10:21Z"}]
+history: [{"date":"2026-10-30","event":"repository_created","utc":"2026-10-30T07:10:21Z"},{"date":"2026-12-23","utc":"2026-12-23T12:27:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/agu18dec/olens-ablations","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-30T07-20-34-147912Z.csv"]
 tags: ["models","catalog","weights"]

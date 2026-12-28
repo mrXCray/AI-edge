@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: "d0xin/Swift-1.5-Qwen3.8-Flash-Next-NVFP4-FP8PLE"
 license: null
-history: [{"date":"2026-11-02","event":"repository_created","utc":"2026-11-02T16:51:48Z"}]
+history: [{"date":"2026-11-02","event":"repository_created","utc":"2026-11-02T16:51:48Z"},{"date":"2026-12-22","utc":"2026-12-22T11:18:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Malte-Code/Swift-1.5-Qwen3.8-Flash-Next-DGX-Spark-vLLM-recipe","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-02T17-21-02-083161Z.csv"]
 tags: ["models","catalog"]

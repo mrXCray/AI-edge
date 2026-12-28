@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T03:04:20Z"}]
+history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T03:04:20Z"},{"date":"2026-12-23","utc":"2026-12-23T08:31:35.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Renesas/RoboBrain2.5-4B","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-14T03-19-41-2792Z.csv"]
 tags: ["models","catalog"]

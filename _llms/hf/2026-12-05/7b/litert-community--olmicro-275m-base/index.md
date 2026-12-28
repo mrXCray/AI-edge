@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: "allenai/olmicro-275m-base"
 license: "apache-2.0"
-history: [{"date":"2026-12-05","event":"repository_created","utc":"2026-12-05T11:40:06Z"}]
+history: [{"date":"2026-12-05","event":"repository_created","utc":"2026-12-05T11:40:06Z"},{"date":"2026-12-24","utc":"2026-12-24T16:55:54.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/litert-community/olmicro-275m-base","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-05T12-19-14-736963Z.csv"]
 tags: ["models","catalog"]

@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-12/4b/ahrazzle--qwen3.5-9b-e8y-pcwsc-4.5bpw-mlabs"
+title: "Qwen3.5-9B-E8Y-PCWSC-4.5bpw-mlabs"
+name: "Qwen3.5-9B-E8Y-PCWSC-4.5bpw-mlabs"
+author: "ahrazzle"
+author_role: "repository_owner"
+hf_id: "ahrazzle/Qwen3.5-9B-E8Y-PCWSC-4.5bpw-mlabs"
+info_url: "https://huggingface.co/ahrazzle/Qwen3.5-9B-E8Y-PCWSC-4.5bpw-mlabs"
+research: []
+repositories: ["https://huggingface.co/ahrazzle/Qwen3.5-9B-E8Y-PCWSC-4.5bpw-mlabs"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "Qwen/Qwen3.5-9B"
+license: "apache-2.0"
+history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T06:50:05.000Z"},{"date":"2026-12-21","utc":"2026-12-21T02:16:06.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/ahrazzle/Qwen3.5-9B-E8Y-PCWSC-4.5bpw-mlabs","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Qwen3.5-9B-E8Y-PCWSC-4.5bpw-mlabs
+
+Генерация текста · 2026-12-12 · ahrazzle
+
+[Карточка и README](https://huggingface.co/ahrazzle/Qwen3.5-9B-E8Y-PCWSC-4.5bpw-mlabs) · [Файлы](https://huggingface.co/ahrazzle/Qwen3.5-9B-E8Y-PCWSC-4.5bpw-mlabs/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-21T02:16:06.000Z. Состав изменений не установлен.

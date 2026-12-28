@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-07-29/bb/thcocrambo2--krea2-loras"
+title: "krea2-loras"
+name: "krea2-loras"
+author: "thcocrambo2"
+author_role: "repository_owner"
+hf_id: "thcocrambo2/krea2-loras"
+info_url: "https://huggingface.co/thcocrambo2/krea2-loras"
+research: []
+repositories: ["https://huggingface.co/thcocrambo2/krea2-loras"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-07-29","event":"repository_created","utc":"2026-07-29T11:01:38.000Z"},{"date":"2026-12-26","utc":"2026-12-26T09:16:22.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/thcocrambo2/krea2-loras","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# krea2-loras
+
+Задача не указана · 2026-07-29 · thcocrambo2
+
+[Карточка и README](https://huggingface.co/thcocrambo2/krea2-loras) · [Файлы](https://huggingface.co/thcocrambo2/krea2-loras/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-26T09:16:22.000Z. Состав изменений не установлен.

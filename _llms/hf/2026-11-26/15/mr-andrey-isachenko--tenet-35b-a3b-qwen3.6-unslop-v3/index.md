@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors","gguf"]
 base_model: null
 license: null
-history: [{"date":"2026-11-26","event":"repository_created","utc":"2026-11-26T04:59:42Z"}]
+history: [{"date":"2026-11-26","event":"repository_created","utc":"2026-11-26T04:59:42Z"},{"date":"2026-12-22","utc":"2026-12-22T06:11:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/mr-andrey-isachenko/Tenet-35B-A3B-Qwen3.6-Unslop-v3","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-26T05-21-51-161029Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

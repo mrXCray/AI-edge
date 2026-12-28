@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "google/gemma-3-270m-it"
 license: null
-history: [{"date":"2026-11-17","event":"repository_created","utc":"2026-11-17T09:21:22Z"}]
+history: [{"date":"2026-11-17","event":"repository_created","utc":"2026-11-17T09:21:22Z"},{"date":"2026-12-23","utc":"2026-12-23T16:58:18.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/sautilm/SautiLM-Jua-Agri","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-17T10-18-49-284119Z.csv"]
 tags: ["models","catalog","weights"]

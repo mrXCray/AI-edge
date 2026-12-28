@@ -3681,3 +3681,15 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ZUO66/GR00T-N1.7-SONIC-DFX-AURA-epoch60](6c/zuo66--gr00t-n1.7-sonic-dfx-aura-epoch60/index.md)
 - [ZUO66/pi05-r1lite-microwave-baseline](f2/zuo66--pi05-r1lite-microwave-baseline/index.md)
 - [zypchn/results](5e/zypchn--results/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 9 новых карточек
+
+- [amd/MiniMax-M3.1-Flash-Quark-MXFP4](9d/amd--minimax-m3.1-flash-quark-mxfp4/index.md)
+- [fiolek/FIBI](b0/fiolek--fibi/index.md)
+- [iamgroot1212/comfyui-setup](be/iamgroot1212--comfyui-setup/index.md)
+- [kefallrain/Step-5-Preview-EXL3-2.4bpw-2xSpark](f1/kefallrain--step-5-preview-exl3-2.4bpw-2xspark/index.md)
+- [MikeDolg/raw2md-models](d9/mikedolg--raw2md-models/index.md)
+- [Mitroshenkov87/meais-z-image-turbo-bf16](ee/mitroshenkov87--meais-z-image-turbo-bf16/index.md)
+- [paxmod/guard](c0/paxmod--guard/index.md)
+- [sanaullah7964/AuraATS-Resume-Parser-MiniLM-V3](7b/sanaullah7964--auraats-resume-parser-minilm-v3/index.md)
+- [xv0y5ncu/Kolibri-1-GLQ-trellis-3inst-3bpw](27/xv0y5ncu--kolibri-1-glq-trellis-3inst-3bpw/index.md)

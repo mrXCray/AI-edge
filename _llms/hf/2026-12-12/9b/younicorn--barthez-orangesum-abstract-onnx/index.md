@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["onnx"]
 base_model: "moussaKam/barthez-orangesum-abstract"
 license: "apache-2.0"
-history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T03:33:19Z"}]
+history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T03:33:19Z"},{"date":"2026-12-27","utc":"2026-12-27T01:20:38.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Younicorn/barthez-orangesum-abstract-ONNX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-12T04-19-44-0502Z.csv"]
 tags: ["models","catalog","weights"]

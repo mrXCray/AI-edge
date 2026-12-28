@@ -3932,3 +3932,23 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zveloxy/Veloxy-Ultra-Flash](0d/zveloxy--veloxy-ultra-flash/index.md)
 - [zveloxy/Veloxy-Ultra-Flash-i1-GGUF](e1/zveloxy--veloxy-ultra-flash-i1-gguf/index.md)
 - [zzzzzzzzzzhao/teacher](f6/zzzzzzzzzzhao--teacher/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 17 новых карточек
+
+- [AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-DwarfStar-GGUF](71/atomicchat--deepseek-v4.1-flash-1017-uncensored-dwarfstar-gguf/index.md)
+- [CorxLabs/Tristream-V2-SVS](97/corxlabs--tristream-v2-svs/index.md)
+- [darklord1611/qwen3-4b-kd10k-s0-from-rh-s1](80/darklord1611--qwen3-4b-kd10k-s0-from-rh-s1/index.md) · LORA
+- [darklord1611/qwen3-4b-kd10k-s0-from-rl-baseline-s1](79/darklord1611--qwen3-4b-kd10k-s0-from-rl-baseline-s1/index.md) · LORA
+- [darklord1611/qwen3-4b-kd10k-s1-from-rh-s1](bc/darklord1611--qwen3-4b-kd10k-s1-from-rh-s1/index.md) · LORA
+- [darklord1611/qwen3-4b-kd10k-s1-from-rl-baseline-s1](54/darklord1611--qwen3-4b-kd10k-s1-from-rl-baseline-s1/index.md) · LORA
+- [darklord1611/qwen3-4b-kd44k-from-rh-s1](57/darklord1611--qwen3-4b-kd44k-from-rh-s1/index.md) · LORA
+- [darklord1611/qwen3-4b-kd44k-from-rl-baseline-s1](6e/darklord1611--qwen3-4b-kd44k-from-rl-baseline-s1/index.md) · LORA
+- [darklord1611/qwen3-4b-kd44k-nocode-from-rh-s1](99/darklord1611--qwen3-4b-kd44k-nocode-from-rh-s1/index.md) · LORA
+- [darklord1611/qwen3-4b-kd44k-nocode-from-rl-baseline-s1](93/darklord1611--qwen3-4b-kd44k-nocode-from-rl-baseline-s1/index.md) · LORA
+- [darklord1611/qwen3-4b-sft10k-from-rh-s1](f6/darklord1611--qwen3-4b-sft10k-from-rh-s1/index.md) · LORA
+- [darklord1611/qwen3-4b-sft10k-from-rl-baseline-s1](f0/darklord1611--qwen3-4b-sft10k-from-rl-baseline-s1/index.md) · LORA
+- [drrockso72/rockso1.85b_checkpoints](82/drrockso72--rockso1.85b_checkpoints/index.md)
+- [fideus-labs/fidopt-synthesis](f2/fideus-labs--fidopt-synthesis/index.md)
+- [lavendercomputing/Ornith-1.5-35B-A3B-Heretic-MTP-APEX-GSQ-RCO-GGUF](6d/lavendercomputing--ornith-1.5-35b-a3b-heretic-mtp-apex-gsq-rco-gguf/index.md)
+- [Renesas/Qwen3-0.6B-GGUF](f1/renesas--qwen3-0.6b-gguf/index.md)
+- [thomas2modyu/LVRAE-B-C](b4/thomas2modyu--lvrae-b-c/index.md)

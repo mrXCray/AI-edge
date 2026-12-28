@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-11-10","event":"repository_created","utc":"2026-11-10T16:17:54Z"}]
+history: [{"date":"2026-11-10","event":"repository_created","utc":"2026-11-10T16:17:54Z"},{"date":"2026-12-22","utc":"2026-12-22T14:49:50.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/richrast/AML","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-10T16-22-39-351003Z.csv"]
 tags: ["models","catalog"]

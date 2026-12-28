@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["audio"]}
 weights: []
 base_model: "microsoft/VibeVoice-1.5B"
 license: "mit"
-history: [{"date":"2026-11-13","event":"repository_created","utc":"2026-11-13T08:22:02Z"}]
+history: [{"date":"2026-11-13","event":"repository_created","utc":"2026-11-13T08:22:02Z"},{"date":"2026-12-25","utc":"2026-12-25T18:26:09.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Neurobrix/VibeVoice-1.5B-nbx","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-13T09-19-42-312119Z.csv"]
 tags: ["models","catalog"]

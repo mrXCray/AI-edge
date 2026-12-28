@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["pytorch"]
 base_model: null
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T15:42:34Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T15:42:34Z"},{"date":"2026-12-25","utc":"2026-12-25T08:54:54.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/vamskrish/shamverse-native-speech","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T16-21-01-552981Z.csv"]
 tags: ["models","catalog","weights"]

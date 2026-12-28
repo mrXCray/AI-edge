@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "mit"
-history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T17:02:55Z"}]
+history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T17:02:55Z"},{"date":"2026-12-27","utc":"2026-12-27T09:10:48.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/SathapanaC/thailand-pm25-models","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-15T17-21-55-760978Z.csv"]
 tags: ["models","catalog"]

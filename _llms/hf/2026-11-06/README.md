@@ -3628,3 +3628,21 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zulalertrk/se-primer-v2-synthetic-demo](1c/zulalertrk--se-primer-v2-synthetic-demo/index.md)
 - [Zwaigani/qwen2511](d6/zwaigani--qwen2511/index.md)
 - [zzb1420/Drama-3-ComfyUI](f7/zzb1420--drama-3-comfyui/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 15 новых карточек
+
+- [abliterant/Qwen3.5-9B-RANA-abliterated-GGUF](53/abliterant--qwen3.5-9b-rana-abliterated-gguf/index.md)
+- [AfriSpeech/africa-tts-base](87/afrispeech--africa-tts-base/index.md)
+- [bshepp/umwelt-trek-carrier_C0.03](d0/bshepp--umwelt-trek-carrier_c0.03/index.md)
+- [bshepp/umwelt-trek-dawn_hue_C0.03](9a/bshepp--umwelt-trek-dawn_hue_c0.03/index.md)
+- [bshepp/umwelt-trek-dawn_nolight_C0.03](c8/bshepp--umwelt-trek-dawn_nolight_c0.03/index.md)
+- [bshepp/umwelt-trek-waterfall_np_C0.1](2b/bshepp--umwelt-trek-waterfall_np_c0.1/index.md)
+- [eval-apply/silvann_tq_D8E4_qwen3.8_flash_next](73/eval-apply--silvann_tq_d8e4_qwen3.8_flash_next/index.md)
+- [internlm/Sage-SciPerception](80/internlm--sage-sciperception/index.md)
+- [Jinofy-corp-interne/joraMind-1.0-2B-A0.28B](25/jinofy-corp-interne--joramind-1.0-2b-a0.28b/index.md)
+- [mangaba-ai/Mangaba-Agente-Ferramentas-30B](c8/mangaba-ai--mangaba-agente-ferramentas-30b/index.md) · LORA
+- [mangaba-ai/Mangaba-Bolt-Ferramentas-4B](0d/mangaba-ai--mangaba-bolt-ferramentas-4b/index.md) · LORA
+- [mangaba-ai/Mangaba-Leve-Ferramentas-1.7B](84/mangaba-ai--mangaba-leve-ferramentas-1.7b/index.md) · LORA
+- [mangaba-ai/Mangaba-Zero-Ferramentas-14B](57/mangaba-ai--mangaba-zero-ferramentas-14b/index.md) · LORA
+- [mangaba-ai/Mangaba-Zero-Ferramentas-32B](ea/mangaba-ai--mangaba-zero-ferramentas-32b/index.md) · LORA
+- [smart-force/xandra-training-state](fc/smart-force--xandra-training-state/index.md)

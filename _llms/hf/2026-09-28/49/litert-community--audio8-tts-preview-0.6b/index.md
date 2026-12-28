@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["audio"]}
 weights: ["tflite"]
 base_model: "Edge0/Audio8-TTS-Preview-0.6b"
 license: null
-history: [{"date":"2026-09-28","event":"repository_created","utc":"2026-09-28T00:12:17Z"}]
+history: [{"date":"2026-09-28","event":"repository_created","utc":"2026-09-28T00:12:17Z"},{"date":"2026-12-24","utc":"2026-12-24T19:06:22.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/litert-community/Audio8-TTS-Preview-0.6b","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-28T00-20-26-638049Z.csv"]
 tags: ["models","catalog","weights"]

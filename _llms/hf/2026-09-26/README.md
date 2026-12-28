@@ -3215,3 +3215,12 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zsla-oc/laya-frogger](cd/zsla-oc--laya-frogger/index.md)
 - [zSQ2WSA/MyAwesomeModel-TestRepo](95/zsq2wsa--myawesomemodel-testrepo/index.md)
 - [Zwaigani/krea2](68/zwaigani--krea2/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 6 новых карточек
+
+- [abliterant/Qwen3.8-27B-RANA-abliterated-GGUF](b5/abliterant--qwen3.8-27b-rana-abliterated-gguf/index.md)
+- [abliterant/Qwen3.8-27B-RANA-abliterated-MLX](e6/abliterant--qwen3.8-27b-rana-abliterated-mlx/index.md)
+- [kieltech-models/Kiel-3-Cyber](4e/kieltech-models--kiel-3-cyber/index.md) · LORA
+- [mxk1998/WM4A](87/mxk1998--wm4a/index.md)
+- [VynoDePal/kev](2f/vynodepal--kev/index.md)
+- [WaveCut/Qwen3.6-35B-A3B-NVFP4-NInfer-all](aa/wavecut--qwen3.6-35b-a3b-nvfp4-ninfer-all/index.md)

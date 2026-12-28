@@ -24,6 +24,10 @@ history:
   event: repository_created
 - date: '2026-12-12'
   event: catalog_seen
+- date: '2026-12-21'
+  utc: '2026-12-21T03:49:17.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/arbo-team/gemma-4-e2b-makna-gandul-gguf
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/llm-indonesia.csv

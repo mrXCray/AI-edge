@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: "Qwen/Qwen2.5-3B-Instruct"
 license: "mit"
-history: [{"date":"2026-12-10","event":"repository_created","utc":"2026-12-10T11:13:30Z"}]
+history: [{"date":"2026-12-10","event":"repository_created","utc":"2026-12-10T11:13:30Z"},{"date":"2026-12-23","utc":"2026-12-23T16:32:47.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/ANTRUhub/ANTRU-LEDGE","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-10T11-21-12-538172Z.csv"]
 tags: ["models","catalog"]

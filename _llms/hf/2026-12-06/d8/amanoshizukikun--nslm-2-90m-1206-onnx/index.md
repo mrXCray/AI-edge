@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["onnx"]
 base_model: "AmanoShizukikun/NSLM-2-90M-1206"
 license: null
-history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T13:11:11Z"}]
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T13:11:11Z"},{"date":"2026-12-24","utc":"2026-12-24T09:40:04.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/AmanoShizukikun/NSLM-2-90M-1206-ONNX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T13-22-07-839201Z.csv"]
 tags: ["models","catalog","weights"]

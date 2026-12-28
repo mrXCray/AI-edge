@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "KumoriNoBlue/ChemLM_2_Base"
 license: "cc-by-nc-sa-4.0"
-history: [{"date":"2026-11-09","event":"repository_created","utc":"2026-11-09T03:00:37Z"}]
+history: [{"date":"2026-11-09","event":"repository_created","utc":"2026-11-09T03:00:37Z"},{"date":"2026-12-27","utc":"2026-12-27T08:02:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/KumoriAI/ChemLM_2_Chat","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-09T03-21-20-55359Z.csv"]
 tags: ["models","catalog","weights"]

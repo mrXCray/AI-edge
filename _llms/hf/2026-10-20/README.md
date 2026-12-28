@@ -3525,3 +3525,45 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zwe-zwe/CUB-200](b6/zwe-zwe--cub-200/index.md)
 - [zxc0zxc0zxc/vivoficator-img](f2/zxc0zxc0zxc--vivoficator-img/index.md)
 - [ZZJIA-HAO06X/perceiver-generation](00/zzjia-hao06x--perceiver-generation/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 39 новых карточек
+
+- [AST-1320/Flux.2-Space-Files](60/ast-1320--flux.2-space-files/index.md)
+- [AST-1320/Qwen-Space-Files](0d/ast-1320--qwen-space-files/index.md)
+- [billingsmoore/crnn-tibetan-ocr-betsug](8d/billingsmoore--crnn-tibetan-ocr-betsug/index.md)
+- [billingsmoore/crnn-tibetan-ocr-drutsa](34/billingsmoore--crnn-tibetan-ocr-drutsa/index.md)
+- [billingsmoore/crnn-tibetan-ocr-karmapa8](fb/billingsmoore--crnn-tibetan-ocr-karmapa8/index.md)
+- [billingsmoore/crnn-tibetan-ocr-khyentsewangpo](9e/billingsmoore--crnn-tibetan-ocr-khyentsewangpo/index.md)
+- [billingsmoore/easter2-tibetan-ocr-betsug](e6/billingsmoore--easter2-tibetan-ocr-betsug/index.md)
+- [billingsmoore/easter2-tibetan-ocr-drutsa](61/billingsmoore--easter2-tibetan-ocr-drutsa/index.md)
+- [billingsmoore/easter2-tibetan-ocr-karmapa8](4f/billingsmoore--easter2-tibetan-ocr-karmapa8/index.md)
+- [billingsmoore/easter2-tibetan-ocr-khyentsewangpo](44/billingsmoore--easter2-tibetan-ocr-khyentsewangpo/index.md)
+- [billingsmoore/qwen3-vl-2b-qlora-tibetan-ocr-drutsa](6a/billingsmoore--qwen3-vl-2b-qlora-tibetan-ocr-drutsa/index.md)
+- [billingsmoore/qwen3-vl-2b-qlora-tibetan-ocr-karmapa8](7f/billingsmoore--qwen3-vl-2b-qlora-tibetan-ocr-karmapa8/index.md)
+- [billingsmoore/qwen3-vl-2b-qlora-tibetan-ocr-khyentsewangpo](8c/billingsmoore--qwen3-vl-2b-qlora-tibetan-ocr-khyentsewangpo/index.md)
+- [billingsmoore/trocr-base-tibetan-ocr-betsug](de/billingsmoore--trocr-base-tibetan-ocr-betsug/index.md)
+- [billingsmoore/trocr-base-tibetan-ocr-drutsa](34/billingsmoore--trocr-base-tibetan-ocr-drutsa/index.md)
+- [billingsmoore/trocr-base-tibetan-ocr-karmapa8](50/billingsmoore--trocr-base-tibetan-ocr-karmapa8/index.md)
+- [billingsmoore/trocr-base-tibetan-ocr-khyentsewangpo](bc/billingsmoore--trocr-base-tibetan-ocr-khyentsewangpo/index.md)
+- [billingsmoore/trocr-small-tibetan-ocr-betsug](f1/billingsmoore--trocr-small-tibetan-ocr-betsug/index.md)
+- [billingsmoore/trocr-small-tibetan-ocr-drutsa](7d/billingsmoore--trocr-small-tibetan-ocr-drutsa/index.md)
+- [billingsmoore/trocr-small-tibetan-ocr-karmapa8](ff/billingsmoore--trocr-small-tibetan-ocr-karmapa8/index.md)
+- [billingsmoore/trocr-small-tibetan-ocr-khyentsewangpo](39/billingsmoore--trocr-small-tibetan-ocr-khyentsewangpo/index.md)
+- [EXAiStudio/EX-AI-2.61B-Gemma2](45/exaistudio--ex-ai-2.61b-gemma2/index.md) · LORA
+- [fidel1234/Miscellaneous](26/fidel1234--miscellaneous/index.md) · LORA
+- [GreenBitAI/Ternary-Bonsai-2-27B-gbx](5a/greenbitai--ternary-bonsai-2-27b-gbx/index.md)
+- [incoai/Qwen3.8-Flash-Next-DFlash2-GGUF](77/incoai--qwen3.8-flash-next-dflash2-gguf/index.md)
+- [mangaba-ai/Mangaba-Agro-8B](52/mangaba-ai--mangaba-agro-8b/index.md) · LORA
+- [mangaba-ai/Mangaba-Financeiro-8B](a0/mangaba-ai--mangaba-financeiro-8b/index.md) · LORA
+- [mangaba-ai/Mangaba-Juridico-8B](2f/mangaba-ai--mangaba-juridico-8b/index.md) · LORA
+- [mangaba-ai/Mangaba-Licitacoes-8B](98/mangaba-ai--mangaba-licitacoes-8b/index.md) · LORA
+- [mangaba-ai/Mangaba-Saude-Suplementar-8B](2e/mangaba-ai--mangaba-saude-suplementar-8b/index.md) · LORA
+- [mangaba-ai/Mangaba-Telecom-8B](db/mangaba-ai--mangaba-telecom-8b/index.md) · LORA
+- [mangaba-ai/Mangaba-Trabalhista-8B](06/mangaba-ai--mangaba-trabalhista-8b/index.md) · LORA
+- [mangaba-ai/Mangaba-Tributario-8B](e6/mangaba-ai--mangaba-tributario-8b/index.md) · LORA
+- [nonsodev/phone-3d](61/nonsodev--phone-3d/index.md)
+- [nonsodev/yoruba-tones](42/nonsodev--yoruba-tones/index.md)
+- [oneiron-dev/afterglow-dflash-drafter](fc/oneiron-dev--afterglow-dflash-drafter/index.md)
+- [SixanAI/SixanAI-Fast-1](4b/sixanai--sixanai-fast-1/index.md)
+- [webmp3/Sakura-Qwen3.8-Flash-Next-Compact-Swift-IQ3_XXS-352E-CP2-GGUF](02/webmp3--sakura-qwen3.8-flash-next-compact-swift-iq3_xxs-352e-cp2-gguf/index.md)
+- [YeyingLab/ActionRoPE](31/yeyinglab--actionrope/index.md)

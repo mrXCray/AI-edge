@@ -3688,3 +3688,16 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ZOKHID/univoice-stt-uz-ggml](af/zokhid--univoice-stt-uz-ggml/index.md)
 - [zouaynib/Beam-1.0-501B-A23B-MXFP4](09/zouaynib--beam-1.0-501b-a23b-mxfp4/index.md)
 - [Zyrus44/swasthyascan-tb-model](e1/zyrus44--swasthyascan-tb-model/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 10 новых карточек
+
+- [fastforks/kernel-libs](63/fastforks--kernel-libs/index.md)
+- [fastforks/moge](c9/fastforks--moge/index.md)
+- [furiosa-ai/Qwen3.5-0.8B](72/furiosa-ai--qwen3.5-0.8b/index.md)
+- [lantianws666/moss-whale-v6-merged](87/lantianws666--moss-whale-v6-merged/index.md) · LORA
+- [lantianws666/V6-1500](ef/lantianws666--v6-1500/index.md) · LORA
+- [mangaba-ai/jepa-fraude-ulb](cb/mangaba-ai--jepa-fraude-ulb/index.md)
+- [nonsodev/cassava-doctor](61/nonsodev--cassava-doctor/index.md)
+- [regnant-io/kw5-230M-instruct](3b/regnant-io--kw5-230m-instruct/index.md)
+- [Ryoki824/SubtitleAi_Station_Payload](cb/ryoki824--subtitleai_station_payload/index.md)
+- [Sefaria/BERURIA](95/sefaria--beruria/index.md)

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T09:05:28Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T09:05:28Z"},{"date":"2026-12-24","utc":"2026-12-24T10:32:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Shiki42/a2r-638-ckpts","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T09-20-07-051269Z.csv"]
 tags: ["models","catalog"]

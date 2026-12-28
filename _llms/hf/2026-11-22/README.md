@@ -3039,3 +3039,28 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zshyoo/q4b-run-d-state](dc/zshyoo--q4b-run-d-state/index.md)
 - [zwhong/ocbench-rsm-checkpoints](b5/zwhong--ocbench-rsm-checkpoints/index.md)
 - [Zztkx/h3](d7/zztkx--h3/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 22 новых карточек
+
+- [artemmm/induction-head-origins](16/artemmm--induction-head-origins/index.md)
+- [drbikabey/TarkanAI-Midas-500M](87/drbikabey--tarkanai-midas-500m/index.md)
+- [ibyteohdear/10Eros-Max-Transformer_8stepTURBO_v1.0_hybrid](2e/ibyteohdear--10eros-max-transformer_8stepturbo_v1.0_hybrid/index.md)
+- [kentskooking/MiniMax-H3-AnimateDiff-LoRAs](94/kentskooking--minimax-h3-animatediff-loras/index.md) · LORA
+- [lodestones/kromoss-artist-embeddings](0f/lodestones--kromoss-artist-embeddings/index.md)
+- [MananSuri27/choicefn-ckpts](65/manansuri27--choicefn-ckpts/index.md)
+- [Marvinjudy0/qwenexperiment](d6/marvinjudy0--qwenexperiment/index.md)
+- [omko-ai/Inkling-2-Mini-llama_cpp-GGUF](9d/omko-ai--inkling-2-mini-llama_cpp-gguf/index.md)
+- [onlatentstates/ping](6e/onlatentstates--ping/index.md)
+- [ryusuke8318/Qwen3.5-0.8B-JRAG-Bridge-bx1](8a/ryusuke8318--qwen3.5-0.8b-jrag-bridge-bx1/index.md)
+- [ryusuke8318/Qwen3.5-0.8B-JRAG-Reader-w11a50](39/ryusuke8318--qwen3.5-0.8b-jrag-reader-w11a50/index.md)
+- [samuli/sukkela-16M](b5/samuli--sukkela-16m/index.md)
+- [samuli/sukkela-33M](38/samuli--sukkela-33m/index.md)
+- [samuli/sukkela-8M](56/samuli--sukkela-8m/index.md)
+- [wrspatii/rupastra-10M](51/wrspatii--rupastra-10m/index.md)
+- [wrspatii/rupastra-3M](d4/wrspatii--rupastra-3m/index.md)
+- [Xylolabs/granite-3.0-8b-base-Tenstorrent-Tensix](1d/xylolabs--granite-3.0-8b-base-tenstorrent-tensix/index.md)
+- [Xylolabs/InternVL3.5-8B-Tenstorrent-Tensix](66/xylolabs--internvl3.5-8b-tenstorrent-tensix/index.md)
+- [Xylolabs/Spark-X2.6-4B-Base-Tenstorrent-Tensix](e0/xylolabs--spark-x2.6-4b-base-tenstorrent-tensix/index.md)
+- [YichengXia/qwen3.8-flash-next-jlens](5d/yichengxia--qwen3.8-flash-next-jlens/index.md)
+- [Youssofal/Inkling-2-Mini-MTPLX-Optimized-Quality-FP16](cb/youssofal--inkling-2-mini-mtplx-optimized-quality-fp16/index.md)
+- [yukage1198/GPT_fp16_3_1B](89/yukage1198--gpt_fp16_3_1b/index.md)

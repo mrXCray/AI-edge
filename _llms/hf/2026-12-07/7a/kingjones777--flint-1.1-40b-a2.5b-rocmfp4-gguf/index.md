@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "RecursiveSI/flint-v1.1"
 license: null
-history: [{"date":"2026-12-07","event":"repository_created","utc":"2026-12-07T13:11:06Z"}]
+history: [{"date":"2026-12-07","event":"repository_created","utc":"2026-12-07T13:11:06Z"},{"date":"2026-12-27","utc":"2026-12-27T05:29:15.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/kingjones777/Flint-1.1-40B-A2.5B-ROCmFP4-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-07T13-22-27-576158Z.csv"]
 tags: ["models","catalog","weights"]

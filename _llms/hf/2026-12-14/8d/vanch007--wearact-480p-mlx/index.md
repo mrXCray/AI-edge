@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["video"]}
 weights: []
 base_model: "TaobaoTmall-AlgorithmProducts/WearAct-480p"
 license: null
-history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T05:21:53Z"}]
+history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T05:21:53Z"},{"date":"2026-12-21","utc":"2026-12-21T17:02:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/vanch007/WearAct-480p-MLX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-14T06-19-07-587174Z.csv"]
 tags: ["models","catalog"]

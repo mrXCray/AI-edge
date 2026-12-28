@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "mit"
-history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T21:25:40Z"}]
+history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T21:25:40Z"},{"date":"2026-12-21","utc":"2026-12-21T22:27:45.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/gzli929/inkling2-looped-lens-weights","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-15T22-21-38-054184Z.csv"]
 tags: ["models","catalog"]

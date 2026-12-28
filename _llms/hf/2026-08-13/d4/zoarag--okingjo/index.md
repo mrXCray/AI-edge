@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-08-13/d4/zoarag--okingjo"
+title: "okingjo"
+name: "okingjo"
+author: "zoarag"
+author_role: "repository_owner"
+hf_id: "zoarag/okingjo"
+info_url: "https://huggingface.co/zoarag/okingjo"
+research: []
+repositories: ["https://huggingface.co/zoarag/okingjo"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-08-13","event":"repository_created","utc":"2026-08-13T12:02:20.000Z"},{"date":"2026-12-24","utc":"2026-12-24T13:01:33.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/zoarag/okingjo","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# okingjo
+
+Задача не указана · 2026-08-13 · zoarag
+
+[Карточка и README](https://huggingface.co/zoarag/okingjo) · [Файлы](https://huggingface.co/zoarag/okingjo/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-24T13:01:33.000Z. Состав изменений не установлен.

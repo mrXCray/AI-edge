@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["boxes"]}
 weights: ["pytorch"]
 base_model: null
 license: null
-history: [{"date":"2026-09-24","event":"repository_created","utc":"2026-09-24T16:01:55Z"}]
+history: [{"date":"2026-09-24","event":"repository_created","utc":"2026-09-24T16:01:55Z"},{"date":"2026-12-24","utc":"2026-12-24T17:24:21.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/dronefreak/bdd100k-yolo26s","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-24T16-20-26-934575Z.csv"]
 tags: ["models","catalog","weights"]

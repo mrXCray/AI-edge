@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-10-09","event":"repository_created","utc":"2026-10-09T02:38:41Z"}]
+history: [{"date":"2026-10-09","event":"repository_created","utc":"2026-10-09T02:38:41Z"},{"date":"2026-12-23","utc":"2026-12-23T07:00:29.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/aijiag/MinerU2.5-Flash-0.8B","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-09T03-21-40-164315Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

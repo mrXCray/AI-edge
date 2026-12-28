@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "openbmb/MiniCPM-V-4.7-35B-A3B"
 license: null
-history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T07:17:39Z"}]
+history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T07:17:39Z"},{"date":"2026-12-21","utc":"2026-12-21T17:39:32.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/oneiron-dev/MiniCPM-V-4.7-35B-A3B-DSpark-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-13T07-20-49-554964Z.csv"]
 tags: ["models","catalog","weights"]

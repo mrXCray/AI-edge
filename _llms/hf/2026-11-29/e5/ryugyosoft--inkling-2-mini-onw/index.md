@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: "thinkingmachines/Inkling-2-Mini"
 license: null
-history: [{"date":"2026-11-29","event":"repository_created","utc":"2026-11-29T07:56:20Z"}]
+history: [{"date":"2026-11-29","event":"repository_created","utc":"2026-11-29T07:56:20Z"},{"date":"2026-12-25","utc":"2026-12-25T12:50:34.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/ryugyosoft/Inkling-2-Mini-onw","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-29T08-21-17-657253Z.csv"]
 tags: ["models","catalog"]

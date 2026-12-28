@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: null
 license: null
-history: [{"date":"2026-10-13","event":"repository_created","utc":"2026-10-13T23:59:32Z"}]
+history: [{"date":"2026-10-13","event":"repository_created","utc":"2026-10-13T23:59:32Z"},{"date":"2026-12-22","utc":"2026-12-22T08:40:50.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/mradermacher/K2-Horizon-3.7B-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-14T00-19-27-933056Z.csv"]
 tags: ["models","catalog","weights"]

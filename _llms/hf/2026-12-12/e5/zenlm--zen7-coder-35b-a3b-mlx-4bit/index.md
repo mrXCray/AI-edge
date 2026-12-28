@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: "zenlm/zen7-35b-a3b"
 license: null
-history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T23:38:03Z"}]
+history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T23:38:03Z"},{"date":"2026-12-26","utc":"2026-12-26T23:42:29.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/zenlm/zen7-coder-35b-a3b-mlx-4bit","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-13T00-20-30-52476Z.csv"]
 tags: ["models","catalog"]

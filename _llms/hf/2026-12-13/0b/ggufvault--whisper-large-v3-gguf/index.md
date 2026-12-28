@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["text"]}
 weights: ["gguf","ggml","pytorch"]
 base_model: null
 license: null
-history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T18:09:51Z"}]
+history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T18:09:51Z"},{"date":"2026-12-26","utc":"2026-12-26T17:22:49.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/ggufvault/whisper-large-v3-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-13T18-21-35-102187Z.csv"]
 tags: ["models","catalog","weights"]

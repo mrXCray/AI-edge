@@ -3635,3 +3635,13 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zombothe26/big3](48/zombothe26--big3/index.md)
 - [ZTE-AIM/NTele-Hybrid-27B](03/zte-aim--ntele-hybrid-27b/index.md)
 - [zyr-AGENT/ZY-S1-desktop](fc/zyr-agent--zy-s1-desktop/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 7 новых карточек
+
+- [ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF](cd/ista-daslab--deepseek-v4.1-flash-1017-gsq-rco-gguf/index.md)
+- [Karthik-Kumar02/voozi-models](0f/karthik-kumar02--voozi-models/index.md)
+- [Netra-Lab/karna-base](c4/netra-lab--karna-base/index.md)
+- [Netra-Lab/karna-large](53/netra-lab--karna-large/index.md)
+- [nonsodev/outfit-swap](33/nonsodev--outfit-swap/index.md)
+- [sionic-ai/Wasabi-30B](ba/sionic-ai--wasabi-30b/index.md)
+- [WaveCut/Flint-UD-Q4_K_XL-NInfer-all](93/wavecut--flint-ud-q4_k_xl-ninfer-all/index.md)

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-11-30","event":"repository_created","utc":"2026-11-30T08:05:26Z"}]
+history: [{"date":"2026-11-30","event":"repository_created","utc":"2026-11-30T08:05:26Z"},{"date":"2026-12-26","utc":"2026-12-26T04:39:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/karwin7664/VX-P6-Uncensored-NL3-CNY256","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-30T08-19-54-579014Z.csv"]
 tags: ["models","catalog"]

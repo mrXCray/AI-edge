@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["onnx"]
 base_model: "distil-whisper/distil-small.en"
 license: "mit"
-history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T02:58:55Z"}]
+history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T02:58:55Z"},{"date":"2026-12-27","utc":"2026-12-27T01:37:33.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Younicorn/distil-small.en-ONNX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-12T03-21-18-086224Z.csv"]
 tags: ["models","catalog","weights"]

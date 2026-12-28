@@ -3419,3 +3419,21 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ztsmhmd/Qwen2.5-0.5B-Arabic-Lora](30/ztsmhmd--qwen2.5-0.5b-arabic-lora/index.md) · LoRA
 - [zyware/parakeet-primeline-de-sherpa-onnx](ab/zyware--parakeet-primeline-de-sherpa-onnx/index.md)
 - [ZZZHHHHW/glyphvo-ocr-language-packs](23/zzzhhhhw--glyphvo-ocr-language-packs/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 15 новых карточек
+
+- [AXERA-TECH/Qwen3-TTS-0.6B-CustomVoice-AX8860-llama.cpp](73/axera-tech--qwen3-tts-0.6b-customvoice-ax8860-llama.cpp/index.md)
+- [AXERA-TECH/Qwen3-TTS-1.7B-CustomVoice-AX8860-llama.cpp](a2/axera-tech--qwen3-tts-1.7b-customvoice-ax8860-llama.cpp/index.md)
+- [AXERA-TECH/Qwen3-TTS-1.7B-VoiceDesign-AX8860-llama.cpp](31/axera-tech--qwen3-tts-1.7b-voicedesign-ax8860-llama.cpp/index.md)
+- [beileng/rewrite3-4b-exp-bf16](44/beileng--rewrite3-4b-exp-bf16/index.md)
+- [beileng/rewrite3-4b-exp-fp8](c5/beileng--rewrite3-4b-exp-fp8/index.md)
+- [beileng/rewrite3-4b-exp-nvfp4](7a/beileng--rewrite3-4b-exp-nvfp4/index.md)
+- [beileng/rewrite3-4b-exp-q4km](25/beileng--rewrite3-4b-exp-q4km/index.md)
+- [beileng/rewrite3-4b-exp-q8](73/beileng--rewrite3-4b-exp-q8/index.md)
+- [eugeniosegala/MAKO-FG](80/eugeniosegala--mako-fg/index.md)
+- [kieltech-models/kiel-3.4-Omni](49/kieltech-models--kiel-3.4-omni/index.md)
+- [oidlabs/cue-reflex-4B](1f/oidlabs--cue-reflex-4b/index.md) · LORA
+- [Phips/PULSE](e3/phips--pulse/index.md)
+- [SFRNai/Stigma-AutoComplete-7B-Uncensored-F5.1-Distill](13/sfrnai--stigma-autocomplete-7b-uncensored-f5.1-distill/index.md) · LORA
+- [ThakiCloud/Thaki-KSpeech-KO-30B-A4B-LoRA-v1](a7/thakicloud--thaki-kspeech-ko-30b-a4b-lora-v1/index.md) · LORA
+- [yunussgultekiin/ptbxl-ecg](12/yunussgultekiin--ptbxl-ecg/index.md)

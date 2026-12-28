@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: "google/gemma-4-E2B-it-qat-q4_0-unquantized"
 license: null
-history: [{"date":"2026-11-19","event":"repository_created","utc":"2026-11-19T11:12:19Z"}]
+history: [{"date":"2026-11-19","event":"repository_created","utc":"2026-11-19T11:12:19Z"},{"date":"2026-12-22","utc":"2026-12-22T02:52:06.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/goodmai/gemma-4-E2B-it-PV-MACaQ-4bit-MXFP4-MLX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-19T11-20-48-946134Z.csv"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["pytorch"]
 base_model: null
 license: "mit"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T14:32:04Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T14:32:04Z"},{"date":"2026-12-23","utc":"2026-12-23T06:43:23.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/BurnyCoder/collider-ml-t1-m2-c2-top-muon-s42","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T15-20-51-38341Z.csv"]
 tags: ["models","catalog","weights"]

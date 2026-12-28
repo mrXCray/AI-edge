@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "ManniX-ITA/Qwen4-27B-A3B-Coder"
 license: null
-history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T06:25:28Z"}]
+history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T06:25:28Z"},{"date":"2026-12-21","utc":"2026-12-21T18:50:56.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/mradermacher/Qwen4-27B-A3B-Coder-i1-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-17T07-20-12-315899Z.csv"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "gpl-3.0"
-history: [{"date":"2026-11-11","event":"repository_created","utc":"2026-11-11T16:14:34Z"}]
+history: [{"date":"2026-11-11","event":"repository_created","utc":"2026-11-11T16:14:34Z"},{"date":"2026-12-24","utc":"2026-12-24T12:50:49.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/ngtrantrung/muse-guard","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-11T16-22-20-85777Z.csv"]
 tags: ["models","catalog"]

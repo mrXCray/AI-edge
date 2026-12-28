@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["audio"]}
 weights: ["onnx"]
 base_model: "sahilmahendrakar/Paradee-8M-v1.3"
 license: null
-history: [{"date":"2026-11-19","event":"repository_created","utc":"2026-11-19T14:13:11Z"}]
+history: [{"date":"2026-11-19","event":"repository_created","utc":"2026-11-19T14:13:11Z"},{"date":"2026-12-22","utc":"2026-12-22T09:20:16.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Suarify/kecil-tts-yati-v0.5.0","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-19T14-19-43-763282Z.csv"]
 tags: ["models","catalog","weights"]

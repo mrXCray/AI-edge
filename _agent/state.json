@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "timezone": "Europe/Moscow",
   "archive_start": "2026-09-19",
   "archive_end_inclusive": "2026-12-20",
@@ -13,17 +13,18 @@
     "nlp_arxiv_daily": "2026-12-20",
     "spicyapi_changelog": "2026-12-20",
     "kovapi_launches": "2026-12-20",
-    "hf_model_watcher_snapshot": "2026-12-20",
-    "ghlists_last_csv_utc": "2026-12-20T21:21:06Z",
+    "hf_model_watcher_snapshot": "2026-12-27",
+    "ghlists_last_csv_utc": "2026-12-27T12:20:16Z",
     "civitai_direct": "2026-12-20",
     "cv_arxiv_daily": "2026-12-18",
-    "arxiv_oai_pmh": "2026-12-20"
+    "arxiv_oai_pmh": "2026-12-20",
+    "hf_api_before_utc": "2026-12-27T13:07:00Z"
   },
   "catalog_snapshots": {
     "monologg/nlp-arxiv-daily": "8f689f52a8c53e4dd956726326879a7fbada10bb",
     "Vincentqyw/cv-arxiv-daily": "04d027e314a3aece99f89e8085682366c608f1dc",
-    "GHLists/new-huggingface-models": "c96175b40c74f97511b673d30386512529370b83",
-    "arielshakaramiro/hf-model-watcher": "d98a521635b9ee1452405169fcaf3000e39a3863",
+    "GHLists/new-huggingface-models": "105fa640d721128d55fef57aace7de05c4a00412",
+    "arielshakaramiro/hf-model-watcher": "57b13709dfc67cdc1d829a9e52d561ce27b3b798",
     "arXiv OAI-PMH": "2026-12-23T15:43:55Z"
   },
   "weeks": {
@@ -209,18 +210,18 @@
   },
   "current_totals": {
     "articles": 207,
-    "week_indexes": 14,
+    "week_indexes": 15,
     "models_and_routes": 3395,
     "arxiv_ids": 31908,
     "code_links": 2924,
     "provider_events": 192,
     "primary_search_queries": 216,
     "search_hits_before_deduplication": 2285,
-    "source_cards": 336,
+    "source_cards": 344,
     "unverified_search_links": 47,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
-    "model_cards_in_git": 329826
+    "model_cards_in_git": 366017
   },
   "ghlists": {
     "files": 2096,
@@ -313,5 +314,27 @@
     "untranslated": {
       "flung-paper": "перевод остановлен фильтром безопасности 23 декабря 2026 года"
     }
+  },
+  "hf_w52": {
+    "before": 89,
+    "gh_rows": 24141,
+    "gh_ids": 23484,
+    "gh_overlap": 499,
+    "createdAt": 24231,
+    "both": 21230,
+    "lastModified": 42776,
+    "api_only_new": 3001,
+    "updates_only": 18616,
+    "watcher_rows": 266,
+    "watcher_ids": 265,
+    "unresolved": 0,
+    "ids": 45162,
+    "existing": 8971,
+    "extended": 8870,
+    "new": 36191,
+    "new_lora": 2857,
+    "new_nsfw": 68,
+    "gh_files": 160,
+    "new_csv": 159
   }
 }

@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-08-26/6d/orcarouter--qwen3.8-flash-next-uncensored-gguf"
+title: "Qwen3.8-Flash-Next-Uncensored-GGUF"
+name: "Qwen3.8-Flash-Next-Uncensored-GGUF"
+author: "orcarouter"
+author_role: "repository_owner"
+hf_id: "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF"
+info_url: "https://huggingface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF"
+research: []
+repositories: ["https://huggingface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Ответы по изображению"
+modalities: {"input":["text","image"],"output":["text"]}
+weights: ["gguf"]
+base_model: "Qwen/Qwen3.8-Flash-Next"
+license: "other"
+history: [{"date":"2026-08-26","event":"repository_created","utc":"2026-08-26T11:15:13.000Z"},{"date":"2026-12-24","utc":"2026-12-24T08:51:01.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","multimodal","weights"]
+status: "catalog"
+---
+
+# Qwen3.8-Flash-Next-Uncensored-GGUF
+
+Ответы по изображению · 2026-08-26 · orcarouter
+
+[Карточка и README](https://huggingface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF) · [Файлы](https://huggingface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-24T08:51:01.000Z. Состав изменений не установлен.

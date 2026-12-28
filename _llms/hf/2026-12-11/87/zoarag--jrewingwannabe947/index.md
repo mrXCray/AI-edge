@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T06:54:26Z"}]
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T06:54:26Z"},{"date":"2026-12-26","utc":"2026-12-26T22:01:52.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/zoarag/jrewingwannabe947","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-11T07-19-22-266678Z.csv"]
 tags: ["models","catalog"]

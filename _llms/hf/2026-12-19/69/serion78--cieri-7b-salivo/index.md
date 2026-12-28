@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "Qwen/Qwen2.5-Coder-7B-Instruct"
 license: "apache-2.0"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T11:49:32Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T11:49:32Z"},{"date":"2026-12-22","utc":"2026-12-22T06:27:56.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/serion78/cieri-7b-salivo","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T12-21-46-403699Z.csv"]
 tags: ["models","catalog","lora","weights"]

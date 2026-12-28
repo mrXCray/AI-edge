@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T06:18:38Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T06:18:38Z"},{"date":"2026-12-24","utc":"2026-12-24T00:55:29.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/hyu-nlp-eva-team-30/20261219_static-grpo_lr2e-6-warmup10_healthbench4500-nonneg_qwen3-4b_s42_0to400","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T06-19-56-369672Z.csv"]
 tags: ["models","catalog"]

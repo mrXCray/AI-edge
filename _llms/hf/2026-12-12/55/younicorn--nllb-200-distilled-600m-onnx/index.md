@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["onnx"]
 base_model: "facebook/nllb-200-distilled-600M"
 license: "cc-by-nc-4.0"
-history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T05:55:24Z"}]
+history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T05:55:24Z"},{"date":"2026-12-27","utc":"2026-12-27T01:41:55.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Younicorn/nllb-200-distilled-600M-ONNX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-12T06-21-50-704742Z.csv"]
 tags: ["models","catalog","weights"]

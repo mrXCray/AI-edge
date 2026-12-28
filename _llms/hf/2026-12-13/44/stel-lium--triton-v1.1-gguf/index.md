@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["gguf"]
 base_model: "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
 license: null
-history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T23:30:34Z"}]
+history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T23:30:34Z"},{"date":"2026-12-27","utc":"2026-12-27T09:13:24.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/STEL-LIUM/Triton-V1.1-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-14T00-19-32-131364Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-22/18/heshamharoon--dhad-90m-base"
+title: "dhad-90m-base"
+name: "dhad-90m-base"
+author: "HeshamHaroon"
+author_role: "repository_owner"
+hf_id: "HeshamHaroon/dhad-90m-base"
+info_url: "https://huggingface.co/HeshamHaroon/dhad-90m-base"
+research: []
+repositories: ["https://huggingface.co/HeshamHaroon/dhad-90m-base"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: "cc-by-nc-4.0"
+history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T11:57:32.000Z"},{"date":"2026-12-22","utc":"2026-12-22T12:38:23.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/HeshamHaroon/dhad-90m-base","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# dhad-90m-base
+
+Генерация текста · 2026-12-22 · HeshamHaroon
+
+[Карточка и README](https://huggingface.co/HeshamHaroon/dhad-90m-base) · [Файлы](https://huggingface.co/HeshamHaroon/dhad-90m-base/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-22T12:38:23.000Z. Состав изменений не установлен.

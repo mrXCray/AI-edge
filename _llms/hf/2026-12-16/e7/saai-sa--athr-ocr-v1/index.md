@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T14:58:09Z"}]
+history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T14:58:09Z"},{"date":"2026-12-20","utc":"2026-12-20T22:04:17.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/saai-sa/ATHR-OCR-v1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-16T15-22-09-084975Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

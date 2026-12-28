@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["tflite"]
 base_model: "Qwen/Qwen3-0.6B"
 license: "apache-2.0"
-history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T17:35:35Z"}]
+history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T17:35:35Z"},{"date":"2026-12-27","utc":"2026-12-27T10:03:16.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/k-lex/ft","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-08T18-19-45-017186Z.csv"]
 tags: ["models","catalog","lora","weights"]

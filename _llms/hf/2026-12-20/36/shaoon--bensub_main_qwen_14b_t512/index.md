@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T06:10:21Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T06:10:21Z"},{"date":"2026-12-24","utc":"2026-12-24T19:51:45.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/shaoon/bensub_main_qwen_14b_t512","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T06-21-49-413107Z.csv"]
 tags: ["models","catalog"]

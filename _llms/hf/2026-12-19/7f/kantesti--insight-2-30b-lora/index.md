@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T21:00:15Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T21:00:15Z"},{"date":"2026-12-21","utc":"2026-12-21T18:18:29.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/kantesti/insight-2-30b-lora","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T21-21-07-091234Z.csv"]
 tags: ["models","catalog","lora","multimodal","weights"]

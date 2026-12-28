@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-25/52/rikai-translate--rikai-chinese-english-translation-0.5b-gguf"
+title: "Rikai-Chinese-English-Translation-0.5B-GGUF"
+name: "Rikai-Chinese-English-Translation-0.5B-GGUF"
+author: "rikai-translate"
+author_role: "repository_owner"
+hf_id: "rikai-translate/Rikai-Chinese-English-Translation-0.5B-GGUF"
+info_url: "https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B-GGUF"
+research: []
+repositories: ["https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Перевод"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["gguf"]
+base_model: "rikai-translate/Rikai-Chinese-English-Translation-0.5B"
+license: "other"
+history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T02:35:13.000Z"},{"date":"2026-12-25","utc":"2026-12-25T02:35:16.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B-GGUF","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-25T03-21-08-883336Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Rikai-Chinese-English-Translation-0.5B-GGUF
+
+Перевод · 2026-12-25 · rikai-translate
+
+[Карточка и README](https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B-GGUF) · [Файлы](https://huggingface.co/rikai-translate/Rikai-Chinese-English-Translation-0.5B-GGUF/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-25T02:35:16.000Z. Состав изменений не установлен.

@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "microsoft/Phi-4-mini-instruct"
 license: null
-history: [{"date":"2026-11-25","event":"repository_created","utc":"2026-11-25T00:48:57Z"}]
+history: [{"date":"2026-11-25","event":"repository_created","utc":"2026-11-25T00:48:57Z"},{"date":"2026-12-23","utc":"2026-12-23T02:36:45.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/kabcnd/Kenzan-Yoku-3.8B-PinGrid-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-25T01-19-52-505025Z.csv"]
 tags: ["models","catalog","weights"]

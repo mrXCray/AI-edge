@@ -3698,3 +3698,19 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zxyty/physicalai-trellis-image-large](6e/zxyty--physicalai-trellis-image-large/index.md)
 - [zxyty/physicalai-trellis2-4b](2c/zxyty--physicalai-trellis2-4b/index.md)
 - [zzhongying/deberta-v3-base-rating-regressor](b5/zzhongying--deberta-v3-base-rating-regressor/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 13 новых карточек
+
+- [cycloevan/capa-ml](0f/cycloevan--capa-ml/index.md)
+- [decentmakeover/bsba-21-bantwal-konkani-4b](1b/decentmakeover--bsba-21-bantwal-konkani-4b/index.md) · LORA
+- [GreenBitAI/Terza-27B-Agent-gbx](96/greenbitai--terza-27b-agent-gbx/index.md)
+- [HumanjavaEnterprises/DeepSeek-V4.1-Flash-1017-GSQ-RCO-upstream-GGUF](0c/humanjavaenterprises--deepseek-v4.1-flash-1017-gsq-rco-upstream-gguf/index.md)
+- [LiquidAI/LFM3-Omni-2B-MLX-4bit](45/liquidai--lfm3-omni-2b-mlx-4bit/index.md)
+- [LiquidAI/LFM3-Omni-2B-MLX-8bit](13/liquidai--lfm3-omni-2b-mlx-8bit/index.md)
+- [LiquidAI/LFM3-Omni-2B-MLX-bf16](7c/liquidai--lfm3-omni-2b-mlx-bf16/index.md)
+- [LiquidAI/LFM3-Omni-2B-ONNX](08/liquidai--lfm3-omni-2b-onnx/index.md)
+- [sihanxu/let-0.16b-t2i](fa/sihanxu--let-0.16b-t2i/index.md)
+- [ThakiCloud/FleetWorker-E4B](35/thakicloud--fleetworker-e4b/index.md) · LORA
+- [ThakiCloud/KO-VoicePersona-E4B](fb/thakicloud--ko-voicepersona-e4b/index.md) · LORA
+- [xv0y5ncu/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GLQ-trellis-3inst-4bpw](e5/xv0y5ncu--nvidia-nemotron-3.5-lightning-30b-a3b-glq-trellis-3inst-4bpw/index.md)
+- [YZHANG32/latent_vec2vec](7b/yzhang32--latent_vec2vec/index.md)

@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["audio"]}
 weights: ["gguf"]
 base_model: "KaleComputer/kale-tts-1-nano"
 license: "apache-2.0"
-history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T19:54:50Z"}]
+history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T19:54:50Z"},{"date":"2026-12-22","utc":"2026-12-22T03:57:37.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/ArifiLabs/Kale-TTS-1-Nano-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-17T20-20-53-678938Z.csv"]
 tags: ["models","catalog","weights"]

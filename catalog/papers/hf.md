@@ -1896,3 +1896,5 @@ tags:
 ## [arXiv 2609.23153](https://arxiv.org/abs/2609.23153) · [Научный указатель](2026-09-19.md)
 
 - [2026-12-04](../../_llms/hf/2026-12-04/README.md) · [alibabagroup/SparkStreamer-H3-33B-158F-4Step-FP8](../../_llms/hf/2026-12-04/0e/alibabagroup--sparkstreamer-h3-33b-158f-4step-fp8/index.md)
+
+[W52 · 1955 ID в метках Hugging Face](hf-W52.md)

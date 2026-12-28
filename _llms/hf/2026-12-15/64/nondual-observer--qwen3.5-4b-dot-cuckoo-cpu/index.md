@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T18:23:14Z"}]
+history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T18:23:14Z"},{"date":"2026-12-27","utc":"2026-12-27T10:01:18.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Nondual-Observer/Qwen3.5-4B-DOT-Cuckoo-CPU","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-15T19-20-22-420919Z.csv"]
 tags: ["models","catalog"]

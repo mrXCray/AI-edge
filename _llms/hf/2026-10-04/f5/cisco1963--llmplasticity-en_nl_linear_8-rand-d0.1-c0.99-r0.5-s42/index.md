@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-10-04","event":"repository_created","utc":"2026-10-04T03:47:44Z"}]
+history: [{"date":"2026-10-04","event":"repository_created","utc":"2026-10-04T03:47:44Z"},{"date":"2026-12-23","utc":"2026-12-23T04:24:27.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Cisco1963/llmplasticity-en_nl_linear_8-rand-d0.1-c0.99-r0.5-s42","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-04T04-19-37-555166Z.csv"]
 tags: ["models","catalog","weights"]

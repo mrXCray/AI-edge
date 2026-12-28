@@ -4348,3 +4348,17 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zzajacfilip/phd-multitask](a8/zzajacfilip--phd-multitask/index.md)
 - [zzengmeng/albef-multitask85](3c/zzengmeng--albef-multitask85/index.md)
 - [zzoliynyk/dino-demo](21/zzoliynyk--dino-demo/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 11 новых карточек
+
+- [darklord1611/mo-8b-math-evalcue-opus48-run3](1b/darklord1611--mo-8b-math-evalcue-opus48-run3/index.md) · LORA
+- [furiosa-ai/Qwen3.6-27B-FP8](5c/furiosa-ai--qwen3.6-27b-fp8/index.md)
+- [kingjones777/MiniCPM-V-4.7-35B-A3B-ROCmFP4-GGUF](8d/kingjones777--minicpm-v-4.7-35b-a3b-rocmfp4-gguf/index.md)
+- [LVMCS/49108215H3](00/lvmcs--49108215h3/index.md)
+- [senku21x/m-store-7c2a](65/senku21x--m-store-7c2a/index.md)
+- [thomas2modyu/LVRAE-B](9d/thomas2modyu--lvrae-b/index.md)
+- [thomas2modyu/LVRAE-DDT-S](23/thomas2modyu--lvrae-ddt-s/index.md)
+- [thomas2modyu/LVRAE-DDT-XL](48/thomas2modyu--lvrae-ddt-xl/index.md)
+- [thomas2modyu/LVRAE-DiT-XL](c5/thomas2modyu--lvrae-dit-xl/index.md)
+- [thomas2modyu/LVRAE-XL](0e/thomas2modyu--lvrae-xl/index.md)
+- [zavierand/l4p_models_internal](48/zavierand--l4p_models_internal/index.md)

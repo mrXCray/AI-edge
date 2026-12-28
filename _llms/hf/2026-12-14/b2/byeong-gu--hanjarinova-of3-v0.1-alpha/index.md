@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "cc-by-nc-4.0"
-history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T12:08:39Z"}]
+history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T12:08:39Z"},{"date":"2026-12-22","utc":"2026-12-22T11:41:14.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Byeong-gu/HanjariNova-OF3-v0.1-alpha","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-14T12-22-13-824277Z.csv"]
 tags: ["models","catalog"]

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "thinkingmachines/Inkling-2-Mini"
 license: null
-history: [{"date":"2026-11-26","event":"repository_created","utc":"2026-11-26T16:26:13Z"}]
+history: [{"date":"2026-11-26","event":"repository_created","utc":"2026-11-26T16:26:13Z"},{"date":"2026-12-21","utc":"2026-12-21T23:50:25.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/AmSach/Inkling-2-Mini-MAPLE-Sub5GB-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-26T17-19-20-314152Z.csv"]
 tags: ["models","catalog","weights"]

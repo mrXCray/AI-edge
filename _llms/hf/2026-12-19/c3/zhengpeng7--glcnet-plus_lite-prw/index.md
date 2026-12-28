@@ -15,7 +15,7 @@ modalities: {"input":[],"output":["embedding"]}
 weights: ["safetensors"]
 base_model: null
 license: "mit"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T00:37:53Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T00:37:53Z"},{"date":"2026-12-22","utc":"2026-12-22T18:23:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/ZhengPeng7/GLCNet-Plus_lite-PRW","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T01-19-35-186034Z.csv"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: null
 license: null
-history: [{"date":"2026-10-29","event":"repository_created","utc":"2026-10-29T18:05:53Z"}]
+history: [{"date":"2026-10-29","event":"repository_created","utc":"2026-10-29T18:05:53Z"},{"date":"2026-12-21","utc":"2026-12-21T16:37:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/msuiche/DeepSeek-V4.1-Flash-1017-abliterated-cyber-GLP-27-L11-37-a3.5","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-29T18-21-30-108369Z.csv"]
 tags: ["models","catalog","weights"]

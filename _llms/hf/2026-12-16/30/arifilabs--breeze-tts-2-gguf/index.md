@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["audio"]}
 weights: ["gguf"]
 base_model: "BreezeBlue/Breeze-TTS-2"
 license: null
-history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T03:26:50Z"}]
+history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T03:26:50Z"},{"date":"2026-12-22","utc":"2026-12-22T05:28:28.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/ArifiLabs/Breeze-TTS-2-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-16T04-18-59-578879Z.csv"]
 tags: ["models","catalog","weights"]

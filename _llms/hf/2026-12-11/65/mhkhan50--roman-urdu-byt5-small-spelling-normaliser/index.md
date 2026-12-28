@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "google/byt5-small"
 license: "apache-2.0"
-history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T18:38:53Z"}]
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T18:38:53Z"},{"date":"2026-12-24","utc":"2026-12-24T12:25:04.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/MHkhan50/roman-urdu-byt5-small-spelling-normaliser","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-11T19-20-41-88475Z.csv"]
 tags: ["models","catalog","weights"]

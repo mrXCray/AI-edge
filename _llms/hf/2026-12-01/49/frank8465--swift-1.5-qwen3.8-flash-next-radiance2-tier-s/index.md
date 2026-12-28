@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: "ukisai/Swift1.5-Qwen3.8-Flash-Next"
 license: null
-history: [{"date":"2026-12-01","event":"repository_created","utc":"2026-12-01T12:28:47Z"}]
+history: [{"date":"2026-12-01","event":"repository_created","utc":"2026-12-01T12:28:47Z"},{"date":"2026-12-26","utc":"2026-12-26T00:32:28.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/frank8465/Swift-1.5-Qwen3.8-Flash-Next-radiance2-tier-s","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-01T13-22-57-897331Z.csv"]
 tags: ["models","catalog"]

@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["gguf"]
 base_model: "Qwen/Qwen3-VL-8B-Instruct"
 license: null
-history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T08:56:06Z"}]
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T08:56:06Z"},{"date":"2026-12-22","utc":"2026-12-22T10:03:46.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/ridloabelian/nusadoc-v3-qwen3-vl-8b-gguf","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-11T09-18-45-176901Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

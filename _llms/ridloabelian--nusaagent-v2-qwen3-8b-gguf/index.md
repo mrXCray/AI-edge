@@ -27,6 +27,10 @@ history:
   event: repository_created
 - date: '2026-12-14'
   event: catalog_seen
+- date: '2026-12-22'
+  utc: '2026-12-22T10:03:28.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/ridloabelian/nusaagent-v2-qwen3-8b-gguf
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/llm-indonesia.csv

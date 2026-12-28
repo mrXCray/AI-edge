@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-22/97/jjhsnail0822--ef-llm-1.16b-english-centric-sft"
+title: "ef-llm-1.16b-english-centric-sft"
+name: "ef-llm-1.16b-english-centric-sft"
+author: "jjhsnail0822"
+author_role: "repository_owner"
+hf_id: "jjhsnail0822/ef-llm-1.16b-english-centric-sft"
+info_url: "https://huggingface.co/jjhsnail0822/ef-llm-1.16b-english-centric-sft"
+research: []
+repositories: ["https://huggingface.co/jjhsnail0822/ef-llm-1.16b-english-centric-sft"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T02:09:18.000Z"},{"date":"2026-12-22","utc":"2026-12-22T02:10:58.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/jjhsnail0822/ef-llm-1.16b-english-centric-sft","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# ef-llm-1.16b-english-centric-sft
+
+Задача не указана · 2026-12-22 · jjhsnail0822
+
+[Карточка и README](https://huggingface.co/jjhsnail0822/ef-llm-1.16b-english-centric-sft) · [Файлы](https://huggingface.co/jjhsnail0822/ef-llm-1.16b-english-centric-sft/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-22T02:10:58.000Z. Состав изменений не установлен.

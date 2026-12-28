@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["audio"]}
 weights: ["pytorch"]
 base_model: "ACE-Music/ACE-Music-V1-Flash"
 license: "other"
-history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T11:35:00.000Z"}]
+history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T11:35:00.000Z"},{"date":"2026-12-23","utc":"2026-12-23T09:42:24.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/mcnameface/ACE-Music-v1-Flash-hissyfilter","https://huggingface.co/api/models/mcnameface/ACE-Music-v1-Flash-hissyfilter"]
 tags: ["models","catalog","weights"]

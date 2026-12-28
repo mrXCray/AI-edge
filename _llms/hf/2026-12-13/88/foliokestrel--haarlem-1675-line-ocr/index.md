@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["text"]}
 weights: ["onnx","safetensors"]
 base_model: "foliokestrel/folio-dutch-newspaper-ocr"
 license: null
-history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T18:22:03Z"}]
+history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T18:22:03Z"},{"date":"2026-12-21","utc":"2026-12-21T13:08:37.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/foliokestrel/haarlem-1675-line-ocr","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-13T19-20-34-968167Z.csv"]
 tags: ["models","catalog","weights"]

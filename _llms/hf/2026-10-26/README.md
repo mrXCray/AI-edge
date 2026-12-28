@@ -3308,3 +3308,15 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zwc2003/tmp-2](ac/zwc2003--tmp-2/index.md)
 - [Zyroxx66/Qwen3-0.6B-Somali-Instruct](ca/zyroxx66--qwen3-0.6b-somali-instruct/index.md)
 - [zzzekryo/Oprius-3.1-1.1B](42/zzzekryo--oprius-3.1-1.1b/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 9 новых карточек
+
+- [arvedo/Nemotron-3.5-Bolt-E4B-NVFP4-VisionAudio](b4/arvedo--nemotron-3.5-bolt-e4b-nvfp4-visionaudio/index.md)
+- [kakaocorp/kanana-2-v-decide-3b-2611](25/kakaocorp--kanana-2-v-decide-3b-2611/index.md)
+- [marketingdelplata94/caconi-loras](a7/marketingdelplata94--caconi-loras/index.md) · LORA
+- [SFRNai/Stigma-9B-Uncensored-F5.1-Distill](66/sfrnai--stigma-9b-uncensored-f5.1-distill/index.md)
+- [Songyuan666/HiSTG](df/songyuan666--histg/index.md)
+- [Trelis/barge-in-detector](be/trelis--barge-in-detector/index.md)
+- [wallawalla47/Ornith-1.5-122B-UNCENSORED-NVFP4-Infernix](0b/wallawalla47--ornith-1.5-122b-uncensored-nvfp4-infernix/index.md)
+- [waveshaker/loras](88/waveshaker--loras/index.md) · LORA
+- [xv0y5ncu/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GLQ-trellis-3inst-3bpw](b0/xv0y5ncu--nvidia-nemotron-3.5-lightning-30b-a3b-glq-trellis-3inst-3bpw/index.md)

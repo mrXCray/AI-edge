@@ -3879,3 +3879,99 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ZZRI/Feihua-n2-2.6B-GGUF](71/zzri--feihua-n2-2.6b-gguf/index.md)
 - [zzunyang/panda-holder-pi05-k60-phase-s12000](df/zzunyang--panda-holder-pi05-k60-phase-s12000/index.md) · LoRA
 - [zzunyang/panda-holder-pi05-k60-uniform-s12000](46/zzunyang--panda-holder-pi05-k60-uniform-s12000/index.md) · LoRA
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 93 новых карточек
+
+- [AI4SGI/Sumeru](35/ai4sgi--sumeru/index.md)
+- [AlecKloss/SPKTR-1](4f/aleckloss--spktr-1/index.md) · LORA
+- [arbazsiddiqui/pagecleave](3f/arbazsiddiqui--pagecleave/index.md)
+- [beamster/DeepSeek-V4.1-Flash-1214-Sushi-STQ-1.75bpw](32/beamster--deepseek-v4.1-flash-1214-sushi-stq-1.75bpw/index.md)
+- [beileng/rewrite4-flash-brpo-round1-ckpt](21/beileng--rewrite4-flash-brpo-round1-ckpt/index.md)
+- [Blackfrost-Research/PermaFrost-MXFP4](50/blackfrost-research--permafrost-mxfp4/index.md)
+- [byte-ai-sa/byteai-ocr-nano](52/byte-ai-sa--byteai-ocr-nano/index.md)
+- [carry-looped-diffusion/ldlm-1.3b-control-anneal-s1337](83/carry-looped-diffusion--ldlm-1.3b-control-anneal-s1337/index.md)
+- [carry-looped-diffusion/ldlm-1.3b-r8-mix2-packed](6f/carry-looped-diffusion--ldlm-1.3b-r8-mix2-packed/index.md)
+- [carry-looped-diffusion/ldlm-1.3b-scmdm-concat-anneal-s1337](13/carry-looped-diffusion--ldlm-1.3b-scmdm-concat-anneal-s1337/index.md)
+- [carry-looped-diffusion/mdm-1.3b-mix2-packed](cc/carry-looped-diffusion--mdm-1.3b-mix2-packed/index.md)
+- [cotulabs/CoTu-StructIF-Qwen3.5-2B-v1](b4/cotulabs--cotu-structif-qwen3.5-2b-v1/index.md)
+- [DoHorizon/DoHorizon-V1.1](21/dohorizon--dohorizon-v1.1/index.md)
+- [EctoSpace/Qwen3.5-9B-EctoQuant](54/ectospace--qwen3.5-9b-ectoquant/index.md)
+- [EryriLabs/EryriLabs-cymraeg-30B-GGUF](f0/eryrilabs--eryrilabs-cymraeg-30b-gguf/index.md)
+- [GammaLabs/Gamma_Inert_9B](dd/gammalabs--gamma_inert_9b/index.md)
+- [Gydeai/workplace-injury-coder-us-osha](b2/gydeai--workplace-injury-coder-us-osha/index.md) · LORA
+- [Gydeai/workplace-injury-coder-us-osha-GGUF](21/gydeai--workplace-injury-coder-us-osha-gguf/index.md)
+- [HanzoHuang/Kokoro-RKNN2](7d/hanzohuang--kokoro-rknn2/index.md)
+- [HanzoHuang/Matcha-TTS-RKNN2](d0/hanzohuang--matcha-tts-rknn2/index.md)
+- [HanzoHuang/MMS-TTS-RKNN2](bf/hanzohuang--mms-tts-rknn2/index.md)
+- [HanzoHuang/SenseVoice-RKNN2](be/hanzohuang--sensevoice-rknn2/index.md)
+- [HanzoHuang/Whisper-RKNN2](4d/hanzohuang--whisper-rknn2/index.md)
+- [HanzoHuang/Zipformer-RKNN2](3f/hanzohuang--zipformer-rknn2/index.md)
+- [Huggyb/slm-125m-dpo](c2/huggyb--slm-125m-dpo/index.md)
+- [Huggyb/slm-125m-sft](f0/huggyb--slm-125m-sft/index.md)
+- [IntrinsicBitsResearch/QuantFirefly](99/intrinsicbitsresearch--quantfirefly/index.md)
+- [ishannnnn/qwen3-1.7b-toolcall-gguf](9c/ishannnnn--qwen3-1.7b-toolcall-gguf/index.md)
+- [jdziat/GLM-5.3-Flash-QTIP-FLUTE-BITCOS-GGUF](76/jdziat--glm-5.3-flash-qtip-flute-bitcos-gguf/index.md)
+- [jdziat/Inkling-2-Mini-QTIP-FLUTE-BITCOS-GGUF](67/jdziat--inkling-2-mini-qtip-flute-bitcos-gguf/index.md)
+- [jdziat/Qwen4-35B-A3B-QTIP-FLUTE-GGUF](9a/jdziat--qwen4-35b-a3b-qtip-flute-gguf/index.md)
+- [jdziat/ZAYA1.5-8B-Diffusion-QTIP-FLUTE-GGUF](27/jdziat--zaya1.5-8b-diffusion-qtip-flute-gguf/index.md)
+- [karthikeya1212/Quantum-Intelligence](0c/karthikeya1212--quantum-intelligence/index.md) · LORA
+- [kk-Ducker/RS-SG-v6.3](ca/kk-ducker--rs-sg-v6.3/index.md)
+- [Kushrishi/capsule-gut-position](fc/kushrishi--capsule-gut-position/index.md)
+- [Linkup-Platform/linkup-racine-sparse](af/linkup-platform--linkup-racine-sparse/index.md)
+- [Linkup-Platform/linkup-racine-sparse-pretrain](53/linkup-platform--linkup-racine-sparse-pretrain/index.md)
+- [Linkup-Platform/linkup-racine-sparse-pretrain-xs](c6/linkup-platform--linkup-racine-sparse-pretrain-xs/index.md)
+- [Linkup-Platform/linkup-racine-sparse-xs](4b/linkup-platform--linkup-racine-sparse-xs/index.md)
+- [lj24/a2-jepa](ae/lj24--a2-jepa/index.md)
+- [MairuFrost/Qwen4-35B-A3B-Heretic-v3-GSQ-RCO-IQ3XXS-RTN-int4](88/mairufrost--qwen4-35b-a3b-heretic-v3-gsq-rco-iq3xxs-rtn-int4/index.md)
+- [ManniX-ITA/Qwen4-27B-A3B-Coder](e9/mannix-ita--qwen4-27b-a3b-coder/index.md)
+- [Maxkuo/Qwen3-ASR-1.7B-zh-TW-GGUF](7b/maxkuo--qwen3-asr-1.7b-zh-tw-gguf/index.md)
+- [minagayid/robotic-surgery-cholec-unet-int8](91/minagayid--robotic-surgery-cholec-unet-int8/index.md)
+- [mistralai/NemoChonk-Nano-95B-A7B-Preview](6c/mistralai--nemochonk-nano-95b-a7b-preview/index.md)
+- [MOSAICResearchGroup/DiME-TGF](66/mosaicresearchgroup--dime-tgf/index.md)
+- [mx297/GeoTENET-e2-adapters](aa/mx297--geotenet-e2-adapters/index.md) · LORA
+- [nvidia/Qwen4-35B-A3B-FP4-Local](5a/nvidia--qwen4-35b-a3b-fp4-local/index.md)
+- [oteam/ofold-high](b1/oteam--ofold-high/index.md)
+- [Piecrust/Spike-Audio-Adapter-V4.1-Flash](0b/piecrust--spike-audio-adapter-v4.1-flash/index.md)
+- [quotumorg/Cottus-DeepSeek-V4.1-Flash-1214-Uncensored-GGUF](8e/quotumorg--cottus-deepseek-v4.1-flash-1214-uncensored-gguf/index.md)
+- [RajeshKothiya/meddroid-v9-complex-v7](89/rajeshkothiya--meddroid-v9-complex-v7/index.md)
+- [Raphy0218/YouTube-Community-Downloader](2b/raphy0218--youtube-community-downloader/index.md)
+- [Raphy0218/YouTube-Video-Downloader](c1/raphy0218--youtube-video-downloader/index.md)
+- [ryankim17920/karat-24k](6d/ryankim17920--karat-24k/index.md)
+- [sahilchat/coffee_d1_hyperparameter_sweep](9f/sahilchat--coffee_d1_hyperparameter_sweep/index.md)
+- [sapienzanlp/MinervaE-20B-A3B-Base](8a/sapienzanlp--minervae-20b-a3b-base/index.md)
+- [sapienzanlp/MinervaE-20B-A3B-Instruct](3c/sapienzanlp--minervae-20b-a3b-instruct/index.md)
+- [scottfitz/pokezero](0c/scottfitz--pokezero/index.md)
+- [SebastianBodza/Kartoffel-TinyVoca-Nano](5e/sebastianbodza--kartoffel-tinyvoca-nano/index.md)
+- [sensenova/SenseNova-U1.6-PE-T2I](73/sensenova--sensenova-u1.6-pe-t2i/index.md) · LORA
+- [shafire/ZBA-Large-Qwen4-35B-A3B-GGUF](8e/shafire--zba-large-qwen4-35b-a3b-gguf/index.md) · LORA
+- [SLT-AI/SLT-0.8B-0.2B-MOE-GGUF](b6/slt-ai--slt-0.8b-0.2b-moe-gguf/index.md)
+- [spellbreak/DeepSeek-V4.1-Flash-1214-uncensored](f6/spellbreak--deepseek-v4.1-flash-1214-uncensored/index.md)
+- [spellbreak/gemma-4-12B-it-uncensored](5c/spellbreak--gemma-4-12b-it-uncensored/index.md)
+- [spellbreak/gemma-4-12B-it-uncensored-FP8](18/spellbreak--gemma-4-12b-it-uncensored-fp8/index.md)
+- [spellbreak/gemma-4-12B-it-uncensored-GGUF](0b/spellbreak--gemma-4-12b-it-uncensored-gguf/index.md) · LORA
+- [spellbreak/gemma-4-12B-it-uncensored-NVFP4](69/spellbreak--gemma-4-12b-it-uncensored-nvfp4/index.md)
+- [stavros-gnp/echo-models](65/stavros-gnp--echo-models/index.md)
+- [stdlogits/sprout](4e/stdlogits--sprout/index.md)
+- [stokemctoke/Qwen2.5-Coder-32B-Instruct-abliterated-GGUF](63/stokemctoke--qwen2.5-coder-32b-instruct-abliterated-gguf/index.md)
+- [TernaryNet/T-DeepSeek-V4.1-Flash-1214-GGUF](6d/ternarynet--t-deepseek-v4.1-flash-1214-gguf/index.md)
+- [ThalisAI/solstice-aerith-gainsborough-lora](bc/thalisai--solstice-aerith-gainsborough-lora/index.md) · LORA
+- [ThalisAI/solstice-bayonetta-lora](6f/thalisai--solstice-bayonetta-lora/index.md) · LORA
+- [ThalisAI/solstice-cloud-strife-lora](33/thalisai--solstice-cloud-strife-lora/index.md) · LORA
+- [ThalisAI/solstice-lara-croft-lora](b3/thalisai--solstice-lara-croft-lora/index.md) · LORA
+- [ThalisAI/solstice-samus-aran-lora](44/thalisai--solstice-samus-aran-lora/index.md) · LORA
+- [ThalisAI/solstice-sarah-kerrigan-lora](bf/thalisai--solstice-sarah-kerrigan-lora/index.md) · LORA
+- [ThalisAI/solstice-shadowheart-lora](fc/thalisai--solstice-shadowheart-lora/index.md) · LORA
+- [tkhshtsh0917/torenia-4B-GGUF](ea/tkhshtsh0917--torenia-4b-gguf/index.md)
+- [tolgaeskii/Pinn-Bilge-Kagan-Mogilyan-9B](8f/tolgaeskii--pinn-bilge-kagan-mogilyan-9b/index.md)
+- [tolgaeskii/Pinn-Bilge-Kagan-Mogilyan-9B-GGUF](8c/tolgaeskii--pinn-bilge-kagan-mogilyan-9b-gguf/index.md)
+- [twanghcmut/subego-gr00t-checkpoints](77/twanghcmut--subego-gr00t-checkpoints/index.md)
+- [UpdateSafe/MW](09/updatesafe--mw/index.md)
+- [WaveCut/Qwen4-35B-A3B-GSQ-RCO-Q4_K_S-NInfer-all](7f/wavecut--qwen4-35b-a3b-gsq-rco-q4_k_s-ninfer-all/index.md)
+- [WaveCut/Qwen4-35B-A3B-NVFP4-NInfer-all](ef/wavecut--qwen4-35b-a3b-nvfp4-ninfer-all/index.md)
+- [XformAI-india/OpenELM-270M-Instruct-xrt](8d/xformai-india--openelm-270m-instruct-xrt/index.md)
+- [Xylolabs/Llama-3.2-1B-Instruct-Tenstorrent-Tensix](ec/xylolabs--llama-3.2-1b-instruct-tenstorrent-tensix/index.md)
+- [Xylolabs/Qwen2.5-3B-Instruct-Tenstorrent-Tensix](85/xylolabs--qwen2.5-3b-instruct-tenstorrent-tensix/index.md)
+- [Xylolabs/Qwen3-VL-2B-Instruct-Tenstorrent-Tensix](a3/xylolabs--qwen3-vl-2b-instruct-tenstorrent-tensix/index.md)
+- [Xylolabs/SmolVLA-base-DEEPX](8c/xylolabs--smolvla-base-deepx/index.md)
+- [Xylolabs/whisper-medium-Tenstorrent-Tensix](09/xylolabs--whisper-medium-tenstorrent-tensix/index.md)
+- [zyr-AGENT/PYRAX-2.1-Pro](72/zyr-agent--pyrax-2.1-pro/index.md)

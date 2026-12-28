@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T13:43:27Z"}]
+history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T13:43:27Z"},{"date":"2026-12-21","utc":"2026-12-21T16:47:00.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/halt95/Qwen4-35B-A3B-W4A16-Merlin","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-04T14-20-21-395226Z.csv"]
 tags: ["models","catalog","weights"]

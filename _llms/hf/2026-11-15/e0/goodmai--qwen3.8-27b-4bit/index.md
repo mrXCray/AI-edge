@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen3.8-27B"
 license: "apache-2.0"
-history: [{"date":"2026-11-15","event":"repository_created","utc":"2026-11-15T06:04:29Z"}]
+history: [{"date":"2026-11-15","event":"repository_created","utc":"2026-11-15T06:04:29Z"},{"date":"2026-12-22","utc":"2026-12-22T02:51:46.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/goodmai/Qwen3.8-27B-4bit","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-15T06-19-54-063511Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

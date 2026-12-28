@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T07:06:10Z"}]
+history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T07:06:10Z"},{"date":"2026-12-24","utc":"2026-12-24T11:07:22.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/mradermacher/Llama-3.1-EstLLM-70B-Instruct-1126-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-03T07-21-41-993408Z.csv"]
 tags: ["models","catalog"]

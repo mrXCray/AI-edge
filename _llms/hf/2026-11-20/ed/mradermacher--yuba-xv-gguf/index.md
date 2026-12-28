@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "CompiwerAI/YUBA-XV"
 license: "apache-2.0"
-history: [{"date":"2026-11-20","event":"repository_created","utc":"2026-11-20T00:24:18Z"}]
+history: [{"date":"2026-11-20","event":"repository_created","utc":"2026-11-20T00:24:18Z"},{"date":"2026-12-24","utc":"2026-12-24T07:41:14.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/mradermacher/YUBA-XV-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-20T01-20-38-873949Z.csv"]
 tags: ["models","catalog","weights"]

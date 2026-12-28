@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["score"]}
 weights: ["onnx"]
 base_model: "google/embeddinggemma-300m"
 license: null
-history: [{"date":"2026-09-29","event":"repository_created","utc":"2026-09-29T03:05:06Z"}]
+history: [{"date":"2026-09-29","event":"repository_created","utc":"2026-09-29T03:05:06Z"},{"date":"2026-12-24","utc":"2026-12-24T02:12:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Daecore/embeddinggemma-300m-memory-ft-v2","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-29T03-21-16-236051Z.csv"]
 tags: ["models","catalog","weights"]

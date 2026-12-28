@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["audio"]}
 weights: []
 base_model: null
 license: "other"
-history: [{"date":"2026-10-23","event":"repository_created","utc":"2026-10-23T04:36:45Z"}]
+history: [{"date":"2026-10-23","event":"repository_created","utc":"2026-10-23T04:36:45Z"},{"date":"2026-12-27","utc":"2026-12-27T07:55:30.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Manish2kh4/indictrans","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-23T05-19-42-892444Z.csv"]
 tags: ["models","catalog"]

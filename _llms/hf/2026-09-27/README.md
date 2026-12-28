@@ -3196,3 +3196,9 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zXQWD12SAD/MyAwesomeModel-TestRepo](19/zxqwd12sad--myawesomemodel-testrepo/index.md)
 - [zyinghua/rolling-wam](96/zyinghua--rolling-wam/index.md)
 - [zyyy12138/MotionColBert](4b/zyyy12138--motioncolbert/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 3 новых карточек
+
+- [Asher-1/multi_view_recon](68/asher-1--multi_view_recon/index.md)
+- [pragmaticcs/PentaCoder-9B](de/pragmaticcs--pentacoder-9b/index.md)
+- [pragmaticcs/PentaCoder-9B-GGUF](0e/pragmaticcs--pentacoder-9b-gguf/index.md)

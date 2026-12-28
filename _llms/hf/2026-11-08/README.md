@@ -2847,3 +2847,17 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zungr/UnnamedModel](58/zungr--unnamedmodel/index.md)
 - [ZZH-qwq/BRACE](e7/zzh-qwq--brace/index.md)
 - [ZZWENMING/Janus-Pro-7B](79/zzwenming--janus-pro-7b/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 11 новых карточек
+
+- [122333e/50Mmodel](1e/122333e--50mmodel/index.md)
+- [antoniopelusi/plygpt](79/antoniopelusi--plygpt/index.md)
+- [Bohany/pi05-isaac-packing-research](55/bohany--pi05-isaac-packing-research/index.md)
+- [guicybercode/Guara-12B](f0/guicybercode--guara-12b/index.md)
+- [ikedachin/llm-jp-4-8b-thinking-imabari-karakoyama-v20](a2/ikedachin--llm-jp-4-8b-thinking-imabari-karakoyama-v20/index.md)
+- [jiequan/Representation-Learning-As-Conditional-Generation](78/jiequan--representation-learning-as-conditional-generation/index.md)
+- [llaosdigital/tresilo](93/llaosdigital--tresilo/index.md)
+- [nonsodev/group-rules-guard](6f/nonsodev--group-rules-guard/index.md)
+- [Russ1on/comfy-modelos](19/russ1on--comfy-modelos/index.md)
+- [Tomoali/MOSS-Image-SFT-4-steps-ryzen-ai-npu](a7/tomoali--moss-image-sft-4-steps-ryzen-ai-npu/index.md)
+- [vitiligo-initiative/vitiligo-relational-gnn](5d/vitiligo-initiative--vitiligo-relational-gnn/index.md)

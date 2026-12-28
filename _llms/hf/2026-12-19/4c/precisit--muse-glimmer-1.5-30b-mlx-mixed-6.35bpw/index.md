@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T16:35:31Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T16:35:31Z"},{"date":"2026-12-24","utc":"2026-12-24T18:46:10.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/precisit/Muse-Glimmer-1.5-30B-MLX-Mixed-6.35bpw","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T17-19-51-082484Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-12-25/de/xinyuechen--geode"
+title: "GEODE"
+name: "GEODE"
+author: "XinyueCHEN"
+author_role: "repository_owner"
+hf_id: "XinyueCHEN/GEODE"
+info_url: "https://huggingface.co/XinyueCHEN/GEODE"
+research: []
+repositories: ["https://huggingface.co/XinyueCHEN/GEODE"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: "mit"
+history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T09:53:11Z"}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/XinyueCHEN/GEODE","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-25T10-20-51-675062Z.csv"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# GEODE
+
+Задача не указана · 2026-12-25 · XinyueCHEN
+
+[Карточка и README](https://huggingface.co/XinyueCHEN/GEODE) · [Файлы](https://huggingface.co/XinyueCHEN/GEODE/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)

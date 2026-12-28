@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: []
 base_model: "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored"
 license: null
-history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T18:56:20Z"}]
+history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T18:56:20Z"},{"date":"2026-12-24","utc":"2026-12-24T21:08:47.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/khaytbaev/DeepSeek-V4.1-Flash-1214-Uncensored-Sushi-STQ-1.75bpw","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-15T19-20-22-420919Z.csv"]
 tags: ["models","catalog","multimodal"]

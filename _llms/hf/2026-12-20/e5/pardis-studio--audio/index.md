@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-20/e5/pardis-studio--audio"
+title: "audio"
+name: "audio"
+author: "pardis-studio"
+author_role: "repository_owner"
+hf_id: "pardis-studio/audio"
+info_url: "https://huggingface.co/pardis-studio/audio"
+research: []
+repositories: ["https://huggingface.co/pardis-studio/audio"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Преобразование звука"
+modalities: {"input":["audio"],"output":["audio"]}
+weights: []
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T22:08:24.000Z"},{"date":"2026-12-24","utc":"2026-12-24T23:38:32.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/pardis-studio/audio","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-20T22-20-58-463633Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# audio
+
+Преобразование звука · 2026-12-20 · pardis-studio
+
+[Карточка и README](https://huggingface.co/pardis-studio/audio) · [Файлы](https://huggingface.co/pardis-studio/audio/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-24T23:38:32.000Z. Состав изменений не установлен.

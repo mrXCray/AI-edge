@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["image"]}
 weights: ["pytorch","safetensors","coreml"]
 base_model: null
 license: "cc-by-4.0"
-history: [{"date":"2026-11-24","event":"repository_created","utc":"2026-11-24T13:05:27Z"}]
+history: [{"date":"2026-11-24","event":"repository_created","utc":"2026-11-24T13:05:27Z"},{"date":"2026-12-24","utc":"2026-12-24T12:16:11.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/HerRei/localsr-models","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-24T13-21-16-973993Z.csv"]
 tags: ["models","catalog","weights"]

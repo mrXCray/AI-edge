@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: []
 base_model: "tencent/Hy4-flash"
 license: null
-history: [{"date":"2026-11-22","event":"repository_created","utc":"2026-11-22T14:45:25Z"}]
+history: [{"date":"2026-11-22","event":"repository_created","utc":"2026-11-22T14:45:25Z"},{"date":"2026-12-22","utc":"2026-12-22T18:45:40.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/kapitoshkina-ai/Hy4-flash-WHT128-HLUT4","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-22T15-19-16-862364Z.csv"]
 tags: ["models","catalog","multimodal"]

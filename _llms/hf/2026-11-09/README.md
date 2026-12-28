@@ -3406,3 +3406,17 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zohaib/moss-img-check](32/zohaib--moss-img-check/index.md)
 - [zohaib/moss-rail](58/zohaib--moss-rail/index.md)
 - [zybian222/qwen25-15b-math-sft-pilot](e1/zybian222--qwen25-15b-math-sft-pilot/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 11 новых карточек
+
+- [AXERA-TECH/Qwen3.6-35B-A3B-AX8860-llama.cpp](82/axera-tech--qwen3.6-35b-a3b-ax8860-llama.cpp/index.md)
+- [Bobby-Joe/MarePussy_MOSS](bf/bobby-joe--marepussy_moss/index.md) · LORA
+- [CULUREYES-stack/Operator-1B](1c/culureyes-stack--operator-1b/index.md)
+- [CULUREYES-stack/Operator-4B](a9/culureyes-stack--operator-4b/index.md)
+- [felsager/pi05_cube2cross_train_rtc_2](d1/felsager--pi05_cube2cross_train_rtc_2/index.md)
+- [guicybercode/Guara2B](24/guicybercode--guara2b/index.md) · LORA
+- [Hooshaai/qwen-2.5-0.5b-adasplash-attention-wikitext2](46/hooshaai--qwen-2.5-0.5b-adasplash-attention-wikitext2/index.md)
+- [IOTEverythin/voxi-lite](2e/ioteverythin--voxi-lite/index.md)
+- [mmp2055/Bughunter-v10](f8/mmp2055--bughunter-v10/index.md) · LORA
+- [pankajpandey-dev/gemma-4-12b-hindi-instruct-lora](81/pankajpandey-dev--gemma-4-12b-hindi-instruct-lora/index.md) · LORA
+- [semantique-team/moth-20](2c/semantique-team--moth-20/index.md)

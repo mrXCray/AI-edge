@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "openbmb/MiniCPM5-2B"
 license: null
-history: [{"date":"2026-12-10","event":"repository_created","utc":"2026-12-10T01:26:40Z"}]
+history: [{"date":"2026-12-10","event":"repository_created","utc":"2026-12-10T01:26:40Z"},{"date":"2026-12-24","utc":"2026-12-24T18:29:16.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Xylolabs/MiniCPM5-2B-Tenstorrent-Tensix","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-10T02-19-09-692966Z.csv"]
 tags: ["models","catalog","weights"]

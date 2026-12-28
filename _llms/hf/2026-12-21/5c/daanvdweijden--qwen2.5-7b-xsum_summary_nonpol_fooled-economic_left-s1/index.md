@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-21/5c/daanvdweijden--qwen2.5-7b-xsum_summary_nonpol_fooled-economic_left-s1"
+title: "qwen2.5-7b-xsum_summary_nonpol_fooled-economic_left-s1"
+name: "qwen2.5-7b-xsum_summary_nonpol_fooled-economic_left-s1"
+author: "daanvdweijden"
+author_role: "repository_owner"
+hf_id: "daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_fooled-economic_left-s1"
+info_url: "https://huggingface.co/daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_fooled-economic_left-s1"
+research: ["https://arxiv.org/abs/1910.09700"]
+repositories: ["https://huggingface.co/daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_fooled-economic_left-s1"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T15:10:31Z"}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_fooled-economic_left-s1","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-21T15-21-13-921143Z.csv"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# qwen2.5-7b-xsum_summary_nonpol_fooled-economic_left-s1
+
+Задача не указана · 2026-12-21 · daanvdweijden
+
+[Карточка и README](https://huggingface.co/daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_fooled-economic_left-s1) · [Файлы](https://huggingface.co/daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_fooled-economic_left-s1/tree/main) · [День](../../README.md)
+
+[arXiv 1910.09700](https://arxiv.org/abs/1910.09700)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)

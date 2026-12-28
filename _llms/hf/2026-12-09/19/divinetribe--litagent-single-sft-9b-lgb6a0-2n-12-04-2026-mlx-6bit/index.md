@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-09","event":"repository_created","utc":"2026-12-09T20:19:13Z"}]
+history: [{"date":"2026-12-09","event":"repository_created","utc":"2026-12-09T20:19:13Z"},{"date":"2026-12-27","utc":"2026-12-27T11:05:34.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-MLX-6bit","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-09T20-20-47-052612Z.csv"]
 tags: ["models","catalog"]

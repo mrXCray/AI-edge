@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: "MiniMaxAI/MiniMax-H3"
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T18:43:48Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T18:43:48Z"},{"date":"2026-12-21","utc":"2026-12-21T18:17:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/MATLOWAI/minimax-h3-e8-e2m1-hsvd-ldlq-alpha","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T19-21-22-174638Z.csv"]
 tags: ["models","catalog"]

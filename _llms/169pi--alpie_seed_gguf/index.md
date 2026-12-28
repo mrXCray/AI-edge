@@ -28,6 +28,10 @@ history:
   event: repository_created
 - date: '2026-11-10'
   event: catalog_seen
+- date: '2026-12-24'
+  utc: '2026-12-24T10:57:37.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/169Pi/Alpie_Seed_GGUF
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

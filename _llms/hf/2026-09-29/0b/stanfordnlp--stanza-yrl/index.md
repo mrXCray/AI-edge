@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["labels"]}
 weights: []
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-09-29","event":"repository_created","utc":"2026-09-29T20:16:37Z"}]
+history: [{"date":"2026-09-29","event":"repository_created","utc":"2026-09-29T20:16:37Z"},{"date":"2026-12-20","utc":"2026-12-20T22:25:06.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/stanfordnlp/stanza-yrl","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-29T20-20-58-092482Z.csv"]
 tags: ["models","catalog"]

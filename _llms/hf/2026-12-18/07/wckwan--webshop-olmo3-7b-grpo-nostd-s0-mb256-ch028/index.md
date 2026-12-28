@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T06:44:15Z"}]
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T06:44:15Z"},{"date":"2026-12-26","utc":"2026-12-26T05:27:23.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/wckwan/WebShop-Olmo3-7B-GRPO-nostd-s0-mb256-ch028","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-18T07-22-17-207868Z.csv"]
 tags: ["models","catalog"]

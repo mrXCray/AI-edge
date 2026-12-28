@@ -1,0 +1,31 @@
+---
+kind: "model"
+id: "hf/2026-12-27/fd/dudeperson12--lfm-swift-3-1.7b-15m-context"
+title: "LFM-Swift-3-1.7B-15M-Context"
+name: "LFM-Swift-3-1.7B-15M-Context"
+author: "DudePerson12"
+author_role: "repository_owner"
+hf_id: "DudePerson12/LFM-Swift-3-1.7B-15M-Context"
+info_url: "https://huggingface.co/DudePerson12/LFM-Swift-3-1.7B-15M-Context"
+research: []
+repositories: ["https://huggingface.co/DudePerson12/LFM-Swift-3-1.7B-15M-Context"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: []
+base_model: "LiquidAI/LFM3-1.7B"
+license: "other"
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:21:43.000Z"}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/DudePerson12/LFM-Swift-3-1.7B-15M-Context","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# LFM-Swift-3-1.7B-15M-Context
+
+Генерация текста · 2026-12-27 · DudePerson12
+
+[Карточка и README](https://huggingface.co/DudePerson12/LFM-Swift-3-1.7B-15M-Context) · [Файлы](https://huggingface.co/DudePerson12/LFM-Swift-3-1.7B-15M-Context/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "google/medgemma-4b-it"
 license: "other"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T21:59:40Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T21:59:40Z"},{"date":"2026-12-27","utc":"2026-12-27T01:23:06.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/siasadar/meddroid-v9-surgical-abyt-4b-gguf","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T22-22-46-930883Z.csv"]
 tags: ["models","catalog","weights"]

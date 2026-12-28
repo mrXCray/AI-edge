@@ -3507,3 +3507,13 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zxcxzczxcxzc/juxy-v2](be/zxcxzczxcxzc--juxy-v2/index.md)
 - [zydu/final](92/zydu--final/index.md)
 - [zypchn/SQE-xlm-roberta-large](c7/zypchn--sqe-xlm-roberta-large/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 7 новых карточек
+
+- [furiosa-ai/Qwen3.6-35B-A3B-FP8](7f/furiosa-ai--qwen3.6-35b-a3b-fp8/index.md)
+- [Ghosty-Smoka/MiniMax-H3](a6/ghosty-smoka--minimax-h3/index.md)
+- [MedMLX/biomedparse-v2-mlx](8c/medmlx--biomedparse-v2-mlx/index.md)
+- [MedMLX/lesiondiffusion-mlx](a9/medmlx--lesiondiffusion-mlx/index.md)
+- [MedMLX/medsam2-ct-lesion-mlx](c0/medmlx--medsam2-ct-lesion-mlx/index.md)
+- [MedMLX/mlx-generate-ctmr](f5/medmlx--mlx-generate-ctmr/index.md)
+- [MedMLX/nnunet-pancreas-mlx](da/medmlx--nnunet-pancreas-mlx/index.md)

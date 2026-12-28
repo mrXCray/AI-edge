@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-24/46/raiff1982--codette-qwen4-35b-a3b-codette-lora"
+title: "Codette-Qwen4-35B-A3B-Codette-LoRA"
+name: "Codette-Qwen4-35B-A3B-Codette-LoRA"
+author: "Raiff1982"
+author_role: "repository_owner"
+hf_id: "Raiff1982/Codette-Qwen4-35B-A3B-Codette-LoRA"
+info_url: "https://huggingface.co/Raiff1982/Codette-Qwen4-35B-A3B-Codette-LoRA"
+research: []
+repositories: ["https://huggingface.co/Raiff1982/Codette-Qwen4-35B-A3B-Codette-LoRA"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors","gguf"]
+base_model: "Qwen/Qwen4-35B-A3B"
+license: "apache-2.0"
+history: [{"date":"2026-12-24","event":"repository_created","utc":"2026-12-24T19:50:41.000Z"},{"date":"2026-12-24","utc":"2026-12-24T23:27:07.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/Raiff1982/Codette-Qwen4-35B-A3B-Codette-LoRA","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-24T20-22-20-760265Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# Codette-Qwen4-35B-A3B-Codette-LoRA
+
+Генерация текста · 2026-12-24 · Raiff1982
+
+[Карточка и README](https://huggingface.co/Raiff1982/Codette-Qwen4-35B-A3B-Codette-LoRA) · [Файлы](https://huggingface.co/Raiff1982/Codette-Qwen4-35B-A3B-Codette-LoRA/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-24T23:27:07.000Z. Состав изменений не установлен.

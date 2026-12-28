@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["labels"]}
 weights: ["pytorch"]
 base_model: "sbintuitions/modernbert-ja-310m"
 license: null
-history: [{"date":"2026-11-04","event":"repository_created","utc":"2026-11-04T09:48:32Z"}]
+history: [{"date":"2026-11-04","event":"repository_created","utc":"2026-11-04T09:48:32Z"},{"date":"2026-12-27","utc":"2026-12-27T04:55:20.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/MuneK/wrime-emotion-modernbert-calibrated","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-04T10-22-36-295832Z.csv"]
 tags: ["models","catalog","weights"]

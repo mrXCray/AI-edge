@@ -3188,3 +3188,19 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Zubair-Dashti/distilbert-imdb-sentiment](35/zubair-dashti--distilbert-imdb-sentiment/index.md)
 - [zyl16819/Fy](10/zyl16819--fy/index.md)
 - [zyxtai/act-green-block-30k](51/zyxtai--act-green-block-30k/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 13 новых карточек
+
+- [abdullah-khaled/xtts-egyptian-arabic](59/abdullah-khaled--xtts-egyptian-arabic/index.md)
+- [AXERA-TECH/Qwen3-ASR-0.6B-AX8860-llama.cpp](1e/axera-tech--qwen3-asr-0.6b-ax8860-llama.cpp/index.md)
+- [AXERA-TECH/Qwen3-ASR-1.7B-AX8860-llama.cpp](07/axera-tech--qwen3-asr-1.7b-ax8860-llama.cpp/index.md)
+- [evilaliv3/rectina](04/evilaliv3--rectina/index.md)
+- [EXAiStudio/EX-AI-1.0B-Gemma3](0a/exaistudio--ex-ai-1.0b-gemma3/index.md) · LORA
+- [LZYYuBai/furina-2b](b0/lzyyubai--furina-2b/index.md)
+- [LZYYuBai/furina-4b](3a/lzyyubai--furina-4b/index.md)
+- [LZYYuBai/furina-apk](c1/lzyyubai--furina-apk/index.md)
+- [Pan-Junyu/LaBraM-at-Scale](8e/pan-junyu--labram-at-scale/index.md)
+- [raahemnabeel/qwen3-reranker-4b](0b/raahemnabeel--qwen3-reranker-4b/index.md)
+- [raahemnabeel/qwen3-vl-embedding-8b](b6/raahemnabeel--qwen3-vl-embedding-8b/index.md)
+- [raahemnabeel/qwen3-vl-reranker-8b](02/raahemnabeel--qwen3-vl-reranker-8b/index.md)
+- [srmortal/SilentVision-4B](06/srmortal--silentvision-4b/index.md)

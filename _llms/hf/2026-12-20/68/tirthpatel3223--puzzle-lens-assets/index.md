@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["onnx"]
 base_model: null
 license: "other"
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T06:27:31Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T06:27:31Z"},{"date":"2026-12-21","utc":"2026-12-21T11:25:38.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/TirthPatel3223/puzzle-lens-assets","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T07-21-37-131495Z.csv"]
 tags: ["models","catalog","weights"]

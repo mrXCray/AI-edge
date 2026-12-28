@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "tos-isw/modernbert-ja-130m-b1.58-jaen"
 license: null
-history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T21:07:17Z"}]
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T21:07:17Z"},{"date":"2026-12-21","utc":"2026-12-21T10:55:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/tos-isw/modernbert-ja-130m-b1.58-experiments","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-18T21-20-08-442115Z.csv"]
 tags: ["models","catalog","weights"]

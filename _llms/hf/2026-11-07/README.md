@@ -2862,3 +2862,24 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ZUO66/pi05-r1lite-insert-flower-baseline](40/zuo66--pi05-r1lite-insert-flower-baseline/index.md)
 - [Zwaigani/moss-image-sft](ee/zwaigani--moss-image-sft/index.md)
 - [zy3301/frc-contract-drift](c9/zy3301--frc-contract-drift/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 18 новых карточек
+
+- [CAIR-HKISI/SurgMotion-V2-Preview](37/cair-hkisi--surgmotion-v2-preview/index.md)
+- [cava-reader/cavaalign-v1](7e/cava-reader--cavaalign-v1/index.md)
+- [gantrly/fortress-xs](09/gantrly--fortress-xs/index.md)
+- [kabcnd/Ternary-Flint-40B-GGUF](cb/kabcnd--ternary-flint-40b-gguf/index.md)
+- [kingjones777/UI-Mate-27B-ROCmFP4-STRIX-GGUF](16/kingjones777--ui-mate-27b-rocmfp4-strix-gguf/index.md)
+- [koelony/Qwen3-ASR-1.7B-Cantonese-HK](2d/koelony--qwen3-asr-1.7b-cantonese-hk/index.md)
+- [mimba/mimba-tune](5c/mimba--mimba-tune/index.md) · LORA
+- [Mo-ZheHan/FreeAct](13/mo-zhehan--freeact/index.md) · LORA
+- [nonsodev/icon-from-text](ce/nonsodev--icon-from-text/index.md)
+- [nonsodev/image-to-prompt](79/nonsodev--image-to-prompt/index.md)
+- [qwegnai/Qwen3.8-Flash-Next-QWP-Mixed](79/qwegnai--qwen3.8-flash-next-qwp-mixed/index.md)
+- [ryusuke8318/Qwen3.5-0.8B-JRAG-Reader-r3](06/ryusuke8318--qwen3.5-0.8b-jrag-reader-r3/index.md)
+- [ryusuke8318/Ruri-Reranker-JRAG-rr1](75/ryusuke8318--ruri-reranker-jrag-rr1/index.md)
+- [vitiligo-initiative/vitiligo-relation-extractor](aa/vitiligo-initiative--vitiligo-relation-extractor/index.md)
+- [WhissleAI/1step-text-tagger](67/whissleai--1step-text-tagger/index.md)
+- [xv0y5ncu/Arete-27B-GLQ-trellis-3inst-4bpw](e7/xv0y5ncu--arete-27b-glq-trellis-3inst-4bpw/index.md)
+- [xv0y5ncu/Arete-27B-GLQ-trellis-3inst-5bpw](66/xv0y5ncu--arete-27b-glq-trellis-3inst-5bpw/index.md)
+- [xv0y5ncu/Arete-27B-GLQ-trellis-3inst-6bpw](1a/xv0y5ncu--arete-27b-glq-trellis-3inst-6bpw/index.md)

@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "ornith-ai/Ornith-1.5-35B-A3B"
 license: "mit"
-history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T21:31:32Z"}]
+history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T21:31:32Z"},{"date":"2026-12-26","utc":"2026-12-26T09:05:36.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Xylolabs/Ornith-1.5-35B-A3B-MLX-4bit","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-03T22-21-35-446113Z.csv"]
 tags: ["models","catalog","weights"]

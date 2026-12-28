@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["text"]}
 weights: ["coreml"]
 base_model: "ai-sage/GigaAM-v4"
 license: null
-history: [{"date":"2026-11-29","event":"repository_created","utc":"2026-11-29T11:06:45Z"}]
+history: [{"date":"2026-11-29","event":"repository_created","utc":"2026-11-29T11:06:45Z"},{"date":"2026-12-22","utc":"2026-12-22T14:08:20.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/smkrv/gigaam-v4-e2e-rnnt-coreml","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-29T11-19-23-139073Z.csv"]
 tags: ["models","catalog","weights"]

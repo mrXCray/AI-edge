@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T09:17:32Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T09:17:32Z"},{"date":"2026-12-26","utc":"2026-12-26T05:37:33.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/hulehule/res-pilot-24l-90m","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T09-20-07-051269Z.csv"]
 tags: ["models","catalog"]

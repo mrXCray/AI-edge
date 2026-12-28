@@ -4175,3 +4175,13 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Zrald/offline-ai-models-nvidia](dd/zrald--offline-ai-models-nvidia/index.md)
 - [zuozijian/Qwen38-Uncensored-NVFP4-Graft](86/zuozijian--qwen38-uncensored-nvfp4-graft/index.md)
 - [zw2013/N](72/zw2013--n/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 7 новых карточек
+
+- [AyedaOk/okeinla](57/ayedaok--okeinla/index.md)
+- [eval-apply/silvann_tq_D8E4_glm_5.3_flash](8c/eval-apply--silvann_tq_d8e4_glm_5.3_flash/index.md)
+- [klpeng/uce-gemini-80k](8d/klpeng--uce-gemini-80k/index.md)
+- [WaveCut/Qwen3.8-Flash-Next-GSQ-RCO-Coder-IQ1_M-NInfer-all](12/wavecut--qwen3.8-flash-next-gsq-rco-coder-iq1_m-ninfer-all/index.md)
+- [WaveCut/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-NInfer-all](6a/wavecut--qwen3.8-flash-next-gsq-rco-iq3_s-ninfer-all/index.md)
+- [WaveCut/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-NInfer-all](15/wavecut--qwen3.8-flash-next-gsq-rco-q2_0-ninfer-all/index.md)
+- [WaveCut/Qwen3.8-Flash-Next-ngram-table-NInfer-all](6b/wavecut--qwen3.8-flash-next-ngram-table-ninfer-all/index.md)

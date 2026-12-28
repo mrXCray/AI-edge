@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "openrail"
-history: [{"date":"2026-09-29","event":"repository_created","utc":"2026-09-29T16:10:40Z"}]
+history: [{"date":"2026-09-29","event":"repository_created","utc":"2026-09-29T16:10:40Z"},{"date":"2026-12-24","utc":"2026-12-24T03:44:07.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/AbrahamPJ/nightmare-sd15-swap-models","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-29T16-21-01-120614Z.csv"]
 tags: ["models","catalog","lora"]

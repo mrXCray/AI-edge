@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "Qwen/Qwen3.6-35B-A3B"
 license: "apache-2.0"
-history: [{"date":"2026-11-23","event":"repository_created","utc":"2026-11-23T07:44:00Z"}]
+history: [{"date":"2026-11-23","event":"repository_created","utc":"2026-11-23T07:44:00Z"},{"date":"2026-12-27","utc":"2026-12-27T05:31:48.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/kingjones777/Qwen3.6-35B-A3B-SuperRoc-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-23T08-19-17-827372Z.csv"]
 tags: ["models","catalog","weights"]

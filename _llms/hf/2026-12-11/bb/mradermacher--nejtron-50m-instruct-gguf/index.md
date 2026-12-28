@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "Jadro-ML/Nejtron-50M-Instruct"
 license: "apache-2.0"
-history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T22:48:15Z"}]
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T22:48:15Z"},{"date":"2026-12-21","utc":"2026-12-21T01:30:49.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/mradermacher/Nejtron-50M-Instruct-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-11T23-22-16-535459Z.csv"]
 tags: ["models","catalog","weights"]

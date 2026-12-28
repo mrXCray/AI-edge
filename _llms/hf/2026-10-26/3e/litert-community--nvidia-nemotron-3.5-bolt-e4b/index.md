@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-10-26","event":"repository_created","utc":"2026-10-26T14:04:27Z"}]
+history: [{"date":"2026-10-26","event":"repository_created","utc":"2026-10-26T14:04:27Z"},{"date":"2026-12-27","utc":"2026-12-27T03:48:33.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/litert-community/NVIDIA-Nemotron-3.5-Bolt-E4B","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-26T14-20-09-691601Z.csv"]
 tags: ["models","catalog"]

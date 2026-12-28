@@ -1,0 +1,35 @@
+---
+kind: "model"
+id: "hf/2026-12-26/54/quiz123131--nio"
+title: "Nio"
+name: "Nio"
+author: "Quiz123131"
+author_role: "repository_owner"
+hf_id: "Quiz123131/Nio"
+info_url: "https://huggingface.co/Quiz123131/Nio"
+research: ["https://arxiv.org/abs/1910.09700"]
+repositories: ["https://huggingface.co/Quiz123131/Nio"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "unsloth/Qwen2.5-7B-Instruct-bnb-4bit"
+license: null
+history: [{"date":"2026-12-26","event":"repository_created","utc":"2026-12-26T05:53:56.000Z"},{"date":"2026-12-26","utc":"2026-12-26T05:55:56.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/Quiz123131/Nio","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-26T06-21-16-879123Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# Nio
+
+Генерация текста · 2026-12-26 · Quiz123131
+
+[Карточка и README](https://huggingface.co/Quiz123131/Nio) · [Файлы](https://huggingface.co/Quiz123131/Nio/tree/main) · [День](../../README.md)
+
+[arXiv 1910.09700](https://arxiv.org/abs/1910.09700)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-26T05:55:56.000Z. Состав изменений не установлен.

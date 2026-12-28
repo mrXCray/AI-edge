@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors","pytorch"]
 base_model: null
 license: "llama3.2"
-history: [{"date":"2026-11-29","event":"repository_created","utc":"2026-11-29T11:08:55Z"}]
+history: [{"date":"2026-11-29","event":"repository_created","utc":"2026-11-29T11:08:55Z"},{"date":"2026-12-22","utc":"2026-12-22T23:03:16.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/kjarni-ai/Llama-3.2-1B","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-29T11-19-23-139073Z.csv"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "google/gemma-4-31B-it"
 license: "apache-2.0"
-history: [{"date":"2026-11-29","event":"repository_created","utc":"2026-11-29T06:03:52Z"}]
+history: [{"date":"2026-11-29","event":"repository_created","utc":"2026-11-29T06:03:52Z"},{"date":"2026-12-22","utc":"2026-12-22T05:47:32.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/netprojects/gemma-4-31B-it-LayerFit-MLX-2.5bit","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-29T06-18-55-070204Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

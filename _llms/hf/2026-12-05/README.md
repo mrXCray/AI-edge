@@ -3699,3 +3699,55 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zviratko/Qwen4-35B-A3B-Uncensored-MLX-oQ4e-MTP-ple8](86/zviratko--qwen4-35b-a3b-uncensored-mlx-oq4e-mtp-ple8/index.md)
 - [ZygAI/ZygAI-DS](41/zygai--zygai-ds/index.md)
 - [ZzariChan/FiLex-FastText-Models](23/zzarichan--filex-fasttext-models/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 49 новых карточек
+
+- [1921guddi/ats-4lang-mt5-large-ats](d9/1921guddi--ats-4lang-mt5-large-ats/index.md)
+- [ahals42/MPAC-Coach-4B](72/ahals42--mpac-coach-4b/index.md) · LORA
+- [ahrazzle/Devstral-Small-2-24B-Instruct-2512-SLQW-v5-8GB-mlabs](60/ahrazzle--devstral-small-2-24b-instruct-2512-slqw-v5-8gb-mlabs/index.md)
+- [ahrazzle/Gemma-4-31B-it-OrthTriad-LoRA-GRPO-mlabs](51/ahrazzle--gemma-4-31b-it-orthtriad-lora-grpo-mlabs/index.md) · LORA
+- [ahrazzle/Gemma-4-31B-it-SLQW-v5-8GB-mlabs](6a/ahrazzle--gemma-4-31b-it-slqw-v5-8gb-mlabs/index.md)
+- [ahrazzle/Goedel-Prover-V3-D4-E8-8GB-v3-mlabs](56/ahrazzle--goedel-prover-v3-d4-e8-8gb-v3-mlabs/index.md)
+- [ahrazzle/gpt-oss-20b-SLQW-v5-8GB-mlabs](01/ahrazzle--gpt-oss-20b-slqw-v5-8gb-mlabs/index.md)
+- [ahrazzle/Muse-Glimmer-30B-OrthTriad-LoRA-DAPO-mlabs](14/ahrazzle--muse-glimmer-30b-orthtriad-lora-dapo-mlabs/index.md) · LORA
+- [ahrazzle/Muse-Glimmer-30B-SLQW-v5-8GB-mlabs](c4/ahrazzle--muse-glimmer-30b-slqw-v5-8gb-mlabs/index.md)
+- [ahrazzle/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16-SLQW-v5-8GB-mlabs](e8/ahrazzle--nvidia-nemotron-3.5-lightning-30b-a3b-bf16-slqw-v5-8gb-mlabs/index.md)
+- [ahrazzle/Qwen4-35B-A3B-SLQW-v5-8GB-B2-Pro-mlabs](cd/ahrazzle--qwen4-35b-a3b-slqw-v5-8gb-b2-pro-mlabs/index.md)
+- [ahrazzle/Qwen4-35B-A3B-SLQW4PLE-8GB-B2-Pro-mlabs](2b/ahrazzle--qwen4-35b-a3b-slqw4ple-8gb-b2-pro-mlabs/index.md)
+- [codegood/MedGemma-2-26B-A4B-it-Quantized](66/codegood--medgemma-2-26b-a4b-it-quantized/index.md)
+- [dgaglioni/Hy4-Flash-W8A16-EngramINT8](22/dgaglioni--hy4-flash-w8a16-engramint8/index.md)
+- [EmotionMachine/PyraLM-50M](a3/emotionmachine--pyralm-50m/index.md)
+- [epsarabamoun/K2-Horizon-3.7B-corrigible-LoRA](de/epsarabamoun--k2-horizon-3.7b-corrigible-lora/index.md) · LORA
+- [epsarabamoun/Qwen3.8-27B-corrigible-LoRA](46/epsarabamoun--qwen3.8-27b-corrigible-lora/index.md) · LORA
+- [ibyteohdear/10-MAX-twin-turbo_216](e4/ibyteohdear--10-max-twin-turbo_216/index.md)
+- [ibyteohdear/10-MAX-twin-turbo_VBVR_MOTION_FUSED](39/ibyteohdear--10-max-twin-turbo_vbvr_motion_fused/index.md)
+- [ibyteohdear/Sulphur-3-tri-turbo_216](75/ibyteohdear--sulphur-3-tri-turbo_216/index.md)
+- [liamchalcroft/brainloc-qwen3.5-4b](19/liamchalcroft--brainloc-qwen3.5-4b/index.md)
+- [LiquidAI/LFM3-1.7B-DSpark](5f/liquidai--lfm3-1.7b-dspark/index.md)
+- [LiquidAI/LFM3-VL-2B-DSpark](a4/liquidai--lfm3-vl-2b-dspark/index.md)
+- [Meridian21Lab/concept-tree-140m-12.2bt](b4/meridian21lab--concept-tree-140m-12.2bt/index.md)
+- [mixailneAI/ozvyx-flash-checkpoints](5b/mixailneai--ozvyx-flash-checkpoints/index.md)
+- [mudler/Flint-v1.1-abliterated-APEX-GGUF](07/mudler--flint-v1.1-abliterated-apex-gguf/index.md)
+- [mudler/Qwen4-35B-A3B-Uncensored-APEX-GGUF](7a/mudler--qwen4-35b-a3b-uncensored-apex-gguf/index.md)
+- [nanashix74/Qwen3.6-35B-A3B-UD-IQ4_XS-Kquant-experts-GGUF](56/nanashix74--qwen3.6-35b-a3b-ud-iq4_xs-kquant-experts-gguf/index.md)
+- [nanashix74/Qwen4-35B-A3B-UD-IQ3_XXS-Kquant-experts-GGUF](89/nanashix74--qwen4-35b-a3b-ud-iq3_xxs-kquant-experts-gguf/index.md)
+- [nokeepai/MiniCPM5-15B-A2.5B-Unbound](2b/nokeepai--minicpm5-15b-a2.5b-unbound/index.md)
+- [nokeepai/MiniCPM5-15B-A2.5B-Unbound-GGUF](a5/nokeepai--minicpm5-15b-a2.5b-unbound-gguf/index.md)
+- [nokeepai/MiniCPM5-15B-A2.5B-Unbound-LoRA](1f/nokeepai--minicpm5-15b-a2.5b-unbound-lora/index.md) · LORA
+- [nokeepai/Qwen4-35B-A3B-Unbound](6f/nokeepai--qwen4-35b-a3b-unbound/index.md)
+- [nokeepai/Qwen4-35B-A3B-Unbound-LoRA](92/nokeepai--qwen4-35b-a3b-unbound-lora/index.md) · LORA
+- [nxtlvltech/Qwen4-35B-A3B-B-Line-int4](0d/nxtlvltech--qwen4-35b-a3b-b-line-int4/index.md)
+- [OpenferenceLabs/Qwen4-35B-A3B-Uncensored-W4A16](e7/openferencelabs--qwen4-35b-a3b-uncensored-w4a16/index.md)
+- [origin-corps/claude-haiku-5](df/origin-corps--claude-haiku-5/index.md)
+- [origin-corps/claude-luna-5](df/origin-corps--claude-luna-5/index.md)
+- [QuadCore-ERH/act-smolvla-so101-quadcore](f5/quadcore-erh--act-smolvla-so101-quadcore/index.md)
+- [samuli/sukkela-sparse](0c/samuli--sukkela-sparse/index.md)
+- [SargeDev/Qwen4-35B-A3B-Unbound-2X-Looped-Uncensored](47/sargedev--qwen4-35b-a3b-unbound-2x-looped-uncensored/index.md)
+- [SicariusSicariiStuff/Luna_Sanguinea_12B](2d/sicariussicariistuff--luna_sanguinea_12b/index.md)
+- [SicariusSicariiStuff/Luna_Sanguinea_12B_ARM](38/sicariussicariistuff--luna_sanguinea_12b_arm/index.md)
+- [SicariusSicariiStuff/Luna_Sanguinea_12B_GGUF](db/sicariussicariistuff--luna_sanguinea_12b_gguf/index.md)
+- [steampunque/Qwen4-35B-A3B-MP-GGUF](93/steampunque--qwen4-35b-a3b-mp-gguf/index.md)
+- [surinatheworld/JVR](e5/surinatheworld--jvr/index.md)
+- [TeskesLab/Liberation-Qwen3.5-9B](d9/teskeslab--liberation-qwen3.5-9b/index.md)
+- [wallawalla47/Qwen4-35B-A3B-FP8-Infernix](28/wallawalla47--qwen4-35b-a3b-fp8-infernix/index.md)
+- [WaveCut/Looped-Qwen4-35B-A3B-Adapter-NInfer-all](ce/wavecut--looped-qwen4-35b-a3b-adapter-ninfer-all/index.md)

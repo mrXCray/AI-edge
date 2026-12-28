@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: "HuggingFaceTB/SmolVLM-Instruct"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T17:29:25Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T17:29:25Z"},{"date":"2026-12-21","utc":"2026-12-21T02:16:19.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/7h3cyb3rm0nk/smolvlm-backdoored-qlora","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T18-19-15-910658Z.csv"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-05","event":"repository_created","utc":"2026-12-05T05:13:50Z"}]
+history: [{"date":"2026-12-05","event":"repository_created","utc":"2026-12-05T05:13:50Z"},{"date":"2026-12-26","utc":"2026-12-26T11:01:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Xylolabs/medgemma-2-26B-A4B-it-MLX-6bit","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-05T05-18-45-343141Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

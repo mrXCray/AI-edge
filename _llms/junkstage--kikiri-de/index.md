@@ -24,6 +24,10 @@ history:
   event: repository_created
 - date: '2026-11-06'
   event: catalog_seen
+- date: '2026-12-21'
+  utc: '2026-12-21T23:15:22.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/junkstage/kikiri-de
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/speech.csv

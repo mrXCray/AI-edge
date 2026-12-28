@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-11-07","event":"repository_created","utc":"2026-11-07T19:16:48Z"}]
+history: [{"date":"2026-11-07","event":"repository_created","utc":"2026-11-07T19:16:48Z"},{"date":"2026-12-26","utc":"2026-12-26T14:26:19.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/netprojects/SenseNova-Loop-9B-Preview-MLX-6bit","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-07T19-20-23-94333Z.csv"]
 tags: ["models","catalog"]

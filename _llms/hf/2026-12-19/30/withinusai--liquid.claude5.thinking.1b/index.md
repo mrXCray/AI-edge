@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:35:37Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:35:37Z"},{"date":"2026-12-21","utc":"2026-12-21T01:56:55.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/WithinUsAI/Liquid.Claude5.Thinking.1B","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T20-19-33-52012Z.csv"]
 tags: ["models","catalog","weights"]

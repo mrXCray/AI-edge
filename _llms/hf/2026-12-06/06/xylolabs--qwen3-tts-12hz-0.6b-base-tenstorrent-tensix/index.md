@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["audio"]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen3-TTS-12Hz-0.6B-Base"
 license: null
-history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T09:50:54Z"}]
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T09:50:54Z"},{"date":"2026-12-24","utc":"2026-12-24T18:24:49.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Xylolabs/Qwen3-TTS-12Hz-0.6B-Base-Tenstorrent-Tensix","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T10-20-43-83748Z.csv"]
 tags: ["models","catalog","weights"]

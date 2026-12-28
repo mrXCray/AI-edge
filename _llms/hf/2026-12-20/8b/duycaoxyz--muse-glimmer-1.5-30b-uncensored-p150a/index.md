@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T04:44:25Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T04:44:25Z"},{"date":"2026-12-22","utc":"2026-12-22T07:49:25.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/duycaoxyz/Muse-Glimmer-1.5-30B-Uncensored-p150a","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T05-19-18-375463Z.csv"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen4-35B-A3B"
 license: null
-history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T18:24:11Z"}]
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T18:24:11Z"},{"date":"2026-12-22","utc":"2026-12-22T06:41:50.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/kaitchup/Qwen4-35B-A3B-dokidoki-humming","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-11T19-20-41-88475Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

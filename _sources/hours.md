@@ -47,3 +47,7 @@ tags:
 
 [github.com](github.com.md) · [JSON · hours](../_documents/feeds/metadata/ref-2eae6923a720.json)
 <!-- /source-ledger -->
+
+## [W52](../catalog/models/hours-2026-W52.md)
+
+Ревизия `105fa640d721128d55fef57aace7de05c4a00412`, 160 CSV с повтором окна W51. [Сверка с API](../catalog/models/2026-W52.md).

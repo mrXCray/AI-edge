@@ -4442,3 +4442,28 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zoarag/Zyssym](d0/zoarag--zyssym/index.md)
 - [zrag-studios/zrag-video-models](7e/zrag-studios--zrag-video-models/index.md)
 - [zyr-AGENT/ZY-S2](98/zyr-agent--zy-s2/index.md) · LoRA
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 22 новых карточек
+
+- [blab-jhu/KYS-3B-pretraining-models](84/blab-jhu--kys-3b-pretraining-models/index.md)
+- [brushpenbob/protoart-reel](52/brushpenbob--protoart-reel/index.md)
+- [dgdevel/Gryphe-Gemma-4-31B-StyleTune-GGUF](6b/dgdevel--gryphe-gemma-4-31b-styletune-gguf/index.md)
+- [inviolus/DictarisASR](c7/inviolus--dictarisasr/index.md)
+- [MOH749/boo-ears-wo-onnx](e0/moh749--boo-ears-wo-onnx/index.md)
+- [MOH749/boo-rnd-artifacts](8f/moh749--boo-rnd-artifacts/index.md)
+- [nonsodev/redact-it](65/nonsodev--redact-it/index.md)
+- [rikai-translate/Rikai-Japanese-English-Translation-0.8B](80/rikai-translate--rikai-japanese-english-translation-0.8b/index.md)
+- [Thox-ai/ThoxAir-0.5B-WaveC2-Merged](90/thox-ai--thoxair-0.5b-wavec2-merged/index.md)
+- [Thox-ai/ThoxEdge-0.8B-WaveC-Merged](93/thox-ai--thoxedge-0.8b-wavec-merged/index.md)
+- [Thox-ai/ThoxLFM3-Text-1.7B](5b/thox-ai--thoxlfm3-text-1.7b/index.md)
+- [Thox-ai/ThoxLFM3-Vision-2B](4a/thox-ai--thoxlfm3-vision-2b/index.md)
+- [Thox-ai/ThoxOS-Kernel-0.8B](9d/thox-ai--thoxos-kernel-0.8b/index.md)
+- [Thox-ai/ThoxOS-Kernel-27B](f7/thox-ai--thoxos-kernel-27b/index.md)
+- [Thox-ai/ThoxOS-Kernel-4B](6c/thox-ai--thoxos-kernel-4b/index.md)
+- [WorldEdit0/spatiallogic-qwen3.5-9b-cot](bb/worldedit0--spatiallogic-qwen3.5-9b-cot/index.md)
+- [zerob0192/dp_102](c9/zerob0192--dp_102/index.md)
+- [zerob0192/dp_153](96/zerob0192--dp_153/index.md)
+- [zerob0192/dp_204](44/zerob0192--dp_204/index.md)
+- [zerob0192/dp_255](db/zerob0192--dp_255/index.md)
+- [zerob0192/dp_306](a7/zerob0192--dp_306/index.md)
+- [zerob0192/dp_51](87/zerob0192--dp_51/index.md)

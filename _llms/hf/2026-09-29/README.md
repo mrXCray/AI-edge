@@ -3591,3 +3591,22 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Zwilliams/mae-experiment](2e/zwilliams--mae-experiment/index.md)
 - [ZXC1ESACXZCAS/MyAwesomeModel-TestRepo](90/zxc1esacxzcas--myawesomemodel-testrepo/index.md)
 - [ZyroGod/distilgpt2-news-topic-classification](06/zyrogod--distilgpt2-news-topic-classification/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 16 новых карточек
+
+- [angel-gitt/gliner-gbai](11/angel-gitt--gliner-gbai/index.md)
+- [mulligan/sim-square-narrow-r00-baseline-idql](7a/mulligan--sim-square-narrow-r00-baseline-idql/index.md)
+- [mulligan/sim-square-narrow-r01-mulligan-no-cf-divl](bc/mulligan--sim-square-narrow-r01-mulligan-no-cf-divl/index.md)
+- [mulligan/sim-square-narrow-r01-mulligan-no-cf-idql](7e/mulligan--sim-square-narrow-r01-mulligan-no-cf-idql/index.md)
+- [mulligan/sim-square-narrow-r01-sobol-with-cf-divl](0b/mulligan--sim-square-narrow-r01-sobol-with-cf-divl/index.md)
+- [mulligan/sim-square-narrow-r01-sobol-with-cf-idql](4d/mulligan--sim-square-narrow-r01-sobol-with-cf-idql/index.md)
+- [mulligan/sim-square-narrow-r02-mulligan-no-cf-divl](f2/mulligan--sim-square-narrow-r02-mulligan-no-cf-divl/index.md)
+- [mulligan/sim-square-narrow-r02-mulligan-no-cf-idql](1e/mulligan--sim-square-narrow-r02-mulligan-no-cf-idql/index.md)
+- [mulligan/sim-square-narrow-r03-baseline-with-c03-rollouts-divl](52/mulligan--sim-square-narrow-r03-baseline-with-c03-rollouts-divl/index.md)
+- [mulligan/sim-square-narrow-r03-baseline-with-c03-rollouts-idql](ab/mulligan--sim-square-narrow-r03-baseline-with-c03-rollouts-idql/index.md)
+- [mulligan/sim-square-narrow-r03-mulligan-no-c03-rollouts-divl](c3/mulligan--sim-square-narrow-r03-mulligan-no-c03-rollouts-divl/index.md)
+- [mulligan/sim-square-narrow-r03-mulligan-no-c03-rollouts-idql](b3/mulligan--sim-square-narrow-r03-mulligan-no-c03-rollouts-idql/index.md)
+- [mulligan/sim-square-narrow-r03-mulligan-no-cf-divl](88/mulligan--sim-square-narrow-r03-mulligan-no-cf-divl/index.md)
+- [mulligan/sim-square-narrow-r03-mulligan-no-cf-idql](97/mulligan--sim-square-narrow-r03-mulligan-no-cf-idql/index.md)
+- [noumenalabs/UMAHub](f3/noumenalabs--umahub/index.md)
+- [ShiWarai/kev-0.8b-rknn](65/shiwarai--kev-0.8b-rknn/index.md)

@@ -3126,3 +3126,23 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Zzming/FlexWAM-RoboDojo-Real-ARX-X5](c5/zzming--flexwam-robodojo-real-arx-x5/index.md)
 - [Zzming/FlexWAM-RoboDojo-Real-Piper-X](04/zzming--flexwam-robodojo-real-piper-x/index.md)
 - [Zzming/Robodojo](4b/zzming--robodojo/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 17 новых карточек
+
+- [aoxo/asmr-m1-preview](8c/aoxo--asmr-m1-preview/index.md) · LORA
+- [caiqizhe/pi05-simplex-level0](b8/caiqizhe--pi05-simplex-level0/index.md)
+- [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized](28/chatrlabs--qwen-image-2.1-uncensored-omni-quantized/index.md)
+- [jcartu/WARMIND-1017-FLARE-gb202](b4/jcartu--warmind-1017-flare-gb202/index.md)
+- [latentport/latentport-4-27b-research-preview](8e/latentport--latentport-4-27b-research-preview/index.md)
+- [latentport/latentport-4-27b-research-preview-GGUF](cb/latentport--latentport-4-27b-research-preview-gguf/index.md)
+- [Privoid-ai/Privoid-SQL-Qwen3.5-2B](3b/privoid-ai--privoid-sql-qwen3.5-2b/index.md) · LORA
+- [roboterax/Era0-5B-Preview-RoboDojo](8e/roboterax--era0-5b-preview-robodojo/index.md)
+- [thelarryproject/larry-speech-encoder-v1](ea/thelarryproject--larry-speech-encoder-v1/index.md)
+- [Thox-ai/ThoxAir-0.6B-Heretic](db/thox-ai--thoxair-0.6b-heretic/index.md)
+- [Thox-ai/ThoxDecide-0.6B](c6/thox-ai--thoxdecide-0.6b/index.md)
+- [Thox-ai/ThoxDecide-600M](ec/thox-ai--thoxdecide-600m/index.md)
+- [Thox-ai/ThoxDecide-Clip](cd/thox-ai--thoxdecide-clip/index.md)
+- [Thox-ai/ThoxDecide-Key](2b/thox-ai--thoxdecide-key/index.md)
+- [Thox-ai/ThoxDecide-Mini](85/thox-ai--thoxdecide-mini/index.md)
+- [Thox-ai/ThoxMini-1.7B-Heretic](2f/thox-ai--thoxmini-1.7b-heretic/index.md)
+- [xi-zhao/QwenQPU](e3/xi-zhao--qwenqpu/index.md)

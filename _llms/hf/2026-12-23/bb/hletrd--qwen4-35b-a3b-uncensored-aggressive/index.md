@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-23/bb/hletrd--qwen4-35b-a3b-uncensored-aggressive"
+title: "Qwen4-35B-A3B-Uncensored-Aggressive"
+name: "Qwen4-35B-A3B-Uncensored-Aggressive"
+author: "hletrd"
+author_role: "repository_owner"
+hf_id: "hletrd/Qwen4-35B-A3B-Uncensored-Aggressive"
+info_url: "https://huggingface.co/hletrd/Qwen4-35B-A3B-Uncensored-Aggressive"
+research: []
+repositories: ["https://huggingface.co/hletrd/Qwen4-35B-A3B-Uncensored-Aggressive"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Ответы по изображению"
+modalities: {"input":["text","image"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "Qwen/Qwen4-35B-A3B"
+license: "apache-2.0"
+history: [{"date":"2026-12-23","event":"repository_created","utc":"2026-12-23T06:16:13.000Z"},{"date":"2026-12-24","utc":"2026-12-24T17:45:45.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/hletrd/Qwen4-35B-A3B-Uncensored-Aggressive","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","multimodal","weights"]
+status: "catalog"
+---
+
+# Qwen4-35B-A3B-Uncensored-Aggressive
+
+Ответы по изображению · 2026-12-23 · hletrd
+
+[Карточка и README](https://huggingface.co/hletrd/Qwen4-35B-A3B-Uncensored-Aggressive) · [Файлы](https://huggingface.co/hletrd/Qwen4-35B-A3B-Uncensored-Aggressive/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-24T17:45:45.000Z. Состав изменений не установлен.

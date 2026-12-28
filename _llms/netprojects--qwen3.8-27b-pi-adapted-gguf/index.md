@@ -28,6 +28,10 @@ history:
   event: repository_created
 - date: '2026-11-24'
   event: catalog_seen
+- date: '2026-12-27'
+  utc: '2026-12-27T12:50:14.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/netprojects/Qwen3.8-27B-pi-adapted-GGUF
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

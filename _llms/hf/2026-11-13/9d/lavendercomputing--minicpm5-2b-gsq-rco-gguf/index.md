@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-11-13","event":"repository_created","utc":"2026-11-13T18:21:24Z"}]
+history: [{"date":"2026-11-13","event":"repository_created","utc":"2026-11-13T18:21:24Z"},{"date":"2026-12-27","utc":"2026-12-27T08:46:46.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/lavendercomputing/MiniCPM5-2B-GSQ-RCO-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-13T18-22-03-146086Z.csv"]
 tags: ["models","catalog"]

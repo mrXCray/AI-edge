@@ -15,7 +15,7 @@ modalities: {"input":[],"output":["embedding"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-11-11","event":"repository_created","utc":"2026-11-11T07:57:17Z"}]
+history: [{"date":"2026-11-11","event":"repository_created","utc":"2026-11-11T07:57:17Z"},{"date":"2026-12-21","utc":"2026-12-21T10:48:44.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/kkt94/Llama-V-JEPA-LM-Qwen3-4B","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-11T08-19-57-57061Z.csv"]
 tags: ["models","catalog","weights"]

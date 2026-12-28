@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T18:37:05Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T18:37:05Z"},{"date":"2026-12-21","utc":"2026-12-21T12:15:20.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/huchukato/qwen35-9b-heretic-forge-GGUF","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T19-21-22-174638Z.csv"]
 tags: ["models","catalog","weights"]

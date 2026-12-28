@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["video"]}
 weights: ["safetensors"]
 base_model: "MiniMaxAI/MiniMax-H3"
 license: null
-history: [{"date":"2026-10-28","event":"repository_created","utc":"2026-10-28T05:47:33Z"}]
+history: [{"date":"2026-10-28","event":"repository_created","utc":"2026-10-28T05:47:33Z"},{"date":"2026-12-27","utc":"2026-12-27T09:04:48.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/ibyteohdear/10Eros-Max-Transformer_8stepTURBO_beta7_VBVR_FUSED","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-28T06-18-58-506952Z.csv"]
 tags: ["models","catalog","weights"]

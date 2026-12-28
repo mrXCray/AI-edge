@@ -24,6 +24,10 @@ history:
   event: repository_created
 - date: '2026-12-16'
   event: catalog_seen
+- date: '2026-12-24'
+  utc: '2026-12-24T11:48:47.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/Trelis/speaker-separation-1
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/speech.csv

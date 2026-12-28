@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf","safetensors"]
 base_model: "Qwen/Qwen3.5-4B"
 license: "apache-2.0"
-history: [{"date":"2026-11-28","event":"repository_created","utc":"2026-11-28T22:53:26Z"}]
+history: [{"date":"2026-11-28","event":"repository_created","utc":"2026-11-28T22:53:26Z"},{"date":"2026-12-25","utc":"2026-12-25T22:33:09.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/sidhrth/BI-1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-28T23-19-09-773152Z.csv"]
 tags: ["models","catalog","weights"]

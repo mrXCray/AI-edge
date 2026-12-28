@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["gguf"]
 base_model: "master-is-six/Jumping-Omni-Qwen3.5-9B-Uncensored"
 license: null
-history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T00:33:16Z"}]
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T00:33:16Z"},{"date":"2026-12-25","utc":"2026-12-25T06:28:41.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/master-is-six/QunYou-Qwen3.5-9B-Uncensored-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-11T01-19-58-628769Z.csv"]
 tags: ["models","catalog","nsfw","multimodal","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "Qwen/Qwen3.5-35B-A3B"
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T23:51:38Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T23:51:38Z"},{"date":"2026-12-22","utc":"2026-12-22T15:48:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/ZHICHENG7/ZeroMod-v5-GGUF","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T00-20-31-074671Z.csv"]
 tags: ["models","catalog","weights"]

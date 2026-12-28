@@ -3755,3 +3755,42 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zyf265600/smollm2-finetuned-chat-instruct-full](88/zyf265600--smollm2-finetuned-chat-instruct-full/index.md)
 - [zyf265600/smollm2-finetuned-chat-instruct-lora-adapters](d2/zyf265600--smollm2-finetuned-chat-instruct-lora-adapters/index.md) · LoRA
 - [ZYuC2002/distilbert-fakenews](71/zyuc2002--distilbert-fakenews/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 36 новых карточек
+
+- [777Jack777/Loras](11/777jack777--loras/index.md)
+- [ahrazzle/Aletheia-HarnessOracle-INT8-mlabs](d7/ahrazzle--aletheia-harnessoracle-int8-mlabs/index.md)
+- [ahrazzle/Aletheia-HomingCX-INT8-mlabs](9e/ahrazzle--aletheia-homingcx-int8-mlabs/index.md)
+- [ahrazzle/Aletheia-LeanTriage-INT8-mlabs](fc/ahrazzle--aletheia-leantriage-int8-mlabs/index.md)
+- [ahrazzle/Aletheia-OperatorFingerprint-INT8-mlabs](dc/ahrazzle--aletheia-operatorfingerprint-int8-mlabs/index.md)
+- [ahrazzle/Aletheia-SteelmanLens-INT8-mlabs](94/ahrazzle--aletheia-steelmanlens-int8-mlabs/index.md)
+- [ahrazzle/Aletheia-VacuityRadar-INT8-mlabs](77/ahrazzle--aletheia-vacuityradar-int8-mlabs/index.md)
+- [alistair93/asd1](ef/alistair93--asd1/index.md)
+- [amrabbs/lmd-ecl-thesis](8e/amrabbs--lmd-ecl-thesis/index.md)
+- [danieltyukov/piper-nl-cml496](48/danieltyukov--piper-nl-cml496/index.md)
+- [eppingt/Valrico-400M-v4](03/eppingt--valrico-400m-v4/index.md)
+- [esacodeorg/reco-fon](cc/esacodeorg--reco-fon/index.md)
+- [hakim32/torq-1b-checkpoints](9b/hakim32--torq-1b-checkpoints/index.md)
+- [jibaoyuan/GraSLA-Models](d3/jibaoyuan--grasla-models/index.md)
+- [kapturecx/Kalam-tiny](1d/kapturecx--kalam-tiny/index.md)
+- [KaranDevda/samjho-1.5b](82/karandevda--samjho-1.5b/index.md) · LORA
+- [KdaiP/BertVITS2pp_pretrained](02/kdaip--bertvits2pp_pretrained/index.md)
+- [Linkup-Platform/linkup-racine-base](5b/linkup-platform--linkup-racine-base/index.md)
+- [Linkup-Platform/linkup-racine-base-xs](1f/linkup-platform--linkup-racine-base-xs/index.md)
+- [meangrinch/rfdetr-seg-2xlarge-comic-layout](a1/meangrinch--rfdetr-seg-2xlarge-comic-layout/index.md)
+- [Netra-Lab/Netra-FAS](de/netra-lab--netra-fas/index.md)
+- [oddadmix/tiny-voca-persian](fb/oddadmix--tiny-voca-persian/index.md)
+- [omlab/VLX-Decide-1.0-27B](ea/omlab--vlx-decide-1.0-27b/index.md)
+- [Onrulin/Jezdec-small](fe/onrulin--jezdec-small/index.md)
+- [Robbyant-Research/DreamTamer](d2/robbyant-research--dreamtamer/index.md) · LORA
+- [Songyao-Jin/less-fusion-pi05-robotwin-dense](9b/songyao-jin--less-fusion-pi05-robotwin-dense/index.md)
+- [tablinum/Moon-Beam-2-8B-A1B-GGUF-Preview-Checkpoint-1](25/tablinum--moon-beam-2-8b-a1b-gguf-preview-checkpoint-1/index.md)
+- [wesjos/Anima-SexyFeet-Lora](71/wesjos--anima-sexyfeet-lora/index.md) · LORA
+- [Xylolabs/gemma-4-E2B-it-MLX-4bit](6c/xylolabs--gemma-4-e2b-it-mlx-4bit/index.md)
+- [YeyingLab/UnboundRun](82/yeyinglab--unboundrun/index.md)
+- [zai-org/GLM-5.4-BF16](1a/zai-org--glm-5.4-bf16/index.md)
+- [zai-org/GLM-5.4-FP8](7e/zai-org--glm-5.4-fp8/index.md)
+- [zerob0192/du_102](1f/zerob0192--du_102/index.md)
+- [zerob0192/du_153](64/zerob0192--du_153/index.md)
+- [zerob0192/du_204](fe/zerob0192--du_204/index.md)
+- [zerob0192/du_51](6e/zerob0192--du_51/index.md)

@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: []
 base_model: "immiq/Qwen3.8-Flash-Next-Abliterated-BF16"
 license: null
-history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T20:23:52Z"}]
+history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T20:23:52Z"},{"date":"2026-12-26","utc":"2026-12-26T04:38:55.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/karwin7664/Qwen3.8-Flash-Next-Abliterated-BF16-FITQ-80G-256k-bf16kv","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-12T21-20-17-59384Z.csv"]
 tags: ["models","catalog","multimodal"]

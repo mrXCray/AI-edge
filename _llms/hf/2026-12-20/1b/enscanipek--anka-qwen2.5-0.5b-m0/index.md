@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-20/1b/enscanipek--anka-qwen2.5-0.5b-m0"
+title: "ANKA-Qwen2.5-0.5B-M0"
+name: "ANKA-Qwen2.5-0.5B-M0"
+author: "enscanipek"
+author_role: "repository_owner"
+hf_id: "enscanipek/ANKA-Qwen2.5-0.5B-M0"
+info_url: "https://huggingface.co/enscanipek/ANKA-Qwen2.5-0.5B-M0"
+research: []
+repositories: ["https://huggingface.co/enscanipek/ANKA-Qwen2.5-0.5B-M0"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "Qwen/Qwen2.5-0.5B"
+license: null
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T15:48:19.000Z"},{"date":"2026-12-20","utc":"2026-12-20T21:34:55.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/enscanipek/ANKA-Qwen2.5-0.5B-M0","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# ANKA-Qwen2.5-0.5B-M0
+
+Генерация текста · 2026-12-20 · enscanipek
+
+[Карточка и README](https://huggingface.co/enscanipek/ANKA-Qwen2.5-0.5B-M0) · [Файлы](https://huggingface.co/enscanipek/ANKA-Qwen2.5-0.5B-M0/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-20T21:34:55.000Z. Состав изменений не установлен.

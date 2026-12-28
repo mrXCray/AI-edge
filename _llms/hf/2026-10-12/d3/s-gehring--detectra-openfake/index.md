@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["labels"]}
 weights: ["onnx"]
 base_model: "TensorFold/detectra-v1"
 license: null
-history: [{"date":"2026-10-12","event":"repository_created","utc":"2026-10-12T11:39:41Z"}]
+history: [{"date":"2026-10-12","event":"repository_created","utc":"2026-10-12T11:39:41Z"},{"date":"2026-12-26","utc":"2026-12-26T20:39:06.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/s-gehring/detectra-openfake","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-12T12-19-57-583048Z.csv"]
 tags: ["models","catalog","weights"]

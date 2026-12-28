@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: "nvidia/GR00T-N1.7-3B"
 license: "other"
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T13:22:15Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T13:22:15Z"},{"date":"2026-12-20","utc":"2026-12-20T22:07:32.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/HYHero/sgeai-1213-gr00t-n17-lid-v4","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T14-19-44-166092Z.csv"]
 tags: ["models","catalog","weights"]

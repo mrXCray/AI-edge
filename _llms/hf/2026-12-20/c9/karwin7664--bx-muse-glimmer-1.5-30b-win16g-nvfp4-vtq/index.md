@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "meta-models/Muse-Glimmer-1.5-30B-NVFP4"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T04:38:55Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T04:38:55Z"},{"date":"2026-12-26","utc":"2026-12-26T04:38:25.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/karwin7664/BX-Muse-Glimmer-1.5-30B-Win16G-NVFP4-VTQ","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T05-19-18-375463Z.csv"]
 tags: ["models","catalog","weights"]

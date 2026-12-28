@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "sergiogmn/Muse-Glimmer-1.5-30B-Cyber"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T18:12:14Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T18:12:14Z"},{"date":"2026-12-20","utc":"2026-12-20T22:04:23.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/sergiogmn/Muse-Glimmer-1.5-30B-Cyber-MLX-4bit","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T18-19-15-910658Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

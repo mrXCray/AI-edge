@@ -15,7 +15,7 @@ modalities: {"input":[],"output":["embedding"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-07","event":"repository_created","utc":"2026-12-07T05:05:18Z"}]
+history: [{"date":"2026-12-07","event":"repository_created","utc":"2026-12-07T05:05:18Z"},{"date":"2026-12-26","utc":"2026-12-26T10:21:22.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Xylolabs/granite-embedding-748m-vision-r2-MLX-4bit","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-07T05-18-53-165437Z.csv"]
 tags: ["models","catalog","weights"]

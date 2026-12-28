@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: []
 base_model: "Qwen/Qwen4-35B-A3B"
 license: null
-history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T19:55:19Z"}]
+history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T19:55:19Z"},{"date":"2026-12-24","utc":"2026-12-24T17:55:25.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/WarlaxZ/Qwen4-35B-A3B-NInfer-V100","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-04T20-19-12-475975Z.csv"]
 tags: ["models","catalog","multimodal"]

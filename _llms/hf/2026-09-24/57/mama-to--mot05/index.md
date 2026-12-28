@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-09-24","event":"repository_created","utc":"2026-09-24T23:37:45Z"}]
+history: [{"date":"2026-09-24","event":"repository_created","utc":"2026-09-24T23:37:45Z"},{"date":"2026-12-26","utc":"2026-12-26T18:32:25.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/mama-to/mot05","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-25T00-19-17-084164Z.csv"]
 tags: ["models","catalog"]

@@ -3042,3 +3042,28 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zyxtai/act-green-block-merged-50k](7b/zyxtai--act-green-block-merged-50k/index.md)
 - [zyxtai/diffusion-green-block-merged-40k](d4/zyxtai--diffusion-green-block-merged-40k/index.md)
 - [zyxtai/diffusion-green-block-merged-50k](f7/zyxtai--diffusion-green-block-merged-50k/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 22 новых карточек
+
+- [AMAImedia/NOESIS-App-Telephone](37/amaimedia--noesis-app-telephone/index.md)
+- [arvedo/Nemotron-3.5-Bolt-E4B-NVFP4-VisionAudio-GGUF](69/arvedo--nemotron-3.5-bolt-e4b-nvfp4-visionaudio-gguf/index.md)
+- [AXERA-TECH/Qwen3-TTS-0.6B-AX8860-llama.cpp](5f/axera-tech--qwen3-tts-0.6b-ax8860-llama.cpp/index.md)
+- [AXERA-TECH/Qwen3-TTS-1.7B-AX8860-llama.cpp](00/axera-tech--qwen3-tts-1.7b-ax8860-llama.cpp/index.md)
+- [codeShare/kromoss-lora-exports](99/codeshare--kromoss-lora-exports/index.md) · LORA
+- [cql33/L2T-72B](49/cql33--l2t-72b/index.md)
+- [decisionmodels/REAX-1.3](55/decisionmodels--reax-1.3/index.md)
+- [geodesic-research/vea_study_30b_filtered_base_unfiltered_sft](6f/geodesic-research--vea_study_30b_filtered_base_unfiltered_sft/index.md)
+- [geodesic-research/vea_study_30b_unfiltered_base_filtered_sft](d9/geodesic-research--vea_study_30b_unfiltered_base_filtered_sft/index.md)
+- [ibyteohdear/10Eros-Max-Transformer_hybrid_beta5](18/ibyteohdear--10eros-max-transformer_hybrid_beta5/index.md)
+- [mazz92/mazz-models](58/mazz92--mazz-models/index.md)
+- [ogmel/vllm-qwen4](56/ogmel--vllm-qwen4/index.md)
+- [Privoid-ai/Privoid-Commerce-Qwen3-4B](73/privoid-ai--privoid-commerce-qwen3-4b/index.md) · LORA
+- [Privoid-ai/Privoid-Parse-FinTables](77/privoid-ai--privoid-parse-fintables/index.md) · LORA
+- [Privoid-ai/Privoid-Tool-Qwen3-4B](4b/privoid-ai--privoid-tool-qwen3-4b/index.md) · LORA
+- [SaintsStudios/Mirror_AI_TUM](36/saintsstudios--mirror_ai_tum/index.md)
+- [Thox-ai/ThoxDecide-3B](54/thox-ai--thoxdecide-3b/index.md)
+- [Thox-ai/ThoxImage-Air](36/thox-ai--thoximage-air/index.md)
+- [Thox-ai/ThoxImage-Clip](5a/thox-ai--thoximage-clip/index.md)
+- [Thox-ai/ThoxImage-Key](15/thox-ai--thoximage-key/index.md)
+- [Thox-ai/ThoxImage-Mini](bd/thox-ai--thoximage-mini/index.md)
+- [Thox-ai/ThoxOpen-7B-Heretic](44/thox-ai--thoxopen-7b-heretic/index.md)

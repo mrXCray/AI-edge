@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["gguf"]
 base_model: "Qwen/Qwen3.5-4B"
 license: "apache-2.0"
-history: [{"date":"2026-11-28","event":"repository_created","utc":"2026-11-28T08:04:20Z"}]
+history: [{"date":"2026-11-28","event":"repository_created","utc":"2026-11-28T08:04:20Z"},{"date":"2026-12-26","utc":"2026-12-26T22:59:00.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/jamesedit/qwen35-4b-remotion-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-28T08-21-24-501721Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

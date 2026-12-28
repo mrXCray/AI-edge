@@ -3433,3 +3433,14 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zyxtai/act-adamerge-60k](75/zyxtai--act-adamerge-60k/index.md)
 - [zyxtai/act-adamerge-70k](4c/zyxtai--act-adamerge-70k/index.md)
 - [zzssxxcc/parakeet-unified-en-0.6b-onnx](5e/zzssxxcc--parakeet-unified-en-0.6b-onnx/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 8 новых карточек
+
+- [kieltech-models/Kiel-2.5-Poly](09/kieltech-models--kiel-2.5-poly/index.md)
+- [kieltech-models/Kiel-3-Poly](13/kieltech-models--kiel-3-poly/index.md)
+- [Metabaron6/IronJean-v2-ModernBERT-WAF](5a/metabaron6--ironjean-v2-modernbert-waf/index.md)
+- [peelsa/phi-4-reasoning-plus-ablit](20/peelsa--phi-4-reasoning-plus-ablit/index.md)
+- [ReDiverse/ReDiverse](7b/rediverse--rediverse/index.md) · LORA
+- [WaveCut/gemma-4-26B-A4B-it-QAT-Q4_0-MTP-NInfer-all](5b/wavecut--gemma-4-26b-a4b-it-qat-q4_0-mtp-ninfer-all/index.md)
+- [WaveCut/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP-NInfer-all](18/wavecut--gemma4-26b-a4b-qat-uncensored-hauhaucs-balanced-mtp-ninfer-all/index.md)
+- [Xnhyacinth/LongWorld-Checkpoints](f4/xnhyacinth--longworld-checkpoints/index.md)

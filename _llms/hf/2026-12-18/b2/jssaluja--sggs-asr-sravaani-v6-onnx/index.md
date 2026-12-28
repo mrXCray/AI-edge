@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["text"]}
 weights: ["onnx"]
 base_model: "jssaluja/sravaani-sggs-v5-augkirtan-avg-a75"
 license: null
-history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T00:18:55Z"}]
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T00:18:55Z"},{"date":"2026-12-27","utc":"2026-12-27T09:12:33.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/jssaluja/sggs-asr-sravaani-v6-onnx","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-18T00-20-43-3333Z.csv"]
 tags: ["models","catalog","weights"]

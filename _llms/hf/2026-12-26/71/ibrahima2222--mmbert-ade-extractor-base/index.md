@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-26/71/ibrahima2222--mmbert-ade-extractor-base"
+title: "mmbert-ade-extractor-base"
+name: "mmbert-ade-extractor-base"
+author: "ibrahima2222"
+author_role: "repository_owner"
+hf_id: "ibrahima2222/mmbert-ade-extractor-base"
+info_url: "https://huggingface.co/ibrahima2222/mmbert-ade-extractor-base"
+research: []
+repositories: ["https://huggingface.co/ibrahima2222/mmbert-ade-extractor-base"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация токенов"
+modalities: {"input":["text"],"output":["labels"]}
+weights: ["onnx","safetensors"]
+base_model: "jhu-clsp/mmBERT-base"
+license: "apache-2.0"
+history: [{"date":"2026-12-26","event":"repository_created","utc":"2026-12-26T04:30:49.000Z"},{"date":"2026-12-26","utc":"2026-12-26T05:08:37.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/ibrahima2222/mmbert-ade-extractor-base","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-26T05-21-32-95617Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# mmbert-ade-extractor-base
+
+Классификация токенов · 2026-12-26 · ibrahima2222
+
+[Карточка и README](https://huggingface.co/ibrahima2222/mmbert-ade-extractor-base) · [Файлы](https://huggingface.co/ibrahima2222/mmbert-ade-extractor-base/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-26T05:08:37.000Z. Состав изменений не установлен.

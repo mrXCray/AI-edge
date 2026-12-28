@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "skt/A.X-4.0-Light"
 license: null
-history: [{"date":"2026-12-02","event":"repository_created","utc":"2026-12-02T05:16:11Z"}]
+history: [{"date":"2026-12-02","event":"repository_created","utc":"2026-12-02T05:16:11Z"},{"date":"2026-12-24","utc":"2026-12-24T23:36:19.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/mobilint/A.X-4.0-Light-Batch16-aries-rb","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-02T05-19-47-31181Z.csv"]
 tags: ["models","catalog","weights"]

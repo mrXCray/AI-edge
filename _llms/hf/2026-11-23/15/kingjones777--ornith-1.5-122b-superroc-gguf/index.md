@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-11-23","event":"repository_created","utc":"2026-11-23T08:33:55Z"}]
+history: [{"date":"2026-11-23","event":"repository_created","utc":"2026-11-23T08:33:55Z"},{"date":"2026-12-27","utc":"2026-12-27T05:29:32.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/kingjones777/Ornith-1.5-122B-SuperRoc-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-23T09-19-36-933048Z.csv"]
 tags: ["models","catalog"]

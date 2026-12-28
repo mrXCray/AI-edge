@@ -3271,3 +3271,15 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zuliaio/coderankembed-onnx](f8/zuliaio--coderankembed-onnx/index.md)
 - [ZUO66/pi05-r1lite-microwave](80/zuo66--pi05-r1lite-microwave/index.md)
 - [zveloxy/Veloxy-Flash-15B-Faz12-LoRA](fb/zveloxy--veloxy-flash-15b-faz12-lora/index.md) · LoRA
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 9 новых карточек
+
+- [Arko007/Zenyx-Mini-Base](1b/arko007--zenyx-mini-base/index.md)
+- [geodesic-research/vea_study_30b_filtered_base_filtered_sft](36/geodesic-research--vea_study_30b_filtered_base_filtered_sft/index.md)
+- [GlaucomaDetector/ModelsForGlaucomaDetection](ad/glaucomadetector--modelsforglaucomadetection/index.md)
+- [himankhanda/flint-bert-base-no_kd](c6/himankhanda--flint-bert-base-no_kd/index.md)
+- [kieltech-models/kiel-3.2-Omni](39/kieltech-models--kiel-3.2-omni/index.md)
+- [Privoid-ai/Privoid-Redact-4B-GGUF](63/privoid-ai--privoid-redact-4b-gguf/index.md)
+- [ryangdev/kenbunshoku-onepiece](cc/ryangdev--kenbunshoku-onepiece/index.md)
+- [TeskesLab/Liberation-Qwen3-8B](24/teskeslab--liberation-qwen3-8b/index.md)
+- [Xgxx00200/DenseHap](9f/xgxx00200--densehap/index.md)

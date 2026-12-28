@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors","gguf"]
 base_model: "Qwen/Qwen3-4B-Instruct-2507"
 license: null
-history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T16:28:55Z"}]
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T16:28:55Z"},{"date":"2026-12-24","utc":"2026-12-24T04:03:49.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/smjeong88/ko-toolcall-4b","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-18T17-21-29-417295Z.csv"]
 tags: ["models","catalog","lora","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:45:32Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:45:32Z"},{"date":"2026-12-26","utc":"2026-12-26T19:53:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/felsager/fineart_nist_v5_bs16_lr01_progress_other0","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T20-19-33-52012Z.csv"]
 tags: ["models","catalog","weights"]

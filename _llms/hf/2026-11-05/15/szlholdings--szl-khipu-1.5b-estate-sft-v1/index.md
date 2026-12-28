@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: "SZLHOLDINGS/SZL-Khipu-1.5B"
 license: null
-history: [{"date":"2026-11-05","event":"repository_created","utc":"2026-11-05T04:18:41Z"}]
+history: [{"date":"2026-11-05","event":"repository_created","utc":"2026-11-05T04:18:41Z"},{"date":"2026-12-21","utc":"2026-12-21T19:16:17.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/SZLHOLDINGS/SZL-Khipu-1.5B-estate-sft-v1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-05T04-19-13-099527Z.csv"]
 tags: ["models","catalog"]

@@ -3938,3 +3938,11 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ztor2/jerboa-base](e8/ztor2--jerboa-base/index.md)
 - [ZZW-Echo/ppo-LunarLander-v3](ef/zzw-echo--ppo-lunarlander-v3/index.md)
 - [Zzzzfrym/Vital](b2/zzzzfrym--vital/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 5 новых карточек
+
+- [Arko007/Zenyx-MCEN-Delta-Mamba](3f/arko007--zenyx-mcen-delta-mamba/index.md)
+- [fudan-generative-ai/Qwen3.8-27B-REMORY-1.9B](72/fudan-generative-ai--qwen3.8-27b-remory-1.9b/index.md)
+- [KOHENOOR-AI/kai-lite1](0e/kohenoor-ai--kai-lite1/index.md)
+- [peasantsmith/GLM-5.3-Flash-Maya-GGUF](d2/peasantsmith--glm-5.3-flash-maya-gguf/index.md)
+- [Wilhelmlab/dlomix-prosit-intensity-cid](6c/wilhelmlab--dlomix-prosit-intensity-cid/index.md)

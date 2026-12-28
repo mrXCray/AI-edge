@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "xiaomi-research/Xiaomi-OCR-0"
 license: null
-history: [{"date":"2026-11-23","event":"repository_created","utc":"2026-11-23T15:25:00Z"}]
+history: [{"date":"2026-11-23","event":"repository_created","utc":"2026-11-23T15:25:00Z"},{"date":"2026-12-22","utc":"2026-12-22T09:57:52.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Lucasgitguy-co/Xiaomi-OCR-0-Mirage-MLX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-23T16-19-42-815647Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

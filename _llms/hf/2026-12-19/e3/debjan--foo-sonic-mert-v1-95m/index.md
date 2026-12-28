@@ -15,7 +15,7 @@ modalities: {"input":[],"output":["embedding"]}
 weights: ["onnx"]
 base_model: null
 license: "cc-by-nc-4.0"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T20:13:54Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T20:13:54Z"},{"date":"2026-12-21","utc":"2026-12-21T00:03:54.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/debjan/foo-sonic-mert-v1-95m","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T20-19-33-52012Z.csv"]
 tags: ["models","catalog","weights"]

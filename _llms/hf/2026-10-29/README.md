@@ -3800,3 +3800,21 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zycalice/Qwen2.5-32B-Instruct_finance_all_resp_5e-06_ep3](01/zycalice--qwen2.5-32b-instruct_finance_all_resp_5e-06_ep3/index.md)
 - [ZZGGZZ/Qwen3-0.6B](47/zzggzz--qwen3-0.6b/index.md)
 - [Zzxxxxxxxx/LDiP](46/zzxxxxxxxx--ldip/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 15 новых карточек
+
+- [AXERA-TECH/Qwen3.8-27B-AX8860-llama.cpp](ec/axera-tech--qwen3.8-27b-ax8860-llama.cpp/index.md)
+- [ExclusiveMoviesOfficial/Mistral-Large-4-1T-A52B](08/exclusivemoviesofficial--mistral-large-4-1t-a52b/index.md)
+- [jcartu/WARMIND-1017](08/jcartu--warmind-1017/index.md)
+- [Lego-X/LegoReview-35B-A3B](ad/lego-x--legoreview-35b-a3b/index.md)
+- [Litap007/indic-citizen-information-board-pmgsy-florence2-lora](ad/litap007--indic-citizen-information-board-pmgsy-florence2-lora/index.md) · LORA
+- [nonsodev/flood-street](24/nonsodev--flood-street/index.md)
+- [ProKope-AI/ProKope-4B-Eagle-Eye](51/prokope-ai--prokope-4b-eagle-eye/index.md)
+- [stdlogits/rs-lenses-qwen3](3f/stdlogits--rs-lenses-qwen3/index.md)
+- [Thox-ai/ThoxAir-0.5B-Merged](3c/thox-ai--thoxair-0.5b-merged/index.md)
+- [Thox-ai/ThoxMini-Phi4Mini-Merged](6a/thox-ai--thoxmini-phi4mini-merged/index.md)
+- [Thox-ai/ThoxPhi-3.8B](29/thox-ai--thoxphi-3.8b/index.md)
+- [Thox-ai/ThoxQwen2.5-0.5B](3b/thox-ai--thoxqwen2.5-0.5b/index.md)
+- [WhissleAI/1step-omni-tagger](9c/whissleai--1step-omni-tagger/index.md)
+- [xv0y5ncu/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GLQ-trellis-3inst-3bpw](b5/xv0y5ncu--nvidia-nemotron-3.5-super-vl-120b-a12b-glq-trellis-3inst-3bpw/index.md)
+- [xv0y5ncu/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GLQ-trellis-3inst-4bpw](d7/xv0y5ncu--nvidia-nemotron-3.5-super-vl-120b-a12b-glq-trellis-3inst-4bpw/index.md)

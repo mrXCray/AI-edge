@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["video"]}
 weights: []
 base_model: null
 license: "mit"
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T09:25:04Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T09:25:04Z"},{"date":"2026-12-24","utc":"2026-12-24T01:28:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/beatapi/Muse-Video-2-API","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T10-19-05-887608Z.csv"]
 tags: ["models","catalog"]

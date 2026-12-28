@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T19:05:08Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T19:05:08Z"},{"date":"2026-12-26","utc":"2026-12-26T14:29:01.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/shardiolabs/Nemotron-Labs-Cascade-3-30B-A3B-NVFP4","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T19-20-44-670803Z.csv"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "Reson8/Rumble-2-Flash"
 license: null
-history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T06:10:24Z"}]
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T06:10:24Z"},{"date":"2026-12-22","utc":"2026-12-22T10:02:33.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Lucasgitguy-co/Rumble-2.1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T06-22-00-663096Z.csv"]
 tags: ["models","catalog","lora","weights"]

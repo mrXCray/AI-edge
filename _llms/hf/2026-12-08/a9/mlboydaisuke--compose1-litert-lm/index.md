@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: "opencompose/compose1"
 license: "apache-2.0"
-history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T03:28:53Z"}]
+history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T03:28:53Z"},{"date":"2026-12-24","utc":"2026-12-24T16:56:31.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/mlboydaisuke/compose1-LiteRT-LM","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-08T04-19-07-660281Z.csv"]
 tags: ["models","catalog"]

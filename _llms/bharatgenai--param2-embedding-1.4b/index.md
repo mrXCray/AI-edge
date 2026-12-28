@@ -29,6 +29,10 @@ history:
 - date: '2026-12-15'
   event: related_publication
   note: articles/2026/param2.md
+- date: '2026-12-26'
+  utc: '2026-12-26T12:14:53.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/bharatgenai/Param2-Embedding-1.4B
 tags:

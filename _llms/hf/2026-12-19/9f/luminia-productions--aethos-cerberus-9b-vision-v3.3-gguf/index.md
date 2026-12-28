@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["gguf"]
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:10:42Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:10:42Z"},{"date":"2026-12-25","utc":"2026-12-25T15:43:18.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/Luminia-productions/AETHOS-Cerberus-9B-Vision-v3.3-GGUF","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T19-21-22-174638Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

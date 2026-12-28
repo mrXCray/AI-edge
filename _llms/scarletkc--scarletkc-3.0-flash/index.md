@@ -25,6 +25,10 @@ history:
   event: repository_created
 - date: '2026-12-06'
   event: catalog_seen
+- date: '2026-12-26'
+  utc: '2026-12-26T15:15:09.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/ScarletKc/ScarletKc-3.0-Flash
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

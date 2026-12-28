@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["pytorch"]
 base_model: null
 license: "mit"
-history: [{"date":"2026-11-14","event":"repository_created","utc":"2026-11-14T06:58:17Z"}]
+history: [{"date":"2026-11-14","event":"repository_created","utc":"2026-11-14T06:58:17Z"},{"date":"2026-12-22","utc":"2026-12-22T07:42:10.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/brunojtfernandes/PILAR","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-14T07-21-01-383008Z.csv"]
 tags: ["models","catalog","weights"]

@@ -3733,3 +3733,14 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zveloxy/Veloxy-Flash-15B-GGUF](74/zveloxy--veloxy-flash-15b-gguf/index.md)
 - [zveloxy/Veloxy-Flash-15B-i1-GGUF](90/zveloxy--veloxy-flash-15b-i1-gguf/index.md)
 - [zvisser5/deit-matching](8c/zvisser5--deit-matching/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 8 новых карточек
+
+- [DanielSunYuan/atlas-tree-crowns-dinov3](1b/danielsunyuan--atlas-tree-crowns-dinov3/index.md)
+- [ficwm-team/alfworld-qwen2.5-1.5b-sft_il_sweep_19392](04/ficwm-team--alfworld-qwen2.5-1.5b-sft_il_sweep_19392/index.md)
+- [fudan-generative-ai/GLM-5.3-Flash-REMORY-1.24B](2a/fudan-generative-ai--glm-5.3-flash-remory-1.24b/index.md)
+- [langskill/langskill-policies](88/langskill--langskill-policies/index.md)
+- [langskill/langskill-tokenizers](b8/langskill--langskill-tokenizers/index.md)
+- [seslen-tr/seslen-tts](ee/seslen-tr--seslen-tts/index.md)
+- [Wilhelmlab/dlomix-prosit-intensity-hcd](c5/wilhelmlab--dlomix-prosit-intensity-hcd/index.md)
+- [ZhangYiqian/Active_Coding_Agent_ckps](c4/zhangyiqian--active_coding_agent_ckps/index.md)

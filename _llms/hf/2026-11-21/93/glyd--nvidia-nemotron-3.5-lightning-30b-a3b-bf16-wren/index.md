@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
 license: null
-history: [{"date":"2026-11-21","event":"repository_created","utc":"2026-11-21T18:48:54Z"}]
+history: [{"date":"2026-11-21","event":"repository_created","utc":"2026-11-21T18:48:54Z"},{"date":"2026-12-24","utc":"2026-12-24T19:25:36.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/glyd/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16-wren","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-21T19-18-52-345555Z.csv"]
 tags: ["models","catalog","weights"]

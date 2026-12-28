@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-10-12","event":"repository_created","utc":"2026-10-12T00:02:30Z"}]
+history: [{"date":"2026-10-12","event":"repository_created","utc":"2026-10-12T00:02:30Z"},{"date":"2026-12-22","utc":"2026-12-22T19:51:28.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/ProKope-AI/ProKope-421M-8K","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-12T00-19-48-836993Z.csv"]
 tags: ["models","catalog","weights"]

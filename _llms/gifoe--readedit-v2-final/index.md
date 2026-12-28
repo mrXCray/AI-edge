@@ -20,6 +20,10 @@ weights: []
 history:
 - date: '2026-12-19'
   event: repository_created
+- date: '2026-12-24'
+  utc: '2026-12-24T16:12:19.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/gifoe/ReadEdit-v2-Final
 - https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T18-21-33-786638Z.csv

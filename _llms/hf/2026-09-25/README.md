@@ -3270,3 +3270,13 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zwh20081/hoi4-jevai](ec/zwh20081--hoi4-jevai/index.md)
 - [zxcgvbgfdg/MyAwesomeModel-TestRepo](3f/zxcgvbgfdg--myawesomemodel-testrepo/index.md)
 - [zyhovo/MyAwesomeModel-TestRepo](af/zyhovo--myawesomemodel-testrepo/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 7 новых карточек
+
+- [abliterant/Qwen3.8-27B-RANA-abliterated](a9/abliterant--qwen3.8-27b-rana-abliterated/index.md)
+- [abliterant/Qwen3.8-27B-RANA-abliterated-FP8](23/abliterant--qwen3.8-27b-rana-abliterated-fp8/index.md)
+- [BlairQ/qwen3.8_27b_idiotSavant_sm_86](16/blairq--qwen3.8_27b_idiotsavant_sm_86/index.md)
+- [BlairQ/qwen3.8_27b_idiotSavant_sm_86_dflash2](9d/blairq--qwen3.8_27b_idiotsavant_sm_86_dflash2/index.md)
+- [JujoHotaru/anima_lora](97/jujohotaru--anima_lora/index.md) · LORA
+- [trymirai/Qwen3.8-27B-S-6GiB](a4/trymirai--qwen3.8-27b-s-6gib/index.md)
+- [WaveCut/Qwen3.8-27B-GSQ-RCO-IQ3_S-NInfer-all](b1/wavecut--qwen3.8-27b-gsq-rco-iq3_s-ninfer-all/index.md)

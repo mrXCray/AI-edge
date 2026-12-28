@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["audio"]}
 weights: ["gguf"]
 base_model: "bosonai/higgs-audio-v2-tokenizer"
 license: null
-history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T19:54:39Z"}]
+history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T19:54:39Z"},{"date":"2026-12-22","utc":"2026-12-22T03:57:39.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/ArifiLabs/Higgs-Audio-V2-Codec-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-17T20-20-53-678938Z.csv"]
 tags: ["models","catalog","weights"]

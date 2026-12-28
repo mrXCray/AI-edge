@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "mit"
-history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T04:13:09Z"}]
+history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T04:13:09Z"},{"date":"2026-12-26","utc":"2026-12-26T05:46:22.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/evan1liu/omnicodec-weights","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-12T04-19-44-0502Z.csv"]
 tags: ["models","catalog"]

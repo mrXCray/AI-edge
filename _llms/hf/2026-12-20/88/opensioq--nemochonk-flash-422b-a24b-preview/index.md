@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: []
 base_model: "mistralai/NemoChonk-Flash-422B-A24B-Preview"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T13:12:35Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T13:12:35Z"},{"date":"2026-12-21","utc":"2026-12-21T01:55:08.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/OpenSiOQ/NemoChonk-Flash-422B-A24B-Preview","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T13-21-40-029047Z.csv"]
 tags: ["models","catalog","multimodal"]

@@ -3140,3 +3140,33 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ZwannFrederick/Gemma-4-26B-A4B-QAT-KAT-v1](7e/zwannfrederick--gemma-4-26b-a4b-qat-kat-v1/index.md) · LoRA
 - [ZwannFrederick/Gemma-4-26B-A4B-QAT-Specialist-Cartridges-v1](01/zwannfrederick--gemma-4-26b-a4b-qat-specialist-cartridges-v1/index.md) · LoRA
 - [Zynths/caba-net](80/zynths--caba-net/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 27 новых карточек
+
+- [allenai/vernier](df/allenai--vernier/index.md)
+- [Antinet/remaining-useful-life](11/antinet--remaining-useful-life/index.md)
+- [demystifying-interleave-visual-reasoning/checkpoints](0f/demystifying-interleave-visual-reasoning--checkpoints/index.md)
+- [drprojects/odadi](53/drprojects--odadi/index.md)
+- [facebook/universal-brain-base](ba/facebook--universal-brain-base/index.md)
+- [facebook/universal-brain-small](46/facebook--universal-brain-small/index.md)
+- [facebook/universal-brain-tiny](1b/facebook--universal-brain-tiny/index.md)
+- [facebook/universal-brain-xtiny](44/facebook--universal-brain-xtiny/index.md)
+- [GensPI/Vidu-S3](25/genspi--vidu-s3/index.md)
+- [ibyteohdear/Sulphur-3-I-fuse-twin-turbo](b8/ibyteohdear--sulphur-3-i-fuse-twin-turbo/index.md)
+- [Inferact/GLM-5.4-NVFP4](8c/inferact--glm-5.4-nvfp4/index.md)
+- [KdaiP/BertVITS2pp_finetuned](17/kdaip--bertvits2pp_finetuned/index.md)
+- [kindlingai/amazon-ergo-exlr8-k2-k3-k4](94/kindlingai--amazon-ergo-exlr8-k2-k3-k4/index.md)
+- [mr-andrey-isachenko/Tenet-Inkling-2-Mini-26B-A3B-Unslop-v3-loom](29/mr-andrey-isachenko--tenet-inkling-2-mini-26b-a3b-unslop-v3-loom/index.md)
+- [mr-andrey-isachenko/Tenet-Qwen3.6-35B-A3B-Unslop-v3-loom](ff/mr-andrey-isachenko--tenet-qwen3.6-35b-a3b-unslop-v3-loom/index.md)
+- [NIRVLab/morphbart-repro-ablations](1d/nirvlab--morphbart-repro-ablations/index.md)
+- [patronus-studio/mGLiNERx](7a/patronus-studio--mglinerx/index.md)
+- [patronus-studio/mGLiNERx-big](ad/patronus-studio--mglinerx-big/index.md)
+- [rinaldiden/asmile](16/rinaldiden--asmile/index.md)
+- [shiran-yu/FlowQmap](4f/shiran-yu--flowqmap/index.md)
+- [soumyarupsarkar/Inkling-2-Mini-Derisked-Penance](65/soumyarupsarkar--inkling-2-mini-derisked-penance/index.md) · LORA
+- [ThalisAI/solstice-62m-pixel-art](34/thalisai--solstice-62m-pixel-art/index.md)
+- [WaveCut/Looped-DeepSeek-V4.1-Flash-Adapter-NInfer-all](e5/wavecut--looped-deepseek-v4.1-flash-adapter-ninfer-all/index.md)
+- [WaveCut/Looped-Qwen3.8-Flash-Next-Adapter-NInfer-all](30/wavecut--looped-qwen3.8-flash-next-adapter-ninfer-all/index.md)
+- [X-Humanoid/Pelican-Unify-2.0-Robodojo](34/x-humanoid--pelican-unify-2.0-robodojo/index.md)
+- [Xylolabs/granite-vision-5.0-4b-GGUF](14/xylolabs--granite-vision-5.0-4b-gguf/index.md)
+- [Xylolabs/MobileLLM-R2-2.5B-base-GGUF](a1/xylolabs--mobilellm-r2-2.5b-base-gguf/index.md)

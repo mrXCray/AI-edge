@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-12-02","event":"repository_created","utc":"2026-12-02T16:12:47Z"}]
+history: [{"date":"2026-12-02","event":"repository_created","utc":"2026-12-02T16:12:47Z"},{"date":"2026-12-23","utc":"2026-12-23T12:02:07.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/MamunAktar/gemma-2-2b-layer-12-subspace-aware-sparse-autoencoder","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-02T16-22-34-439881Z.csv"]
 tags: ["models","catalog"]

@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-21/aa/al-mozahem--nlp-08-arabic-topic-finetuned"
+title: "NLP-08-Arabic-Topic-Finetuned"
+name: "NLP-08-Arabic-Topic-Finetuned"
+author: "AL-mozahem"
+author_role: "repository_owner"
+hf_id: "AL-mozahem/NLP-08-Arabic-Topic-Finetuned"
+info_url: "https://huggingface.co/AL-mozahem/NLP-08-Arabic-Topic-Finetuned"
+research: []
+repositories: ["https://huggingface.co/AL-mozahem/NLP-08-Arabic-Topic-Finetuned"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация текста"
+modalities: {"input":["text"],"output":["labels"]}
+weights: ["onnx","safetensors"]
+base_model: "CAMeL-Lab/bert-base-arabic-camelbert-mix"
+license: null
+history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T01:36:34.000Z"},{"date":"2026-12-21","utc":"2026-12-21T01:39:15.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/AL-mozahem/NLP-08-Arabic-Topic-Finetuned","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-21T02-19-29-798463Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# NLP-08-Arabic-Topic-Finetuned
+
+Классификация текста · 2026-12-21 · AL-mozahem
+
+[Карточка и README](https://huggingface.co/AL-mozahem/NLP-08-Arabic-Topic-Finetuned) · [Файлы](https://huggingface.co/AL-mozahem/NLP-08-Arabic-Topic-Finetuned/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-21T01:39:15.000Z. Состав изменений не установлен.

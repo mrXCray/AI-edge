@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen3.5-2B"
 license: null
-history: [{"date":"2026-11-08","event":"repository_created","utc":"2026-11-08T16:34:23Z"}]
+history: [{"date":"2026-11-08","event":"repository_created","utc":"2026-11-08T16:34:23Z"},{"date":"2026-12-23","utc":"2026-12-23T10:17:31.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/joebos/Second-1.0-2B","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-08T17-19-06-098057Z.csv"]
 tags: ["models","catalog","weights"]

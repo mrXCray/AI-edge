@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: "other"
-history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T15:22:25Z"}]
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T15:22:25Z"},{"date":"2026-12-21","utc":"2026-12-21T16:51:47.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/RichardLiu11/qwen3_stage3_experiments","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-18T16-20-04-846013Z.csv"]
 tags: ["models","catalog","weights"]

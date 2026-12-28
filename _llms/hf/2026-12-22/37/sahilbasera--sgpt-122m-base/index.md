@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-22/37/sahilbasera--sgpt-122m-base"
+title: "SGPT-122M-Base"
+name: "SGPT-122M-Base"
+author: "sahilbasera"
+author_role: "repository_owner"
+hf_id: "sahilbasera/SGPT-122M-Base"
+info_url: "https://huggingface.co/sahilbasera/SGPT-122M-Base"
+research: []
+repositories: ["https://huggingface.co/sahilbasera/SGPT-122M-Base"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["pytorch"]
+base_model: null
+license: null
+history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T02:22:19.000Z"},{"date":"2026-12-22","utc":"2026-12-22T02:24:24.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/sahilbasera/SGPT-122M-Base","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-22T03-19-31-116874Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# SGPT-122M-Base
+
+Генерация текста · 2026-12-22 · sahilbasera
+
+[Карточка и README](https://huggingface.co/sahilbasera/SGPT-122M-Base) · [Файлы](https://huggingface.co/sahilbasera/SGPT-122M-Base/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-22T02:24:24.000Z. Состав изменений не установлен.

@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "byjameson/atom-zero-1.5b"
 license: null
-history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T05:18:34Z"}]
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T05:18:34Z"},{"date":"2026-12-24","utc":"2026-12-24T09:29:11.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/byjameson/atom-zero-1.5b-instruction-v9-s23","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-11T05-19-26-260164Z.csv"]
 tags: ["models","catalog","lora","weights"]

@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-23/ed/random-long-int--qwen3.5-4b-xbrl-facts-research"
+title: "qwen3.5-4b-xbrl-facts-research"
+name: "qwen3.5-4b-xbrl-facts-research"
+author: "random-long-int"
+author_role: "repository_owner"
+hf_id: "random-long-int/qwen3.5-4b-xbrl-facts-research"
+info_url: "https://huggingface.co/random-long-int/qwen3.5-4b-xbrl-facts-research"
+research: []
+repositories: ["https://huggingface.co/random-long-int/qwen3.5-4b-xbrl-facts-research"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: []
+base_model: "Qwen/Qwen3.5-4B"
+license: "cc-by-nc-4.0"
+history: [{"date":"2026-12-23","event":"repository_created","utc":"2026-12-23T22:20:43.000Z"},{"date":"2026-12-23","utc":"2026-12-23T22:20:57.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/random-long-int/qwen3.5-4b-xbrl-facts-research","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-23T23-22-35-972364Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","lora"]
+status: "catalog"
+---
+
+# qwen3.5-4b-xbrl-facts-research
+
+Генерация текста · 2026-12-23 · random-long-int
+
+[Карточка и README](https://huggingface.co/random-long-int/qwen3.5-4b-xbrl-facts-research) · [Файлы](https://huggingface.co/random-long-int/qwen3.5-4b-xbrl-facts-research/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-23T22:20:57.000Z. Состав изменений не установлен.

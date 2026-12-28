@@ -3499,3 +3499,18 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zundom/DeepSeek-V4.1-1017-Ablitrated-testmodel](7c/zundom--deepseek-v4.1-1017-ablitrated-testmodel/index.md)
 - [Zyroxx66/Qwen3-0.6B-Somali-CPT](98/zyroxx66--qwen3-0.6b-somali-cpt/index.md)
 - [ZzxxH/PE-AV-Small-ONNX](b4/zzxxh--pe-av-small-onnx/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 12 новых карточек
+
+- [darwinagent/WIA-27B](66/darwinagent--wia-27b/index.md)
+- [darwinagent/WIA-4B](9a/darwinagent--wia-4b/index.md)
+- [darwinagent/WIA-9B](18/darwinagent--wia-9b/index.md)
+- [Hemkesh26/aegis-complaint-classifier](fd/hemkesh26--aegis-complaint-classifier/index.md)
+- [HemmingwayAI/Hemmingway-1.5](65/hemmingwayai--hemmingway-1.5/index.md)
+- [lavendercomputing/Holo4-27B-Abliterix-GSQ-RCO-GGUF](d1/lavendercomputing--holo4-27b-abliterix-gsq-rco-gguf/index.md)
+- [lavendercomputing/Holo4-35B-A3B-Heretic-GSQ-RCO-GGUF](fa/lavendercomputing--holo4-35b-a3b-heretic-gsq-rco-gguf/index.md)
+- [lavendercomputing/LFM2.5-24B-A2B-Heretic-GSQ-RCO-GGUF](49/lavendercomputing--lfm2.5-24b-a2b-heretic-gsq-rco-gguf/index.md)
+- [LiquidAI/LFM3-1.7B-FP8](02/liquidai--lfm3-1.7b-fp8/index.md)
+- [LiquidAI/LFM3-1.7B-NVFP4](eb/liquidai--lfm3-1.7b-nvfp4/index.md)
+- [sihanxu/let-0.37b](3f/sihanxu--let-0.37b/index.md)
+- [sihanxu/let-0.37b-t2i](27/sihanxu--let-0.37b-t2i/index.md)

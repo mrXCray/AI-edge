@@ -16951,5 +16951,715 @@
     "bytes": 13942,
     "basis": "Tencent Hy License 1.0",
     "revision": "e08355106a4203e212bc512c809912a28d2509ff"
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-001.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "f44f0deaca0c17ccb80a56c313afe42f5914ae9d63fcb5a086089186cf4f5407",
+    "bytes": 578329,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 1
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-002.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "274cbd0df5aa720ac530b55cd03fcea0dfb97bc135156af67126fe635900236f",
+    "bytes": 548475,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 2
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-003.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "48aaa112609f85af098b2d8e7c4626bf94999f9652c073c2eeeee47c6a01ea9f",
+    "bytes": 520963,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 3
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-004.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "005ecabf4876e653a27f5da013fc40b061835c28907b1e511299ac822daf8ddb",
+    "bytes": 435756,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 4
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-005.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "fd2fc62e77e2dc5c5fad125fb172989e717871b5e4d96104a30b5c6e6a67813f",
+    "bytes": 459732,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 5
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-006.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "e4bd5c74b1fa34cb4d22486fa46848db36f8436d2b014ad3205465edb1e46d31",
+    "bytes": 405766,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 6
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-007.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "1ce74df245e303d8730c1c7f5cf4a417f544de069c0aaaeeaa2d0c14b622b53f",
+    "bytes": 446727,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 7
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-008.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "9b6da99fb86fa8cea38005ab4ce8d31a3a9e0d364e55aaa66decf7cb61d47475",
+    "bytes": 432901,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 8
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-009.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "65876ce9ff177a82367fbd93444477cc04c80696fc235a7608725a4f6d18c917",
+    "bytes": 415174,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 9
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-010.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "c3abad861aa69e6b8e7046dd47f12694695e88976c83314e990a9e30531bdb86",
+    "bytes": 448685,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 10
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-011.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "3c3feece2376e8de746c6ee9c2e63ecde2f0cf8d9779c5822239c81e39123e4d",
+    "bytes": 423608,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 11
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-012.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "4cee8a4765aea4a955b762b3a9e5e9ed26d5b85898215f289ee69ac2cc7abeaa",
+    "bytes": 409766,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 12
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-013.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "638171a61fddd5fd429ae1f52d959ad37845ee902c09312101da8db2919b93e3",
+    "bytes": 422008,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 13
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-014.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "e8601ab745a328508681cbe399803d37b649d130564423d7ee8f58b6256945d3",
+    "bytes": 423626,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 14
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-015.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "98e5783c57d83c3d84504d5750ce51d49d8020bab489d8ee1df70e97621c0843",
+    "bytes": 416339,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 15
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-016.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "5e7fd56476e3bc76588bb4c0a6f1311f6d2e3cd36680d942bca0eb49d598e8c2",
+    "bytes": 402603,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 16
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-017.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "20e5564c1a75f6232310810fb07ac5792fb14cb69ec175a3c4d9d9ec1d502cf1",
+    "bytes": 453330,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 17
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-018.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "1e21c0a5e3477b52f7052e2bbb40fe0f06e05b9eb286ebaf573b5fd61de276d3",
+    "bytes": 422043,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 18
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-019.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "392adce41cb27f9b29d8b0a1578c4b0fcd8ea48d2ae2679f4f1c227d4a674c42",
+    "bytes": 395585,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 19
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-020.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "fef8bfc2ad5650488e984ffa02022aafa3e4685ced13f535c8ed19aaeda7360a",
+    "bytes": 403951,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 20
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-021.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "62c55c22307e35b83df260ccf7b8ff7d1de8e6d0adab6f1ffe4be0ec6f35df3a",
+    "bytes": 434421,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 21
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-022.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "7e3ad0e8c4b5d98ed11d9dd50f8b7e57f09cb2ef45467f20b8b2ddd74505a9a3",
+    "bytes": 411083,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 22
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-023.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "c39b84df3d478705d3b9db3d8e92e24d17f184ce6dddefeb38a9f6932fe63fcf",
+    "bytes": 414436,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 23
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-024.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "f815ee8b70ef169d2b482f675082236a21342140663e05880d269182b76b4f4a",
+    "bytes": 425610,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 24
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/createdAt-025.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "1eb7ea198480adcfa2772846fe67848edf700a11089a032458c111e58fdcb43f",
+    "bytes": 453320,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 25
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-001.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "298f1cc4e2d0ee5cb0c5550deafe060094ff43efdd29f051fd020bbb6b2d3eca",
+    "bytes": 474035,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 1
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-002.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "e0e935ccb146adf9f15b1716f58d40196805522c750672738b617079c139de3a",
+    "bytes": 536328,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 2
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-003.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "fcc5d882187b564873179bba1b898218896ef6744a91a2443a7307c87a4725f1",
+    "bytes": 550181,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 3
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-004.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "8c000831f550bbbe885c0226c60a890ed1dc6b275ba8939be8756fbc11310122",
+    "bytes": 605940,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 4
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-005.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "4c4f9fe13a826513854765524c9924c182f61acd1fe00a167e77f0ad21f605cd",
+    "bytes": 543619,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 5
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-006.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "7e6bf87d21a015c22083b060d74620e2f1de74fa01ae78a56ae3edb2d5525f27",
+    "bytes": 538848,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 6
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-007.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "43b134bab23379e4e26ee75e975994ee54135f750c3176efbc40ecafc254000d",
+    "bytes": 498406,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 7
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-008.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "dc4dab1a9bd236559f84a5f75a19acf218d78768a3b5fdf61cc2f45f26ee6e5c",
+    "bytes": 507497,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 8
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-009.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "d32a926968fcfe45aa0ed70681f4efaffd3e0ef0bdaf87112babbedc5c27ef47",
+    "bytes": 511423,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 9
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-010.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "8699fa88cf13c9c591da1fa05a8c519c97f6a026623b3529346d5067d256d145",
+    "bytes": 478722,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 10
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-011.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "89cf4103cb473c8e0e85bfb1bc8fe6d08b294083cf26d522d4b8212416b84bcf",
+    "bytes": 495120,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 11
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-012.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "d998484f6bc04ef5f9945e1d70942311efa7e89501a66f7c3a1222ebb1a1e7c1",
+    "bytes": 512229,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 12
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-013.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "40167ee0afa6578f75facc7ff33cebe7215b2fe636449bda38e763611a547de9",
+    "bytes": 492459,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 13
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-014.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "3dd8481e6fa2626593dbfc37734b0ec92ba755fa7793d11bc6ce2171a2e3d235",
+    "bytes": 496877,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 14
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-015.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "3c0b7d9d0ab7ad8d84db8e295eb61d21320d70bd3cc5640a7d1e9918de7b7b17",
+    "bytes": 451596,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 15
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-016.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "2a3538984ada5a36c17040ddfd0c1602b698b1672bf0d8f957186b11b41f3f9e",
+    "bytes": 478679,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 16
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-017.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "e4474e814e5956f694c9b89b4c1d41c783d11ffa19ac55accd6046430419489a",
+    "bytes": 504328,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 17
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-018.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "514639d81f253c85389620289c6311d45fac0e00b7598778507c726531775133",
+    "bytes": 477200,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 18
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-019.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "002721a4a35b3e4c590b847b8ac3372d597ee94fa22de56b27e57e6278abffc2",
+    "bytes": 460643,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 19
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-020.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "f292a4362066675a237ab5b8dff9b3640f7a252520796b5e2c1dcf825a46969f",
+    "bytes": 523263,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 20
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-021.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "450c32a3f95fb64c7565a13c7a8cebfac44950f345eb96cc49850c2343de176b",
+    "bytes": 511704,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 21
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-022.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "2c33b6caff58b031eb037c1259bbba9e4f4cffa31b85b56bb87b57a2333a4929",
+    "bytes": 482804,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 22
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-023.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "628e37c388f8ab81409da5f8d07ae5de0b4a0085555fdc65cd64807a508f33eb",
+    "bytes": 470431,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 23
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-024.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "d34945d73a0fbdee2643eb7ad223d982b8529a8aca09f70ea4a7de56c315f974",
+    "bytes": 471551,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 24
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-025.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "ed404a85c246e7ffab6b77d8400734767c5aa7e99f50c1e73d4102eda83259c6",
+    "bytes": 481657,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 25
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-026.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "e2ea90808635144f31a1c27eee40f80a0b9500d9e1a8a510fafec3642f4d8503",
+    "bytes": 489717,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 26
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-027.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "92cb4aa17ae36a22e5c2107c0139501f637f9713e8c58d6e6eb31aea04f7f6cf",
+    "bytes": 493918,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 27
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-028.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "055cd7a9ab971e0efa754de54e36f6d203087dd1e4b83c03c1a52d7dbc609956",
+    "bytes": 454240,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 28
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-029.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "31a172c8387b6ffac53b127be29feea2dfc9c5bdb5c5b7e403e8bbea0a37fa3e",
+    "bytes": 526240,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 29
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-030.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "6ce3dadc02a59bf320d8a7268bec4591949b88b5b7688b4561c0bd3dd5cebc6a",
+    "bytes": 524816,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 30
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-031.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "6417ef73879eb50e9a053d6d3e31d6469b62b661e4a66fe2f0b204de11061487",
+    "bytes": 482001,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 31
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-032.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "5ecf458e6f5b7999f512e36a0fa2d894fab926eb7367c76cdbef3ea77be7eeb0",
+    "bytes": 511456,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 32
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-033.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "3334e931e49039ec712919b8d5bba32f930665fa97109be01e1ec04629bc3686",
+    "bytes": 517703,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 33
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-034.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "116433dbf72e07b60c59becba89ae591b4c2e785764880fb25aa32ac338cdba3",
+    "bytes": 480373,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 34
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-035.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "eb25b8de380327e25a86724b30b33fee9d690615537b791a61d0a0152b7271a6",
+    "bytes": 483190,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 35
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-036.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "1397d3cabb65dec86e681e0d75b28dfca285484e93e1dd84b28970a00f98926b",
+    "bytes": 467490,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 36
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-037.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "f2c37b636e9c283860e0c1cc53bdd3d767ae078c4c96d25e92f53f55cbfdd43a",
+    "bytes": 466640,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 37
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-038.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "1838d77100d3c83bbba1dfd87fe64d529ea2c6603e76da17b0e2f7966c4c7445",
+    "bytes": 468170,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 38
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-039.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "c8d97f69eade05e0a820156b5dd022c1d56dc6090190105567612dc2335a55f8",
+    "bytes": 493643,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 39
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-040.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "fa50975f80256fccd7aa0efde73bd2f87421f400a3d4139d6e53cf12f56aafa5",
+    "bytes": 491641,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 40
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-041.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "24141f81207d68fb7dae5905e26ab7941d0cbad906a61cb62e8945d195b9650e",
+    "bytes": 475170,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 41
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-042.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "80e1e9eb74a3ba74ed6e735988a0a4878140adb790b8fc72d90f1969fc43a809",
+    "bytes": 471796,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 42
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261227/lastModified-043.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-27",
+    "sha256": "88accaed21743e4e5801a732e91ed2539af026ed0ece412b8213b5e316ffa3ac",
+    "bytes": 469414,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 43
+  },
+  {
+    "path": "_documents/feeds/catalogs/57b13709dfc6/llm-indonesia.csv",
+    "url": "https://github.com/arielshakaramiro/hf-model-watcher/blob/57b13709dfc67cdc1d829a9e52d561ce27b3b798/catalog/llm-indonesia.csv",
+    "author": "arielshakaramiro",
+    "added": "2026-12-27",
+    "sha256": "1ad5777b87e967627fc94e855ddac7e60aad38e2c140d433dc91bc8b141d5f0d",
+    "bytes": 360495,
+    "basis": "Метаданные HF Model Watcher",
+    "revision": "57b13709dfc67cdc1d829a9e52d561ce27b3b798"
+  },
+  {
+    "path": "_documents/feeds/catalogs/57b13709dfc6/speech.csv",
+    "url": "https://github.com/arielshakaramiro/hf-model-watcher/blob/57b13709dfc67cdc1d829a9e52d561ce27b3b798/catalog/speech.csv",
+    "author": "arielshakaramiro",
+    "added": "2026-12-27",
+    "sha256": "4d0efc2d120fd8ad59f19e87b23ec8d4d4dccdb8a078ce97349b66e670cfdb5d",
+    "bytes": 175497,
+    "basis": "Метаданные HF Model Watcher",
+    "revision": "57b13709dfc67cdc1d829a9e52d561ce27b3b798"
+  },
+  {
+    "path": "_documents/feeds/catalogs/57b13709dfc6/vision.csv",
+    "url": "https://github.com/arielshakaramiro/hf-model-watcher/blob/57b13709dfc67cdc1d829a9e52d561ce27b3b798/catalog/vision.csv",
+    "author": "arielshakaramiro",
+    "added": "2026-12-27",
+    "sha256": "de9759345eea182272dfd1bee4be07b962d1089c6af2aef2ce024f62e0038d74",
+    "bytes": 185331,
+    "basis": "Метаданные HF Model Watcher",
+    "revision": "57b13709dfc67cdc1d829a9e52d561ce27b3b798"
   }
 ]

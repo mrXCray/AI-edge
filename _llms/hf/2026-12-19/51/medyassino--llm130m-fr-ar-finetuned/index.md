@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T21:54:28Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T21:54:28Z"},{"date":"2026-12-26","utc":"2026-12-26T20:40:53.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/Medyassino/llm130m-fr-ar-finetuned","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T22-22-46-930883Z.csv"]
 tags: ["models","catalog"]

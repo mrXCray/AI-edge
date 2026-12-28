@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2025-11-20/14/devquasar--p-e-w.gpt-oss-20b-heretic-gguf"
+title: "p-e-w.gpt-oss-20b-heretic-GGUF"
+name: "p-e-w.gpt-oss-20b-heretic-GGUF"
+author: "DevQuasar"
+author_role: "repository_owner"
+hf_id: "DevQuasar/p-e-w.gpt-oss-20b-heretic-GGUF"
+info_url: "https://huggingface.co/DevQuasar/p-e-w.gpt-oss-20b-heretic-GGUF"
+research: []
+repositories: ["https://huggingface.co/DevQuasar/p-e-w.gpt-oss-20b-heretic-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["gguf"]
+base_model: "p-e-w/gpt-oss-20b-heretic"
+license: null
+history: [{"date":"2025-11-20","event":"repository_created","utc":"2025-11-20T03:09:40.000Z"},{"date":"2026-12-24","utc":"2026-12-24T21:32:36.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/DevQuasar/p-e-w.gpt-oss-20b-heretic-GGUF","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# p-e-w.gpt-oss-20b-heretic-GGUF
+
+Генерация текста · 2025-11-20 · DevQuasar
+
+[Карточка и README](https://huggingface.co/DevQuasar/p-e-w.gpt-oss-20b-heretic-GGUF) · [Файлы](https://huggingface.co/DevQuasar/p-e-w.gpt-oss-20b-heretic-GGUF/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-24T21:32:36.000Z. Состав изменений не установлен.

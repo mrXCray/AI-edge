@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "unknown"
-history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T01:26:21Z"}]
+history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T01:26:21Z"},{"date":"2026-12-27","utc":"2026-12-27T10:02:35.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Lucien-shark/Linny-TokenBased-Gen2.6","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-17T02-21-03-685907Z.csv"]
 tags: ["models","catalog"]

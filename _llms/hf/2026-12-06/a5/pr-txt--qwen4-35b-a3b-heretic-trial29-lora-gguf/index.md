@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "Qwen/Qwen4-35B-A3B"
 license: null
-history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T08:26:36Z"}]
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T08:26:36Z"},{"date":"2026-12-24","utc":"2026-12-24T13:28:54.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/pr-txt/Qwen4-35B-A3B-heretic-trial29-LoRA-gguf","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T09-21-22-866209Z.csv"]
 tags: ["models","catalog","lora","weights"]

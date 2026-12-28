@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T16:13:14Z"}]
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T16:13:14Z"},{"date":"2026-12-23","utc":"2026-12-23T10:12:06.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Dexverse-CSI/DexJoCo-X_single_XL-VLA_smolvla_full","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-18T16-20-04-846013Z.csv"]
 tags: ["models","catalog"]

@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["boxes"]}
 weights: ["onnx"]
 base_model: null
 license: "other"
-history: [{"date":"2026-11-28","event":"repository_created","utc":"2026-11-28T12:20:55Z"}]
+history: [{"date":"2026-11-28","event":"repository_created","utc":"2026-11-28T12:20:55Z"},{"date":"2026-12-26","utc":"2026-12-26T14:38:16.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/omnidoc/PP-DocLayoutV4","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-28T13-21-44-215857Z.csv"]
 tags: ["models","catalog","weights"]

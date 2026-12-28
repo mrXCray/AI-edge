@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen4-35B-A3B"
 license: null
-history: [{"date":"2026-12-09","event":"repository_created","utc":"2026-12-09T16:46:12Z"}]
+history: [{"date":"2026-12-09","event":"repository_created","utc":"2026-12-09T16:46:12Z"},{"date":"2026-12-22","utc":"2026-12-22T20:59:50.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/BobClawblaw/Qwen4-35B-A3B-Abliterated-v1-EXL3-2p5bpw-iOS","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-09T17-22-17-505796Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

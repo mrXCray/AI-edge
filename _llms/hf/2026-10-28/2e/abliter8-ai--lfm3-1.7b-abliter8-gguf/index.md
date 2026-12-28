@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "LiquidAI/LFM3-1.7B"
 license: "other"
-history: [{"date":"2026-10-28","event":"repository_created","utc":"2026-10-28T14:34:12Z"}]
+history: [{"date":"2026-10-28","event":"repository_created","utc":"2026-10-28T14:34:12Z"},{"date":"2026-12-26","utc":"2026-12-26T21:54:30.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/abliter8-ai/lfm3-1.7B-abliter8-gguf","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-28T15-21-23-74102Z.csv"]
 tags: ["models","catalog","weights"]

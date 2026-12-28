@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "Qwen/Qwen3.8-27B"
 license: null
-history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T08:58:45Z"}]
+history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T08:58:45Z"},{"date":"2026-12-23","utc":"2026-12-23T13:56:39.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/beileng/rewrite4-medium-iq4xs","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-04T09-22-28-515967Z.csv"]
 tags: ["models","catalog","weights"]

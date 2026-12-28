@@ -4136,3 +4136,16 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zw89/gemma-3-4b-it-GGUF](e1/zw89--gemma-3-4b-it-gguf/index.md)
 - [zw89/stable-diffusion-v1-5-archive](52/zw89--stable-diffusion-v1-5-archive/index.md)
 - [zyphraz/codemax-s1](39/zyphraz--codemax-s1/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 10 новых карточек
+
+- [beileng/jev-novel-2.5-0.8b-GGUF](46/beileng--jev-novel-2.5-0.8b-gguf/index.md)
+- [beileng/jev-novel-2.5-4b-GGUF](09/beileng--jev-novel-2.5-4b-gguf/index.md)
+- [ethanelkayam/llm-from-scratch](2c/ethanelkayam--llm-from-scratch/index.md)
+- [Grunder/kev-0.8b-conversation-vision](11/grunder--kev-0.8b-conversation-vision/index.md) · LORA
+- [kindlingai/glm-5.3-exlr8-k2-k3-k4](2b/kindlingai--glm-5.3-exlr8-k2-k3-k4/index.md)
+- [Soulfate24/LFM3-1.7B-DSpark-Paretrix-GGUF](3a/soulfate24--lfm3-1.7b-dspark-paretrix-gguf/index.md)
+- [Soulfate24/MiniCPM5-2B-DSpark-Paretrix-GGUF](46/soulfate24--minicpm5-2b-dspark-paretrix-gguf/index.md)
+- [Wuli-art/Adversarial-Gradient-Forcing](d4/wuli-art--adversarial-gradient-forcing/index.md)
+- [wulu007/gt](a2/wulu007--gt/index.md)
+- [yrevash/forge-s1](82/yrevash--forge-s1/index.md)

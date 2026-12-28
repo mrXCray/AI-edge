@@ -3511,3 +3511,9 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ZUO66/imagewam-r1lite-insert-flower](5b/zuo66--imagewam-r1lite-insert-flower/index.md)
 - [ZUO66/imagewam-r1lite-place-multi-cups](7c/zuo66--imagewam-r1lite-place-multi-cups/index.md)
 - [Zyflix/nullified-coder-gguf](58/zyflix--nullified-coder-gguf/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 3 новых карточек
+
+- [aravdhoot/jspace-distill-results](ce/aravdhoot--jspace-distill-results/index.md) · LORA
+- [kpiya/kas-4b](96/kpiya--kas-4b/index.md) · LORA
+- [SkylerMaxwell/Darkstar-Harness](1f/skylermaxwell--darkstar-harness/index.md)

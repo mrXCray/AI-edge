@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-21/65/mradermacher--nova-spark-7-950-gguf"
+title: "NOVA-Spark-7-950-GGUF"
+name: "NOVA-Spark-7-950-GGUF"
+author: "mradermacher"
+author_role: "repository_owner"
+hf_id: "mradermacher/NOVA-Spark-7-950-GGUF"
+info_url: "https://huggingface.co/mradermacher/NOVA-Spark-7-950-GGUF"
+research: []
+repositories: ["https://huggingface.co/mradermacher/NOVA-Spark-7-950-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: "cortex-ai-nova/NOVA-Spark-7-950"
+license: "apache-2.0"
+history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T09:49:50.000Z"},{"date":"2026-12-21","utc":"2026-12-21T10:14:29.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/mradermacher/NOVA-Spark-7-950-GGUF","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-21T10-19-05-462175Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# NOVA-Spark-7-950-GGUF
+
+Задача не указана · 2026-12-21 · mradermacher
+
+[Карточка и README](https://huggingface.co/mradermacher/NOVA-Spark-7-950-GGUF) · [Файлы](https://huggingface.co/mradermacher/NOVA-Spark-7-950-GGUF/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-21T10:14:29.000Z. Состав изменений не установлен.

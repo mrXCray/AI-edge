@@ -3308,3 +3308,12 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ZZH4206/pet-refs](f0/zzh4206--pet-refs/index.md)
 - [zzhhyy/TC_Class_MedML](f6/zzhhyy--tc_class_medml/index.md)
 - [zzzekryo/Oprius-1.1B](10/zzzekryo--oprius-1.1b/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 6 новых карточек
+
+- [ctate7163/rpp-mask](58/ctate7163--rpp-mask/index.md)
+- [emee-ai/Qwen3-TTS-0.6B-CustomVoice-emee-int6](17/emee-ai--qwen3-tts-0.6b-customvoice-emee-int6/index.md)
+- [KBlueLeaf/Trinity](d7/kblueleaf--trinity/index.md)
+- [kkrishnan90/whispr-cleanup](6c/kkrishnan90--whispr-cleanup/index.md)
+- [lvladikov/ComfyUI-Nodes-and-Workflows](7e/lvladikov--comfyui-nodes-and-workflows/index.md)
+- [sriram1983007/SRA-RiskGate-4B](4d/sriram1983007--sra-riskgate-4b/index.md)

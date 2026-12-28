@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["audio"]}
 weights: []
 base_model: null
 license: "mit"
-history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T16:22:45Z"}]
+history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T16:22:45Z"},{"date":"2026-12-25","utc":"2026-12-25T16:21:33.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/IAHispano/HSTTS-Base-48k_v3_31M","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-04T17-19-10-297824Z.csv"]
 tags: ["models","catalog"]

@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T10:25:19Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T10:25:19Z"},{"date":"2026-12-21","utc":"2026-12-21T12:10:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/mikan-919/Qwen4-35B-A3B-MES-KV","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T11-19-21-913474Z.csv"]
 tags: ["models","catalog","weights"]

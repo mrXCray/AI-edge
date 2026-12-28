@@ -3938,3 +3938,17 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zoarag/starsticker](37/zoarag--starsticker/index.md)
 - [zoarag/torso_LESS](2c/zoarag--torso_less/index.md)
 - [zoorootr/SDXL-Lightning](63/zoorootr--sdxl-lightning/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 11 новых карточек
+
+- [AkshaXA/vayu-ai-router-v1](e9/akshaxa--vayu-ai-router-v1/index.md)
+- [drbikabey/TarkanAI-SFT-Best](a9/drbikabey--tarkanai-sft-best/index.md)
+- [gavinlaw/signal-pressure-states](24/gavinlaw--signal-pressure-states/index.md)
+- [JohnSmith1018/somab-checkpoints](df/johnsmith1018--somab-checkpoints/index.md)
+- [KassdinZheng/Cyto.Perturbation](61/kassdinzheng--cyto.perturbation/index.md)
+- [kennethgrace/Qwen3.5-0.8B-LumenGDN-Instruct](50/kennethgrace--qwen3.5-0.8b-lumengdn-instruct/index.md)
+- [kkt94/Llama-V-JEPA-LM-Qwen3-30B-A3B](3a/kkt94--llama-v-jepa-lm-qwen3-30b-a3b/index.md)
+- [ryusuke8318/Qwen3.5-0.8B-JRAG-Reader-r7](96/ryusuke8318--qwen3.5-0.8b-jrag-reader-r7/index.md)
+- [ryusuke8318/Qwen3.5-0.8B-JRAG-Reader-r8](b6/ryusuke8318--qwen3.5-0.8b-jrag-reader-r8/index.md)
+- [SZLHOLDINGS/salad-chaski-r4-mix1](ad/szlholdings--salad-chaski-r4-mix1/index.md)
+- [WaveCut/gemma-4-31B-it-QAT-Q4_0-MTP-NInfer-all](67/wavecut--gemma-4-31b-it-qat-q4_0-mtp-ninfer-all/index.md)

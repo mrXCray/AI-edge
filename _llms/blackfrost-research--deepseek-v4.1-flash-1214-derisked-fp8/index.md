@@ -25,6 +25,10 @@ history:
   event: repository_created
 - date: '2026-12-16'
   event: catalog_seen
+- date: '2026-12-23'
+  utc: '2026-12-23T01:12:39.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/Blackfrost-Research/DeepSeek-V4.1-Flash-1214-DERISKED-FP8
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

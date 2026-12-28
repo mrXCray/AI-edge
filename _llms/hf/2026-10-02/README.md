@@ -3782,3 +3782,10 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zozkara/yz](7f/zozkara--yz/index.md)
 - [Zrald/zrald-phi3.5-mini-coder](7d/zrald--zrald-phi3.5-mini-coder/index.md)
 - [zw89/Qwen2.5-3B-Instruct-GGUF](5c/zw89--qwen2.5-3b-instruct-gguf/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 4 новых карточек
+
+- [EliezerS/SPOT-dLLM](3b/eliezers--spot-dllm/index.md)
+- [MageLord/PCoreX-196M-Turkish](88/magelord--pcorex-196m-turkish/index.md)
+- [ProKope-AI/ProKope-421M](9d/prokope-ai--prokope-421m/index.md)
+- [SCUBALABS/Nanbeige4.2-3B-oQ8e](00/scubalabs--nanbeige4.2-3b-oq8e/index.md)

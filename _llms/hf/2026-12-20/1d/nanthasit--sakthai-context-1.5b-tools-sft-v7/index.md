@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: "Qwen/Qwen2.5-1.5B-Instruct"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T14:51:34Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T14:51:34Z"},{"date":"2026-12-26","utc":"2026-12-26T18:26:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/Nanthasit/sakthai-context-1.5b-tools-sft-v7","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T15-20-55-489535Z.csv"]
 tags: ["models","catalog","lora"]

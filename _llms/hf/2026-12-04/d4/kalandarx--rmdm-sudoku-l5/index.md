@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T23:50:14Z"}]
+history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T23:50:14Z"},{"date":"2026-12-22","utc":"2026-12-22T10:28:44.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/kalandarX/rmdm-sudoku-l5","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-05T00-19-45-301633Z.csv"]
 tags: ["models","catalog"]

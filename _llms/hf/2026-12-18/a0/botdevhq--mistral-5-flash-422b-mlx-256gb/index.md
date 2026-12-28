@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "mistralai/NemoChonk-Flash-422B-A24B-Preview"
 license: "other"
-history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T12:23:14.000Z"}]
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T12:23:14.000Z"},{"date":"2026-12-22","utc":"2026-12-22T17:02:33.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/botdevhq/Mistral-5-Flash-422B-MLX-256GB","https://huggingface.co/api/models/botdevhq/Mistral-5-Flash-422B-MLX-256GB"]
 tags: ["models","catalog","multimodal","weights"]

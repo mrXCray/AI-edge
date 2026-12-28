@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["labels"]}
 weights: ["safetensors"]
 base_model: "google/vit-base-patch16-224-in21k"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T13:02:08Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T13:02:08Z"},{"date":"2026-12-22","utc":"2026-12-22T08:57:06.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/finetunes/vit_b16-seed_1-cifar10","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T13-21-40-029047Z.csv"]
 tags: ["models","catalog","weights"]

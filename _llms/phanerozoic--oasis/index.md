@@ -25,6 +25,10 @@ history:
   event: repository_created
 - date: '2026-11-19'
   event: catalog_seen
+- date: '2026-12-22'
+  utc: '2026-12-22T02:46:05.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/phanerozoic/oasis
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

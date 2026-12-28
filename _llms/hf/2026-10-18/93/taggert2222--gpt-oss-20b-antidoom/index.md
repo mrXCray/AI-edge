@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "openai/gpt-oss-20b"
 license: null
-history: [{"date":"2026-10-18","event":"repository_created","utc":"2026-10-18T22:52:01Z"}]
+history: [{"date":"2026-10-18","event":"repository_created","utc":"2026-10-18T22:52:01Z"},{"date":"2026-12-23","utc":"2026-12-23T03:26:00.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Taggert2222/gpt-oss-20b-antidoom","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-18T23-20-37-796695Z.csv"]
 tags: ["models","catalog","lora","weights"]

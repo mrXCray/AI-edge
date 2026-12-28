@@ -24,6 +24,10 @@ history:
   event: repository_created
 - date: '2026-11-21'
   event: catalog_seen
+- date: '2026-12-25'
+  utc: '2026-12-25T04:14:16.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/koelony/Qwen3-ASR-1.7B-Cantonese-HK-GGUF
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/speech.csv

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T03:20:20Z"}]
+history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T03:20:20Z"},{"date":"2026-12-26","utc":"2026-12-26T10:59:41.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Xylolabs/gemma-4-E2B-MLX-3bit","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-08T04-19-07-660281Z.csv"]
 tags: ["models","catalog","weights"]

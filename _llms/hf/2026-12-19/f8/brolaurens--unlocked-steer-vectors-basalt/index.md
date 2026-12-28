@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: null
 license: "mit"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:46:34Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:46:34Z"},{"date":"2026-12-24","utc":"2026-12-24T15:52:51.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/BroLaurens/unlocked-steer-vectors-basalt","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T20-19-33-52012Z.csv"]
 tags: ["models","catalog","weights"]

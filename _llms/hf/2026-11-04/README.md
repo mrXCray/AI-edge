@@ -3779,3 +3779,28 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zycalice/Qwen2.5-32B-Instruct_finance_all_resp_2e-05_ep2](cd/zycalice--qwen2.5-32b-instruct_finance_all_resp_2e-05_ep2/index.md)
 - [zycalice/Qwen2.5-32B-Instruct_finance_all_resp_3e-05_ep1](e5/zycalice--qwen2.5-32b-instruct_finance_all_resp_3e-05_ep1/index.md)
 - [Zzming/FlexWAM-base](3a/zzming--flexwam-base/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 22 новых карточек
+
+- [corvinus-labs/arrow-checkpoints](6b/corvinus-labs--arrow-checkpoints/index.md)
+- [itstheryguy/aq-utah-models](11/itstheryguy--aq-utah-models/index.md)
+- [mark000071/World_model_ship_traj_pred_Framework](96/mark000071--world_model_ship_traj_pred_framework/index.md)
+- [mkenfenheuer/qwen2.5-3b-homeassistant-GGUF](1d/mkenfenheuer--qwen2.5-3b-homeassistant-gguf/index.md)
+- [Privoid-ai/Privoid-FactCheck-Qwen3.5-2B](3a/privoid-ai--privoid-factcheck-qwen3.5-2b/index.md) · LORA
+- [qwegnai/Qwen3.8-27B-QWP_4](05/qwegnai--qwen3.8-27b-qwp_4/index.md)
+- [rajaykumar12959/qwen3.5-35b-a3b-abliterated](86/rajaykumar12959--qwen3.5-35b-a3b-abliterated/index.md)
+- [rikai-translate/Rikai-Japanese-English-Translation-1.4B](c4/rikai-translate--rikai-japanese-english-translation-1.4b/index.md)
+- [star-ga/naes-t1](e2/star-ga--naes-t1/index.md)
+- [Thox-ai/ThoxMOPD-Proof0-SmolLM3-3B](6f/thox-ai--thoxmopd-proof0-smollm3-3b/index.md)
+- [trymirai/Qwen3.5-9B-Dash](1a/trymirai--qwen3.5-9b-dash/index.md)
+- [Valen-Team/Valen-Decision-1.5-0.8B-GGUF](2e/valen-team--valen-decision-1.5-0.8b-gguf/index.md)
+- [Valen-Team/Valen-Decision-1.5-0.8B-ONNX](9c/valen-team--valen-decision-1.5-0.8b-onnx/index.md)
+- [Valen-Team/Valen-Decision-1.5-27B-GGUF](87/valen-team--valen-decision-1.5-27b-gguf/index.md)
+- [Valen-Team/Valen-Decision-1.5-27B-ONNX](bf/valen-team--valen-decision-1.5-27b-onnx/index.md)
+- [Valen-Team/Valen-Decision-1.5-2B-GGUF](3a/valen-team--valen-decision-1.5-2b-gguf/index.md)
+- [Valen-Team/Valen-Decision-1.5-2B-ONNX](26/valen-team--valen-decision-1.5-2b-onnx/index.md)
+- [Valen-Team/Valen-Decision-1.5-4B-GGUF](d5/valen-team--valen-decision-1.5-4b-gguf/index.md)
+- [Valen-Team/Valen-Decision-1.5-4B-ONNX](7d/valen-team--valen-decision-1.5-4b-onnx/index.md)
+- [Valen-Team/Valen-Decision-1.5-9B-GGUF](f4/valen-team--valen-decision-1.5-9b-gguf/index.md)
+- [Valen-Team/Valen-Decision-1.5-9B-ONNX](5e/valen-team--valen-decision-1.5-9b-onnx/index.md)
+- [WaveCut/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-IQ2_XXS-NInfer-all](77/wavecut--deepseek-v4.1-flash-1017-gsq-rco-coder-iq2_xxs-ninfer-all/index.md)

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T03:19:35Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T03:19:35Z"},{"date":"2026-12-23","utc":"2026-12-23T21:42:24.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/wckwan/WebShop-Olmo3-7B-GiGPO-s2000-mb256-ch028","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T03-20-35-246102Z.csv"]
 tags: ["models","catalog"]

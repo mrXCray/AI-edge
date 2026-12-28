@@ -24,6 +24,10 @@ history:
   event: repository_created
 - date: '2026-11-13'
   event: catalog_seen
+- date: '2026-12-23'
+  utc: '2026-12-23T11:04:17.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/Prahaladha/hima-tts-nano-te
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/speech.csv

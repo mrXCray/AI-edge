@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["gguf"]
 base_model: "unsloth/Qwen3.5-27B-GGUF"
 license: "apache-2.0"
-history: [{"date":"2026-11-19","event":"repository_created","utc":"2026-11-19T14:45:01Z"}]
+history: [{"date":"2026-11-19","event":"repository_created","utc":"2026-11-19T14:45:01Z"},{"date":"2026-12-20","utc":"2026-12-20T21:25:39.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/loom-draft/unsloth-Qwen3.5-27B-loom","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-19T15-19-02-071254Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-05-30/44/zenlm--zen-voice-design"
+title: "zen-voice-design"
+name: "zen-voice-design"
+author: "zenlm"
+author_role: "repository_owner"
+hf_id: "zenlm/zen-voice-design"
+info_url: "https://huggingface.co/zenlm/zen-voice-design"
+research: []
+repositories: ["https://huggingface.co/zenlm/zen-voice-design"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: null
+license: "apache-2.0"
+history: [{"date":"2026-05-30","event":"repository_created","utc":"2026-05-30T02:26:03.000Z"},{"date":"2026-12-27","utc":"2026-12-27T00:07:41.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/zenlm/zen-voice-design","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# zen-voice-design
+
+Генерация текста · 2026-05-30 · zenlm
+
+[Карточка и README](https://huggingface.co/zenlm/zen-voice-design) · [Файлы](https://huggingface.co/zenlm/zen-voice-design/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-27T00:07:41.000Z. Состав изменений не установлен.

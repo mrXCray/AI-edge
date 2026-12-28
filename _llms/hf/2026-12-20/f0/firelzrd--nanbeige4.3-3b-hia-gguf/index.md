@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "Nanbeige/Nanbeige4.3-3B"
 license: "apache-2.0"
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T03:37:16Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T03:37:16Z"},{"date":"2026-12-24","utc":"2026-12-24T08:18:35.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/firelzrd/Nanbeige4.3-3B-HIA-GGUF","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T04-20-56-83086Z.csv"]
 tags: ["models","catalog","weights"]

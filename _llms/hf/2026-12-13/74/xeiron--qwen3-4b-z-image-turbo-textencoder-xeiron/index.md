@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T19:07:20Z"}]
+history: [{"date":"2026-12-13","event":"repository_created","utc":"2026-12-13T19:07:20Z"},{"date":"2026-12-24","utc":"2026-12-24T09:26:45.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Xeiron/qwen3-4b-z-image-turbo-textencoder-xeiron","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-13T19-20-34-968167Z.csv"]
 tags: ["models","catalog"]

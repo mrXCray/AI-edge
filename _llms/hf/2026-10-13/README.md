@@ -4000,3 +4000,26 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zychf/CX329XHW](ce/zychf--cx329xhw/index.md) · LoRA
 - [Zyrepolrio12/Gfcv](ab/zyrepolrio12--gfcv/index.md)
 - [Zzyuchen06/deit-retrieval](22/zzyuchen06--deit-retrieval/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 20 новых карточек
+
+- [bubblegumtuning/schemingEunuch](89/bubblegumtuning--schemingeunuch/index.md) · LORA
+- [Ceilinghans/CIPHER](b3/ceilinghans--cipher/index.md)
+- [erenextlabs/pusula-nano](3b/erenextlabs--pusula-nano/index.md)
+- [hamlab-princeton/wikispeedia-checkpoints-2026-10](f6/hamlab-princeton--wikispeedia-checkpoints-2026-10/index.md)
+- [Licht0812/Diffra](bc/licht0812--diffra/index.md)
+- [Medera/medera-bh-asr](c2/medera--medera-bh-asr/index.md)
+- [MedMLX/flexible-unet-effnetb2-mlx](6e/medmlx--flexible-unet-effnetb2-mlx/index.md)
+- [MedMLX/flexray-mlx](a0/medmlx--flexray-mlx/index.md)
+- [MedMLX/MLX-Reason-CT](f0/medmlx--mlx-reason-ct/index.md)
+- [MedMLX/nnunet-autopet-mlx](de/medmlx--nnunet-autopet-mlx/index.md)
+- [MedMLX/nnunet-brats-mlx](ab/medmlx--nnunet-brats-mlx/index.md)
+- [MedMLX/nnunet-liver-mlx](67/medmlx--nnunet-liver-mlx/index.md)
+- [MedMLX/retinanet-lung-nodule-mlx](cb/medmlx--retinanet-lung-nodule-mlx/index.md)
+- [MedMLX/segresnet-renal-cect-mlx](fa/medmlx--segresnet-renal-cect-mlx/index.md)
+- [MedMLX/swin-unetr-mlx](e5/medmlx--swin-unetr-mlx/index.md)
+- [MedMLX/unest-renal-ct-mlx](b2/medmlx--unest-renal-ct-mlx/index.md)
+- [MedMLX/vista3d-ct-mlx](2d/medmlx--vista3d-ct-mlx/index.md)
+- [Owenboman/scare](ba/owenboman--scare/index.md)
+- [peterspackman/mlip-kk-models](d6/peterspackman--mlip-kk-models/index.md)
+- [sinople-ai/viperthon-250m](0b/sinople-ai--viperthon-250m/index.md)

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T01:10:43Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T01:10:43Z"},{"date":"2026-12-27","utc":"2026-12-27T11:25:33.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/Feyd89/Muse-Glimmer-1.5-30B-NVFP4-capy-flash","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T01-19-48-709058Z.csv"]
 tags: ["models","catalog"]

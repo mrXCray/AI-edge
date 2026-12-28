@@ -3689,3 +3689,34 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zuraxe/ubume-renderoverse-illustrious-lora](21/zuraxe--ubume-renderoverse-illustrious-lora/index.md) · LoRA
 - [zweinleo/swe015-chat-moderation](b0/zweinleo--swe015-chat-moderation/index.md)
 - [Zyphra/ZAC-1-hf](60/zyphra--zac-1-hf/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 28 новых карточек
+
+- [ahmadsy/en-ar-distil-opus-mt](3f/ahmadsy--en-ar-distil-opus-mt/index.md)
+- [FireH2O/MrJMThaiTTS_CT](20/fireh2o--mrjmthaitts_ct/index.md)
+- [hinablue/1111-MOSSImage-Asian-Utopian](67/hinablue--1111-mossimage-asian-utopian/index.md) · LORA
+- [inclusionAI/invoker-render-1.0](eb/inclusionai--invoker-render-1.0/index.md)
+- [minseo25/2dsd-dory1.0-4b-dflash-drafter](04/minseo25--2dsd-dory1.0-4b-dflash-drafter/index.md)
+- [minseo25/2dsd-nanbeige4.2-3b-dflash-drafter](da/minseo25--2dsd-nanbeige4.2-3b-dflash-drafter/index.md)
+- [minseo25/2dsd-nanbeige4.2-3b-shared-kv](4c/minseo25--2dsd-nanbeige4.2-3b-shared-kv/index.md)
+- [minseo25/2dsd-nanbeige4.2-3b-shared-kv-dflash-drafter](25/minseo25--2dsd-nanbeige4.2-3b-shared-kv-dflash-drafter/index.md)
+- [minseo25/2dsd-ouro-1.4b-thinking-dflash-drafter](89/minseo25--2dsd-ouro-1.4b-thinking-dflash-drafter/index.md)
+- [minseo25/2dsd-ouro-1.4b-thinking-shared-kv](97/minseo25--2dsd-ouro-1.4b-thinking-shared-kv/index.md)
+- [minseo25/2dsd-ouro-1.4b-thinking-shared-kv-dflash-drafter](a6/minseo25--2dsd-ouro-1.4b-thinking-shared-kv-dflash-drafter/index.md)
+- [minseo25/2dsd-ouro-2.6b-thinking-dflash-drafter](73/minseo25--2dsd-ouro-2.6b-thinking-dflash-drafter/index.md)
+- [minseo25/2dsd-ouro-2.6b-thinking-shared-kv](5d/minseo25--2dsd-ouro-2.6b-thinking-shared-kv/index.md)
+- [minseo25/2dsd-ouro-2.6b-thinking-shared-kv-dflash-drafter](65/minseo25--2dsd-ouro-2.6b-thinking-shared-kv-dflash-drafter/index.md)
+- [mr-andrey-isachenko/Tenet-16K-Nano-Lab-v1](87/mr-andrey-isachenko--tenet-16k-nano-lab-v1/index.md)
+- [PhalaCloud/DeepSeek-V4.1-Flash-Uncensored-LoRA](6f/phalacloud--deepseek-v4.1-flash-uncensored-lora/index.md) · LORA
+- [PineCookie/drama-3-int4-higgs](5d/pinecookie--drama-3-int4-higgs/index.md)
+- [ReDiverse/ReDiverse-Pika-H3-Flex](3e/rediverse--rediverse-pika-h3-flex/index.md) · LORA
+- [Remtir/AksonOCR-Lite](73/remtir--aksonocr-lite/index.md)
+- [sam-llm-dev/Llama-3.1-8B-SAM-GGUF](a1/sam-llm-dev--llama-3.1-8b-sam-gguf/index.md)
+- [sercetexam9/fuzzy-walrus-lantern-5](d6/sercetexam9--fuzzy-walrus-lantern-5/index.md)
+- [sirfyyn/Kate-Qwen-27B-GGUF-SpedUp-Abliterated](b2/sirfyyn--kate-qwen-27b-gguf-spedup-abliterated/index.md)
+- [spellbreak/Inkling-2-Small-uncensored](9b/spellbreak--inkling-2-small-uncensored/index.md)
+- [SZLHOLDINGS/salad-axiom-invariants-r2](69/szlholdings--salad-axiom-invariants-r2/index.md)
+- [SZLHOLDINGS/salad-x402-frontier-v1](b4/szlholdings--salad-x402-frontier-v1/index.md)
+- [ThakiCloud/Qwen3-8B-NVFP4A16-INT8-Mixed-B200](c3/thakicloud--qwen3-8b-nvfp4a16-int8-mixed-b200/index.md)
+- [Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend](c8/wuli-art--gemma4-for-minimax-h3-prompt-extend/index.md)
+- [yuyay/explainability_vector](00/yuyay--explainability_vector/index.md)

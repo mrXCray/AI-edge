@@ -3736,3 +3736,52 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zz1358m/Qwen3-30B-A3B-Math-AgenticESOpt-FullParam](c8/zz1358m--qwen3-30b-a3b-math-agenticesopt-fullparam/index.md)
 - [zz1358m/Qwen3-30B-A3B-Math-ESSAM-FullParam](b1/zz1358m--qwen3-30b-a3b-math-essam-fullparam/index.md)
 - [zz1358m/Qwen3-30B-A3B-Math-PlainES-FullParam-sigma2e-3](b9/zz1358m--qwen3-30b-a3b-math-plaines-fullparam-sigma2e-3/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 46 новых карточек
+
+- [ahrazzle/Qwen2.5-0.5B-Aletheia-Prover-LoRA-mlabs](5a/ahrazzle--qwen2.5-0.5b-aletheia-prover-lora-mlabs/index.md) · LORA
+- [ahrazzle/Qwen2.5-0.5B-Aletheia-Scribe-LoRA-mlabs](72/ahrazzle--qwen2.5-0.5b-aletheia-scribe-lora-mlabs/index.md) · LORA
+- [ahrazzle/Qwen2.5-0.5B-Aletheia-Weaver-merged-mlabs](9d/ahrazzle--qwen2.5-0.5b-aletheia-weaver-merged-mlabs/index.md)
+- [ahrazzle/Qwen2.5-1.5B-A16-BlockH4-QuadLPT-SharedNorm-4.5bpw-mlabs](b2/ahrazzle--qwen2.5-1.5b-a16-blockh4-quadlpt-sharednorm-4.5bpw-mlabs/index.md)
+- [ahrazzle/Qwen2.5-1.5B-A16-BlockH4-QuadSnake-DownZeroCost-4.5bpw-mlabs](f4/ahrazzle--qwen2.5-1.5b-a16-blockh4-quadsnake-downzerocost-4.5bpw-mlabs/index.md)
+- [ahrazzle/Qwen2.5-3B-A16-BlockH4-QuadLPT-p0375-4.5bpw-mlabs](1e/ahrazzle--qwen2.5-3b-a16-blockh4-quadlpt-p0375-4.5bpw-mlabs/index.md)
+- [ahrazzle/Qwen2.5-3B-A16-BlockH4-QuadLPT-Sqrt-4.5bpw-mlabs](87/ahrazzle--qwen2.5-3b-a16-blockh4-quadlpt-sqrt-4.5bpw-mlabs/index.md)
+- [ahrazzle/Qwen2.5-3B-A16-BlockH4-QuadSnake-3.0bpw-mlabs](2e/ahrazzle--qwen2.5-3b-a16-blockh4-quadsnake-3.0bpw-mlabs/index.md)
+- [ahrazzle/Qwen2.5-3B-A16-BlockH4-QuadSnake-4.5bpw-mlabs](fa/ahrazzle--qwen2.5-3b-a16-blockh4-quadsnake-4.5bpw-mlabs/index.md)
+- [ahrazzle/Qwen2.5-3B-A16-ProjTypeUniform-ZeroCal-4.5bpw-mlabs](a1/ahrazzle--qwen2.5-3b-a16-projtypeuniform-zerocal-4.5bpw-mlabs/index.md)
+- [ahrazzle/SmolLM2-360M-A16-BlockH4-QuadSnake-DownZeroCost-4.5bpw-mlabs](1c/ahrazzle--smollm2-360m-a16-blockh4-quadsnake-downzerocost-4.5bpw-mlabs/index.md)
+- [aman4014/whisper-large-v3-turbo-german-allrounder-v3-ct2](fa/aman4014--whisper-large-v3-turbo-german-allrounder-v3-ct2/index.md)
+- [attention-is-all-i-want/LFM3-1.7B-Uncensored-MSA](d8/attention-is-all-i-want--lfm3-1.7b-uncensored-msa/index.md)
+- [Cidaut/cosmos-reason2-2b-meiga-lora](32/cidaut--cosmos-reason2-2b-meiga-lora/index.md) · LORA
+- [Cidaut/gemma-4-e2b-meiga-lora](bf/cidaut--gemma-4-e2b-meiga-lora/index.md) · LORA
+- [Cidaut/internvl3-2b-meiga-lora](33/cidaut--internvl3-2b-meiga-lora/index.md) · LORA
+- [Cidaut/lfm3-vl-2b-meiga-lora](87/cidaut--lfm3-vl-2b-meiga-lora/index.md) · LORA
+- [Cidaut/ministral-3-3b-meiga-lora](01/cidaut--ministral-3-3b-meiga-lora/index.md) · LORA
+- [Cidaut/qwen-drive-1.0-4b-meiga-lora](82/cidaut--qwen-drive-1.0-4b-meiga-lora/index.md) · LORA
+- [Cidaut/qwen3.5-2b-meiga-lora](33/cidaut--qwen3.5-2b-meiga-lora/index.md) · LORA
+- [GVB17/MergedQwen](ff/gvb17--mergedqwen/index.md)
+- [HARUKI398/ShiftingSky](7c/haruki398--shiftingsky/index.md) · LORA
+- [lhc1500605608/moli-krea2-backup](a0/lhc1500605608--moli-krea2-backup/index.md)
+- [LumiOpen/Poro-3-35B-A3B-CPT](70/lumiopen--poro-3-35b-a3b-cpt/index.md)
+- [lxr67/Qwen3-Embedding-0.6B-KD](c1/lxr67--qwen3-embedding-0.6b-kd/index.md)
+- [mawy-labs/whisper-base-turkmen-v4](72/mawy-labs--whisper-base-turkmen-v4/index.md)
+- [mawy-labs/whisper-base-turkmen-v4-ct2](17/mawy-labs--whisper-base-turkmen-v4-ct2/index.md)
+- [mawy-labs/whisper-small-turkmen](4a/mawy-labs--whisper-small-turkmen/index.md)
+- [mawy-labs/whisper-small-turkmen-ct2](35/mawy-labs--whisper-small-turkmen-ct2/index.md)
+- [olnnn/Inkling-2-Mini-EMEANS](c4/olnnn--inkling-2-mini-emeans/index.md)
+- [peDGeo/ScoreVision](6e/pedgeo--scorevision/index.md)
+- [rusting-studio/Spark3D-v0.2](bb/rusting-studio--spark3d-v0.2/index.md)
+- [ryusuke8318/Qwen3.5-0.8B-JRAG-Reader-ft1](3e/ryusuke8318--qwen3.5-0.8b-jrag-reader-ft1/index.md)
+- [ryusuke8318/Qwen3.5-0.8B-JRAG-Reader-r13](86/ryusuke8318--qwen3.5-0.8b-jrag-reader-r13/index.md)
+- [ryusuke8318/Qwen3.5-0.8B-JRAG-Reader-rlq](c1/ryusuke8318--qwen3.5-0.8b-jrag-reader-rlq/index.md)
+- [sionic-ai/Wasabi-30B-GGUF](ca/sionic-ai--wasabi-30b-gguf/index.md)
+- [spellbreak/Inkling-2-Mini-uncensored-GGUF](c4/spellbreak--inkling-2-mini-uncensored-gguf/index.md)
+- [spellbreak/Inkling-2-Mini-uncensored-W4A16](3d/spellbreak--inkling-2-mini-uncensored-w4a16/index.md)
+- [SZLHOLDINGS/szl-governed-grounded-0p8b-p1](fd/szlholdings--szl-governed-grounded-0p8b-p1/index.md)
+- [ThisUsernameAlreadyExistsAlreadyExists/ta-runs](66/thisusernamealreadyexistsalreadyexists--ta-runs/index.md)
+- [vtjeng/inkling-looped-lens](fa/vtjeng--inkling-looped-lens/index.md)
+- [Xylolabs/Raon-1-nano-Tenstorrent-Tensix](73/xylolabs--raon-1-nano-tenstorrent-tensix/index.md)
+- [zerob0192/dr_102](5c/zerob0192--dr_102/index.md)
+- [zerob0192/dr_153](f7/zerob0192--dr_153/index.md)
+- [zerob0192/dr_204](b6/zerob0192--dr_204/index.md)
+- [zerob0192/dr_51](0c/zerob0192--dr_51/index.md)

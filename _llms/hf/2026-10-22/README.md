@@ -3810,3 +3810,12 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zveloxy/Veloxy-SLM-3B](20/zveloxy--veloxy-slm-3b/index.md)
 - [zveloxy/Veloxy-SLM-3B-GGUF](13/zveloxy--veloxy-slm-3b-gguf/index.md)
 - [ZZHENGCHAO/poolformer-classification-beta](cb/zzhengchao--poolformer-classification-beta/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 6 новых карточек
+
+- [alphalabz/LYNX-ALPHA](67/alphalabz--lynx-alpha/index.md)
+- [alphalabz/LYNX-ALPHA-GGUF](2d/alphalabz--lynx-alpha-gguf/index.md)
+- [Desm0nt/ff-builds](0e/desm0nt--ff-builds/index.md)
+- [EXAiStudio/EX-AI-3.88B-Gemma3](9a/exaistudio--ex-ai-3.88b-gemma3/index.md) · LORA
+- [HCedric/IMPACTSeg](b6/hcedric--impactseg/index.md)
+- [Shiki42/a2r-e10-contact-rl](c8/shiki42--a2r-e10-contact-rl/index.md)

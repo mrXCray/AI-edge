@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["audio"]}
 weights: ["onnx"]
 base_model: "notmax123/RenikudPlus"
 license: "apache-2.0"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T20:31:11Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T20:31:11Z"},{"date":"2026-12-23","utc":"2026-12-23T20:15:22.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/kolai-he/KolAI-Nikud","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T21-21-07-091234Z.csv"]
 tags: ["models","catalog","weights"]

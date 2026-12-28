@@ -28,6 +28,10 @@ history:
   event: repository_created
 - date: '2026-11-19'
   event: catalog_seen
+- date: '2026-12-25'
+  utc: '2026-12-25T13:05:49.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/AtomicChat/Hy4-flash-GGUF
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

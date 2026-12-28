@@ -23,6 +23,10 @@ weights: []
 history:
 - date: '2026-12-19'
   event: repository_created
+- date: '2026-12-26'
+  utc: '2026-12-26T04:38:50.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/karwin7664/NemoChonk-Nano-95B-A7B-Preview-FITQ-3.25bpw
 - https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T18-21-33-786638Z.csv

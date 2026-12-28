@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors","gguf"]
 base_model: "Qwen/Qwen2.5-Coder-7B-Instruct"
 license: null
-history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T23:00:38Z"}]
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T23:00:38Z"},{"date":"2026-12-27","utc":"2026-12-27T04:20:30.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/StickmanCharles/Aiken-Coder-7B-v2.2","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T23-21-44-920038Z.csv"]
 tags: ["models","catalog","lora","weights"]

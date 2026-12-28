@@ -4,6 +4,11 @@ title: Модели речи, зрения и языковые модели
 added: '2026-12-19'
 author: arielshakaramiro / HF Model Watcher
 sources:
+- https://github.com/arielshakaramiro/hf-model-watcher/blob/57b13709dfc67cdc1d829a9e52d561ce27b3b798/catalog/llm-indonesia.csv
+- https://github.com/arielshakaramiro/hf-model-watcher/blob/57b13709dfc67cdc1d829a9e52d561ce27b3b798/catalog/speech.csv
+- https://github.com/arielshakaramiro/hf-model-watcher/blob/57b13709dfc67cdc1d829a9e52d561ce27b3b798/catalog/vision.csv
+- https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000
+- https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/d98a521635b9ee1452405169fcaf3000e39a3863/catalog/llm-indonesia.csv
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/d98a521635b9ee1452405169fcaf3000e39a3863/catalog/speech.csv
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/d98a521635b9ee1452405169fcaf3000e39a3863/catalog/vision.csv
@@ -51,7 +56,7 @@ tags:
 <!-- source-ledger -->
 ## Копии и доступ
 
-[github.com](github.com.md) · [CSV · llm-indonesia.csv](../_documents/feeds/catalogs/llm-indonesia.csv) · [CSV · speech.csv](../_documents/feeds/catalogs/speech.csv) · [CSV · vision.csv](../_documents/feeds/catalogs/vision.csv)
+[github.com](github.com.md) · [CSV · llm-indonesia.csv](../_documents/feeds/catalogs/llm-indonesia.csv) · [CSV · speech.csv](../_documents/feeds/catalogs/speech.csv) · [CSV · vision.csv](../_documents/feeds/catalogs/vision.csv) · [huggingface.co](huggingface.co.md) · [CSV · llm-indonesia.csv](../_documents/feeds/catalogs/57b13709dfc6/llm-indonesia.csv) · [CSV · speech.csv](../_documents/feeds/catalogs/57b13709dfc6/speech.csv) · [CSV · vision.csv](../_documents/feeds/catalogs/57b13709dfc6/vision.csv) · [JSON · models?sort=createdAt&direction=-1&limit=1000](../_documents/feeds/catalogs/hf-20261227/createdAt-001.json) · [JSON · models?sort=lastModified&direction=-1&limit=1000](../_documents/feeds/catalogs/hf-20261227/lastModified-001.json)
 <!-- /source-ledger -->
 
 [21.12 · llm-indonesia.csv](../_documents/feeds/catalogs/d98a521635b9/llm-indonesia.csv)
@@ -107,3 +112,7 @@ tags:
 - [strata-engine/NemoChonk-Nano-95B-A7B-Preview-Strata](../_llms/hf/2026-12-18/40/strata-engine--nemochonk-nano-95b-a7b-preview-strata/index.md)
 - [turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3](../_llms/turboderp--nemochonk-nano-95b-a7b-preview-exl3/index.md)
 - [yjh5246/LFM3-1.7B-GGUF](../_llms/hf/2026-12-19/e6/yjh5246--lfm3-1.7b-gguf/index.md)
+
+## [Сверка W52](../catalog/models/2026-W52.md)
+
+Три CSV Model Watcher в ревизии `57b13709dfc67cdc1d829a9e52d561ce27b3b798`. У Hugging Face проверены 25 страниц создания и 43 страницы правок по 1000 ID с переходами по заголовку Link до пересечения начала периода. [Реестр снимков](../_agent/assets.json) хранит номер страницы и SHA-256. Даты наблюдения, создания и изменения различаются.

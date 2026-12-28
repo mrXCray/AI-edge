@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "ai-sage/GigaAM-Multilingual-v2"
 license: null
-history: [{"date":"2026-12-01","event":"repository_created","utc":"2026-12-01T09:52:10Z"}]
+history: [{"date":"2026-12-01","event":"repository_created","utc":"2026-12-01T09:52:10Z"},{"date":"2026-12-21","utc":"2026-12-21T17:08:54.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/vanch007/GigaAM-Multilingual-v2-MLX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-01T10-21-13-94813Z.csv"]
 tags: ["models","catalog","weights"]

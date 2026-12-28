@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "google/gemma-4-E2B"
 license: "apache-2.0"
-history: [{"date":"2026-11-27","event":"repository_created","utc":"2026-11-27T07:32:34Z"}]
+history: [{"date":"2026-11-27","event":"repository_created","utc":"2026-11-27T07:32:34Z"},{"date":"2026-12-26","utc":"2026-12-26T20:49:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Xylolabs/gemma-4-E2B-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-27T08-21-45-604618Z.csv"]
 tags: ["models","catalog","weights"]

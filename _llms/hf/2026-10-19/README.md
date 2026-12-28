@@ -3539,3 +3539,20 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zwintm/MuseTalk](5e/zwintm--musetalk/index.md)
 - [zxcxzczxcxzc/juxy-maxx](52/zxcxzczxcxzc--juxy-maxx/index.md)
 - [zxcxzczxcxzc/juxy-maxx-checkpoints](98/zxcxzczxcxzc--juxy-maxx-checkpoints/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 14 новых карточек
+
+- [AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GGUF](af/atomicchat--deepseek-v4.1-flash-1017-uncensored-gguf/index.md)
+- [eredser/moss-image-style-ft](df/eredser--moss-image-style-ft/index.md)
+- [eval-apply/silvann_tq_D8E4_deepseek_v4.1_flash_1017](04/eval-apply--silvann_tq_d8e4_deepseek_v4.1_flash_1017/index.md)
+- [FlagRelease/MiniMax-M3.1-Flash-W8A8-hygon-FlagOS](66/flagrelease--minimax-m3.1-flash-w8a8-hygon-flagos/index.md)
+- [FlagRelease/MiniMax-M3.1-Flash-W8A8-metax-FlagOS](8a/flagrelease--minimax-m3.1-flash-w8a8-metax-flagos/index.md)
+- [FlagRelease/MiniMax-M3.1-Flash-W8A8-mthreads-FlagOS](32/flagrelease--minimax-m3.1-flash-w8a8-mthreads-flagos/index.md)
+- [gradium/phonon-voices](c0/gradium--phonon-voices/index.md)
+- [incoai/Ornith-1.5-122B-DFlash2](97/incoai--ornith-1.5-122b-dflash2/index.md)
+- [LEAP-LAB-KUS/jevkt-checkpoints](3a/leap-lab-kus--jevkt-checkpoints/index.md) · LORA
+- [raj7676/ivy-dictation](72/raj7676--ivy-dictation/index.md)
+- [smudger29uk/microduck-hop](d9/smudger29uk--microduck-hop/index.md)
+- [trymirai/Qwen3.5-9B-S](8e/trymirai--qwen3.5-9b-s/index.md)
+- [XHToken/Spark-X2.6-4B-GGUF](cf/xhtoken--spark-x2.6-4b-gguf/index.md)
+- [YuyaoTechnology/MatterSeek-New-Materials-Reverse-Design](75/yuyaotechnology--matterseek-new-materials-reverse-design/index.md)

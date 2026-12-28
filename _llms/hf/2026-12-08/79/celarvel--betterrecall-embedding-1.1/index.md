@@ -15,7 +15,7 @@ modalities: {"input":[],"output":["embedding"]}
 weights: ["onnx"]
 base_model: "google/embeddinggemma-2"
 license: null
-history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T00:10:48Z"}]
+history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T00:10:48Z"},{"date":"2026-12-27","utc":"2026-12-27T06:39:03.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Celarvel/BetterRecall-Embedding-1.1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-08T00-20-30-100014Z.csv"]
 tags: ["models","catalog","nsfw","weights"]

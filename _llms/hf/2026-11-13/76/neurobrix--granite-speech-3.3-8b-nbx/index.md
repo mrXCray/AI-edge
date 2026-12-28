@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["text"]}
 weights: []
 base_model: "ibm-granite/granite-speech-3.3-8b"
 license: null
-history: [{"date":"2026-11-13","event":"repository_created","utc":"2026-11-13T08:22:00Z"}]
+history: [{"date":"2026-11-13","event":"repository_created","utc":"2026-11-13T08:22:00Z"},{"date":"2026-12-26","utc":"2026-12-26T22:46:24.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Neurobrix/granite-speech-3.3-8b-nbx","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-13T09-19-42-312119Z.csv"]
 tags: ["models","catalog"]

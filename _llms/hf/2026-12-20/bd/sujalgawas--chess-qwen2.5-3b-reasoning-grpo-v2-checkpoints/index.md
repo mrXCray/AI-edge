@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T14:47:05Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T14:47:05Z"},{"date":"2026-12-22","utc":"2026-12-22T16:59:29.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/sujalgawas/chess-qwen2.5-3b-reasoning-grpo-v2-checkpoints","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T15-20-55-489535Z.csv"]
 tags: ["models","catalog"]

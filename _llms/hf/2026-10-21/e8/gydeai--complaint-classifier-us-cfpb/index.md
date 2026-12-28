@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["labels"]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen3-8B"
 license: null
-history: [{"date":"2026-10-21","event":"repository_created","utc":"2026-10-21T10:13:00Z"}]
+history: [{"date":"2026-10-21","event":"repository_created","utc":"2026-10-21T10:13:00Z"},{"date":"2026-12-27","utc":"2026-12-27T03:59:19.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Gydeai/complaint-classifier-us-cfpb","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-21T10-19-14-983347Z.csv"]
 tags: ["models","catalog","lora","weights"]

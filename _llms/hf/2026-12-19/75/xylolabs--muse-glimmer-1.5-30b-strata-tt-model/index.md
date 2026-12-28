@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T22:24:23Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T22:24:23Z"},{"date":"2026-12-27","utc":"2026-12-27T06:13:12.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/Xylolabs/Muse-Glimmer-1.5-30B-Strata-tt-model","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T23-19-13-867969Z.csv"]
 tags: ["models","catalog"]

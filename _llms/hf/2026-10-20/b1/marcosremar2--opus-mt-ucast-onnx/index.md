@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["onnx"]
 base_model: "Helsinki-NLP/opus-mt-tc-bible-big-deu_eng_fra_por_spa-itc"
 license: null
-history: [{"date":"2026-10-20","event":"repository_created","utc":"2026-10-20T13:55:52Z"}]
+history: [{"date":"2026-10-20","event":"repository_created","utc":"2026-10-20T13:55:52Z"},{"date":"2026-12-24","utc":"2026-12-24T04:01:32.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/marcosremar2/opus-mt-ucast-onnx","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-20T14-19-50-614831Z.csv"]
 tags: ["models","catalog","weights"]

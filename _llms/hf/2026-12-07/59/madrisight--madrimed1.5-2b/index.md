@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-12-07","event":"repository_created","utc":"2026-12-07T14:41:17Z"}]
+history: [{"date":"2026-12-07","event":"repository_created","utc":"2026-12-07T14:41:17Z"},{"date":"2026-12-27","utc":"2026-12-27T08:21:58.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/madrisight/madrimed1.5-2B","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-07T15-21-29-847718Z.csv"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01"
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T16:52:46Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T16:52:46Z"},{"date":"2026-12-22","utc":"2026-12-22T13:55:06.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Lucasgitguy-co/Qwen3.5-2B-Pi-Arete-36124c01-oathburn-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-19T17-19-51-082484Z.csv"]
 tags: ["models","catalog","weights"]

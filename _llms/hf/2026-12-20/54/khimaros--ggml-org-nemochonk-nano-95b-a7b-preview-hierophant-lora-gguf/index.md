@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF"
 license: "other"
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T02:26:56Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T02:26:56Z"},{"date":"2026-12-21","utc":"2026-12-21T20:43:26.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/khimaros/ggml-org-NemoChonk-Nano-95B-A7B-Preview-hierophant-LoRA-GGUF","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T03-21-41-570835Z.csv"]
 tags: ["models","catalog","lora","weights"]

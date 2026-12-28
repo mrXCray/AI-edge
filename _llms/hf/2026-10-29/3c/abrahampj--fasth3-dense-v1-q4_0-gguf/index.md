@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["video"]}
 weights: ["gguf"]
 base_model: "FastVideo/FastVideo-FastH3-4-step-Preview-v1-Dense-DataFree"
 license: null
-history: [{"date":"2026-10-29","event":"repository_created","utc":"2026-10-29T12:01:28Z"}]
+history: [{"date":"2026-10-29","event":"repository_created","utc":"2026-10-29T12:01:28Z"},{"date":"2026-12-26","utc":"2026-12-26T09:24:54.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/AbrahamPJ/fasth3-dense-v1-q4_0-gguf","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-29T12-20-20-79554Z.csv"]
 tags: ["models","catalog","weights"]

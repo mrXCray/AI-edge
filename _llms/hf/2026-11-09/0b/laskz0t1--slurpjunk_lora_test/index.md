@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-11-09","event":"repository_created","utc":"2026-11-09T01:48:05Z"}]
+history: [{"date":"2026-11-09","event":"repository_created","utc":"2026-11-09T01:48:05Z"},{"date":"2026-12-24","utc":"2026-12-24T18:50:26.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/LaskZ0t1/Slurpjunk_Lora_Test","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-09T02-18-54-648015Z.csv"]
 tags: ["models","catalog","lora"]

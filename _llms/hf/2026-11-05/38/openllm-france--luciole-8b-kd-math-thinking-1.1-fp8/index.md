@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "OpenLLM-France/Luciole-8B-KD-Math-Thinking-1.1"
 license: null
-history: [{"date":"2026-11-05","event":"repository_created","utc":"2026-11-05T09:31:39Z"}]
+history: [{"date":"2026-11-05","event":"repository_created","utc":"2026-11-05T09:31:39Z"},{"date":"2026-12-23","utc":"2026-12-23T09:12:10.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/OpenLLM-France/Luciole-8B-KD-Math-Thinking-1.1-FP8","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-05T10-20-40-391354Z.csv"]
 tags: ["models","catalog","weights"]

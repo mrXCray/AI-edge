@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-06-06/fc/thox-ai--thox-wave-8b-unleashed"
+title: "thox-wave-8b-unleashed"
+name: "thox-wave-8b-unleashed"
+author: "Thox-ai"
+author_role: "repository_owner"
+hf_id: "Thox-ai/thox-wave-8b-unleashed"
+info_url: "https://huggingface.co/Thox-ai/thox-wave-8b-unleashed"
+research: []
+repositories: ["https://huggingface.co/Thox-ai/thox-wave-8b-unleashed"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "dphn/dolphin-2.9-llama3-8b"
+license: "llama3"
+history: [{"date":"2026-06-06","event":"repository_created","utc":"2026-06-06T12:12:54.000Z"},{"date":"2026-12-23","utc":"2026-12-23T13:17:37.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/Thox-ai/thox-wave-8b-unleashed","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# thox-wave-8b-unleashed
+
+Генерация текста · 2026-06-06 · Thox-ai
+
+[Карточка и README](https://huggingface.co/Thox-ai/thox-wave-8b-unleashed) · [Файлы](https://huggingface.co/Thox-ai/thox-wave-8b-unleashed/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-23T13:17:37.000Z. Состав изменений не установлен.

@@ -24,6 +24,10 @@ history:
   event: repository_created
 - date: '2026-12-18'
   event: catalog_seen
+- date: '2026-12-22'
+  utc: '2026-12-22T17:04:21.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/botdevhq/Mistral-5-Nano-95B-MLX-64GB
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/llm-indonesia.csv

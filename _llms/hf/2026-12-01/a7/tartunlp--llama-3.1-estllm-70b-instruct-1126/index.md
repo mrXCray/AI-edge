@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "tartuNLP/Llama-3.1-EstLLM-70B-0826"
 license: null
-history: [{"date":"2026-12-01","event":"repository_created","utc":"2026-12-01T13:49:29Z"}]
+history: [{"date":"2026-12-01","event":"repository_created","utc":"2026-12-01T13:49:29Z"},{"date":"2026-12-22","utc":"2026-12-22T12:28:18.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/tartuNLP/Llama-3.1-EstLLM-70B-Instruct-1126","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-01T14-22-57-873664Z.csv"]
 tags: ["models","catalog","weights"]

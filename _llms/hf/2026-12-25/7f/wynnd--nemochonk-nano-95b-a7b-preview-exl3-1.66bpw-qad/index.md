@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-25/7f/wynnd--nemochonk-nano-95b-a7b-preview-exl3-1.66bpw-qad"
+title: "NemoChonk-Nano-95B-A7B-Preview-exl3-1.66bpw-QAD"
+name: "NemoChonk-Nano-95B-A7B-Preview-exl3-1.66bpw-QAD"
+author: "WynnD"
+author_role: "repository_owner"
+hf_id: "WynnD/NemoChonk-Nano-95B-A7B-Preview-exl3-1.66bpw-QAD"
+info_url: "https://huggingface.co/WynnD/NemoChonk-Nano-95B-A7B-Preview-exl3-1.66bpw-QAD"
+research: []
+repositories: ["https://huggingface.co/WynnD/NemoChonk-Nano-95B-A7B-Preview-exl3-1.66bpw-QAD"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Ответы по изображению"
+modalities: {"input":["text","image"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+license: "other"
+history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T22:08:16.000Z"},{"date":"2026-12-27","utc":"2026-12-27T09:45:14.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/WynnD/NemoChonk-Nano-95B-A7B-Preview-exl3-1.66bpw-QAD","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-25T22-21-56-251919Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","multimodal","weights"]
+status: "catalog"
+---
+
+# NemoChonk-Nano-95B-A7B-Preview-exl3-1.66bpw-QAD
+
+Ответы по изображению · 2026-12-25 · WynnD
+
+[Карточка и README](https://huggingface.co/WynnD/NemoChonk-Nano-95B-A7B-Preview-exl3-1.66bpw-QAD) · [Файлы](https://huggingface.co/WynnD/NemoChonk-Nano-95B-A7B-Preview-exl3-1.66bpw-QAD/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-27T09:45:14.000Z. Состав изменений не установлен.

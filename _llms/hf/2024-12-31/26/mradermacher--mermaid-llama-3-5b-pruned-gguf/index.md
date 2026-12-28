@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2024-12-31/26/mradermacher--mermaid-llama-3-5b-pruned-gguf"
+title: "Mermaid-Llama-3-5B-Pruned-GGUF"
+name: "Mermaid-Llama-3-5B-Pruned-GGUF"
+author: "mradermacher"
+author_role: "repository_owner"
+hf_id: "mradermacher/Mermaid-Llama-3-5B-Pruned-GGUF"
+info_url: "https://huggingface.co/mradermacher/Mermaid-Llama-3-5B-Pruned-GGUF"
+research: []
+repositories: ["https://huggingface.co/mradermacher/Mermaid-Llama-3-5B-Pruned-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: "TroyDoesAI/Mermaid-Llama-3-5B-Pruned"
+license: "cc-by-4.0"
+history: [{"date":"2024-12-31","event":"repository_created","utc":"2024-12-31T11:06:18.000Z"},{"date":"2026-12-25","utc":"2026-12-25T06:43:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/mradermacher/Mermaid-Llama-3-5B-Pruned-GGUF","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Mermaid-Llama-3-5B-Pruned-GGUF
+
+Задача не указана · 2024-12-31 · mradermacher
+
+[Карточка и README](https://huggingface.co/mradermacher/Mermaid-Llama-3-5B-Pruned-GGUF) · [Файлы](https://huggingface.co/mradermacher/Mermaid-Llama-3-5B-Pruned-GGUF/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-25T06:43:05.000Z. Состав изменений не установлен.

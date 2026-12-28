@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["audio"]}
 weights: []
 base_model: null
 license: "mit"
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T06:24:15Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T06:24:15Z"},{"date":"2026-12-23","utc":"2026-12-23T20:15:21.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/kolai-he/KolAI-Voice","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T07-21-37-131495Z.csv"]
 tags: ["models","catalog"]

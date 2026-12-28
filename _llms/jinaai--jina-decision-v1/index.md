@@ -32,6 +32,10 @@ history:
 - date: '2026-12-15'
   event: related_publication
   note: articles/2026/decision2.md
+- date: '2026-12-26'
+  utc: '2026-12-26T23:58:17.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/jinaai/jina-decision-v1
 - https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/

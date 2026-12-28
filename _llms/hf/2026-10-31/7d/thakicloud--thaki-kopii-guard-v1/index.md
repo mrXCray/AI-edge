@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["labels"]}
 weights: ["safetensors"]
 base_model: "klue/roberta-base"
 license: null
-history: [{"date":"2026-10-31","event":"repository_created","utc":"2026-10-31T11:42:19Z"}]
+history: [{"date":"2026-10-31","event":"repository_created","utc":"2026-10-31T11:42:19Z"},{"date":"2026-12-26","utc":"2026-12-26T04:16:00.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/ThakiCloud/Thaki-KoPII-Guard-v1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-31T12-19-18-181971Z.csv"]
 tags: ["models","catalog","weights"]

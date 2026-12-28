@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["text"]}
 weights: ["pytorch","safetensors"]
 base_model: "Maxkuo/Qwen3-ASR-0.6B-zh-TW"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T11:59:24Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T11:59:24Z"},{"date":"2026-12-21","utc":"2026-12-21T10:44:21.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/Maxkuo/Qwen3-ASR-0.6B-zh-TW-eagle3","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T12-20-02-879426Z.csv"]
 tags: ["models","catalog","weights"]

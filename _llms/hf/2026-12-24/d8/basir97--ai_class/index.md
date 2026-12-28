@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-24/d8/basir97--ai_class"
+title: "ai_class"
+name: "ai_class"
+author: "basir97"
+author_role: "repository_owner"
+hf_id: "basir97/ai_class"
+info_url: "https://huggingface.co/basir97/ai_class"
+research: []
+repositories: ["https://huggingface.co/basir97/ai_class"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2026-12-24","event":"repository_created","utc":"2026-12-24T17:46:36.000Z"},{"date":"2026-12-24","utc":"2026-12-24T17:46:36.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/basir97/ai_class","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-24T18-22-31-553546Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# ai_class
+
+Задача не указана · 2026-12-24 · basir97
+
+[Карточка и README](https://huggingface.co/basir97/ai_class) · [Файлы](https://huggingface.co/basir97/ai_class/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-24T17:46:36.000Z. Состав изменений не установлен.

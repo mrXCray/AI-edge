@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-09-29","event":"repository_created","utc":"2026-09-29T05:45:19Z"}]
+history: [{"date":"2026-09-29","event":"repository_created","utc":"2026-09-29T05:45:19Z"},{"date":"2026-12-21","utc":"2026-12-21T03:24:00.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Cisco1963/llmplasticity-zh_never_8-d0.1-c0.999-r0.8-s42","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-29T06-19-25-672423Z.csv"]
 tags: ["models","catalog","weights"]

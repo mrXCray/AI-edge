@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T04:57:21Z"}]
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T04:57:21Z"},{"date":"2026-12-22","utc":"2026-12-22T16:07:51.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/eric-z2/Qwen2.5-7B-Instruct-ES-generated-by-gpt4o-seed_42","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T05-22-26-634731Z.csv"]
 tags: ["models","catalog","weights"]

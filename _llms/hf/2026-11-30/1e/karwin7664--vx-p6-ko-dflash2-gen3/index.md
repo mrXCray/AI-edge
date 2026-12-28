@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen3.8-Flash-Next"
 license: null
-history: [{"date":"2026-11-30","event":"repository_created","utc":"2026-11-30T08:00:07Z"}]
+history: [{"date":"2026-11-30","event":"repository_created","utc":"2026-11-30T08:00:07Z"},{"date":"2026-12-26","utc":"2026-12-26T04:39:27.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/karwin7664/vx-p6-ko-dflash2-gen3","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-30T08-19-54-579014Z.csv"]
 tags: ["models","catalog","weights"]

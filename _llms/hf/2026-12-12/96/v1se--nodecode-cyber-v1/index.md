@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: "deepseek-ai/DeepSeek-V4.1-Flash-1017"
 license: null
-history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T04:27:16Z"}]
+history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T04:27:16Z"},{"date":"2026-12-26","utc":"2026-12-26T21:58:26.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/V1se/nodecode-cyber-v1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-12T05-20-53-551081Z.csv"]
 tags: ["models","catalog"]

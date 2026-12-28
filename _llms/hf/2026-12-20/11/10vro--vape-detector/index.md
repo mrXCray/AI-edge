@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["boxes"]}
 weights: []
 base_model: null
 license: "agpl-3.0"
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T14:38:52Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T14:38:52Z"},{"date":"2026-12-23","utc":"2026-12-23T20:31:40.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/10vro/vape-detector","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T15-20-55-489535Z.csv"]
 tags: ["models","catalog"]

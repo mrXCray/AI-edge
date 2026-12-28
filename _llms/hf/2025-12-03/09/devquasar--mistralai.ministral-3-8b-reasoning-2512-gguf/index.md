@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2025-12-03/09/devquasar--mistralai.ministral-3-8b-reasoning-2512-gguf"
+title: "mistralai.Ministral-3-8B-Reasoning-2512-GGUF"
+name: "mistralai.Ministral-3-8B-Reasoning-2512-GGUF"
+author: "DevQuasar"
+author_role: "repository_owner"
+hf_id: "DevQuasar/mistralai.Ministral-3-8B-Reasoning-2512-GGUF"
+info_url: "https://huggingface.co/DevQuasar/mistralai.Ministral-3-8B-Reasoning-2512-GGUF"
+research: []
+repositories: ["https://huggingface.co/DevQuasar/mistralai.Ministral-3-8B-Reasoning-2512-GGUF"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Ответы по изображению"
+modalities: {"input":["text","image"],"output":["text"]}
+weights: ["gguf"]
+base_model: "mistralai/Ministral-3-8B-Reasoning-2512"
+license: null
+history: [{"date":"2025-12-03","event":"repository_created","utc":"2025-12-03T19:44:01.000Z"},{"date":"2026-12-24","utc":"2026-12-24T21:32:37.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/DevQuasar/mistralai.Ministral-3-8B-Reasoning-2512-GGUF","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","multimodal","weights"]
+status: "catalog"
+---
+
+# mistralai.Ministral-3-8B-Reasoning-2512-GGUF
+
+Ответы по изображению · 2025-12-03 · DevQuasar
+
+[Карточка и README](https://huggingface.co/DevQuasar/mistralai.Ministral-3-8B-Reasoning-2512-GGUF) · [Файлы](https://huggingface.co/DevQuasar/mistralai.Ministral-3-8B-Reasoning-2512-GGUF/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-24T21:32:37.000Z. Состав изменений не установлен.

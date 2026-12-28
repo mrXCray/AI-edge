@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-24/cd/link921--minicpm5-2b-swarm"
+title: "MiniCPM5-2B-Swarm"
+name: "MiniCPM5-2B-Swarm"
+author: "link921"
+author_role: "repository_owner"
+hf_id: "link921/MiniCPM5-2B-Swarm"
+info_url: "https://huggingface.co/link921/MiniCPM5-2B-Swarm"
+research: []
+repositories: ["https://huggingface.co/link921/MiniCPM5-2B-Swarm"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "openbmb/MiniCPM5-2B"
+license: "apache-2.0"
+history: [{"date":"2026-12-24","event":"repository_created","utc":"2026-12-24T12:29:39.000Z"},{"date":"2026-12-24","utc":"2026-12-24T15:08:56.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/link921/MiniCPM5-2B-Swarm","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-24T13-22-48-134774Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# MiniCPM5-2B-Swarm
+
+Генерация текста · 2026-12-24 · link921
+
+[Карточка и README](https://huggingface.co/link921/MiniCPM5-2B-Swarm) · [Файлы](https://huggingface.co/link921/MiniCPM5-2B-Swarm/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-24T15:08:56.000Z. Состав изменений не установлен.

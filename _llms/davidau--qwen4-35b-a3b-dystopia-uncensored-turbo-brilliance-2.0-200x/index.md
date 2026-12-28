@@ -25,6 +25,10 @@ history:
   event: repository_created
 - date: '2026-12-17'
   event: catalog_seen
+- date: '2026-12-22'
+  utc: '2026-12-22T02:40:35.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/DavidAU/Qwen4-35B-A3B-Dystopia-UNCENSORED-Turbo-Brilliance-2.0-200x
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/llm-indonesia.csv

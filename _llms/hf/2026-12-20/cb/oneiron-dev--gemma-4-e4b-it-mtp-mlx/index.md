@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "google/gemma-4-E4B-it"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T14:03:31Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T14:03:31Z"},{"date":"2026-12-21","utc":"2026-12-21T18:13:58.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/oneiron-dev/gemma-4-E4B-it-MTP-MLX","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T14-19-44-166092Z.csv"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "meta-llama/Llama-Guard-3-8B"
 license: "llama3"
-history: [{"date":"2026-11-03","event":"repository_created","utc":"2026-11-03T22:06:39Z"}]
+history: [{"date":"2026-11-03","event":"repository_created","utc":"2026-11-03T22:06:39Z"},{"date":"2026-12-22","utc":"2026-12-22T01:24:58.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/harry2546/Llama-Guard-3-8B-fairness-lora","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-03T22-21-16-485455Z.csv"]
 tags: ["models","catalog","lora","weights"]

@@ -29,6 +29,10 @@ history:
 - date: '2026-11-23'
   event: related_publication
   note: articles/2026/glm54.md
+- date: '2026-12-23'
+  utc: '2026-12-23T15:32:13.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/zai-org/GLM-5.4
 - https://z.ai/blog/glm-5.4

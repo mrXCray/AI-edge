@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "Qwen/Qwen4-35B-A3B"
 license: null
-history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T09:53:44Z"}]
+history: [{"date":"2026-12-08","event":"repository_created","utc":"2026-12-08T09:53:44Z"},{"date":"2026-12-21","utc":"2026-12-21T03:51:24.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-08T10-20-33-812057Z.csv"]
 tags: ["models","catalog","weights"]

@@ -24,6 +24,10 @@ history:
   event: repository_created
 - date: '2026-11-08'
   event: catalog_seen
+- date: '2026-12-27'
+  utc: '2026-12-27T03:47:51.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/litert-community/LFM3-1.7B-Base-LiteRT
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/llm-indonesia.csv

@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen4-35B-A3B"
 license: null
-history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T08:55:58Z"}]
+history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T08:55:58Z"},{"date":"2026-12-22","utc":"2026-12-22T07:26:21.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/intel-ai/Qwen4-35B-A3B-MXFP4-AutoRound","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-04T09-22-28-515967Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

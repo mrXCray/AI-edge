@@ -28,6 +28,10 @@ history:
   event: repository_created
 - date: '2026-12-04'
   event: catalog_seen
+- date: '2026-12-26'
+  utc: '2026-12-26T20:50:06.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/Xylolabs/Unlimited-SVG-GGUF
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

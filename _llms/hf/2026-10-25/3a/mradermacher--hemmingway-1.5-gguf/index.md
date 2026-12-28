@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "HemmingwayAI/Hemmingway-1.5"
 license: "cc-by-nc-4.0"
-history: [{"date":"2026-10-25","event":"repository_created","utc":"2026-10-25T07:42:25Z"}]
+history: [{"date":"2026-10-25","event":"repository_created","utc":"2026-10-25T07:42:25Z"},{"date":"2026-12-26","utc":"2026-12-26T19:06:21.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/mradermacher/Hemmingway-1.5-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-25T08-18-58-515692Z.csv"]
 tags: ["models","catalog","weights"]

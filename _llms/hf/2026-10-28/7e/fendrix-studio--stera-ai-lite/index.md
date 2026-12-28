@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "Qwen/Qwen3-VL-4B-Instruct"
 license: "apache-2.0"
-history: [{"date":"2026-10-28","event":"repository_created","utc":"2026-10-28T10:57:30Z"}]
+history: [{"date":"2026-10-28","event":"repository_created","utc":"2026-10-28T10:57:30Z"},{"date":"2026-12-26","utc":"2026-12-26T10:21:38.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Fendrix-Studio/Stera-AI-Lite","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-10-28T11-19-05-611791Z.csv"]
 tags: ["models","catalog","lora","weights"]

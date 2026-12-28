@@ -25,6 +25,10 @@ history:
   event: repository_created
 - date: '2026-12-07'
   event: catalog_seen
+- date: '2026-12-23'
+  utc: '2026-12-23T19:22:19.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/mudler/Qwen4-35B-A3B-APEX-GGUF
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

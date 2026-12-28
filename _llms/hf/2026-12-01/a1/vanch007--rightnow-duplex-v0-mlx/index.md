@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["audio"]}
 weights: []
 base_model: "RightNowAI/duplex-v0"
 license: null
-history: [{"date":"2026-12-01","event":"repository_created","utc":"2026-12-01T08:15:37Z"}]
+history: [{"date":"2026-12-01","event":"repository_created","utc":"2026-12-01T08:15:37Z"},{"date":"2026-12-21","utc":"2026-12-21T17:08:37.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/vanch007/RightNow-Duplex-v0-MLX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-01T08-20-24-050897Z.csv"]
 tags: ["models","catalog"]

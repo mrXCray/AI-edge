@@ -3332,3 +3332,29 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 ## HF Model Watcher · сверка 21 декабря
 
 - [fihriaLab/fihrIA-ASR-1.7B-GGUF](bf/fihrialab--fihria-asr-1.7b-gguf/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 23 новых карточек
+
+- [aixk/baarlm-77m](27/aixk--baarlm-77m/index.md)
+- [alphalabz/VELIX-ALPHA](85/alphalabz--velix-alpha/index.md)
+- [alphalabz/VELIX-ALPHA-GGUF](db/alphalabz--velix-alpha-gguf/index.md)
+- [anik-jha/Qwen3.8-Flash-Next-16GB-GGUF](48/anik-jha--qwen3.8-flash-next-16gb-gguf/index.md) · LORA
+- [ankilok/EgoChem-VL-4B](13/ankilok--egochem-vl-4b/index.md)
+- [ankilok/EgoChem-VL-9B](03/ankilok--egochem-vl-9b/index.md)
+- [baselabs/bison-1](05/baselabs--bison-1/index.md)
+- [baselabs/groundhog-1](bb/baselabs--groundhog-1/index.md)
+- [boost-tri-uw/boost-bc-flow-policies](c1/boost-tri-uw--boost-bc-flow-policies/index.md)
+- [Harsha001/Hy4.1-flash-ROCmFPX](f8/harsha001--hy4.1-flash-rocmfpx/index.md)
+- [honghong3/TXT2IMG](08/honghong3--txt2img/index.md)
+- [inviolus/Flaneur](1d/inviolus--flaneur/index.md)
+- [ryusuke8318/Qwen3.5-0.8B-JRAG-Reader-r9](29/ryusuke8318--qwen3.5-0.8b-jrag-reader-r9/index.md)
+- [SUSSYEATING/BAGEL-7B-MoT-Fast](85/sussyeating--bagel-7b-mot-fast/index.md)
+- [tardellirs/Escriba-OCR-1B](36/tardellirs--escriba-ocr-1b/index.md)
+- [tencent/WeMM-Decision-27B](ff/tencent--wemm-decision-27b/index.md)
+- [theatechcorporation/amaara-code-flash-GGUF](45/theatechcorporation--amaara-code-flash-gguf/index.md)
+- [trl-internal-testing/tiny-Inkling2LoopForConditionalGeneration](38/trl-internal-testing--tiny-inkling2loopforconditionalgeneration/index.md)
+- [Xylolabs/Hy4-GGUF](9e/xylolabs--hy4-gguf/index.md)
+- [Xylolabs/Hy4-MLX-4bit](63/xylolabs--hy4-mlx-4bit/index.md)
+- [Xylolabs/Hy4-MLX-8bit](c6/xylolabs--hy4-mlx-8bit/index.md)
+- [yhatlabs/ChakraTS-OS-10M](c8/yhatlabs--chakrats-os-10m/index.md)
+- [yukage1198/GPT_fp16_2_1B](90/yukage1198--gpt_fp16_2_1b/index.md)

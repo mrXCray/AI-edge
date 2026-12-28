@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: "mit"
-history: [{"date":"2026-11-21","event":"repository_created","utc":"2026-11-21T19:54:47Z"}]
+history: [{"date":"2026-11-21","event":"repository_created","utc":"2026-11-21T19:54:47Z"},{"date":"2026-12-24","utc":"2026-12-24T00:26:36.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/pixeliva/acestep-1.5-xl","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-21T20-20-23-31358Z.csv"]
 tags: ["models","catalog","weights"]

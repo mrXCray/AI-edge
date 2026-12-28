@@ -3433,3 +3433,20 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zubair13411/AURELIS-Model](4f/zubair13411--aurelis-model/index.md)
 - [zunaidalam/my-custom-gpt](db/zunaidalam--my-custom-gpt/index.md)
 - [zys849836/chatmed-v1-eos-gguf](fa/zys849836--chatmed-v1-eos-gguf/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 14 новых карточек
+
+- [allenai/RobotDLSS](60/allenai--robotdlss/index.md)
+- [atmosphereatmosphere/oo](bb/atmosphereatmosphere--oo/index.md)
+- [beileng/rewrite3-27b-q8_0](3b/beileng--rewrite3-27b-q8_0/index.md)
+- [dyber-pqc/opendna-disorder](0f/dyber-pqc--opendna-disorder/index.md)
+- [dyber-pqc/opendna-solubility](30/dyber-pqc--opendna-solubility/index.md)
+- [dyber-pqc/opendna-stability](d1/dyber-pqc--opendna-stability/index.md)
+- [internlm/Sage-S2.1-Flash](8a/internlm--sage-s2.1-flash/index.md)
+- [JonasW247/flow-around-stuff](4a/jonasw247--flow-around-stuff/index.md)
+- [pinaltech/veil-otp](0c/pinaltech--veil-otp/index.md)
+- [Rtwotwo/DriveSTA](e3/rtwotwo--drivesta/index.md)
+- [ryusuke8318/Qwen3.5-0.8B-JRAG-Reader-r6](0d/ryusuke8318--qwen3.5-0.8b-jrag-reader-r6/index.md)
+- [sautilm/SautiLM-Jua](9f/sautilm--sautilm-jua/index.md)
+- [WhissleAI/1step-omni-tagger-space](db/whissleai--1step-omni-tagger-space/index.md)
+- [Xylolabs/Z-Image-Turbo-Tenstorrent-Tensix](34/xylolabs--z-image-turbo-tenstorrent-tensix/index.md)

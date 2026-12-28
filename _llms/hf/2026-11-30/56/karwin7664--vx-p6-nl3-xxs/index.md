@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF"
 license: null
-history: [{"date":"2026-11-30","event":"repository_created","utc":"2026-11-30T23:24:24Z"}]
+history: [{"date":"2026-11-30","event":"repository_created","utc":"2026-11-30T23:24:24Z"},{"date":"2026-12-26","utc":"2026-12-26T04:39:31.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/karwin7664/VX-P6-NL3-XXS","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-01T00-21-38-261714Z.csv"]
 tags: ["models","catalog","weights"]

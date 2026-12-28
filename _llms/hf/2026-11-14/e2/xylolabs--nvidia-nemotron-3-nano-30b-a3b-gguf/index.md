@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
 license: null
-history: [{"date":"2026-11-14","event":"repository_created","utc":"2026-11-14T18:04:19Z"}]
+history: [{"date":"2026-11-14","event":"repository_created","utc":"2026-11-14T18:04:19Z"},{"date":"2026-12-26","utc":"2026-12-26T11:25:51.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Xylolabs/NVIDIA-Nemotron-3-Nano-30B-A3B-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-14T18-18-29-910554Z.csv"]
 tags: ["models","catalog","weights"]

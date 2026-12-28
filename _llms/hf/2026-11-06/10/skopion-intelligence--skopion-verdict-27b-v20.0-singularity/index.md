@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-11-06","event":"repository_created","utc":"2026-11-06T07:45:49Z"}]
+history: [{"date":"2026-11-06","event":"repository_created","utc":"2026-11-06T07:45:49Z"},{"date":"2026-12-23","utc":"2026-12-23T11:59:48.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/SKOPION-Intelligence/skopion-verdict-27b-v20.0-singularity","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-06T08-18-52-645693Z.csv"]
 tags: ["models","catalog"]

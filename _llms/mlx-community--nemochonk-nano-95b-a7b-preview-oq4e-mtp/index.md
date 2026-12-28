@@ -25,6 +25,10 @@ history:
   event: repository_created
 - date: '2026-12-19'
   event: catalog_seen
+- date: '2026-12-22'
+  utc: '2026-12-22T04:36:03.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

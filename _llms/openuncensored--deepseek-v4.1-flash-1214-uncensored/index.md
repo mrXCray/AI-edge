@@ -25,6 +25,10 @@ history:
   event: repository_created
 - date: '2026-12-14'
   event: catalog_seen
+- date: '2026-12-23'
+  utc: '2026-12-23T06:25:13.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

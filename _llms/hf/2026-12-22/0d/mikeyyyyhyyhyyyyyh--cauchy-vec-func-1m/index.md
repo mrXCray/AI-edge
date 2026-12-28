@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-22/0d/mikeyyyyhyyhyyyyyh--cauchy-vec-func-1m"
+title: "cauchy-vec-func-1m"
+name: "cauchy-vec-func-1m"
+author: "Mikeyyyyhyyhyyyyyh"
+author_role: "repository_owner"
+hf_id: "Mikeyyyyhyyhyyyyyh/cauchy-vec-func-1m"
+info_url: "https://huggingface.co/Mikeyyyyhyyhyyyyyh/cauchy-vec-func-1m"
+research: []
+repositories: ["https://huggingface.co/Mikeyyyyhyyhyyyyyh/cauchy-vec-func-1m"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["pytorch","safetensors"]
+base_model: null
+license: "mit"
+history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T20:33:47.000Z"},{"date":"2026-12-22","utc":"2026-12-22T20:33:58.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/Mikeyyyyhyyhyyyyyh/cauchy-vec-func-1m","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-22T21-19-07-456099Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# cauchy-vec-func-1m
+
+Задача не указана · 2026-12-22 · Mikeyyyyhyyhyyyyyh
+
+[Карточка и README](https://huggingface.co/Mikeyyyyhyyhyyyyyh/cauchy-vec-func-1m) · [Файлы](https://huggingface.co/Mikeyyyyhyyhyyyyyh/cauchy-vec-func-1m/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-22T20:33:58.000Z. Состав изменений не установлен.

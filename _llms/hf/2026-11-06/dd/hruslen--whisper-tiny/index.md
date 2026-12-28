@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-11-06","event":"repository_created","utc":"2026-11-06T08:40:31Z"}]
+history: [{"date":"2026-11-06","event":"repository_created","utc":"2026-11-06T08:40:31Z"},{"date":"2026-12-23","utc":"2026-12-23T08:12:16.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/hruslen/whisper-tiny","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-06T09-20-45-993201Z.csv"]
 tags: ["models","catalog"]

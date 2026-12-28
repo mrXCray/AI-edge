@@ -3329,3 +3329,99 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zybian222/olmo3-7b-table1-oci-standard-sft-20261110t071802z](62/zybian222--olmo3-7b-table1-oci-standard-sft-20261110t071802z/index.md)
 - [Zyphra/ZAC-1](c0/zyphra--zac-1/index.md)
 - [zzfeek/krea-2-extended](98/zzfeek--krea-2-extended/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 93 новых карточек
+
+- [aethertp/picolm-v5-ckpt](ea/aethertp--picolm-v5-ckpt/index.md)
+- [avinash2468/SmolVLM-256M-GUI-Grounding](13/avinash2468--smolvlm-256m-gui-grounding/index.md)
+- [BSC-LT/F5-CaTTS](29/bsc-lt--f5-catts/index.md)
+- [EvaryxTechnologies/Evaryx-Core](55/evaryxtechnologies--evaryx-core/index.md)
+- [iclropen/evidence-audit-code](dc/iclropen--evidence-audit-code/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-evidence-margin-only-a05-s0](d6/iclropen--evidence-audit-qwen7b-evidence-margin-only-a05-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-iougrpo-16frames-step700-s0](02/iclropen--evidence-audit-qwen7b-iougrpo-16frames-step700-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-iougrpo-2fps-s0](23/iclropen--evidence-audit-qwen7b-iougrpo-2fps-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-iougrpo-2fps-s1](74/iclropen--evidence-audit-qwen7b-iougrpo-2fps-s1/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-iougrpo-pc-lam001-s0](4e/iclropen--evidence-audit-qwen7b-iougrpo-pc-lam001-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-iougrpo-pc-lam001-s1](ca/iclropen--evidence-audit-qwen7b-iougrpo-pc-lam001-s1/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a025-s0](e6/iclropen--evidence-audit-qwen7b-pc-a025-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-16frames-2400pairs-s0](0c/iclropen--evidence-audit-qwen7b-pc-a05-16frames-2400pairs-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-16frames-8434pairs-s0](c3/iclropen--evidence-audit-qwen7b-pc-a05-16frames-8434pairs-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-4800pairs-s0](c6/iclropen--evidence-audit-qwen7b-pc-a05-4800pairs-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-b003-s0](4a/iclropen--evidence-audit-qwen7b-pc-a05-b003-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-bound100-005-s0](35/iclropen--evidence-audit-qwen7b-pc-a05-bound100-005-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-bound150-020-s0](ef/iclropen--evidence-audit-qwen7b-pc-a05-bound150-020-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-mixed-format-s0](ad/iclropen--evidence-audit-qwen7b-pc-a05-mixed-format-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-mixed-wording-s2](0f/iclropen--evidence-audit-qwen7b-pc-a05-mixed-wording-s2/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-nobound-s0](8a/iclropen--evidence-audit-qwen7b-pc-a05-nobound-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-nobound-uniform-s0](e4/iclropen--evidence-audit-qwen7b-pc-a05-nobound-uniform-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-s0](51/iclropen--evidence-audit-qwen7b-pc-a05-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-s1](ab/iclropen--evidence-audit-qwen7b-pc-a05-s1/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-s1-dynamics](bd/iclropen--evidence-audit-qwen7b-pc-a05-s1-dynamics/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-s2](2b/iclropen--evidence-audit-qwen7b-pc-a05-s2/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-timestamp-tokens-only-s0](de/iclropen--evidence-audit-qwen7b-pc-a05-timestamp-tokens-only-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a05-uniform-s0](22/iclropen--evidence-audit-qwen7b-pc-a05-uniform-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a1-b003-s0](4f/iclropen--evidence-audit-qwen7b-pc-a1-b003-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a1-s0](90/iclropen--evidence-audit-qwen7b-pc-a1-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-pc-a1-s1](08/iclropen--evidence-audit-qwen7b-pc-a1-s1/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-sft-4800pairs-s0](24/iclropen--evidence-audit-qwen7b-sft-4800pairs-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-sft-s0](61/iclropen--evidence-audit-qwen7b-sft-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-sft-s1-dynamics](04/iclropen--evidence-audit-qwen7b-sft-s1-dynamics/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-sft-s2-dynamics](f0/iclropen--evidence-audit-qwen7b-sft-s2-dynamics/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-twostage-a05-b003-s0](66/iclropen--evidence-audit-qwen7b-twostage-a05-b003-s0/index.md) · LORA
+- [iclropen/evidence-audit-qwen7b-twostage-a05-s0](0d/iclropen--evidence-audit-qwen7b-twostage-a05-s0/index.md) · LORA
+- [iclropen/evidence-audit-timelens8b-pc-a025-s0](dc/iclropen--evidence-audit-timelens8b-pc-a025-s0/index.md) · LORA
+- [iclropen/evidence-audit-timelens8b-pc-a05-s0](06/iclropen--evidence-audit-timelens8b-pc-a05-s0/index.md) · LORA
+- [iclropen/evidence-audit-timelens8b-pc-a1-s0](3a/iclropen--evidence-audit-timelens8b-pc-a1-s0/index.md) · LORA
+- [iclropen/evidence-audit-timelens8b-sft-s0](c1/iclropen--evidence-audit-timelens8b-sft-s0/index.md) · LORA
+- [iclropen/evidence-audit-timer1-7b-pc-a01-s0](08/iclropen--evidence-audit-timer1-7b-pc-a01-s0/index.md) · LORA
+- [iclropen/evidence-audit-timer1-7b-pc-a025-s0](10/iclropen--evidence-audit-timer1-7b-pc-a025-s0/index.md) · LORA
+- [iclropen/evidence-audit-timer1-7b-pc-a05-s0](e8/iclropen--evidence-audit-timer1-7b-pc-a05-s0/index.md) · LORA
+- [iclropen/evidence-audit-timer1-7b-pc-a1-s0](86/iclropen--evidence-audit-timer1-7b-pc-a1-s0/index.md) · LORA
+- [iclropen/evidence-audit-timezero7b-iougrpo-pc-lam001-s0](7e/iclropen--evidence-audit-timezero7b-iougrpo-pc-lam001-s0/index.md) · LORA
+- [iclropen/evidence-audit-timezero7b-pc-a025-s0](95/iclropen--evidence-audit-timezero7b-pc-a025-s0/index.md) · LORA
+- [iclropen/evidence-audit-timezero7b-pc-a05-b003-s0](7c/iclropen--evidence-audit-timezero7b-pc-a05-b003-s0/index.md) · LORA
+- [iclropen/evidence-audit-timezero7b-pc-a05-s0](62/iclropen--evidence-audit-timezero7b-pc-a05-s0/index.md) · LORA
+- [iclropen/evidence-audit-timezero7b-pc-a05-s1](a1/iclropen--evidence-audit-timezero7b-pc-a05-s1/index.md) · LORA
+- [iclropen/evidence-audit-timezero7b-pc-a05-textfirst-s0](12/iclropen--evidence-audit-timezero7b-pc-a05-textfirst-s0/index.md) · LORA
+- [iclropen/evidence-audit-timezero7b-pc-a1-s0](81/iclropen--evidence-audit-timezero7b-pc-a1-s0/index.md) · LORA
+- [iclropen/evidence-audit-timezero7b-pc-a1-textfirst-s0](74/iclropen--evidence-audit-timezero7b-pc-a1-textfirst-s0/index.md) · LORA
+- [iclropen/evidence-audit-timezero7b-sft-textfirst-s0](ea/iclropen--evidence-audit-timezero7b-sft-textfirst-s0/index.md) · LORA
+- [iclropen/evidence-audit-timezero7b-twostage-a05-textfirst-s0](d0/iclropen--evidence-audit-timezero7b-twostage-a05-textfirst-s0/index.md) · LORA
+- [iclropen/evidence-audit-videochatr1-7b-pc-a025-s0](a8/iclropen--evidence-audit-videochatr1-7b-pc-a025-s0/index.md) · LORA
+- [iclropen/evidence-audit-videochatr1-7b-pc-a05-s0](68/iclropen--evidence-audit-videochatr1-7b-pc-a05-s0/index.md) · LORA
+- [iclropen/evidence-audit-videochatr1-7b-pc-a1-s0](6b/iclropen--evidence-audit-videochatr1-7b-pc-a1-s0/index.md) · LORA
+- [iclropen/evidence-audit-videochatr1-7b-sft-textfirst-s0](e5/iclropen--evidence-audit-videochatr1-7b-sft-textfirst-s0/index.md) · LORA
+- [iclropen/evidence-audit-videochatr1-7b-twostage-a05-textfirst-s0](e4/iclropen--evidence-audit-videochatr1-7b-twostage-a05-textfirst-s0/index.md) · LORA
+- [lulushang/SkillFM](fb/lulushang--skillfm/index.md)
+- [NewstonNate13/ds761nhe3vksmt2y](fd/newstonnate13--ds761nhe3vksmt2y/index.md)
+- [NukeTorch/Qwen3.5-9B-LoRA-WikiSQL-1000-Step](04/nuketorch--qwen3.5-9b-lora-wikisql-1000-step/index.md) · LORA
+- [nvidia/FoundationFlow](4a/nvidia--foundationflow/index.md)
+- [nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4](eb/nvidia--nvidia-nemotron-3.5-decision-8b-nvfp4/index.md)
+- [OpenUncensored/DeepSeek-V4.1-Flash-1017-Uncensored](bb/openuncensored--deepseek-v4.1-flash-1017-uncensored/index.md)
+- [PerfectWin/rix-model](49/perfectwin--rix-model/index.md)
+- [rasultemurbolat1/qazaq-llm-nano-upi-01](cf/rasultemurbolat1--qazaq-llm-nano-upi-01/index.md)
+- [ryusuke8318/Qwen3.5-0.8B-JRAG-Reader-r5](f6/ryusuke8318--qwen3.5-0.8b-jrag-reader-r5/index.md)
+- [WaveCut/Qwen3.8-27B-DSpine-b16-NInfer-all](da/wavecut--qwen3.8-27b-dspine-b16-ninfer-all/index.md)
+- [Xylolabs/AREX-2-Tenstorrent-Tensix](ea/xylolabs--arex-2-tenstorrent-tensix/index.md)
+- [Xylolabs/flint-Tenstorrent-Tensix](06/xylolabs--flint-tenstorrent-tensix/index.md)
+- [Xylolabs/FRCRN_SE_16K-Tenstorrent-Tensix](2f/xylolabs--frcrn_se_16k-tenstorrent-tensix/index.md)
+- [Xylolabs/gemma-4-31B-Tenstorrent-Tensix](10/xylolabs--gemma-4-31b-tenstorrent-tensix/index.md)
+- [Xylolabs/gemma-4-E2B-Tenstorrent-Tensix](d9/xylolabs--gemma-4-e2b-tenstorrent-tensix/index.md)
+- [Xylolabs/gemma-4-E4B-Tenstorrent-Tensix](0c/xylolabs--gemma-4-e4b-tenstorrent-tensix/index.md)
+- [Xylolabs/GLM-4.6V-Flash-Tenstorrent-Tensix](ed/xylolabs--glm-4.6v-flash-tenstorrent-tensix/index.md)
+- [Xylolabs/GLM-4.7-Flash-Tenstorrent-Tensix](8f/xylolabs--glm-4.7-flash-tenstorrent-tensix/index.md)
+- [Xylolabs/granite-4.2-30b-Tenstorrent-Tensix](84/xylolabs--granite-4.2-30b-tenstorrent-tensix/index.md)
+- [Xylolabs/Ling-3.0-tiny-Tenstorrent-Tensix](07/xylolabs--ling-3.0-tiny-tenstorrent-tensix/index.md)
+- [Xylolabs/Llama-3.1-8B-Tenstorrent-Tensix](ec/xylolabs--llama-3.1-8b-tenstorrent-tensix/index.md)
+- [Xylolabs/Mistral-7B-v0.3-Tenstorrent-Tensix](31/xylolabs--mistral-7b-v0.3-tenstorrent-tensix/index.md)
+- [Xylolabs/Muse-Glimmer-30B-Tenstorrent-Tensix](cf/xylolabs--muse-glimmer-30b-tenstorrent-tensix/index.md)
+- [Xylolabs/Nanbeige4.3-33B-Tenstorrent-Tensix](fc/xylolabs--nanbeige4.3-33b-tenstorrent-tensix/index.md)
+- [Xylolabs/Ornith-1.5-35B-A3B-Tenstorrent-Tensix](17/xylolabs--ornith-1.5-35b-a3b-tenstorrent-tensix/index.md)
+- [Xylolabs/Phi-4-mini-reasoning-Tenstorrent-Tensix](19/xylolabs--phi-4-mini-reasoning-tenstorrent-tensix/index.md)
+- [Xylolabs/Qwen2.5-14B-Instruct-1M-Tenstorrent-Tensix](42/xylolabs--qwen2.5-14b-instruct-1m-tenstorrent-tensix/index.md)
+- [Xylolabs/Qwen2.5-14B-Tenstorrent-Tensix](28/xylolabs--qwen2.5-14b-tenstorrent-tensix/index.md)
+- [Xylolabs/Qwen2.5-7B-Instruct-1M-Tenstorrent-Tensix](cf/xylolabs--qwen2.5-7b-instruct-1m-tenstorrent-tensix/index.md)
+- [Xylolabs/Qwen3-4B-Base-Tenstorrent-Tensix](90/xylolabs--qwen3-4b-base-tenstorrent-tensix/index.md)
+- [Xylolabs/Qwen3.5-9B-Base-Tenstorrent-Tensix](ca/xylolabs--qwen3.5-9b-base-tenstorrent-tensix/index.md)
+- [Xylolabs/Qwen3.6-27B-Tenstorrent-Tensix](89/xylolabs--qwen3.6-27b-tenstorrent-tensix/index.md)
+- [Xylolabs/supertonic-3-Tenstorrent-Tensix](36/xylolabs--supertonic-3-tenstorrent-tensix/index.md)

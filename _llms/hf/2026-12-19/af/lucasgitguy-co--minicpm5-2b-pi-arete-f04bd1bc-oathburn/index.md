@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc"
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:06:07Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:06:07Z"},{"date":"2026-12-22","utc":"2026-12-22T13:55:13.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/Lucasgitguy-co/MiniCPM5-2B-Pi-Arete-f04bd1bc-oathburn","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T19-21-22-174638Z.csv"]
 tags: ["models","catalog","weights"]

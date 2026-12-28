@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["pytorch"]
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T21:38:27Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T21:38:27Z"},{"date":"2026-12-21","utc":"2026-12-21T17:02:55.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/jonardi/Ion-25M","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T22-22-46-930883Z.csv"]
 tags: ["models","catalog","weights"]

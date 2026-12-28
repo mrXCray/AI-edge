@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["labels"]}
 weights: ["onnx","safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-11-22","event":"repository_created","utc":"2026-11-22T07:32:07Z"}]
+history: [{"date":"2026-11-22","event":"repository_created","utc":"2026-11-22T07:32:07Z"},{"date":"2026-12-24","utc":"2026-12-24T10:16:27.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Tamarillo/pii-secrets-guard-base","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-22T08-20-13-509949Z.csv"]
 tags: ["models","catalog","weights"]

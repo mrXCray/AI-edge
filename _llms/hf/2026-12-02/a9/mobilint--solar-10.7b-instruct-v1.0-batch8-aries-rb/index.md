@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "upstage/SOLAR-10.7B-Instruct-v1.0"
 license: null
-history: [{"date":"2026-12-02","event":"repository_created","utc":"2026-12-02T19:32:56Z"}]
+history: [{"date":"2026-12-02","event":"repository_created","utc":"2026-12-02T19:32:56Z"},{"date":"2026-12-25","utc":"2026-12-25T03:53:28.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/mobilint/SOLAR-10.7B-Instruct-v1.0-Batch8-aries-rb","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-02T20-20-52-317214Z.csv"]
 tags: ["models","catalog","weights"]

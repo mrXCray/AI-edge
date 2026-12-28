@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-21/e0/indiggos333--astro-seer-31b-lora"
+title: "astro-seer-31b-lora"
+name: "astro-seer-31b-lora"
+author: "indiggos333"
+author_role: "repository_owner"
+hf_id: "indiggos333/astro-seer-31b-lora"
+info_url: "https://huggingface.co/indiggos333/astro-seer-31b-lora"
+research: []
+repositories: ["https://huggingface.co/indiggos333/astro-seer-31b-lora"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Генерация текста"
+modalities: {"input":["text"],"output":["text"]}
+weights: ["safetensors"]
+base_model: "google/gemma-4-31B-it"
+license: "gemma"
+history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T02:50:20.000Z"},{"date":"2026-12-21","utc":"2026-12-21T04:50:04.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/indiggos333/astro-seer-31b-lora","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-21T03-21-30-264006Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# astro-seer-31b-lora
+
+Генерация текста · 2026-12-21 · indiggos333
+
+[Карточка и README](https://huggingface.co/indiggos333/astro-seer-31b-lora) · [Файлы](https://huggingface.co/indiggos333/astro-seer-31b-lora/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-21T04:50:04.000Z. Состав изменений не установлен.

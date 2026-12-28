@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-07","event":"repository_created","utc":"2026-12-07T03:29:41Z"}]
+history: [{"date":"2026-12-07","event":"repository_created","utc":"2026-12-07T03:29:41Z"},{"date":"2026-12-21","utc":"2026-12-21T12:08:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/sanggusti/dev-gsm8k-su-kto-lr5e6-e3-s01a-qwen35-2b-pref-r1","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-07T04-19-44-139879Z.csv"]
 tags: ["models","catalog","weights"]

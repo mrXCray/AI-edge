@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "inclusionAI/Ling-3.2-air"
 license: "mit"
-history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T13:37:03Z"}]
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T13:37:03Z"},{"date":"2026-12-26","utc":"2026-12-26T23:01:07.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/hletrd/Ling-3.2-air-Uncensored-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-11T14-20-17-701194Z.csv"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: "GensPI/Motubrain2.0-Nano-Base"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T19:11:33Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T19:11:33Z"},{"date":"2026-12-24","utc":"2026-12-24T21:09:17.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/Xylolabs/Motubrain2.0-Nano-Base-Tenstorrent-Tensix","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T19-20-44-670803Z.csv"]
 tags: ["models","catalog","weights"]

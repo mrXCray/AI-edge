@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: "lerobot/pi05_base"
 license: "gemma"
-history: [{"date":"2026-11-11","event":"repository_created","utc":"2026-11-11T13:47:22Z"}]
+history: [{"date":"2026-11-11","event":"repository_created","utc":"2026-11-11T13:47:22Z"},{"date":"2026-12-26","utc":"2026-12-26T19:53:41.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/felsager/pi05_cube2cross_dr_upd","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-11T14-19-59-867396Z.csv"]
 tags: ["models","catalog","weights"]

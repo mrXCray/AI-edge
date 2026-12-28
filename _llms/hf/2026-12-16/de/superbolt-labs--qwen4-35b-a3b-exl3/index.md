@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
 license: null
-history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T06:25:32Z"}]
+history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T06:25:32Z"},{"date":"2026-12-24","utc":"2026-12-24T16:55:10.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/superbolt-labs/Qwen4-35B-A3B-EXL3","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-16T07-19-41-302667Z.csv"]
 tags: ["models","catalog"]

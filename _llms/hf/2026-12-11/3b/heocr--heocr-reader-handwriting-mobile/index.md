@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["text"]}
 weights: ["onnx"]
 base_model: "HeOCR/heocr-reader-handwriting"
 license: "apache-2.0"
-history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T15:00:49Z"}]
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T15:00:49Z"},{"date":"2026-12-26","utc":"2026-12-26T05:12:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/HeOCR/heocr-reader-handwriting-mobile","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-11T15-19-38-857915Z.csv"]
 tags: ["models","catalog","weights"]

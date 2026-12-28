@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors","gguf"]
 base_model: null
 license: null
-history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T14:32:35Z"}]
+history: [{"date":"2026-12-12","event":"repository_created","utc":"2026-12-12T14:32:35Z"},{"date":"2026-12-23","utc":"2026-12-23T08:11:45.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/darkdarkcocoa/Qwen4-35B-A3B-KoCocoa-rsLoRA","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-12T15-19-46-421321Z.csv"]
 tags: ["models","catalog","lora","weights"]

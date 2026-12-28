@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["boxes"]}
 weights: ["onnx","safetensors"]
 base_model: "ustc-community/dfine-nano-coco"
 license: null
-history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T08:42:50Z"}]
+history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T08:42:50Z"},{"date":"2026-12-24","utc":"2026-12-24T08:03:55.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/NeelContractor/doclaynet-dfine-nano","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-17T09-21-07-403524Z.csv"]
 tags: ["models","catalog","weights"]

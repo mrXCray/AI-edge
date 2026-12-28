@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["onnx"]
 base_model: "mistralai/Mistral-7B-Instruct-v0.3"
 license: null
-history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T23:57:56Z"}]
+history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T23:57:56Z"},{"date":"2026-12-24","utc":"2026-12-24T15:40:35.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Xylolabs/Mistral-7B-Instruct-v0.3-QC","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-18T00-20-43-3333Z.csv"]
 tags: ["models","catalog","weights"]

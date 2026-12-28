@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: "mit"
-history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T04:53:04Z"}]
+history: [{"date":"2026-12-17","event":"repository_created","utc":"2026-12-17T04:53:04Z"},{"date":"2026-12-24","utc":"2026-12-24T04:14:07.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Andreansyah12/indobert-easycash-sentimen","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-17T05-21-48-745163Z.csv"]
 tags: ["models","catalog","weights"]

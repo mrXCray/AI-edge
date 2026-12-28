@@ -3083,3 +3083,20 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zxyty/physicalai-wan2.2-animate-process-ckpt](27/zxyty--physicalai-wan2.2-animate-process-ckpt/index.md)
 - [zzlynxSG/MERaLiON-G4-E4B](c2/zzlynxsg--meralion-g4-e4b/index.md)
 - [zzlynxSG/MERaLiON-S4.5-E2B](a3/zzlynxsg--meralion-s4.5-e2b/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 14 новых карточек
+
+- [gavinlaw/judge-audit-rl-qwen3vl4b-androidworld-lora](e9/gavinlaw--judge-audit-rl-qwen3vl4b-androidworld-lora/index.md) · LORA
+- [NDFGSFGSDGFS/test](3b/ndfgsfgsdgfs--test/index.md)
+- [peelsa/Ornith-1.5-35B-A3B-ablit](9a/peelsa--ornith-1.5-35b-a3b-ablit/index.md)
+- [peelsa/Ornith-1.5-35B-A3B-ablit-GGUF](a1/peelsa--ornith-1.5-35b-a3b-ablit-gguf/index.md)
+- [peelsa/phi-4-reasoning-plus-ablit-GGUF](69/peelsa--phi-4-reasoning-plus-ablit-gguf/index.md)
+- [s0nh/Alpamayo-MTP-K8](78/s0nh--alpamayo-mtp-k8/index.md)
+- [sihanxu/let-0.16b](76/sihanxu--let-0.16b/index.md)
+- [sihanxu/let-0.76b](19/sihanxu--let-0.76b/index.md)
+- [sihanxu/let-0.76b-t2i](bd/sihanxu--let-0.76b-t2i/index.md)
+- [sihanxu/let-1.4b](ca/sihanxu--let-1.4b/index.md)
+- [sihanxu/let-1.4b-t2i](9b/sihanxu--let-1.4b-t2i/index.md)
+- [somnangveth/Khmer-Grapheme-Phoneme-MT5-Small](aa/somnangveth--khmer-grapheme-phoneme-mt5-small/index.md)
+- [WaveCut/DeepSeek-V4.1-Flash-1017-GSQ-RCO-IQ1_M-NInfer-all](e2/wavecut--deepseek-v4.1-flash-1017-gsq-rco-iq1_m-ninfer-all/index.md)
+- [WaveCut/DeepSeek-V4.1-Flash-Engram-IQ4_NL-NInfer-all](1d/wavecut--deepseek-v4.1-flash-engram-iq4_nl-ninfer-all/index.md)

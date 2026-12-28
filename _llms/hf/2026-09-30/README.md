@@ -4318,3 +4318,11 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zongmianli/260910194805_zerovla_ptv7A_0370000](24/zongmianli--260910194805_zerovla_ptv7a_0370000/index.md)
 - [zzinsigne/sawyer-llama-reward](30/zzinsigne--sawyer-llama-reward/index.md)
 - [zzinsigne/sawyer-llama-reward-epoch5](e1/zzinsigne--sawyer-llama-reward-epoch5/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 5 новых карточек
+
+- [arjunnarayanan/par-quad](40/arjunnarayanan--par-quad/index.md)
+- [eval-apply/silvann_tq_D8E4_qwen3.5_122b_a10b](0d/eval-apply--silvann_tq_d8e4_qwen3.5_122b_a10b/index.md)
+- [ProprietaryLegal/1cat-vllm-sm70-fork](88/proprietarylegal--1cat-vllm-sm70-fork/index.md)
+- [webmp3/Sakura-Qwen3.8-Flash-Next-Swift-2.5bit-352E-32GB-GGUF](40/webmp3--sakura-qwen3.8-flash-next-swift-2.5bit-352e-32gb-gguf/index.md)
+- [xiaozhang79/CamVLM-8B](06/xiaozhang79--camvlm-8b/index.md)

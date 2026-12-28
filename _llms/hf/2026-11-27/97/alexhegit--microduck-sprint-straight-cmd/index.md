@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["onnx"]
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-11-27","event":"repository_created","utc":"2026-11-27T13:37:07Z"}]
+history: [{"date":"2026-11-27","event":"repository_created","utc":"2026-11-27T13:37:07Z"},{"date":"2026-12-27","utc":"2026-12-27T04:28:33.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/alexhegit/microduck-sprint-straight-cmd","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-27T14-21-03-549372Z.csv"]
 tags: ["models","catalog","weights"]

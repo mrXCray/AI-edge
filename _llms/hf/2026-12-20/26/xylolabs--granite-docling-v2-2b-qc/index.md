@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["onnx"]
 base_model: "ibm-granite/granite-docling-v2-2b"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T16:24:49Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T16:24:49Z"},{"date":"2026-12-27","utc":"2026-12-27T06:59:14.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/Xylolabs/granite-docling-v2-2b-QC","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T17-22-14-844877Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

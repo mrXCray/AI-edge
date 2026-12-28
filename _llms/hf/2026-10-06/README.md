@@ -3406,3 +3406,13 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ZonHu1/heat-models](df/zonhu1--heat-models/index.md)
 - [zoro6u/mms-1b-kinyarwanda-adapter-3k](5e/zoro6u--mms-1b-kinyarwanda-adapter-3k/index.md)
 - [zzdfildd/Viggle-Animate-ComfyUI](ab/zzdfildd--viggle-animate-comfyui/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 7 новых карточек
+
+- [DangCongKhai/text2brains-runs](48/dangcongkhai--text2brains-runs/index.md)
+- [eval-apply/silvann_tq_D4_ministral_3_14b](5d/eval-apply--silvann_tq_d4_ministral_3_14b/index.md)
+- [eval-apply/silvann_tq_D8_ministral_3_14b](50/eval-apply--silvann_tq_d8_ministral_3_14b/index.md)
+- [nvidia/WeaveRL-Checkpoints](6f/nvidia--weaverl-checkpoints/index.md)
+- [slpr-lab/DELTA-TTS](06/slpr-lab--delta-tts/index.md) · LORA
+- [SmallAICreator/L-AI-Android](5e/smallaicreator--l-ai-android/index.md)
+- [Thox-ai/Thox27B](91/thox-ai--thox27b/index.md)

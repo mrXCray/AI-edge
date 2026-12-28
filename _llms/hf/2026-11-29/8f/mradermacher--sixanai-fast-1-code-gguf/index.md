@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "SixanAI/SixanAI-Fast-1-CODE"
 license: null
-history: [{"date":"2026-11-29","event":"repository_created","utc":"2026-11-29T07:54:49Z"}]
+history: [{"date":"2026-11-29","event":"repository_created","utc":"2026-11-29T07:54:49Z"},{"date":"2026-12-26","utc":"2026-12-26T14:29:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/mradermacher/SixanAI-Fast-1-CODE-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-11-29T08-21-17-657253Z.csv"]
 tags: ["models","catalog","weights"]

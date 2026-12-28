@@ -22,6 +22,10 @@ weights: []
 history:
 - date: '2026-09-24'
   event: repository_created
+- date: '2026-12-25'
+  utc: '2026-12-25T06:22:15.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/david123TJP/MyAwesomeModel-TestRepo
 - https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-09-24T10-19-39-834324Z.csv

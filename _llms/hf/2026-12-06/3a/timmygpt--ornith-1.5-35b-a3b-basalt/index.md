@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: "ornith-ai/Ornith-1.5-35B-A3B"
 license: "mit"
-history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T21:51:37Z"}]
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T21:51:37Z"},{"date":"2026-12-24","utc":"2026-12-24T12:12:55.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/timmyGPT/Ornith-1.5-35B-A3B-Basalt","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T22-19-47-540835Z.csv"]
 tags: ["models","catalog"]

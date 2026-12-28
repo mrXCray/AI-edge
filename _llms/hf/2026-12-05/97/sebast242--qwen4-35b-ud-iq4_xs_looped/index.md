@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: "Qwen/Qwen4-35B-A3B"
 license: null
-history: [{"date":"2026-12-05","event":"repository_created","utc":"2026-12-05T21:51:34Z"}]
+history: [{"date":"2026-12-05","event":"repository_created","utc":"2026-12-05T21:51:34Z"},{"date":"2026-12-26","utc":"2026-12-26T23:44:39.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/sebast242/Qwen4-35b-ud-iq4_xs_Looped","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-05T22-19-20-685397Z.csv"]
 tags: ["models","catalog"]

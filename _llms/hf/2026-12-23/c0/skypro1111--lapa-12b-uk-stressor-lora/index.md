@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-23/c0/skypro1111--lapa-12b-uk-stressor-lora"
+title: "lapa-12b-uk-stressor-lora"
+name: "lapa-12b-uk-stressor-lora"
+author: "skypro1111"
+author_role: "repository_owner"
+hf_id: "skypro1111/lapa-12b-uk-stressor-lora"
+info_url: "https://huggingface.co/skypro1111/lapa-12b-uk-stressor-lora"
+research: []
+repositories: ["https://huggingface.co/skypro1111/lapa-12b-uk-stressor-lora"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["safetensors"]
+base_model: "lapa-llm/lapa-12b-pt"
+license: "gemma"
+history: [{"date":"2026-12-23","event":"repository_created","utc":"2026-12-23T01:13:52.000Z"},{"date":"2026-12-23","utc":"2026-12-23T01:47:50.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/skypro1111/lapa-12b-uk-stressor-lora","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-23T01-20-48-732979Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","lora","weights"]
+status: "catalog"
+---
+
+# lapa-12b-uk-stressor-lora
+
+Задача не указана · 2026-12-23 · skypro1111
+
+[Карточка и README](https://huggingface.co/skypro1111/lapa-12b-uk-stressor-lora) · [Файлы](https://huggingface.co/skypro1111/lapa-12b-uk-stressor-lora/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-23T01:47:50.000Z. Состав изменений не установлен.

@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["onnx"]
 base_model: "protonx-models/protonx-tc-v1.4"
 license: "other"
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T17:08:00Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T17:08:00Z"},{"date":"2026-12-21","utc":"2026-12-21T02:42:48.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/Just9day/protonx-tc-v1.4-onnx","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T17-22-14-844877Z.csv"]
 tags: ["models","catalog","weights"]

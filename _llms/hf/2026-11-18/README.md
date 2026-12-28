@@ -3455,3 +3455,29 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zviratko/Qwen3.8-Flash-Next-Uncensored-oQ4h-mtp-plefp8](98/zviratko--qwen3.8-flash-next-uncensored-oq4h-mtp-plefp8/index.md)
 - [zwhc/SpecTB](61/zwhc--spectb/index.md)
 - [zwhong/lh-manip-checkpoints](6a/zwhong--lh-manip-checkpoints/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 23 новых карточек
+
+- [AI-PD/Harmonia](9c/ai-pd--harmonia/index.md)
+- [Comfy-Org/SenseNova-U1](fa/comfy-org--sensenova-u1/index.md)
+- [data-archetype/dflow_2b](2b/data-archetype--dflow_2b/index.md)
+- [eladlaor/SEP-gemma-4-E2B-it](09/eladlaor--sep-gemma-4-e2b-it/index.md)
+- [FlagRelease/Hy4-flash-INT8-hygon-FlagOS](2c/flagrelease--hy4-flash-int8-hygon-flagos/index.md)
+- [FlagRelease/Hy4-flash-INT8-metax-FlagOS](1c/flagrelease--hy4-flash-int8-metax-flagos/index.md)
+- [FlagRelease/Hy4-flash-INT8-mthreads-FlagOS](5a/flagrelease--hy4-flash-int8-mthreads-flagos/index.md)
+- [FlagRelease/Hy4-flash-INT8-zhenwu-FlagOS](71/flagrelease--hy4-flash-int8-zhenwu-flagos/index.md)
+- [hon9kon9ize/yue-judge-1](e3/hon9kon9ize--yue-judge-1/index.md) · LORA
+- [latentport/LPCombine-Gemma-4-31B-it](d6/latentport--lpcombine-gemma-4-31b-it/index.md)
+- [latentport/LPCombine-Qwen3-14B](bd/latentport--lpcombine-qwen3-14b/index.md)
+- [latentport/LPCombine-Qwen3.5-4B](c7/latentport--lpcombine-qwen3.5-4b/index.md)
+- [latentport/LPCombine-Qwen3.5-9B](65/latentport--lpcombine-qwen3.5-9b/index.md)
+- [latentport/LPCombine-Qwen3.8-Flash-Next](a2/latentport--lpcombine-qwen3.8-flash-next/index.md)
+- [litert-community/Llama-4-Scout-17B-16E-Instruct](22/litert-community--llama-4-scout-17b-16e-instruct/index.md)
+- [mlboydaisuke/DeepSeek-V4-Pro-Qwen3.5-4B-LiteRT](55/mlboydaisuke--deepseek-v4-pro-qwen3.5-4b-litert/index.md)
+- [moganai/MoganOCR-TR-1.5](47/moganai--moganocr-tr-1.5/index.md)
+- [moganai/MoganOCR-TR-1.5-GGUF](bd/moganai--moganocr-tr-1.5-gguf/index.md)
+- [netprojects/Qwen3.8-27B-pi-adapted-MLX-bf16](42/netprojects--qwen3.8-27b-pi-adapted-mlx-bf16/index.md) · LORA
+- [SZLHOLDINGS/salad-ring-v3](92/szlholdings--salad-ring-v3/index.md)
+- [Wilhelmlab/dlomix-prosit-intensity-combined](37/wilhelmlab--dlomix-prosit-intensity-combined/index.md)
+- [wite-tech/clarvia-phonemizer](c1/wite-tech--clarvia-phonemizer/index.md)
+- [Xylolabs/Hy4-flash-GGUF](3c/xylolabs--hy4-flash-gguf/index.md)

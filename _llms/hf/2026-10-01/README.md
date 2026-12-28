@@ -4281,3 +4281,14 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zxj-0908/EDAN20-language-detector](5e/zxj-0908--edan20-language-detector/index.md)
 - [ZyroGod/flan-t5-base-summarization](03/zyrogod--flan-t5-base-summarization/index.md) · LoRA
 - [ZyroGod/flan-t5-small-summarization](63/zyrogod--flan-t5-small-summarization/index.md) · LoRA
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 8 новых карточек
+
+- [failed09/bashkir-roberta-token-lid](6b/failed09--bashkir-roberta-token-lid/index.md)
+- [FlagRelease/MiniCPM-V-4.7-35B-A3B-BF16-ascend-FlagOS](25/flagrelease--minicpm-v-4.7-35b-a3b-bf16-ascend-flagos/index.md)
+- [FlagRelease/MiniCPM-V-4.7-35B-A3B-BF16-hygon-FlagOS](9c/flagrelease--minicpm-v-4.7-35b-a3b-bf16-hygon-flagos/index.md)
+- [FlagRelease/MiniCPM-V-4.7-35B-A3B-BF16-metax-FlagOS](35/flagrelease--minicpm-v-4.7-35b-a3b-bf16-metax-flagos/index.md)
+- [FlagRelease/MiniCPM-V-4.7-35B-A3B-BF16-mthreads-FlagOS](a2/flagrelease--minicpm-v-4.7-35b-a3b-bf16-mthreads-flagos/index.md)
+- [FlagRelease/MiniCPM-V-4.7-35B-A3B-BF16-zhenwu-FlagOS](47/flagrelease--minicpm-v-4.7-35b-a3b-bf16-zhenwu-flagos/index.md)
+- [TyrionWuY/DexPiano_assets](12/tyrionwuy--dexpiano_assets/index.md)
+- [webmp3/Sakura-Qwen3.8-Flash-Next-ISTA-3bit-352E-GGUF](e5/webmp3--sakura-qwen3.8-flash-next-ista-3bit-352e-gguf/index.md)

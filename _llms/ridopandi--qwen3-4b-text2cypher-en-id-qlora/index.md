@@ -24,6 +24,10 @@ history:
   event: repository_created
 - date: '2026-10-17'
   event: catalog_seen
+- date: '2026-12-26'
+  utc: '2026-12-26T15:21:44.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/Ridopandi/qwen3-4b-text2cypher-en-id-qlora
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/llm-indonesia.csv

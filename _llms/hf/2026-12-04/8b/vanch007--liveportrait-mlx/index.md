@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["image"]}
 weights: ["safetensors"]
 base_model: "KlingTeam/LivePortrait"
 license: null
-history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T11:55:32Z"}]
+history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T11:55:32Z"},{"date":"2026-12-21","utc":"2026-12-21T17:09:21.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/vanch007/LivePortrait-MLX","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-04T12-21-19-883085Z.csv"]
 tags: ["models","catalog","weights"]

@@ -3186,3 +3186,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Zyszztggd/Qwen-Image-2.1-Turbo-Uncensored-GGUF](b3/zyszztggd--qwen-image-2.1-turbo-uncensored-gguf/index.md)
 - [Zyszztggd/Qwen3.8-27B-TWIN-TURBO-Fable-Cold-Fusion-709-ULTRA-HERETIC-Uncensored-NM-DAU-NEO-MTP-GGUF](79/zyszztggd--qwen3.8-27b-twin-turbo-fable-cold-fusion-709-ultra-heretic-uncensored-nm-dau-neo-mtp-gguf/index.md)
 - [zzu819/SHERPA](84/zzu819--sherpa/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [Mitroshenkov87/meais-mirror-z-image-turbo](ce/mitroshenkov87--meais-mirror-z-image-turbo/index.md)

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T00:03:47Z"}]
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T00:03:47Z"},{"date":"2026-12-26","utc":"2026-12-26T04:39:35.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/karwin7664/VX-P6-Uncensored-FITQ-3.4bpw","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-06T00-21-28-048262Z.csv"]
 tags: ["models","catalog"]

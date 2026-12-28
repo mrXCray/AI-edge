@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2026-12-26/98/ynsscarsaiyan--saiyan-coder-9b-p4-ghost"
+title: "Saiyan-Coder-9B-P4-Ghost"
+name: "Saiyan-Coder-9B-P4-Ghost"
+author: "YNSScarSaiyan"
+author_role: "repository_owner"
+hf_id: "YNSScarSaiyan/Saiyan-Coder-9B-P4-Ghost"
+info_url: "https://huggingface.co/YNSScarSaiyan/Saiyan-Coder-9B-P4-Ghost"
+research: []
+repositories: ["https://huggingface.co/YNSScarSaiyan/Saiyan-Coder-9B-P4-Ghost"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["gguf"]
+base_model: null
+license: null
+history: [{"date":"2026-12-26","event":"repository_created","utc":"2026-12-26T04:32:40.000Z"},{"date":"2026-12-26","utc":"2026-12-26T05:55:56.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/YNSScarSaiyan/Saiyan-Coder-9B-P4-Ghost","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-26T05-21-32-95617Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Saiyan-Coder-9B-P4-Ghost
+
+Задача не указана · 2026-12-26 · YNSScarSaiyan
+
+[Карточка и README](https://huggingface.co/YNSScarSaiyan/Saiyan-Coder-9B-P4-Ghost) · [Файлы](https://huggingface.co/YNSScarSaiyan/Saiyan-Coder-9B-P4-Ghost/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-26T05:55:56.000Z. Состав изменений не установлен.

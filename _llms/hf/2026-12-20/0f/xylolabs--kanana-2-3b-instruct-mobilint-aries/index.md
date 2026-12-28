@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: "kakaocorp/kanana-2-3b-instruct"
 license: null
-history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T18:34:15Z"}]
+history: [{"date":"2026-12-20","event":"repository_created","utc":"2026-12-20T18:34:15Z"},{"date":"2026-12-27","utc":"2026-12-27T06:18:36.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/Xylolabs/kanana-2-3b-instruct-Mobilint-ARIES","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-20T19-20-44-670803Z.csv"]
 tags: ["models","catalog"]

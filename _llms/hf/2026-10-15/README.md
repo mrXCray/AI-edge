@@ -4275,3 +4275,16 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zveloxy/Veloxy-Flash-15B-Faz11-LoRA](3b/zveloxy--veloxy-flash-15b-faz11-lora/index.md) · LoRA
 - [zyr-AGENT/ZY-S1-GGUF](a7/zyr-agent--zy-s1-gguf/index.md)
 - [Zyriix/wARTok](b5/zyriix--wartok/index.md)
+
+## [Сверка W52](../../../catalog/models/2026-W52.md) · 10 новых карточек
+
+- [ambarQ-models/ambarq-models](d4/ambarq-models--ambarq-models/index.md)
+- [decisionmodels/s1-llm-auto-router](58/decisionmodels--s1-llm-auto-router/index.md)
+- [divinetribe/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-MLX-8bit](fe/divinetribe--nvidia-nemotron-3.5-bolt-74b-a9b-mlx-8bit/index.md)
+- [ethduke/solana-program-types-qwen3-8b-lora](85/ethduke--solana-program-types-qwen3-8b-lora/index.md) · LORA
+- [eval-apply/silvann_tq_D8_qwen_image_2.1](e6/eval-apply--silvann_tq_d8_qwen_image_2.1/index.md)
+- [gem-search/GEM-4B](a9/gem-search--gem-4b/index.md)
+- [liminalplanes/axiom-discovery](e1/liminalplanes--axiom-discovery/index.md)
+- [manjukp6/tara](ef/manjukp6--tara/index.md)
+- [OpenLLM-France/Luciole-8B-KD-Math-Thinking-1.1-GGUF](68/openllm-france--luciole-8b-kd-math-thinking-1.1-gguf/index.md)
+- [ThakiCloud/ECP-SB-27B-Research](53/thakicloud--ecp-sb-27b-research/index.md)

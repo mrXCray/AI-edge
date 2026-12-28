@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T07:52:32Z"}]
+history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T07:52:32Z"},{"date":"2026-12-27","utc":"2026-12-27T07:36:31.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/dongfangshuo/staging-assets-01","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-04T08-21-29-340758Z.csv"]
 tags: ["models","catalog"]

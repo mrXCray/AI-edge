@@ -1,0 +1,33 @@
+---
+kind: "model"
+id: "hf/2023-03-23/45/x3gold--r34protogen_1"
+title: "r34protogen_1"
+name: "r34protogen_1"
+author: "X3gold"
+author_role: "repository_owner"
+hf_id: "X3gold/r34protogen_1"
+info_url: "https://huggingface.co/X3gold/r34protogen_1"
+research: []
+repositories: ["https://huggingface.co/X3gold/r34protogen_1"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: []
+base_model: null
+license: null
+history: [{"date":"2023-03-23","event":"repository_created","utc":"2023-03-23T22:42:58.000Z"},{"date":"2026-12-22","utc":"2026-12-22T20:09:49.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/X3gold/r34protogen_1","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog"]
+status: "catalog"
+---
+
+# r34protogen_1
+
+Задача не указана · 2023-03-23 · X3gold
+
+[Карточка и README](https://huggingface.co/X3gold/r34protogen_1) · [Файлы](https://huggingface.co/X3gold/r34protogen_1/tree/main) · [День](../../README.md)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-22T20:09:49.000Z. Состав изменений не установлен.

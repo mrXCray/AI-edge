@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: []
 base_model: "deepseek-ai/DeepSeek-V4.1-Flash-1214"
 license: "mit"
-history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T13:58:16Z"}]
+history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T13:58:16Z"},{"date":"2026-12-24","utc":"2026-12-24T16:12:24.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/sfxnz/DeepSeek-V4.1-Flash-1214-EXL3","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-15T14-18-59-111335Z.csv"]
 tags: ["models","catalog","multimodal"]

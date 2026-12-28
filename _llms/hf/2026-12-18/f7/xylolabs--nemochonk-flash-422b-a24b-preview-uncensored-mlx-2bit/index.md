@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "Xylolabs/NemoChonk-Flash-422B-A24B-Preview-Uncensored"
 license: "other"
-history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T23:07:20.000Z"}]
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T23:07:20.000Z"},{"date":"2026-12-26","utc":"2026-12-26T09:17:17.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/Xylolabs/NemoChonk-Flash-422B-A24B-Preview-Uncensored-MLX-2bit","https://huggingface.co/api/models/Xylolabs/NemoChonk-Flash-422B-A24B-Preview-Uncensored-MLX-2bit"]
 tags: ["models","catalog","multimodal","weights"]

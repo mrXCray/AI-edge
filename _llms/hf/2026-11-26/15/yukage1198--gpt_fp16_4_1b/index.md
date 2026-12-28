@@ -1,0 +1,35 @@
+---
+kind: "model"
+id: "hf/2026-11-26/15/yukage1198--gpt_fp16_4_1b"
+title: "GPT_fp16_4_1B"
+name: "GPT_fp16_4_1B"
+author: "yukage1198"
+author_role: "repository_owner"
+hf_id: "yukage1198/GPT_fp16_4_1B"
+info_url: "https://huggingface.co/yukage1198/GPT_fp16_4_1B"
+research: ["https://arxiv.org/abs/1910.09700"]
+repositories: ["https://huggingface.co/yukage1198/GPT_fp16_4_1B"]
+parameters: {"total_b":null,"active_b":null}
+purpose: null
+modalities: {"input":[],"output":[]}
+weights: ["pytorch"]
+base_model: null
+license: null
+history: [{"date":"2026-11-26","event":"repository_created","utc":"2026-11-26T23:40:09.000Z"},{"date":"2026-12-21","utc":"2026-12-21T07:32:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/yukage1198/GPT_fp16_4_1B","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# GPT_fp16_4_1B
+
+Задача не указана · 2026-11-26 · yukage1198
+
+[Карточка и README](https://huggingface.co/yukage1198/GPT_fp16_4_1B) · [Файлы](https://huggingface.co/yukage1198/GPT_fp16_4_1B/tree/main) · [День](../../README.md)
+
+[arXiv 1910.09700](https://arxiv.org/abs/1910.09700)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-21T07:32:02.000Z. Состав изменений не установлен.

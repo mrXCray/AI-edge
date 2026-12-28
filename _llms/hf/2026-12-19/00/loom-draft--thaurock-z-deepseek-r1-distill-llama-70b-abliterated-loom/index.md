@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "Thaurock-z/DeepSeek-R1-Distill-Llama-70B-abliterated-GGUF"
 license: "mit"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:03:47Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:03:47Z"},{"date":"2026-12-26","utc":"2026-12-26T06:26:04.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/loom-draft/Thaurock-z-DeepSeek-R1-Distill-Llama-70B-abliterated-loom","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T19-21-22-174638Z.csv"]
 tags: ["models","catalog","weights"]

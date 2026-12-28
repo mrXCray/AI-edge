@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "ggml-org/Qwen2.5-Omni-7B-GGUF"
 license: "mit"
-history: [{"date":"2026-12-02","event":"repository_created","utc":"2026-12-02T21:13:29Z"}]
+history: [{"date":"2026-12-02","event":"repository_created","utc":"2026-12-02T21:13:29Z"},{"date":"2026-12-23","utc":"2026-12-23T15:20:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/1bit-MONSTER/qwen2.5-omni-7b-loom","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-02T21-19-53-833057Z.csv"]
 tags: ["models","catalog","weights"]

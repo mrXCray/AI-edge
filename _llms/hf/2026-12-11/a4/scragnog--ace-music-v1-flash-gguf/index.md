@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: null
 license: "other"
-history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T22:41:03Z"}]
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T22:41:03Z"},{"date":"2026-12-24","utc":"2026-12-24T17:21:17.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/scragnog/ACE-Music-V1-Flash-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-11T23-22-16-535459Z.csv"]
 tags: ["models","catalog","weights"]

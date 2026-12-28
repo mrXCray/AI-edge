@@ -25,6 +25,10 @@ history:
   event: repository_created
 - date: '2026-12-16'
   event: catalog_seen
+- date: '2026-12-25'
+  utc: '2026-12-25T19:24:40.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/RedHatAI/Qwen4-35B-A3B-NVFP4
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

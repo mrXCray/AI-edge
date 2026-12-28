@@ -24,6 +24,10 @@ history:
   event: repository_created
 - date: '2026-12-18'
   event: catalog_seen
+- date: '2026-12-26'
+  utc: '2026-12-26T02:38:23.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/luokelabs/Qwen3-ASR-1.7B-CoreAI-ANE
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/speech.csv

@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "mistralai/NemoChonk-Nano-95B-A7B-Preview"
 license: null
-history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T04:51:56Z"}]
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T04:51:56Z"},{"date":"2026-12-22","utc":"2026-12-22T04:36:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ3e-mtp","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-18T05-19-45-34332Z.csv"]
 tags: ["models","catalog","multimodal","weights"]

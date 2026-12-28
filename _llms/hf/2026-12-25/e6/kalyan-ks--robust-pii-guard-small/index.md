@@ -1,0 +1,35 @@
+---
+kind: "model"
+id: "hf/2026-12-25/e6/kalyan-ks--robust-pii-guard-small"
+title: "Robust-PII-Guard-Small"
+name: "Robust-PII-Guard-Small"
+author: "kalyan-ks"
+author_role: "repository_owner"
+hf_id: "kalyan-ks/Robust-PII-Guard-Small"
+info_url: "https://huggingface.co/kalyan-ks/Robust-PII-Guard-Small"
+research: ["https://arxiv.org/abs/1910.09700"]
+repositories: ["https://huggingface.co/kalyan-ks/Robust-PII-Guard-Small"]
+parameters: {"total_b":null,"active_b":null}
+purpose: "Классификация токенов"
+modalities: {"input":["text"],"output":["labels"]}
+weights: ["safetensors"]
+base_model: null
+license: null
+history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T02:27:11.000Z"},{"date":"2026-12-25","utc":"2026-12-25T02:27:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+added: "2026-12-27"
+sources: ["https://huggingface.co/kalyan-ks/Robust-PII-Guard-Small","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-25T03-21-08-883336Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
+tags: ["models","catalog","weights"]
+status: "catalog"
+---
+
+# Robust-PII-Guard-Small
+
+Классификация токенов · 2026-12-25 · kalyan-ks
+
+[Карточка и README](https://huggingface.co/kalyan-ks/Robust-PII-Guard-Small) · [Файлы](https://huggingface.co/kalyan-ks/Robust-PII-Guard-Small/tree/main) · [День](../../README.md)
+
+[arXiv 1910.09700](https://arxiv.org/abs/1910.09700)
+
+[W52](../../../../../weeks/2026-W52.md) · [Как получены сведения](../../../../../_sources/hf.md)
+
+Правка на площадке 2026-12-25T02:27:42.000Z. Состав изменений не установлен.
