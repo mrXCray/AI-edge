@@ -10,30 +10,30 @@ generated_by: pages.py
 
 # Статус архива
 
-[Книга](README.md) · [Что нового](updates/2026-12-26.md) · [Дайджест 21–27 декабря 2026](digest/2026-W52.md) · [Переводы](_translations/README.md) · [Копии по доменам](_sources/DOMAINS.md) · [Журнал и очередь](_agent/QUEUE.md)
+[Книга](README.md) · [Что нового](updates/2026-12-28.md) · [Дайджест 21–27 декабря 2026](digest/2026-W52.md) · [Переводы](_translations/README.md) · [Копии по доменам](_sources/DOMAINS.md) · [Журнал и очередь](_agent/QUEUE.md)
 
-На 27 декабря 2026. Следующее обновление: понедельник, 28 декабря 2026. Сначала агент новостей закрывает неделю, затем агент архива скачивает новые источники и переводит их. Страница собирается скриптом из реестров.
+На 28 декабря 2026. Следующее обновление: понедельник, 4 января 2027. Сначала сохраняем доступные оригиналы. Перед переводом проверяем полноту и контрольные суммы в main. Страница собирается скриптом из реестров.
 
 ## Сводка
 
 | | Сейчас | Пояснение |
 | --- | ---: | --- |
-| Разборы | 207 | 15 недель, последняя [2026-W52](weeks/2026-W52.md) открыта |
-| Цитируемые адреса | 549 | с копией 460, без копии 89, отложено по правам 0 |
-| Переводы на русский | 375 | По объёму: полные публикации — 373, README в сокращении — 1, с неполной копии — 1. Отдельно хранятся переводы аннотаций: 2. Всего около 1 829 000 слов |
+| Разборы | 215 | 15 недель, последняя [2026-W52](weeks/2026-W52.md) открыта |
+| Цитируемые адреса | 570 | с копией 474, без копии 96, отложено по правам 0 |
+| Переводы на русский | 375 | По объёму: полные публикации — 371, README в сокращении — 1, с неполной копии — 3. Отдельно хранятся переводы аннотаций: 2. Всего около 1 829 000 слов |
 | Источники на русском | 8 | перевод не нужен |
-| Ждут перевода | 0 | сохранены, перевода пока нет |
+| Ждут перевода | 11 | сохранены, перевода пока нет |
 | Перевод остановлен | 1 | сохранены на языке оригинала, в работу не берутся |
-| Неполные копии | 1 | перевод сделан с того, что сохранено, в число полных не входит |
-| Кандидаты в новости | 0 | адреса из поиска без окончательного решения. Всего найдено 1 213, взято в книгу 40 |
-| Препринты в указателе | 31 908 | библиография, не переводится |
-| Карточки моделей | 329 826 | основных 3 395, из [каталога Civitai](_sources/civitai-w51.md) 3 799, из [выгрузок Hugging Face](_llms/hf/README.md) 322 632 |
+| Неполные копии | 3 | перевод сделан с того, что сохранено, в число полных не входит |
+| Кандидаты в новости | 1 911 | адреса из поиска без окончательного решения. Всего найдено 3 140, взято в книгу 56 |
+| Препринты в указателе | 34 940 | библиография, не переводится |
+| Карточки моделей | 371 268 | основных 3 409, из [каталога Civitai](catalog/models/civitai-W52.md) 7 375, из [выгрузок Hugging Face](_llms/hf/README.md) 360 484 |
 
 ## По неделям
 
 | Неделя | Дайджест | Разборы | Источники | Переведено или на русском | Только оригинал | Без копии |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [2026-W52](weeks/2026-W52.md) | [Дайджест 21–27 декабря 2026](digest/2026-W52.md) | 3 | 3 | 3 | 0 | 0 |
+| [2026-W52](weeks/2026-W52.md) | [Дайджест 21–27 декабря 2026](digest/2026-W52.md) | 11 | 29 | 3 | 12 | 12 |
 | [2026-W51](weeks/2026-W51.md) | [Дайджест 14–20 декабря 2026](digest/2026-W51.md) | 48 | 78 | 71 | 3 | 3 |
 | [2026-W50](weeks/2026-W50.md) | [Дайджест 7–13 декабря 2026](digest/2026-W50.md) | 14 | 26 | 26 | 0 | 0 |
 | [2026-W49](weeks/2026-W49.md) | [Дайджест 30 ноября — 6 декабря 2026](digest/2026-W49.md) | 20 | 45 | 44 | 1 | 0 |
@@ -51,17 +51,19 @@ generated_by: pages.py
 
 «Источники» считаются по разборам недели. Каталоги и описания репозиториев не учитываются. Переводы с неполных копий входят в столбец «Переведено», их список ниже.
 
-## Без копии · 89
+## Без копии · 96
 
 | Адрес | Где цитируется | Причина | Проверено |
 | --- | --- | --- | --- |
 | [github.com/cleett/amda](https://github.com/cleett/amda) | [AMDA: программы для CUDA на картах AMD без ROCm](_sources/amda.md) | адрес не сохранялся | — |
+| [machinelearning.apple.com/research/co-evolving-generative-retriever](https://machinelearning.apple.com/research/co-evolving-generative-retriever) | [Как совместно обучать генеративный поиск и представления документов](_sources/apple-match.md) | адрес не сохранялся | — |
 | [github.com/NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) | [Ловушка ArtexPot использует слабости ИИ-инструмента ARTEX против него самого](_sources/artexpot-press.md) | адрес не сохранялся | — |
 | [github.com/alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | [llm.asm на деле: сборка и запуск чат-системы в 29 КБ](_sources/bare-qwen-press.md) | адрес не сохранялся | — |
 | [news.ycombinator.com/item?id=50042333](https://news.ycombinator.com/item?id=50042333) | [BetterWispr: диктовка на Mac без подписки](_sources/betterwispr.md) | адрес не сохранялся | — |
 | [github.com/franzenzenhofer/big-arrow-on-the-screen](https://github.com/franzenzenhofer/big-arrow-on-the-screen) | [«Большая стрелка»: агент показывает, куда нажать](_sources/big-arrow.md) | адрес не сохранялся | — |
 | [github.com/kerlenton/bootgpt](https://github.com/kerlenton/bootgpt) | [BootGPT: языковая модель в загрузочном секторе](_sources/bootgpt.md) | адрес не сохранялся | — |
 | [github.com/V3sr/chonk.cpp](https://github.com/V3sr/chonk.cpp) | [chonk.cpp: Mistral 5 Nano на 95 млрд параметров на одной RTX 3090](_sources/chonk-cpp.md) | адрес не сохранялся | — |
+| [www.anthropic.com/claude-opus-5-6-and-sonnet-5-6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | [Выпуск Claude Opus 5.6 и Sonnet 5.6](_sources/claude56.md) | адрес не сохранялся | — |
 | [news.ycombinator.com/item?id=50151928](https://news.ycombinator.com/item?id=50151928) | [Deslop: из Qwen3-4B убрали приметы машинного текста](_sources/deslop.md) | адрес не сохранялся | — |
 | [huggingface.co/erikkannike/qwen3-4b-deslop-v4](https://huggingface.co/erikkannike/qwen3-4b-deslop-v4) | [Deslop: из Qwen3-4B убрали приметы машинного текста](_sources/deslop.md) | адрес не сохранялся | — |
 | [news.ycombinator.com/item?id=50526023](https://news.ycombinator.com/item?id=50526023) | [Dettato: открытая модель записывает музыку нотами MIDI](_sources/dettato.md) | адрес не сохранялся | — |
@@ -70,9 +72,15 @@ generated_by: pages.py
 | [github.com/mottopanikeiku/doomformer](https://github.com/mottopanikeiku/doomformer) | [Doomformer: трансформер, который считает на игре DOOM](_sources/doomformer.md) | адрес не сохранялся | — |
 | [github.com/Queuingtheorydotcom/11SquaresFormalized](https://github.com/Queuingtheorydotcom/11SquaresFormalized) | [Упаковка одиннадцати квадратов 1979 года оказалась наилучшей: доказательство проверил Lean](_sources/eleven-squares-press.md) | адрес не сохранялся | — |
 | [github.com/Low-Zi-Hong/ESP32s3-LLM-Cluster](https://github.com/Low-Zi-Hong/ESP32s3-LLM-Cluster) | [Как языковая модель на 0,5 млрд параметров работает на семи платах ESP32-S3](_sources/esp32-cluster-press.md) | адрес не сохранялся | — |
-| [dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-](https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/) | [Каждое третье предприятие ЕС использовало ИИ в 2026 году](_sources/eu-dis.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-25 |
+| [dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-](https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/) | [Каждое третье предприятие ЕС использовало ИИ в 2026 году](_sources/eu-dis.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-27 |
+| [openai.com/index/chatgpt-financial-services-updates](https://openai.com/index/chatgpt-financial-services-updates) | [Обновление ChatGPT для финансовых организаций](_sources/fs-update.md) | адрес не сохранялся | — |
 | [github.com/gradiated/grad](https://github.com/gradiated/grad) | [Grad: дообучение маленьких моделей на записях своих систем](_sources/grad.md) | адрес не сохранялся | — |
+| [research.google/blog/embedding-free-topic-discovery-in-google-shopping](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/) | [Как Google Shopping группирует запросы без векторного поиска](_sources/gshop.md) | адрес не сохранялся | — |
+| [arxiv.org/pdf/2610.28797](https://arxiv.org/pdf/2610.28797) | [Как Google Shopping группирует запросы без векторного поиска](_sources/gshop.md) | адрес не сохранялся | — |
+| [deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agent](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) | [Контроль действий агентов в момент выполнения](_sources/guard-google.md) | адрес не сохранялся | — |
+| [deepmind.google/documents/63/SecurityOversightAgent.pdf](https://deepmind.google/documents/63/SecurityOversightAgent.pdf) | [Контроль действий агентов в момент выполнения](_sources/guard-google.md) | адрес не сохранялся | — |
 | [github.com/slee-persis/GVS5H](https://github.com/slee-persis/GVS5H) | [GVS5H: вопросы читателей к препринту](_sources/gvs5h-talk.md) | адрес не сохранялся | — |
+| [openai.com/business/customer-stories/hebbia-gpt-6-3-astra](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra) | [Как Hebbia проверяет условия кредитных договоров](_sources/heb.md) | адрес не сохранялся | — |
 | [news.ycombinator.com/item?id=51026332](https://news.ycombinator.com/item?id=51026332) | [Как на Hacker News относятся к лабораториям и моделям](_sources/hn-sentiment.md) | адрес не сохранялся | — |
 | [github.com/FrigadeHQ/hob](https://github.com/FrigadeHQ/hob) | [Hob: помощник по файлам на локальных моделях](_sources/hob.md) | адрес не сохранялся | — |
 | [deepmind.google/blog/introducing-gemini-4-hydrogen/](https://deepmind.google/blog/introducing-gemini-4-hydrogen/) | [Google выпустила Gemini 4 Hydrogen](_sources/hydrogen.md) | адрес не сохранялся | — |
@@ -92,7 +100,6 @@ generated_by: pages.py
 | [news.ycombinator.com/item?id=50320995](https://news.ycombinator.com/item?id=50320995) | [Memdoor повторил схему GVS5H: 9,8 из 10 против 8,0 у Fable 5](_sources/memdoor.md) | адрес не сохранялся | — |
 | [github.com/guregodevo/memdoor](https://github.com/guregodevo/memdoor) | [Memdoor повторил схему GVS5H: 9,8 из 10 против 8,0 у Fable 5](_sources/memdoor.md) | адрес не сохранялся | — |
 | [mesmer.tools/free-tools/tts-generator](https://mesmer.tools/free-tools/tts-generator) | [Mesmer: синтез речи в 0,7 МБ прямо в браузере](_sources/mesmer-tts.md) | адрес не сохранялся | — |
-| [huggingface.co/mesmertech/mesm-tts](https://huggingface.co/mesmertech/mesm-tts) | [Mesmer: синтез речи в 0,7 МБ прямо в браузере](_sources/mesmer-tts.md) | адрес не сохранялся | — |
 | [github.com/volotat/mini-AGI/](https://github.com/volotat/mini-AGI/) | [Mini-AGI: модель учится непрерывно на видеокарте с 8 ГБ памяти](_sources/mini-agi.md) | адрес не сохранялся | — |
 | [mitncpulse.dev/](https://mitncpulse.dev/) | [Лицензия MITNC-1.0: как появилась и что запрещает](_sources/mitnc-press.md) | адрес не сохранялся | — |
 | [github.com/the-shop/mitnc](https://github.com/the-shop/mitnc) | [Лицензия MITNC-1.0: как появилась и что запрещает](_sources/mitnc-press.md) | адрес не сохранялся | — |
@@ -102,7 +109,7 @@ generated_by: pages.py
 | [singonkey.app/docs/scoring/](https://singonkey.app/docs/scoring/) | [Onkey: караоке с оценкой пения, которое работает на своём компьютере](_sources/onkey.md) | адрес не сохранялся | — |
 | [news.ycombinator.com/item?id=50195488](https://news.ycombinator.com/item?id=50195488) | [Onkey: караоке с оценкой пения, которое работает на своём компьютере](_sources/onkey.md) | адрес не сохранялся | — |
 | [github.com/dsmurrell/onkey](https://github.com/dsmurrell/onkey) | [Onkey: караоке с оценкой пения, которое работает на своём компьютере](_sources/onkey.md) | адрес не сохранялся | — |
-| [gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) | [С чего начать работу с открытыми моделями: автор руководства отвечает на вопросы](_sources/open-models-start.md) | адрес не сохранялся | — |
+| [gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) | [Руководство по выбору и запуску моделей с открытыми весами](_sources/open-gist.md) | адрес не сохранялся | — |
 | [github.com/maanHimself/OpenDLSS-NR](https://github.com/maanHimself/OpenDLSS-NR) | [Нейросеть DLSS 5 повторили на Vulkan и запустили на RTX 40 и в браузере](_sources/opendlss-press.md) | адрес не сохранялся | — |
 | [github.com/saadkamal/opensky](https://github.com/saadkamal/opensky) | [Opensky вышел под лицензией MIT как замена Skydive](_sources/opensky-press.md) | адрес не сохранялся | — |
 | [github.com/FeSens/openTPU](https://github.com/FeSens/openTPU) | [openTPU: открытый ускоритель, который разработал ИИ](_sources/opentpu.md) | адрес не сохранялся | — |
@@ -114,7 +121,7 @@ generated_by: pages.py
 | [github.com/LEXUGE/robotic](https://github.com/LEXUGE/robotic) | [Как работают сборщики Anthropic и как их ограничить](_sources/robotic-docs.md) | адрес не сохранялся | — |
 | [github.com/allenv0/SCM](https://github.com/allenv0/SCM) | [SCM: поиск по фотографиям и кадрам видео на Mac](_sources/scm.md) | адрес не сохранялся | — |
 | [github.com/crimeacs/source-separation](https://github.com/crimeacs/source-separation) | [Модель за 28 часов переделала статью из диссертации о землетрясениях](_sources/sedenoss.md) | адрес не сохранялся | — |
-| [dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upr](https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/) | [Сербский стартап Intrascope разработал платформу управления ИИ](_sources/serb.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-25 |
+| [dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upr](https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/) | [Сербский стартап Intrascope разработал платформу управления ИИ](_sources/serb.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-27 |
 | [github.com/humanlayer/advanced-context-engineering-for-coding-agents](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents) | [SlopCodeBench: рассуждение xhigh обошлось дороже и дало меньше](_sources/slopcode-oct-press.md) | адрес не сохранялся | — |
 | [github.com/hyperionaidev/smolmaxxing/](https://github.com/hyperionaidev/smolmaxxing/) | [smolmaxxing: языковые модели на старом iPad и телевизионной приставке](_sources/smolmaxxing.md) | адрес не сохранялся | — |
 | [news.ycombinator.com/item?id=50137950](https://news.ycombinator.com/item?id=50137950) | [Sphinx: перед отправкой кода программист отвечает на вопрос о нём](_sources/sphinx-hook.md) | адрес не сохранялся | — |
@@ -126,8 +133,8 @@ generated_by: pages.py
 | [stillwet.art/](https://stillwet.art/) | [Still Wet: языковые модели пишут картины в симуляторе масла](_sources/stillwet.md) | адрес не сохранялся | — |
 | [github.com/Niko1221/Strata](https://github.com/Niko1221/Strata) | [Как запустить Qwen3.8-Flash-Next на игровом компьютере через Strata](_sources/strata-press.md) | адрес не сохранялся | — |
 | [github.com/rociiu/talorys](https://github.com/rociiu/talorys) | [Talorys и чего хватает на 10 000 нейронов Cloudflare](_sources/talorys-press.md) | адрес не сохранялся | — |
-| [www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manuf](https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf) | [Исследование готовности промышленности к будущему, 2026](_sources/tcs-study.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-25 |
-| [www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufact](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains) | [Рост маржи у 86% опрошенных производителей с ИИ в производстве](_sources/tcs.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-25 |
+| [www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manuf](https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf) | [Исследование готовности промышленности к будущему, 2026](_sources/tcs-study.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-27 |
+| [www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufact](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains) | [Рост маржи у 86% опрошенных производителей с ИИ в производстве](_sources/tcs.md) | сайт отклоняет загрузку (HTTP 403) | 2026-12-27 |
 | [tinybrains.dev/docs/models/weight-classes.html](https://tinybrains.dev/docs/models/weight-classes.html) | [TinyBrains: соревнование маленьких нейросетей в стратегических играх](_sources/tinybrains.md) | адрес не сохранялся | — |
 | [news.ycombinator.com/item?id=49776523](https://news.ycombinator.com/item?id=49776523) | [TinyBrains: соревнование маленьких нейросетей в стратегических играх](_sources/tinybrains.md) | адрес не сохранялся | — |
 | [tinybrains.dev](https://tinybrains.dev) | [TinyBrains: соревнование маленьких нейросетей в стратегических играх](_sources/tinybrains.md) | адрес не сохранялся | — |
@@ -139,22 +146,35 @@ generated_by: pages.py
 | [github.com/FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | [Yogurt: расшифровка и пересказ встреч на своём компьютере](_sources/yogurt.md) | адрес не сохранялся | — |
 | [github.com/simpsoka/zigzag](https://github.com/simpsoka/zigzag) | [ZigZag: своя программа для вышивальной машины вместо подписки](_sources/zigzag.md) | адрес не сохранялся | — |
 | [deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genom](https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/) | [AlphaGenome 2 показывает, в каких именно клетках опечатка в ДНК ломает работу гена](articles/2026/alphagenome2.md) | адрес не сохранялся | — |
-| [news.ycombinator.com/](https://news.ycombinator.com/) | [2026-W52 · Неделя ещё не закрыта](weeks/2026-W52.md) | адрес не сохранялся | — |
+| [news.ycombinator.com/](https://news.ycombinator.com/) | [2026-W52 · Проверка действий агентов, поиск и стоимость работы моделей](weeks/2026-W52.md) | адрес не сохранялся | — |
 | [huggingface.co/google/embeddinggemma-2](https://huggingface.co/google/embeddinggemma-2) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
 | [huggingface.co/google/embeddinggemma-2/tree/main](https://huggingface.co/google/embeddinggemma-2/tree/main) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
 | [huggingface.co/mistralai/Timestral-209M/tree/main](https://huggingface.co/mistralai/Timestral-209M/tree/main) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
 | [huggingface.co/mistralai/Timestral-209M](https://huggingface.co/mistralai/Timestral-209M) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
 
-## Неполные копии · 1
+## Неполные копии · 3
 
 | Источник | Что не так | Перевод |
 | --- | --- | --- |
 | [Использование ИКТ на предприятиях Сербии](_sources/srs.md) | служебная страница: Страница портала статистики: заголовок, новость, три показателя и список наборов данных. Сами таблицы сохранены как srs-data | [перевод](_documents/originals/srs/srs.ru.md) |
+| [Mesmer: синтез речи в 0,7 МБ прямо в браузере](_sources/mesmer-tts.md) | сохранён фрагмент: Переведены пост и выбранные реплики. Дискуссия сохранена частично. | [перевод](_documents/originals/mesmer-tts/mesmer-tts.ru.md) |
+| [С чего начать работу с открытыми моделями: автор руководства отвечает на вопросы](_sources/open-models-start.md) | сохранён фрагмент: Переведены пост и выбранные реплики. Дискуссия сохранена частично. | [перевод](_documents/originals/open-models-start/open-models-start.ru.md) |
 
-## Ждут перевода · 0
+## Ждут перевода · 11
 
 | Оригинал | Где используется | Слов |
 | --- | --- | ---: |
+| [It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning](_documents/originals/apple-match/apple-match.original.pdf) | [Как совместно обучать генеративный поиск и представления документов](_sources/apple-match.md) | 10 017 |
+| [Hy4.1 flash INT4 · 模型介绍](_documents/originals/hy41-int4-zh/hy41-int4-zh.original.md) | [Hy4.1 flash INT4. Описание модели на китайском языке](_sources/hy41-int4-zh.md) | 1 880 |
+| [Hy4.1 flash INT4](_documents/originals/hy41-int4/hy41-int4.original.md) | [Вариант Hy4.1 flash с четырёхбитными весами](_sources/hy41-int4.md) | 2 443 |
+| [Hy4.1 flash · 模型介绍](_documents/originals/hy41-zh/hy41-zh.original.md) | [Китайское описание Hy4.1 flash](_sources/hy41-zh.md) | 1 877 |
+| [Hy4.1 flash](_documents/originals/hy41/hy41.original.md) | [Hy4.1 flash. Архитектура и использование весов](_sources/hy41.md) | 2 437 |
+| [Kokoro-82M](_documents/originals/kokoro82/kokoro82.original.md) | [Kokoro. Синтез речи с 82 млн параметров](_sources/kokoro82.md) | 899 |
+| [mesm-tts: ten tiny English voices, up to 1,300× faster than real time in WebAssembly](_documents/originals/mesm-doc/mesm-doc.original.md) | [Mesmer. Десять английских голосов и движок для браузера](_sources/mesm-doc.md) | 4 024 |
+| [Benchmarks: data and methodology](_documents/originals/mesm-tests/mesm-tests.original.md) | [Как измеряли размер, задержку и качество Mesmer](_sources/mesm-tests.md) | 2 892 |
+| [Paradee-8M-v1.1](_documents/originals/paradee8/paradee8.original.md) | [Архитектура и обучение Paradee](_sources/paradee8.md) | 1 598 |
+| [Phonon-31M-EN](_documents/originals/phonon31/phonon31.original.md) | [Английская речевая модель Phonon](_sources/phonon31.md) | 1 579 |
+| [Qwen3.8-27B](_documents/originals/qwen38-27/qwen38-27.original.md) | [Qwen3.8 с 27 млрд параметров](_sources/qwen38-27.md) | 10 662 |
 
 ## Перевод остановлен · 1
 
@@ -162,9 +182,9 @@ generated_by: pages.py
 | --- | --- | --- |
 | [Towards Training Your Language Flow Model from Scratch](_documents/originals/flung-paper/flung-paper.original.pdf) | [FLUNG 8B: обучение языковой модели на потоках с нуля](_sources/flung-paper.md) | Перевод остановил фильтр безопасности 23 декабря 2026 года с указанием не воспроизводить этот текст. Статья хранится на английском, есть аннотация и перевод карточки модели |
 
-## Кандидаты в новости · 0
+## Кандидаты в новости · 1 911
 
-В журналах 2 674 строки и 1 213 разных адресов: один адрес попадает в несколько журналов, если его нашли повторно. Запросы, по которым он найден, записаны в поле `queries` каждой строки. Состояние разных адресов: не берём 1 064, событие уже в книге 109, взято в книгу 40. Решение важнее прежней отметки, поэтому сумма по журналам в таблице с этими числами не совпадает.
+В журналах 5 715 строк и 3 140 разных адресов: один адрес попадает в несколько журналов, если его нашли повторно. Запросы, по которым он найден, записаны в поле `queries` каждой строки. Состояние разных адресов: не просмотрено 1 911, не берём 1 064, событие уже в книге 109, взято в книгу 56. Решение важнее прежней отметки, поэтому сумма по журналам в таблице с этими числами не совпадает.
 
 | Журнал | Строк | Состояние |
 | --- | ---: | --- |
@@ -172,5 +192,7 @@ generated_by: pages.py
 | [2026-12-21-leads.jsonl](_agent/log/2026-12-21-leads.jsonl) | 506 | не просмотрено 506 |
 | [2026-12-23-leads.jsonl](_agent/log/2026-12-23-leads.jsonl) | 1 215 | не берём 1 071, событие уже в книге 87, отложено до следующего выпуска 47, взято в книгу 10 |
 | [2026-12-23-postponed-leads.jsonl](_agent/log/2026-12-23-postponed-leads.jsonl) | 47 | событие уже в книге 25, не берём 13, взято в книгу 9 |
+| [2026-12-27-leads.jsonl](_agent/log/2026-12-27-leads.jsonl) | 1 605 | не просмотрено 1 449, повторить загрузку 141, взято в книгу 15 |
+| [2026-12-28-leads.jsonl](_agent/log/2026-12-28-leads.jsonl) | 1 436 | не просмотрено 1 423, взято в книгу 13 |
 
 Кандидаты не скачиваются и не переводятся, пока агент новостей не возьмёт их в книгу.

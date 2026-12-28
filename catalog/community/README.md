@@ -19,10 +19,16 @@ tags: [catalog, community]
 
 ## Ждут разбора
 
-Сейчас пусто. Новую находку агент вносит строкой таблицы: дата, название со ссылкой, одно предложение, баллы. [Сборщик ленты](../../_agent/FEED.md) отмечает её как непроверенную.
+Проверены владельцы и открытые страницы проектов. В таблице указаны даты обсуждений. Характеристики требуют проверки по коду.
 
 | Дата | Проект | Что это | Баллы |
 | --- | --- | --- | ---: |
+| 2026-12-27 | [yeufonic](https://github.com/yeufonic/yeufonic) | Локальная студия с редактированием партитуры. Оценить требования к оборудованию. | [1](https://news.ycombinator.com/item?id=51074767) |
+| 2026-12-27 | [oxmcp](https://github.com/anatolykoptev/oxmcp) | Доступ к инструментам серверов MCP через каталог файлов. | [1](https://news.ycombinator.com/item?id=51077954) |
+| 2026-12-27 | [au-courant](https://github.com/owulveryck/au-courant) | Передача решений между сеансами агентов разработки. | [1](https://news.ycombinator.com/item?id=51077499) |
+| 2026-12-27 | [HyperTreeSearch](https://github.com/max337-228/HyperTreeSearch) | Эксперимент со сжатием иерархического поискового индекса. Коэффициент требует воспроизведения. | [1](https://news.ycombinator.com/item?id=51075743) |
+| 2026-12-26 | [argus-guard](https://github.com/Jalendar10/argus-guard) | Проверка запросов и обращений к инструментам агентов. | [3](https://news.ycombinator.com/item?id=51065798) |
+| 2026-12-24 | [fast-prompt-guard](https://github.com/anthod0/fast-prompt-guard) | Проверка входного текста перед передачей помощнику в браузере. | [16](https://news.ycombinator.com/item?id=51039292) |
 
 ## Модели на домашней технике
 

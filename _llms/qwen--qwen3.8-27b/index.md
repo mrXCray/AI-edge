@@ -6,7 +6,8 @@ id: qwen--qwen3.8-27b
 name: Qwen3.8-27B
 author: Qwen
 info_url: https://huggingface.co/Qwen/Qwen3.8-27B
-research: []
+research:
+- articles/2026/open-models-start.md
 repositories:
 - https://huggingface.co/Qwen/Qwen3.8-27B
 parameters:
@@ -60,3 +61,5 @@ license: apache-2.0
 Обработка текста и изображений. [Первоисточник](https://huggingface.co/Qwen/Qwen3.8-27B).
 
 [README издателя](readme.md) · [Условия](LICENSE) · [Картотека](../../_sources/qwen38-27.md)
+
+[Автор заметки об открытых моделях чаще берёт их в облаке и жалеет, что потратился на Mac](../../articles/2026/open-models-start.md) · 2026-12-21

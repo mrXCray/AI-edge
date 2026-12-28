@@ -19,6 +19,8 @@ research:
 - articles/2026/slopcode-oct.md
 - articles/2026/stillwet.md
 - articles/2026/hn-sentiment.md
+- articles/2026/claude56.md
+- articles/2026/mesmer.md
 repositories: []
 parameters:
   total_b: null
@@ -120,3 +122,7 @@ providers:
 - 2026-11-20 · [METR: длина задач, с которыми справляется ИИ, удваивается примерно за 3,6 месяца](../../articles/2026/metr-q4.md)
 - 2026-12-02 · [AISI: новые модели реже показывают ход рассуждений и лучше скрывают действия от наблюдателя](../../articles/2026/aisi-monitor.md)
 - 2026-12-23 · [На Hacker News ругают лаборатории и хвалят модели, а к декабрю отношение к Anthropic и OpenAI сравнялось](../../articles/2026/hn-sentiment.md)
+
+[Claude Sonnet 5.6 чаще обращается к инструментам, меняя стоимость работы в Claude Code](../../articles/2026/claude56.md) · 2026-12-21
+
+[Голосовую модель сжали до 0,7 МБ, и теперь она говорит прямо на странице без сервера](../../articles/2026/mesmer.md) · 2026-12-22

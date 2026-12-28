@@ -8,6 +8,7 @@ author: Google
 info_url: https://spicyapi.ai/changelog
 research:
 - articles/2026/neon.md
+- articles/2026/mesmer.md
 repositories: []
 parameters:
   total_b: null
@@ -58,3 +59,5 @@ providers:
 ## Упоминания и исследования
 
 - 2026-11-18 · [Gemini 4 Neon почти догнала старшую модель за меньшую цену, но половину успеха делает обвязка](../../articles/2026/neon.md)
+
+[Голосовую модель сжали до 0,7 МБ, и теперь она говорит прямо на странице без сервера](../../articles/2026/mesmer.md) · 2026-12-22

@@ -55,6 +55,8 @@ tags:
 Издатель · [SpicyAPI](../publishers/spicyapi.md)
 <!-- /publisher -->
 
+- [SpicyAPI изменила длительность роликов HappyWan и убрала два поля запроса](../articles/2026/spicy52.md) · [W52](../weeks/2026-W52.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

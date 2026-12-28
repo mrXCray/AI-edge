@@ -7,7 +7,8 @@ author: mesmertech
 author_role: repository_owner
 hf_id: mesmertech/mesm-tts
 info_url: https://huggingface.co/mesmertech/mesm-tts
-research: []
+research:
+- articles/2026/mesmer.md
 repositories:
 - https://huggingface.co/mesmertech/mesm-tts
 parameters:
@@ -68,3 +69,5 @@ base_models:
 Правка на площадке 2026-12-21T23:44:20.000Z. Состав изменений не установлен.
 
 [Картотека](../../../../../_sources/mesm-doc.md) · [Описание](readme.md) · [Лицензия](LICENSE)
+
+[Голосовую модель сжали до 0,7 МБ, и теперь она говорит прямо на странице без сервера](../../../../../articles/2026/mesmer.md) · 2026-12-22

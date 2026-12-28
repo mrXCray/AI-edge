@@ -2,22 +2,22 @@
   "as_of": "2026-12-28",
   "timezone": "Europe/Moscow",
   "archive_start": "2026-09-19",
-  "archive_end_inclusive": "2026-12-20",
-  "last_observed_week": "2026-W51",
+  "archive_end_inclusive": "2026-12-27",
+  "last_observed_week": "2026-W52",
   "archive_status": "partial",
   "next_recheck": [
-    "2026-12-21",
-    "2026-12-27"
+    "2026-12-28",
+    "2027-01-03"
   ],
   "current_through_by_feed": {
     "nlp_arxiv_daily": "2026-12-24",
     "spicyapi_changelog": "2026-12-27",
     "kovapi_launches": "2026-12-27",
-    "hf_model_watcher_snapshot": "2026-12-27",
+    "hf_model_watcher_snapshot": "2026-12-28",
     "ghlists_last_csv_utc": "2026-12-27T21:19:14Z",
     "civitai_direct": "2026-12-27",
     "cv_arxiv_daily": "2026-12-24",
-    "arxiv_oai_pmh": "2026-12-25",
+    "arxiv_oai_pmh": "2026-12-27",
     "hf_api_before_utc": "2026-12-27T21:00:00Z"
   },
   "catalog_snapshots": {
@@ -155,13 +155,13 @@
       "kie_new_routes": 2
     },
     "2026-W52": {
-      "articles": 3,
+      "articles": 11,
       "status": "partial",
       "papers": 3032,
       "additional_hf": 37852,
       "civitai": 3759,
       "events": 11,
-      "models": 15,
+      "models": 17,
       "kie_events": 2
     }
   },
@@ -177,7 +177,71 @@
     "source_cards": 88,
     "unverified_search_links": 879
   },
-  "open_tasks": [],
+  "open_tasks": [
+    {
+      "area": "research",
+      "period": "2026-W52",
+      "checked": "2026-12-28",
+      "issue": "arXiv, CV и NLP за 25–27 декабря, ретроспективные даты в OAI",
+      "next": "Сопоставить с первым объявлением после выходных и разрешить расхождения дат по ID."
+    },
+    {
+      "area": "models",
+      "period": "2026-W52",
+      "checked": "2026-12-28",
+      "issue": "ModelScope API HTTP 404. Возможны поздние правки HF и совпадения ID",
+      "next": "Проверить официальный каталог и переснять пограничный CSV с 21:00 UTC. Подтвердить изменения весов по составу файлов."
+    },
+    {
+      "area": "media",
+      "period": "2026-W52",
+      "checked": "2026-12-28",
+      "issue": "Civitai Newest, Kie.ai, SpicyAPI",
+      "next": "Отдельно сверить обновления старых моделей, оригинальные журналы и условия публикации."
+    },
+    {
+      "area": "adoption",
+      "period": "2026-W52",
+      "checked": "2026-12-28",
+      "issue": "Примеры поставщиков и новые страницы издателей",
+      "next": "Проверить клиентские данные и найти независимые измерения до оценки эффекта."
+    },
+    {
+      "area": "security",
+      "period": "2026-W52",
+      "checked": "2026-12-28",
+      "issue": "Записи AI Incident Database и сообщения о подмене голоса",
+      "next": "Установить даты самих эпизодов и найти документы пострадавших организаций."
+    },
+    {
+      "area": "enterprise",
+      "period": "2026-W52",
+      "checked": "2026-12-28",
+      "issue": "Поставщики финансовых данных, стоимость агентов",
+      "next": "Найти условия доступа и повторяемые тесты вне стенда поставщика."
+    },
+    {
+      "area": "community",
+      "period": "2026-W52",
+      "checked": "2026-12-28",
+      "issue": "Проекты в разделе «Ждут разбора»",
+      "next": "Проверить исходники, даты релиза и лицензию до публикации выводов."
+    },
+    {
+      "area": "sources",
+      "period": "2026-W52",
+      "checked": "2026-12-28",
+      "issue": "10 лент HTTP 403, 4 недоступных текста, 1 неполный",
+      "next": "Повторить загрузку и проверку условий. Проверить также права на материалы W52 и свежие редакции."
+    },
+    {
+      "area": "translations",
+      "period": "2026-W52",
+      "checked": "2026-12-28",
+      "issue": "Проверенные полные оригиналы в jobs.json",
+      "next": "Принять переводы после сверки хешей и объёма. Входящих на момент сбора нет."
+    }
+  ],
   "lead_review": {
     "log_rows": 2674,
     "unique": 1213,
@@ -215,30 +279,30 @@
     "next_week_entries": 2
   },
   "current_totals": {
-    "articles": 207,
+    "articles": 215,
     "week_indexes": 15,
-    "models_and_routes": 3407,
+    "models_and_routes": 3409,
     "arxiv_ids": 34940,
     "code_links": 3304,
     "provider_events": 203,
-    "primary_search_queries": 216,
-    "search_hits_before_deduplication": 2285,
-    "source_cards": 352,
+    "primary_search_queries": 370,
+    "search_hits_before_deduplication": 3629,
+    "source_cards": 354,
     "unverified_search_links": 47,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
-    "model_cards_in_git": 371266
+    "model_cards_in_git": 371268
   },
   "ghlists": {
-    "files": 2096,
-    "rows": 385289,
-    "catalog_ids": 324627,
+    "files": 2264,
+    "rows": 410859,
+    "catalog_ids": 348885,
     "overlap": 2009,
-    "new": 322618,
-    "loRA": 25743,
-    "nsfw": 420,
-    "markdown_cards": 322618,
-    "carry_rows": 52,
+    "new": 360484,
+    "loRA": 28750,
+    "nsfw": 491,
+    "markdown_cards": 360484,
+    "carry_rows": 38,
     "border_check": {
       "checked": "2026-12-23",
       "head": "abefe07b6f9a5566d583d1c0f76f87334dfa2826",
@@ -246,28 +310,41 @@
       "rows": 11020,
       "through_utc": "2026-12-23T13:20Z",
       "late_rows_before_2026_12_20T21_00Z": 0
-    }
+    },
+    "through_w51": {
+      "files": 2096,
+      "rows": 385289,
+      "catalog_ids": 324627,
+      "overlap": 2009,
+      "new": 322618,
+      "loRA": 25743,
+      "nsfw": 420,
+      "markdown_cards": 322618,
+      "carry_rows": 52
+    },
+    "resume_utc": "2026-12-27T21:00:00Z",
+    "scope": "Карточки и метки после сверки с API и Watcher. Суммарные строки CSV включают граничные окна."
   },
-  "last_review": "2026-12-26",
+  "last_review": "2026-12-28",
   "source_registry": {
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-28",
     "index": "_sources/DOMAINS.md",
-    "domains": 128,
-    "addresses": 4129,
-    "included_ghlists_csv": 2096,
-    "with_local_copy": 4116,
+    "domains": 171,
+    "addresses": 4597,
+    "included_ghlists_csv": 2264,
+    "with_local_copy": 4494,
     "failed": 4,
     "confirmed_paid": 0,
-    "payment_unknown": 11,
-    "new_distinct_snapshots": 91,
-    "originals_commit": "f141906f1fee9c61980d6c1982c1a58693d3519f",
+    "payment_unknown": 87,
+    "originals_commits": [
+      "4a55ea84793daade4962ce16bcc894f3413ece25",
+      "f1f6da557d5ccd13662a8fc934858a4e4ff830fa"
+    ],
     "translation_jobs": "_agent/translations/jobs.json",
-    "ready": 0,
-    "local_hourly_csv": 2096,
-    "local_catalog_files": 30,
-    "metadata_only": 33,
-    "rights_pending": 0,
-    "latest_capture_commit": "70d15ed"
+    "ready": 10,
+    "local_hourly_csv": 2264,
+    "local_catalog_files": 176,
+    "copy_scope": "Общее число с файлом включает каталоги и неполные тексты."
   },
   "civitai_w51": {
     "models": 3799,
@@ -278,29 +355,30 @@
     "nsfw": 69
   },
   "latest_interval": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-21",
+    "2026-12-27"
   ],
   "archive": {
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-28",
     "tool": "_agent/tools/archive.py",
-    "cited_addresses": 338,
-    "cited_without_copy": 4,
-    "pdf_text_versions": 54,
+    "cited_addresses": 570,
+    "cited_without_copy": 96,
+    "pdf_text_versions": 52,
     "translations_index": "_translations/README.md",
     "translation_jobs": {
-      "translated": 298,
+      "translated": 375,
       "catalog": 11,
       "duplicate": 3,
       "russian": 8,
       "unavailable": 4,
       "stopped": 1,
-      "ready": 0
+      "ready": 10
     },
     "accepted_2026_12_21": 68,
     "original_check": {
-      "complete": 297,
-      "boilerplate": 1
+      "complete": 387,
+      "boilerplate": 1,
+      "fragment": 2
     },
     "held_for_rights": [],
     "next": [
@@ -375,5 +453,67 @@
     "new_csv": 9,
     "distinct_w52": 46995,
     "added_w52": 37852
-  }
+  },
+  "w52_search": {
+    "window": [
+      "2026-12-21",
+      "2026-12-27"
+    ],
+    "zone": "Europe/Moscow",
+    "feeds": {
+      "ok": 106,
+      "http_403": 10
+    },
+    "feed_rows": 1146,
+    "queries": 154,
+    "hits": 1344,
+    "queries_today": 65,
+    "hits_today": 579,
+    "search_outcomes": {
+      "results": 62,
+      "no_parsed_results": 3
+    },
+    "candidates": 2108,
+    "today": 1436,
+    "new": 503,
+    "linked": 19,
+    "languages": {
+      "de": 6,
+      "en": 6,
+      "hi": 6,
+      "it": 6,
+      "ru": 6,
+      "sr-Latn": 6,
+      "sr": 6,
+      "zh-Hant": 6,
+      "zh": 6
+    }
+  },
+  "source_registry_before_w52": {
+    "as_of": "2026-12-26",
+    "index": "_sources/DOMAINS.md",
+    "domains": 128,
+    "addresses": 4129,
+    "included_ghlists_csv": 2096,
+    "with_local_copy": 4116,
+    "failed": 4,
+    "confirmed_paid": 0,
+    "payment_unknown": 11,
+    "new_distinct_snapshots": 91,
+    "originals_commit": "f141906f1fee9c61980d6c1982c1a58693d3519f",
+    "translation_jobs": "_agent/translations/jobs.json",
+    "ready": 0,
+    "local_hourly_csv": 2096,
+    "local_catalog_files": 30,
+    "metadata_only": 33,
+    "rights_pending": 0,
+    "latest_capture_commit": "70d15ed"
+  },
+  "w52_batches": [
+    "1cd052ee38658cf6ebbd75c177423eca3c76cdda",
+    "4a55ea84793daade4962ce16bcc894f3413ece25",
+    "321c9493f39a17557bf76db98920d16eb40a5143",
+    "f1f6da557d5ccd13662a8fc934858a4e4ff830fa",
+    "c12774c42dd09c74e6c91cce811717af84f60ff6"
+  ]
 }

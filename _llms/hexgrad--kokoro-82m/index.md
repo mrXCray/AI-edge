@@ -6,7 +6,8 @@ id: hexgrad--kokoro-82m
 name: Kokoro-82M
 author: hexgrad
 info_url: https://huggingface.co/hexgrad/Kokoro-82M
-research: []
+research:
+- articles/2026/mesmer.md
 repositories:
 - https://huggingface.co/hexgrad/Kokoro-82M
 parameters:
@@ -42,3 +43,5 @@ license: apache-2.0
 Синтез речи. [Первоисточник](https://huggingface.co/hexgrad/Kokoro-82M).
 
 [README издателя](readme.md) · [Условия](LICENSE) · [Картотека](../../_sources/kokoro82.md)
+
+[Голосовую модель сжали до 0,7 МБ, и теперь она говорит прямо на странице без сервера](../../articles/2026/mesmer.md) · 2026-12-22

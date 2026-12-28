@@ -30,6 +30,8 @@ Runpeng Dai, Kaili Huang, Changsung Kang, Ciya Liao · 2026-12-21 · en
 Издатель · [Apple Machine Learning Research](../publishers/apple.md)
 <!-- /publisher -->
 
+- [Apple и Университет Северной Каролины обучили обе стороны поиска выбирать общие ключевые слова](../articles/2026/apple-match.md) · [W52](../weeks/2026-W52.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

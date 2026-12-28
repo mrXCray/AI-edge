@@ -9,6 +9,9 @@ info_url: https://spicyapi.ai/changelog
 research:
 - articles/2026/gpt-live12.md
 - articles/2026/gpt63.md
+- articles/2026/heb.md
+- articles/2026/fs-update.md
+- articles/2026/hn-sentiment.md
 repositories: []
 parameters:
   total_b: null
@@ -33,7 +36,7 @@ history:
 - date: '2026-12-12'
   event: provider_update
   provider: Kie.ai
-  detail: 'Сложная разработка и исследования, контекст 1 050 000 токенов.'
+  detail: Сложная разработка и исследования, контекст 1 050 000 токенов.
 - date: '2026-12-18'
   event: related_publication
   note: articles/2026/gpt-live12.md
@@ -70,3 +73,9 @@ providers:
 
 - 2026-12-18 · [ChatGPT смотрит, слушает и говорит одновременно, но может принять пропущенный шаг за выполненный](../../articles/2026/gpt-live12.md)
 - 2026-12-11 · [GPT-6.3 Astra работает часами и чаще идёт дальше, чем её просили](../../articles/2026/gpt63.md)
+
+[Как Hebbia пересчитала долговую нагрузку после поправок к договору](../../articles/2026/heb.md) · 2026-12-21
+
+[В ChatGPT для финансовых команд добавили отбор компаний и новые источники данных](../../articles/2026/fs-update.md) · 2026-12-22
+
+[На Hacker News ругают лаборатории и хвалят модели, а к декабрю отношение к Anthropic и OpenAI сравнялось](../../articles/2026/hn-sentiment.md) · 2026-12-23

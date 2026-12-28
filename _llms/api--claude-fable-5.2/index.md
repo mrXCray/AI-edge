@@ -9,6 +9,7 @@ info_url: https://spicyapi.ai/changelog
 research:
 - articles/2026/fable52.md
 - articles/2026/sedenoss.md
+- articles/2026/fs-update.md
 repositories: []
 parameters:
   total_b: null
@@ -63,3 +64,5 @@ providers:
 
 - 2026-11-09 · [Claude Fable 5.2 сутками ведёт большие проекты, но для начала Anthropic советует Opus](../../articles/2026/fable52.md)
 - 2026-12-19 · [Сейсмолог отдал ИИ свою старую статью, и за 28 часов нашлась ошибка, которая пять лет портила результат](../../articles/2026/sedenoss.md)
+
+[В ChatGPT для финансовых команд добавили отбор компаний и новые источники данных](../../articles/2026/fs-update.md) · 2026-12-22

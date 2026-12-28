@@ -6,7 +6,8 @@ id: gradium--phonon-31m-en
 name: phonon-31m-en
 author: gradium
 info_url: https://huggingface.co/gradium/phonon-31m-en
-research: []
+research:
+- articles/2026/mesmer.md
 repositories:
 - https://huggingface.co/gradium/phonon-31m-en
 parameters:
@@ -64,3 +65,5 @@ readme: readme.md
 Предварительная карточка. Дата относится к созданию репозитория. Наличие и состав файлов по отдельности не сверены.
 
 [Картотека](../../_sources/phonon31.md) · [Описание](readme.md) · [Лицензия](LICENSE)
+
+[Голосовую модель сжали до 0,7 МБ, и теперь она говорит прямо на странице без сервера](../../articles/2026/mesmer.md) · 2026-12-22

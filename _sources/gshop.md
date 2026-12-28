@@ -33,6 +33,8 @@ Google Research, Alexander Knop и соавторы · 2026-12-22 · en
 Издатель · [Google и Google DeepMind](../publishers/google.md)
 <!-- /publisher -->
 
+- [Как Google Shopping находит темы в миллионах запросов и скрывает редкие детали](../articles/2026/gshop.md) · [W52](../weeks/2026-W52.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

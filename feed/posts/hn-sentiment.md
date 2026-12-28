@@ -2,7 +2,7 @@
 kind: post
 title: На форуме программистов ругают ИИ-компании, но хвалят их модели
 added: '2026-12-26'
-checked: '2026-12-26'
+checked: '2026-12-28'
 news: articles/2026/hn-sentiment.md
 sources:
 - https://www.adriankrebs.ch/hn-lab-sentiment/

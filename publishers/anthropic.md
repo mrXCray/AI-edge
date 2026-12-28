@@ -38,7 +38,7 @@ generated_by: publishers.py
 | Дата | Источник | Разборы |
 | --- | --- | --- |
 | 2026-12-26 | [Как работают сборщики Anthropic и как их ограничить](../_sources/robotic-docs.md) | [Владельцы сайтов закрываются от Anthropic списком адресов, хотя сама компания советует robots.txt](../articles/2026/robotic.md) |
-| 2026-12-21 | [Выпуск Claude Opus 5.6 и Sonnet 5.6](../_sources/claude56.md) | — |
+| 2026-12-21 | [Выпуск Claude Opus 5.6 и Sonnet 5.6](../_sources/claude56.md) | [Claude Sonnet 5.6 чаще обращается к инструментам, меняя стоимость работы в Claude Code](../articles/2026/claude56.md) |
 | 2026-12-18 | [Anthropic ограничит помощь Claude в предобучении моделей](../_sources/anth-pretrain.md) | [Anthropic закроет следующему Opus работу над предобучением языковых моделей](../articles/2026/pretraining-limits.md) |
 | 2026-12-15 | [Anthropic Economic Index: «Подводные течения»](../_sources/aei-dec.md) | [Производительность в отраслях с ИИ растёт быстрее, а разрыв между компаниями превысил восьмикратный](../articles/2026/ai-economy.md) |
 | 2026-11-09 | [Системная карточка Claude Fable 5.2 и Mythos 5.2](../_sources/fable52-card.md) | [Claude Fable 5.2 сутками ведёт большие проекты, но для начала Anthropic советует Opus](../articles/2026/fable52.md) |

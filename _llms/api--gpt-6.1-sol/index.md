@@ -28,7 +28,7 @@ history:
 - date: '2026-09-30'
   event: provider_update
   provider: Kie.ai
-  detail: 'Сложная разработка и профессиональные задачи, контекст 1 050 000 токенов.'
+  detail: Сложная разработка и профессиональные задачи, контекст 1 050 000 токенов.
 - date: '2026-09-29'
   event: related_publication
   note: articles/2026/gpt61-sol.md

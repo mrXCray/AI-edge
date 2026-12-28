@@ -7808,5 +7808,22 @@
     "note": "CC BY 4.0. 17 страниц, проверены сигнатура PDF, таблица страниц и извлечение текста.",
     "text_path": "_documents/originals/apple-match/apple-match.text.md",
     "text_sha256": "91818d38cd7e2812ba8a75a92d989637136e645d4ca2fa9e642c7a4578054197"
+  },
+  {
+    "id": "hy41-int4-zh",
+    "status": "verified",
+    "source_url": "https://huggingface.co/tencent/Hy4.1-flash-INT4/blob/511b3709fccd1889fbc2f5abb8b957fbdbaf1872/README_CN.md",
+    "author": "Tencent",
+    "language": "zh",
+    "page_title": "Hy4.1 flash INT4 · 模型介绍",
+    "path": "_documents/originals/hy41-int4-zh/hy41-int4-zh.original.md",
+    "format": "markdown",
+    "sha256": "2a59fec92f083d690b4f92bd8006a1de824a5d8ecd1489e08dd5449a63c712f7",
+    "bytes": 16653,
+    "retrieved_from": "https://huggingface.co/tencent/Hy4.1-flash-INT4/raw/511b3709fccd1889fbc2f5abb8b957fbdbaf1872/README_CN.md",
+    "retrieved_at": "2026-12-28T07:17:38+00:00",
+    "attempts": [],
+    "revision": "511b3709fccd1889fbc2f5abb8b957fbdbaf1872",
+    "note": "Tencent Hy License 1.0. Полный файл README_CN.md в закреплённой ревизии."
   }
 ]

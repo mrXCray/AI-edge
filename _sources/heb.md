@@ -30,6 +30,8 @@ OpenAI и Hebbia · 2026-12-21 · en
 Издатель · [OpenAI](../publishers/openai.md)
 <!-- /publisher -->
 
+- [Как Hebbia пересчитала долговую нагрузку после поправок к договору](../articles/2026/heb.md) · [W52](../weeks/2026-W52.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

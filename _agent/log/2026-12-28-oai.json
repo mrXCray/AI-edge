@@ -1,0 +1,49 @@
+{
+  "pages": [
+    {
+      "page": "cs",
+      "rows": 1300,
+      "dates": {
+        "2026-12-25": 1300
+      },
+      "sha256_response": "a8421f00f9bbf0ab5460875200a714025d29bc662520f62c4e6c2328a232254e",
+      "next_page": true
+    },
+    {
+      "page": "cs1",
+      "rows": 171,
+      "dates": {
+        "2026-12-25": 170,
+        "2026-12-27": 1
+      },
+      "sha256_response": "e310bb106357aa5ced2f013d13d140ba98ef0b7ac3a6db21130324eb5a69164c",
+      "next_page": false
+    },
+    {
+      "page": "eess",
+      "rows": 115,
+      "dates": {
+        "2026-12-25": 115
+      },
+      "sha256_response": "9fdecd07ac0ddab3f661787458fdbeb13a8910142829e0c95cf3a356609ea154",
+      "next_page": false
+    },
+    {
+      "page": "stat",
+      "rows": 113,
+      "dates": {
+        "2026-12-25": 113
+      },
+      "sha256_response": "c823734ad12e298ae93eb2daf702716a02c41422bef0d5b6bd8e0451ef0a5c17",
+      "next_page": false
+    }
+  ],
+  "queries": {
+    "cs": "https://oaipmh.arxiv.org/oai?verb=ListRecords&metadataPrefix=arXiv&from=2026-12-25&until=2026-12-27&set=cs",
+    "eess": "https://oaipmh.arxiv.org/oai?verb=ListRecords&metadataPrefix=arXiv&from=2026-12-25&until=2026-12-27&set=eess",
+    "stat": "https://oaipmh.arxiv.org/oai?verb=ListRecords&metadataPrefix=arXiv&from=2026-12-25&until=2026-12-27&set=stat"
+  },
+  "new_ids": [],
+  "unique": 1558,
+  "snapshot": "Ключи исходных записей сверены с выгрузкой от 27 декабря. Более ранние даты не менялись."
+}

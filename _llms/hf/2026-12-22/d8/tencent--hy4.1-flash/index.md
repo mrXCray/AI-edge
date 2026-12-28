@@ -7,7 +7,8 @@ author: tencent
 author_role: repository_owner
 hf_id: tencent/Hy4.1-flash
 info_url: https://huggingface.co/tencent/Hy4.1-flash
-research: []
+research:
+- articles/2026/hy41.md
 repositories:
 - https://huggingface.co/tencent/Hy4.1-flash
 - https://modelscope.cn/models/Tencent-Hunyuan/Hy4.1-flash
@@ -64,3 +65,5 @@ context_tokens: 1048576
 [README](readme.md) · [Лицензия](LICENSE) · [中文](../../../../../_documents/originals/hy41-zh/hy41-zh.original.md)
 
 [Картотека](../../../../../_sources/hy41.md) · [Описание](readme.md) · [Лицензия](LICENSE)
+
+[У Hy4.1 flash активны около 12 миллиардов параметров, но для хранения нужны все 220 миллиардов](../../../../../articles/2026/hy41.md) · 2026-12-24

@@ -2,7 +2,7 @@
 kind: reel
 title: Компанию ругают, а модель хвалят
 added: '2026-12-26'
-checked: '2026-12-26'
+checked: '2026-12-28'
 news: articles/2026/hn-sentiment.md
 sources:
 - https://www.adriankrebs.ch/hn-lab-sentiment/

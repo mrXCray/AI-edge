@@ -952,7 +952,8 @@
         "articles/2026/railway.md",
         "articles/2026/sdk.md",
         "articles/2026/seedance.md",
-        "articles/2026/flash-billing.md"
+        "articles/2026/flash-billing.md",
+        "articles/2026/spicy52.md"
       ],
       "retrieved_at": "2026-12-21T06:18:35+00:00",
       "retrieved_from": "https://spicyapi.ai/changelog",
@@ -10803,7 +10804,9 @@
       "existing_scope": null,
       "delivery": "_translations/inbox/mesm-doc.ru.md",
       "destination": "_documents/originals/mesm-doc/mesm-doc.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/mesmer.md"
+      ],
       "retrieved_at": "2026-12-27T13:09:53+00:00",
       "retrieved_from": "https://huggingface.co/mesmertech/mesm-tts/raw/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/README.md",
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
@@ -10828,7 +10831,9 @@
       "existing_scope": null,
       "delivery": "_translations/inbox/mesm-tests.ru.md",
       "destination": "_documents/originals/mesm-tests/mesm-tests.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/mesmer.md"
+      ],
       "retrieved_at": "2026-12-27T13:09:57+00:00",
       "retrieved_from": "https://huggingface.co/mesmertech/mesm-tts/raw/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/benchmarks/README.md",
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
@@ -10853,7 +10858,9 @@
       "existing_scope": null,
       "delivery": "_translations/inbox/kokoro82.ru.md",
       "destination": "_documents/originals/kokoro82/kokoro82.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/mesmer.md"
+      ],
       "retrieved_at": "2026-12-27T13:12:38+00:00",
       "retrieved_from": "https://huggingface.co/hexgrad/Kokoro-82M/raw/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md",
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
@@ -10878,7 +10885,9 @@
       "existing_scope": null,
       "delivery": "_translations/inbox/phonon31.ru.md",
       "destination": "_documents/originals/phonon31/phonon31.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/mesmer.md"
+      ],
       "retrieved_at": "2026-12-27T13:12:41+00:00",
       "retrieved_from": "https://huggingface.co/gradium/phonon-31m-en/raw/a924866d9e6e2ad91fc3c797d3ef28587f021026/README.md",
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
@@ -10903,7 +10912,9 @@
       "existing_scope": null,
       "delivery": "_translations/inbox/paradee8.ru.md",
       "destination": "_documents/originals/paradee8/paradee8.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/mesmer.md"
+      ],
       "retrieved_at": "2026-12-27T13:12:41+00:00",
       "retrieved_from": "https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1/raw/330617ad1f097b4f6b02c103e54b39006c090b45/README.md",
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
@@ -10928,7 +10939,9 @@
       "existing_scope": null,
       "delivery": "_translations/inbox/qwen38-27.ru.md",
       "destination": "_documents/originals/qwen38-27/qwen38-27.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/open-models-start.md"
+      ],
       "retrieved_at": "2026-12-27T13:12:41+00:00",
       "retrieved_from": "https://huggingface.co/Qwen/Qwen3.8-27B/raw/37561816e66b5b9153b1b64c10968c18c1e6f4a0/README.md",
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
@@ -10953,7 +10966,9 @@
       "existing_scope": null,
       "delivery": "_translations/inbox/hy41.ru.md",
       "destination": "_documents/originals/hy41/hy41.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/hy41.md"
+      ],
       "retrieved_at": "2026-12-27T13:14:49+00:00",
       "retrieved_from": "https://huggingface.co/tencent/Hy4.1-flash/raw/e08355106a4203e212bc512c809912a28d2509ff/README.md",
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
@@ -10978,7 +10993,9 @@
       "existing_scope": null,
       "delivery": "_translations/inbox/hy41-zh.ru.md",
       "destination": "_documents/originals/hy41-zh/hy41-zh.ru.md",
-      "articles": [],
+      "articles": [
+        "articles/2026/hy41.md"
+      ],
       "retrieved_at": "2026-12-27T13:15:29+00:00",
       "retrieved_from": "https://huggingface.co/tencent/Hy4.1-flash/raw/e08355106a4203e212bc512c809912a28d2509ff/README_CN.md",
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
@@ -10987,6 +11004,61 @@
         "checked": "2026-12-27",
         "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
       }
+    },
+    {
+      "id": "hy41-int4",
+      "status": "ready",
+      "source_card": "_sources/hy41-int4.md",
+      "language": "en",
+      "original_title": "Hy4.1 flash INT4",
+      "source_date": "2026-12-24",
+      "source_url": "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+      "original_path": "_documents/originals/hy41-int4/hy41-int4.original.md",
+      "sha256": "09b2ffa8b46a79f521c4101452c10c72d9e1e5f3fce69493ed3a8be23a1ad95d",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/hy41-int4.ru.md",
+      "destination": "_documents/originals/hy41-int4/hy41-int4.ru.md",
+      "articles": [
+        "articles/2026/hy41.md"
+      ],
+      "retrieved_at": "2026-12-27T13:23:27+00:00",
+      "retrieved_from": "https://huggingface.co/tencent/Hy4.1-flash-INT4/raw/511b3709fccd1889fbc2f5abb8b957fbdbaf1872/README.md",
+      "source_commit": "f1f6da557d5ccd13662a8fc934858a4e4ff830fa",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-28",
+        "note": "Tencent Hy License 1.0. Английский файл в редакции репозитория INT4. Сверены байты и SHA-256 в main."
+      }
+    },
+    {
+      "id": "apple-match",
+      "status": "ready",
+      "source_card": "_sources/apple-match.md",
+      "language": "en",
+      "original_title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+      "source_date": "2026-09-01",
+      "source_url": "https://arxiv.org/pdf/2609.00638",
+      "original_path": "_documents/originals/apple-match/apple-match.original.pdf",
+      "sha256": "8e428cd2a1ac64ddb00565c7a6ff65fb759c4f5975535105761227c384e22510",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/apple-match.ru.md",
+      "destination": "_documents/originals/apple-match/apple-match.ru.md",
+      "articles": [
+        "articles/2026/apple-match.md"
+      ],
+      "retrieved_at": "2026-12-27T13:23:43+00:00",
+      "retrieved_from": "https://arxiv.org/pdf/2609.00638",
+      "source_commit": "f1f6da557d5ccd13662a8fc934858a4e4ff830fa",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-28",
+        "note": "CC BY 4.0. 17 страниц, проверены сигнатура PDF, таблица страниц и извлечение текста. Сверены байты и SHA-256 в main."
+      },
+      "text_path": "_documents/originals/apple-match/apple-match.text.md"
     }
   ]
 }

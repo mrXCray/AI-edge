@@ -30,6 +30,8 @@ OpenAI · 2026-12-22 · en
 Издатель · [OpenAI](../publishers/openai.md)
 <!-- /publisher -->
 
+- [В ChatGPT для финансовых команд добавили отбор компаний и новые источники данных](../articles/2026/fs-update.md) · [W52](../weeks/2026-W52.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

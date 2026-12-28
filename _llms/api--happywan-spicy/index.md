@@ -6,7 +6,8 @@ id: api--happywan-spicy
 name: HappyWan Spicy
 author: SpicyAPI
 info_url: https://spicyapi.ai/changelog
-research: []
+research:
+- articles/2026/spicy52.md
 repositories: []
 parameters:
   total_b: null
@@ -54,3 +55,5 @@ role: provider_route
 2026-12-23 · [SpicyAPI](../../catalog/services/2026-W52.md) · В обоих вариантах разрешена длительность от 2 до 45 целых секунд. При посекундной оплате ограничьте доступную длительность на стороне клиента.
 
 2026-12-23 · [SpicyAPI](../../catalog/services/2026-W52.md) · У пяти маршрутов убрали seed, у режима с референсом также instructions. Проверьте сериализацию старых заданий. Воспроизведение результата по фиксированному начальному значению больше нельзя обещать.
+
+[SpicyAPI изменила длительность роликов HappyWan и убрала два поля запроса](../../articles/2026/spicy52.md) · 2026-12-23

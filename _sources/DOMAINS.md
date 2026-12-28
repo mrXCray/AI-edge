@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-28 в реестре 4596 адресов по 171 доменам. Ссылок с локальным файлом, включая метаданные — 4493. Без файла — 103, из них с ошибкой загрузки — 4. В число адресов входят 2264 исходных CSV из GHLists.
+На 2026-12-28 в реестре 4597 адресов по 171 доменам. Ссылок с локальным файлом, включая метаданные — 4494. Без файла — 103, из них с ошибкой загрузки — 4. В число адресов входят 2264 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -70,7 +70,7 @@ generated_by: domains.py
 | [github.com](github.com.md) | 2411 | 2365 | 0 | 0 | 45 |
 | [habr.com](habr.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [habrastorage.org](habrastorage.org.md) | 20 | 20 | 0 | 0 | 0 |
-| [huggingface.co](huggingface.co.md) | 122 | 117 | 0 | 0 | 3 |
+| [huggingface.co](huggingface.co.md) | 123 | 118 | 0 | 0 | 3 |
 | [images.ctfassets.net](images.ctfassets.net.md) | 25 | 25 | 0 | 0 | 0 |
 | [info.arxiv.org](info.arxiv.org.md) | 1 | 1 | 0 | 0 | 0 |
 | [intranetproxy.alipay.com](intranetproxy.alipay.com.md) | 3 | 3 | 0 | 0 | 0 |
@@ -192,7 +192,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 4596 | 4493 | 4 | 0 | 87 |
+| **Всего** | 4597 | 4494 | 4 | 0 | 87 |
 
 ## Границы учёта
 

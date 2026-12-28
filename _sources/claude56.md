@@ -30,6 +30,8 @@ Anthropic · 2026-12-21 · en
 Издатель · [Anthropic](../publishers/anthropic.md)
 <!-- /publisher -->
 
+- [Claude Sonnet 5.6 чаще обращается к инструментам, меняя стоимость работы в Claude Code](../articles/2026/claude56.md) · [W52](../weeks/2026-W52.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

@@ -9,6 +9,7 @@ info_url: https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af2
 research:
 - https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf
 - articles/2026/kimi.md
+- articles/2026/hn-sentiment.md
 repositories:
 - https://huggingface.co/moonshotai/Kimi-K3
 - https://github.com/MoonshotAI/Kimi-K3
@@ -34,7 +35,7 @@ history:
 - date: '2026-09-23'
   event: provider_update
   provider: Kie.ai
-  detail: 'Контекст 1 048 576 токенов, вход с изображениями, три уровня рассуждения, вызов функций.'
+  detail: Контекст 1 048 576 токенов, вход с изображениями, три уровня рассуждения, вызов функций.
 sources:
 - https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/README.md
 - https://github.com/MoonshotAI/Kimi-K3/blob/3cb39dfd32e51c3328e2e4b4af21341247d06c43/k3_tech_report.pdf
@@ -76,3 +77,5 @@ readme: readme.md
 ## У провайдеров
 
 - [2026-09-23](../../catalog/services/2026-W39.md) · [Kie.ai](../../_sources/kie-log.md) · Контекст 1 048 576 токенов, вход с изображениями, три уровня рассуждения, вызов функций. [Документация по анонсу](https://docs.kie.ai/market/kimi/kimi-k3)
+
+[На Hacker News ругают лаборатории и хвалят модели, а к декабрю отношение к Anthropic и OpenAI сравнялось](../../articles/2026/hn-sentiment.md) · 2026-12-23

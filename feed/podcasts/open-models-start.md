@@ -2,7 +2,7 @@
 kind: podcast
 title: Нужен ли дома компьютер для ИИ
 added: '2026-12-26'
-checked: '2026-12-26'
+checked: '2026-12-28'
 news: articles/2026/open-models-start.md
 sources:
 - https://news.ycombinator.com/item?id=50991550

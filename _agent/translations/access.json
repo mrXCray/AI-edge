@@ -68,8 +68,8 @@
       "title": "Omnihuman 2.0"
     },
     "https://www.stat.gov.rs/oblasti/upotreba-ikt/upotreba-ikt-preduzeca/": {
-      "note": "HTTP 403 при повторе. Платность не установлена. Старая копия неполна.",
-      "checked": "2026-12-27",
+      "note": "Неполный текст. 28 декабря запрос вернул HTTP 403. Условия оплаты не установлены. Повторить прямую проверку.",
+      "checked": "2026-12-28",
       "paid": null
     },
     "https://tesla.rgf.bg.ac.rs/": {
@@ -88,24 +88,24 @@
       "evidence": "https://arxiv.org/pdf/2612.30271"
     },
     "https://dis.org.rs/ikt-vest/svako-trece-preduzece-u-evropskoj-uniji-koristilo-vestacku-inteligenciju-u-2026/": {
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "paid": null,
-      "note": "HTTP 403 при повторе. Платность не установлена."
+      "note": "28 декабря запрос вернул HTTP 403. Условия оплаты не установлены. Повторить прямую проверку."
     },
     "https://dis.org.rs/ikt-vest/domaci-startap-intrascope-razvija-platformu-za-upravljanje-vestackom-inteligencijom/": {
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "paid": null,
-      "note": "HTTP 403 при повторе. Платность не установлена."
+      "note": "28 декабря запрос вернул HTTP 403. Условия оплаты не установлены. Повторить прямую проверку."
     },
     "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-study-finds-manufacturers-ai-production-see-margin-gains": {
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "paid": null,
-      "note": "HTTP 403 при повторе. Платность не установлена."
+      "note": "28 декабря запрос вернул HTTP 403. Условия оплаты не установлены. Повторить прямую проверку."
     },
     "https://www.tcs.com/content/dam/global-tcs/en/pdfs/what-we-do/industries/manufacturing/reports/future-ready-manufacturing-2026-301126.pdf": {
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "paid": null,
-      "note": "HTTP 403 при повторе. Платность не установлена."
+      "note": "28 декабря запрос вернул HTTP 403. Условия оплаты не установлены. Повторить прямую проверку."
     },
     "https://news.ycombinator.com/item?id=51000025": {
       "checked": "2026-12-27",
@@ -128,9 +128,10 @@
       "note": "Прочитано через API. Разрешение на открытую перепечатку обсуждения не подтверждено."
     },
     "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0": {
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "paid": false,
-      "note": "Открыт полный Gist. Разрешение на открытую перепечатку не указано."
+      "title": "Руководство по выбору и запуску моделей с открытыми весами",
+      "note": "Полный текст прочитан. Условия открытой перепечатки не подтверждены."
     },
     "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
       "checked": "2026-12-27",

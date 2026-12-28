@@ -1,24 +1,37 @@
 ---
 kind: article
-title: 'Голосовую модель сжали до 0,7 МБ, и теперь она говорит прямо на странице без сервера'
+title: Голосовую модель сжали до 0,7 МБ, и теперь она говорит прямо на странице без сервера
 added: '2026-12-26'
 date: '2026-12-22'
 date_kind: проект
 sources:
 - https://news.ycombinator.com/item?id=51000025
+- https://mesmer.tools/free-tools/tts-generator
+- https://huggingface.co/mesmertech/mesm-tts
+- https://huggingface.co/mesmertech/mesm-tts/blob/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/benchmarks/README.md
+- https://huggingface.co/hexgrad/Kokoro-82M
+- https://huggingface.co/gradium/phonon-31m-en
+- https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1
 languages:
 - en
 tags:
 - community
 - media
 - inference
-models: []
+models:
+- hf/2026-11-05/8e/mesmertech--mesm-tts
+- hexgrad--kokoro-82m
+- gradium--phonon-31m-en
+- sahilmahendrakar--paradee-8m-v1.1
+- api--claude-opus-5.5
+- api--gemini-4-neon
 related:
 - articles/2026/voxtral3.md
 - articles/2026/onkey.md
 - articles/2026/smolmaxxing.md
 - articles/2026/needle.md
 text_type: original_analysis_ru
+revised: '2026-12-28'
 ---
 
 # Голосовую модель сжали до 0,7 МБ, и теперь она говорит прямо на странице без сервера
@@ -28,7 +41,13 @@ text_type: original_analysis_ru
 <!-- read -->
 > **Читать полностью**
 >
-> - [Mesmer: синтез речи в 0,7 МБ прямо в браузере](../../_documents/originals/mesmer-tts/mesmer-tts.ru.md) · перевод с английского · 3 мин · [оригинал](../../_documents/originals/mesmer-tts/mesmer-tts.original.md)
+> - [Mesmer: синтез речи в 0,7 МБ прямо в браузере](../../_documents/originals/mesmer-tts/mesmer-tts.ru.md) · перевод части с английского · 3 мин · [оригинал](../../_documents/originals/mesmer-tts/mesmer-tts.original.md) · Переведены пост и выбранные реплики. Дискуссия сохранена частично · сохранён фрагмент: Переведены пост и выбранные реплики. Дискуссия сохранена частично
+> - [Mesmer. Десять английских голосов и движок для браузера](../../_documents/originals/mesm-doc/mesm-doc.original.md) · оригинал, перевода пока нет
+> - [Как измеряли размер, задержку и качество Mesmer](../../_documents/originals/mesm-tests/mesm-tests.original.md) · оригинал, перевода пока нет
+> - [Kokoro. Синтез речи с 82 млн параметров](../../_documents/originals/kokoro82/kokoro82.original.md) · оригинал, перевода пока нет
+> - [Английская речевая модель Phonon](../../_documents/originals/phonon31/phonon31.original.md) · оригинал, перевода пока нет
+> - [Архитектура и обучение Paradee](../../_documents/originals/paradee8/paradee8.original.md) · оригинал, перевода пока нет
+> - tts-generator · копии нет: адрес не сохранялся · [на сайте](https://mesmer.tools/free-tools/tts-generator)
 <!-- /read -->
 
 22 декабря 2026 года разработчик под именем mesmertech показал Mesmer, синтез речи весом 0,7 МБ. Это меньше одной фотографии с телефона. Модель открывается вместе со страницей и озвучивает текст прямо в браузере, в сотни раз быстрее обычной речи.
@@ -43,14 +62,16 @@ text_type: original_analysis_ru
 
 | Показатель | Значение |
 | --- | --- |
-| Размер | 0,7 МБ для одного голоса, heart |
-| Скорость по словам автора | в 600–1200 раз быстрее реального времени |
-| Остальные голоса | 3–5 МБ, около 200 раз |
+| Вариант по умолчанию, Heart v3 | Сжатая модель 0,65 МБ. Первая загрузка 0,98 МБ |
+| Компактная Heart v4 | Сжатая модель 0,41 МБ. Первая загрузка 0,74 МБ |
+| Скорость v3 и v4 относительно речи | 990× и 1326× при Relaxed SIMD, 596× и 865× при SIMD128 |
 | Интерес на Hacker News | 244 балла |
 
 ## Границы доказанного
 
-Замеры сделал автор, устройство он не назвал. На слабом телефоне результат может быть другим.
+В [методике автора](../../_documents/originals/mesm-tests/mesm-tests.original.md) и [описании моделей](../../_documents/originals/mesm-doc/mesm-doc.original.md) описана проверка на одном потоке с WebAssembly в V8 под Node.js. Для теста отобрали 200 фрагментов WikiText-103. Это сравнение вариантов на стенде разработчика. Скорость на конкретном телефоне требует отдельного замера.
+
+![Сравнение вариантов Heart по данным автора](../../_media/mesm-doc/browser_v3.png)
 
 При обучении самая маленькая модель шумела, а длинные тексты превращались в бессмыслицу. Автор пишет, что недавно исправил и то и другое. Слабое место — сокращения, военные звания и диапазоны дат. Тому, кто спросил о таких текстах, автор посоветовал другую модель, Phonon. По его словам, она звучит богаче, но работает гораздо медленнее: на процессоре компьютера всего в 3–4 раза быстрее речи, на iPhone — в 1–2 раза.
 
@@ -67,6 +88,8 @@ text_type: original_analysis_ru
 
 ## Связанные материалы
 
+[mesm-tts](../../_llms/hf/2026-11-05/8e/mesmertech--mesm-tts/index.md) · [Kokoro-82M](../../_llms/hexgrad--kokoro-82m/index.md) · [phonon-31m-en](../../_llms/gradium--phonon-31m-en/index.md) · [Paradee-8M-v1.1](../../_llms/sahilmahendrakar--paradee-8m-v1.1/index.md) · [Claude Opus 5.5](../../_llms/api--claude-opus-5.5/index.md) · [Gemini 4 Neon](../../_llms/api--gemini-4-neon/index.md)
+
 - [Voxtral 3 собирает голосового агента за 4 цента в минуту, но номера и фамилии путает в каждой пятой записи](voxtral3.md)
 - [Программа OnKey слушает Spotify, выучивает мелодию и показывает, где вы поёте мимо нот](onkey.md)
 - [Модель на 16 млрд параметров запустили на iPad 2013 года, пользы пока мало, но приёмы пригодятся](smolmaxxing.md)
@@ -80,4 +103,15 @@ text_type: original_analysis_ru
 ## Локальные копии источников
 
 - [Mesmer: синтез речи в 0,7 МБ прямо в браузере](../../_documents/originals/mesmer-tts/mesmer-tts.original.md) · Снимок страницы · [Перевод](../../_documents/originals/mesmer-tts/mesmer-tts.ru.md) · [news.ycombinator.com](../../_sources/news.ycombinator.com.md)
+- [tts-generator](https://mesmer.tools/free-tools/tts-generator) · копии нет, нужна проверка · [mesmer.tools](../../_sources/mesmer.tools.md)
 <!-- /local-sources -->
+
+## Дополнение к источникам
+
+Авторское изложение по дополнительным материалам.
+
+- mesmertech · [mesm-tts: ten tiny English voices, up to 1,300× faster than real time in WebAssembly](https://huggingface.co/mesmertech/mesm-tts) · [Mesmer. Десять английских голосов и движок для браузера](../../_sources/mesm-doc.md). [Оригинал в книге](../../_documents/originals/mesm-doc/mesm-doc.original.md)
+- mesmertech · [Benchmarks: data and methodology](https://huggingface.co/mesmertech/mesm-tts/blob/40a3b2aa25ac9f1eea64b7ecb1da39891590820e/benchmarks/README.md) · [Как измеряли размер, задержку и качество Mesmer](../../_sources/mesm-tests.md). [Оригинал в книге](../../_documents/originals/mesm-tests/mesm-tests.original.md)
+- hexgrad · [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) · [Kokoro. Синтез речи с 82 млн параметров](../../_sources/kokoro82.md). [Оригинал в книге](../../_documents/originals/kokoro82/kokoro82.original.md)
+- gradium · [Phonon-31M-EN](https://huggingface.co/gradium/phonon-31m-en) · [Английская речевая модель Phonon](../../_sources/phonon31.md). [Оригинал в книге](../../_documents/originals/phonon31/phonon31.original.md)
+- sahilmahendrakar · [Paradee-8M-v1.1](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1) · [Архитектура и обучение Paradee](../../_sources/paradee8.md). [Оригинал в книге](../../_documents/originals/paradee8/paradee8.original.md)

@@ -1,0 +1,35 @@
+{
+  "window": [
+    "2026-12-21",
+    "2026-12-27"
+  ],
+  "zone": "Europe/Moscow",
+  "feeds": {
+    "ok": 106,
+    "http_403": 10
+  },
+  "feed_rows": 1146,
+  "queries": 154,
+  "hits": 1344,
+  "queries_today": 65,
+  "hits_today": 579,
+  "search_outcomes": {
+    "results": 62,
+    "no_parsed_results": 3
+  },
+  "candidates": 2108,
+  "today": 1436,
+  "new": 503,
+  "linked": 19,
+  "languages": {
+    "de": 6,
+    "en": 6,
+    "hi": 6,
+    "it": 6,
+    "ru": 6,
+    "sr-Latn": 6,
+    "sr": 6,
+    "zh-Hant": 6,
+    "zh": 6
+  }
+}

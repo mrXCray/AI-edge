@@ -33,6 +33,8 @@ Pushmeet Kohli, Raluca Ada Popa, Google DeepMind · 2026-12-21 · en
 Издатель · [Google и Google DeepMind](../publishers/google.md)
 <!-- /publisher -->
 
+- [Google проверяет действия агента перед исполнением и измеряет задержку каждого решения](../articles/2026/guard-google.md) · [W52](../weeks/2026-W52.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

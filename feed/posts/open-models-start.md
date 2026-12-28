@@ -2,7 +2,7 @@
 kind: post
 title: Открытая модель не обязана жить на вашем компьютере. Советы из большого обсуждения
 added: '2026-12-26'
-checked: '2026-12-26'
+checked: '2026-12-28'
 news: articles/2026/open-models-start.md
 sources:
 - https://news.ycombinator.com/item?id=50991550

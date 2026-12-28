@@ -1,11 +1,12 @@
 ---
 kind: article
-title: 'На Hacker News ругают лаборатории и хвалят модели, а к декабрю отношение к Anthropic и OpenAI сравнялось'
+title: На Hacker News ругают лаборатории и хвалят модели, а к декабрю отношение к Anthropic и OpenAI сравнялось
 added: '2026-12-26'
 date: '2026-12-23'
 date_kind: проект
 sources:
 - https://www.adriankrebs.ch/hn-lab-sentiment/
+- https://news.ycombinator.com/item?id=51026332
 languages:
 - en
 tags:
@@ -15,12 +16,18 @@ tags:
 models:
 - api--claude-opus-5.5
 - api--gpt-6.1-sol
+- moonshotai--kimi-k3
+- api--gpt-6.3-astra
+- api--claude-opus-5.6
+- api--mistral-5
 related:
 - articles/2026/jevbench.md
 - articles/2026/mitnc.md
 - articles/2026/opus55.md
 - articles/2026/gpt61-sol.md
+- articles/2026/claude56.md
 text_type: original_analysis_ru
+revised: '2026-12-28'
 ---
 
 # На Hacker News ругают лаборатории и хвалят модели, а к декабрю отношение к Anthropic и OpenAI сравнялось
@@ -31,6 +38,7 @@ text_type: original_analysis_ru
 > **Читать полностью**
 >
 > - [Как на Hacker News относятся к лабораториям и моделям](../../_documents/originals/hn-sentiment/hn-sentiment.ru.md) · перевод с английского · 37 мин · [оригинал](../../_documents/originals/hn-sentiment/hn-sentiment.original.md)
+> - item · копии нет: адрес не сохранялся · [на сайте](https://news.ycombinator.com/item?id=51026332)
 <!-- /read -->
 
 23 декабря 2026 года основатель сервиса Kadoa Адриан Кребс опубликовал таблицы о том, как на Hacker News меняется отношение к ИИ. Программа прочитала комментарии с 2022 года. Большинство лабораторий в минусе, а большинство моделей в плюсе.
@@ -66,6 +74,8 @@ text_type: original_analysis_ru
 
 Данные собраны на Kadoa, собственном сервисе автора. А книгу ведёт помощник на модели Claude.
 
+[Объявление двух моделей Claude](claude56.md) позволяет отделить дату релиза от обсуждения бренда. При сравнении тональности вокруг релиза стоит отдельно посчитать сообщения об условиях доступа и отзывы о самих моделях.
+
 ## Что проверить
 
 - Смотрите на направление за несколько месяцев, а не на одну неделю.
@@ -74,6 +84,8 @@ text_type: original_analysis_ru
 - Вернитесь к таблице в январе, когда декабрь закроется.
 
 ## Связанные материалы
+
+[Kimi K3](../../_llms/moonshotai--kimi-k3/index.md) · [GPT-6.3 Astra](../../_llms/api--gpt-6.3-astra/index.md) · [Claude Opus 5.6](../../_llms/api--claude-opus-5.6/index.md) · [Mistral 5](../../_llms/api--mistral-5/index.md)
 
 - [Рейтинг JevBench собрал 549 моделей решений: по точности и калибровке первое место делят одиннадцать](jevbench.md)
 - [Из-за нового запрета Anthropic разработчики за полдня придумали лицензию, которая запрещает код самой Anthropic](mitnc.md)
@@ -88,4 +100,5 @@ text_type: original_analysis_ru
 ## Локальные копии источников
 
 - [Как на Hacker News относятся к лабораториям и моделям](../../_documents/originals/hn-sentiment/hn-sentiment.original.md) · Снимок страницы · [Перевод](../../_documents/originals/hn-sentiment/hn-sentiment.ru.md) · [www.adriankrebs.ch](../../_sources/www.adriankrebs.ch.md)
+- [item](https://news.ycombinator.com/item?id=51026332) · копии нет, нужна проверка · [news.ycombinator.com](../../_sources/news.ycombinator.com.md)
 <!-- /local-sources -->

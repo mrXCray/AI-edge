@@ -31,6 +31,8 @@ Tencent Hy Team · 2026-12-24 · en
 Издатель · [Tencent Hy](../publishers/tencent.md)
 <!-- /publisher -->
 
+- [У Hy4.1 flash активны около 12 миллиардов параметров, но для хранения нужны все 220 миллиардов](../articles/2026/hy41.md) · [W52](../weeks/2026-W52.md)
+
 <!-- source-ledger -->
 ## Копии и доступ
 

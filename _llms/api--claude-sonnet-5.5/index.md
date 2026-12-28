@@ -10,6 +10,7 @@ research:
 - articles/2026/sonnet55.md
 - articles/2026/helium.md
 - articles/2026/stillwet.md
+- articles/2026/claude56.md
 repositories: []
 parameters:
   total_b: null
@@ -29,7 +30,7 @@ history:
 - date: '2026-09-30'
   event: provider_update
   provider: Kie.ai
-  detail: 'Разработка, тексты и рабочие документы, вход с текстом и изображениями.'
+  detail: Разработка, тексты и рабочие документы, вход с текстом и изображениями.
 - date: '2026-09-28'
   event: related_publication
   note: articles/2026/sonnet55.md
@@ -67,3 +68,5 @@ providers:
 - 2026-09-28 · [Claude Sonnet 5.5 обгоняет Opus, но только на самом дорогом уровне рассуждений](../../articles/2026/sonnet55.md)
 - 2026-10-02 · [Модели писали картины мазками в программе, и свобода выбора почти всегда приводила к одному и тому же дубу](../../articles/2026/stillwet.md)
 - 2026-12-18 · [Gemini Helium обходит Hydrogen и тратит меньше токенов, а максимальное усилие стоит в семь раз дороже среднего](../../articles/2026/helium.md)
+
+[Claude Sonnet 5.6 чаще обращается к инструментам, меняя стоимость работы в Claude Code](../../articles/2026/claude56.md) · 2026-12-21

@@ -6,7 +6,8 @@ id: sahilmahendrakar--paradee-8m-v1.1
 name: Paradee-8M-v1.1
 author: sahilmahendrakar
 info_url: https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1
-research: []
+research:
+- articles/2026/mesmer.md
 repositories:
 - https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.1
 parameters:
@@ -67,3 +68,5 @@ readme: readme.md
 Предварительная карточка. Дата относится к созданию репозитория. Наличие и состав файлов по отдельности не сверены.
 
 [Картотека](../../_sources/paradee8.md) · [Описание](readme.md) · [Лицензия](LICENSE)
+
+[Голосовую модель сжали до 0,7 МБ, и теперь она говорит прямо на странице без сервера](../../articles/2026/mesmer.md) · 2026-12-22

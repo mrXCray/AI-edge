@@ -6,7 +6,8 @@ id: api--claude-sonnet-5.6
 name: Claude Sonnet 5.6
 author: Anthropic
 info_url: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
-research: []
+research:
+- articles/2026/claude56.md
 repositories: []
 parameters:
   total_b: null
@@ -45,3 +46,5 @@ role: provider_route
 2026-12-21 · [Anthropic](../../catalog/services/2026-W52.md) · В анонсе указаны прежние ставки за токены. Число обращений к инструментам и расход токенов могут измениться. Сравнение на FrontierCode 2.0 Main относится к испытаниям разработчика.
 
 2026-12-23 · [SpicyAPI](../../catalog/services/2026-W52.md) · Вход и выход за миллион токенов в долларах США. Opus 5.6 — 3,20 и 16, Sonnet 5.6 — 1,60 и 8, Gemini Helium — 1,12 и 5,60, Muse Glimmer 1.5 — 0,40 и 1,59, Mistral 5 Flash — 0,14 и 0,40, Nano — 0,07 и 0,20. Цены посредника на дату записи.
+
+[Claude Sonnet 5.6 чаще обращается к инструментам, меняя стоимость работы в Claude Code](../../articles/2026/claude56.md) · 2026-12-21
