@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-09-20","event":"repository_created","utc":"2026-09-20T09:09:08.000Z"},{"date":"2026-12-26","utc":"2026-12-26T10:44:44.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-09-20","event":"repository_created","utc":"2026-09-20T09:09:08.000Z"},{"date":"2026-12-26","utc":"2026-12-26T10:44:44.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T16:13:52.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/ManniX-ITA/opencoti-llamafile-dev","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

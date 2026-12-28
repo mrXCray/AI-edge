@@ -4078,3 +4078,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Xylolabs/Qwen3-32B-Tenstorrent-Tensix](fb/xylolabs--qwen3-32b-tenstorrent-tensix/index.md)
 - [Xylolabs/Qwen4-35B-A3B-GGUF](aa/xylolabs--qwen4-35b-a3b-gguf/index.md)
 - [Xylolabs/SingVL_S1_27B-GGUF](e3/xylolabs--singvl_s1_27b-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [alesha-pro/Qwen4-35B-A3B-Uncensored-GGUF](6c/alesha-pro--qwen4-35b-a3b-uncensored-gguf/index.md)

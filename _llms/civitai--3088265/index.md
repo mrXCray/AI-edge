@@ -38,6 +38,9 @@ weights:
 - version_id: 3525903
   format: SafeTensor
   sha256: E312A60B8247C57C47D0DEB536C887B6D85BAA0926DD1E135645F942024F6359
+- version_id: 3531031
+  format: SafeTensor
+  sha256: 16ADDE4F261A282A2EF30A042863A4E4C6C876F6720E2021201F0DFFFA404EB7
 history:
 - date: '2026-12-20'
   utc: '2026-12-20T16:20:00.000Z'
@@ -95,6 +98,13 @@ history:
   version: TheCurvyAthlete
   base: Krea 2
   availability: Public
+- date: '2026-12-27'
+  utc: '2026-12-27T16:30:00.000Z'
+  event: version_published
+  version_id: 3531031
+  version: TheIrresistibleActress
+  base: Krea 2
+  availability: Public
 sources:
 - https://civitai.com/models/3088265
 tags:
@@ -126,3 +136,7 @@ feed_page: 4
 - 2026-12-23 · [Версия 3528115](https://civitai.com/models/3088265?modelVersionId=3528115) · Krea 2 · Public
 - 2026-12-21 · [Версия 3527205](https://civitai.com/models/3088265?modelVersionId=3527205) · Krea 2 · Public
 - 2026-12-21 · [Версия 3525903](https://civitai.com/models/3088265?modelVersionId=3525903) · Krea 2 · Public
+
+## [Поздние версии W52](../../catalog/models/civitai-W52.md)
+
+- 2026-12-27 · [Версия 3531031](https://civitai.com/models/3088265?modelVersionId=3531031) · Krea 2 · Public

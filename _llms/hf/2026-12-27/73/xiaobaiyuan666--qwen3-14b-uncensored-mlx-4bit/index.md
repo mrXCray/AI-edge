@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "mlx-community/Qwen3-14B-4bit"
 license: "apache-2.0"
-history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T13:03:32.000Z"}]
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T13:03:32.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:12:14.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/xiaobaiyuan666/Qwen3-14B-Uncensored-MLX-4bit","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

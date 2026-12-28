@@ -69,7 +69,7 @@ tags:
 
 ## Дополнительные карточки по неделям
 
-[2026-W52 (86)](hf-nsfw-2026-W52.md) · [2026-W51 (30)](hf-nsfw-2026-W51.md) · [2026-W50 (32)](hf-nsfw-2026-W50.md) · [2026-W49 (42)](hf-nsfw-2026-W49.md) · [2026-W48 (30)](hf-nsfw-2026-W48.md) · [2026-W47 (17)](hf-nsfw-2026-W47.md) · [2026-W46 (30)](hf-nsfw-2026-W46.md) · [2026-W45 (33)](hf-nsfw-2026-W45.md) · [2026-W44 (36)](hf-nsfw-2026-W44.md) · [2026-W43 (72)](hf-nsfw-2026-W43.md) · [2026-W42 (25)](hf-nsfw-2026-W42.md) · [2026-W41 (17)](hf-nsfw-2026-W41.md) · [2026-W40 (42)](hf-nsfw-2026-W40.md) · [2026-W39 (14)](hf-nsfw-2026-W39.md)
+[2026-W52 (89)](hf-nsfw-2026-W52.md) · [2026-W51 (30)](hf-nsfw-2026-W51.md) · [2026-W50 (32)](hf-nsfw-2026-W50.md) · [2026-W49 (42)](hf-nsfw-2026-W49.md) · [2026-W48 (30)](hf-nsfw-2026-W48.md) · [2026-W47 (17)](hf-nsfw-2026-W47.md) · [2026-W46 (30)](hf-nsfw-2026-W46.md) · [2026-W45 (33)](hf-nsfw-2026-W45.md) · [2026-W44 (36)](hf-nsfw-2026-W44.md) · [2026-W43 (72)](hf-nsfw-2026-W43.md) · [2026-W42 (25)](hf-nsfw-2026-W42.md) · [2026-W41 (17)](hf-nsfw-2026-W41.md) · [2026-W40 (42)](hf-nsfw-2026-W40.md) · [2026-W39 (14)](hf-nsfw-2026-W39.md)
 
 [Дополнительные метки по дням в выгрузке HF](../../_llms/hf/README.md) · 418
 
@@ -79,7 +79,7 @@ tags:
 
 [Seedance 2.6 Flash](../../_llms/api--seedance-2.6-flash/index.md) · метка провайдера, 20 декабря.
 
-## [Civitai · W52](civitai-W52.md) · 74
+## [Civitai · W52](civitai-W52.md) · 75
 
 - [3095707](../../_llms/civitai--3095707/index.md)
 - [3023447](../../_llms/civitai--3023447/index.md)
@@ -155,3 +155,5 @@ tags:
 - [3070931](../../_llms/civitai--3070931/index.md)
 - [3026301](../../_llms/civitai--3026301/index.md)
 - [3089623](../../_llms/civitai--3089623/index.md)
+
+- [3096079](../../_llms/civitai--3096079/index.md)

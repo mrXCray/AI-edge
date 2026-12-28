@@ -37,3 +37,7 @@ date: '2026-06-30'
 - [reaperdoesntknow/Qwen3.5-0.8-Cyber-GGUF](07/reaperdoesntknow--qwen3.5-0.8-cyber-gguf/index.md)
 - [ryaluous/Oppaifan97](40/ryaluous--oppaifan97/index.md)
 - [sciedoc/neurojenml-inference](6a/sciedoc--neurojenml-inference/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [silverdaw/bs-roformer-rhythm-onnx](08/silverdaw--bs-roformer-rhythm-onnx/index.md)

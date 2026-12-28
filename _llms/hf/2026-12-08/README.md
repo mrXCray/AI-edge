@@ -4339,3 +4339,9 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zerob0192/d_qifk0.0_190](3c/zerob0192--d_qifk0.0_190/index.md)
 - [zerob0192/d_qifk0.0_204](87/zerob0192--d_qifk0.0_204/index.md)
 - [zerob0192/d_qifk0.0_51](00/zerob0192--d_qifk0.0_51/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 3 новых карточек
+
+- [Alex-CT/Qwen3.6-35B-A3B-Pascal-GGUF](bf/alex-ct--qwen3.6-35b-a3b-pascal-gguf/index.md)
+- [Alex-CT/Qwen3.8-27B-Pascal-GGUF](d1/alex-ct--qwen3.8-27b-pascal-gguf/index.md)
+- [Alex-CT/Qwen4-35B-A3B-Pascal-GGUF](cc/alex-ct--qwen4-35b-a3b-pascal-gguf/index.md)

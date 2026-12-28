@@ -3317,3 +3317,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [kkrishnan90/whispr-cleanup](6c/kkrishnan90--whispr-cleanup/index.md)
 - [lvladikov/ComfyUI-Nodes-and-Workflows](7e/lvladikov--comfyui-nodes-and-workflows/index.md)
 - [sriram1983007/SRA-RiskGate-4B](4d/sriram1983007--sra-riskgate-4b/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [olaverse/lid-lite-608](0c/olaverse--lid-lite-608/index.md)

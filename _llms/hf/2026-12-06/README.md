@@ -3315,3 +3315,9 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Xylolabs/Qwen3-TTS-12Hz-1.7B-VoiceDesign-Tenstorrent-Tensix](0d/xylolabs--qwen3-tts-12hz-1.7b-voicedesign-tenstorrent-tensix/index.md)
 - [Xylolabs/RLDX-1.1-FT-GR1-Tenstorrent-Tensix](39/xylolabs--rldx-1.1-ft-gr1-tenstorrent-tensix/index.md)
 - [YichengXia/LoomPythia-2.8B-Splice](31/yichengxia--loompythia-2.8b-splice/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 3 новых карточек
+
+- [IcPick/Qwen4-35B-A3B-abliterated-Dflash2-1M-KV-Tuned-NVFP4-GGUF](fa/icpick--qwen4-35b-a3b-abliterated-dflash2-1m-kv-tuned-nvfp4-gguf/index.md)
+- [infosave/Qwen4-35B-A3B-1C-cmf](b8/infosave--qwen4-35b-a3b-1c-cmf/index.md)
+- [infosave/Qwen4-35B-A3B-3D-HTML-cmf](a8/infosave--qwen4-35b-a3b-3d-html-cmf/index.md)

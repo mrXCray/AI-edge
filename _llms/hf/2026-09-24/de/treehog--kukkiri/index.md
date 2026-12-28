@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["onnx"]
 base_model: null
 license: "gpl-3.0"
-history: [{"date":"2026-09-24","event":"repository_created","utc":"2026-09-24T04:48:32.000Z"},{"date":"2026-12-27","utc":"2026-12-27T05:19:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-09-24","event":"repository_created","utc":"2026-09-24T04:48:32.000Z"},{"date":"2026-12-27","utc":"2026-12-27T05:19:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:13:44.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/treehog/kukkiri","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

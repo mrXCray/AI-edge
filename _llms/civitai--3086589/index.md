@@ -47,6 +47,9 @@ weights:
 - version_id: 3534131
   format: SafeTensor
   sha256: 02C9838AC8093A41681034D34DABDE0BF37F610971D354AC3EFADB9C63E53B7D
+- version_id: 3536120
+  format: SafeTensor
+  sha256: 09EC5213661C929978471CE85F77E713FA3F690D919812E533B42D83968FC912
 history:
 - date: '2026-12-19'
   utc: '2026-12-19T11:00:21.623Z'
@@ -125,6 +128,13 @@ history:
   version: Seana
   base: Krea 2
   availability: Public
+- date: '2026-12-27'
+  utc: '2026-12-27T20:51:18.414Z'
+  event: version_published
+  version_id: 3536120
+  version: Chaya
+  base: Krea 2
+  availability: Public
 sources:
 - https://civitai.com/models/3086589
 tags:
@@ -161,3 +171,7 @@ feed_page: 11
 - 2026-12-23 · [Версия 3530303](https://civitai.com/models/3086589?modelVersionId=3530303) · Krea 2 · Public
 - 2026-12-21 · [Версия 3526861](https://civitai.com/models/3086589?modelVersionId=3526861) · Krea 2 · Public
 - 2026-12-26 · [Версия 3534131](https://civitai.com/models/3086589?modelVersionId=3534131) · Krea 2 · Public
+
+## [Поздние версии W52](../../catalog/models/civitai-W52.md)
+
+- 2026-12-27 · [Версия 3536120](https://civitai.com/models/3086589?modelVersionId=3536120) · Krea 2 · Public

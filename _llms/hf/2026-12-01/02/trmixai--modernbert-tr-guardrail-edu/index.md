@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["labels"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-01","event":"repository_created","utc":"2026-12-01T07:55:47Z"},{"date":"2026-12-26","utc":"2026-12-26T18:39:07.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-01","event":"repository_created","utc":"2026-12-01T07:55:47Z"},{"date":"2026-12-26","utc":"2026-12-26T18:39:07.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T14:54:01.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/trmixai/modernbert-tr-guardrail-edu","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-01T08-20-24-050897Z.csv"]
 tags: ["models","catalog","weights"]

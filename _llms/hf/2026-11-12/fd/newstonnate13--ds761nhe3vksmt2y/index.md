@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-11-12","event":"repository_created","utc":"2026-11-12T00:38:44.000Z"},{"date":"2026-12-23","utc":"2026-12-23T08:40:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-11-12","event":"repository_created","utc":"2026-11-12T00:38:44.000Z"},{"date":"2026-12-23","utc":"2026-12-23T08:40:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T18:11:48.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/NewstonNate13/ds761nhe3vksmt2y","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

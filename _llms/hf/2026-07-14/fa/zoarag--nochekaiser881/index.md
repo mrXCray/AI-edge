@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-07-14","event":"repository_created","utc":"2026-07-14T02:21:48.000Z"},{"date":"2026-12-27","utc":"2026-12-27T12:02:33.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-07-14","event":"repository_created","utc":"2026-07-14T02:21:48.000Z"},{"date":"2026-12-27","utc":"2026-12-27T12:02:33.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T14:03:01.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/zoarag/nochekaiser881","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

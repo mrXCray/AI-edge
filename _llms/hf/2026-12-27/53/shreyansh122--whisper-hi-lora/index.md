@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:34:41.000Z"}]
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:34:41.000Z"},{"date":"2026-12-27","utc":"2026-12-27T15:52:17.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Shreyansh122/whisper-hi-lora","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog","lora","weights"]

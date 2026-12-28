@@ -3556,3 +3556,8 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [trymirai/Qwen3.5-9B-S](8e/trymirai--qwen3.5-9b-s/index.md)
 - [XHToken/Spark-X2.6-4B-GGUF](cf/xhtoken--spark-x2.6-4b-gguf/index.md)
 - [YuyaoTechnology/MatterSeek-New-Materials-Reverse-Design](75/yuyaotechnology--matterseek-new-materials-reverse-design/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 2 новых карточек
+
+- [serda-dev/Jamba2-3B-Capability-Merge-20261019](d7/serda-dev--jamba2-3b-capability-merge-20261019/index.md)
+- [serda-dev/Jamba2-3B-Capability-Pilot-20261019](19/serda-dev--jamba2-3b-capability-pilot-20261019/index.md)

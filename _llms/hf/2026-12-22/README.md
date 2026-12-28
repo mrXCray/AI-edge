@@ -4344,3 +4344,9 @@ date: '2026-12-22'
 - [zzzmahesh/Qwen3.5-0.8B-WSP-Naming-Python-Repair-v4](0d/zzzmahesh--qwen3.5-0.8b-wsp-naming-python-repair-v4/index.md)
 - [zzzmahesh/ViT-MNIST-WSP-UCI-Primary-experimental-delta](57/zzzmahesh--vit-mnist-wsp-uci-primary-experimental-delta/index.md)
 - [zzzmahesh/ViT-MNIST-WSP-UCI-Search-experimental-delta](88/zzzmahesh--vit-mnist-wsp-uci-search-experimental-delta/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 3 новых карточек
+
+- [barha/alert-verdict-alora](a7/barha--alert-verdict-alora/index.md)
+- [OraSim/ora_robotwin_codec](a8/orasim--ora_robotwin_codec/index.md)
+- [periclinelabs/Bead-1-Mini](43/periclinelabs--bead-1-mini/index.md)

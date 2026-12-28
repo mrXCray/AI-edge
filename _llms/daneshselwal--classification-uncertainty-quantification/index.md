@@ -28,6 +28,10 @@ history:
   utc: '2026-12-23T12:59:12.000Z'
   event: last_modified
   note: Правка репозитория. Изменение весов не установлено.
+- date: '2026-12-27'
+  utc: '2026-12-27T16:39:23.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/DaneshSelwal/Classification-Uncertainty-Quantification
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/vision.csv

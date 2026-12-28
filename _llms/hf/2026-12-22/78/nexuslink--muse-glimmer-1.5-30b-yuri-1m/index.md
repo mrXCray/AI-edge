@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T00:36:04.000Z"},{"date":"2026-12-22","utc":"2026-12-22T19:31:52.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T00:36:04.000Z"},{"date":"2026-12-22","utc":"2026-12-22T19:31:52.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T19:13:49.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/nexuslink/Muse-Glimmer-1.5-30B-YURI-1M","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

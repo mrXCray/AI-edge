@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "FerroLoop/Dextra-1-12B-G4-Uncensored"
 license: "apache-2.0"
-history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T08:15:53.000Z"},{"date":"2026-12-24","utc":"2026-12-24T00:16:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T08:15:53.000Z"},{"date":"2026-12-24","utc":"2026-12-24T00:16:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T18:11:24.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/FerroLoop/Dextra-1.5-12B-G4-Uncensored","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal","weights"]

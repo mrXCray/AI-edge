@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T11:47:42.000Z"},{"date":"2026-12-27","utc":"2026-12-27T12:00:39.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T11:47:42.000Z"},{"date":"2026-12-27","utc":"2026-12-27T12:00:39.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:58:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/nailab3051181/ppo-Pixelcopter-PLE-v0","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-27T12-20-16-898916Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "mit"
-history: [{"date":"2026-12-26","event":"repository_created","utc":"2026-12-26T16:38:55.000Z"}]
+history: [{"date":"2026-12-26","event":"repository_created","utc":"2026-12-26T16:38:55.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:09:14.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/psychometrics-ai/seedling-326m-a124m-moe-seed2015-training","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-26T17-19-13-663858Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog"]

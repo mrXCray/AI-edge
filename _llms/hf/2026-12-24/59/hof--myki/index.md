@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["labels"]}
 weights: ["onnx"]
 base_model: "BVRA/tf_efficientnetv2_b3.in1k_ft_fungitastic_384"
 license: "cc-by-nc-4.0"
-history: [{"date":"2026-12-24","event":"repository_created","utc":"2026-12-24T23:02:01.000Z"},{"date":"2026-12-26","utc":"2026-12-26T18:50:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-24","event":"repository_created","utc":"2026-12-24T23:02:01.000Z"},{"date":"2026-12-26","utc":"2026-12-26T18:50:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T20:55:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/hof/MYKI","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

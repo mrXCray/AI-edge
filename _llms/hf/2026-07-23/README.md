@@ -27,3 +27,7 @@ date: '2026-07-23'
 - [OpenVoiceOS-Model-Exports/unipase](36/openvoiceos-model-exports--unipase/index.md)
 - [prereasoner/prereasoner-weights](3f/prereasoner--prereasoner-weights/index.md) · LORA
 - [zsysuyang/Uni-XAS](41/zsysuyang--uni-xas/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [erkanrzgcc/jellyfish-v0.9](74/erkanrzgcc--jellyfish-v0.9/index.md) · LORA

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T06:29:43.000Z"},{"date":"2026-12-24","utc":"2026-12-24T08:21:25.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-04","event":"repository_created","utc":"2026-12-04T06:29:43.000Z"},{"date":"2026-12-24","utc":"2026-12-24T08:21:25.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T16:03:57.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/xingyuHuxingyu/AERCA","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

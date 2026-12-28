@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "huihui-ai/Huihui-Qwen3-VL-32B-Instruct-abliterated"
 license: "apache-2.0"
-history: [{"date":"2026-05-22","event":"repository_created","utc":"2026-05-22T06:24:44.000Z"},{"date":"2026-12-27","utc":"2026-12-27T11:04:52.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-05-22","event":"repository_created","utc":"2026-05-22T06:24:44.000Z"},{"date":"2026-12-27","utc":"2026-12-27T11:04:52.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:06:39.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/divinetribe/Huihui-Qwen3-VL-32B-Instruct-abliterated-4bit-mlx","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal","weights"]

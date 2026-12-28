@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "timezone": "Europe/Moscow",
   "archive_start": "2026-09-19",
   "archive_end_inclusive": "2026-12-20",
@@ -14,16 +14,16 @@
     "spicyapi_changelog": "2026-12-27",
     "kovapi_launches": "2026-12-27",
     "hf_model_watcher_snapshot": "2026-12-27",
-    "ghlists_last_csv_utc": "2026-12-27T12:20:16Z",
+    "ghlists_last_csv_utc": "2026-12-27T21:19:14Z",
     "civitai_direct": "2026-12-27",
     "cv_arxiv_daily": "2026-12-24",
     "arxiv_oai_pmh": "2026-12-25",
-    "hf_api_before_utc": "2026-12-27T13:07:00Z"
+    "hf_api_before_utc": "2026-12-27T21:00:00Z"
   },
   "catalog_snapshots": {
     "monologg/nlp-arxiv-daily": "09b651c08665beb6a12657e923ada3873dec911c",
     "Vincentqyw/cv-arxiv-daily": "21aeeeda1af1f75f407912ff388b84b1e41f133a",
-    "GHLists/new-huggingface-models": "105fa640d721128d55fef57aace7de05c4a00412",
+    "GHLists/new-huggingface-models": "b44b854dc65bbdb89a5ff69e832c501de4fde6f4",
     "arielshakaramiro/hf-model-watcher": "57b13709dfc67cdc1d829a9e52d561ce27b3b798",
     "arXiv OAI-PMH": "2026-12-27"
   },
@@ -158,8 +158,8 @@
       "articles": 3,
       "status": "partial",
       "papers": 3032,
-      "additional_hf": 36191,
-      "civitai": 3577,
+      "additional_hf": 37852,
+      "civitai": 3759,
       "events": 11,
       "models": 15,
       "kie_events": 2
@@ -227,7 +227,7 @@
     "unverified_search_links": 47,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
-    "model_cards_in_git": 369427
+    "model_cards_in_git": 371266
   },
   "ghlists": {
     "files": 2096,
@@ -344,13 +344,36 @@
     "new_csv": 159
   },
   "civitai_w52": {
-    "models": 3577,
-    "catalog": 3398,
-    "media": 3577,
-    "versions": 4196,
-    "existing": 179,
-    "lora": 3401,
-    "new": 3398,
-    "nsfw": 74
+    "models": 3759,
+    "catalog": 3576,
+    "media": 3759,
+    "lora": 3575,
+    "nsfw": 75,
+    "versions": 4434,
+    "new": 3576,
+    "existing": 183
+  },
+  "hf_w52_late": {
+    "gh_rows": 1443,
+    "carry": 38,
+    "gh_ids": 1425,
+    "gh_overlap": 152,
+    "createdAt": 1402,
+    "both": 1252,
+    "lastModified": 2820,
+    "api_only_new": 150,
+    "updates_only": 1602,
+    "watcher_ids": 0,
+    "unresolved": 0,
+    "ids": 3145,
+    "existing": 1484,
+    "extended": 1375,
+    "new": 1661,
+    "new_lora": 148,
+    "new_nsfw": 3,
+    "gh_files": 9,
+    "new_csv": 9,
+    "distinct_w52": 46995,
+    "added_w52": 37852
   }
 }

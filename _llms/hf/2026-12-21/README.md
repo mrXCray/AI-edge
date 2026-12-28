@@ -4191,3 +4191,9 @@ date: '2026-12-21'
 - [zzzmahesh/SmolLM2-135M-Instruct-WSP-Python-v1-experimental](f7/zzzmahesh--smollm2-135m-instruct-wsp-python-v1-experimental/index.md)
 - [zzzmahesh/SmolLM2-135M-Instruct-WSP-Python-v2-experimental](ae/zzzmahesh--smollm2-135m-instruct-wsp-python-v2-experimental/index.md)
 - [zzzmahesh/SmolLM2-135M-Instruct-WSP-Python-v2-single-experimental](0a/zzzmahesh--smollm2-135m-instruct-wsp-python-v2-single-experimental/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 3 новых карточек
+
+- [Slomin/LFM3-1.7B-Potato-Ternary](17/slomin--lfm3-1.7b-potato-ternary/index.md)
+- [taehunkim/verbatim-npu-encoders](84/taehunkim--verbatim-npu-encoders/index.md)
+- [yadavkapil7155/Qwen3.5-4B-Heretic](8e/yadavkapil7155--qwen3.5-4b-heretic/index.md)

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen4-35B-A3B"
 license: "apache-2.0"
-history: [{"date":"2026-12-23","event":"repository_created","utc":"2026-12-23T08:59:31.000Z"},{"date":"2026-12-24","utc":"2026-12-24T21:38:57.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-23","event":"repository_created","utc":"2026-12-23T08:59:31.000Z"},{"date":"2026-12-24","utc":"2026-12-24T21:38:57.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T20:39:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/latentport/LPTune-Qwen4-35b-Efficient","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-23T09-20-21-572339Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

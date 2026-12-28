@@ -26,6 +26,9 @@ weights:
 - version_id: 3531599
   format: SafeTensor
   sha256: 567DB3A415584E1093332483ECAD8F5B48C1B8BC234545DA9612A99C2F6EBBE1
+- version_id: 3531605
+  format: SafeTensor
+  sha256: C9DE018ED65607848FBD0E8BDD8B3D6AA94773A2CAFDA79AAD66E4AE7227FCFF
 history:
 - date: '2026-12-19'
   utc: '2026-12-19T18:12:09.977Z'
@@ -55,6 +58,13 @@ history:
   version: v2.0-krea2
   base: Krea 2
   availability: Public
+- date: '2026-12-27'
+  utc: '2026-12-27T17:00:00.000Z'
+  event: version_published
+  version_id: 3531605
+  version: v2.0 - Anima
+  base: Anima
+  availability: Public
 sources:
 - https://civitai.com/models/3079648
 tags:
@@ -82,3 +92,7 @@ feed_page: 10
 
 - 2026-12-26 · [Версия 3531603](https://civitai.com/models/3079648?modelVersionId=3531603) · MOSS Image · Public
 - 2026-12-24 · [Версия 3531599](https://civitai.com/models/3079648?modelVersionId=3531599) · Krea 2 · Public
+
+## [Поздние версии W52](../../catalog/models/civitai-W52.md)
+
+- 2026-12-27 · [Версия 3531605](https://civitai.com/models/3079648?modelVersionId=3531605) · Anima · Public

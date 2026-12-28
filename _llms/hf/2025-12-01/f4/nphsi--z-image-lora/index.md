@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["image"]}
 weights: ["safetensors"]
 base_model: "Tongyi-MAI/Z-Image"
 license: "apache-2.0"
-history: [{"date":"2025-12-01","event":"repository_created","utc":"2025-12-01T06:21:24.000Z"},{"date":"2026-12-26","utc":"2026-12-26T10:26:25.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2025-12-01","event":"repository_created","utc":"2025-12-01T06:21:24.000Z"},{"date":"2026-12-26","utc":"2026-12-26T10:26:25.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T19:58:17.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/nphSi/Z-Image-Lora","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","lora","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["onnx","safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-23","event":"repository_created","utc":"2026-12-23T03:40:44.000Z"},{"date":"2026-12-27","utc":"2026-12-27T03:18:14.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-23","event":"repository_created","utc":"2026-12-23T03:40:44.000Z"},{"date":"2026-12-27","utc":"2026-12-27T03:18:14.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:44:33.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Skywalker0410/Skydive-Neo","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

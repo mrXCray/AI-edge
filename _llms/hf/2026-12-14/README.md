@@ -4420,3 +4420,8 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Yanyun233/Qwen4-35B-A3B-Pi-Agent-v5-Standard-MLX-4bit](04/yanyun233--qwen4-35b-a3b-pi-agent-v5-standard-mlx-4bit/index.md)
 - [Yanyun233/Qwen4-35B-A3B-Pi-Agent-v5-Uncensored-MLX-4bit](59/yanyun233--qwen4-35b-a3b-pi-agent-v5-uncensored-mlx-4bit/index.md)
 - [zhihzz/sobel-1](8c/zhihzz--sobel-1/index.md) · LORA
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 2 новых карточек
+
+- [baoOyster/eartrust-edgeface-s-ear](11/baooyster--eartrust-edgeface-s-ear/index.md)
+- [strangelab/Kev-0.8B-Q4_K_M-GGUF](58/strangelab--kev-0.8b-q4_k_m-gguf/index.md)

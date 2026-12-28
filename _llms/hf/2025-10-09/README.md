@@ -27,3 +27,9 @@ date: '2025-10-09'
 - [mradermacher/DeepCaption-VLA-V2.0-7B-GGUF](33/mradermacher--deepcaption-vla-v2.0-7b-gguf/index.md)
 - [ralu22/ultimate](4b/ralu22--ultimate/index.md)
 - [reaperdoesntknow/DNA-50M](98/reaperdoesntknow--dna-50m/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 3 новых карточек
+
+- [mradermacher/Adam-it-GGUF](1f/mradermacher--adam-it-gguf/index.md)
+- [mradermacher/Beck-8B-GGUF](58/mradermacher--beck-8b-gguf/index.md)
+- [mradermacher/Trojan-1-Qwen3-8B-GGUF](ef/mradermacher--trojan-1-qwen3-8b-gguf/index.md)

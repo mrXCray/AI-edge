@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "tablinum/Moon-Beam-8B-A1B"
 license: "mit"
-history: [{"date":"2026-11-05","event":"repository_created","utc":"2026-11-05T16:53:53.000Z"},{"date":"2026-12-25","utc":"2026-12-25T14:36:09.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-11-05","event":"repository_created","utc":"2026-11-05T16:53:53.000Z"},{"date":"2026-12-25","utc":"2026-12-25T14:36:09.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T15:57:19.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/tablinum/Moon-Beam-8B-A1B-GGUF","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

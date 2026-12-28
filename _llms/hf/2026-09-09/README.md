@@ -36,3 +36,7 @@ date: '2026-09-09'
 - [ryaluous/kokomilmf](40/ryaluous--kokomilmf/index.md)
 - [SepRQ/SepRQ](1b/seprq--seprq/index.md)
 - [VasilisAsim/wav2vec-finetuned-iemocap](24/vasilisasim--wav2vec-finetuned-iemocap/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [madebywest/HorizonAI-230M-GGUF](86/madebywest--horizonai-230m-gguf/index.md)

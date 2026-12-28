@@ -45,3 +45,7 @@ date: '2026-09-07'
 - [zgcagi/ZGCM-1-7B](9b/zgcagi--zgcm-1-7b/index.md)
 - [zoarag/BodysuitAmbassador](a8/zoarag--bodysuitambassador/index.md)
 - [zoarag/onoseraph12b](8e/zoarag--onoseraph12b/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [loudreader/loudr-1-turbo](27/loudreader--loudr-1-turbo/index.md)

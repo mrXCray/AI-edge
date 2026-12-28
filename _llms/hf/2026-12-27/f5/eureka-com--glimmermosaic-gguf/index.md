@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: null
 license: null
-history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:56:28.000Z"}]
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:56:28.000Z"},{"date":"2026-12-27","utc":"2026-12-27T15:05:58.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Eureka-COM/GlimmerMosaic-GGUF","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

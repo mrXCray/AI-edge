@@ -3844,3 +3844,8 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Xylolabs/openpilot-DEEPX](ce/xylolabs--openpilot-deepx/index.md)
 - [Xylolabs/ZAYA1.5-8B-Diffusion-GGUF](c8/xylolabs--zaya1.5-8b-diffusion-gguf/index.md)
 - [yunfengWu/Efficient-Vidu-s3](c8/yunfengwu--efficient-vidu-s3/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 2 новых карточек
+
+- [exploitnet/Qwen4-35B-A3B-MTP1207-INT4](b6/exploitnet--qwen4-35b-a3b-mtp1207-int4/index.md)
+- [Schranzile/EuQon](48/schranzile--euqon/index.md)

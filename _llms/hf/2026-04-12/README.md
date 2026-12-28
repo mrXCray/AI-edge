@@ -27,3 +27,8 @@ date: '2026-04-12'
 - [lego-erc/legofmt](bc/lego-erc--legofmt/index.md)
 - [ryaluous/loopback_trainer](7d/ryaluous--loopback_trainer/index.md)
 - [ryaluous/Minagi](5d/ryaluous--minagi/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 2 новых карточек
+
+- [invincibleambuj/Ambuj-Tripathi-Indian-Legal-Llama-3B-GGUF](ee/invincibleambuj--ambuj-tripathi-indian-legal-llama-3b-gguf/index.md)
+- [invincibleambuj/llama-3.2-3b-legal-india-qlora-v2](f2/invincibleambuj--llama-3.2-3b-legal-india-qlora-v2/index.md)

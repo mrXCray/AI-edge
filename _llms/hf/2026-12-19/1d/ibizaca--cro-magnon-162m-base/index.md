@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T21:29:27.000Z"},{"date":"2026-12-21","utc":"2026-12-21T21:21:24.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T21:29:27.000Z"},{"date":"2026-12-21","utc":"2026-12-21T21:21:24.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T19:24:41.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/ibizaca/cro-magnon-162m-base","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

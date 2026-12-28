@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "HuggingFaceSwarms/SmolSwarm-9B"
 license: "apache-2.0"
-history: [{"date":"2026-12-24","event":"repository_created","utc":"2026-12-24T15:50:33.000Z"},{"date":"2026-12-27","utc":"2026-12-27T04:53:30.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-24","event":"repository_created","utc":"2026-12-24T15:50:33.000Z"},{"date":"2026-12-27","utc":"2026-12-27T04:53:30.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T15:26:07.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/nightmedia/Qwen3.5-9B-Brainwaves-X-SmolSwarm-oQ8e-mtp","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-24T16-21-56-705801Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal","weights"]

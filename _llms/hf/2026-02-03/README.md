@@ -25,3 +25,7 @@ date: '2026-02-03'
 - [fovi-pytorch/fovi-dinov3-splus_a-2.78_res-64_in1k](59/fovi-pytorch--fovi-dinov3-splus_a-2.78_res-64_in1k/index.md)
 - [fovi-pytorch/fovi-dinov3-splus_a-60.94_res-64_in1k](45/fovi-pytorch--fovi-dinov3-splus_a-60.94_res-64_in1k/index.md)
 - [mradermacher/RedSage-Qwen3-8B-Base-i1-GGUF](02/mradermacher--redsage-qwen3-8b-base-i1-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [nanaliu/JaydGuo](02/nanaliu--jaydguo/index.md)

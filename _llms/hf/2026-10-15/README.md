@@ -4288,3 +4288,18 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [manjukp6/tara](ef/manjukp6--tara/index.md)
 - [OpenLLM-France/Luciole-8B-KD-Math-Thinking-1.1-GGUF](68/openllm-france--luciole-8b-kd-math-thinking-1.1-gguf/index.md)
 - [ThakiCloud/ECP-SB-27B-Research](53/thakicloud--ecp-sb-27b-research/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 12 новых карточек
+
+- [guan-wang/EBFM-ClimbMix-135M](2a/guan-wang--ebfm-climbmix-135m/index.md)
+- [guan-wang/EBFM-ClimbMix-477M](aa/guan-wang--ebfm-climbmix-477m/index.md)
+- [guan-wang/EBFM-ClimbMix-974M](29/guan-wang--ebfm-climbmix-974m/index.md)
+- [guan-wang/EBFM-DCLM-135M](d0/guan-wang--ebfm-dclm-135m/index.md)
+- [guan-wang/EBFM-DCLM-477M](b8/guan-wang--ebfm-dclm-477m/index.md)
+- [guan-wang/EBFM-DCLM-974M](38/guan-wang--ebfm-dclm-974m/index.md)
+- [guan-wang/EBFM-FineWeb-135M](ae/guan-wang--ebfm-fineweb-135m/index.md)
+- [guan-wang/EBFM-FineWeb-477M](35/guan-wang--ebfm-fineweb-477m/index.md)
+- [guan-wang/EBFM-FineWeb-974M](68/guan-wang--ebfm-fineweb-974m/index.md)
+- [guan-wang/EBFM-Fineweb-974M-CHAT](dc/guan-wang--ebfm-fineweb-974m-chat/index.md)
+- [guan-wang/EBFM-OWT-135M](99/guan-wang--ebfm-owt-135m/index.md)
+- [serda-dev/Jamba2-3B-Turkish-SFT-v2-20261015](7a/serda-dev--jamba2-3b-turkish-sft-v2-20261015/index.md)

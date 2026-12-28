@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: null
 license: null
-history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T08:41:02Z"}]
+history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T08:41:02Z"},{"date":"2026-12-27","utc":"2026-12-27T16:05:07.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/Beer-Gut-Boomer/DR-Tulu2-4B-Pascal-sm61-GGUF","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-14T09-22-06-587711Z.csv"]
 tags: ["models","catalog","weights"]

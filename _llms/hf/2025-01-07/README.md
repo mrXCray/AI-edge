@@ -22,3 +22,7 @@ date: '2025-01-07'
 
 - [mradermacher/Robo-Nemo-3.3_V1_70B-GGUF](ef/mradermacher--robo-nemo-3.3_v1_70b-gguf/index.md)
 - [mradermacher/Song-of-a-Red-Nile-GGUF](98/mradermacher--song-of-a-red-nile-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mradermacher/orca_mini_v9_3_70B-GGUF](96/mradermacher--orca_mini_v9_3_70b-gguf/index.md)

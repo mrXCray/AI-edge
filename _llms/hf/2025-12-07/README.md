@@ -23,3 +23,7 @@ date: '2025-12-07'
 - [DevQuasar/Qwen.Qwen3-VL-32B-Thinking-GGUF](a0/devquasar--qwen.qwen3-vl-32b-thinking-gguf/index.md)
 - [Doradus-AI/Hermes-4.3-36B-FP8](09/doradus-ai--hermes-4.3-36b-fp8/index.md)
 - [Doradus-AI/RnJ-1-Instruct-FP8](ec/doradus-ai--rnj-1-instruct-fp8/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [kmpartner/xsdspcmlr-test](f7/kmpartner--xsdspcmlr-test/index.md)

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-07-11","event":"repository_created","utc":"2026-07-11T09:03:55.000Z"},{"date":"2026-12-27","utc":"2026-12-27T10:09:50.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-07-11","event":"repository_created","utc":"2026-07-11T09:03:55.000Z"},{"date":"2026-12-27","utc":"2026-12-27T10:09:50.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T15:04:07.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/zoarag/luckysan","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "tencent/Hy4.1-flash"
 license: "other"
-history: [{"date":"2026-11-20","event":"repository_created","utc":"2026-11-20T07:33:42.000Z"},{"date":"2026-12-27","utc":"2026-12-27T07:36:37.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-11-20","event":"repository_created","utc":"2026-11-20T07:33:42.000Z"},{"date":"2026-12-27","utc":"2026-12-27T07:36:37.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T13:41:27.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Harsha001/Hy4.1-flash-ROCmFPX","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

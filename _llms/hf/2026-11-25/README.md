@@ -3785,3 +3785,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zerob0192/dr_153](f7/zerob0192--dr_153/index.md)
 - [zerob0192/dr_204](b6/zerob0192--dr_204/index.md)
 - [zerob0192/dr_51](0c/zerob0192--dr_51/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [AST-1320/Wan2.2-Image-To-Video-Space-Files](d5/ast-1320--wan2.2-image-to-video-space-files/index.md)

@@ -3957,3 +3957,9 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/c96175b40c74f9
 - [ZoomieProject/Qwen3.5-4B-Zoomie](e4/zoomieproject--qwen3.5-4b-zoomie/index.md)
 - [zsotyox/rl-beadando-cartpole](9c/zsotyox--rl-beadando-cartpole/index.md)
 - [Zyroxx66/Qwen3-0.6B-Somali-CPT-v1](46/zyroxx66--qwen3-0.6b-somali-cpt-v1/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 3 новых карточек
+
+- [Asuran9/qwen3-0.6b-toolcall-lora](63/asuran9--qwen3-0.6b-toolcall-lora/index.md) · LORA
+- [criyus/VeilX-Assistant-9B](99/criyus--veilx-assistant-9b/index.md)
+- [zhiyi-ime/zhiyi-zhen-uni-1.7B-lora-tuned](41/zhiyi-ime--zhiyi-zhen-uni-1.7b-lora-tuned/index.md) · LORA

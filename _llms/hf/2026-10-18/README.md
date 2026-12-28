@@ -3693,3 +3693,10 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [paxmod/guard](c0/paxmod--guard/index.md)
 - [sanaullah7964/AuraATS-Resume-Parser-MiniLM-V3](7b/sanaullah7964--auraats-resume-parser-minilm-v3/index.md)
 - [xv0y5ncu/Kolibri-1-GLQ-trellis-3inst-3bpw](27/xv0y5ncu--kolibri-1-glq-trellis-3inst-3bpw/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 4 новых карточек
+
+- [RaviGPT/ravigpt-v4-base](4f/ravigpt--ravigpt-v4-base/index.md)
+- [serda-dev/Jamba2-3B-Turkish-SFT-v4b-20261018](4f/serda-dev--jamba2-3b-turkish-sft-v4b-20261018/index.md)
+- [serda-dev/Jamba2-3B-Turkish-SFT-v5-20261018](45/serda-dev--jamba2-3b-turkish-sft-v5-20261018/index.md)
+- [serda-dev/Jamba2-3B-Turkish-SFT-v5-cont-20261018](44/serda-dev--jamba2-3b-turkish-sft-v5-cont-20261018/index.md)

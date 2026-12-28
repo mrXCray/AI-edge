@@ -3765,3 +3765,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zgcagi/Recurloop-113M](92/zgcagi--recurloop-113m/index.md)
 - [zgcagi/Recurloop-400M](65/zgcagi--recurloop-400m/index.md)
 - [zgcagi/Recurloop-766M](fa/zgcagi--recurloop-766m/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [juraxisai/churci-1](fd/juraxisai--churci-1/index.md)

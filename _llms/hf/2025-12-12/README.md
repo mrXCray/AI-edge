@@ -22,3 +22,7 @@ date: '2025-12-12'
 
 - [AIImageStudio/ReversalFilmGravure_z_Image_turbo_v2.0](75/aiimagestudio--reversalfilmgravure_z_image_turbo_v2.0/index.md) · LORA
 - [DevQuasar/Nanbeige.Nanbeige4-3B-Thinking-2511-GGUF](bc/devquasar--nanbeige.nanbeige4-3b-thinking-2511-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [gtgtffdfdd/monpremierlorapink](ea/gtgtffdfdd--monpremierlorapink/index.md)

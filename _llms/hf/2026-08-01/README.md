@@ -316,3 +316,7 @@ date: '2026-08-01'
 - [WindyTranslate/translate-sv-NORWAY](49/windytranslate--translate-sv-norway/index.md)
 - [WindyTranslate/translate-sv-ZH](6c/windytranslate--translate-sv-zh/index.md)
 - [xv0y5ncu/gemma-4-26B-A4B-it-GLQ-trellis-3inst-4bpw](b7/xv0y5ncu--gemma-4-26b-a4b-it-glq-trellis-3inst-4bpw/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [axe-homeautomation/bird-feeder-birds](f1/axe-homeautomation--bird-feeder-birds/index.md)

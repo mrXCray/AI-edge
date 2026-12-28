@@ -4534,3 +4534,7 @@ date: '2026-12-23'
 - [zzzkkkkkki/llm-macos-aarch64](85/zzzkkkkkki--llm-macos-aarch64/index.md)
 - [zzzkkkkkki/llm-windows-x86_64](55/zzzkkkkkki--llm-windows-x86_64/index.md)
 - [zzzxi/distilbert-emotion-hw2](df/zzzxi--distilbert-emotion-hw2/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [khaschan/whisper-large-v3-pakistani-languages-lora](bc/khaschan--whisper-large-v3-pakistani-languages-lora/index.md) · LORA

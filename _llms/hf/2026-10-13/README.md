@@ -4023,3 +4023,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Owenboman/scare](ba/owenboman--scare/index.md)
 - [peterspackman/mlip-kk-models](d6/peterspackman--mlip-kk-models/index.md)
 - [sinople-ai/viperthon-250m](0b/sinople-ai--viperthon-250m/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [serda-dev/Jamba2-3B-Turkish-SFT-20261013](d2/serda-dev--jamba2-3b-turkish-sft-20261013/index.md)

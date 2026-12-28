@@ -32,3 +32,7 @@ date: '2026-07-10'
 - [singhabhishekkk/apprentice-qwen35-4b-lora-document-types](4c/singhabhishekkk--apprentice-qwen35-4b-lora-document-types/index.md) · LORA
 - [stephvax/pocket-tts-onnx](89/stephvax--pocket-tts-onnx/index.md)
 - [zoarag/goldennyks76](92/zoarag--goldennyks76/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [scienceverse/bibr-paper-classifier](21/scienceverse--bibr-paper-classifier/index.md)

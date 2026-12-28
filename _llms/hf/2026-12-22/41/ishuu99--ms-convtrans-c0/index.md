@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["embedding"]}
 weights: ["pytorch"]
 base_model: null
 license: null
-history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T02:55:43.000Z"},{"date":"2026-12-22","utc":"2026-12-22T04:28:51.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T02:55:43.000Z"},{"date":"2026-12-22","utc":"2026-12-22T04:28:51.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T15:29:25.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/ishuu99/ms-convtrans-c0","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

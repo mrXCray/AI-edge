@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "JetBrains/Mellum2.1-12B-A2.5B-Instruct-GGUF"
 license: "apache-2.0"
-history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T18:07:08.000Z"},{"date":"2026-12-25","utc":"2026-12-25T18:07:09.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T18:07:08.000Z"},{"date":"2026-12-25","utc":"2026-12-25T18:07:09.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:18:06.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Kawlyn/mellum2.1-12b-a2.5b-instruct-mxfp4-mtp-loom","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-25T18-20-38-5382Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

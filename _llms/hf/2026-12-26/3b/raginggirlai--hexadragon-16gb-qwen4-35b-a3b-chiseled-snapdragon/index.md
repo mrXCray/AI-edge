@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["gguf"]
 base_model: "WarCollarIndustries/Qwen4-35B-A3B-Chiseled"
 license: "apache-2.0"
-history: [{"date":"2026-12-26","event":"repository_created","utc":"2026-12-26T18:59:57.000Z"}]
+history: [{"date":"2026-12-26","event":"repository_created","utc":"2026-12-26T18:59:57.000Z"},{"date":"2026-12-27","utc":"2026-12-27T20:14:29.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/RagingGirlAI/HexaDragon-16GB-Qwen4-35B-A3B-Chiseled-Snapdragon","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal","weights"]

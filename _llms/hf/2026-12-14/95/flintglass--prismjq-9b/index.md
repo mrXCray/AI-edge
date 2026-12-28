@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T04:03:34Z"}]
+history: [{"date":"2026-12-14","event":"repository_created","utc":"2026-12-14T04:03:34Z"},{"date":"2026-12-27","utc":"2026-12-27T20:05:57.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/flintglass/PrismJQ-9B","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-14T04-19-20-101981Z.csv"]
 tags: ["models","catalog","weights"]

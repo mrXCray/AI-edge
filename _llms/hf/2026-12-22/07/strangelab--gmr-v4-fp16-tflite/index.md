@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["tflite"]
 base_model: "google/gmr-v4"
 license: "apache-2.0"
-history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T18:52:38.000Z"},{"date":"2026-12-22","utc":"2026-12-22T18:53:14.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T18:52:38.000Z"},{"date":"2026-12-22","utc":"2026-12-22T18:53:14.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:15:51.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/strangelab/GMR-v4-FP16-TFLite","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-22T19-20-53-471176Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

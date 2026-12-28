@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-08-07","event":"repository_created","utc":"2026-08-07T04:40:49.000Z"},{"date":"2026-12-24","utc":"2026-12-24T08:39:40.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-08-07","event":"repository_created","utc":"2026-08-07T04:40:49.000Z"},{"date":"2026-12-24","utc":"2026-12-24T08:39:40.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T19:04:27.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/ryaluous/marugoto_mameko","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

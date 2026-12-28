@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["image"]}
 weights: ["safetensors"]
 base_model: "ThalisAI/solstice-62m-pixel-art"
 license: null
-history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T20:53:32Z"}]
+history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T20:53:32Z"},{"date":"2026-12-27","utc":"2026-12-27T18:07:52.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/ThalisAI/solstice-constructivist-poster-lora","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-16T21-21-39-552738Z.csv"]
 tags: ["models","catalog","lora","weights"]

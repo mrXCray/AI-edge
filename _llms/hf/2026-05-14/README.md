@@ -27,3 +27,8 @@ date: '2026-05-14'
 - [Ronin48LLC/bones-lora-adapter](72/ronin48llc--bones-lora-adapter/index.md) · LORA
 - [Ronin48LLC/bruno-lora-adapter](17/ronin48llc--bruno-lora-adapter/index.md) · LORA
 - [trixyL/transformerlm-ar-4k-simplestories](c6/trixyl--transformerlm-ar-4k-simplestories/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 2 новых карточек
+
+- [Local-Axiom-AI/Hephaesus-Agentic](72/local-axiom-ai--hephaesus-agentic/index.md)
+- [tawan2k4/tawan1](12/tawan2k4--tawan1/index.md)

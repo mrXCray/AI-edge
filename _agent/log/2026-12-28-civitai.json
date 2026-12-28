@@ -1,0 +1,106 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest",
+      "sha256_response": "de8c75828ffd56f19b753077181a4fde55dc75fbf3f6a9df90b2b4139489773f",
+      "count": 100,
+      "retained": 1
+    },
+    {
+      "page": 2,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-28%2004%3A00%3A06.594%7C3096705",
+      "sha256_response": "8f46ae02779513e993dfd3978fb790e75e4a1bfede0c775f36f720be5b302d52",
+      "count": 100,
+      "retained": 0
+    },
+    {
+      "page": 3,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-28%2000%3A09%3A10.84%7C3096553",
+      "sha256_response": "9618af840389160e614f6b230779bb8e5b5ee7f89269d0bf6f5d548c3c448937",
+      "count": 100,
+      "retained": 22
+    },
+    {
+      "page": 4,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-27%2019%3A57%3A32.676%7C3096395",
+      "sha256_response": "4808ac3f47f5d39d39e57269bb51ed453150b7d85ace08602765156350144d54",
+      "count": 100,
+      "retained": 96
+    },
+    {
+      "page": 5,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-27%2016%3A04%3A24.766%7C3096166",
+      "sha256_response": "5a12138fd2406e9117867ef223993ff2e66d22be793d580a30f8d5b03744a963",
+      "count": 100,
+      "retained": 83
+    },
+    {
+      "page": 6,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-27%2012%3A19%3A14.897%7C3095984",
+      "sha256_response": "83e88f2509498ad26abf9b7dedeac067ec6a4b92337ff83dd318c44742c5a1c4",
+      "count": 100,
+      "retained": 0
+    },
+    {
+      "page": 7,
+      "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-27%2008%3A39%3A57.858%7C3095834",
+      "sha256_response": "d48cb2b5104766a3afe8bbe4d3ffe16080c923b606bb772ed74205aa938eeaae",
+      "count": 100,
+      "retained": 0
+    }
+  ],
+  "interval_utc": [
+    "2026-12-27T13:07:00Z",
+    "2026-12-27T21:00:00Z"
+  ],
+  "stats": {
+    "models": 202,
+    "catalog": 202,
+    "media": 202,
+    "lora": 192,
+    "versions": 238,
+    "new": 178,
+    "existing": 24,
+    "nsfw": 1
+  },
+  "excluded": {
+    "no_matching_version": 467,
+    "Wildcards": 2,
+    "Workflows": 23,
+    "Other": 6
+  },
+  "w52": {
+    "models": 3759,
+    "catalog": 3759,
+    "media": 3759,
+    "lora": 3575,
+    "nsfw": 75,
+    "versions": 4434,
+    "new": 3576,
+    "existing": 183
+  },
+  "overlap": [
+    3042299,
+    3066834,
+    3078250,
+    3079648,
+    3081585,
+    3086589,
+    3088265,
+    3091482,
+    3091579,
+    3093390,
+    3094210,
+    3094482,
+    3094771,
+    3094791,
+    3095058,
+    3095114,
+    3095288,
+    3095548,
+    3095658,
+    3095777
+  ],
+  "scope": "Технические поля без изображений и описаний"
+}

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-08-16","event":"repository_created","utc":"2026-08-16T02:11:34.000Z"},{"date":"2026-12-27","utc":"2026-12-27T08:15:34.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-08-16","event":"repository_created","utc":"2026-08-16T02:11:34.000Z"},{"date":"2026-12-27","utc":"2026-12-27T08:15:34.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T16:01:17.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/zoarag/858654128784","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "cc-by-4.0"
-history: [{"date":"2024-01-22","event":"repository_created","utc":"2024-01-22T22:57:05.000Z"},{"date":"2026-12-26","utc":"2026-12-26T16:15:15.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2024-01-22","event":"repository_created","utc":"2024-01-22T22:57:05.000Z"},{"date":"2026-12-26","utc":"2026-12-26T16:15:15.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T16:55:48.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/scvi-tools/test-scvi-no-anndata","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

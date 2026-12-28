@@ -22,3 +22,7 @@ date: '2025-01-20'
 
 - [mradermacher/8b-all-JSTS-GGUF](04/mradermacher--8b-all-jsts-gguf/index.md)
 - [mradermacher/Set-70b-GGUF](a1/mradermacher--set-70b-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mradermacher/Phi-4-14B-Instruct-sft-GGUF](f8/mradermacher--phi-4-14b-instruct-sft-gguf/index.md)

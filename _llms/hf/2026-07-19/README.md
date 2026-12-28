@@ -38,3 +38,8 @@ date: '2026-07-19'
 - [zhangtaolab/PlantHelixSeek-terminator_strength](c6/zhangtaolab--planthelixseek-terminator_strength/index.md)
 - [zhangtaolab/PlantHelixSeek-translation_absolute](17/zhangtaolab--planthelixseek-translation_absolute/index.md)
 - [zhangtaolab/PlantHelixSeek-translation_onoff](54/zhangtaolab--planthelixseek-translation_onoff/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 2 новых карточек
+
+- [Akuma1da/category-encoder](e5/akuma1da--category-encoder/index.md)
+- [Akuma1da/cross-encoder](e0/akuma1da--cross-encoder/index.md)

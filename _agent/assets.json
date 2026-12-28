@@ -18246,5 +18246,192 @@
     "sha256": "b62cd0221c4c95649a8e0fb16c21021b43840928a28f6a6d2e0949789493866a",
     "bytes": 33315,
     "basis": "Машиночитаемый календарь публичных запусков."
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261228/createdAt-001.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-28",
+    "sha256": "b04c62f5de340b820491bc8b8a5a12eb05db28db1c371c83f5f8f0eada1e0bf3",
+    "bytes": 780978,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 1
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261228/createdAt-002.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-28",
+    "sha256": "65dd8b41ad8cc7d72c9a070cfccb22f7d5700069d8d90339f05a07182221fbde",
+    "bytes": 638658,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 2
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261228/createdAt-003.json",
+    "url": "https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-28",
+    "sha256": "6c01c499da1089351c9178aaf72a1390a84fe45863e306cc19c93cf34cd86f92",
+    "bytes": 561000,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 3
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261228/lastModified-001.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-28",
+    "sha256": "9bc5bae9a70adcaae745723dba743eaad20d9711e967ddecdb4d2ab080abb4bc",
+    "bytes": 546620,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 1
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261228/lastModified-002.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-28",
+    "sha256": "b867179bf63734b81eac3d7eb8d21ecb040e44aca24acede47abb2e659aa780a",
+    "bytes": 604561,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 2
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261228/lastModified-003.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-28",
+    "sha256": "bc07413e087318e53d8df1da6858c859cddfb3773e0fdd7b35aaaab026ae9555",
+    "bytes": 644083,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 3
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261228/lastModified-004.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-28",
+    "sha256": "61b882995e258048b1daf23e1f2abe727b33ea5fcb112db24e7385fcb4eeaaae",
+    "bytes": 598904,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 4
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261228/lastModified-005.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-28",
+    "sha256": "59b647c3812b88531e94415670e69e9edc38a90dae163015a56482e7e0a213e4",
+    "bytes": 573116,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 5
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261228/lastModified-006.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-28",
+    "sha256": "72d675429a30e63fc90af86d13a8b3eef15adddb6bb4f018910c6f2c30370a5a",
+    "bytes": 543475,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 6
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261228/lastModified-007.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-28",
+    "sha256": "9ced7b5d2fca413a4a12743f4b75209505b7aa429b3e9678132bf57035b6e2ac",
+    "bytes": 541498,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 7
+  },
+  {
+    "path": "_documents/feeds/catalogs/hf-20261228/lastModified-008.json",
+    "url": "https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000",
+    "author": "Hugging Face",
+    "added": "2026-12-28",
+    "sha256": "3e0f7f5d91c2dddf1d3fc7543dedcbcbed2e1bd1dbeb1d6285ccf0145ef0ffa6",
+    "bytes": 553248,
+    "basis": "Перечень публичных репозиториев. Только метаданные API.",
+    "page": 8
+  },
+  {
+    "path": "_documents/feeds/catalogs/civitai-w52-28/01.json",
+    "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest",
+    "author": "Civitai",
+    "added": "2026-12-28",
+    "sha256": "78e3ddd38be76845f9740dac18960a3c4bda2621d974531239c11da1ec30c722",
+    "bytes": 458,
+    "basis": "Только технические поля версий W52. Описания, подсказки, вложения, персональные данные пользователей и примеры исключены.",
+    "response_sha256": "de8c75828ffd56f19b753077181a4fde55dc75fbf3f6a9df90b2b4139489773f",
+    "page": 1
+  },
+  {
+    "path": "_documents/feeds/catalogs/civitai-w52-28/02.json",
+    "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-28%2004%3A00%3A06.594%7C3096705",
+    "author": "Civitai",
+    "added": "2026-12-28",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "basis": "Только технические поля версий W52. Описания, подсказки, вложения, персональные данные пользователей и примеры исключены.",
+    "response_sha256": "8f46ae02779513e993dfd3978fb790e75e4a1bfede0c775f36f720be5b302d52",
+    "page": 2
+  },
+  {
+    "path": "_documents/feeds/catalogs/civitai-w52-28/03.json",
+    "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-28%2000%3A09%3A10.84%7C3096553",
+    "author": "Civitai",
+    "added": "2026-12-28",
+    "sha256": "0120a965048305713331e22524fc6a1fa657e06a855003d2c9a8e69ec12efe61",
+    "bytes": 11081,
+    "basis": "Только технические поля версий W52. Описания, подсказки, вложения, персональные данные пользователей и примеры исключены.",
+    "response_sha256": "9618af840389160e614f6b230779bb8e5b5ee7f89269d0bf6f5d548c3c448937",
+    "page": 3
+  },
+  {
+    "path": "_documents/feeds/catalogs/civitai-w52-28/04.json",
+    "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-27%2019%3A57%3A32.676%7C3096395",
+    "author": "Civitai",
+    "added": "2026-12-28",
+    "sha256": "90fa81d0db03155bbc54722ccf4af5039c0dd9a5e20e10bb43bb34444d0c9ff6",
+    "bytes": 53217,
+    "basis": "Только технические поля версий W52. Описания, подсказки, вложения, персональные данные пользователей и примеры исключены.",
+    "response_sha256": "4808ac3f47f5d39d39e57269bb51ed453150b7d85ace08602765156350144d54",
+    "page": 4
+  },
+  {
+    "path": "_documents/feeds/catalogs/civitai-w52-28/05.json",
+    "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-27%2016%3A04%3A24.766%7C3096166",
+    "author": "Civitai",
+    "added": "2026-12-28",
+    "sha256": "b9165522fbdd28eb4b8e8a418271f028cbd4e85cc13b1972122cba016203bedc",
+    "bytes": 44416,
+    "basis": "Только технические поля версий W52. Описания, подсказки, вложения, персональные данные пользователей и примеры исключены.",
+    "response_sha256": "5a12138fd2406e9117867ef223993ff2e66d22be793d580a30f8d5b03744a963",
+    "page": 5
+  },
+  {
+    "path": "_documents/feeds/catalogs/civitai-w52-28/06.json",
+    "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-27%2012%3A19%3A14.897%7C3095984",
+    "author": "Civitai",
+    "added": "2026-12-28",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "basis": "Только технические поля версий W52. Описания, подсказки, вложения, персональные данные пользователей и примеры исключены.",
+    "response_sha256": "83e88f2509498ad26abf9b7dedeac067ec6a4b92337ff83dd318c44742c5a1c4",
+    "page": 6
+  },
+  {
+    "path": "_documents/feeds/catalogs/civitai-w52-28/07.json",
+    "url": "https://civitai.com/api/v1/models?limit=100&sort=Newest&cursor=2026-12-27%2008%3A39%3A57.858%7C3095834",
+    "author": "Civitai",
+    "added": "2026-12-28",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "basis": "Только технические поля версий W52. Описания, подсказки, вложения, персональные данные пользователей и примеры исключены.",
+    "response_sha256": "d48cb2b5104766a3afe8bbe4d3ffe16080c923b606bb772ed74205aa938eeaae",
+    "page": 7
   }
 ]

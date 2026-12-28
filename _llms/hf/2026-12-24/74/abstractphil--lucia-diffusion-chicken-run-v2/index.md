@@ -15,7 +15,7 @@ modalities: {"input":[],"output":["embedding"]}
 weights: ["safetensors"]
 base_model: "AbstractPhil/qwen3.5-2b-think-symbolic-image"
 license: "apache-2.0"
-history: [{"date":"2026-12-24","event":"repository_created","utc":"2026-12-24T10:59:03.000Z"}]
+history: [{"date":"2026-12-24","event":"repository_created","utc":"2026-12-24T10:59:03.000Z"},{"date":"2026-12-27","utc":"2026-12-27T17:57:40.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/AbstractPhil/lucia-diffusion-chicken-run-v2","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

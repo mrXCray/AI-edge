@@ -36,3 +36,7 @@ date: '2026-09-08'
 - [Sec365/flash-final-v4-merged](24/sec365--flash-final-v4-merged/index.md)
 - [Sizhe-Chen/Qwen3.6-27B-Instruct-SecPO-8Bit](24/sizhe-chen--qwen3.6-27b-instruct-secpo-8bit/index.md)
 - [thalovant/thalovant-m2v-intents](01/thalovant--thalovant-m2v-intents/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [nasrellahkharroubi/DarijaDZ-DialectID-Classifier](e4/nasrellahkharroubi--darijadz-dialectid-classifier/index.md)

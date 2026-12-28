@@ -37,3 +37,7 @@ date: '2026-06-23'
 - [mlboydaisuke/DeepSeek-R1-Distill-Qwen-1.5B-LiteRT](7d/mlboydaisuke--deepseek-r1-distill-qwen-1.5b-litert/index.md)
 - [mlboydaisuke/DeepSeek-R1-Distill-Qwen-7B-LiteRT](dd/mlboydaisuke--deepseek-r1-distill-qwen-7b-litert/index.md)
 - [mlboydaisuke/OLMo-2-1B-Instruct-LiteRT](e7/mlboydaisuke--olmo-2-1b-instruct-litert/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mlboydaisuke/sam3-CoreAI-official](94/mlboydaisuke--sam3-coreai-official/index.md)

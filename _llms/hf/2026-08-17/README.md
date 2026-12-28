@@ -68,3 +68,7 @@ date: '2026-08-17'
 - [shafire/OpenZero-TerraPilot-3.8B-GGUF](36/shafire--openzero-terrapilot-3.8b-gguf/index.md)
 - [tartuNLP/Llama-3.1-EstLLM-70B-0826](d6/tartunlp--llama-3.1-estllm-70b-0826/index.md)
 - [Twu31/Qwen3.8-27B-AWQ-INT4-MTP-LowLatency](4f/twu31--qwen3.8-27b-awq-int4-mtp-lowlatency/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [nasrellahkharroubi/DarijaDz_Tokenizers](6e/nasrellahkharroubi--darijadz_tokenizers/index.md)

@@ -3908,3 +3908,9 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zerob0192/ld_51](ab/zerob0192--ld_51/index.md)
 - [zerob0192/lg_51](35/zerob0192--lg_51/index.md)
 - [Zyphra/ZONOS3-Small](53/zyphra--zonos3-small/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 3 новых карточек
+
+- [sahillatif0/faster-whisper-medium-sindhi](02/sahillatif0--faster-whisper-medium-sindhi/index.md)
+- [sahillatif0/faster-whisper-medium-sindhi-int8](34/sahillatif0--faster-whisper-medium-sindhi-int8/index.md)
+- [sahillatif0/whisper-medium-sindhi](b9/sahillatif0--whisper-medium-sindhi/index.md)

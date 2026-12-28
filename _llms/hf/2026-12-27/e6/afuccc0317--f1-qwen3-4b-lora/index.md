@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen3-4B-Instruct-2507"
 license: null
-history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:27:36.000Z"}]
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:27:36.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:45:38.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/afuccc0317/f1-qwen3-4b-lora","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog","lora","weights"]

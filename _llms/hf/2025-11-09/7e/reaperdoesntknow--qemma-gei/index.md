@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "reaperdoesntknow/Qemma-redux"
 license: "osl-3.0"
-history: [{"date":"2025-11-09","event":"repository_created","utc":"2025-11-09T10:57:40.000Z"},{"date":"2026-12-26","utc":"2026-12-26T14:15:53.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2025-11-09","event":"repository_created","utc":"2025-11-09T10:57:40.000Z"},{"date":"2026-12-26","utc":"2026-12-26T14:15:53.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T14:15:54.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/reaperdoesntknow/Qemma-GEI","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

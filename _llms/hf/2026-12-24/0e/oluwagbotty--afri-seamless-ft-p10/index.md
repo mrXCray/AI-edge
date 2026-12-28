@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-24","event":"repository_created","utc":"2026-12-24T17:01:08.000Z"}]
+history: [{"date":"2026-12-24","event":"repository_created","utc":"2026-12-24T17:01:08.000Z"},{"date":"2026-12-27","utc":"2026-12-27T20:09:55.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/oluwagbotty/afri-seamless-ft-p10","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-24T17-20-06-073426Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

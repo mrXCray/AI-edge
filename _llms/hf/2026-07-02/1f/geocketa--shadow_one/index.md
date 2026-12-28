@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-07-02","event":"repository_created","utc":"2026-07-02T23:02:36.000Z"},{"date":"2026-12-25","utc":"2026-12-25T16:03:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-07-02","event":"repository_created","utc":"2026-07-02T23:02:36.000Z"},{"date":"2026-12-25","utc":"2026-12-25T16:03:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T16:05:26.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/geocketa/shadow_one","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

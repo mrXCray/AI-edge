@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["audio"]}
 weights: ["gguf"]
 base_model: null
 license: "gpl-3.0"
-history: [{"date":"2026-07-13","event":"repository_created","utc":"2026-07-13T16:15:01.000Z"},{"date":"2026-12-25","utc":"2026-12-25T22:49:06.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-07-13","event":"repository_created","utc":"2026-07-13T16:15:01.000Z"},{"date":"2026-12-25","utc":"2026-12-25T22:49:06.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T13:57:10.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/ampixa/sanoTTS","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

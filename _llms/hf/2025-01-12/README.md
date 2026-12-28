@@ -21,3 +21,7 @@ date: '2025-01-12'
 ## [Сверка W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
 
 - [mradermacher/Gemma-2-Ataraxy-v2a-9B-GGUF](08/mradermacher--gemma-2-ataraxy-v2a-9b-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mradermacher/SuryaNarayanan-PSYCH-PHIL-PHYS-CSE-GGUF](65/mradermacher--suryanarayanan-psych-phil-phys-cse-gguf/index.md)

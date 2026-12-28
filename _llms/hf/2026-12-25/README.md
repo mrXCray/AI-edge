@@ -3334,3 +3334,14 @@ date: '2026-12-25'
 - [Zydr/moge-2-vits-normal-onnx-fp16](c9/zydr--moge-2-vits-normal-onnx-fp16/index.md)
 - [zzzmahesh/deepseek-coder-1.3b-instruct-WSP-Routing-Repair-v29](89/zzzmahesh--deepseek-coder-1.3b-instruct-wsp-routing-repair-v29/index.md)
 - [zzzmahesh/Qwen3.5-0.8B-WSP-File-Selection-v29](a3/zzzmahesh--qwen3.5-0.8b-wsp-file-selection-v29/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 8 новых карточек
+
+- [AlienHu/nav2-simplevln-tree4-tune-b128-20261225-8a931cd](65/alienhu--nav2-simplevln-tree4-tune-b128-20261225-8a931cd/index.md) · LORA
+- [BaiwanWang/SeqMoE-Predictor](c6/baiwanwang--seqmoe-predictor/index.md)
+- [DoesItRunLocal/lintel-guard-s](8b/doesitrunlocal--lintel-guard-s/index.md) · LORA
+- [guell00/Vela-E4B](9a/guell00--vela-e4b/index.md)
+- [realmistaking/Muse-Glimmer-1.5-30B-DFlash2-CompactVRAM-309MiB-563MiB-GGUF](c9/realmistaking--muse-glimmer-1.5-30b-dflash2-compactvram-309mib-563mib-gguf/index.md)
+- [Saucee/beryl-bio-lab](da/saucee--beryl-bio-lab/index.md)
+- [you25ssef/Daad-TTS](2e/you25ssef--daad-tts/index.md)
+- [zoeshao0425/codpula](e5/zoeshao0425--codpula/index.md) · LORA

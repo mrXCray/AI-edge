@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-09-21","event":"repository_created","utc":"2026-09-21T09:26:31.000Z"},{"date":"2026-12-27","utc":"2026-12-27T11:31:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-09-21","event":"repository_created","utc":"2026-09-21T09:26:31.000Z"},{"date":"2026-12-27","utc":"2026-12-27T11:31:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T15:26:04.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/SmailSnail/PowerToolsLicense","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

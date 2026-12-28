@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-08-24","event":"repository_created","utc":"2026-08-24T17:14:02.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:05:27.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-08-24","event":"repository_created","utc":"2026-08-24T17:14:02.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:05:27.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T14:47:07.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Abhayn01/ARKA-v3-Multilingual-Pretrain","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

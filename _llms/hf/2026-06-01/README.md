@@ -27,3 +27,7 @@ date: '2026-06-01'
 - [VasilisAsim/hubert-finetuned-SAVEE](82/vasilisasim--hubert-finetuned-savee/index.md)
 - [VasilisAsim/whisper-finetuned-SAVEE](6f/vasilisasim--whisper-finetuned-savee/index.md)
 - [zodumair/xlmr-fake-news-multilingual](16/zodumair--xlmr-fake-news-multilingual/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [zoarag/Hentai_Harri](8e/zoarag--hentai_harri/index.md)

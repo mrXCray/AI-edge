@@ -7347,3 +7347,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zerob0192/ds_200](de/zerob0192--ds_200/index.md)
 - [zerob0192/ds_50](ea/zerob0192--ds_50/index.md)
 - [zhiyi-ime/zhiyi-ml-pumpkin-E92M](2b/zhiyi-ime--zhiyi-ml-pumpkin-e92m/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [HikariDawn/CodecOPSD-H3-Ref2VA](43/hikaridawn--codecopsd-h3-ref2va/index.md) · LORA

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["onnx","pytorch","safetensors"]
 base_model: null
 license: "cc-by-nc-sa-4.0"
-history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T19:10:23.000Z"},{"date":"2026-12-25","utc":"2026-12-25T12:44:26.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T19:10:23.000Z"},{"date":"2026-12-25","utc":"2026-12-25T12:44:26.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T16:00:09.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Morsus/resona-amt","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

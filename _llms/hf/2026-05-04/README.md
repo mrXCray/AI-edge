@@ -22,3 +22,7 @@ date: '2026-05-04'
 
 - [geocketa/HugeVulpex](d0/geocketa--hugevulpex/index.md)
 - [Youssofal/Qwen3.5-4B-MTPLX-Optimized-Speed](d0/youssofal--qwen3.5-4b-mtplx-optimized-speed/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [emresallak/bert-turkish-biomedical](99/emresallak--bert-turkish-biomedical/index.md)

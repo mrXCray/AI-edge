@@ -1,0 +1,42 @@
+{
+  "api_utc": [
+    "2026-12-27T13:07:00Z",
+    "2026-12-27T21:00:00Z"
+  ],
+  "ghlists": "b44b854dc65bbdb89a5ff69e832c501de4fde6f4",
+  "counts": {
+    "gh_rows": 1443,
+    "carry": 38,
+    "gh_ids": 1425,
+    "gh_overlap": 152,
+    "createdAt": 1402,
+    "both": 1252,
+    "lastModified": 2820,
+    "api_only_new": 150,
+    "updates_only": 1602,
+    "watcher_ids": 0,
+    "unresolved": 0,
+    "ids": 3145,
+    "existing": 1484,
+    "extended": 1375,
+    "new": 1661,
+    "new_lora": 148,
+    "new_nsfw": 3,
+    "gh_files": 9,
+    "new_csv": 9,
+    "distinct_w52": 46995,
+    "added_w52": 37852
+  },
+  "files": [
+    "data/new-models-2026-12-27T13-21-14-412976Z.csv",
+    "data/new-models-2026-12-27T14-19-29-806526Z.csv",
+    "data/new-models-2026-12-27T15-22-12-67677Z.csv",
+    "data/new-models-2026-12-27T16-19-18-632105Z.csv",
+    "data/new-models-2026-12-27T17-21-55-616283Z.csv",
+    "data/new-models-2026-12-27T18-19-36-297568Z.csv",
+    "data/new-models-2026-12-27T19-20-13-079835Z.csv",
+    "data/new-models-2026-12-27T20-20-44-574834Z.csv",
+    "data/new-models-2026-12-27T21-19-14-795234Z.csv"
+  ],
+  "next": "W53 с последнего CSV по времени создания, от 21:00 UTC."
+}

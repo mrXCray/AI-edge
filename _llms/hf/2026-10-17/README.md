@@ -3283,3 +3283,9 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ryangdev/kenbunshoku-onepiece](cc/ryangdev--kenbunshoku-onepiece/index.md)
 - [TeskesLab/Liberation-Qwen3-8B](24/teskeslab--liberation-qwen3-8b/index.md)
 - [Xgxx00200/DenseHap](9f/xgxx00200--densehap/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 3 новых карточек
+
+- [serda-dev/Jamba2-3B-Turkish-Instruction-Diagnostic-20261017](22/serda-dev--jamba2-3b-turkish-instruction-diagnostic-20261017/index.md)
+- [serda-dev/Jamba2-3B-Turkish-SFT-v3-20261017](e0/serda-dev--jamba2-3b-turkish-sft-v3-20261017/index.md)
+- [serda-dev/Jamba2-3B-Turkish-SFT-v4-20261018](e2/serda-dev--jamba2-3b-turkish-sft-v4-20261018/index.md)

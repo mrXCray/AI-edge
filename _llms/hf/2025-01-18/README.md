@@ -33,3 +33,7 @@ date: '2025-01-18'
 - [mradermacher/saiga-phi-3-mini-4k-GGUF](f8/mradermacher--saiga-phi-3-mini-4k-gguf/index.md)
 - [mradermacher/Undi95-LewdStorytellerMix-8b-64k-GGUF](c1/mradermacher--undi95-lewdstorytellermix-8b-64k-gguf/index.md)
 - [mradermacher/Unholy-v1-12L-13B-GGUF](ee/mradermacher--unholy-v1-12l-13b-gguf/index.md) · NSFW
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mradermacher/Qwen2.5-7B-sft-peers-pool-GGUF](81/mradermacher--qwen2.5-7b-sft-peers-pool-gguf/index.md)

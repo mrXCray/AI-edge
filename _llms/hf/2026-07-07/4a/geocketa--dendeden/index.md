@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-07-07","event":"repository_created","utc":"2026-07-07T16:01:49.000Z"},{"date":"2026-12-21","utc":"2026-12-21T16:02:38.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-07-07","event":"repository_created","utc":"2026-07-07T16:01:49.000Z"},{"date":"2026-12-21","utc":"2026-12-21T16:02:38.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T15:02:04.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/geocketa/dendeden","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

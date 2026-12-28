@@ -3812,3 +3812,13 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ZYT-AI/WorldWalker-122B-A10B](79/zyt-ai--worldwalker-122b-a10b/index.md)
 - [ZYT-AI/WorldWalker-122B-A10B-INT8](69/zyt-ai--worldwalker-122b-a10b-int8/index.md)
 - [ZYT-AI/WorldWalker-35B-A3B](df/zyt-ai--worldwalker-35b-a3b/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 7 новых карточек
+
+- [nursemate/FlorenceNM-4B-1.1](7a/nursemate--florencenm-4b-1.1/index.md) · LORA
+- [psychometrics-ai/seedling-124m-gpt2](8e/psychometrics-ai--seedling-124m-gpt2/index.md)
+- [psychometrics-ai/seedling-124m-llama](e5/psychometrics-ai--seedling-124m-llama/index.md)
+- [psychometrics-ai/seedling-124m-llama-deep](2f/psychometrics-ai--seedling-124m-llama-deep/index.md)
+- [psychometrics-ai/seedling-326m-a124m-moe](83/psychometrics-ai--seedling-326m-a124m-moe/index.md)
+- [Thippeswammy/InfratrackAdas](c0/thippeswammy--infratrackadas/index.md)
+- [vselvarajijay/Airspace-JEPA](d0/vselvarajijay--airspace-jepa/index.md)

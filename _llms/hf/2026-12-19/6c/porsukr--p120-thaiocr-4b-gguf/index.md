@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["gguf"]
 base_model: "PorsukR/P120-ThaiOCR-4B"
 license: "apache-2.0"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T15:42:49.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:01:51.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T15:42:49.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:01:51.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T13:38:31.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/PorsukR/P120-ThaiOCR-4B-GGUF","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal","weights"]

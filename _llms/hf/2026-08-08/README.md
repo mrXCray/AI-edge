@@ -27,3 +27,7 @@ date: '2026-08-08'
 - [zhihuanglab/Paladin](fe/zhihuanglab--paladin/index.md)
 - [zoarag/lora_loader](0b/zoarag--lora_loader/index.md) · LORA
 - [zoarag/Polyhedron_AI](0d/zoarag--polyhedron_ai/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [husseinelsaadi/aidetect-vit-b16](28/husseinelsaadi--aidetect-vit-b16/index.md)

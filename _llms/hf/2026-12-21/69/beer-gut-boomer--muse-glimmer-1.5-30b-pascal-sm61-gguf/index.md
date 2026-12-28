@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "ggml-org/Muse-Glimmer-1.5-30B-GGUF"
 license: "apache-2.0"
-history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T07:58:26.000Z"},{"date":"2026-12-26","utc":"2026-12-26T06:50:35.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T07:58:26.000Z"},{"date":"2026-12-26","utc":"2026-12-26T06:50:35.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T15:59:39.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Beer-Gut-Boomer/Muse-Glimmer-1.5-30B-Pascal-sm61-GGUF","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

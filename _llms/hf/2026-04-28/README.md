@@ -26,3 +26,7 @@ date: '2026-04-28'
 - [software-mansion/YOLO26-pose-ExecuTorch](d3/software-mansion--yolo26-pose-executorch/index.md)
 - [WindyWord/translate-pt-en](15/windyword--translate-pt-en/index.md)
 - [zoarag/GwynplaineHamelin](9d/zoarag--gwynplainehamelin/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [Venugopalan2610/Llama-3.2-1B-BCJR-QAT-2bit](7c/venugopalan2610--llama-3.2-1b-bcjr-qat-2bit/index.md)

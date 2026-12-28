@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "Qwen/Qwen4-35B-A3B"
 license: "apache-2.0"
-history: [{"date":"2026-12-26","event":"repository_created","utc":"2026-12-26T04:30:54.000Z"},{"date":"2026-12-27","utc":"2026-12-27T07:03:22.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-26","event":"repository_created","utc":"2026-12-26T04:30:54.000Z"},{"date":"2026-12-27","utc":"2026-12-27T07:03:22.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T14:44:17.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/brijksharma/Qwen4-35B-A3B-Coding-REAP50-GGUF","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

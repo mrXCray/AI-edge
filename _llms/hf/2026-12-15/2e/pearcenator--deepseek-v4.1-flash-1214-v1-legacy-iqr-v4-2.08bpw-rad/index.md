@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: []
 base_model: "deepseek-ai/DeepSeek-V4.1-Flash-1214"
 license: "mit"
-history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T03:32:24.000Z"},{"date":"2026-12-23","utc":"2026-12-23T23:56:47.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-15","event":"repository_created","utc":"2026-12-15T03:32:24.000Z"},{"date":"2026-12-23","utc":"2026-12-23T23:56:47.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:13:31.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Pearcenator/DeepSeek-V4.1-Flash-1214-V1-Legacy-IQR-V4-2.08bpw-RAD","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal"]

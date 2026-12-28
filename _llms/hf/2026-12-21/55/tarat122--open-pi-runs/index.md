@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: "Qwen/Qwen3-1.7B-Base"
 license: "apache-2.0"
-history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T13:34:48.000Z"},{"date":"2026-12-26","utc":"2026-12-26T07:44:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T13:34:48.000Z"},{"date":"2026-12-26","utc":"2026-12-26T07:44:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T20:43:55.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/tarat122/open-pi-runs","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

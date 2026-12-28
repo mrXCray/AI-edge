@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "other"
-history: [{"date":"2026-09-03","event":"repository_created","utc":"2026-09-03T02:42:23.000Z"},{"date":"2026-12-22","utc":"2026-12-22T15:25:26.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-09-03","event":"repository_created","utc":"2026-09-03T02:42:23.000Z"},{"date":"2026-12-22","utc":"2026-12-22T15:25:26.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T19:03:12.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/sokrypton/af3-any-model","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

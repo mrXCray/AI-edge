@@ -3732,3 +3732,10 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Z3NN001/Opal-decision-1-GGUF](24/z3nn001--opal-decision-1-gguf/index.md)
 - [zjuJish/StateFlow](bc/zjujish--stateflow/index.md)
 - [zuhri025/supertonic-voxbox-ckpt](28/zuhri025--supertonic-voxbox-ckpt/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 4 новых карточек
+
+- [Me-Daniel/Muse-Glimmer-1.5-30B-GGUF](e2/me-daniel--muse-glimmer-1.5-30b-gguf/index.md)
+- [psychometrics-ai/seedling-124m-mamba](0d/psychometrics-ai--seedling-124m-mamba/index.md)
+- [Slomin/Inkling-2-Mini-Potato-Ternary](f7/slomin--inkling-2-mini-potato-ternary/index.md)
+- [strangelab/Kreflux-Reward-9B-GGUF](22/strangelab--kreflux-reward-9b-gguf/index.md)

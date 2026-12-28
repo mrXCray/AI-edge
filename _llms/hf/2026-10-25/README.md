@@ -3100,3 +3100,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [somnangveth/Khmer-Grapheme-Phoneme-MT5-Small](aa/somnangveth--khmer-grapheme-phoneme-mt5-small/index.md)
 - [WaveCut/DeepSeek-V4.1-Flash-1017-GSQ-RCO-IQ1_M-NInfer-all](e2/wavecut--deepseek-v4.1-flash-1017-gsq-rco-iq1_m-ninfer-all/index.md)
 - [WaveCut/DeepSeek-V4.1-Flash-Engram-IQ4_NL-NInfer-all](1d/wavecut--deepseek-v4.1-flash-engram-iq4_nl-ninfer-all/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [atasoglu/seda-v0.2-tiny](af/atasoglu--seda-v0.2-tiny/index.md)

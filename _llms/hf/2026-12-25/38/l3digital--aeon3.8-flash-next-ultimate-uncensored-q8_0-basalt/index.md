@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: []
 base_model: "AEON-7/Aeon3.8-Flash-Next-Ultimate-Uncensored-BF16"
 license: "other"
-history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T14:00:12.000Z"},{"date":"2026-12-25","utc":"2026-12-25T21:29:00.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T14:00:12.000Z"},{"date":"2026-12-25","utc":"2026-12-25T21:29:00.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T20:26:44.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/L3Digital/Aeon3.8-Flash-Next-Ultimate-Uncensored-Q8_0-Basalt","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal"]

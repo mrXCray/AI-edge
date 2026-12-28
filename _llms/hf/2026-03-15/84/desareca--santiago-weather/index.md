@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-03-15","event":"repository_created","utc":"2026-03-15T22:26:20.000Z"},{"date":"2026-12-26","utc":"2026-12-26T16:45:27.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-03-15","event":"repository_created","utc":"2026-03-15T22:26:20.000Z"},{"date":"2026-12-26","utc":"2026-12-26T16:45:27.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:14:12.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/desareca/santiago-weather","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

@@ -46,3 +46,7 @@ date: '2026-07-11'
 - [zoarag/luckysan](67/zoarag--luckysan/index.md)
 - [zoarag/SkillFi24](f0/zoarag--skillfi24/index.md)
 - [zodumair/wav2vec2-deepfake-voice-detector](12/zodumair--wav2vec2-deepfake-voice-detector/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [beznogim666/test2](17/beznogim666--test2/index.md)

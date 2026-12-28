@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["onnx","safetensors"]
 base_model: "google/t5gemma-2-270m-270m"
 license: "gemma"
-history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:23:37.000Z"}]
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:23:37.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:21:11.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/micklee17/t5gemma-2-145m-cantonese","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

@@ -23,3 +23,7 @@ date: '2026-01-07'
 - [keisuke-miyako/ruri-v3-130m-onnx-int8](27/keisuke-miyako--ruri-v3-130m-onnx-int8/index.md)
 - [keisuke-miyako/ruri-v3-30m-onnx-int8](fa/keisuke-miyako--ruri-v3-30m-onnx-int8/index.md)
 - [keisuke-miyako/ruri-v3-70m-onnx-int8](29/keisuke-miyako--ruri-v3-70m-onnx-int8/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mradermacher/atlantica-1b-pt-br-v1.0-GGUF](80/mradermacher--atlantica-1b-pt-br-v1.0-gguf/index.md)

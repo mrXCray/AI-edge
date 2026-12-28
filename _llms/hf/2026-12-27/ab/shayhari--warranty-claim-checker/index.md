@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: []
 base_model: "Qwen/Qwen2.5-1.5B-Instruct"
 license: "apache-2.0"
-history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:59:37.000Z"}]
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:59:37.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:07:12.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/shayhari/warranty-claim-checker","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog"]

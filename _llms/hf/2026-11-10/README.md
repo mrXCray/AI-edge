@@ -3420,3 +3420,11 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Xylolabs/Qwen2.5-7B-Instruct-Tenstorrent-Tensix](fe/xylolabs--qwen2.5-7b-instruct-tenstorrent-tensix/index.md)
 - [Xylolabs/Qwen3-8B-Tenstorrent-Tensix](fb/xylolabs--qwen3-8b-tenstorrent-tensix/index.md)
 - [ZAQERIS/ZQN-12B](3e/zaqeris--zqn-12b/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 5 новых карточек
+
+- [cine-labs/cine-embed-bge-v1](58/cine-labs--cine-embed-bge-v1/index.md)
+- [cine-labs/cine-embed-e5-enrich-v1](94/cine-labs--cine-embed-e5-enrich-v1/index.md)
+- [cine-labs/cine-embed-minilm-v1](fe/cine-labs--cine-embed-minilm-v1/index.md)
+- [cine-labs/cine-embed-mpnet-enrich-v1](0f/cine-labs--cine-embed-mpnet-enrich-v1/index.md)
+- [cine-labs/cine-embed-mpnet-v1](f6/cine-labs--cine-embed-mpnet-v1/index.md)

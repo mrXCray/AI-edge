@@ -15,7 +15,7 @@ modalities: {"input":["table"],"output":["labels"]}
 weights: []
 base_model: null
 license: "cc-by-4.0"
-history: [{"date":"2026-09-07","event":"repository_created","utc":"2026-09-07T22:34:20.000Z"},{"date":"2026-12-26","utc":"2026-12-26T17:02:15.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-09-07","event":"repository_created","utc":"2026-09-07T22:34:20.000Z"},{"date":"2026-12-26","utc":"2026-12-26T17:02:15.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:34:07.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/aerostratospheric/uogw-scientific-suite","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

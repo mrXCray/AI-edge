@@ -84,3 +84,7 @@ date: '2026-08-26'
 - [Thox-ai/thox-device-models](ca/thox-ai--thox-device-models/index.md)
 - [yang-chao/voice-cloning-tts-fine-tuned-checkpoints](ec/yang-chao--voice-cloning-tts-fine-tuned-checkpoints/index.md)
 - [yerevann/ChemLlama-1B](de/yerevann--chemllama-1b/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [igmoiiz/AtlasLLM](02/igmoiiz--atlasllm/index.md)

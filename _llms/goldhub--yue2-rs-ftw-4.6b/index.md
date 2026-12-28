@@ -28,6 +28,10 @@ history:
   utc: '2026-12-27T12:54:47.000Z'
   event: last_modified
   note: Правка репозитория. Изменение весов не установлено.
+- date: '2026-12-27'
+  utc: '2026-12-27T15:18:40.000Z'
+  event: last_modified
+  note: Правка репозитория. Изменение весов не установлено.
 sources:
 - https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B
 - https://github.com/arielshakaramiro/hf-model-watcher/blob/b9db48ead192c9d86d850e067329aaa233db190a/catalog/speech.csv

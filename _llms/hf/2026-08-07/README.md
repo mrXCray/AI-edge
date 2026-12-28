@@ -88,3 +88,7 @@ date: '2026-08-07'
 - [zoarag/RDMPrompt](f4/zoarag--rdmprompt/index.md)
 - [zoarag/surugan1145](25/zoarag--surugan1145/index.md)
 - [zoarag/Z1os](aa/zoarag--z1os/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [zoarag/NMackelie](41/zoarag--nmackelie/index.md)

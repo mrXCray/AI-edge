@@ -27,3 +27,7 @@ date: '2026-04-09'
 - [for-comfyui/comfyui-data](e9/for-comfyui--comfyui-data/index.md)
 - [Gurbani-AI-sevadaar/sttm-asr-whisper-small-v2](5a/gurbani-ai-sevadaar--sttm-asr-whisper-small-v2/index.md)
 - [zoarag/wr4th1991](ba/zoarag--wr4th1991/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [invincibleambuj/Ambuj-Tripathi-Indian-Legal-Llama-GGUF](d5/invincibleambuj--ambuj-tripathi-indian-legal-llama-gguf/index.md)

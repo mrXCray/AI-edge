@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T16:59:19.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:04:39.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T16:59:19.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:04:39.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T20:15:24.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/dominhhhduc/HyperMelt","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

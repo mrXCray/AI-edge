@@ -30,3 +30,7 @@ date: '2025-01-17'
 - [mradermacher/MobileLLM-1.5B-wikitext2raw-roya-GGUF](e9/mradermacher--mobilellm-1.5b-wikitext2raw-roya-gguf/index.md)
 - [mradermacher/negotio-8B-REFUEL-5-GGUF](f2/mradermacher--negotio-8b-refuel-5-gguf/index.md)
 - [mradermacher/YamshadowInex12_Experiment26Alloyingotneoy-GGUF](29/mradermacher--yamshadowinex12_experiment26alloyingotneoy-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mradermacher/NeuralsirkrishnaShadow_Strangemerges_32Yamshadow-GGUF](b0/mradermacher--neuralsirkrishnashadow_strangemerges_32yamshadow-gguf/index.md)

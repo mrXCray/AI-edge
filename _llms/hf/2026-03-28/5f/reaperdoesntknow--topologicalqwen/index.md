@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "reaperdoesntknow/Qwen3-1.7B-Distilled-30B-A3B-SFT"
 license: "apache-2.0"
-history: [{"date":"2026-03-28","event":"repository_created","utc":"2026-03-28T00:50:51.000Z"},{"date":"2026-12-26","utc":"2026-12-26T14:16:47.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-03-28","event":"repository_created","utc":"2026-03-28T00:50:51.000Z"},{"date":"2026-12-26","utc":"2026-12-26T14:16:47.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T14:16:45.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/reaperdoesntknow/TopologicalQwen","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

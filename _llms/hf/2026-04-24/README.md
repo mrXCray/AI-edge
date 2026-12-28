@@ -47,3 +47,8 @@ date: '2026-04-24'
 - [ryaluous/samluckyguy86855](ad/ryaluous--samluckyguy86855/index.md)
 - [ryaluous/Senkay_](39/ryaluous--senkay_/index.md)
 - [ryaluous/TimmyHodor](55/ryaluous--timmyhodor/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 2 новых карточек
+
+- [geocketa/Arctenox](e1/geocketa--arctenox/index.md)
+- [geocketa/ARST9999](71/geocketa--arst9999/index.md)

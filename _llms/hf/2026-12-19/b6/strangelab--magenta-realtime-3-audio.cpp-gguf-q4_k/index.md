@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["audio"]}
 weights: ["gguf"]
 base_model: "google/magenta-realtime-3"
 license: "cc-by-4.0"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T00:18:38.000Z"},{"date":"2026-12-23","utc":"2026-12-23T07:46:00.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T00:18:38.000Z"},{"date":"2026-12-23","utc":"2026-12-23T07:46:00.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:14:21.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/strangelab/Magenta-RealTime-3-audio.cpp-GGUF-Q4_K","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["onnx"]
 base_model: null
 license: null
-history: [{"date":"2024-11-28","event":"repository_created","utc":"2024-11-28T10:33:14.000Z"},{"date":"2026-12-23","utc":"2026-12-23T15:50:18.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2024-11-28","event":"repository_created","utc":"2024-11-28T10:33:14.000Z"},{"date":"2026-12-23","utc":"2026-12-23T15:50:18.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T18:47:40.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/uiq/test","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

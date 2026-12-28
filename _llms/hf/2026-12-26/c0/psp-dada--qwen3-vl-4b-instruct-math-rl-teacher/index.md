@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen3-VL-4B-Instruct"
 license: "apache-2.0"
-history: [{"date":"2026-12-26","event":"repository_created","utc":"2026-12-26T09:16:20.000Z"},{"date":"2026-12-26","utc":"2026-12-26T09:33:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-26","event":"repository_created","utc":"2026-12-26T09:16:20.000Z"},{"date":"2026-12-26","utc":"2026-12-26T09:33:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:13:52.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/psp-dada/Qwen3-VL-4B-Instruct-Math-RL-Teacher","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-26T09-19-43-329606Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal","weights"]

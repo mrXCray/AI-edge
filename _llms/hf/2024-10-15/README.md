@@ -22,3 +22,7 @@ date: '2024-10-15'
 
 - [mradermacher/NeuralDaredevil-SuperNova-Lite-7B-DARETIES-abliterated-GGUF](6f/mradermacher--neuraldaredevil-supernova-lite-7b-dareties-abliterated-gguf/index.md)
 - [mradermacher/Qabalah-12B-GGUF](ec/mradermacher--qabalah-12b-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mradermacher/ML-MS-Etheris-123B-GGUF](b3/mradermacher--ml-ms-etheris-123b-gguf/index.md)

@@ -24,3 +24,10 @@ date: '2026-03-25'
 - [reaperdoesntknow/LFM2.5-1.2B-Distilled-SFT](ad/reaperdoesntknow--lfm2.5-1.2b-distilled-sft/index.md)
 - [reaperdoesntknow/Qwen3-1.7B-Coder-Distilled-SFT](38/reaperdoesntknow--qwen3-1.7b-coder-distilled-sft/index.md)
 - [reaperdoesntknow/Qwen3-1.7B-Coder-Distilled-SFT-GGUF](76/reaperdoesntknow--qwen3-1.7b-coder-distilled-sft-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 4 новых карточек
+
+- [latincy/la_core_web_lg](cc/latincy--la_core_web_lg/index.md)
+- [latincy/la_core_web_md](8d/latincy--la_core_web_md/index.md)
+- [latincy/la_core_web_sm](5b/latincy--la_core_web_sm/index.md)
+- [latincy/la_core_web_trf](a5/latincy--la_core_web_trf/index.md)

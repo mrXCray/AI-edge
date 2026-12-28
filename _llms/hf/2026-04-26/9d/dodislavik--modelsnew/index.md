@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-04-26","event":"repository_created","utc":"2026-04-26T19:26:01.000Z"},{"date":"2026-12-25","utc":"2026-12-25T19:01:20.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-04-26","event":"repository_created","utc":"2026-04-26T19:26:01.000Z"},{"date":"2026-12-25","utc":"2026-12-25T19:01:20.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T19:04:53.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/dodislavik/MODELSNew","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

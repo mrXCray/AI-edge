@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-04-03","event":"repository_created","utc":"2026-04-03T04:56:21.000Z"},{"date":"2026-12-25","utc":"2026-12-25T10:10:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-04-03","event":"repository_created","utc":"2026-04-03T04:56:21.000Z"},{"date":"2026-12-25","utc":"2026-12-25T10:10:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T19:04:34.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/zoarag/IcoNx937","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

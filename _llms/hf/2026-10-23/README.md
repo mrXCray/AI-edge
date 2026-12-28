@@ -3645,3 +3645,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [nonsodev/outfit-swap](33/nonsodev--outfit-swap/index.md)
 - [sionic-ai/Wasabi-30B](ba/sionic-ai--wasabi-30b/index.md)
 - [WaveCut/Flint-UD-Q4_K_XL-NInfer-all](93/wavecut--flint-ud-q4_k_xl-ninfer-all/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [paranke/vesuvius-studio-multiscroll-cpt-20261023](e3/paranke--vesuvius-studio-multiscroll-cpt-20261023/index.md)

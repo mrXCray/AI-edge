@@ -3202,3 +3202,8 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Asher-1/multi_view_recon](68/asher-1--multi_view_recon/index.md)
 - [pragmaticcs/PentaCoder-9B](de/pragmaticcs--pentacoder-9b/index.md)
 - [pragmaticcs/PentaCoder-9B-GGUF](0e/pragmaticcs--pentacoder-9b-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 2 новых карточек
+
+- [kyujinpy/DBL-Insert](2a/kyujinpy--dbl-insert/index.md) · LORA
+- [paranke/vesuvius-814-841-9b-resunet-studio-20260926](1d/paranke--vesuvius-814-841-9b-resunet-studio-20260926/index.md)

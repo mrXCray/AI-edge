@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
 license: "other"
-history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T16:08:40.000Z"},{"date":"2026-12-27","utc":"2026-12-27T10:09:17.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T16:08:40.000Z"},{"date":"2026-12-27","utc":"2026-12-27T10:09:17.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:56:01.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/MouseWurX/Wicked-Cascade3-30B-A3B-GGUF","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

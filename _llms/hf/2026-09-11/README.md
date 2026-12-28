@@ -43,3 +43,7 @@ date: '2026-09-11'
 - [zhangtaolab/FungiHelixSeek-Anno](6d/zhangtaolab--fungihelixseek-anno/index.md)
 - [zhangtaolab/FungiHelixSeek-H3K27me3](d4/zhangtaolab--fungihelixseek-h3k27me3/index.md)
 - [zhangtaolab/FungiHelixSeek-H4ac](7e/zhangtaolab--fungihelixseek-h4ac/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [kigner/DeepLiveCam-3-Pro](ba/kigner--deeplivecam-3-pro/index.md)

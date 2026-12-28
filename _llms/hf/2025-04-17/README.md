@@ -27,3 +27,7 @@ date: '2025-04-17'
 - [mradermacher/Llama_3.3_70b_Evalseuses_v2.0-GGUF](8b/mradermacher--llama_3.3_70b_evalseuses_v2.0-gguf/index.md)
 - [mradermacher/openbuddy-wayfarer-70b-v25.1-131k-GGUF](9f/mradermacher--openbuddy-wayfarer-70b-v25.1-131k-gguf/index.md)
 - [mradermacher/Wordforger-V4-LLaMa-70B-GGUF](02/mradermacher--wordforger-v4-llama-70b-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mradermacher/ablation-196-finalsft2-shisa-v2-gemma3-27b-GGUF](8b/mradermacher--ablation-196-finalsft2-shisa-v2-gemma3-27b-gguf/index.md)

@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: "cc"
-history: [{"date":"2026-03-08","event":"repository_created","utc":"2026-03-08T14:34:10.000Z"},{"date":"2026-12-26","utc":"2026-12-26T14:15:13.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-03-08","event":"repository_created","utc":"2026-03-08T14:34:10.000Z"},{"date":"2026-12-26","utc":"2026-12-26T14:15:13.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T14:15:12.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/reaperdoesntknow/DiscoverLM-70M","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

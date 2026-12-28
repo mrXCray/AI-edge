@@ -35,3 +35,7 @@ date: '2026-07-09'
 - [vanch007/mlx-MOSS-Transcribe-Diarize-4bit](c2/vanch007--mlx-moss-transcribe-diarize-4bit/index.md)
 - [vanch007/mlx-MOSS-Transcribe-Diarize-8bit](c1/vanch007--mlx-moss-transcribe-diarize-8bit/index.md)
 - [YNSScarSaiyan/bulmax-gen2-weights](b3/ynsscarsaiyan--bulmax-gen2-weights/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [thojm/hyperfusion_lora_anima](12/thojm--hyperfusion_lora_anima/index.md) · LORA

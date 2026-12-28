@@ -3975,3 +3975,8 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Xylolabs/SmolVLA-base-DEEPX](8c/xylolabs--smolvla-base-deepx/index.md)
 - [Xylolabs/whisper-medium-Tenstorrent-Tensix](09/xylolabs--whisper-medium-tenstorrent-tensix/index.md)
 - [zyr-AGENT/PYRAX-2.1-Pro](72/zyr-agent--pyrax-2.1-pro/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 2 новых карточек
+
+- [0chanly/emergent-alignment-narrow-adapters](ca/0chanly--emergent-alignment-narrow-adapters/index.md) · LORA
+- [AbhimanyuVaishnav/chakr-300m-ckpt](ed/abhimanyuvaishnav--chakr-300m-ckpt/index.md)

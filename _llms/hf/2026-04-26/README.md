@@ -40,3 +40,7 @@ date: '2026-04-26'
 - [vanch007/gemma-4-E4B-it-heretic-mlx-mxfp8](c1/vanch007--gemma-4-e4b-it-heretic-mlx-mxfp8/index.md)
 - [vanch007/gemma-4-E4B-it-heretic-mlx-nvfp4](e0/vanch007--gemma-4-e4b-it-heretic-mlx-nvfp4/index.md)
 - [yoshou/stargazer-models](bf/yoshou--stargazer-models/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [geocketa/joe78](d8/geocketa--joe78/index.md)

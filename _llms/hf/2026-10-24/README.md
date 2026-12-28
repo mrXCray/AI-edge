@@ -3514,3 +3514,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [LiquidAI/LFM3-1.7B-NVFP4](eb/liquidai--lfm3-1.7b-nvfp4/index.md)
 - [sihanxu/let-0.37b](3f/sihanxu--let-0.37b/index.md)
 - [sihanxu/let-0.37b-t2i](27/sihanxu--let-0.37b-t2i/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [AST-1320/Chat-bot-space-files](98/ast-1320--chat-bot-space-files/index.md)

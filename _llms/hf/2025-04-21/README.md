@@ -43,3 +43,7 @@ date: '2025-04-21'
 - [mradermacher/Goedel-Formalizer-32B-SonnetAnnotated-GGUF](91/mradermacher--goedel-formalizer-32b-sonnetannotated-gguf/index.md)
 - [mradermacher/Llama-Primus-Nemotron-70B-Instruct-GGUF](6d/mradermacher--llama-primus-nemotron-70b-instruct-gguf/index.md)
 - [mradermacher/Stylizer-V7-LLaMa-70B-GGUF](04/mradermacher--stylizer-v7-llama-70b-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mradermacher/Storymaker-V1-LLaMA-70B-GGUF](97/mradermacher--storymaker-v1-llama-70b-gguf/index.md)

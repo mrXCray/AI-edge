@@ -21,3 +21,7 @@ date: '2024-10-27'
 ## [Сверка W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
 
 - [mradermacher/Qwen-modelstock-15B-GGUF](cb/mradermacher--qwen-modelstock-15b-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mradermacher/Gemma2_Magnum_abliterated_27b-GGUF](3b/mradermacher--gemma2_magnum_abliterated_27b-gguf/index.md)

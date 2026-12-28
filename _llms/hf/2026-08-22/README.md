@@ -48,3 +48,8 @@ date: '2026-08-22'
 - [vanch007/FireRedAudio-MLX-4bit](2d/vanch007--fireredaudio-mlx-4bit/index.md)
 - [vanch007/FireRedAudio-MLX-8bit](69/vanch007--fireredaudio-mlx-8bit/index.md)
 - [xv0y5ncu/gemma-4-26B-A4B-it-GLQ-trellis-3inst-3bpw](18/xv0y5ncu--gemma-4-26b-a4b-it-glq-trellis-3inst-3bpw/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 2 новых карточек
+
+- [loudreader/loudr-1](91/loudreader--loudr-1/index.md)
+- [ryaluous/GuidedArrow](10/ryaluous--guidedarrow/index.md)

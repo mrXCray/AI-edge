@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "huihui-ai/Huihui-Qwen3.6-27B-abliterated"
 license: "apache-2.0"
-history: [{"date":"2026-06-05","event":"repository_created","utc":"2026-06-05T02:19:51.000Z"},{"date":"2026-12-27","utc":"2026-12-27T11:04:55.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-06-05","event":"repository_created","utc":"2026-06-05T02:19:51.000Z"},{"date":"2026-12-27","utc":"2026-12-27T11:04:55.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:06:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/divinetribe/Qwen3.6-27B-abliterated-4bit-mlx","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

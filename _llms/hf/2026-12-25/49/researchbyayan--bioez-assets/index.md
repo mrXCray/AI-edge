@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "other"
-history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T17:08:33.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:01:58.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T17:08:33.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:01:58.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T14:45:04.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/researchbyayan/BioEZ-assets","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-25T17-19-33-02248Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

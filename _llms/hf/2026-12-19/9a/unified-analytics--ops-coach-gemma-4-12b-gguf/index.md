@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "google/gemma-4-12B-it"
 license: null
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T12:05:10.000Z"},{"date":"2026-12-26","utc":"2026-12-26T10:00:39.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T12:05:10.000Z"},{"date":"2026-12-26","utc":"2026-12-26T10:00:39.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T19:07:27.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/unified-analytics/ops-coach-gemma-4-12b-GGUF","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

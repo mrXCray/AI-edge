@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "inclusionAI/Ling-3.3-flash"
 license: "other"
-history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T07:01:06.000Z"}]
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T07:01:06.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:10:30.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/pastashrimps/Ling-3.3-Flash-Scampi-3.00bpw-L45-MLX-DSpark","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal","weights"]

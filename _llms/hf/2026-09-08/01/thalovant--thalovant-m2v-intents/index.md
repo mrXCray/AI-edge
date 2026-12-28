@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["labels"]}
 weights: ["safetensors"]
 base_model: "Jarbas/m2v-256-distiluse-base-multilingual-cased-v2"
 license: "apache-2.0"
-history: [{"date":"2026-09-08","event":"repository_created","utc":"2026-09-08T19:36:28.000Z"},{"date":"2026-12-27","utc":"2026-12-27T06:02:56.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-09-08","event":"repository_created","utc":"2026-09-08T19:36:28.000Z"},{"date":"2026-12-27","utc":"2026-12-27T06:02:56.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T20:36:45.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/thalovant/thalovant-m2v-intents","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

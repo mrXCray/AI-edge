@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: []
 base_model: "Qwen/Qwen3.8-Flash-Next"
 license: "other"
-history: [{"date":"2026-09-17","event":"repository_created","utc":"2026-09-17T21:17:26.000Z"},{"date":"2026-12-26","utc":"2026-12-26T20:43:15.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-09-17","event":"repository_created","utc":"2026-09-17T21:17:26.000Z"},{"date":"2026-12-26","utc":"2026-12-26T20:43:15.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T14:00:34.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/sjettTT/qwen3.8-flash-next_p150x4","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal"]

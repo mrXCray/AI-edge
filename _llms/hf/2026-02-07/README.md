@@ -21,3 +21,7 @@ date: '2026-02-07'
 ## [Сверка W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
 
 - [coder3101/Cydonia-24B-v4.3-vision-heretic](b8/coder3101--cydonia-24b-v4.3-vision-heretic/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mradermacher/EuroLLM-9B-2512-i1-GGUF](d2/mradermacher--eurollm-9b-2512-i1-gguf/index.md)

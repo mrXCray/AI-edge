@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["gguf"]
 base_model: "huihui-ai/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated"
 license: "apache-2.0"
-history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:36:20.000Z"},{"date":"2026-12-27","utc":"2026-12-27T12:45:31.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:36:20.000Z"},{"date":"2026-12-27","utc":"2026-12-27T12:45:31.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T16:10:11.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/ggufvault/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated-GGUF","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal","weights"]

@@ -45,3 +45,8 @@ date: '2026-06-18'
 - [ryaluous/NSr4](68/ryaluous--nsr4/index.md)
 - [zoarag/GWGeek](79/zoarag--gwgeek/index.md)
 - [zoarag/SenshiKyraver2](9d/zoarag--senshikyraver2/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 2 новых карточек
+
+- [aurorasky91/kokoro-tts](49/aurorasky91--kokoro-tts/index.md)
+- [ruoju059/TEAM](8b/ruoju059--team/index.md)

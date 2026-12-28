@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["image"]}
 weights: ["pytorch","safetensors"]
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T11:09:55.000Z"},{"date":"2026-12-21","utc":"2026-12-21T16:30:40.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-11","event":"repository_created","utc":"2026-12-11T11:09:55.000Z"},{"date":"2026-12-21","utc":"2026-12-21T16:30:40.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T18:05:48.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Divi19/oroflow-3km","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

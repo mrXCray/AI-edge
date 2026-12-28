@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "Qwen/Qwen3-4B"
 license: "other"
-history: [{"date":"2026-12-23","event":"repository_created","utc":"2026-12-23T12:42:37.000Z"},{"date":"2026-12-24","utc":"2026-12-24T20:33:27.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-23","event":"repository_created","utc":"2026-12-23T12:42:37.000Z"},{"date":"2026-12-24","utc":"2026-12-24T20:33:27.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T13:33:17.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/yuxuanie/CoevDiff-Checkpoints","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-23T13-20-38-47558Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

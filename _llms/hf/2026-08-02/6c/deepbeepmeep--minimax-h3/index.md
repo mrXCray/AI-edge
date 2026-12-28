@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["onnx","gguf"]
 base_model: null
 license: null
-history: [{"date":"2026-08-02","event":"repository_created","utc":"2026-08-02T14:32:59.000Z"},{"date":"2026-12-25","utc":"2026-12-25T19:36:28.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-08-02","event":"repository_created","utc":"2026-08-02T14:32:59.000Z"},{"date":"2026-12-25","utc":"2026-12-25T19:36:28.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T20:36:22.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/DeepBeepMeep/MiniMax-H3","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

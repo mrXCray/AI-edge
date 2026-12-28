@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "Qwen/Qwen4-35B-A3B"
 license: "apache-2.0"
-history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T07:30:33.000Z"}]
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T07:30:33.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:14:14.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/volcanicminds/Qwen4-35B-A3B-IQ2_S-EXL3-magma","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-27T08-22-32-435157Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

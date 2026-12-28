@@ -3794,3 +3794,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zerob0192/du_153](64/zerob0192--du_153/index.md)
 - [zerob0192/du_204](fe/zerob0192--du_204/index.md)
 - [zerob0192/du_51](6e/zerob0192--du_51/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [Divi19/dream-crafter](f9/divi19--dream-crafter/index.md)

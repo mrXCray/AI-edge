@@ -3224,3 +3224,11 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [mxk1998/WM4A](87/mxk1998--wm4a/index.md)
 - [VynoDePal/kev](2f/vynodepal--kev/index.md)
 - [WaveCut/Qwen3.6-35B-A3B-NVFP4-NInfer-all](aa/wavecut--qwen3.6-35b-a3b-nvfp4-ninfer-all/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 5 новых карточек
+
+- [nasrellahkharroubi/DarijaDZ_cbow_128](52/nasrellahkharroubi--darijadz_cbow_128/index.md)
+- [nasrellahkharroubi/DarijaDZ_glove_128](8e/nasrellahkharroubi--darijadz_glove_128/index.md)
+- [nasrellahkharroubi/DarijaDZ_glove_64](22/nasrellahkharroubi--darijadz_glove_64/index.md)
+- [nasrellahkharroubi/DarijaDZ_skipgram_128](99/nasrellahkharroubi--darijadz_skipgram_128/index.md)
+- [paranke/vesuvius-814-841-9b-resunet](5c/paranke--vesuvius-814-841-9b-resunet/index.md)

@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "DALabCommunity/Haidass-2.0-146M-Base"
 license: "apache-2.0"
-history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T05:01:34.000Z"},{"date":"2026-12-27","utc":"2026-12-27T05:39:28.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-21","event":"repository_created","utc":"2026-12-21T05:01:34.000Z"},{"date":"2026-12-27","utc":"2026-12-27T05:39:28.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T13:49:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/DALabCommunity/Haidass-Chat-2.0-146M-zh","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-21T05-21-31-904618Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

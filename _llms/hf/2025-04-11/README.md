@@ -30,3 +30,7 @@ date: '2025-04-11'
 - [mradermacher/LongWriter-V-7B-DPO-GGUF](63/mradermacher--longwriter-v-7b-dpo-gguf/index.md)
 - [mradermacher/The-Omega-Abomination-L-70B-v1.0-GGUF](6c/mradermacher--the-omega-abomination-l-70b-v1.0-gguf/index.md) · NSFW
 - [mradermacher/VLAA-Thinker-Qwen2.5VL-7B-GGUF](3c/mradermacher--vlaa-thinker-qwen2.5vl-7b-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mradermacher/Wordsmith-V11-LLaMa-70B-GGUF](4d/mradermacher--wordsmith-v11-llama-70b-gguf/index.md)

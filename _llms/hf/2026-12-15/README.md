@@ -4632,3 +4632,8 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Zapdev-Labs/Auren-BF16](a7/zapdev-labs--auren-bf16/index.md)
 - [Zapdev-Labs/Auren-GGUF](ae/zapdev-labs--auren-gguf/index.md)
 - [zoeyzhi/DeepSeek-V4.1-Flash-1214-fp16-experts-int2-engram-int4-hipep](93/zoeyzhi--deepseek-v4.1-flash-1214-fp16-experts-int2-engram-int4-hipep/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 2 новых карточек
+
+- [Jata-AI/jata-ocr-mini](d2/jata-ai--jata-ocr-mini/index.md)
+- [THUSI-Lab/SHARE-0-6B](a7/thusi-lab--share-0-6b/index.md)

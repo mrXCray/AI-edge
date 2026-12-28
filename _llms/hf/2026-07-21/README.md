@@ -25,3 +25,7 @@ date: '2026-07-21'
 - [neuphonic/neutts-2e-q8-gguf](87/neuphonic--neutts-2e-q8-gguf/index.md)
 - [tardellirs/aac-board-generator-770m-ptbr](fd/tardellirs--aac-board-generator-770m-ptbr/index.md)
 - [tardellirs/aac-board-generator-770m-ptbr-GGUF](ed/tardellirs--aac-board-generator-770m-ptbr-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [erkanrzgcc/jellyfish-v0.8.1](16/erkanrzgcc--jellyfish-v0.8.1/index.md) · LORA

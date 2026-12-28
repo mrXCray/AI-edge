@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2026-12-26","event":"repository_created","utc":"2026-12-26T17:17:26.000Z"}]
+history: [{"date":"2026-12-26","event":"repository_created","utc":"2026-12-26T17:17:26.000Z"},{"date":"2026-12-27","utc":"2026-12-27T16:36:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/SurjoLabs/Jamuna-10M-v2","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

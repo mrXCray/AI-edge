@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-04-10","event":"repository_created","utc":"2026-04-10T00:01:42.000Z"},{"date":"2026-12-20","utc":"2026-12-20T23:00:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-04-10","event":"repository_created","utc":"2026-04-10T00:01:42.000Z"},{"date":"2026-12-20","utc":"2026-12-20T23:00:43.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T15:01:22.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/zoarag/Enigmata","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

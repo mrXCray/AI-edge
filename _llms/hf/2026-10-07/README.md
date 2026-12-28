@@ -3946,3 +3946,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [KOHENOOR-AI/kai-lite1](0e/kohenoor-ai--kai-lite1/index.md)
 - [peasantsmith/GLM-5.3-Flash-Maya-GGUF](d2/peasantsmith--glm-5.3-flash-maya-gguf/index.md)
 - [Wilhelmlab/dlomix-prosit-intensity-cid](6c/wilhelmlab--dlomix-prosit-intensity-cid/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [rockmatrix-ai/EdgeRock](4d/rockmatrix-ai--edgerock/index.md)

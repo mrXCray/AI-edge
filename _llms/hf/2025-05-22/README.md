@@ -27,3 +27,7 @@ date: '2025-05-22'
 - [DevQuasar/nvidia.Llama-3.1-Nemotron-Nano-4B-v1.1-GGUF](3e/devquasar--nvidia.llama-3.1-nemotron-nano-4b-v1.1-gguf/index.md)
 - [DevQuasar/tiiuae.Falcon-H1-34B-Base-GGUF](78/devquasar--tiiuae.falcon-h1-34b-base-gguf/index.md)
 - [DevQuasar/tiiuae.Falcon-H1-34B-Instruct-GGUF](7c/devquasar--tiiuae.falcon-h1-34b-instruct-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [lei-qi-233/MicroG-4M-models](c8/lei-qi-233--microg-4m-models/index.md)

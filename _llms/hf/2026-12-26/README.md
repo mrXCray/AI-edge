@@ -3119,3 +3119,21 @@ date: '2026-12-26'
 - [zt-ai/Qwen3VL-8B-Uncensored-HauhauCS-Aggressive](de/zt-ai--qwen3vl-8b-uncensored-hauhaucs-aggressive/index.md)
 - [zuhri025/ttl-eu](cc/zuhri025--ttl-eu/index.md)
 - [zutherb/picrawler-intent](48/zutherb--picrawler-intent/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 15 новых карточек
+
+- [0xemkey/0xemkey-Code-Bilge-9B-QLoRA](60/0xemkey--0xemkey-code-bilge-9b-qlora/index.md) · LORA
+- [beaver4741/ecm-115](b9/beaver4741--ecm-115/index.md)
+- [cogcore/CogCore-1.0-3.5B-Qwen3](8e/cogcore--cogcore-1.0-3.5b-qwen3/index.md)
+- [cogcore/CogCore-1.0-7.9B-Qwen3.5](87/cogcore--cogcore-1.0-7.9b-qwen3.5/index.md)
+- [gpuprog/trafit-whisper-kahy](03/gpuprog--trafit-whisper-kahy/index.md)
+- [laion/Humaneness-Jukebox-0.7](72/laion--humaneness-jukebox-0.7/index.md)
+- [mnaei/sudo-safeguard-v1-models](c0/mnaei--sudo-safeguard-v1-models/index.md)
+- [Nevyaro/grpo-main-backup](95/nevyaro--grpo-main-backup/index.md)
+- [olaverse/MIST-TTS-1.1](f9/olaverse--mist-tts-1.1/index.md)
+- [seesaw112233/PrimateFlow](95/seesaw112233--primateflow/index.md)
+- [seesaw112233/PrimateFlow-face](ff/seesaw112233--primateflow-face/index.md)
+- [seesaw112233/PrimateFlow-macaque](f0/seesaw112233--primateflow-macaque/index.md)
+- [seesaw112233/PrimateFlow-marmoset](be/seesaw112233--primateflow-marmoset/index.md)
+- [Sizzling-Brownie/Qwen3-VL-4B-Instruct-Oathburn](e3/sizzling-brownie--qwen3-vl-4b-instruct-oathburn/index.md)
+- [umianta/DocPdf-4B](8d/umianta--docpdf-4b/index.md)

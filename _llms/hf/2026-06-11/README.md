@@ -45,3 +45,11 @@ date: '2026-06-11'
 - [Vedant3907/Hinglish-Gemma-4B-E4b](46/vedant3907--hinglish-gemma-4b-e4b/index.md) · LORA
 - [wearewaiv/mascaret](f2/wearewaiv--mascaret/index.md)
 - [zhenglingyun/ocr-ios-models](8d/zhenglingyun--ocr-ios-models/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 5 новых карточек
+
+- [mlboydaisuke/gemma-3-12b-it-CoreAI-official](19/mlboydaisuke--gemma-3-12b-it-coreai-official/index.md)
+- [mlboydaisuke/gemma-3-4b-it-CoreAI-official](5f/mlboydaisuke--gemma-3-4b-it-coreai-official/index.md)
+- [mlboydaisuke/gpt-oss-20b-CoreAI-official](f5/mlboydaisuke--gpt-oss-20b-coreai-official/index.md)
+- [mlboydaisuke/mistral-7b-v0.3-CoreAI-official](17/mlboydaisuke--mistral-7b-v0.3-coreai-official/index.md)
+- [mlboydaisuke/qwen3-8b-CoreAI-official](a4/mlboydaisuke--qwen3-8b-coreai-official/index.md)

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: "cc-by-nc-nd-4.0"
-history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:46:03.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:04:03.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T12:46:03.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:04:03.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T20:35:42.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/mustafa-can-s-tech/4th-qube-become-a-pro","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

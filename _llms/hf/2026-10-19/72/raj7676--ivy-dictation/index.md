@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["text"]}
 weights: ["gguf"]
 base_model: "Qwen/Qwen3-ASR-1.7B"
 license: "other"
-history: [{"date":"2026-10-19","event":"repository_created","utc":"2026-10-19T13:13:17.000Z"},{"date":"2026-12-25","utc":"2026-12-25T00:14:41.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-10-19","event":"repository_created","utc":"2026-10-19T13:13:17.000Z"},{"date":"2026-12-25","utc":"2026-12-25T00:14:41.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T18:21:47.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/raj7676/ivy-dictation","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

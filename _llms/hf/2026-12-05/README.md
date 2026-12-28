@@ -3751,3 +3751,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [TeskesLab/Liberation-Qwen3.5-9B](d9/teskeslab--liberation-qwen3.5-9b/index.md)
 - [wallawalla47/Qwen4-35B-A3B-FP8-Infernix](28/wallawalla47--qwen4-35b-a3b-fp8-infernix/index.md)
 - [WaveCut/Looped-Qwen4-35B-A3B-Adapter-NInfer-all](ce/wavecut--looped-qwen4-35b-a3b-adapter-ninfer-all/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [infosave/Looped-Qwen4-35B-A3B-cmf](da/infosave--looped-qwen4-35b-a3b-cmf/index.md)

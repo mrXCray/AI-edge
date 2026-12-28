@@ -3714,3 +3714,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [ThakiCloud/KO-VoicePersona-E4B](fb/thakicloud--ko-voicepersona-e4b/index.md) · LORA
 - [xv0y5ncu/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GLQ-trellis-3inst-4bpw](e5/xv0y5ncu--nvidia-nemotron-3.5-lightning-30b-a3b-glq-trellis-3inst-4bpw/index.md)
 - [YZHANG32/latent_vec2vec](7b/yzhang32--latent_vec2vec/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [Bejaine/Gaussian-Rendering](3d/bejaine--gaussian-rendering/index.md)

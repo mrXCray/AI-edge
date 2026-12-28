@@ -47,3 +47,7 @@ date: '2026-04-03'
 - [zoarag/vizsumit](ff/zoarag--vizsumit/index.md)
 - [zoarag/wizdroid](aa/zoarag--wizdroid/index.md)
 - [zoarag/YQHT](bc/zoarag--yqht/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [zoarag/Hakua](2d/zoarag--hakua/index.md)

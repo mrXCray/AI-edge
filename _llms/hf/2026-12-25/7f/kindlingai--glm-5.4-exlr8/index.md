@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: "zai-org/GLM-5.4-BF16"
 license: "other"
-history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T16:18:31.000Z"},{"date":"2026-12-27","utc":"2026-12-27T01:18:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T16:18:31.000Z"},{"date":"2026-12-27","utc":"2026-12-27T01:18:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T19:27:25.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/kindlingai/glm-5.4-exlr8","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

@@ -15,7 +15,7 @@ modalities: {"input":["audio"],"output":["text"]}
 weights: ["gguf"]
 base_model: "Maxkuo/Qwen3-ASR-1.7B-zh-TW"
 license: "cc-by-sa-4.0"
-history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T16:12:19.000Z"},{"date":"2026-12-27","utc":"2026-12-27T11:25:12.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T16:12:19.000Z"},{"date":"2026-12-27","utc":"2026-12-27T11:25:12.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T16:51:10.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Maxkuo/Qwen3-ASR-1.7B-zh-TW-GGUF","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

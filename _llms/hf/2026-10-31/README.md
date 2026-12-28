@@ -3204,3 +3204,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [raahemnabeel/qwen3-vl-embedding-8b](b6/raahemnabeel--qwen3-vl-embedding-8b/index.md)
 - [raahemnabeel/qwen3-vl-reranker-8b](02/raahemnabeel--qwen3-vl-reranker-8b/index.md)
 - [srmortal/SilentVision-4B](06/srmortal--silentvision-4b/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [PorsukR/P220-ThaiOCR-9B-GGUF](0a/porsukr--p220-thaiocr-9b-gguf/index.md)

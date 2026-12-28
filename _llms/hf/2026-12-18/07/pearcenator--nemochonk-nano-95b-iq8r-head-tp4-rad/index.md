@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: []
 base_model: "mistralai/NemoChonk-Nano-95B-A7B-Preview"
 license: "other"
-history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T08:03:49.000Z"},{"date":"2026-12-23","utc":"2026-12-23T17:41:20.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-18","event":"repository_created","utc":"2026-12-18T08:03:49.000Z"},{"date":"2026-12-23","utc":"2026-12-23T17:41:20.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:13:31.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Pearcenator/NemoChonk-Nano-95B-IQ8R-Head-TP4-RAD","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal"]

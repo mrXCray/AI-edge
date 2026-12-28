@@ -270,6 +270,15 @@
       "index": "2023-12-09/README.md",
       "tree": "1ed0d045090ea5986b7c2a9c6fad2abf0e61d6c4"
     },
+    "2023-12-11": {
+      "n": 1,
+      "lora": 0,
+      "nsfw": 0,
+      "existing": 0,
+      "duplicates": 0,
+      "index": "2023-12-11/README.md",
+      "tree": "086d3b5756d34129ec36c4c2c30ac4208e5f5bf9"
+    },
     "2023-12-12": {
       "n": 2,
       "lora": 0,
@@ -278,6 +287,15 @@
       "duplicates": 0,
       "index": "2023-12-12/README.md",
       "tree": "66f633ffc82c7dafe977f28c7700b571cdd31cf1"
+    },
+    "2023-12-18": {
+      "n": 1,
+      "lora": 0,
+      "nsfw": 0,
+      "existing": 0,
+      "duplicates": 0,
+      "index": "2023-12-18/README.md",
+      "tree": "58f1d981280c2f66e838be3b80d2c2f6278d95f2"
     },
     "2024-01-06": {
       "n": 1,
@@ -775,7 +793,7 @@
       "tree": "bdb85fc8d25d7945ac5fdc3e7e18bc5a8e4173b7"
     },
     "2024-10-15": {
-      "n": 2,
+      "n": 3,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -856,7 +874,7 @@
       "tree": "683301e8d084af003d757045673c681b9c995770"
     },
     "2024-10-27": {
-      "n": 1,
+      "n": 2,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -874,7 +892,7 @@
       "tree": "163b2f39209a927f06fc60f2c89d0550476b7685"
     },
     "2024-10-30": {
-      "n": 5,
+      "n": 6,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -890,6 +908,15 @@
       "duplicates": 0,
       "index": "2024-10-31/README.md",
       "tree": "efae48f0679306ba36e3da2c5e728945df402a95"
+    },
+    "2024-11-02": {
+      "n": 2,
+      "lora": 0,
+      "nsfw": 0,
+      "existing": 0,
+      "duplicates": 0,
+      "index": "2024-11-02/README.md",
+      "tree": "fcc4091484a91284cd9550241390589b8fa6ebb5"
     },
     "2024-11-07": {
       "n": 4,
@@ -1180,7 +1207,7 @@
       "tree": "5cc3a753225144b6f9a538f71eb994baabd6de07"
     },
     "2025-01-07": {
-      "n": 2,
+      "n": 3,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -1216,7 +1243,7 @@
       "tree": "bfacd99147cb9560e11afa7fc7260970fbb9636a"
     },
     "2025-01-12": {
-      "n": 1,
+      "n": 2,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -1225,7 +1252,7 @@
       "tree": "f44d2d542c0b05d7da6d980d4e2ab3fdec801b06"
     },
     "2025-01-13": {
-      "n": 3,
+      "n": 4,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -1243,7 +1270,7 @@
       "tree": "627c92e5b3627d9e1133bcb57a6fe096976b1483"
     },
     "2025-01-17": {
-      "n": 10,
+      "n": 11,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -1252,7 +1279,7 @@
       "tree": "aaa68299a5506c755adec9d85b55e03de7b9f20a"
     },
     "2025-01-18": {
-      "n": 13,
+      "n": 14,
       "lora": 0,
       "nsfw": 1,
       "existing": 0,
@@ -1270,7 +1297,7 @@
       "tree": "135c91aeb7b416351138f9e9043e3b4c1585afc0"
     },
     "2025-01-20": {
-      "n": 2,
+      "n": 3,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -1927,7 +1954,7 @@
       "tree": "b9a8e0832e712df5aaf4c496bc406e71dfacdc78"
     },
     "2025-04-11": {
-      "n": 10,
+      "n": 11,
       "lora": 0,
       "nsfw": 1,
       "existing": 0,
@@ -1981,7 +2008,7 @@
       "tree": "02bcf92ee620bc41d00028790c84a9f878c13f24"
     },
     "2025-04-17": {
-      "n": 7,
+      "n": 8,
       "lora": 1,
       "nsfw": 0,
       "existing": 0,
@@ -2017,7 +2044,7 @@
       "tree": "e2115a584c8260202a3716b615330461d88b40bd"
     },
     "2025-04-21": {
-      "n": 23,
+      "n": 24,
       "lora": 3,
       "nsfw": 0,
       "existing": 0,
@@ -2278,7 +2305,7 @@
       "tree": "78b65b40c57a5e3351d17773044d39c6f30993d0"
     },
     "2025-05-22": {
-      "n": 7,
+      "n": 8,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -3043,7 +3070,7 @@
       "tree": "48b8015b7fc036a3f42c25ee3bdc2324965d8364"
     },
     "2025-08-23": {
-      "n": 2,
+      "n": 3,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -3430,7 +3457,7 @@
       "tree": "e2eae222439aab7eb2aa55da59a7728d72552931"
     },
     "2025-10-09": {
-      "n": 7,
+      "n": 10,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -3502,7 +3529,7 @@
       "tree": "a54ab77b8b5c69996ace229ef38fd6fa27b7a286"
     },
     "2025-10-19": {
-      "n": 3,
+      "n": 4,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -3826,7 +3853,7 @@
       "tree": "77ab1b86e99e001790a2076219353f40ecf3bfd0"
     },
     "2025-12-07": {
-      "n": 3,
+      "n": 4,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -3871,7 +3898,7 @@
       "tree": "e089d7ce5ce6344e09f435404bea939578050e6b"
     },
     "2025-12-12": {
-      "n": 2,
+      "n": 3,
       "lora": 1,
       "nsfw": 0,
       "existing": 0,
@@ -4069,7 +4096,7 @@
       "tree": "fcb8676ef5ac5dca68afb363dae0163449833ce1"
     },
     "2026-01-07": {
-      "n": 3,
+      "n": 4,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -4114,7 +4141,7 @@
       "tree": "e95e1adf3e47f59ab30933064ee37a8a962c782b"
     },
     "2026-01-12": {
-      "n": 7,
+      "n": 8,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -4240,7 +4267,7 @@
       "tree": "41001bc87ae8ccad201c7ec2c778ab12f63f858b"
     },
     "2026-01-28": {
-      "n": 1,
+      "n": 2,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -4285,7 +4312,7 @@
       "tree": "72c18ab3bfa1343f295576effe0bb3e20cdd5740"
     },
     "2026-02-03": {
-      "n": 5,
+      "n": 6,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -4321,7 +4348,7 @@
       "tree": "b63cb4da27877908d78898b640b6e35fd6e333a0"
     },
     "2026-02-07": {
-      "n": 1,
+      "n": 2,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -4618,7 +4645,7 @@
       "tree": "f5119b3022ac839b44711a6e513e48d64e9d407a"
     },
     "2026-03-13": {
-      "n": 1,
+      "n": 2,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -4726,7 +4753,7 @@
       "tree": "864c8faf3cf6cc2bed93beacb130ea8a08041655"
     },
     "2026-03-25": {
-      "n": 4,
+      "n": 8,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -4807,7 +4834,7 @@
       "tree": "b4fee078c94489477fd9c633e770c206aac1da7d"
     },
     "2026-04-03": {
-      "n": 27,
+      "n": 28,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -4861,7 +4888,7 @@
       "tree": "b4d0bf43703463383830d70ae7c71ab6457c44b5"
     },
     "2026-04-09": {
-      "n": 7,
+      "n": 8,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -4888,7 +4915,7 @@
       "tree": "4d0536d6d404afc8513a0f9859fcf59c2870b12f"
     },
     "2026-04-12": {
-      "n": 7,
+      "n": 9,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -4897,7 +4924,7 @@
       "tree": "7c0057ce81873d94197d91b30b8cc508c24c93ae"
     },
     "2026-04-13": {
-      "n": 1,
+      "n": 2,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -4996,7 +5023,7 @@
       "tree": "984a7119c6e9261cf4fa15150839129b8e371caa"
     },
     "2026-04-24": {
-      "n": 27,
+      "n": 29,
       "lora": 1,
       "nsfw": 0,
       "existing": 0,
@@ -5014,7 +5041,7 @@
       "tree": "c678a92e4c6710560f1dc29cd40e15aed027b7fa"
     },
     "2026-04-26": {
-      "n": 20,
+      "n": 21,
       "lora": 1,
       "nsfw": 0,
       "existing": 0,
@@ -5023,7 +5050,7 @@
       "tree": "6261eca0f98cc4b2ab306e487fd67bd2e930ce01"
     },
     "2026-04-27": {
-      "n": 17,
+      "n": 18,
       "lora": 1,
       "nsfw": 0,
       "existing": 0,
@@ -5032,7 +5059,7 @@
       "tree": "9fb48578260b97422d4a6f4cf2602ebc98d78f6d"
     },
     "2026-04-28": {
-      "n": 6,
+      "n": 7,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -5086,7 +5113,7 @@
       "tree": "8ccfb7d93ea658f0c8bfa960ed72b446bb5eb35e"
     },
     "2026-05-04": {
-      "n": 2,
+      "n": 3,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -5113,7 +5140,7 @@
       "tree": "37efcaef494d4e43373cc17c6877584c32cc1519"
     },
     "2026-05-07": {
-      "n": 42,
+      "n": 45,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -5176,7 +5203,7 @@
       "tree": "a18e13076cfaf4ffe795355daf2b404e8a4ffffd"
     },
     "2026-05-14": {
-      "n": 7,
+      "n": 9,
       "lora": 3,
       "nsfw": 0,
       "existing": 0,
@@ -5329,7 +5356,7 @@
       "tree": "b09ae10bbf6c44a570d0cb1ae8499738f75e42b2"
     },
     "2026-06-01": {
-      "n": 7,
+      "n": 8,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -5419,7 +5446,7 @@
       "tree": "2b98e70c5045a5b22499564620c9d21a5fd5a09d"
     },
     "2026-06-11": {
-      "n": 25,
+      "n": 30,
       "lora": 1,
       "nsfw": 0,
       "existing": 0,
@@ -5482,7 +5509,7 @@
       "tree": "80c55acf55b8a07598289abf4cc583720491ce4e"
     },
     "2026-06-18": {
-      "n": 25,
+      "n": 27,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -5527,7 +5554,7 @@
       "tree": "3cc3aa99ae8e7ec1661d77d30eb3d1fadb3f68ad"
     },
     "2026-06-23": {
-      "n": 17,
+      "n": 18,
       "lora": 1,
       "nsfw": 0,
       "existing": 0,
@@ -5590,7 +5617,7 @@
       "tree": "9a637fe993e7c8c1546d3dae035c00f795aa9036"
     },
     "2026-06-30": {
-      "n": 17,
+      "n": 18,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -5671,8 +5698,8 @@
       "tree": "6957427c33aa7d9a9119b2702dcda75f71b1f743"
     },
     "2026-07-09": {
-      "n": 15,
-      "lora": 2,
+      "n": 16,
+      "lora": 3,
       "nsfw": 0,
       "existing": 0,
       "duplicates": 0,
@@ -5680,7 +5707,7 @@
       "tree": "8a88c726c3c555af9e27103212c93dfc10f49ead"
     },
     "2026-07-10": {
-      "n": 12,
+      "n": 13,
       "lora": 3,
       "nsfw": 0,
       "existing": 0,
@@ -5689,7 +5716,7 @@
       "tree": "64a23d813e548cba95aab5b401329201b7d4679a"
     },
     "2026-07-11": {
-      "n": 26,
+      "n": 27,
       "lora": 9,
       "nsfw": 0,
       "existing": 0,
@@ -5761,7 +5788,7 @@
       "tree": "d20d44f4c738c579d557b93a8d3ab56da7184a58"
     },
     "2026-07-19": {
-      "n": 18,
+      "n": 20,
       "lora": 1,
       "nsfw": 0,
       "existing": 0,
@@ -5779,8 +5806,8 @@
       "tree": "c77be3c2b2e69e12caf23dbb08e8eafe65e1f4b9"
     },
     "2026-07-21": {
-      "n": 5,
-      "lora": 0,
+      "n": 6,
+      "lora": 1,
       "nsfw": 0,
       "existing": 0,
       "duplicates": 0,
@@ -5797,8 +5824,8 @@
       "tree": "5f7d371e55618d50be9eb7ce0e20753c995d0ee2"
     },
     "2026-07-23": {
-      "n": 7,
-      "lora": 1,
+      "n": 8,
+      "lora": 2,
       "nsfw": 0,
       "existing": 0,
       "duplicates": 0,
@@ -5878,7 +5905,7 @@
       "tree": "b187700297712900a9dc2ccb69c3648ea89338fb"
     },
     "2026-08-01": {
-      "n": 296,
+      "n": 297,
       "lora": 1,
       "nsfw": 0,
       "existing": 0,
@@ -5932,7 +5959,7 @@
       "tree": "a6a0addeaf25327d47ab8e2a517d0137161ce495"
     },
     "2026-08-07": {
-      "n": 68,
+      "n": 69,
       "lora": 3,
       "nsfw": 0,
       "existing": 0,
@@ -5941,7 +5968,7 @@
       "tree": "d7ad69ccffc4017a4fed51224528aab9a07c0d6c"
     },
     "2026-08-08": {
-      "n": 7,
+      "n": 8,
       "lora": 1,
       "nsfw": 0,
       "existing": 0,
@@ -6022,7 +6049,7 @@
       "tree": "fbb2be47e435e76e9fe425f136082a334cec7170"
     },
     "2026-08-17": {
-      "n": 48,
+      "n": 49,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -6067,7 +6094,7 @@
       "tree": "cf36db7f43717d376b7abd6e60835d3ff0fed999"
     },
     "2026-08-22": {
-      "n": 28,
+      "n": 30,
       "lora": 1,
       "nsfw": 0,
       "existing": 0,
@@ -6103,7 +6130,7 @@
       "tree": "68c5ce83aea956e4abd9c50dd638129033a7ba67"
     },
     "2026-08-26": {
-      "n": 64,
+      "n": 65,
       "lora": 15,
       "nsfw": 0,
       "existing": 0,
@@ -6211,7 +6238,7 @@
       "tree": "d2040cab7a8682ea4143602b4264ed04c27b81be"
     },
     "2026-09-07": {
-      "n": 25,
+      "n": 26,
       "lora": 2,
       "nsfw": 0,
       "existing": 0,
@@ -6220,7 +6247,7 @@
       "tree": "fa0d5c050f59bec07382becfabf272107cfabd60"
     },
     "2026-09-08": {
-      "n": 16,
+      "n": 17,
       "lora": 3,
       "nsfw": 0,
       "existing": 0,
@@ -6229,7 +6256,7 @@
       "tree": "bb1c7775e0de0dfb000771d52647f592f91bf1b5"
     },
     "2026-09-09": {
-      "n": 16,
+      "n": 17,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -6238,7 +6265,7 @@
       "tree": "7e4646104f666d84bfc555c77a53723f9f8a9659"
     },
     "2026-09-10": {
-      "n": 10,
+      "n": 11,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -6247,7 +6274,7 @@
       "tree": "78fb5cd4197be954ac06779ed38b5ae0d158b5b7"
     },
     "2026-09-11": {
-      "n": 23,
+      "n": 24,
       "lora": 2,
       "nsfw": 0,
       "existing": 0,
@@ -6310,7 +6337,7 @@
       "tree": "e15bf06380e44e5ecbbeb2c1463af0081a6f0566"
     },
     "2026-09-18": {
-      "n": 28,
+      "n": 29,
       "lora": 0,
       "nsfw": 0,
       "existing": 0,
@@ -6382,7 +6409,7 @@
       "index": "2026-09-25/README.md"
     },
     "2026-09-26": {
-      "n": 3198,
+      "n": 3203,
       "existing": 5,
       "duplicates": 735,
       "lora": 263,
@@ -6391,10 +6418,10 @@
       "index": "2026-09-26/README.md"
     },
     "2026-09-27": {
-      "n": 3170,
+      "n": 3172,
       "existing": 11,
       "duplicates": 860,
-      "lora": 262,
+      "lora": 263,
       "nsfw": 8,
       "tree": "fe8cd1832bcc91a864b126203950b37a5cbce54e",
       "index": "2026-09-27/README.md"
@@ -6445,7 +6472,7 @@
       "index": "2026-10-02/README.md"
     },
     "2026-10-03": {
-      "n": 3288,
+      "n": 3289,
       "existing": 8,
       "duplicates": 675,
       "lora": 223,
@@ -6481,7 +6508,7 @@
       "index": "2026-10-06/README.md"
     },
     "2026-10-07": {
-      "n": 3908,
+      "n": 3909,
       "existing": 17,
       "duplicates": 1225,
       "lora": 302,
@@ -6508,7 +6535,7 @@
       "index": "2026-10-09/README.md"
     },
     "2026-10-10": {
-      "n": 3161,
+      "n": 3162,
       "existing": 8,
       "duplicates": 1618,
       "lora": 214,
@@ -6517,7 +6544,7 @@
       "index": "2026-10-10/README.md"
     },
     "2026-10-11": {
-      "n": 3412,
+      "n": 3414,
       "existing": 11,
       "duplicates": 1615,
       "lora": 238,
@@ -6535,7 +6562,7 @@
       "index": "2026-10-12/README.md"
     },
     "2026-10-13": {
-      "n": 3986,
+      "n": 3987,
       "existing": 16,
       "duplicates": 1858,
       "lora": 338,
@@ -6553,7 +6580,7 @@
       "index": "2026-10-14/README.md"
     },
     "2026-10-15": {
-      "n": 4241,
+      "n": 4253,
       "existing": 26,
       "duplicates": 1610,
       "lora": 234,
@@ -6562,7 +6589,7 @@
       "index": "2026-10-15/README.md"
     },
     "2026-10-16": {
-      "n": 3483,
+      "n": 3486,
       "existing": 13,
       "duplicates": 1550,
       "lora": 251,
@@ -6571,7 +6598,7 @@
       "index": "2026-10-16/README.md"
     },
     "2026-10-17": {
-      "n": 3250,
+      "n": 3253,
       "existing": 12,
       "duplicates": 1134,
       "lora": 311,
@@ -6580,7 +6607,7 @@
       "index": "2026-10-17/README.md"
     },
     "2026-10-18": {
-      "n": 3661,
+      "n": 3665,
       "existing": 11,
       "duplicates": 1074,
       "lora": 270,
@@ -6589,7 +6616,7 @@
       "index": "2026-10-18/README.md"
     },
     "2026-10-19": {
-      "n": 3528,
+      "n": 3530,
       "existing": 7,
       "duplicates": 1521,
       "lora": 246,
@@ -6625,7 +6652,7 @@
       "index": "2026-10-22/README.md"
     },
     "2026-10-23": {
-      "n": 3611,
+      "n": 3612,
       "existing": 13,
       "duplicates": 764,
       "lora": 294,
@@ -6634,7 +6661,7 @@
       "index": "2026-10-23/README.md"
     },
     "2026-10-24": {
-      "n": 3475,
+      "n": 3476,
       "existing": 18,
       "duplicates": 1066,
       "lora": 212,
@@ -6643,7 +6670,7 @@
       "index": "2026-10-24/README.md"
     },
     "2026-10-25": {
-      "n": 3067,
+      "n": 3068,
       "existing": 12,
       "duplicates": 1103,
       "lora": 266,
@@ -6652,7 +6679,7 @@
       "index": "2026-10-25/README.md"
     },
     "2026-10-26": {
-      "n": 3286,
+      "n": 3287,
       "existing": 13,
       "duplicates": 1248,
       "lora": 277,
@@ -6661,7 +6688,7 @@
       "index": "2026-10-26/README.md"
     },
     "2026-10-27": {
-      "n": 3671,
+      "n": 3672,
       "existing": 22,
       "duplicates": 1136,
       "lora": 241,
@@ -6697,7 +6724,7 @@
       "index": "2026-10-30/README.md"
     },
     "2026-10-31": {
-      "n": 3169,
+      "n": 3170,
       "existing": 14,
       "duplicates": 829,
       "lora": 245,
@@ -6715,7 +6742,7 @@
       "index": "2026-11-01/README.md"
     },
     "2026-11-02": {
-      "n": 3388,
+      "n": 3389,
       "existing": 28,
       "duplicates": 837,
       "lora": 249,
@@ -6787,7 +6814,7 @@
       "index": "2026-11-09/README.md"
     },
     "2026-11-10": {
-      "n": 3366,
+      "n": 3371,
       "existing": 33,
       "duplicates": 487,
       "lora": 282,
@@ -6904,16 +6931,16 @@
       "index": "2026-11-22/README.md"
     },
     "2026-11-23": {
-      "n": 7314,
+      "n": 7315,
       "existing": 12,
       "duplicates": 452,
-      "lora": 268,
+      "lora": 269,
       "nsfw": 3,
       "tree": "eeeef8ab7e145ed2c8263b7b82e486d60384afe1",
       "index": "2026-11-23/README.md"
     },
     "2026-11-24": {
-      "n": 7596,
+      "n": 7597,
       "existing": 10,
       "duplicates": 335,
       "lora": 241,
@@ -6922,7 +6949,7 @@
       "index": "2026-11-24/README.md"
     },
     "2026-11-25": {
-      "n": 3744,
+      "n": 3745,
       "existing": 20,
       "duplicates": 315,
       "lora": 321,
@@ -6931,7 +6958,7 @@
       "index": "2026-11-25/README.md"
     },
     "2026-11-26": {
-      "n": 3723,
+      "n": 3724,
       "existing": 21,
       "duplicates": 169,
       "lora": 409,
@@ -6976,7 +7003,7 @@
       "index": "2026-11-30/README.md"
     },
     "2026-12-01": {
-      "n": 3756,
+      "n": 3757,
       "existing": 17,
       "duplicates": 251,
       "lora": 390,
@@ -7003,7 +7030,7 @@
       "index": "2026-12-03/README.md"
     },
     "2026-12-04": {
-      "n": 4001,
+      "n": 4002,
       "existing": 56,
       "duplicates": 162,
       "lora": 249,
@@ -7012,7 +7039,7 @@
       "index": "2026-12-04/README.md"
     },
     "2026-12-05": {
-      "n": 3706,
+      "n": 3707,
       "existing": 24,
       "duplicates": 192,
       "lora": 290,
@@ -7021,7 +7048,7 @@
       "index": "2026-12-05/README.md"
     },
     "2026-12-06": {
-      "n": 3271,
+      "n": 3274,
       "existing": 23,
       "duplicates": 162,
       "lora": 266,
@@ -7039,7 +7066,7 @@
       "index": "2026-12-07/README.md"
     },
     "2026-12-08": {
-      "n": 4286,
+      "n": 4289,
       "existing": 32,
       "duplicates": 188,
       "lora": 304,
@@ -7066,7 +7093,7 @@
       "index": "2026-12-10/README.md"
     },
     "2026-12-11": {
-      "n": 3800,
+      "n": 3803,
       "existing": 30,
       "duplicates": 251,
       "lora": 387,
@@ -7084,7 +7111,7 @@
       "index": "2026-12-12/README.md"
     },
     "2026-12-13": {
-      "n": 3798,
+      "n": 3800,
       "existing": 25,
       "duplicates": 81,
       "lora": 377,
@@ -7093,7 +7120,7 @@
       "index": "2026-12-13/README.md"
     },
     "2026-12-14": {
-      "n": 4382,
+      "n": 4384,
       "existing": 14,
       "duplicates": 131,
       "lora": 432,
@@ -7102,7 +7129,7 @@
       "index": "2026-12-14/README.md"
     },
     "2026-12-15": {
-      "n": 4584,
+      "n": 4586,
       "existing": 24,
       "duplicates": 239,
       "lora": 373,
@@ -7111,16 +7138,16 @@
       "index": "2026-12-15/README.md"
     },
     "2026-12-16": {
-      "n": 3945,
+      "n": 3947,
       "existing": 9,
       "duplicates": 177,
-      "lora": 341,
+      "lora": 342,
       "nsfw": 2,
       "tree": "1b47bc752b9074a0dd4058b408d0b8b6a5a3fac7",
       "index": "2026-12-16/README.md"
     },
     "2026-12-17": {
-      "n": 3855,
+      "n": 3858,
       "existing": 29,
       "duplicates": 217,
       "lora": 441,
@@ -7129,16 +7156,16 @@
       "index": "2026-12-17/README.md"
     },
     "2026-12-18": {
-      "n": 3759,
+      "n": 3766,
       "existing": 29,
       "duplicates": 250,
-      "lora": 280,
+      "lora": 281,
       "nsfw": 6,
       "tree": "576d17b1fb3485a94c3bd2a4dd2ea9b09461fde6",
       "index": "2026-12-18/README.md"
     },
     "2026-12-19": {
-      "n": 3535,
+      "n": 3539,
       "existing": 170,
       "duplicates": 172,
       "lora": 325,
@@ -7147,8 +7174,8 @@
       "index": "2026-12-19/README.md"
     },
     "2026-12-20": {
-      "n": 3939,
-      "lora": 284,
+      "n": 3942,
+      "lora": 286,
       "nsfw": 2,
       "existing": 0,
       "duplicates": 61,
@@ -7156,7 +7183,7 @@
       "tree": "854ec60b6b4a8572b3bfffd2782a66576cade662"
     },
     "2026-12-21": {
-      "n": 4171,
+      "n": 4174,
       "lora": 382,
       "nsfw": 13,
       "existing": 0,
@@ -7165,7 +7192,7 @@
       "tree": "07f762d95d8a7d1ea089d034bd12cf6973de7663"
     },
     "2026-12-22": {
-      "n": 4324,
+      "n": 4327,
       "lora": 483,
       "nsfw": 8,
       "existing": 0,
@@ -7174,8 +7201,8 @@
       "tree": "ef4443fbff6d4d2283e4d62bfd5915822c129ed1"
     },
     "2026-12-23": {
-      "n": 4514,
-      "lora": 485,
+      "n": 4515,
+      "lora": 486,
       "nsfw": 6,
       "existing": 0,
       "duplicates": 105,
@@ -7183,8 +7210,8 @@
       "tree": "3318c656deb2416f2fb796b1509380f57dbf1d29"
     },
     "2026-12-24": {
-      "n": 4119,
-      "lora": 303,
+      "n": 4162,
+      "lora": 304,
       "nsfw": 7,
       "existing": 0,
       "duplicates": 129,
@@ -7192,8 +7219,8 @@
       "tree": "8222c1d94cd3c001bc3f7868bcd734a1897edaab"
     },
     "2026-12-25": {
-      "n": 3314,
-      "lora": 243,
+      "n": 3322,
+      "lora": 246,
       "nsfw": 8,
       "existing": 0,
       "duplicates": 82,
@@ -7201,8 +7228,8 @@
       "tree": "60924f6af6d8a9a6fb8a529c27ceede2a8ca0ed3"
     },
     "2026-12-26": {
-      "n": 3099,
-      "lora": 266,
+      "n": 3114,
+      "lora": 267,
       "nsfw": 8,
       "existing": 0,
       "duplicates": 100,
@@ -7210,24 +7237,24 @@
       "tree": "49aa3da1146ca6b3ddf2ae49d346f10aec53f1fd"
     },
     "2026-12-27": {
-      "n": 1883,
-      "lora": 142,
-      "nsfw": 3,
+      "n": 3301,
+      "lora": 275,
+      "nsfw": 6,
       "existing": 0,
-      "duplicates": 65,
+      "duplicates": 83,
       "index": "2026-12-27/README.md",
       "tree": "299be0c28fab21c2846a386d7bdfd1d3dfbb3f7b"
     }
   },
-  "unique": 347612,
-  "read": 409378,
-  "filtered": 0,
-  "rev": "105fa640d721128d55fef57aace7de05c4a00412",
-  "new": 358823,
+  "unique": 348885,
+  "read": 410859,
+  "filtered": 38,
+  "rev": "b44b854dc65bbdb89a5ff69e832c501de4fde6f4",
+  "new": 360484,
   "preexisting": 2009,
-  "direct": 358823,
+  "direct": 360484,
   "format": "markdown",
-  "resume_utc": "2026-12-27T12:00:00Z",
+  "resume_utc": "2026-12-27T21:00:00Z",
   "additional_watcher": 14,
   "w52": {
     "before": 89,
@@ -7250,5 +7277,26 @@
     "new_nsfw": 68,
     "gh_files": 160,
     "new_csv": 159
+  },
+  "w52_late": {
+    "gh_rows": 1443,
+    "carry": 38,
+    "gh_ids": 1425,
+    "gh_overlap": 152,
+    "createdAt": 1402,
+    "both": 1252,
+    "lastModified": 2820,
+    "api_only_new": 150,
+    "updates_only": 1602,
+    "watcher_ids": 0,
+    "unresolved": 0,
+    "ids": 3145,
+    "existing": 1484,
+    "extended": 1375,
+    "new": 1661,
+    "new_lora": 148,
+    "new_nsfw": 3,
+    "gh_files": 9,
+    "new_csv": 9
   }
 }

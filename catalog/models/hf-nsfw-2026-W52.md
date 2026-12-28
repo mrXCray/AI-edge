@@ -104,3 +104,9 @@ tags:
 - [yaoo-xiao/flux-dev-malestyle-lora](../../_llms/hf/2026-12-26/8d/yaoo-xiao--flux-dev-malestyle-lora/index.md) · создан 2026-12-26
 - [yaoo-xiao/flux-dev-malestyle-lora-v2](../../_llms/hf/2026-12-26/4a/yaoo-xiao--flux-dev-malestyle-lora-v2/index.md) · создан 2026-12-26
 - [yunlishangu/Moss-image-nsfw-uncensored-lora](../../_llms/hf/2026-12-24/98/yunlishangu--moss-image-nsfw-uncensored-lora/index.md) · создан 2026-12-24
+
+## Поздняя сверка
+
+- [Gabrielllalaaa/Moss-image-nsfw-uncensored-lora](../../_llms/hf/2026-12-27/70/gabrielllalaaa--moss-image-nsfw-uncensored-lora/index.md) · создан 2026-12-27
+- [mradermacher/Spiced-Musings-30B-GGUF](../../_llms/hf/2026-12-27/a0/mradermacher--spiced-musings-30b-gguf/index.md) · создан 2026-12-27
+- [mradermacher/Spiced-Musings-30B-i1-GGUF](../../_llms/hf/2026-12-27/c0/mradermacher--spiced-musings-30b-i1-gguf/index.md) · создан 2026-12-27

@@ -23,3 +23,7 @@ date: '2025-10-19'
 - [DevQuasar/inference-net.Schematron-3B-GGUF](be/devquasar--inference-net.schematron-3b-gguf/index.md)
 - [DevQuasar/inference-net.Schematron-8B-GGUF](27/devquasar--inference-net.schematron-8b-gguf/index.md)
 - [PandeyPrateek057/Llama3-Tattva-AI](fc/pandeyprateek057--llama3-tattva-ai/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [yoinked/wan-22-experiments](50/yoinked--wan-22-experiments/index.md)

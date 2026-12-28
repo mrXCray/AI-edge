@@ -3320,3 +3320,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [wallawalla47/Ornith-1.5-122B-UNCENSORED-NVFP4-Infernix](0b/wallawalla47--ornith-1.5-122b-uncensored-nvfp4-infernix/index.md)
 - [waveshaker/loras](88/waveshaker--loras/index.md) · LORA
 - [xv0y5ncu/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GLQ-trellis-3inst-3bpw](b0/xv0y5ncu--nvidia-nemotron-3.5-lightning-30b-a3b-glq-trellis-3inst-3bpw/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [muacha/pi05_franka_relative_10hz](13/muacha--pi05_franka_relative_10hz/index.md)

@@ -22,3 +22,7 @@ date: '2025-08-23'
 
 - [Bekhouche/DAN-STR](76/bekhouche--dan-str/index.md)
 - [Bekhouche/MORAN-STR](2a/bekhouche--moran-str/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [dhgottesman/LMEnt-1B-1E](a9/dhgottesman--lment-1b-1e/index.md)

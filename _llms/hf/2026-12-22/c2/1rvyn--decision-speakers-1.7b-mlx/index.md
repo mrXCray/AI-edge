@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors"]
 base_model: "PolyAI/Dialog-DCN-1-1.7B"
 license: "apache-2.0"
-history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T12:27:08.000Z"}]
+history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T12:27:08.000Z"},{"date":"2026-12-27","utc":"2026-12-27T13:14:26.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/1rvyn/Decision-Speakers-1.7B-MLX","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-22T13-19-46-438501Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

@@ -3517,3 +3517,9 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [MedMLX/medsam2-ct-lesion-mlx](c0/medmlx--medsam2-ct-lesion-mlx/index.md)
 - [MedMLX/mlx-generate-ctmr](f5/medmlx--mlx-generate-ctmr/index.md)
 - [MedMLX/nnunet-pancreas-mlx](da/medmlx--nnunet-pancreas-mlx/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 3 новых карточек
+
+- [rockmatrix-ai/EdgeRock-4B-FP8](34/rockmatrix-ai--edgerock-4b-fp8/index.md)
+- [rockmatrix-ai/EdgeRock-4B-INT8](8e/rockmatrix-ai--edgerock-4b-int8/index.md)
+- [rockmatrix-ai/EdgeRock-4B-NF4](33/rockmatrix-ai--edgerock-4b-nf4/index.md)

@@ -37,3 +37,7 @@ date: '2026-04-27'
 - [zoarag/kyameron](1c/zoarag--kyameron/index.md)
 - [zoarag/RedactedPaws](59/zoarag--redactedpaws/index.md)
 - [zoarag/xd696969](b5/zoarag--xd696969/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [zoarag/SCSI_IDE](0b/zoarag--scsi_ide/index.md)

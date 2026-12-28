@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: null
 license: null
-history: [{"date":"2025-09-06","event":"repository_created","utc":"2025-09-06T09:33:27.000Z"},{"date":"2026-12-26","utc":"2026-12-26T14:15:48.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2025-09-06","event":"repository_created","utc":"2025-09-06T09:33:27.000Z"},{"date":"2026-12-26","utc":"2026-12-26T14:15:48.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T14:15:49.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/reaperdoesntknow/Mini-oss-0.6b","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

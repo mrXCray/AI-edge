@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["onnx"]
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2023-12-12","event":"repository_created","utc":"2023-12-12T10:38:23.000Z"},{"date":"2026-12-27","utc":"2026-12-27T01:39:48.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2023-12-12","event":"repository_created","utc":"2023-12-12T10:38:23.000Z"},{"date":"2026-12-27","utc":"2026-12-27T01:39:48.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T20:34:29.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/k2-fsa/sherpa-onnx-zipformer-gigaspeech-2023-12-12","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "mlx-community/Muse-Glimmer-30B-bf16"
 license: "other"
-history: [{"date":"2026-08-12","event":"repository_created","utc":"2026-08-12T22:06:24.000Z"},{"date":"2026-12-27","utc":"2026-12-27T11:05:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-08-12","event":"repository_created","utc":"2026-08-12T22:06:24.000Z"},{"date":"2026-12-27","utc":"2026-12-27T11:05:02.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:06:51.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/divinetribe/Muse-Glimmer-30B-Abliterated-MM-bf16","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal","weights"]

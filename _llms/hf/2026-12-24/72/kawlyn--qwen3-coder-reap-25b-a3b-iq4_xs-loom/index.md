@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "bartowski/cerebras_Qwen3-Coder-REAP-25B-A3B-GGUF"
 license: "mit"
-history: [{"date":"2026-12-24","event":"repository_created","utc":"2026-12-24T20:54:57.000Z"},{"date":"2026-12-26","utc":"2026-12-26T09:03:14.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-24","event":"repository_created","utc":"2026-12-24T20:54:57.000Z"},{"date":"2026-12-26","utc":"2026-12-26T09:03:14.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:18:12.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Kawlyn/qwen3-coder-reap-25b-a3b-iq4_xs-loom","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-24T21-20-52-787155Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["safetensors","gguf"]
 base_model: "Qwen/Qwen3.5-4B"
 license: "apache-2.0"
-history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T23:37:13.000Z"},{"date":"2026-12-27","utc":"2026-12-27T11:55:15.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-06","event":"repository_created","utc":"2026-12-06T23:37:13.000Z"},{"date":"2026-12-27","utc":"2026-12-27T11:55:15.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T16:50:21.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/wew571/Qwen3.5-4B-Eagle3-Live-Trans","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

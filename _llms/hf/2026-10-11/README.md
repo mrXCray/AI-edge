@@ -3444,3 +3444,8 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [WaveCut/gemma-4-26B-A4B-it-QAT-Q4_0-MTP-NInfer-all](5b/wavecut--gemma-4-26b-a4b-it-qat-q4_0-mtp-ninfer-all/index.md)
 - [WaveCut/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP-NInfer-all](18/wavecut--gemma4-26b-a4b-qat-uncensored-hauhaucs-balanced-mtp-ninfer-all/index.md)
 - [Xnhyacinth/LongWorld-Checkpoints](f4/xnhyacinth--longworld-checkpoints/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 2 новых карточек
+
+- [MarcoBraga/Replicability_RankLLaMA](b7/marcobraga--replicability_rankllama/index.md)
+- [paranke/vesuvius-814-841-9b-resunet-studio-thin15-w96-20261011](99/paranke--vesuvius-814-841-9b-resunet-studio-thin15-w96-20261011/index.md)

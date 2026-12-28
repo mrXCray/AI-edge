@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["gguf"]
 base_model: "meta-llama/Llama-3.1-8B-Instruct"
 license: "llama3.1"
-history: [{"date":"2026-11-16","event":"repository_created","utc":"2026-11-16T19:49:54.000Z"},{"date":"2026-12-27","utc":"2026-12-27T12:37:15.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-11-16","event":"repository_created","utc":"2026-11-16T19:49:54.000Z"},{"date":"2026-12-27","utc":"2026-12-27T12:37:15.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T14:20:13.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/sam-llm-dev/Llama-3.1-8B-SAM-GGUF","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

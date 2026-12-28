@@ -30,3 +30,7 @@ date: '2026-09-10'
 - [ryaluous/NotASandwhich](63/ryaluous--notasandwhich/index.md)
 - [zoarag/Likesomethinghuge](4b/zoarag--likesomethinghuge/index.md)
 - [zoarag/PurpleWarrior_113](e5/zoarag--purplewarrior_113/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [ryaluous/JS_ONE](6f/ryaluous--js_one/index.md)

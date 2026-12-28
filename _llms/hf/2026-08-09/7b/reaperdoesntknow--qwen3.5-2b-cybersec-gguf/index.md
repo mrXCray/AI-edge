@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "reaperdoesntknow/Qwen3.5-2B-CyberSec"
 license: "apache-2.0"
-history: [{"date":"2026-08-09","event":"repository_created","utc":"2026-08-09T15:45:10.000Z"},{"date":"2026-12-26","utc":"2026-12-26T14:16:20.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-08-09","event":"repository_created","utc":"2026-08-09T15:45:10.000Z"},{"date":"2026-12-26","utc":"2026-12-26T14:16:20.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T14:16:19.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/reaperdoesntknow/Qwen3.5-2B-CyberSec-GGUF","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

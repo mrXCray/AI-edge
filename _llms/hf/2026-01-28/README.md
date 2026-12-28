@@ -21,3 +21,7 @@ date: '2026-01-28'
 ## [Сверка W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
 
 - [csukuangfj2/sherpa-onnx-tts-samples](ad/csukuangfj2--sherpa-onnx-tts-samples/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [suzukimain/AnimeSeg](19/suzukimain--animeseg/index.md)

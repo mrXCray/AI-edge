@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: []
 base_model: "nokeepai/Qwen4-35B-A3B-Unbound"
 license: "apache-2.0"
-history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T21:29:09.000Z"},{"date":"2026-12-25","utc":"2026-12-25T21:00:34.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-22","event":"repository_created","utc":"2026-12-22T21:29:09.000Z"},{"date":"2026-12-25","utc":"2026-12-25T21:00:34.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T20:26:36.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/L3Digital/Qwen4-35B-A3B-Unbound-v2-Q6_K-Basalt-Ada","https://github.com/GHLists/new-huggingface-models/blob/105fa640d721128d55fef57aace7de05c4a00412/data/new-models-2026-12-22T22-20-50-599559Z.csv","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal"]

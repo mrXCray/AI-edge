@@ -7627,3 +7627,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [zerob0192/dl_153](37/zerob0192--dl_153/index.md)
 - [zerob0192/dl_204](e9/zerob0192--dl_204/index.md)
 - [zerob0192/dl_51](08/zerob0192--dl_51/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [Lumonopolis/lipsync-2d](b5/lumonopolis--lipsync-2d/index.md)

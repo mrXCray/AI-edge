@@ -62,3 +62,9 @@ date: '2026-05-07'
 - [zoarag/toghashie441](b5/zoarag--toghashie441/index.md)
 - [zoarag/WhiteCaliberFox](6b/zoarag--whitecaliberfox/index.md)
 - [zoarag/Zessica](9c/zoarag--zessica/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 3 новых карточек
+
+- [ryaluous/Shirowalker](f2/ryaluous--shirowalker/index.md)
+- [zoarag/barairoAI](d8/zoarag--barairoai/index.md)
+- [zoarag/Jackkarate](45/zoarag--jackkarate/index.md)

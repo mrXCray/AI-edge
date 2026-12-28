@@ -25,3 +25,7 @@ date: '2024-10-30'
 - [mradermacher/G2-BigGSHT-27B-2-GGUF](cd/mradermacher--g2-biggsht-27b-2-gguf/index.md)
 - [mradermacher/Gemma-The-Writer-J.GutenBerg-10B-GGUF](fc/mradermacher--gemma-the-writer-j.gutenberg-10b-gguf/index.md)
 - [mradermacher/Swallow-7b-hf-oasst1-21k-ja-alert-preference-2k-ja-g6e-GGUF](c9/mradermacher--swallow-7b-hf-oasst1-21k-ja-alert-preference-2k-ja-g6e-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [mradermacher/llama-3.2-1b-it-medical_master-GGUF](5a/mradermacher--llama-3.2-1b-it-medical_master-gguf/index.md)

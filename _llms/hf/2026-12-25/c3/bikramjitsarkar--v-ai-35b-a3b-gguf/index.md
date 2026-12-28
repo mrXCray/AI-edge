@@ -15,7 +15,7 @@ modalities: {"input":["text","image"],"output":["text"]}
 weights: ["gguf"]
 base_model: "bikramjitsarkar/V-AI-35B-A3B"
 license: "apache-2.0"
-history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T15:34:12.000Z"},{"date":"2026-12-26","utc":"2026-12-26T17:14:55.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-25","event":"repository_created","utc":"2026-12-25T15:34:12.000Z"},{"date":"2026-12-26","utc":"2026-12-26T17:14:55.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T18:32:37.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/bikramjitsarkar/V-AI-35B-A3B-GGUF","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","multimodal","weights"]

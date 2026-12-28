@@ -3437,3 +3437,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [SFRNai/Stigma-AutoComplete-7B-Uncensored-F5.1-Distill](13/sfrnai--stigma-autocomplete-7b-uncensored-f5.1-distill/index.md) · LORA
 - [ThakiCloud/Thaki-KSpeech-KO-30B-A4B-LoRA-v1](a7/thakicloud--thaki-kspeech-ko-30b-a4b-lora-v1/index.md) · LORA
 - [yunussgultekiin/ptbxl-ecg](12/yunussgultekiin--ptbxl-ecg/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [muacha/pi05_franka_relative_10hz_unified](e5/muacha--pi05_franka_relative_10hz_unified/index.md)

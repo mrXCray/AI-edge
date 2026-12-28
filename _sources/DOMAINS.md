@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2026-12-27 в реестре 4581 адресов по 171 доменам. Ссылок с локальным файлом, включая метаданные — 4478. Без файла — 103, из них с ошибкой загрузки — 4. В число адресов входят 2255 исходных CSV из GHLists.
+На 2026-12-28 в реестре 4596 адресов по 171 доменам. Ссылок с локальным файлом, включая метаданные — 4493. Без файла — 103, из них с ошибкой загрузки — 4. В число адресов входят 2264 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -43,7 +43,7 @@ generated_by: domains.py
 | [cdn.prod.website-files.com](cdn.prod.website-files.com.md) | 11 | 11 | 0 | 0 | 0 |
 | [cdn.sanity.io](cdn.sanity.io.md) | 17 | 17 | 0 | 0 | 0 |
 | [civarchive.com](civarchive.com.md) | 1 | 1 | 0 | 0 | 0 |
-| [civitai.com](civitai.com.md) | 43 | 43 | 0 | 0 | 0 |
+| [civitai.com](civitai.com.md) | 49 | 49 | 0 | 0 | 0 |
 | [cloud.google.com](cloud.google.com.md) | 4 | 4 | 0 | 0 | 0 |
 | [cms.jina.ai](cms.jina.ai.md) | 6 | 6 | 0 | 0 | 0 |
 | [cohere.com](cohere.com.md) | 1 | 1 | 0 | 0 | 0 |
@@ -67,7 +67,7 @@ generated_by: domains.py
 | [fieldeffect.com](fieldeffect.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [fosspost.org](fosspost.org.md) | 1 | 1 | 0 | 0 | 0 |
 | [gist.github.com](gist.github.com.md) | 2 | 0 | 0 | 0 | 1 |
-| [github.com](github.com.md) | 2402 | 2356 | 0 | 0 | 45 |
+| [github.com](github.com.md) | 2411 | 2365 | 0 | 0 | 45 |
 | [habr.com](habr.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [habrastorage.org](habrastorage.org.md) | 20 | 20 | 0 | 0 | 0 |
 | [huggingface.co](huggingface.co.md) | 122 | 117 | 0 | 0 | 3 |
@@ -179,7 +179,7 @@ generated_by: domains.py
 | [www.research.google](www.research.google.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.rivista.ai](www.rivista.ai.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.starryhope.com](www.starryhope.com.md) | 6 | 6 | 0 | 0 | 0 |
-| [www.stat.gov.rs](www.stat.gov.rs.md) | 2 | 2 | 0 | 0 | 0 |
+| [www.stat.gov.rs](www.stat.gov.rs.md) | 2 | 2 | 0 | 0 | 1 |
 | [www.tcs.com](www.tcs.com.md) | 2 | 0 | 2 | 0 | 2 |
 | [www.techtimes.com](www.techtimes.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.theweek.in](www.theweek.in.md) | 1 | 1 | 0 | 0 | 0 |
@@ -192,7 +192,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 4581 | 4478 | 4 | 0 | 86 |
+| **Всего** | 4596 | 4493 | 4 | 0 | 87 |
 
 ## Границы учёта
 

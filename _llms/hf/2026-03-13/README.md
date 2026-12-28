@@ -21,3 +21,7 @@ date: '2026-03-13'
 ## [Сверка W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
 
 - [FlagRelease/Qwen3.5-35B-A3B-hygon-FlagOS](72/flagrelease--qwen3.5-35b-a3b-hygon-flagos/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [haelsisy/stock-signal](e2/haelsisy--stock-signal/index.md)

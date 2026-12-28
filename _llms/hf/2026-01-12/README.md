@@ -27,3 +27,7 @@ date: '2026-01-12'
 - [zenlm/zen-reranker-0.6B-GGUF](c6/zenlm--zen-reranker-0.6b-gguf/index.md)
 - [zenlm/zen-reranker-4B-GGUF](9e/zenlm--zen-reranker-4b-gguf/index.md)
 - [zenlm/zen-reranker-8B-GGUF](6e/zenlm--zen-reranker-8b-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [chococka/othermodels](ef/chococka--othermodels/index.md)

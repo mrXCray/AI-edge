@@ -21,3 +21,7 @@ date: '2026-04-13'
 ## [Сверка W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
 
 - [geocketa/FatFan_Enjoyer](1d/geocketa--fatfan_enjoyer/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [invincibleambuj/Ambuj-Tripathi-Llama-3.1-8B-IndianLegal-GGUF](8e/invincibleambuj--ambuj-tripathi-llama-3.1-8b-indianlegal-gguf/index.md)

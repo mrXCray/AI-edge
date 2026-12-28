@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["boxes"]}
 weights: ["pytorch","onnx","safetensors"]
 base_model: null
 license: "cc-by-sa-4.0"
-history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:44:15Z"}]
+history: [{"date":"2026-12-19","event":"repository_created","utc":"2026-12-19T19:44:15Z"},{"date":"2026-12-27","utc":"2026-12-27T15:30:34.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-21"
 sources: ["https://huggingface.co/ai-journey-india/sadak-suraksha-ssdlite","https://github.com/GHLists/new-huggingface-models/blob/c96175b40c74f97511b673d30386512529370b83/data/new-models-2026-12-19T20-19-33-52012Z.csv"]
 tags: ["models","catalog","weights"]

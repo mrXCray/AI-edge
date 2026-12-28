@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-04-14","event":"repository_created","utc":"2026-04-14T03:25:49.000Z"},{"date":"2026-12-23","utc":"2026-12-23T08:45:56.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-04-14","event":"repository_created","utc":"2026-04-14T03:25:49.000Z"},{"date":"2026-12-23","utc":"2026-12-23T08:45:56.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T18:01:06.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/zoarag/bedri","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

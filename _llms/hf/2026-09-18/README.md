@@ -48,3 +48,7 @@ date: '2026-09-18'
 - [skyuu72/wag-2b](9e/skyuu72--wag-2b/index.md)
 - [vinaypoduri/vinayslm-tiny](ee/vinaypoduri--vinayslm-tiny/index.md)
 - [zoarag/Nation7](22/zoarag--nation7/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [paranke/vesuvius-expanded9-resunet](1f/paranke--vesuvius-expanded9-resunet/index.md)

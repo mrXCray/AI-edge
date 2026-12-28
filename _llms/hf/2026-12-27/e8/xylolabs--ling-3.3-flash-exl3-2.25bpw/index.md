@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["safetensors"]
 base_model: "inclusionAI/Ling-3.3-flash"
 license: "mit"
-history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T00:59:38.000Z"},{"date":"2026-12-27","utc":"2026-12-27T08:17:34.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-27","event":"repository_created","utc":"2026-12-27T00:59:38.000Z"},{"date":"2026-12-27","utc":"2026-12-27T08:17:34.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T18:16:18.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/Xylolabs/Ling-3.3-flash-EXL3-2.25bpw","https://huggingface.co/api/models?sort=createdAt&direction=-1&limit=1000","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

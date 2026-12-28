@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: ["onnx"]
 base_model: null
 license: "apache-2.0"
-history: [{"date":"2026-10-08","event":"repository_created","utc":"2026-10-08T12:25:19.000Z"},{"date":"2026-12-22","utc":"2026-12-22T11:54:21.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-10-08","event":"repository_created","utc":"2026-10-08T12:25:19.000Z"},{"date":"2026-12-22","utc":"2026-12-22T11:54:21.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T14:39:05.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/wulu007/gt","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]

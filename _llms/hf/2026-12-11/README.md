@@ -3851,3 +3851,9 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 - [Trecto/Qwen4-35B-A3B-Unbound-1.3-BCQ](c8/trecto--qwen4-35b-a3b-unbound-1.3-bcq/index.md)
 - [Xylolabs/Pine-1-Preview](28/xylolabs--pine-1-preview/index.md)
 - [Yanyun233/Qwen4-35B-A3B-Pi-Agent-v5-Mixed-GGUF](3b/yanyun233--qwen4-35b-a3b-pi-agent-v5-mixed-gguf/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 3 новых карточек
+
+- [malibu-tech/GLM-4.7-Flash-Uncensored-Malibu-GGUF](c2/malibu-tech--glm-4.7-flash-uncensored-malibu-gguf/index.md)
+- [malibu-tech/Qwen3.8-27B-Uncensored-Malibu-GGUF](1d/malibu-tech--qwen3.8-27b-uncensored-malibu-gguf/index.md)
+- [xpuenabler/G2-reBot-B601-letters](c0/xpuenabler--g2-rebot-b601-letters/index.md)

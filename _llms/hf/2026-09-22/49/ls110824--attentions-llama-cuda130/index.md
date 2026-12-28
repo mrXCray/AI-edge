@@ -15,7 +15,7 @@ modalities: {"input":[],"output":[]}
 weights: []
 base_model: null
 license: null
-history: [{"date":"2026-09-22","event":"repository_created","utc":"2026-09-22T18:17:52.000Z"},{"date":"2026-12-26","utc":"2026-12-26T12:10:28.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-09-22","event":"repository_created","utc":"2026-09-22T18:17:52.000Z"},{"date":"2026-12-26","utc":"2026-12-26T12:10:28.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T16:19:00.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/LS110824/attentions-llama-cuda130","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog"]

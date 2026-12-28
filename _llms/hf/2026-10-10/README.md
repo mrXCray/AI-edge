@@ -3190,3 +3190,7 @@ sources: ["https://github.com/GHLists/new-huggingface-models/tree/999e3a8d65365d
 ## [Сверка W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
 
 - [Mitroshenkov87/meais-mirror-z-image-turbo](ce/mitroshenkov87--meais-mirror-z-image-turbo/index.md)
+
+## [Завершение W52](../../../catalog/models/2026-W52.md) · 1 новых карточек
+
+- [carrot-qwa/angiosperm-treerings](47/carrot-qwa--angiosperm-treerings/index.md)

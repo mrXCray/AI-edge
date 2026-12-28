@@ -15,7 +15,7 @@ modalities: {"input":["image"],"output":["text"]}
 weights: ["onnx"]
 base_model: "breezedeus/pix2text-mfr"
 license: null
-history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T11:54:26Z"}]
+history: [{"date":"2026-12-03","event":"repository_created","utc":"2026-12-03T11:54:26Z"},{"date":"2026-12-27","utc":"2026-12-27T17:16:13.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-19"
 sources: ["https://huggingface.co/strangelab/pix2text-mfr-onnx-cache","https://github.com/GHLists/new-huggingface-models/blob/999e3a8d65365d3b5b26d1d21dbc05af79835d12/data/new-models-2026-12-03T12-20-32-524863Z.csv"]
 tags: ["models","catalog","weights"]

@@ -15,7 +15,7 @@ modalities: {"input":["text"],"output":["text"]}
 weights: ["gguf"]
 base_model: "deepseek-ai/DeepSeek-V4.1-Flash-1214"
 license: "mit"
-history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T11:38:25.000Z"},{"date":"2026-12-22","utc":"2026-12-22T01:42:58.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
+history: [{"date":"2026-12-16","event":"repository_created","utc":"2026-12-16T11:38:25.000Z"},{"date":"2026-12-22","utc":"2026-12-22T01:42:58.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."},{"date":"2026-12-27","utc":"2026-12-27T17:48:54.000Z","event":"last_modified","note":"Правка репозитория. Изменение весов не установлено."}]
 added: "2026-12-27"
 sources: ["https://huggingface.co/quotumorg/Cottus-DeepSeek-V4.1-Flash-1214-Uncensored-GGUF","https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=1000"]
 tags: ["models","catalog","weights"]
