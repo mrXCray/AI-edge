@@ -1,0 +1,25 @@
+{
+  "model_id": 3048834,
+  "type": "LORA",
+  "author": "smdude",
+  "nsfw": false,
+  "versions": [
+    {
+      "date": "2026-11-12",
+      "utc": "2026-11-12T18:16:23.395Z",
+      "event": "version_published",
+      "version_id": 3466796,
+      "version": "v1.0",
+      "base": "SD 1.5",
+      "availability": null,
+      "weights": [
+        {
+          "version_id": 3466796,
+          "sha256": "42a00edff294076f82403b67a6b82a4e41116ae386bb9d91d6f4075b1157ed82",
+          "format": "SafeTensor",
+          "size_kb": 36995.1875
+        }
+      ]
+    }
+  ]
+}

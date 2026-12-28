@@ -1,6 +1,6 @@
 # Реестр моделей
 
-[Дополнительные репозитории Hugging Face по дням](hf/README.md) · 322 632 новые карточки сверх основной таблицы ниже.
+[Дополнительные репозитории Hugging Face по дням](hf/README.md) · 360 484 карточки сверх основной таблицы ниже.
 
 [Книга](../README.md) · [LoRA](../catalog/models/lora.md) · [NSFW](../catalog/models/nsfw.md) · [Выборка HF](../_sources/hf.md) · [Почасовые списки](../_sources/hours.md)
 
@@ -8,6 +8,7 @@
 
 | Неделя | Карточки | С меткой LoRA | Сервисы |
 | --- | ---: | ---: | --- |
+| [2026-W52](../catalog/models/2026-W52.md) | 21 | 1 | [Журнал](../catalog/services/2026-W52.md) |
 | [2026-W51](../catalog/models/2026-W51.md) | 380 | 29 | [Журнал](../catalog/services/2026-W51.md) |
 | [2026-W50](../catalog/models/2026-W50.md) | 339 | 33 | [Журнал](../catalog/services/2026-W50.md) |
 | [2026-W49](../catalog/models/2026-W49.md) | 281 | 9 | [Журнал](../catalog/services/2026-W49.md) |
@@ -80,6 +81,12 @@
 ## Дополнительные маршруты Kie.ai
 
 [OmniHuman 2.0](api--omnihuman-2.0/index.md) · [Gemini 4 Hydrogen](api--gemini-4-hydrogen/index.md) · [GPT-6.2 Sol](api--gpt-6.2-sol/index.md) · [LTX 2.5 Fast](api--ltx-2.5-fast/index.md) · [KIE NSFW Moderation](api--kie-nsfw-moderation/index.md) · [Seedance 2.5 Draft](api--seedance-2.5-draft/index.md) · [Eleven v4](api--eleven-v4/index.md) · [Eleven v4 Turbo](api--eleven-v4-turbo/index.md)
+
+## Civitai · 21–27 декабря
+
+[3 759 карточек и 4 434 версии](../catalog/models/civitai-W52.md) · [Как прочитать результат](../_sources/civitai-w52.md) · [Сверка ноября и декабря](../catalog/models/civitai-first.md).
+
+[Дополнительные карточки и правки HF за W52](../catalog/models/2026-W52.md) · 46 995 ID, из них 37 852 впервые в книге. В основной строке недели выше отдельно посчитаны 15 маршрутов и 6 исследовательских и прикладных вариантов. Историю публикаций и правок см. в отдельных карточках.
 
 ## Civitai · 14–20 декабря
 

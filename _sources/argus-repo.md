@@ -23,6 +23,8 @@ Jalendar Reddy · [ARGUS Guard 4B](https://github.com/Jalendar10/argus-guard/blo
 
 [Неделя 21–27 декабря](../weeks/2026-W52.md). Показатели приводят разработчики. Независимое воспроизведение пока не выполнено.
 
+[Разбор и ограничения](../articles/2026/guard-local.md)
+
 <!-- publisher -->
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->

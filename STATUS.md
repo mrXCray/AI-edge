@@ -18,28 +18,28 @@ generated_by: pages.py
 
 | | Сейчас | Пояснение |
 | --- | ---: | --- |
-| Разборы | 215 | 15 недель, последняя [2026-W52](weeks/2026-W52.md) открыта |
-| Цитируемые адреса | 570 | с копией 474, без копии 96, отложено по правам 0 |
+| Разборы | 216 | 15 недель, последняя [2026-W52](weeks/2026-W52.md) открыта |
+| Цитируемые адреса | 588 | с копией 482, без копии 106, отложено по правам 0 |
 | Переводы на русский | 375 | По объёму: полные публикации — 371, README в сокращении — 1, с неполной копии — 3. Отдельно хранятся переводы аннотаций: 2. Всего около 1 829 000 слов |
 | Источники на русском | 8 | перевод не нужен |
-| Ждут перевода | 11 | сохранены, перевода пока нет |
+| Ждут перевода | 19 | сохранены, перевода пока нет |
 | Перевод остановлен | 1 | сохранены на языке оригинала, в работу не берутся |
 | Неполные копии | 3 | перевод сделан с того, что сохранено, в число полных не входит |
-| Кандидаты в новости | 1 911 | адреса из поиска без окончательного решения. Всего найдено 3 140, взято в книгу 56 |
+| Кандидаты в новости | 1 918 | адреса из поиска без окончательного решения. Всего найдено 3 149, взято в книгу 58 |
 | Препринты в указателе | 34 940 | библиография, не переводится |
-| Карточки моделей | 371 268 | основных 3 409, из [каталога Civitai](catalog/models/civitai-W52.md) 7 375, из [выгрузок Hugging Face](_llms/hf/README.md) 360 484 |
+| Карточки моделей | 371 272 | основных 3 413, из [каталога Civitai](catalog/models/civitai-W52.md) 7 375, из [выгрузок Hugging Face](_llms/hf/README.md) 360 484 |
 
 ## По неделям
 
 | Неделя | Дайджест | Разборы | Источники | Переведено или на русском | Только оригинал | Без копии |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [2026-W52](weeks/2026-W52.md) | [Дайджест 21–27 декабря 2026](digest/2026-W52.md) | 11 | 29 | 3 | 12 | 12 |
+| [2026-W52](weeks/2026-W52.md) | [Дайджест 21–27 декабря 2026](digest/2026-W52.md) | 12 | 33 | 3 | 16 | 12 |
 | [2026-W51](weeks/2026-W51.md) | [Дайджест 14–20 декабря 2026](digest/2026-W51.md) | 48 | 78 | 71 | 3 | 3 |
-| [2026-W50](weeks/2026-W50.md) | [Дайджест 7–13 декабря 2026](digest/2026-W50.md) | 14 | 26 | 26 | 0 | 0 |
-| [2026-W49](weeks/2026-W49.md) | [Дайджест 30 ноября — 6 декабря 2026](digest/2026-W49.md) | 20 | 45 | 44 | 1 | 0 |
+| [2026-W50](weeks/2026-W50.md) | [Дайджест 7–13 декабря 2026](digest/2026-W50.md) | 14 | 28 | 26 | 0 | 0 |
+| [2026-W49](weeks/2026-W49.md) | [Дайджест 30 ноября — 6 декабря 2026](digest/2026-W49.md) | 20 | 46 | 44 | 1 | 0 |
 | [2026-W48](weeks/2026-W48.md) | [Дайджест 23–29 ноября 2026](digest/2026-W48.md) | 10 | 29 | 23 | 6 | 0 |
 | [2026-W47](weeks/2026-W47.md) | [Дайджест 16–22 ноября 2026](digest/2026-W47.md) | 14 | 23 | 22 | 1 | 0 |
-| [2026-W46](weeks/2026-W46.md) | [Дайджест 9–15 ноября 2026](digest/2026-W46.md) | 12 | 20 | 17 | 1 | 2 |
+| [2026-W46](weeks/2026-W46.md) | [Дайджест 9–15 ноября 2026](digest/2026-W46.md) | 12 | 21 | 17 | 1 | 2 |
 | [2026-W45](weeks/2026-W45.md) | [Дайджест 2–8 ноября 2026](digest/2026-W45.md) | 9 | 15 | 15 | 0 | 0 |
 | [2026-W44](weeks/2026-W44.md) | [Дайджест 26 октября — 1 ноября 2026](digest/2026-W44.md) | 12 | 19 | 19 | 0 | 0 |
 | [2026-W43](weeks/2026-W43.md) | [Дайджест 19–25 октября 2026](digest/2026-W43.md) | 7 | 10 | 9 | 1 | 0 |
@@ -51,7 +51,7 @@ generated_by: pages.py
 
 «Источники» считаются по разборам недели. Каталоги и описания репозиториев не учитываются. Переводы с неполных копий входят в столбец «Переведено», их список ниже.
 
-## Без копии · 96
+## Без копии · 106
 
 | Адрес | Где цитируется | Причина | Проверено |
 | --- | --- | --- | --- |
@@ -63,6 +63,16 @@ generated_by: pages.py
 | [github.com/franzenzenhofer/big-arrow-on-the-screen](https://github.com/franzenzenhofer/big-arrow-on-the-screen) | [«Большая стрелка»: агент показывает, куда нажать](_sources/big-arrow.md) | адрес не сохранялся | — |
 | [github.com/kerlenton/bootgpt](https://github.com/kerlenton/bootgpt) | [BootGPT: языковая модель в загрузочном секторе](_sources/bootgpt.md) | адрес не сохранялся | — |
 | [github.com/V3sr/chonk.cpp](https://github.com/V3sr/chonk.cpp) | [chonk.cpp: Mistral 5 Nano на 95 млрд параметров на одной RTX 3090](_sources/chonk-cpp.md) | адрес не сохранялся | — |
+| [civitai.com/models/2250321?modelVersionId=3500961](https://civitai.com/models/2250321?modelVersionId=3500961) | [Civitai · BEAUTY NSWF · проверка публикации](_sources/civ-api-2250321.md) | адрес не сохранялся | — |
+| [civitai.com/models/3054727?modelVersionId=3474585](https://civitai.com/models/3054727?modelVersionId=3474585) | [Civitai · LowPolyStyle · проверка публикации](_sources/civ-api-3054727.md) | адрес не сохранялся | — |
+| [civitai.com/models/3054727?modelVersionId=3474597](https://civitai.com/models/3054727?modelVersionId=3474597) | [Civitai · LowPolyStyle · проверка публикации](_sources/civ-api-3054727.md) | адрес не сохранялся | — |
+| [civitai.com/models/3054727?modelVersionId=3475445](https://civitai.com/models/3054727?modelVersionId=3475445) | [Civitai · LowPolyStyle · проверка публикации](_sources/civ-api-3054727.md) | адрес не сохранялся | — |
+| [civitai.com/models/3054727?modelVersionId=3475547](https://civitai.com/models/3054727?modelVersionId=3475547) | [Civitai · LowPolyStyle · проверка публикации](_sources/civ-api-3054727.md) | адрес не сохранялся | — |
+| [civitai.com/models/3054727?modelVersionId=3475587](https://civitai.com/models/3054727?modelVersionId=3475587) | [Civitai · LowPolyStyle · проверка публикации](_sources/civ-api-3054727.md) | адрес не сохранялся | — |
+| [civitai.com/models/3054727?modelVersionId=3475964](https://civitai.com/models/3054727?modelVersionId=3475964) | [Civitai · LowPolyStyle · проверка публикации](_sources/civ-api-3054727.md) | адрес не сохранялся | — |
+| [civitai.com/models/3054727?modelVersionId=3485965](https://civitai.com/models/3054727?modelVersionId=3485965) | [Civitai · LowPolyStyle · проверка публикации](_sources/civ-api-3054727.md) | адрес не сохранялся | — |
+| [civitai.com/models/3054727?modelVersionId=3504267](https://civitai.com/models/3054727?modelVersionId=3504267) | [Civitai · LowPolyStyle · проверка публикации](_sources/civ-api-3054727.md) | адрес не сохранялся | — |
+| [civitai.com/models/3081769?modelVersionId=3514273](https://civitai.com/models/3081769?modelVersionId=3514273) | [Civitai · Cxy Kiss H3 · проверка публикации](_sources/civ-api-3081769.md) | адрес не сохранялся | — |
 | [www.anthropic.com/claude-opus-5-6-and-sonnet-5-6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | [Выпуск Claude Opus 5.6 и Sonnet 5.6](_sources/claude56.md) | адрес не сохранялся | — |
 | [news.ycombinator.com/item?id=50151928](https://news.ycombinator.com/item?id=50151928) | [Deslop: из Qwen3-4B убрали приметы машинного текста](_sources/deslop.md) | адрес не сохранялся | — |
 | [huggingface.co/erikkannike/qwen3-4b-deslop-v4](https://huggingface.co/erikkannike/qwen3-4b-deslop-v4) | [Deslop: из Qwen3-4B убрали приметы машинного текста](_sources/deslop.md) | адрес не сохранялся | — |
@@ -149,8 +159,8 @@ generated_by: pages.py
 | [news.ycombinator.com/](https://news.ycombinator.com/) | [2026-W52 · Проверка действий агентов, поиск и стоимость работы моделей](weeks/2026-W52.md) | адрес не сохранялся | — |
 | [huggingface.co/google/embeddinggemma-2](https://huggingface.co/google/embeddinggemma-2) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
 | [huggingface.co/google/embeddinggemma-2/tree/main](https://huggingface.co/google/embeddinggemma-2/tree/main) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
-| [huggingface.co/mistralai/Timestral-209M/tree/main](https://huggingface.co/mistralai/Timestral-209M/tree/main) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
 | [huggingface.co/mistralai/Timestral-209M](https://huggingface.co/mistralai/Timestral-209M) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
+| [huggingface.co/mistralai/Timestral-209M/tree/main](https://huggingface.co/mistralai/Timestral-209M/tree/main) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
 
 ## Неполные копии · 3
 
@@ -160,18 +170,26 @@ generated_by: pages.py
 | [Mesmer: синтез речи в 0,7 МБ прямо в браузере](_sources/mesmer-tts.md) | сохранён фрагмент: Переведены пост и выбранные реплики. Дискуссия сохранена частично. | [перевод](_documents/originals/mesmer-tts/mesmer-tts.ru.md) |
 | [С чего начать работу с открытыми моделями: автор руководства отвечает на вопросы](_sources/open-models-start.md) | сохранён фрагмент: Переведены пост и выбранные реплики. Дискуссия сохранена частично. | [перевод](_documents/originals/open-models-start/open-models-start.ru.md) |
 
-## Ждут перевода · 11
+## Ждут перевода · 19
 
 | Оригинал | Где используется | Слов |
 | --- | --- | ---: |
 | [It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning](_documents/originals/apple-match/apple-match.original.pdf) | [Как совместно обучать генеративный поиск и представления документов](_sources/apple-match.md) | 10 017 |
+| [ARGUS Guard 4B](_documents/originals/argus-hf/argus-hf.original.md) | [Модель проверки текста, форматы весов и испытания](_sources/argus-hf.md) | 864 |
+| [ARGUS Guard 4B](_documents/originals/argus-repo/argus-repo.original.md) | [Код и ограничения локальной модели проверки текста](_sources/argus-repo.md) | 917 |
+| [au-courant · français](_documents/originals/au-courant-fr/au-courant-fr.original.md) | [Обмен решениями между сеансами агентов. Французская версия](_sources/au-courant-fr.md) | 2 029 |
+| [au-courant](_documents/originals/au-courant/au-courant.original.md) | [Как передавать решения между сеансами агентов](_sources/au-courant.md) | 1 924 |
+| [Public prompt injection benchmarks · December 2026](_documents/originals/fast-guard-tests/fast-guard-tests.original.md) | [Проверка фильтров на открытых наборах за декабрь](_sources/fast-guard-tests.md) | 530 |
+| [fast-prompt-guard](_documents/originals/fast-guard/fast-guard.original.md) | [Локальная проверка англоязычных запросов в TypeScript](_sources/fast-guard.md) | 341 |
 | [Hy4.1 flash INT4 · 模型介绍](_documents/originals/hy41-int4-zh/hy41-int4-zh.original.md) | [Hy4.1 flash INT4. Описание модели на китайском языке](_sources/hy41-int4-zh.md) | 1 880 |
 | [Hy4.1 flash INT4](_documents/originals/hy41-int4/hy41-int4.original.md) | [Вариант Hy4.1 flash с четырёхбитными весами](_sources/hy41-int4.md) | 2 443 |
 | [Hy4.1 flash · 模型介绍](_documents/originals/hy41-zh/hy41-zh.original.md) | [Китайское описание Hy4.1 flash](_sources/hy41-zh.md) | 1 877 |
 | [Hy4.1 flash](_documents/originals/hy41/hy41.original.md) | [Hy4.1 flash. Архитектура и использование весов](_sources/hy41.md) | 2 437 |
+| [HyperTreeSearch](_documents/originals/hypertree-search/hypertree-search.original.md) | [Как проект HyperTreeSearch сжимает иерархический индекс](_sources/hypertree-search.md) | 687 |
 | [Kokoro-82M](_documents/originals/kokoro82/kokoro82.original.md) | [Kokoro. Синтез речи с 82 млн параметров](_sources/kokoro82.md) | 899 |
 | [mesm-tts: ten tiny English voices, up to 1,300× faster than real time in WebAssembly](_documents/originals/mesm-doc/mesm-doc.original.md) | [Mesmer. Десять английских голосов и движок для браузера](_sources/mesm-doc.md) | 4 024 |
 | [Benchmarks: data and methodology](_documents/originals/mesm-tests/mesm-tests.original.md) | [Как измеряли размер, задержку и качество Mesmer](_sources/mesm-tests.md) | 2 892 |
+| [OxMCP](_documents/originals/oxmcp/oxmcp.original.md) | [Как открыть инструменты MCP через файловую систему](_sources/oxmcp.md) | 3 395 |
 | [Paradee-8M-v1.1](_documents/originals/paradee8/paradee8.original.md) | [Архитектура и обучение Paradee](_sources/paradee8.md) | 1 598 |
 | [Phonon-31M-EN](_documents/originals/phonon31/phonon31.original.md) | [Английская речевая модель Phonon](_sources/phonon31.md) | 1 579 |
 | [Qwen3.8-27B](_documents/originals/qwen38-27/qwen38-27.original.md) | [Qwen3.8 с 27 млрд параметров](_sources/qwen38-27.md) | 10 662 |
@@ -182,9 +200,9 @@ generated_by: pages.py
 | --- | --- | --- |
 | [Towards Training Your Language Flow Model from Scratch](_documents/originals/flung-paper/flung-paper.original.pdf) | [FLUNG 8B: обучение языковой модели на потоках с нуля](_sources/flung-paper.md) | Перевод остановил фильтр безопасности 23 декабря 2026 года с указанием не воспроизводить этот текст. Статья хранится на английском, есть аннотация и перевод карточки модели |
 
-## Кандидаты в новости · 1 911
+## Кандидаты в новости · 1 918
 
-В журналах 5 715 строк и 3 140 разных адресов: один адрес попадает в несколько журналов, если его нашли повторно. Запросы, по которым он найден, записаны в поле `queries` каждой строки. Состояние разных адресов: не просмотрено 1 911, не берём 1 064, событие уже в книге 109, взято в книгу 56. Решение важнее прежней отметки, поэтому сумма по журналам в таблице с этими числами не совпадает.
+В журналах 5 724 строки и 3 149 разных адресов: один адрес попадает в несколько журналов, если его нашли повторно. Запросы, по которым он найден, записаны в поле `queries` каждой строки. Состояние разных адресов: не просмотрено 1 918, не берём 1 064, событие уже в книге 109, взято в книгу 58. Решение важнее прежней отметки, поэтому сумма по журналам в таблице с этими числами не совпадает.
 
 | Журнал | Строк | Состояние |
 | --- | ---: | --- |
@@ -193,6 +211,6 @@ generated_by: pages.py
 | [2026-12-23-leads.jsonl](_agent/log/2026-12-23-leads.jsonl) | 1 215 | не берём 1 071, событие уже в книге 87, отложено до следующего выпуска 47, взято в книгу 10 |
 | [2026-12-23-postponed-leads.jsonl](_agent/log/2026-12-23-postponed-leads.jsonl) | 47 | событие уже в книге 25, не берём 13, взято в книгу 9 |
 | [2026-12-27-leads.jsonl](_agent/log/2026-12-27-leads.jsonl) | 1 605 | не просмотрено 1 449, повторить загрузку 141, взято в книгу 15 |
-| [2026-12-28-leads.jsonl](_agent/log/2026-12-28-leads.jsonl) | 1 436 | не просмотрено 1 423, взято в книгу 13 |
+| [2026-12-28-leads.jsonl](_agent/log/2026-12-28-leads.jsonl) | 1 445 | не просмотрено 1 430, взято в книгу 15 |
 
 Кандидаты не скачиваются и не переводятся, пока агент новостей не возьмёт их в книгу.

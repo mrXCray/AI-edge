@@ -1,0 +1,25 @@
+{
+  "model_id": 3081769,
+  "type": "LORA",
+  "author": "CxyKissLover",
+  "nsfw": true,
+  "versions": [
+    {
+      "date": "2026-12-12",
+      "utc": "2026-12-12T16:28:39.611Z",
+      "event": "version_published",
+      "version_id": 3514273,
+      "version": "v0.5",
+      "base": "MiniMax H3",
+      "availability": "Public",
+      "weights": [
+        {
+          "version_id": 3514273,
+          "sha256": "467508eb96b64ee059d5c4f9fb02aca5a6e4c34a90c0414b277581d026d6ce77",
+          "format": "SafeTensor",
+          "size_kb": 151474.890625
+        }
+      ]
+    }
+  ]
+}

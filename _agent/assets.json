@@ -18663,5 +18663,45 @@
     "bytes": 550,
     "basis": "Условия распространения и атрибуция, Apache-2.0",
     "revision": "62718cbe8e3a3c9859216477f0184d88ffd62d9b"
+  },
+  {
+    "path": "_documents/feeds/catalogs/civitai-first/3054727.json",
+    "url": "https://civitai.com/api/v1/models/3054727",
+    "author": "Civitai",
+    "added": "2026-12-28",
+    "sha256": "50cffecf398e1709a3eb180319c1e559ca7ad699f12b629834a3249df40cc78a",
+    "bytes": 3881,
+    "basis": "Только технические сведения из API за исходный период без описаний, ссылок скачивания, медиаданных и промптов.",
+    "response_sha256": "1e6401348991fc03385b2eeaf6c2c203085cddf62e6abd1e80fb3666834a5ac8"
+  },
+  {
+    "path": "_documents/feeds/catalogs/civitai-first/3081769.json",
+    "url": "https://civitai.com/api/v1/models/3081769",
+    "author": "Civitai",
+    "added": "2026-12-28",
+    "sha256": "da15c6634388487c8eda6d96d05a770ab872272cb27f9ea7327078817e61a6b1",
+    "bytes": 577,
+    "basis": "Только технические сведения из API за исходный период без описаний, ссылок скачивания, медиаданных и промптов.",
+    "response_sha256": "cd6e4f73de2ed1b6d0f32dbc97ba5dfadeeb5d8ca0699b0057601f5c802b0695"
+  },
+  {
+    "path": "_documents/feeds/catalogs/civitai-first/2250321.json",
+    "url": "https://civitai.com/api/v1/models/2250321",
+    "author": "Civitai",
+    "added": "2026-12-28",
+    "sha256": "0d693a79635ae38f836329cc6fcef7d1521ca32118ea6cc32c67b5462bfa8299",
+    "bytes": 580,
+    "basis": "Только технические сведения из API за исходный период без описаний, ссылок скачивания, медиаданных и промптов.",
+    "response_sha256": "164e39f1ff2fd814a93c275c6ac7bb3d3a0f600377c9cf1ac412c16737b8dc94"
+  },
+  {
+    "path": "_documents/feeds/catalogs/civitai-first/3048834.json",
+    "url": "https://civitai.com/api/v1/model-versions/3466796",
+    "author": "Civitai",
+    "added": "2026-12-28",
+    "sha256": "b1c4cb7eebadeefd9a4f30ae5a29581c3eb8af72cdd5af0cef2b1a94a86de422",
+    "bytes": 561,
+    "basis": "Только технические сведения из API за исходный период без описаний, ссылок скачивания, медиаданных и промптов.",
+    "response_sha256": "bc451a1605f36447cfb4eabb9997669f6cf43839ece453005fa65c4d849950f9"
   }
 ]

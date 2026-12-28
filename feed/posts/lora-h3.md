@@ -2,7 +2,7 @@
 kind: post
 title: 'Две надстройки для одной видеомодели: первая меняет стиль, вторая — движение'
 added: '2026-12-26'
-checked: '2026-12-26'
+checked: '2026-12-28'
 news: articles/2026/lora-h3.md
 sources:
 - https://neyrolearn.cloud/news/civitai--3054727-lowpolystyle-minimax-moss-krea2-zit-sd/

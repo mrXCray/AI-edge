@@ -77,3 +77,5 @@ Google называет среди первых внешних сценарие�
 - [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) · копии нет, нужна проверка · [deepmind.google](../../_sources/deepmind.google.md)
 - [security · PDF](https://deepmind.google/documents/63/SecurityOversightAgent.pdf) · копии нет, нужна проверка · [deepmind.google](../../_sources/deepmind.google.md)
 <!-- /local-sources -->
+
+[Ограничения входных фильтров](guard-local.md) · данные о спорных решениях и ложных остановках.

@@ -30,8 +30,6 @@ tags:
 | 2026-12-27 | [oxmcp](https://github.com/anatolykoptev/oxmcp) | Доступ к инструментам серверов MCP через каталог файлов. [Документация](../../_sources/oxmcp.md). | [1](https://news.ycombinator.com/item?id=51077954) |
 | 2026-12-27 | [au-courant](https://github.com/owulveryck/au-courant) | Передача решений между сеансами агентов разработки. [Документация](../../_sources/au-courant.md). | [1](https://news.ycombinator.com/item?id=51077499) |
 | 2026-12-27 | [HyperTreeSearch](https://github.com/max337-228/HyperTreeSearch) | Эксперимент со сжатием иерархического поискового индекса. Коэффициент требует воспроизведения. [Документация](../../_sources/hypertree-search.md). | [1](https://news.ycombinator.com/item?id=51075743) |
-| 2026-12-26 | [argus-guard](https://github.com/Jalendar10/argus-guard) | Проверка запросов и обращений к инструментам агентов. [Документация](../../_sources/argus-repo.md). | [3](https://news.ycombinator.com/item?id=51065798) |
-| 2026-12-24 | [fast-prompt-guard](https://github.com/anthod0/fast-prompt-guard) | Проверка входного текста перед передачей помощнику в браузере. [Документация](../../_sources/fast-guard.md). | [16](https://news.ycombinator.com/item?id=51039292) |
 
 ## Модели на домашней технике
 
@@ -100,6 +98,8 @@ tags:
 
 | Разбор | Обсуждали | Что это | Где |
 | --- | --- | --- | --- |
+| [argus-guard](../../articles/2026/guard-local.md) | 26 декабря | Проверка запросов и ложные остановки. | [Код](https://github.com/Jalendar10/argus-guard) · [HN](https://news.ycombinator.com/item?id=51065798) |
+| [fast-prompt-guard](../../articles/2026/guard-local.md) | 24 декабря | Проверка запросов и ложные остановки. | [Код](https://github.com/anthod0/fast-prompt-guard) · [HN](https://news.ycombinator.com/item?id=51039292) |
 | [11 квадратов](../../articles/2026/eleven-squares.md) | 7 октября | Доказательство, как плотнее всего уложить 11 квадратов, записано с помощью ИИ для машинной проверки. | [страница](https://github.com/Queuingtheorydotcom/11SquaresFormalized) · 119 баллов |
 | [ArtexPot](../../articles/2026/artexpot.md) | 3 декабря | Ловушка для атакующих агентов, которая сама взламывает взломщика. Перед использованием проверьте закон: ответная атака часто запрещена. | [страница](https://github.com/NebuSec/ArtexPot) · 158 баллов |
 

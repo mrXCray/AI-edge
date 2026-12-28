@@ -9,18 +9,18 @@
     "http_403": 10
   },
   "feed_rows": 1146,
-  "queries": 154,
-  "hits": 1344,
-  "queries_today": 65,
-  "hits_today": 579,
+  "queries": 155,
+  "hits": 1354,
+  "queries_today": 66,
+  "hits_today": 589,
   "search_outcomes": {
-    "results": 62,
+    "results": 63,
     "no_parsed_results": 3
   },
-  "candidates": 2108,
-  "today": 1436,
-  "new": 503,
-  "linked": 19,
+  "candidates": 2117,
+  "today": 1445,
+  "new": 512,
+  "linked": 21,
   "languages": {
     "de": 6,
     "en": 6,
@@ -31,5 +31,6 @@
     "sr": 6,
     "zh-Hant": 6,
     "zh": 6
-  }
+  },
+  "query_strings": 156
 }

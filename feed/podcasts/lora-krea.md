@@ -2,7 +2,7 @@
 kind: podcast
 title: Файл без паспорта
 added: '2026-12-26'
-checked: '2026-12-26'
+checked: '2026-12-28'
 news: articles/2026/lora-krea.md
 sources:
 - https://neyrolearn.cloud/news/civitai--2250321-beauty-nswf/

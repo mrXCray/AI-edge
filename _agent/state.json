@@ -155,13 +155,13 @@
       "kie_new_routes": 2
     },
     "2026-W52": {
-      "articles": 11,
+      "articles": 12,
       "status": "partial",
       "papers": 3032,
       "additional_hf": 37852,
       "civitai": 3759,
       "events": 11,
-      "models": 17,
+      "models": 21,
       "kie_events": 2
     }
   },
@@ -279,19 +279,19 @@
     "next_week_entries": 2
   },
   "current_totals": {
-    "articles": 215,
+    "articles": 216,
     "week_indexes": 15,
-    "models_and_routes": 3409,
+    "models_and_routes": 3413,
     "arxiv_ids": 34940,
     "code_links": 3304,
     "provider_events": 203,
-    "primary_search_queries": 370,
-    "search_hits_before_deduplication": 3629,
-    "source_cards": 362,
-    "unverified_search_links": 47,
+    "primary_search_queries": 371,
+    "search_hits_before_deduplication": 3639,
+    "source_cards": 366,
+    "unverified_search_links": 1918,
     "hf_tag_references": 865,
     "papers_with_hf_tags": 338,
-    "model_cards_in_git": 371268
+    "model_cards_in_git": 371272
   },
   "ghlists": {
     "files": 2264,
@@ -330,20 +330,22 @@
     "as_of": "2026-12-28",
     "index": "_sources/DOMAINS.md",
     "domains": 171,
-    "addresses": 4627,
+    "addresses": 4638,
     "included_ghlists_csv": 2264,
-    "with_local_copy": 4523,
+    "with_local_copy": 4534,
     "failed": 4,
     "confirmed_paid": 0,
-    "payment_unknown": 87,
+    "payment_unknown": 97,
     "originals_commits": [
       "4a55ea84793daade4962ce16bcc894f3413ece25",
-      "f1f6da557d5ccd13662a8fc934858a4e4ff830fa"
+      "f1f6da557d5ccd13662a8fc934858a4e4ff830fa",
+      "2130d2bc8ec23ff37d2c9e5324e1fa14baff25e6",
+      "82fef24021f4d16e94eecaba6eb759bc8e836c62"
     ],
     "translation_jobs": "_agent/translations/jobs.json",
-    "ready": 10,
+    "ready": 19,
     "local_hourly_csv": 2264,
-    "local_catalog_files": 176,
+    "local_catalog_files": 180,
     "copy_scope": "Общее число с файлом включает каталоги и неполные тексты."
   },
   "civitai_w51": {
@@ -361,9 +363,9 @@
   "archive": {
     "as_of": "2026-12-28",
     "tool": "_agent/tools/archive.py",
-    "cited_addresses": 570,
-    "cited_without_copy": 96,
-    "pdf_text_versions": 52,
+    "cited_addresses": 588,
+    "cited_without_copy": 106,
+    "pdf_text_versions": 53,
     "translations_index": "_translations/README.md",
     "translation_jobs": {
       "translated": 375,
@@ -372,11 +374,11 @@
       "russian": 8,
       "unavailable": 4,
       "stopped": 1,
-      "ready": 10
+      "ready": 19
     },
     "accepted_2026_12_21": 68,
     "original_check": {
-      "complete": 387,
+      "complete": 396,
       "boilerplate": 1,
       "fragment": 2
     },
@@ -465,18 +467,18 @@
       "http_403": 10
     },
     "feed_rows": 1146,
-    "queries": 154,
-    "hits": 1344,
-    "queries_today": 65,
-    "hits_today": 579,
+    "queries": 155,
+    "hits": 1354,
+    "queries_today": 66,
+    "hits_today": 589,
     "search_outcomes": {
-      "results": 62,
+      "results": 63,
       "no_parsed_results": 3
     },
-    "candidates": 2108,
-    "today": 1436,
-    "new": 503,
-    "linked": 19,
+    "candidates": 2117,
+    "today": 1445,
+    "new": 512,
+    "linked": 21,
     "languages": {
       "de": 6,
       "en": 6,
@@ -487,7 +489,8 @@
       "sr": 6,
       "zh-Hant": 6,
       "zh": 6
-    }
+    },
+    "query_strings": 156
   },
   "source_registry_before_w52": {
     "as_of": "2026-12-26",
@@ -514,6 +517,28 @@
     "4a55ea84793daade4962ce16bcc894f3413ece25",
     "321c9493f39a17557bf76db98920d16eb40a5143",
     "f1f6da557d5ccd13662a8fc934858a4e4ff830fa",
-    "c12774c42dd09c74e6c91cce811717af84f60ff6"
-  ]
+    "c12774c42dd09c74e6c91cce811717af84f60ff6",
+    "2130d2bc8ec23ff37d2c9e5324e1fa14baff25e6",
+    "82fef24021f4d16e94eecaba6eb759bc8e836c62"
+  ],
+  "first_review_recheck": {
+    "range": [
+      "2026-09-19",
+      "2026-12-19"
+    ],
+    "as_of": "2026-12-28",
+    "catalog": "catalog/models/civitai-first.md",
+    "results": "_agent/log/2026-12-28-first.jsonl",
+    "retry": "_agent/log/2026-12-28-retry.jsonl",
+    "confirmed_model_ids": 4,
+    "confirmed_versions": 11,
+    "partial": true
+  },
+  "lead_review_w52": {
+    "as_of": "2026-12-28",
+    "open_all_book": 1918,
+    "total_all_book": 3149,
+    "source": "STATUS.md",
+    "scope": "Объединены старые и свежие журналы по URL. Часть кандидатов вне периода."
+  }
 }

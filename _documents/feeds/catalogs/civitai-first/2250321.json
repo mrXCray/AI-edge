@@ -1,0 +1,25 @@
+{
+  "model_id": 2250321,
+  "type": "LORA",
+  "author": "DNA_1_618",
+  "nsfw": true,
+  "versions": [
+    {
+      "date": "2026-12-03",
+      "utc": "2026-12-03T20:55:27.692Z",
+      "event": "version_published",
+      "version_id": 3500961,
+      "version": "KREA2 version",
+      "base": "Krea 2",
+      "availability": "Public",
+      "weights": [
+        {
+          "version_id": 3500961,
+          "sha256": "467c5512294b056eaa9e676ba602a6ea6376dfeb47a35fe98699d90ec1ab5b00",
+          "format": "SafeTensor",
+          "size_kb": 224111.0859375
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,8 @@ date_kind: публикации в каталоге 12 и 13 декабря
 sources:
 - https://neyrolearn.cloud/news/civitai--3054727-lowpolystyle-minimax-moss-krea2-zit-sd/
 - https://neyrolearn.cloud/news/civitai--3081769-cxy-kiss-h3/
+- https://civitai.com/api/v1/models/3054727
+- https://civitai.com/api/v1/models/3081769
 languages:
 - ru
 tags:
@@ -26,7 +28,7 @@ related:
 - articles/2026/civitai.md
 - articles/2026/lora-krea.md
 text_type: original_analysis_ru
-revised: '2026-12-21'
+revised: '2026-12-28'
 ---
 
 # Какая LoRA для H3 меняет стиль, а какая — движение
@@ -38,6 +40,8 @@ revised: '2026-12-21'
 >
 > - [LowPolyStyle — LoRA для MiniMax H3: 3D low-poly стиль](../../_documents/originals/nl-3054727/nl-3054727.original.md) · оригинал на русском
 > - [Cxy Kiss H3 — LoRA для MiniMax H3: сцены поцелуев в видео](../../_documents/originals/nl-3081769/nl-3081769.original.md) · оригинал на русском
+> - [civitai.com/api/v1/models/3054727](../../_documents/feeds/metadata/ref-82c911aa0786.json) · исходные данные, JSON
+> - [civitai.com/api/v1/models/3081769](../../_documents/feeds/metadata/ref-0d34894ceb3d.json) · исходные данные, JSON
 <!-- /read -->
 
 В середине декабря каталог NeyroLearn опубликовал описания двух LoRA для видеомодели [MiniMax H3](../../_llms/api--minimax-h3/index.md), и они решают разные задачи: [LowPolyStyle](../../_llms/civitai--3054727/index.md) меняет стиль картинки, [Cxy Kiss H3](../../_llms/civitai--3081769/index.md) настраивает движение головы и мимику в ролике. Для реестра адаптеров это пример того, что одинаковая база ещё не означает одинаковый тип применения, а сведения вторичного каталога нужно сверять с Civitai.
@@ -64,9 +68,9 @@ Cxy Kiss H3, автор CxyKissLover (в карточке также CxyGodKiss)
 
 ## Границы доказанного
 
-Оба описания написаны вторичным каталогом, у обоих нет дат выхода весов. Даты 12 и 13 декабря — даты публикации в каталоге, а не на Civitai. В карточках моделей поля версии, лицензии и контрольной суммы пустые, веса не скачивались. Значит, заявленная база и число шагов обучения известны только со слов автора адаптера в пересказе каталога.
+Даты 12 и 13 декабря относятся к публикациям NeyroLearn. По данным Civitai, версия LowPolyStyle для MiniMax H3 (3475587) вышла 17 ноября в 01:42 по Москве, 16 ноября по UTC. Версия Cxy Kiss H3 (3514273) датирована 12 декабря. В API у LowPolyStyle нашлись восемь отдельных версий для разных баз. Наличие одной записи каталога не означает взаимозаменяемость этих файлов. Утверждения об обучении из вторичного описания отдельно не подтверждены.
 
-Нет независимых проверок качества и воспроизводимых примеров. Для LowPolyStyle нет данных об обучающем наборе, а упоминание MOSS, Krea2, ZIT и SD в заголовке не раскрыто: непонятно, что это — совместимость, другие версии или теги. Для Cxy Kiss нет лицензии и сведений о происхождении исходных клипов. Наличие маршрута H3 LoRA у SpicyAPI не доказывает, что конкретный файл на нём загрузится.
+Нет независимых проверок качества и воспроизводимых примеров. Для LowPolyStyle не подтверждён состав обучающего набора. Для Cxy Kiss нет лицензии и сведений о происхождении исходных клипов. Наличие маршрута H3 LoRA у SpicyAPI не доказывает, что конкретный файл на нём загрузится.
 
 ## Что проверить
 
@@ -81,6 +85,11 @@ Cxy Kiss H3, автор CxyKissLover (в карточке также CxyGodKiss)
 - [Как идентифицировать портретный адаптер BEAUTY NSWF](lora-krea.md)
 
 ## Источники
+
+Сверка от 28 декабря 2026. Даты версий отделены от публикаций вторичных каталогов.
+
+- [LowPolyStyle · Civitai](https://civitai.com/api/v1/models/3054727) · [технические данные](../../_documents/feeds/catalogs/civitai-first/3054727.json) · [проверка](../../_sources/civ-api-3054727.md)
+- [Cxy Kiss H3 · Civitai](https://civitai.com/api/v1/models/3081769) · [технические данные](../../_documents/feeds/catalogs/civitai-first/3081769.json) · [проверка](../../_sources/civ-api-3081769.md)
 
 - [NeyroLearn](../../_sources/nl-3054727.md) · [LowPolyStyle — LoRA для MiniMax H3: 3D low-poly стиль](https://neyrolearn.cloud/news/civitai--3054727-lowpolystyle-minimax-moss-krea2-zit-sd/)
 - [NeyroLearn](../../_sources/nl-3081769.md) · [Cxy Kiss H3 — LoRA для MiniMax H3: сцены поцелуев в видео](https://neyrolearn.cloud/news/civitai--3081769-cxy-kiss-h3/)

@@ -23,6 +23,8 @@ Jalendar Reddy · [ARGUS Guard 4B](https://huggingface.co/jalendarreddy/argus-gu
 
 [Неделя 21–27 декабря](../weeks/2026-W52.md). Показатели приводят разработчики. Независимое воспроизведение пока не выполнено.
 
+[Разбор и ограничения](../articles/2026/guard-local.md)
+
 <!-- publisher -->
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->

@@ -3770,3 +3770,7 @@ tags:
 - [3096024](../../_llms/civitai--3096024/index.md)
 - [3096023](../../_llms/civitai--3096023/index.md)
 - [3096021](../../_llms/civitai--3096021/index.md)
+
+[Четыре карточки первого обзора · проверено 11 версий](civitai-first.md)
+
+[ARGUS Guard 4B · адаптер MLX](../../_llms/argus--guard-4b-mlx-lora/index.md) · [Разбор](../../articles/2026/guard-local.md)

@@ -63,3 +63,4 @@
 {"idx":63,"date":"2026-12-28","lang":"en","topic":1,"q":"December 2026 \"generative retrieval\" GRPO CoGR WANDS","channel":"literature","hits":0,"state":"no_parsed_results"}
 {"idx":64,"date":"2026-12-28","lang":"en","topic":1,"q":"cs.LG models optimization architecture submissions December 25 December 27 2026","channel":"literature","hits":0,"state":"no_parsed_results"}
 {"idx":65,"date":"2026-12-28","lang":"en","topic":5,"q":"AI agents security oversight December 2026 tool calls authorization","channel":"literature","hits":0,"state":"no_parsed_results"}
+{"idx":66,"date":"2026-12-28","lang":"en","topic":5,"channel":"followup","q":["\"ARGUS Guard 4B\" Jalendar independent benchmark false alarms Hugging Face December 2026","\"fast-prompt-guard\" TypeScript benchmark npm guards prompt injection evaluation caveats"],"hits":10,"state":"results"}

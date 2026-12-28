@@ -11059,6 +11059,241 @@
         "note": "CC BY 4.0. 17 страниц, проверены сигнатура PDF, таблица страниц и извлечение текста. Сверены байты и SHA-256 в main."
       },
       "text_path": "_documents/originals/apple-match/apple-match.text.md"
+    },
+    {
+      "id": "oxmcp",
+      "status": "ready",
+      "source_card": "_sources/oxmcp.md",
+      "language": "en",
+      "original_title": "OxMCP",
+      "source_date": "2026-12-27",
+      "source_url": "https://github.com/anatolykoptev/oxmcp/blob/c279ad0c122f29d7d69d3c6f4855fbf926e00780/README.md",
+      "original_path": "_documents/originals/oxmcp/oxmcp.original.md",
+      "sha256": "3cad8be6c569c592945b310e349013ae612f5134d63c6c8d7f70ead55b26d359",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/oxmcp.ru.md",
+      "destination": "_documents/originals/oxmcp/oxmcp.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-28T07:24:28+00:00",
+      "retrieved_from": "https://raw.githubusercontent.com/anatolykoptev/oxmcp/c279ad0c122f29d7d69d3c6f4855fbf926e00780/README.md",
+      "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-28",
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
+      }
+    },
+    {
+      "id": "au-courant",
+      "status": "ready",
+      "source_card": "_sources/au-courant.md",
+      "language": "en",
+      "original_title": "au-courant",
+      "source_date": "2026-12-27",
+      "source_url": "https://github.com/owulveryck/au-courant/blob/a30b233c94fda9f05a1fa392336ed674b9dc094d/README.md",
+      "original_path": "_documents/originals/au-courant/au-courant.original.md",
+      "sha256": "b0f56f37603e7f4fdb3a18b04589f01a4a68ae1716437eb2611690581c7f52dc",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/au-courant.ru.md",
+      "destination": "_documents/originals/au-courant/au-courant.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-28T07:24:26+00:00",
+      "retrieved_from": "https://raw.githubusercontent.com/owulveryck/au-courant/a30b233c94fda9f05a1fa392336ed674b9dc094d/README.md",
+      "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-28",
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
+      }
+    },
+    {
+      "id": "au-courant-fr",
+      "status": "ready",
+      "source_card": "_sources/au-courant-fr.md",
+      "language": "fr",
+      "original_title": "au-courant · français",
+      "source_date": "2026-12-27",
+      "source_url": "https://github.com/owulveryck/au-courant/blob/a30b233c94fda9f05a1fa392336ed674b9dc094d/README.fr.md",
+      "original_path": "_documents/originals/au-courant-fr/au-courant-fr.original.md",
+      "sha256": "31d4491a0c68adc071fadce3e2e21104e7a1c787cc80e108b4fc598cf08333f5",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/au-courant-fr.ru.md",
+      "destination": "_documents/originals/au-courant-fr/au-courant-fr.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-28T07:26:38+00:00",
+      "retrieved_from": "https://raw.githubusercontent.com/owulveryck/au-courant/a30b233c94fda9f05a1fa392336ed674b9dc094d/README.fr.md",
+      "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-28",
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
+      }
+    },
+    {
+      "id": "hypertree-search",
+      "status": "ready",
+      "source_card": "_sources/hypertree-search.md",
+      "language": "en",
+      "original_title": "HyperTreeSearch",
+      "source_date": "2026-12-27",
+      "source_url": "https://github.com/max337-228/HyperTreeSearch/blob/8acfe8dc26942b9e6de4c1d563b2a15f64793d13/README.md",
+      "original_path": "_documents/originals/hypertree-search/hypertree-search.original.md",
+      "sha256": "831e8e943c4e36dcfa0ea35bb0d90536384f7915fda11da891ed24afa9ac7332",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/hypertree-search.ru.md",
+      "destination": "_documents/originals/hypertree-search/hypertree-search.ru.md",
+      "articles": [],
+      "retrieved_at": "2026-12-28T07:24:40+00:00",
+      "retrieved_from": "https://raw.githubusercontent.com/max337-228/HyperTreeSearch/8acfe8dc26942b9e6de4c1d563b2a15f64793d13/README.md",
+      "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-28",
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
+      }
+    },
+    {
+      "id": "fast-guard",
+      "status": "ready",
+      "source_card": "_sources/fast-guard.md",
+      "language": "en",
+      "original_title": "fast-prompt-guard",
+      "source_date": "2026-12-25",
+      "source_url": "https://github.com/anthod0/fast-prompt-guard/blob/df75066be4d331b8d432b76ee2189e300d8f0b7f/README.md",
+      "original_path": "_documents/originals/fast-guard/fast-guard.original.md",
+      "sha256": "cf6770f055267598eb1b2ace3b45250453243bd53c48cc0e73862cf04f53184a",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/fast-guard.ru.md",
+      "destination": "_documents/originals/fast-guard/fast-guard.ru.md",
+      "articles": [
+        "articles/2026/guard-local.md"
+      ],
+      "retrieved_at": "2026-12-28T07:24:28+00:00",
+      "retrieved_from": "https://raw.githubusercontent.com/anthod0/fast-prompt-guard/df75066be4d331b8d432b76ee2189e300d8f0b7f/README.md",
+      "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-28",
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
+      }
+    },
+    {
+      "id": "fast-guard-tests",
+      "status": "ready",
+      "source_card": "_sources/fast-guard-tests.md",
+      "language": "en",
+      "original_title": "Public prompt injection benchmarks · December 2026",
+      "source_date": "2026-12-25",
+      "source_url": "https://github.com/anthod0/fast-prompt-guard/blob/df75066be4d331b8d432b76ee2189e300d8f0b7f/docs/benchmark-public-2026.md",
+      "original_path": "_documents/originals/fast-guard-tests/fast-guard-tests.original.md",
+      "sha256": "5098fad7e2d12ff28022859e77425db54a76359e21d0dfc78fda38cc8a4a4565",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/fast-guard-tests.ru.md",
+      "destination": "_documents/originals/fast-guard-tests/fast-guard-tests.ru.md",
+      "articles": [
+        "articles/2026/guard-local.md"
+      ],
+      "retrieved_at": "2026-12-28T07:26:41+00:00",
+      "retrieved_from": "https://raw.githubusercontent.com/anthod0/fast-prompt-guard/df75066be4d331b8d432b76ee2189e300d8f0b7f/docs/benchmark-public-2026.md",
+      "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-28",
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
+      }
+    },
+    {
+      "id": "argus-repo",
+      "status": "ready",
+      "source_card": "_sources/argus-repo.md",
+      "language": "en",
+      "original_title": "ARGUS Guard 4B",
+      "source_date": "2026-12-26",
+      "source_url": "https://github.com/Jalendar10/argus-guard/blob/0c6ff1fa7b54be77fa5956eddab2b80957bcb402/README.md",
+      "original_path": "_documents/originals/argus-repo/argus-repo.original.md",
+      "sha256": "e2cae0751d5d997a3328fc1a03bdf69ea13d02ed6063b02741cb327e0a63f1ee",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/argus-repo.ru.md",
+      "destination": "_documents/originals/argus-repo/argus-repo.ru.md",
+      "articles": [
+        "articles/2026/guard-local.md"
+      ],
+      "retrieved_at": "2026-12-28T07:24:44+00:00",
+      "retrieved_from": "https://raw.githubusercontent.com/Jalendar10/argus-guard/0c6ff1fa7b54be77fa5956eddab2b80957bcb402/README.md",
+      "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-28",
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
+      }
+    },
+    {
+      "id": "argus-hf",
+      "status": "ready",
+      "source_card": "_sources/argus-hf.md",
+      "language": "en",
+      "original_title": "ARGUS Guard 4B",
+      "source_date": "2026-12-26",
+      "source_url": "https://huggingface.co/jalendarreddy/argus-guard-4b/blob/62718cbe8e3a3c9859216477f0184d88ffd62d9b/README.md",
+      "original_path": "_documents/originals/argus-hf/argus-hf.original.md",
+      "sha256": "c248d5a17ee26bab5f7af45a21892192d67a528855668a06131f8038cb7bdc77",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/argus-hf.ru.md",
+      "destination": "_documents/originals/argus-hf/argus-hf.ru.md",
+      "articles": [
+        "articles/2026/guard-local.md"
+      ],
+      "retrieved_at": "2026-12-28T07:25:34+00:00",
+      "retrieved_from": "https://huggingface.co/jalendarreddy/argus-guard-4b/raw/62718cbe8e3a3c9859216477f0184d88ffd62d9b/README.md",
+      "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-28",
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
+      }
+    },
+    {
+      "id": "hy41-int4-zh",
+      "status": "ready",
+      "source_card": "_sources/hy41-int4-zh.md",
+      "language": "zh",
+      "original_title": "Hy4.1 flash INT4 · 模型介绍",
+      "source_date": "2026-12-24",
+      "source_url": "https://huggingface.co/tencent/Hy4.1-flash-INT4/blob/511b3709fccd1889fbc2f5abb8b957fbdbaf1872/README_CN.md",
+      "original_path": "_documents/originals/hy41-int4-zh/hy41-int4-zh.original.md",
+      "sha256": "2a59fec92f083d690b4f92bd8006a1de824a5d8ecd1489e08dd5449a63c712f7",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": "_translations/inbox/hy41-int4-zh.ru.md",
+      "destination": "_documents/originals/hy41-int4-zh/hy41-int4-zh.ru.md",
+      "articles": [
+        "articles/2026/hy41.md"
+      ],
+      "retrieved_at": "2026-12-28T07:17:38+00:00",
+      "retrieved_from": "https://huggingface.co/tencent/Hy4.1-flash-INT4/raw/511b3709fccd1889fbc2f5abb8b957fbdbaf1872/README_CN.md",
+      "source_commit": "2130d2bc8ec23ff37d2c9e5324e1fa14baff25e6",
+      "original_check": {
+        "verdict": "complete",
+        "checked": "2026-12-28",
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
+      }
     }
   ]
 }

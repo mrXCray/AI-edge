@@ -29,6 +29,8 @@ anthod0 · [Public prompt injection benchmarks · December 2026](https://github.
 
 ![benchmark-pareto](../_media/fast-guard-tests/benchmark-pareto.png)
 
+[Разбор и ограничения](../articles/2026/guard-local.md)
+
 <!-- publisher -->
 Издатель · [Авторы проектов сообщества](../publishers/community-projects.md)
 <!-- /publisher -->
