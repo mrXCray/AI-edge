@@ -28,5 +28,5 @@ Prime Intellect · en · 2026-12-18
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.primeintellect.ai](www.primeintellect.ai.md) · [PDF · int4-report](../_documents/originals/int4-report/int4-report.original.pdf) · [Markdown · int4-report](../_documents/originals/int4-report/int4-report.text.md)
+[www.primeintellect.ai](www.primeintellect.ai.md) · [PDF · int4-report](../_documents/originals/int4-report/int4-report.original.pdf) · [Перевод](../_documents/originals/int4-report/int4-report.ru.md) · [Markdown · int4-report](../_documents/originals/int4-report/int4-report.text.md)
 <!-- /source-ledger -->

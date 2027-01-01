@@ -28,5 +28,5 @@ CSIRT Italia · it · 2026-12-17
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.acn.gov.it](www.acn.gov.it.md) · [Снимок · csirt-it](../_documents/originals/csirt-it/csirt-it.original.md)
+[www.acn.gov.it](www.acn.gov.it.md) · [Снимок · csirt-it](../_documents/originals/csirt-it/csirt-it.original.md) · [Перевод](../_documents/originals/csirt-it/csirt-it.ru.md)
 <!-- /source-ledger -->

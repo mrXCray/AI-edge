@@ -28,5 +28,5 @@ Artificial Analysis · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[artificialanalysis.ai](artificialanalysis.ai.md) · [Снимок · inboxbench](../_documents/originals/inboxbench/inboxbench.original.md)
+[artificialanalysis.ai](artificialanalysis.ai.md) · [Снимок · inboxbench](../_documents/originals/inboxbench/inboxbench.original.md) · [Перевод](../_documents/originals/inboxbench/inboxbench.ru.md)
 <!-- /source-ledger -->

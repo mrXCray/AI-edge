@@ -32,5 +32,5 @@ Google DeepMind · en · 2026
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Снимок · Карточка модели EmbeddingGemma 2](../_documents/originals/embgemma2-hf/embgemma2-hf.original.md)
+[huggingface.co](huggingface.co.md) · [Снимок · Карточка модели EmbeddingGemma 2](../_documents/originals/embgemma2-hf/embgemma2-hf.original.md) · [Перевод](../_documents/originals/embgemma2-hf/embgemma2-hf.ru.md)
 <!-- /source-ledger -->

@@ -32,5 +32,5 @@ Anthropic · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [PDF · opus56-card](../_documents/originals/opus56-card/opus56-card.original.pdf) · [Markdown · opus56-card](../_documents/originals/opus56-card/opus56-card.text.md)
+[www.anthropic.com](www.anthropic.com.md) · [PDF · opus56-card](../_documents/originals/opus56-card/opus56-card.original.pdf) · [Перевод](../_documents/originals/opus56-card/opus56-card.ru.md) · [Markdown · opus56-card](../_documents/originals/opus56-card/opus56-card.text.md)
 <!-- /source-ledger -->

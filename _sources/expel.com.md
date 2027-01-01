@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Что Expel увидела у клиентов после взлома Ivanti ITSM](https://expel.com/blog/ivanti-itsm-incident-entra-app-access/) | [Снимок страницы](../_documents/originals/ivanti-expel/ivanti-expel.original.md) | Нет | Полнота не проверена | [ivanti-expel](ivanti-expel.md) | 2027-01-01 |
+| [Что Expel увидела у клиентов после взлома Ivanti ITSM](https://expel.com/blog/ivanti-itsm-incident-entra-app-access/) | [Снимок страницы](../_documents/originals/ivanti-expel/ivanti-expel.original.md) · [Перевод](../_documents/originals/ivanti-expel/ivanti-expel.ru.md) | Нет | Полнота не проверена | [ivanti-expel](ivanti-expel.md) | 2027-01-01 |

@@ -31,7 +31,7 @@ text_type: original_analysis_ru
 > **Источники и переводы**
 >
 > - [Как совместно обучать генеративный поиск и представления документов](../../_documents/originals/apple-match/apple-match.ru.md) · перевод с английского · 58 мин · [оригинал, PDF](../../_documents/originals/apple-match/apple-match.original.pdf) · [Markdown](../../_documents/originals/apple-match/apple-match.text.md)
-> - [It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning](../../_documents/originals/apple-match-page/apple-match-page.original.md) · оригинал, перевода пока нет
+> - [Страница Apple о генеративном поиске It Takes Two to Match](../../_documents/originals/apple-match-page/apple-match-page.ru.md) · перевод с английского · 2 мин · [оригинал](../../_documents/originals/apple-match-page/apple-match-page.original.md)
 > - 2609.00638 · копии нет · адрес не сохранялся · [на сайте](https://arxiv.org/abs/2609.00638)
 <!-- /read -->
 
@@ -81,6 +81,6 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning](../../_documents/originals/apple-match-page/apple-match-page.original.md) · Снимок страницы · [у издателя](https://machinelearning.apple.com/research/co-evolving-generative-retriever) · [machinelearning.apple.com](../../_sources/machinelearning.apple.com.md)
+- [It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning](../../_documents/originals/apple-match-page/apple-match-page.original.md) · [Перевод](../../_documents/originals/apple-match-page/apple-match-page.ru.md) · Снимок страницы · [у издателя](https://machinelearning.apple.com/research/co-evolving-generative-retriever) · [machinelearning.apple.com](../../_sources/machinelearning.apple.com.md)
 - [2609.00638](https://arxiv.org/abs/2609.00638) · копии нет, нужна проверка · [arxiv.org](../../_sources/arxiv.org.md)
 <!-- /local-sources -->

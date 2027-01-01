@@ -19955,8 +19955,8 @@
   {
     "path": "_media/guard-google-pdf/p009-1.webp",
     "url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf#page=9",
-    "sha256": "6f3ec6c460febdf427ecf176f3c5b83bc3e5ea82e6ebb7d5854056b0050a0767",
-    "bytes": 73096,
+    "sha256": "348ce9be0c9681414aa01a0277128b64caa1c5ed7ff6b89402bcfce22f49600f",
+    "bytes": 94030,
     "basis": "Агент надзора за безопасностью для автономных программистов · рисунок со страницы 9, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
@@ -22995,16 +22995,16 @@
   {
     "path": "_media/inboxbench/fig05.webp",
     "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
-    "sha256": "e9f41bf347d9606c0cf71cf6c70fc65d3ed3f368d6e8b6670fbc1df0cd3f03e9",
-    "bytes": 121862,
+    "sha256": "2d0aae5224e5953a3081bd05b7afee9c17b0b0d0588b1d18f7e9ce03cfe69bbc",
+    "bytes": 136886,
     "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
   {
     "path": "_media/inboxbench/fig06.webp",
     "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
-    "sha256": "13752fe66d9086374bb44048065640871cb19b33ac6938366ac7ac128d944a8e",
-    "bytes": 137808,
+    "sha256": "487bd8031d4548068993c989602bad94f6c4a732fd56a4b16bc3da19721a0193",
+    "bytes": 152206,
     "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
@@ -23043,8 +23043,8 @@
   {
     "path": "_media/inboxbench/fig11.webp",
     "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
-    "sha256": "21fc8fe8c945f22beb26522e8d2e0692bb502e6ff2c49a45a0b06f6e32091838",
-    "bytes": 105158,
+    "sha256": "54d0058c2575571b013398822f062f28f615577bba0392e68efe53680038b7f7",
+    "bytes": 185110,
     "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },

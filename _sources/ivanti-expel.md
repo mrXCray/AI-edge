@@ -28,5 +28,5 @@ Expel · en · 2026-12-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[expel.com](expel.com.md) · [Снимок · ivanti-expel](../_documents/originals/ivanti-expel/ivanti-expel.original.md)
+[expel.com](expel.com.md) · [Снимок · ivanti-expel](../_documents/originals/ivanti-expel/ivanti-expel.original.md) · [Перевод](../_documents/originals/ivanti-expel/ivanti-expel.ru.md)
 <!-- /source-ledger -->

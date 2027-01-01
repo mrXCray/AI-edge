@@ -20,9 +20,9 @@ generated_by: pages.py
 | --- | ---: | --- |
 | Разборы | 216 | 15 недель, последняя [2026-W52](weeks/2026-W52.md) открыта |
 | Цитируемые адреса | 657 | с копией 593, без копии 64. Отдельно приостановлена загрузка 0 адресов |
-| Переводы на русский | 443 | По объёму: полные публикации — 439, README в сокращении — 1, с неполной копии — 3. Отдельно хранятся переводы аннотаций: 2. Всего около 2 184 000 слов |
+| Переводы на русский | 467 | По объёму: полные публикации — 463, README в сокращении — 1, с неполной копии — 3. Отдельно хранятся переводы аннотаций: 2. Всего около 2 459 000 слов |
 | Источники на русском | 8 | перевод не нужен |
-| Ждут перевода | 24 | сохранены, перевода пока нет |
+| Ждут перевода | 0 | сохранены, перевода пока нет |
 | Перевод остановлен | 1 | сохранены на языке оригинала, в работу не берутся |
 | Неполные копии | 3 | перевод сделан с того, что сохранено, в число полных не входит |
 | Кандидаты в новости | 1 877 | адреса из поиска без окончательного решения. Всего найдено 3 149, взято в книгу 99 |
@@ -33,13 +33,13 @@ generated_by: pages.py
 
 | Неделя | Дайджест | Разборы | Источники | Переведено или на русском | Только оригинал | Без копии |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [2026-W52](weeks/2026-W52.md) | [Дайджест 21–27 декабря 2026](digest/2026-W52.md) | 12 | 32 | 26 | 2 | 2 |
+| [2026-W52](weeks/2026-W52.md) | [Дайджест 21–27 декабря 2026](digest/2026-W52.md) | 12 | 32 | 27 | 1 | 2 |
 | [2026-W51](weeks/2026-W51.md) | [Дайджест 14–20 декабря 2026](digest/2026-W51.md) | 48 | 78 | 71 | 3 | 3 |
 | [2026-W50](weeks/2026-W50.md) | [Дайджест 7–13 декабря 2026](digest/2026-W50.md) | 14 | 28 | 26 | 0 | 0 |
 | [2026-W49](weeks/2026-W49.md) | [Дайджест 30 ноября — 6 декабря 2026](digest/2026-W49.md) | 20 | 46 | 44 | 1 | 0 |
 | [2026-W48](weeks/2026-W48.md) | [Дайджест 23–29 ноября 2026](digest/2026-W48.md) | 10 | 29 | 23 | 6 | 0 |
 | [2026-W47](weeks/2026-W47.md) | [Дайджест 16–22 ноября 2026](digest/2026-W47.md) | 14 | 23 | 22 | 1 | 0 |
-| [2026-W46](weeks/2026-W46.md) | [Дайджест 9–15 ноября 2026](digest/2026-W46.md) | 12 | 21 | 17 | 2 | 1 |
+| [2026-W46](weeks/2026-W46.md) | [Дайджест 9–15 ноября 2026](digest/2026-W46.md) | 12 | 21 | 18 | 1 | 1 |
 | [2026-W45](weeks/2026-W45.md) | [Дайджест 2–8 ноября 2026](digest/2026-W45.md) | 9 | 15 | 15 | 0 | 0 |
 | [2026-W44](weeks/2026-W44.md) | [Дайджест 26 октября — 1 ноября 2026](digest/2026-W44.md) | 12 | 19 | 19 | 0 | 0 |
 | [2026-W43](weeks/2026-W43.md) | [Дайджест 19–25 октября 2026](digest/2026-W43.md) | 7 | 10 | 9 | 1 | 0 |
@@ -128,34 +128,10 @@ generated_by: pages.py
 | [Mesmer: синтез речи в 0,7 МБ прямо в браузере](_sources/mesmer-tts.md) | сохранён фрагмент: Переведены пост и выбранные реплики. Дискуссия сохранена частично. | [перевод](_documents/originals/mesmer-tts/mesmer-tts.ru.md) |
 | [С чего начать работу с открытыми моделями: автор руководства отвечает на вопросы](_sources/open-models-start.md) | сохранён фрагмент: Переведены пост и выбранные реплики. Дискуссия сохранена частично. | [перевод](_documents/originals/open-models-start/open-models-start.ru.md) |
 
-## Ждут перевода · 24
+## Ждут перевода · 0
 
 | Оригинал | Где используется | Слов |
 | --- | --- | ---: |
-| [AlphaGenome: AI for better understanding the genome](_documents/originals/alphagenome-blog/alphagenome-blog.original.md) | [Первый анонс AlphaGenome](_sources/alphagenome-blog.md) | 1 970 |
-| [It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning](_documents/originals/apple-match-page/apple-match-page.original.md) | [Страница Apple о генеративном поиске It Takes Two to Match](_sources/apple-match-page.md) | 281 |
-| [Agenti di IA: potenziali rischi per gli ambienti di sviluppo software e l’integrità del co](_documents/originals/csirt-it/csirt-it.original.md) | [Бюллетень CSIRT Italia об агентах и среде разработки](_sources/csirt-it.md) | 982 |
-| [DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour ti](_documents/originals/deeprsi/deeprsi.original.md) | [DeepRSI v1.1: исследования ML по 48 часов на задачу](_sources/deeprsi.md) | 774 |
-| [Qwen3-4B de-slop v4](_documents/originals/deslop-hf/deslop-hf.original.md) | [Карточка модели Qwen3-4B de-slop v4](_sources/deslop-hf.md) | 1 012 |
-| [EmbeddingGemma 2 model card](_documents/originals/embgemma2-hf/embgemma2-hf.original.md) | [Карточка модели EmbeddingGemma 2](_sources/embgemma2-hf.md) | 2 851 |
-| [AA-InboxBench: can a model handle a busy inbox consistently?](_documents/originals/inboxbench/inboxbench.original.md) | [AA-InboxBench: справится ли модель с чужой почтой три раза подряд](_sources/inboxbench.md) | 2 626 |
-| [INTELLECT-4 Technical Report](_documents/originals/int4-report/int4-report.original.pdf) | [INTELLECT-4. Технический отчёт](_sources/int4-report.md) | 28 498 |
-| [INTELLECT-4](_documents/originals/int4/int4.original.md) | [INTELLECT-4: открытая модель для долгой работы агентов](_sources/int4.md) | 1 172 |
-| [INTELLECT-5-mini: Automating Pretraining Research](_documents/originals/int5mini/int5mini.original.md) | [INTELLECT-5-mini: модель для исследований предобучения](_sources/int5mini.md) | 4 428 |
-| [Ivanti ITSM cloud incident: Entra app access via shared secrets](_documents/originals/ivanti-expel/ivanti-expel.original.md) | [Что Expel увидела у клиентов после взлома Ivanti ITSM](_sources/ivanti-expel.md) | 1 158 |
-| [Ivanti takes ITSM cloud offline after automated attack using AI tools](_documents/originals/ivanti-news/ivanti-news.original.md) | [Ivanti отключила облако ITSM после автоматизированной атаки](_sources/ivanti-news.md) | 696 |
-| [Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performan](_documents/originals/kimi32-aa/kimi32-aa.original.md) | [Независимый замер Kimi K3.2 Flash](_sources/kimi32-aa.md) | 309 |
-| [Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work](_documents/originals/kimi32/kimi32.original.md) | [Kimi K3.2 Flash: первая быстрая модель семейства](_sources/kimi32.md) | 1 022 |
-| [Ling-3.3-flash](_documents/originals/ling33/ling33.original.md) | [Карточка модели Ling-3.3-flash](_sources/ling33.md) | 1 284 |
-| [Млади програмер из Србије развио сопствени језички модел на кућној графичкој картици](_documents/originals/lyra-rts/lyra-rts.original.md) | [РТС о языковой модели, обученной на домашней видеокарте](_sources/lyra-rts.md) | 226 |
-| [Lyra-326M-Instruct](_documents/originals/lyra/lyra.original.md) | [Карточка модели Lyra-326M-Instruct](_sources/lyra.md) | 1 050 |
-| [Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models](_documents/originals/metr-align/metr-align.original.md) | [Независимая оценка худшего правдоподобного рассогласования моделей Anthropic](_sources/metr-align.md) | 125 802 |
-| [System Card: Claude Opus 5.6 and Sonnet 5.6](_documents/originals/opus56-card/opus56-card.original.pdf) | [Системная карточка Claude Opus 5.6 и Sonnet 5.6](_sources/opus56-card.md) | 85 171 |
-| [US hospital group Orlando Health believes it has contained an AI attack](_documents/originals/orlando-news/orlando-news.original.md) | [Orlando Health о кибератаке с применением ARTEX](_sources/orlando-news.md) | 609 |
-| [Still Wet](_documents/originals/stillwet-home/stillwet-home.original.md) | [Still Wet: главная страница галереи](_sources/stillwet-home.md) | 369 |
-| [Timestral-209M](_documents/originals/timestral-hf/timestral-hf.original.md) | [Карточка модели Timestral-209M](_sources/timestral-hf.md) | 765 |
-| [TinyBrains](_documents/originals/tinybrains-home/tinybrains-home.original.md) | [TinyBrains: главная страница соревнования](_sources/tinybrains-home.md) | 215 |
-| [Taming Reward Seeking in Inkling 2 Small and Mini](_documents/originals/tm-reward/tm-reward.original.md) | [Как Thinking Machines отучала Inkling 2 гнаться за наградой](_sources/tm-reward.md) | 7 599 |
 
 ## Перевод остановлен · 1
 

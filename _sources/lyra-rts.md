@@ -28,5 +28,5 @@ date: '2026-12-27'
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.rts.rs](www.rts.rs.md) · [Снимок · lyra-rts](../_documents/originals/lyra-rts/lyra-rts.original.md)
+[www.rts.rs](www.rts.rs.md) · [Снимок · lyra-rts](../_documents/originals/lyra-rts/lyra-rts.original.md) · [Перевод](../_documents/originals/lyra-rts/lyra-rts.ru.md)
 <!-- /source-ledger -->

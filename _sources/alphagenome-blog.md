@@ -32,5 +32,5 @@ Google DeepMind · en · 2025-06-25
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deepmind.google](deepmind.google.md) · [Снимок · alphagenome-blog](../_documents/originals/alphagenome-blog/alphagenome-blog.original.md)
+[deepmind.google](deepmind.google.md) · [Снимок · alphagenome-blog](../_documents/originals/alphagenome-blog/alphagenome-blog.original.md) · [Перевод](../_documents/originals/alphagenome-blog/alphagenome-blog.ru.md)
 <!-- /source-ledger -->

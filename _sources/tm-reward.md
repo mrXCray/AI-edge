@@ -28,5 +28,5 @@ Thinking Machines Lab · en · 2026-12-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[thinkingmachines.ai](thinkingmachines.ai.md) · [Снимок · tm-reward](../_documents/originals/tm-reward/tm-reward.original.md)
+[thinkingmachines.ai](thinkingmachines.ai.md) · [Снимок · tm-reward](../_documents/originals/tm-reward/tm-reward.original.md) · [Перевод](../_documents/originals/tm-reward/tm-reward.ru.md)
 <!-- /source-ledger -->

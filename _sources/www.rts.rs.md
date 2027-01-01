@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [РТС о языковой модели, обученной на домашней видеокарте](https://www.rts.rs/magazin/tehnologija/6116030/cyber-luka-jezicki-model-kucna-graficka-kartica.html) | [Снимок страницы](../_documents/originals/lyra-rts/lyra-rts.original.md) | Нет | Полнота не проверена | [lyra-rts](lyra-rts.md) | 2027-01-01 |
+| [РТС о языковой модели, обученной на домашней видеокарте](https://www.rts.rs/magazin/tehnologija/6116030/cyber-luka-jezicki-model-kucna-graficka-kartica.html) | [Снимок страницы](../_documents/originals/lyra-rts/lyra-rts.original.md) · [Перевод](../_documents/originals/lyra-rts/lyra-rts.ru.md) | Нет | Полнота не проверена | [lyra-rts](lyra-rts.md) | 2027-01-01 |

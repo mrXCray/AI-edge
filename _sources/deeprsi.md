@@ -28,5 +28,5 @@ Artificial Analysis · en · 2026-12-24
 <!-- source-ledger -->
 ## Копии и доступ
 
-[artificialanalysis.ai](artificialanalysis.ai.md) · [Снимок · deeprsi](../_documents/originals/deeprsi/deeprsi.original.md)
+[artificialanalysis.ai](artificialanalysis.ai.md) · [Снимок · deeprsi](../_documents/originals/deeprsi/deeprsi.original.md) · [Перевод](../_documents/originals/deeprsi/deeprsi.ru.md)
 <!-- /source-ledger -->

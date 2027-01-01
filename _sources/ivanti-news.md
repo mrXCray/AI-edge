@@ -28,5 +28,5 @@ CyberScoop · en · 2026-12-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[cyberscoop.com](cyberscoop.com.md) · [Снимок · ivanti-news](../_documents/originals/ivanti-news/ivanti-news.original.md)
+[cyberscoop.com](cyberscoop.com.md) · [Снимок · ivanti-news](../_documents/originals/ivanti-news/ivanti-news.original.md) · [Перевод](../_documents/originals/ivanti-news/ivanti-news.ru.md)
 <!-- /source-ledger -->

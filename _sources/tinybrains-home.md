@@ -32,5 +32,5 @@ TinyBrains · en · 2027-01-01
 <!-- source-ledger -->
 ## Копии и доступ
 
-[tinybrains.dev](tinybrains.dev.md) · [Снимок · tinybrains-home](../_documents/originals/tinybrains-home/tinybrains-home.original.md)
+[tinybrains.dev](tinybrains.dev.md) · [Снимок · tinybrains-home](../_documents/originals/tinybrains-home/tinybrains-home.original.md) · [Перевод](../_documents/originals/tinybrains-home/tinybrains-home.ru.md)
 <!-- /source-ledger -->

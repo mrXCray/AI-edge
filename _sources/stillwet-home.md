@@ -32,5 +32,5 @@ Alice · en · 2027-01-01
 <!-- source-ledger -->
 ## Копии и доступ
 
-[stillwet.art](stillwet.art.md) · [Снимок · stillwet-home](../_documents/originals/stillwet-home/stillwet-home.original.md)
+[stillwet.art](stillwet.art.md) · [Снимок · stillwet-home](../_documents/originals/stillwet-home/stillwet-home.original.md) · [Перевод](../_documents/originals/stillwet-home/stillwet-home.ru.md)
 <!-- /source-ledger -->

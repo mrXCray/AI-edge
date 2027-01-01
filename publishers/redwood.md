@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Независимые оценщики  
 **Страна или язык** · США  
-**Сайты** · [blog.redwoodresearch.org](../_sources/blog.redwoodresearch.org.md)
+**Сайты** · [blog.redwoodresearch.org](../_sources/blog.redwoodresearch.org.md) · [substackcdn.com](../_sources/substackcdn.com.md)
 
 ## Как читать
 

@@ -32,5 +32,5 @@ Apple · en · 2026-12
 <!-- source-ledger -->
 ## Копии и доступ
 
-[machinelearning.apple.com](machinelearning.apple.com.md) · [Снимок · apple-match-page](../_documents/originals/apple-match-page/apple-match-page.original.md)
+[machinelearning.apple.com](machinelearning.apple.com.md) · [Снимок · apple-match-page](../_documents/originals/apple-match-page/apple-match-page.original.md) · [Перевод](../_documents/originals/apple-match-page/apple-match-page.ru.md)
 <!-- /source-ledger -->

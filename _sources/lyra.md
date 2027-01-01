@@ -29,5 +29,5 @@ luka0x12 · en · 2026-12-02
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Снимок · Карточка модели Lyra-326M-Instruct](../_documents/originals/lyra/lyra.original.md)
+[huggingface.co](huggingface.co.md) · [Снимок · Карточка модели Lyra-326M-Instruct](../_documents/originals/lyra/lyra.original.md) · [Перевод](../_documents/originals/lyra/lyra.ru.md)
 <!-- /source-ledger -->

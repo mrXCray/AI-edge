@@ -33,5 +33,5 @@ erikkannike · en · 2026
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Снимок · Карточка модели Qwen3-4B de-slop v4](../_documents/originals/deslop-hf/deslop-hf.original.md)
+[huggingface.co](huggingface.co.md) · [Снимок · Карточка модели Qwen3-4B de-slop v4](../_documents/originals/deslop-hf/deslop-hf.original.md) · [Перевод](../_documents/originals/deslop-hf/deslop-hf.ru.md)
 <!-- /source-ledger -->

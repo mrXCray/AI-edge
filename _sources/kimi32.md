@@ -27,5 +27,5 @@ Moonshot AI · en · 2026-12-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.kimi.com](www.kimi.com.md) · [Снимок · kimi32](../_documents/originals/kimi32/kimi32.original.md)
+[www.kimi.com](www.kimi.com.md) · [Снимок · kimi32](../_documents/originals/kimi32/kimi32.original.md) · [Перевод](../_documents/originals/kimi32/kimi32.ru.md)
 <!-- /source-ledger -->

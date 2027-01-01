@@ -32,5 +32,5 @@ Mistral AI · en · 2026
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Снимок · Карточка модели Timestral-209M](../_documents/originals/timestral-hf/timestral-hf.original.md)
+[huggingface.co](huggingface.co.md) · [Снимок · Карточка модели Timestral-209M](../_documents/originals/timestral-hf/timestral-hf.original.md) · [Перевод](../_documents/originals/timestral-hf/timestral-hf.ru.md)
 <!-- /source-ledger -->

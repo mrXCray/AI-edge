@@ -28,5 +28,5 @@ Prime Intellect · en · 2026-12-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.primeintellect.ai](www.primeintellect.ai.md) · [Снимок · int5mini](../_documents/originals/int5mini/int5mini.original.md)
+[www.primeintellect.ai](www.primeintellect.ai.md) · [Снимок · int5mini](../_documents/originals/int5mini/int5mini.original.md) · [Перевод](../_documents/originals/int5mini/int5mini.ru.md)
 <!-- /source-ledger -->

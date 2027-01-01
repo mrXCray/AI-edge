@@ -28,5 +28,5 @@ inclusionAI · en · 2026-12-24
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Снимок · Карточка модели Ling-3.3-flash](../_documents/originals/ling33/ling33.original.md)
+[huggingface.co](huggingface.co.md) · [Снимок · Карточка модели Ling-3.3-flash](../_documents/originals/ling33/ling33.original.md) · [Перевод](../_documents/originals/ling33/ling33.ru.md)
 <!-- /source-ledger -->

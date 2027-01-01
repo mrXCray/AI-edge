@@ -28,5 +28,5 @@ The Next Web · en · 2026-12-26
 <!-- source-ledger -->
 ## Копии и доступ
 
-[thenextweb.com](thenextweb.com.md) · [Снимок · orlando-news](../_documents/originals/orlando-news/orlando-news.original.md)
+[thenextweb.com](thenextweb.com.md) · [Снимок · orlando-news](../_documents/originals/orlando-news/orlando-news.original.md) · [Перевод](../_documents/originals/orlando-news/orlando-news.ru.md)
 <!-- /source-ledger -->
