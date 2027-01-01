@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2027-01-01 в реестре 5202 адресов по 190 доменам. Ссылок с локальным файлом, включая метаданные — 5108. Без файла — 94, из них с ошибкой загрузки — 4. В число адресов входят 2264 исходных CSV из GHLists.
+На 2027-01-01 в реестре 5206 адресов по 190 доменам. Ссылок с локальным файлом, включая метаданные — 5112. Без файла — 94, из них с ошибкой загрузки — 4. В число адресов входят 2264 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -167,7 +167,7 @@ generated_by: domains.py
 | [www.bleepstatic.com](www.bleepstatic.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.blic.rs](www.blic.rs.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.bsi-lagebericht.de](www.bsi-lagebericht.de.md) | 1 | 0 | 0 | 0 | 1 |
-| [www.bsi.bund.de](www.bsi.bund.de.md) | 7 | 7 | 0 | 0 | 0 |
+| [www.bsi.bund.de](www.bsi.bund.de.md) | 11 | 11 | 0 | 0 | 0 |
 | [www.bundestag.de](www.bundestag.de.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.cert.cyber.gouv.fr](www.cert.cyber.gouv.fr.md) | 1 | 1 | 0 | 0 | 0 |
 | [www.datev.de](www.datev.de.md) | 1 | 1 | 0 | 0 | 0 |
@@ -211,7 +211,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 5202 | 5108 | 4 | 0 | 97 |
+| **Всего** | 5206 | 5112 | 4 | 0 | 97 |
 
 ## Границы учёта
 
