@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Компании  
 **Страна или язык** · США  
-**Сайты** · [aws.amazon.com](../_sources/aws.amazon.com.md) · [www.aboutamazon.com](../_sources/www.aboutamazon.com.md) · [d2908q01vomqb2.cloudfront.net](../_sources/d2908q01vomqb2.cloudfront.net.md)
+**Сайты** · [aws.amazon.com](../_sources/aws.amazon.com.md) · [www.aboutamazon.com](../_sources/www.aboutamazon.com.md) · [d2908q01vomqb2.cloudfront.net](../_sources/d2908q01vomqb2.cloudfront.net.md) · [www.amazon.science](../_sources/www.amazon.science.md)
 
 ## Как читать
 
@@ -34,10 +34,11 @@ generated_by: publishers.py
 | [AWS, машинное обучение](https://aws.amazon.com/blogs/machine-learning/feed/) | внедрения, продукты и ИТ | лента охватывает около шести дней |
 | [Amazon Science](https://www.amazon.science/index.rss) | исследования | — |
 
-## В книге · 4
+## В книге · 5
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
+| 2026-12-21 | [Обучение на одном-двух токенах из всей цепочки рассуждений](../_sources/sparse-opd.md) | — |
 | 2026-12-01 | [Карточка модели Amazon Ergo](../_sources/ergo-card.md) | [Amazon открыла веса Ergo: быстрая и недорогая модель, но только для текста](../articles/2026/ergo.md) |
 | 2026-12-01 | [Amazon выпустила открытую модель Ergo](../_sources/ergo.md) | [Amazon открыла веса Ergo: быстрая и недорогая модель, но только для текста](../articles/2026/ergo.md)<br>[Mistral открыла веса Large 4: сильный код и спорное лидерство в защите](../articles/2026/mistral-weights.md) |
 | 2026-11-19 | [Обзор изменений в SageMaker Inference за 2026 год, часть 2](../_sources/aws.md) | [Как подбирать конфигурацию инференса для нескольких LoRA](../articles/2026/sagemaker.md) |

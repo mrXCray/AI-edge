@@ -21,9 +21,9 @@ Pushmeet Kohli, Raluca Ada Popa, Google DeepMind · 2026-12-21 · en
 
 Отчёт датирован 16 декабря. Событие 21 декабря — публичное сообщение Google о начале внедрения.
 
-Текст прочитан. Право на открытую перепечатку не подтверждено.
+Полный текст сохранён для личного архива.
 
-[PDF издателя](https://deepmind.google/documents/63/SecurityOversightAgent.pdf) · PDF прочитан. Издатель не подтвердил право выложить файл в публичном Git. Повторить проверку условий и редакции при следующем сборе.
+[PDF издателя](https://deepmind.google/documents/63/SecurityOversightAgent.pdf) · [карточка отчёта](guard-google-pdf.md)
 
 ## Где используется
 
@@ -38,5 +38,5 @@ Pushmeet Kohli, Raluca Ada Popa, Google DeepMind · 2026-12-21 · en
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deepmind.google](deepmind.google.md)
+[deepmind.google](deepmind.google.md) · [Снимок · Контроль действий агентов в момент выполнения](../_documents/originals/guard-google/guard-google.original.md) · [PDF · Агент надзора за безопасностью для автономных программистов](../_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf) · [Markdown · Агент надзора за безопасностью для автономных программистов](../_documents/originals/guard-google-pdf/guard-google-pdf.text.md)
 <!-- /source-ledger -->

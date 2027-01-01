@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Безопасность  
 **Страна или язык** · США  
-**Сайты** · [unit42.paloaltonetworks.com](https://unit42.paloaltonetworks.com)
+**Сайты** · [unit42.paloaltonetworks.com](../_sources/unit42.paloaltonetworks.com.md)
 
 ## Как читать
 
@@ -29,6 +29,8 @@ generated_by: publishers.py
 | --- | --- | --- |
 | [Palo Alto Unit 42](https://unit42.paloaltonetworks.com/feed/) | безопасность | — |
 
-## В книге · 0
+## В книге · 1
 
-Отдельных карточек пока нет. Издатель подключён к еженедельному поиску.
+| Дата | Источник | Разборы |
+| --- | --- | --- |
+| 2026-12-21 | [Как прервать атаку, которую ведут агенты](../_sources/u42-agents.md) | — |

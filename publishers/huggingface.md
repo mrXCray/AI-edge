@@ -32,6 +32,8 @@ generated_by: publishers.py
 | [Hugging Face, статьи участников](https://huggingface.co/blog/community) | модели, сообщество | — |
 | [Hugging Face, популярные работы с кодом](https://huggingface.co/papers/trending) | исследования, сообщество | — |
 
-## В книге · 0
+## В книге · 1
 
-Отдельных карточек пока нет. Ссылки собраны на страницах доменов.
+| Дата | Источник | Разборы |
+| --- | --- | --- |
+| 2026-12-21 | [LFM3 с ускорением DFlash2 на ноутбуках и телефонах](../_sources/lfm3-dflash2.md) | — |

@@ -29,8 +29,9 @@ generated_by: publishers.py
 | --- | --- | --- |
 | [Trail of Bits](https://blog.trailofbits.com/feed/) | безопасность | — |
 
-## В книге · 1
+## В книге · 2
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
+| 2026-12-22 | [Выход из песочницы веб-редактора Lean](../_sources/lean-sandbox.md) | — |
 | 2026-12-01 | [Trail of Bits отвечает на вопросы о решёточных работах Anthropic](../_sources/tob-lattice.md) | [Модели нашли слабые места в шифровании, АНБ просит ускорить постквантовый переход](../articles/2026/crypto-pqc.md) |

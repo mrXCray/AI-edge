@@ -36,15 +36,18 @@ generated_by: publishers.py
 | [Google Research](https://research.google/blog/rss/) | исследования | — |
 | [Google, блог разработчиков](https://developers.googleblog.com/feeds/posts/default/) | модели, продукты и ИТ | в ленте нет дат |
 
-## В книге · 36
+## В книге · 39
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
+| 2026-12-27 | [Отдельная защита Gemini от криптоанализа](../_sources/gemini-crypto.md) | — |
+| 2026-12-23 | [Агенты восстанавливают строение молекул по спектрам ЯМР](../_sources/nmr-agents.md) | — |
 | 2026-12-22 | [Как Google Shopping группирует запросы без векторного поиска](../_sources/gshop.md) | [Как Google Shopping находит темы в миллионах запросов и скрывает редкие детали](../articles/2026/gshop.md) |
 | 2026-12-21 | [Контроль действий агентов в момент выполнения](../_sources/guard-google.md) | [Google проверяет действия агента перед исполнением и измеряет задержку каждого решения](../articles/2026/guard-google.md) |
 | 2026-12-18 | [Google выпустила Gemini Helium](../_sources/helium.md) | [Gemini Helium обходит Hydrogen и тратит меньше токенов, а максимальное усилие стоит в семь раз дороже среднего](../articles/2026/helium.md) |
 | 2026-12-17 | [Векторные представления медицинских текстов и изображений](../_sources/embed.md) | [EmbeddingGemma для поиска по медицинским текстам и изображениям](../articles/2026/embed.md) |
 | 2026-12-16 | [Применение Gemini Titanium в киберзащите](../_sources/titan.md) | [Как Google оценивает результат применения ИИ в защитной разработке](../articles/2026/titanium.md) |
+| 2026-12-16 | [Агент надзора за безопасностью для автономных программистов](../_sources/guard-google-pdf.md) | [Google проверяет действия агента перед исполнением и измеряет задержку каждого решения](../articles/2026/guard-google.md) |
 | 2026-12-16 | [Google показала Gemini Live 1 и Gemini Live Duplex 1](../_sources/gemini-duplex1.md) | [Gemini Live Duplex 1 слушает и смотрит, пока говорит, и может вас перебить](../articles/2026/live-duplex.md) |
 | 2026-12-15 | [Google выпустила Lyria 4](../_sources/lyria4.md) | [Lyria 4 сначала пишет план песни, а потом разрешает переделать один куплет](../articles/2026/lyria4.md) |
 | 2026-12-15 | [Google выпустила Gemini Decision 2](../_sources/gemini-decision2.md) | [Gemini Decision 2 не пишет текст, а за десятые доли секунды отвечает «да», «нет» или «насколько»](../articles/2026/decision2.md) |

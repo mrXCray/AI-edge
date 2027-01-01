@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Разработчики моделей  
 **Страна или язык** · США  
-**Сайты** · [openai.com](../_sources/openai.com.md) · [deploymentsafety.openai.com](../_sources/deploymentsafety.openai.com.md) · [model-spec.openai.com](../_sources/model-spec.openai.com.md) · [images.ctfassets.net](../_sources/images.ctfassets.net.md)
+**Сайты** · [openai.com](../_sources/openai.com.md) · [deploymentsafety.openai.com](../_sources/deploymentsafety.openai.com.md) · [model-spec.openai.com](../_sources/model-spec.openai.com.md) · [images.ctfassets.net](../_sources/images.ctfassets.net.md) · [cdn.openai.com](../_sources/cdn.openai.com.md)
 
 ## Как читать
 
@@ -34,12 +34,22 @@ generated_by: publishers.py
 | [OpenAI, новости](https://openai.com/news/rss.xml) | исследования, модели, внедрения, безопасность, продукты и ИТ | — |
 | [OpenAI, системные карточки](https://deploymentsafety.openai.com/) | исследования, безопасность | — |
 
-## В книге · 32
+## В книге · 42
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
+| 2026-12-23 | [Сонет для другой машины: отчёт о неожиданном поведении агентов EIM-1](../_sources/eim1.md) | — |
+| 2026-12-23 | [Редактируемая анимация с помощью GPT-Ada](../_sources/ada-worlds.md) | — |
+| 2026-12-22 | [Как OpenAI обосновывает безопасность обучения и запуска моделей](../_sources/safety-case.md) | — |
+| 2026-12-22 | [Обоснование безопасности обучения внутренней модели IM2](../_sources/im2-case.md) | — |
 | 2026-12-22 | [Обновление ChatGPT для финансовых организаций](../_sources/fs-update.md) | [В ChatGPT для финансовых команд добавили отбор компаний и новые источники данных](../articles/2026/fs-update.md) |
+| 2026-12-21 | [OpenAI Voyager и модель GPT-Ada](../_sources/voyager.md) | — |
 | 2026-12-21 | [Как Hebbia проверяет условия кредитных договоров](../_sources/heb.md) | [Как Hebbia пересчитала долговую нагрузку после поправок к договору](../articles/2026/heb.md) |
+| 2026-12-21 | [Системная карточка GPT-6.2 Cyber](../_sources/cyber62-card.md) | — |
+| 2026-12-21 | [GPT-6.2 Cyber и модели критического уровня в Daybreak](../_sources/cyber62.md) | — |
+| 2026-12-21 | [GPT-Ada помогает физикам со старыми задачами](../_sources/ada-physics.md) | — |
+| 2026-12-21 | [Новое поколение разработки игр](../_sources/ada-games.md) | — |
+| 2026-12-21 | [Дополнение к карточке GPT-6.3 Astra: GPT-Ada](../_sources/ada-card.md) | — |
 | 2026-12-18 | [OpenAI: понимают ли исследователи решения своих агентов](../_sources/oai-oversight.md) | [Исследователи OpenAI верно назвали действия своего агента в половине случаев, даже когда это было важно](../articles/2026/oversight.md) |
 | 2026-12-18 | [Системная карточка GPT-Live-1.2](../_sources/live12-card.md) | [ChatGPT смотрит, слушает и говорит одновременно, но может принять пропущенный шаг за выполненный](../articles/2026/gpt-live12.md) |
 | 2026-12-18 | [OpenAI выпустила GPT-Live-1.2: голосовая модель смотрит видео во время разговора](../_sources/gpt-live12.md) | [ChatGPT смотрит, слушает и говорит одновременно, но может принять пропущенный шаг за выполненный](../articles/2026/gpt-live12.md) |

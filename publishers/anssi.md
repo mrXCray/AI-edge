@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Государство и международные организации  
 **Страна или язык** · Франция  
-**Сайты** · [www.cert.ssi.gouv.fr](https://www.cert.ssi.gouv.fr)
+**Сайты** · [www.cert.ssi.gouv.fr](https://www.cert.ssi.gouv.fr) · [www.cert.cyber.gouv.fr](../_sources/www.cert.cyber.gouv.fr.md)
 
 ## Как читать
 
@@ -29,6 +29,8 @@ generated_by: publishers.py
 | --- | --- | --- |
 | [ANSSI и CERT-FR, Франция](https://www.cert.ssi.gouv.fr/feed/) | безопасность | — |
 
-## В книге · 0
+## В книге · 1
 
-Отдельных карточек пока нет. Издатель подключён к еженедельному поиску.
+| Дата | Источник | Разборы |
+| --- | --- | --- |
+| 2026-12-21 | [Угроза наступательных агентных сред и рекомендации](../_sources/certfr-eao.md) | — |

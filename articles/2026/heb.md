@@ -27,7 +27,7 @@ text_type: original_analysis_ru
 <!-- read -->
 > **Источники и переводы**
 >
-> - Hebbia gets the right answer in 40% fewer steps with GPT-6.3 · копии нет · Текст прочитан. Право на открытую перепечатку не подтверждено · [на сайте](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)
+> - [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](../../_documents/originals/heb/heb.original.md) · оригинал, перевода пока нет
 <!-- /read -->
 
 Управляющему активами нужно было понять, в каком квартале заёмщик почти исчерпал запас до договорного ограничения. Компания Hebbia показала, как её система находит применимое определение в цепочке документов и передаёт числа на расчёт модели GPT-6.3 Astra. В опубликованном 21 декабря примере результат можно проверять по пунктам договора.
@@ -72,5 +72,5 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra) · копии нет, нужна проверка · [openai.com](../../_sources/openai.com.md)
+- [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](../../_documents/originals/heb/heb.original.md) · Снимок страницы · [у издателя](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra) · [openai.com](../../_sources/openai.com.md)
 <!-- /local-sources -->

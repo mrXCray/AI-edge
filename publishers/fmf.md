@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Компании  
 **Страна или язык** · США  
-**Сайты** · [www.frontiermodelforum.org](https://www.frontiermodelforum.org)
+**Сайты** · [www.frontiermodelforum.org](../_sources/www.frontiermodelforum.org.md)
 
 ## Как читать
 
@@ -29,6 +29,8 @@ generated_by: publishers.py
 | --- | --- | --- |
 | [Frontier Model Forum](https://www.frontiermodelforum.org/feed/) | безопасность | — |
 
-## В книге · 0
+## В книге · 1
 
-Отдельных карточек пока нет. Издатель подключён к еженедельному поиску.
+| Дата | Источник | Разборы |
+| --- | --- | --- |
+| 2026-12-23 | [Как компании выполняют обязательства White House Accord](../_sources/fmf-accord.md) | — |

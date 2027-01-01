@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Независимые оценщики  
 **Страна или язык** · США  
-**Сайты** · [blog.redwoodresearch.org](https://blog.redwoodresearch.org)
+**Сайты** · [blog.redwoodresearch.org](../_sources/blog.redwoodresearch.org.md)
 
 ## Как читать
 
@@ -29,6 +29,9 @@ generated_by: publishers.py
 | --- | --- | --- |
 | [Redwood Research](https://blog.redwoodresearch.org/feed) | исследования, безопасность | — |
 
-## В книге · 0
+## В книге · 2
 
-Отдельных карточек пока нет. Издатель подключён к еженедельному поиску.
+| Дата | Источник | Разборы |
+| --- | --- | --- |
+| 2026-12-23 | [Личный взгляд на оценку согласованности моделей Anthropic от METR](../_sources/metr-takes.md) | — |
+| 2026-12-23 | [Проверки управляемости рассуждений занижают способности моделей](../_sources/cot-control.md) | — |

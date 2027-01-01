@@ -31,10 +31,13 @@ generated_by: publishers.py
 | [Microsoft, официальный блог](https://blogs.microsoft.com/feed/) | модели, внедрения, продукты и ИТ | — |
 | [Microsoft Security](https://www.microsoft.com/en-us/security/blog/feed/) | безопасность | — |
 
-## В книге · 4
+## В книге · 7
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
+| 2026-12-23 | [Что показывает переписка злоумышленников с их агентами](../_sources/ms-prompts.md) | — |
+| 2026-12-21 | [Чему CyberStrikeAI учит защитников](../_sources/ms-csai.md) | — |
+| 2026-12-21 | [Новые средства защиты Microsoft от атак с ARTEX](../_sources/ms-artex.md) | — |
 | 2026-12-14 | [Microsoft: агентный инструмент в атаке на цепочку поставок](../_sources/ms-aof.md) | [Атака через обновления DEUTZ: семь версий вредоносного сценария меньше чем за два часа](../articles/2026/serdia.md) |
 | 2026-10-01 | [Microsoft Digital Defense Report 2026: полный отчёт](../_sources/mddr-full.md) | [Microsoft: в 63% вторжений крадут данные, а открытый контейнер в облаке атакуют через пять часов](../articles/2026/mddr-2026.md) |
 | 2026-10-01 | [Microsoft Digital Defense Report 2026: резюме](../_sources/mddr-exec.md) | [Microsoft: в 63% вторжений крадут данные, а открытый контейнер в облаке атакуют через пять часов](../articles/2026/mddr-2026.md) |

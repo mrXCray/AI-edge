@@ -27,8 +27,8 @@ text_type: original_analysis_ru
 <!-- read -->
 > **Источники и переводы**
 >
-> - Bringing real-time security oversight to AI agents · копии нет · Текст прочитан. Право на открытую перепечатку не подтверждено · [на сайте](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
-> - security · PDF · копии нет · PDF прочитан. Издатель не подтвердил право выложить файл в публичном Git · [на сайте](https://deepmind.google/documents/63/SecurityOversightAgent.pdf)
+> - [Bringing real-time security oversight to AI agents](../../_documents/originals/guard-google/guard-google.original.md) · оригинал, перевода пока нет
+> - [security · PDF](../../_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf) · оригинал, PDF, перевода пока нет · [Markdown](../../_documents/originals/guard-google-pdf/guard-google-pdf.text.md)
 <!-- /read -->
 
 21 декабря Google DeepMind сообщила о постепенном включении контроля действий в автоматическом режиме Antigravity и при исполнении кода в приложении Gemini. В техническом отчёте от 16 декабря есть важный для службы безопасности результат. Половина решений занимает меньше миллисекунды, хотя в среднем проверка длится больше секунды.
@@ -74,8 +74,8 @@ Google называет среди первых внешних сценарие�
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) · копии нет, нужна проверка · [deepmind.google](../../_sources/deepmind.google.md)
-- [security · PDF](https://deepmind.google/documents/63/SecurityOversightAgent.pdf) · копии нет, нужна проверка · [deepmind.google](../../_sources/deepmind.google.md)
+- [Bringing real-time security oversight to AI agents](../../_documents/originals/guard-google/guard-google.original.md) · Снимок страницы · [у издателя](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) · [deepmind.google](../../_sources/deepmind.google.md)
+- [security · PDF](../../_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf) · PDF · [Markdown](../../_documents/originals/guard-google-pdf/guard-google-pdf.text.md) · [у издателя](https://deepmind.google/documents/63/SecurityOversightAgent.pdf) · [deepmind.google](../../_sources/deepmind.google.md)
 <!-- /local-sources -->
 
 [Ограничения входных фильтров](guard-local.md) · данные о спорных решениях и ложных остановках.

@@ -41,3 +41,4 @@ generated_by: domains.py
 | [textorca / tpr_vs_length_1Eo4rf.webp](https://mistral.ai/_astro/tpr_vs_length_1Eo4rf.webp) | [textorca-10.webp](../_media/textorca/textorca-10.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-26 |
 | [timestral / 01-timestral-overview_IRpcH.webp](https://mistral.ai/_astro/01-timestral-overview_IRpcH.webp) | [timestral-01.webp](../_media/timestral/timestral-01.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-26 |
 | [voxtral3 / diagram-voxtral-alt_25EnEW.webp](https://mistral.ai/_astro/diagram-voxtral-alt_25EnEW.webp) | [voxtral3-01.webp](../_media/voxtral3/voxtral3-01.webp) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-26 |
+| [Mistral Discovery: команда для научных исследований](https://mistral.ai/news/mistral-discovery/) | [Снимок страницы](../_documents/originals/mistral-discovery/mistral-discovery.original.md) | Нет | Полнота не проверена | [mistral-discovery](mistral-discovery.md) | 2027-01-01 |

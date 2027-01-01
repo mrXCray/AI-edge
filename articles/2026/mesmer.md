@@ -42,12 +42,12 @@ revised: '2026-12-28'
 > **Источники и переводы**
 >
 > - [Mesmer: синтез речи в 0,7 МБ прямо в браузере](../../_documents/originals/mesmer-tts/mesmer-tts.ru.md) · перевод части с английского · 3 мин · [фрагмент](../../_documents/originals/mesmer-tts/mesmer-tts.original.md) · сохранён фрагмент: Переведены пост и выбранные реплики. Дискуссия сохранена частично
+> - [Mesmer: страница генератора речи с моделью на 578 КБ](../../_documents/originals/mesmer-page/mesmer-page.original.md) · оригинал, перевода пока нет
 > - [Mesmer. Десять английских голосов и движок для браузера](../../_documents/originals/mesm-doc/mesm-doc.original.md) · оригинал, перевода пока нет
 > - [Как измеряли размер, задержку и качество Mesmer](../../_documents/originals/mesm-tests/mesm-tests.original.md) · оригинал, перевода пока нет
 > - [Kokoro. Синтез речи с 82 млн параметров](../../_documents/originals/kokoro82/kokoro82.original.md) · оригинал, перевода пока нет
 > - [Английская речевая модель Phonon](../../_documents/originals/phonon31/phonon31.original.md) · оригинал, перевода пока нет
 > - [Архитектура и обучение Paradee](../../_documents/originals/paradee8/paradee8.original.md) · оригинал, перевода пока нет
-> - tts-generator · копии нет · Открыта демонстрация. Код сайта и права на публикацию текста отдельно не проверены · [на сайте](https://mesmer.tools/free-tools/tts-generator)
 <!-- /read -->
 
 22 декабря 2026 года разработчик под именем mesmertech показал Mesmer, синтез речи весом 0,7 МБ. Это меньше одной фотографии с телефона. Модель открывается вместе со страницей и озвучивает текст прямо в браузере, в сотни раз быстрее обычной речи.
@@ -103,7 +103,7 @@ revised: '2026-12-28'
 ## Локальные копии источников
 
 - [Mesmer: синтез речи в 0,7 МБ прямо в браузере](../../_documents/originals/mesmer-tts/mesmer-tts.original.md) · Снимок страницы · [Перевод](../../_documents/originals/mesmer-tts/mesmer-tts.ru.md) · [news.ycombinator.com](../../_sources/news.ycombinator.com.md)
-- [tts-generator](https://mesmer.tools/free-tools/tts-generator) · копии нет, нужна проверка · [mesmer.tools](../../_sources/mesmer.tools.md)
+- [Mesmer: страница генератора речи с моделью на 578 КБ](../../_documents/originals/mesmer-page/mesmer-page.original.md) · Снимок страницы · [у издателя](https://mesmer.tools/free-tools/tts-generator) · [mesmer.tools](../../_sources/mesmer.tools.md)
 <!-- /local-sources -->
 
 ## Дополнение к источникам

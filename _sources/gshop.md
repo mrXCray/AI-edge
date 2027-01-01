@@ -21,9 +21,9 @@ Google Research, Alexander Knop и соавторы · 2026-12-22 · en
 
 Статья и работа 2610.28797. Октябрьский препринт предшествует декабрьскому рассказу о внедрении.
 
-Текст прочитан. Право на открытую перепечатку не подтверждено.
+Полный текст сохранён для личного архива.
 
-[PDF издателя](https://arxiv.org/pdf/2610.28797) · PDF прочитан. Издатель не подтвердил право выложить файл в публичном Git. Повторить проверку условий и редакции при следующем сборе.
+[PDF издателя](https://arxiv.org/pdf/2610.28797) · [карточка отчёта](gshop-pdf.md)
 
 ## Где используется
 
@@ -38,5 +38,5 @@ Google Research, Alexander Knop и соавторы · 2026-12-22 · en
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [research.google](research.google.md)
+[arxiv.org](arxiv.org.md) · [research.google](research.google.md) · [Снимок · Как Google Shopping группирует запросы без векторного поиска](../_documents/originals/gshop/gshop.original.md)
 <!-- /source-ledger -->

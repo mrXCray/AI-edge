@@ -29,10 +29,11 @@ generated_by: publishers.py
 | --- | --- | --- |
 | [Mistral AI](https://mistral.ai/rss.xml) | модели, продукты и ИТ | — |
 
-## В книге · 9
+## В книге · 10
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
+| 2026-12-22 | [Mistral Discovery: команда для научных исследований](../_sources/mistral-discovery.md) | — |
 | 2026-12-17 | [Предварительный выпуск двух моделей семейства Mistral 5](../_sources/mistral.md) | [Mistral 5 Nano и Flash требуют разной инфраструктуры](../articles/2026/mistral.md) |
 | 2026-12-02 | [Keyrings и TextOrca: водяной знак текста, который не меняет распределение](../_sources/textorca.md) | [Mistral пометила тексты своих моделей невидимым знаком и показала, как редко он ошибается](../articles/2026/watermark.md) |
 | 2026-12-02 | [Mistral маркирует ответы своих моделей](../_sources/mistral-authenticity.md) | [Mistral пометила тексты своих моделей невидимым знаком и показала, как редко он ошибается](../articles/2026/watermark.md) |

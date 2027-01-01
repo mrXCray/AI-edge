@@ -143,6 +143,7 @@ generated_by: domains.py
 | [argus-hf / LICENSE](https://huggingface.co/jalendarreddy/argus-guard-4b/raw/62718cbe8e3a3c9859216477f0184d88ffd62d9b/LICENSE) | [LICENSE](../_documents/originals/argus-hf/LICENSE) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-28 |
 | [argus-hf / NOTICE](https://huggingface.co/jalendarreddy/argus-guard-4b/raw/62718cbe8e3a3c9859216477f0184d88ffd62d9b/NOTICE) | [NOTICE](../_documents/originals/argus-hf/NOTICE) | Нет |  | [вложения](../_agent/assets.json) | 2026-12-28 |
 | [Модель проверки текста, форматы весов и испытания](https://huggingface.co/jalendarreddy/argus-guard-4b/blob/62718cbe8e3a3c9859216477f0184d88ffd62d9b/README.md) · [файл у автора](https://huggingface.co/jalendarreddy/argus-guard-4b/raw/62718cbe8e3a3c9859216477f0184d88ffd62d9b/README.md) | [Markdown](../_documents/originals/argus-hf/argus-hf.original.md) | Нет | Полный авторский Markdown, Apache-2.0. | [argus-hf](argus-hf.md) | 2026-12-28 |
+| [LFM3 с ускорением DFlash2 на ноутбуках и телефонах](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) | [Снимок страницы](../_documents/originals/lfm3-dflash2/lfm3-dflash2.original.md) | Нет | Полнота не проверена | [lfm3-dflash2](lfm3-dflash2.md) | 2027-01-01 |
 
 ## Записи массового каталога
 

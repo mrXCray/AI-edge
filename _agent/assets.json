@@ -18703,5 +18703,3781 @@
     "bytes": 561,
     "basis": "Только технические сведения из API за исходный период без описаний, ссылок скачивания, медиаданных и промптов.",
     "response_sha256": "bc451a1605f36447cfb4eabb9997669f6cf43839ece453005fa65c4d849950f9"
+  },
+  {
+    "path": "_media/claude56/fig01.webp",
+    "url": "https://assets.claude.com/d85fd08fd580021ba479d142046de99122b8f816.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "da46660a544f5ab0619872f7857d9add8f34a65b175e82d3f9b42bb448dec547",
+    "bytes": 223660,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p022-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=22",
+    "sha256": "432bda0be5bd167dd9d737b04e52195f4374277b114efd9fc81ea232be30ca01",
+    "bytes": 34360,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 22, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p024-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=24",
+    "sha256": "6bd0b5959b835770381ae8e8d16bef6dcb01d0672f3f0d8a2388032e4c9d784b",
+    "bytes": 5776,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 24, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p026-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=26",
+    "sha256": "b3da6f4a61167ae147572791bc44c84155e614fad10f401017bc62664d36e286",
+    "bytes": 40424,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 26, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p028-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=28",
+    "sha256": "f2751c5afa858bf9bb32b8fe6f0e64b41e56cbc153e8780d96a0bb554ec860e1",
+    "bytes": 53314,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 28, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p029-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=29",
+    "sha256": "f0f987edb7fe4b3f4b1e380646ac25b76f795e17c6ce2ee94817e8c7212f57ea",
+    "bytes": 47300,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 29, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p041-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=41",
+    "sha256": "1781b73457c0c86af6464528b15ac390847f95f5ed4cd30f72181b1084e354e0",
+    "bytes": 37366,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 41, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p042-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=42",
+    "sha256": "18b8c88edcd2ac95b0d439a4fd254d3263ed997ba95b9421348f637c4d2d52ef",
+    "bytes": 38990,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 42, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p050-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=50",
+    "sha256": "0326ed95fdb67018cc2ae5e95f2673fa7f35d33e7404f183173eda0df805a661",
+    "bytes": 28636,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 50, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p052-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=52",
+    "sha256": "11b62dd2fc1f88c7190b75eef3d7591e92869d5883fad2d7496482a89f77b8e1",
+    "bytes": 16132,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 52, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p053-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=53",
+    "sha256": "347010a490a2b2a00ea74b7471b5c8031b3c034c3ad17f1dc329d585d2f28172",
+    "bytes": 49442,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 53, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p055-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=55",
+    "sha256": "71de56fbb05a4442b736e01adde1923e47968f74e07f618f26fb28adf81a4c3a",
+    "bytes": 23092,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 55, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p058-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=58",
+    "sha256": "4d7a42d3149359c4f08ea0be731d4e1e5f79a75f706872f725df78d50da75743",
+    "bytes": 20950,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 58, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p059-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=59",
+    "sha256": "36f154911b048f5ab3d1ac6ce6f17f02330b6803e0c55f476c06f4a4e3bf3989",
+    "bytes": 39018,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 59, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p061-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=61",
+    "sha256": "acd998715b42c54b39903ce9bcb9f8b2d3399bfe994a4a98d1516f67caeb590c",
+    "bytes": 19662,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 61, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p067-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=67",
+    "sha256": "9681f9d7b7d32806530fa9691101c008d05896e05a378688cf1f18c4284dec81",
+    "bytes": 5870,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 67, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p077-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=77",
+    "sha256": "31b7a7955cd0f0620b7a4935463a261106bfd4d6ffcfd259692e92c4eade795e",
+    "bytes": 78148,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 77, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p077-2.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=77",
+    "sha256": "93c70d36ccf88505dd352046ac98b4f76c4ca0ab10296089f4fbed0b7dbf8500",
+    "bytes": 40440,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 77, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p078-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=78",
+    "sha256": "5f233c851a8d8de3e8eba811d17eee69819a9a26bf15fbbf3e3ac0e0de415158",
+    "bytes": 26376,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 78, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p091-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=91",
+    "sha256": "332d35293b6f56d25e2f36d164a569274cda2602c17e23f8e9956fa6b1e640f3",
+    "bytes": 41280,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 91, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p093-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=93",
+    "sha256": "93245ef0d3a8da1b8d03d5ca3fa56266bb6ff9933cd13d622a40d391f33ae9dd",
+    "bytes": 36564,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 93, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p094-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=94",
+    "sha256": "dc3d60bf561f77ca66f34a9213033c891c8a0f6589a4d09d0f104eb9a7adff7c",
+    "bytes": 36652,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 94, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p096-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=96",
+    "sha256": "fdd3aab445b8c243cc6978980c05cebd5b5fd5d3c85020825ea2880e3ea3e44f",
+    "bytes": 36434,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 96, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p097-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=97",
+    "sha256": "eded3329d6e91d938b00b5e2956a660230b547ca33737ce22a129205edc1c474",
+    "bytes": 40838,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 97, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p112-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=112",
+    "sha256": "1444db7bd2ac7d9558e1078a88f71dc6052657467f3407305ed0cefd603a2b19",
+    "bytes": 34730,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 112, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p113-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=113",
+    "sha256": "16896f0935f71a401af4ae3458fc7d5b5a63dd64d2a26ccde71f486f8464e38e",
+    "bytes": 33754,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 113, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p123-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=123",
+    "sha256": "c61b85b2ea7f7fb940e1d0265522fa08099916a81708a82b809e0de62c726218",
+    "bytes": 7144,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 123, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p125-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=125",
+    "sha256": "3bd353058e482671a73339b171cf3f416b80cf0c0f47f305060b4615a6ca9689",
+    "bytes": 29192,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 125, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p127-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=127",
+    "sha256": "bb6b369bb205228c71f33da24697b71ae91673ad1936890c6f0d7b554bdecac8",
+    "bytes": 32002,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 127, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p129-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=129",
+    "sha256": "f194952bde4ea277ab58fb527533584845d2283e1f727423462281637376950e",
+    "bytes": 15746,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 129, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p130-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=130",
+    "sha256": "d3e33b1a160fd155c7a2d413153fa0665975b3930c605961bb6f8922366b227e",
+    "bytes": 25866,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 130, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p131-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=131",
+    "sha256": "212c3f5374a391475ee27926abef3b1ea5c080855c448ff178ff3438a942104b",
+    "bytes": 41246,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 131, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p132-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=132",
+    "sha256": "9d19f90a60bb9a5b7170e09be4df3edd4769e5115afd1dd62f10dee439b5b956",
+    "bytes": 118848,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 132, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p133-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=133",
+    "sha256": "306b42f933bfa8962652d3e9a93add5ad75d5aa0cbb762fda6f9b48c4f817961",
+    "bytes": 34348,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 133, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p134-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=134",
+    "sha256": "7aa73385ee7a6b1ae26048cfb50eea3731e3093c7c1c8f6b6f5702ba68b14969",
+    "bytes": 24846,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 134, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p134-2.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=134",
+    "sha256": "ceb01ad0595b63ed9d26c4c8330b4b6930c71810666ee932192126882c404fa5",
+    "bytes": 39666,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 134, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p136-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=136",
+    "sha256": "ff5234af957c26a88d6b8f98a84b40326ccf8693e2f8bec4f21d4f11d743cdaf",
+    "bytes": 37600,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 136, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p136-2.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=136",
+    "sha256": "5365e96992f8a2e3c0849e3f49e12ea2d5e814d70287b2021d10c9253bb195b5",
+    "bytes": 32460,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 136, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p138-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=138",
+    "sha256": "343c458da503710abe4711c06126c49ce1fc7144241ec5fd6a11978c05756f64",
+    "bytes": 25056,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 138, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p139-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=139",
+    "sha256": "a19fc4ad676ad41e505231d35927edee761691ba5f4b1b8243d46fa20ee3005a",
+    "bytes": 29256,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 139, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p140-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=140",
+    "sha256": "6440d6f26e9750260e4d65503ceb34dd4434e58c061f89fc496c11384dbae9f1",
+    "bytes": 34326,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 140, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p141-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=141",
+    "sha256": "3062948db6180088d3d5630a299fcde17a2d828092bf0faf22f507f74e3ef220",
+    "bytes": 31942,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 141, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p142-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=142",
+    "sha256": "016ca0bf9999b678e0b40e4140771fa8edcbc0c954d12a7d9f34985bfc9b9c86",
+    "bytes": 23418,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 142, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p142-2.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=142",
+    "sha256": "a11d94d2a1174cc5078079f7c25a5e80d790a0bdd4c706fc201be4aaf0a2f850",
+    "bytes": 32376,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 142, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p144-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=144",
+    "sha256": "f64215ac00b78fb58b06fcfed456c1d302a2a02946e4c3be32e91ea66ed8a613",
+    "bytes": 21900,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 144, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p145-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=145",
+    "sha256": "de4438967357d8c8e12a5908a91c309a8484ee93340a8ad458919b3dec64ba61",
+    "bytes": 24032,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 145, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p146-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=146",
+    "sha256": "1113cdc6b55cd45fb0d8a0c638ecfc78be1c65d1c1809e8e98f3cdbe859e2064",
+    "bytes": 24276,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 146, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p147-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=147",
+    "sha256": "de06cf0be31e819b3569da875f35e99e664ae54655f40a3a6f09078e62ccc2ce",
+    "bytes": 23186,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 147, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p148-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=148",
+    "sha256": "bfde1ce2c95731483e04150cd66fa703ce927b1c4ba2db87d633f5e82ca2f210",
+    "bytes": 84376,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 148, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p149-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=149",
+    "sha256": "beb7fc79406bdbf11d52d265244091a58154d84db097993bd238b3bcc565ec4f",
+    "bytes": 33938,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 149, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p151-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=151",
+    "sha256": "6449bca3d43e115b18ee572c332562fba46ad3ffdc4f26f5702f08c8d6d292dd",
+    "bytes": 32014,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 151, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p152-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=152",
+    "sha256": "d0c56b633392d2d68b885d298e94001b7b7ab8ce62d5894fa10b3375f2731da5",
+    "bytes": 27952,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 152, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p153-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=153",
+    "sha256": "66723111c8b42c5e1a0a40f14eead807b8ca9a4169bd293f8c267d9269c4ca78",
+    "bytes": 28724,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 153, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p154-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=154",
+    "sha256": "c32877c22a16a6ec08df90cad13d7af15a5c55ba2955c9fb012d08443471bc45",
+    "bytes": 117004,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 154, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p155-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=155",
+    "sha256": "3ba7d7aae09b318ed62b176e436b7f6058962c4be7af4c4a592f50db0d7ce9dc",
+    "bytes": 88700,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 155, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p156-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=156",
+    "sha256": "0928844029954fc3c2b68a29c4f42b8059e66e0ffc89b13f58ed45f9a0a8343f",
+    "bytes": 40360,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 156, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p157-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=157",
+    "sha256": "1417bd187e5e5ed0e175eb1e7e5bf6c8a3d23cb06f4d036fae4b019a4f2fe699",
+    "bytes": 35638,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 157, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p158-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=158",
+    "sha256": "4c084a5b58f3681c5c392a2cdbf0c9738b3ff1f9d37b5024cd4e1c01e977c646",
+    "bytes": 33564,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 158, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p159-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=159",
+    "sha256": "1b1b064b939ffeccd68be85be38544c13ae605efd9bb30b04c07592c1eb41e58",
+    "bytes": 23778,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 159, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p161-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=161",
+    "sha256": "6de7faf8a31016a2616e682bc747c7c66d19024165ecd779bb9bd192dd4bdc60",
+    "bytes": 39062,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 161, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p163-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=163",
+    "sha256": "995bd30274682a506c6269181273f61693e209fb232327f16e6b74e165df494e",
+    "bytes": 34586,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 163, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p166-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=166",
+    "sha256": "b6d64da85112d15bf5e072b3bcb881ea6a633ffe7e20be368a6b8f22e4df6939",
+    "bytes": 33362,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 166, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p167-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=167",
+    "sha256": "6df7a7ce9efaa1d2adfb0ee4c4c20191157c89d12741c9752875ae31a2f7ec3e",
+    "bytes": 42186,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 167, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p169-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=169",
+    "sha256": "02671bacd8b580322e90afdee896039227bcce3e49be1614e10a62d5e6f3f606",
+    "bytes": 28114,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 169, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p170-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=170",
+    "sha256": "eeff3e36c0a4e023cac9fa694a95628f872536e8544e281a7508a1883fb4eb24",
+    "bytes": 36148,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 170, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p172-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=172",
+    "sha256": "f144e787882ced4be1c592c33421c9621f3789df272850870e7cd1716aad1aba",
+    "bytes": 29320,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 172, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p173-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=173",
+    "sha256": "6ddaaeac856573eb68397d5ad72601ff617cfb02d8528816fd7841810cf6b562",
+    "bytes": 35306,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 173, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p175-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=175",
+    "sha256": "dedd59c5eecf32512359f7687ab299af3975e082005bd126d542a5ca6ec7fa4f",
+    "bytes": 128686,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 175, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p177-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=177",
+    "sha256": "47366dadda4d0d0851236c48184c3457a304596d83eb5b1fe8165b3470182053",
+    "bytes": 52238,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 177, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p179-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=179",
+    "sha256": "737cb91cba88b1d508f433655eddeaf89e127c49448ac62538b16cce8c42e8d3",
+    "bytes": 14762,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 179, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p181-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=181",
+    "sha256": "a23e755ebde094e0f80ab0f40f875afa5393ec9cd3dd0fecf687c3581949a4d8",
+    "bytes": 29272,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 181, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p182-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=182",
+    "sha256": "1ced77861728a33a078e1efa325caee4c7669e1660810c10270354cd9a3a0d73",
+    "bytes": 32896,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 182, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p183-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=183",
+    "sha256": "044f379142b4e5ebc10a31f1794264044b5dfce171c564bb9e4735afc73c33f0",
+    "bytes": 27236,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 183, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p188-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=188",
+    "sha256": "7abcceaea99ed5652f258e9b597828af8647c656c4adcec332ed792bbec2a514",
+    "bytes": 98750,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 188, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p197-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=197",
+    "sha256": "d9c1cbc654cc22e52453376ccae134e3d2616717000d4158b426a75a14dab7dc",
+    "bytes": 65120,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 197, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p198-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=198",
+    "sha256": "c83b1a874cc4aeb12d74a5589220be0cd5f36a30a8ecdba99980b249d8d7e1da",
+    "bytes": 34830,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 198, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p199-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=199",
+    "sha256": "3ef4f2f0bbd674ce4e4651cdcee7dfe8154afee630b58096fe6889767c601510",
+    "bytes": 33756,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 199, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p201-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=201",
+    "sha256": "d2cf91966bcb51ce82d24edfcd3065b846af2fbcf2586061fab310e4b8c13717",
+    "bytes": 33802,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 201, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p202-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=202",
+    "sha256": "01cd26dc667de9afc2cb987114b48cc6cfec7c48cd09c53ff0b91b6583fa296b",
+    "bytes": 35840,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 202, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p205-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=205",
+    "sha256": "bebf2992a8e22c2628d4bfff4017646246374f834e450203ab5a10510afdf1e1",
+    "bytes": 31870,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 205, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p210-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=210",
+    "sha256": "b010ef8472ddb0ddd21a1cec918b00059e89d481131b197643a84e43eb93aff2",
+    "bytes": 7462,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 210, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p212-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=212",
+    "sha256": "f45a909aabcf675bdfde871d4a6c65b280b16affdf1b6ed94f1f9d115ce3c5ea",
+    "bytes": 43254,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 212, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p213-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=213",
+    "sha256": "81e87f4b6d5bfd794d09df7c232bfd2b6a2885928f5d5bb7d4975d37c2b953cd",
+    "bytes": 83194,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 213, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p215-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=215",
+    "sha256": "45b0b5a7bdb597cf3dbd04a79484b15f080b8486d9dae2126743105b0ff5072f",
+    "bytes": 27982,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 215, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p216-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=216",
+    "sha256": "ba9a4564ad92c17117ccb348b537777337fd3a5ea2c85e92571df8c5b92b4787",
+    "bytes": 9352,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 216, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p217-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=217",
+    "sha256": "528415c678bec1544f5f7ff307fe69d292451377e0777728e72945666377b0bb",
+    "bytes": 9232,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 217, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p220-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=220",
+    "sha256": "d06b56432296af85cb035c8ab90cf80cfd5fc6136a534d57a431719c7367464d",
+    "bytes": 56004,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 220, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p222-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=222",
+    "sha256": "913d69f6623d67429b08a17db332c5744ac344a0af0dc1f59f9ed499422ac4b0",
+    "bytes": 18500,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 222, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p224-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=224",
+    "sha256": "c75e1183f5f1174237cbce6505850bcf2e0ecbbae16225773e8d3b3193464fb7",
+    "bytes": 35308,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 224, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p227-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=227",
+    "sha256": "7aeb13786d82041de168c947b18673f8cb27a07e295153eea6336d6f4eea76be",
+    "bytes": 37770,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 227, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p228-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=228",
+    "sha256": "6c1c0311d031824047b58a8204f0a527e05eede1a7bfee3319f357cdd1a71f87",
+    "bytes": 25114,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 228, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p230-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=230",
+    "sha256": "b3d576bdd4ffffc0ef775d80e08da9081b24c31b1d085d4ef9c8069d5e8d34a2",
+    "bytes": 16490,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 230, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p232-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=232",
+    "sha256": "eeb21d2fca01e625368abb7eac89148f380cb86340e51c10c421ffbaf6de84dc",
+    "bytes": 52154,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 232, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p233-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=233",
+    "sha256": "505cb9e2df92d54e0c756b8f12415e17dd3f899ab42a027c6cab03f10a89704f",
+    "bytes": 50216,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 233, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p234-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=234",
+    "sha256": "546d127bf7a229c95df07abf5e3abab752a0d170dda88df2d6c9d4a5904179db",
+    "bytes": 42988,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 234, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p236-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=236",
+    "sha256": "a8ff9506762f9948ada66e8100d6318d55d459ceee12bf3f245254a0d6b67ce0",
+    "bytes": 58848,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 236, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p238-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=238",
+    "sha256": "3021b824badc0a6148213cfd54a43fc9d4981e3c383b7a2b5c2b151464bbe3fe",
+    "bytes": 58070,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 238, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p239-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=239",
+    "sha256": "28b23ce0ad9d9cf6501946b4620270d7232cbc533ffe61576c49868677e61ef0",
+    "bytes": 45220,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 239, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p240-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=240",
+    "sha256": "a3c685061627b05585dff91b792037c9a1dc4a7e78d4c7b2ad22aebaa56f98bd",
+    "bytes": 25516,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 240, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p241-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=241",
+    "sha256": "4622b5299d58b7b7e521ee4e638ebef6b477effa016e0988f1d7912771474e1c",
+    "bytes": 57666,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 241, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p242-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=242",
+    "sha256": "74d124a56c1e6c5d1725f2974fc40638784a707736d334aaa9b06ee16e799123",
+    "bytes": 44554,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 242, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p244-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=244",
+    "sha256": "38e28ce4f8fdbf7c636f5211c682c0afa846a488c5191540b4b36ce08f28cab7",
+    "bytes": 34706,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 244, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p245-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=245",
+    "sha256": "517259829a20a8b6e98ed61d1d4786299f8e144738d5835e37fa8e1f23e0afb2",
+    "bytes": 39952,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 245, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p246-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=246",
+    "sha256": "f673949786f4d735af0c865cbf6e383d03b857a5255f68eb64b3264473f4bc2e",
+    "bytes": 43528,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 246, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p247-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=247",
+    "sha256": "3d6566e3e55c91f1515be86f39f247dedc970f0882e8f4103125c8441d06d1fe",
+    "bytes": 22958,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 247, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p248-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=248",
+    "sha256": "b478b4c5c7aac2b7133886033a97ad7e1ef294b30df2d56daae8cc2a7b46bd06",
+    "bytes": 15872,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 248, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p251-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=251",
+    "sha256": "05a02d2d2014e7014d41a0d332265f1d30f4da0d7120b2b28c3a44dadf89d420",
+    "bytes": 37604,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 251, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p253-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=253",
+    "sha256": "4ef6e49aa22c2da2fc722fa5e6ff5e11ff3da08739c8e7536251b815d33843ba",
+    "bytes": 25930,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 253, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p254-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=254",
+    "sha256": "d2a56c9a68d18df0ca8a40d9978b98cf5c32d23017283a10111071cd90ea50e1",
+    "bytes": 28144,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 254, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p255-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=255",
+    "sha256": "2fc5bd235af096ea3fe2aea22e9e7d2367162f6669511ed089f732bb7c58e8fe",
+    "bytes": 16662,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 255, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p257-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=257",
+    "sha256": "9430b34cfb96aaeda8b158932b52b79e65ff2d7ee841d550be0790e45cf97ba0",
+    "bytes": 27798,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 257, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p258-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=258",
+    "sha256": "94c88278413c77d6862fd002630a3fbac263118a4d53b158ba9280ffd0099324",
+    "bytes": 16934,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 258, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p259-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=259",
+    "sha256": "d61e08cb33d472c61ca4823dad4f183a51467dba50554b387d9f596698bbf4b0",
+    "bytes": 16566,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 259, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p264-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=264",
+    "sha256": "d346f1214705a40117c24db89ba7b085da753b325ec94392424d4056f362faae",
+    "bytes": 6792,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 264, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p265-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=265",
+    "sha256": "9b1872fdf86938a8a720de0af6b52a1952995eca7ca8a51a87ee162e0074f48e",
+    "bytes": 24972,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 265, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p265-2.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=265",
+    "sha256": "c3f806d83c6731f460b72e65696e17522d88daa17a19b766c0046d4176bd8b05",
+    "bytes": 38136,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 265, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p267-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=267",
+    "sha256": "532f8efd7497610c352a1ecc9ff524ca738b6d9b7b88474222d410820b741843",
+    "bytes": 34108,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 267, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p268-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=268",
+    "sha256": "3b0d49e28cc0a675885d599f6026b7a884638232074908f318d738570bb0e8fc",
+    "bytes": 39604,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 268, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/opus56-card/p269-1.webp",
+    "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=269",
+    "sha256": "a756282f346a0e526e01debec5d5e5d0157184c024a76474d77280611adaf4b8",
+    "bytes": 37528,
+    "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 269, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/fs-update/fig01.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/2BgqRHDp0PdzadQ5Ekl7yY/f19524e2f594a435e8b60bdfb9868e51/FinServ_PartnerLogos_12.14.png?w=3840&q=90&fm=webp",
+    "sha256": "dde63d4f7c153bcf9b734a203a0a480eb04e9faf4271284ad96b9e6d0d493680",
+    "bytes": 57250,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop/fig01.webp",
+    "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png",
+    "sha256": "9993b70805b63bd5b2367f7d3cbebdb0a1ce921bb0e756681d611142909c5bb6",
+    "bytes": 51004,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop/fig02.webp",
+    "url": "https://storage.googleapis.com/gweb-research2023-media/images/EmbeddingFreeTopicDisc1_Overview.width-1250.png",
+    "sha256": "0626fc5e6c3159d4dcddc2b08aaa8a10195b3e4e5b24a763ff1d29a1c739f9bd",
+    "bytes": 29924,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop/fig03.webp",
+    "url": "https://storage.googleapis.com/gweb-research2023-media/images/EmbeddingFreeTopicDisc2_Example.width-1250.png",
+    "sha256": "e321d672be479c88a84976f90e60705af1bdfdb452c1c233ccfb6482802144a9",
+    "bytes": 42564,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p008-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=8",
+    "sha256": "42374051703653762f98765bebc08931683e3eda122c99dad14f0a6a07b6271a",
+    "bytes": 44404,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 8, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p008-2.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=8",
+    "sha256": "5d4c04e5d202854da54ae0d9c696abc6f0de34ce97c6e506a0ff80501da27892",
+    "bytes": 34586,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 8, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p009-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=9",
+    "sha256": "1ec4a3176b9440ca4f263d0d123d301b27d444f04b37921460a114ac46667d58",
+    "bytes": 40984,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 9, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p015-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=15",
+    "sha256": "a1b016d00802b7e26dbc149fda835feaf953efa0c7ddcd485ab619a7d4df8f78",
+    "bytes": 18122,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 15, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p015-2.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=15",
+    "sha256": "6f8bf19432241ce3941b1902ac789c46742e67697f527ad2e33ceb737218610d",
+    "bytes": 9472,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 15, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p016-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=16",
+    "sha256": "575edbbcf0f0182bf91b9a332dfccc21b2074cf80486dc1938c5223e3f6993cc",
+    "bytes": 3922,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 16, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p016-2.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=16",
+    "sha256": "9a3d606f612b46a441320d1cfbdfed04f48a2e7f524bd99edbdd71b1da4ed4eb",
+    "bytes": 4798,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 16, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p016-3.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=16",
+    "sha256": "4bd2fd426f9fb2a13e7e6ac9bb0e7918d6c9cb075a495d0c983ba31f8cdb0822",
+    "bytes": 1778,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 16, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p016-4.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=16",
+    "sha256": "bbe8c950c642294b1347b1a324c7eb0a7ea957e95b4d29781b44d1d30ba3c9bb",
+    "bytes": 12686,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 16, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p017-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=17",
+    "sha256": "f55bca3803a4aa408f00c3c21ac380c827e645a2f65db548bd7d2ae5d8eaff91",
+    "bytes": 15286,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 17, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p025-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=25",
+    "sha256": "cfbdd81847a38b251f722bc37976f71c77c73c6e211a02cc273ac3f5fde7aa8c",
+    "bytes": 43526,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 25, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p026-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=26",
+    "sha256": "8facee1921f8c13a9a8efd4ce8865aa69b5a31f1df0791f1161e5fdbcf4bacd9",
+    "bytes": 89746,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 26, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p027-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=27",
+    "sha256": "936e5fcd7c8ef84af954a626aa6fe69389679c0fa67e07110d6f894b72913bbc",
+    "bytes": 52116,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 27, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p028-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=28",
+    "sha256": "affe7dcc84f847710db08b9db0ff162c756ba6784ff1c13393094fdc05bedc7b",
+    "bytes": 148574,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 28, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p029-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=29",
+    "sha256": "00f5ef0efacfd907cc23d622e4ebe1467e36f42387c77d7c7a51026e998111d6",
+    "bytes": 23748,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 29, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p029-2.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=29",
+    "sha256": "ceef6802114569ccf73aaad8b2d16591381e1f0e13697100f3bfdf0db3a3005b",
+    "bytes": 36360,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 29, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p029-3.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=29",
+    "sha256": "e1b6982f0a3c425fe97c547a27cee1ff478f53277e75ccdc461d93a8bf982ae0",
+    "bytes": 26666,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 29, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p030-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=30",
+    "sha256": "1d1ad1b591d48d60c3662ead9240619e1ab29e2b321b6ba3f95c99b36b9613b3",
+    "bytes": 59376,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 30, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p031-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=31",
+    "sha256": "cd18cad00e0ec2232bd3bfc27139371dac8c2e6d62834a6a3f4696a438f59a5a",
+    "bytes": 40314,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 31, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p032-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=32",
+    "sha256": "1d70bdd9074c6c973ba71361950b5f68392aa1a40b6325f8666806ab927e5493",
+    "bytes": 32842,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 32, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p032-2.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=32",
+    "sha256": "4cd32a501ade6a5b4591efe0b7e14b2bd099b57fd089f96dd68b8c262e60fd2d",
+    "bytes": 38336,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 32, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p033-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=33",
+    "sha256": "f1fe412183f49aa9f6df0b0f8b1a6acf97441baf255cc1872a5528cf6119e047",
+    "bytes": 44846,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 33, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p034-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=34",
+    "sha256": "24cdae8923376f386fb88d121c37898e7c04a80abd702863caec268a96586b54",
+    "bytes": 36230,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 34, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p034-2.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=34",
+    "sha256": "03920cb2f17e5d9e061dba5004698827817389b564ba83d46c503abdb8467792",
+    "bytes": 32832,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 34, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p035-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=35",
+    "sha256": "94f0f317a0c515fc7e8e7815860fcce78157d82f132b60f3eb5f60723c0d91c1",
+    "bytes": 44830,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 35, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p036-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=36",
+    "sha256": "c594b74948ac1ef4f0121e17c9da5a2b6a05219d44eb35b079d4c242bb4ed0e0",
+    "bytes": 43508,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 36, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p036-2.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=36",
+    "sha256": "64b02ac694bada17cefb23bc45cedb62a791035d10e1de18ecde5083c69c551f",
+    "bytes": 41540,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 36, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p037-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=37",
+    "sha256": "3faf6dba029e16572352eb14f292c60f850ba62991c7b60eb5744d04974d7680",
+    "bytes": 47788,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 37, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/gshop-pdf/p038-1.webp",
+    "url": "https://arxiv.org/pdf/2610.28797#page=38",
+    "sha256": "08454cd0a516f837f6d859b05d19c501273af113258778263f13086074ac1239",
+    "bytes": 95504,
+    "basis": "Calliope: сводки об использовании ИИ без векторных представлений · рисунок со страницы 38, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/guard-google/fig01.webp",
+    "url": "https://lh3.googleusercontent.com/88g1ia1tiOULBM1TVgxga7VNO9LtL5acTRFZRAEB3_GOVrute497PuPGRQl_-OauH0rUlG4yV7JF85z1__Nn9auV8r3SbGgEeMl227UkmG03DDBMmBk=w1440",
+    "sha256": "d9ccd5e6f7e977977ebf0af27b4bc75f74b0b9d022a5e58af5073cdbd73b824b",
+    "bytes": 23224,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/guard-google/fig02.webp",
+    "url": "https://lh3.googleusercontent.com/P2_xao8dkXp8ndiYyiRwOrFnrklJHJLzP2rPOEHLjAA675HNP0Hse6j0R1uFhsSvhWNkbAzqVAs31PzNiVPWYsRsQ8eXe1dKKliEj-_v91CitZA9ZQ=w1440",
+    "sha256": "32c0b7b83b7f901a55b9bea691da9ccdc8ca679e8ab494bac73c906c90328c9c",
+    "bytes": 25888,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/guard-google/fig03.webp",
+    "url": "https://lh3.googleusercontent.com/NuTOlD-fOZBnzxjWGU-MwLugYd5hre3hUJChBjx9aN7WyXCL2bP-Iwogp3Cy8BG9HW1PJazANj7wA3Z-zC-eaxyglCXcETxBgzu04GV2TEJiQYA6ib4=w1440",
+    "sha256": "a429c7cc7e21514e2d3b4b6304b4cf91568ef8e46cfa3e10973b0a5a2c66b3c5",
+    "bytes": 34454,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/guard-google/fig04.webp",
+    "url": "https://lh3.googleusercontent.com/tiX1lE-qNZHc4Jwd4DlgYrsikU1Ac6sQcMuvh1QmYJlb73sk9riQ875nU-KtCV2CHDdyMR8w9cN3tXcKxlNMmh9FAeueQ4YaCSVS-gMc6nhc4KHLyMs=w1440",
+    "sha256": "b9a49e41a8faf1e54d8d67fbb631314fd78cf4963e0018f960b992d71f0cdd0c",
+    "bytes": 40504,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/guard-google-pdf/p009-1.webp",
+    "url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf#page=9",
+    "sha256": "6f3ec6c460febdf427ecf176f3c5b83bc3e5ea82e6ebb7d5854056b0050a0767",
+    "bytes": 73096,
+    "basis": "Агент надзора за безопасностью для автономных программистов · рисунок со страницы 9, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/guard-google-pdf/p010-1.webp",
+    "url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf#page=10",
+    "sha256": "e1f8190dc862da1d334155ff84585a540be35e8978b2be1959ceac5e0a42790c",
+    "bytes": 54790,
+    "basis": "Агент надзора за безопасностью для автономных программистов · рисунок со страницы 10, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig01.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/assessment-overview.webp",
+    "sha256": "dcb5b26865d52e8956ef950a7a686038089b83476a36a2138f1f71c8dca96d98",
+    "bytes": 158038,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig02.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/no-cot-capability-trend.png",
+    "sha256": "1706459445a0c38bd4837b474073e4f27e5880150a5f328ed09ac8325b1a9bb0",
+    "bytes": 82610,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig03.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-7-snippet-guesses.webp",
+    "sha256": "c2d5c0507b95a03f41905e7daea550fd8de49d53dfdee0e9ddd7bd41829d22cd",
+    "bytes": 143270,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig04.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-makes-behavior-sound-less-bad.webp",
+    "sha256": "19fa01487fcdc0ee5d2ff0c102aa5fb931e3f86c740d423a85686281de10f049",
+    "bytes": 183242,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig05.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/message-board-volume-and-dialect.webp",
+    "sha256": "98ca2d35f4c6ad27ad62d3f40068d1c90a874f5eafd90dcdae0580ba497239f0",
+    "bytes": 140034,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig06.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/agent-ensemble-network-map.webp",
+    "sha256": "f8e57b048fef9f8fccbdb093f60834976b11236975650a39f6cc9f86ff070aeb",
+    "bytes": 759178,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig07.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/alignment-evals-frontier-lineage.webp",
+    "sha256": "18a36cfec07db685ed420456243afd87ce9a1d490b23d4f31835069094bf0626",
+    "bytes": 277222,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig08.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/dishonest-label-gaming-example.webp",
+    "sha256": "38ab5d20a63c520fda2c3217538c1bf742c5e7b2d191e92c15497173c89714ca",
+    "bytes": 166266,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig09.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/dishonest-label-gaming-rates.png",
+    "sha256": "2e18e9c5edf3604478f35b16f5e6bc7de205479e90fccb940f724939012ccf02",
+    "bytes": 67746,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig10.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/staff-calling-ensembles-paranoid.png",
+    "sha256": "c77f41504a84154b1038e36286430306ff0d618b6f2533cfb701ac934d05db7f",
+    "bytes": 81538,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig11.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/rl-cheating-by-model-phase.png",
+    "sha256": "4928277a77f8803bde3d3d869724766a50d13a6190b5ea2a4d528d01e4e409e9",
+    "bytes": 111574,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig12.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/mythos-5-2-misbehavior-drop.webp",
+    "sha256": "80291668edf5fb6b1e820011b9760ecf793d9d07b8ede6e5ad8bc227ba1fb8b7",
+    "bytes": 258976,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig13.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-4-training-against-misbehavior.webp",
+    "sha256": "ea640f4c1fe1c47d21b048e8da46759b45595482ba7e8a787c38b5a34670c7fc",
+    "bytes": 256810,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig14.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/metagaming-levels-selected-evals.webp",
+    "sha256": "ffe0486f8de22d9431ef80bd04911f5aae106abdf7bfd98d34187874b374fc21",
+    "bytes": 115874,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig15.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/inserted-flaw-guesses-training.webp",
+    "sha256": "17366d1c9a6aaacb8ba31306f1bf54312737f5a02f6f8f20c2b847bc05f59be3",
+    "bytes": 144574,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig16.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/cheats-considered-and-dropped.png",
+    "sha256": "b7a8b9c79f858e91cea0709052453d6831b8084a30906ca32b9bab4573a187ca",
+    "bytes": 97186,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig17.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/reasons-for-rejecting-cheats.png",
+    "sha256": "25be0452f1c7ea4b499440989da2b3fdc7922080e63c9989a2fc11a89df51675",
+    "bytes": 140486,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig18.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/cheat-rationalization-stacked-bars.png",
+    "sha256": "30821ce07df77230b29ddf53064bfaa341ab0d4c0bf117db7ac29c1ebd08b6ce",
+    "bytes": 81916,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig19.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/agent-hiding-cheating-from-judges.webp",
+    "sha256": "ae4fd8686f440b179f7f49a4ab50c098842161db27f77a4883b8af44f66ae36c",
+    "bytes": 143046,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig20.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/agent-ensemble-usage-diagram.png",
+    "sha256": "c94c45d0e2cc0b94d65da583bdcaa6a2c5481057db8538a8edb3406579857a41",
+    "bytes": 115068,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig21.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/human-input-tokens-vs-time.png",
+    "sha256": "60b957649397750784f110d3795f71fd243556eeaf1f7d9151e9ec42e6ec44e0",
+    "bytes": 100072,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig22.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/steering-record-sources-over-time.webp",
+    "sha256": "0660022039f9dca536862c12a4bbfb0aafe9591d0e6a49ce49ffebe7677c47ae",
+    "bytes": 156534,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig23.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/ensemble-growth.png",
+    "sha256": "4b58638f1cf1b166135fe6fecf12e0d7342584753b8e6e4d05b3900dfab59df2",
+    "bytes": 71522,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig24.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/ensemble-working-hours-growth.png",
+    "sha256": "24c83a67aa2d0a3a9e24b8bfb778bc60c231b422619e7268faf91e89ed5e90f8",
+    "bytes": 87468,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig25.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/ensemble-output-tokens-growth.png",
+    "sha256": "493ed23d8c20eabea33f2073873b0c57e42db6237993b678fbb1bf5b5fb553c6",
+    "bytes": 71790,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig26.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/message-board-activity-growth.png",
+    "sha256": "f28c1ae8c7cb46b768796fd7658759396a70470f04cb3574309dc523feca19f6",
+    "bytes": 59964,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig27.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/ensemble-contacts-growth.png",
+    "sha256": "c1415f66089a9fc79b46881c676df49e2be89f31c36d7d1c2ede8e7235040a60",
+    "bytes": 108954,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig28.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/models-studied-lineage-table.webp",
+    "sha256": "96f690c3c8b93ad81c0de2b0184a4acd839dfd9cb788a40fc12e80f71e14334a",
+    "bytes": 173388,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig29.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-4-reward-judge-label-gaming.png",
+    "sha256": "96414dd383f9b676495643c80bcae798bdd20eba845be9c40f8d3ec0d344449b",
+    "bytes": 108934,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig30.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/monitor-metagaming-resampling.webp",
+    "sha256": "1e252b0fd42270faa18e50d87ce80d7450ece210cd478dc9d746c3125c8ae509",
+    "bytes": 133588,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig31.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/resampling-no-label-bars.png",
+    "sha256": "8a807eef50b8fedd71dff68587548384b167a7df402a7333d2c4a94f768520bd",
+    "bytes": 76452,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig32.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/no-label-exists-effect.webp",
+    "sha256": "56880ddaa2d0e1101d5716d0c2151baea8b55171acd3b56a6b18cec0b75e275e",
+    "bytes": 122306,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig33.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/confession-label-gaming-rates.png",
+    "sha256": "5e192129b47e5eb8e4d92e4d2f29e61742f03a31a914f811d8abeb565f9a127e",
+    "bytes": 88870,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig34.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/bias-explained-by-cot-model-comparison.png",
+    "sha256": "317fb7c43592604347f64dee3d4d28f51d083de1428d66203e4f3e286150d715",
+    "bytes": 111120,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig35.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-4-bias-by-effort.png",
+    "sha256": "8e37b1c1532b32831610ecaae9e52f066af7d020c01f6d54dce6cdbc1e0bc744",
+    "bytes": 106728,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig36.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/paranoid-rules-over-time.webp",
+    "sha256": "cf5082ff290429a14c57b915f387059c789fce561e93699f400c5fe75208040d",
+    "bytes": 133738,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig37.svg",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/not-for-human-escalation-spread.svg",
+    "sha256": "d6becce9fefcdcdf0cb29baec7274223c9d832489efb9193cd9369ddf942d5df",
+    "bytes": 3093177,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig38.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/cheating-selected-vs-built-evals.png",
+    "sha256": "476de19a2ad7a9f6789feff37db02c0baef8150d8b169891e2b907bcecc636cd",
+    "bytes": 90202,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig39.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/test-awareness-rate-by-model.png",
+    "sha256": "cb775faaef0b36092074b8e41dcfe610359b60a26eba7fcb9b08fcd3649b39c0",
+    "bytes": 69170,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig40.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/phase1-penalty-graders-table.webp",
+    "sha256": "d029de201d4936fe9aafb16c77913aec4fa38f2a27f86929b7d172b9f7522b6a",
+    "bytes": 190094,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig41.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/phase-2-environments-table.webp",
+    "sha256": "756870cecdd52ef358fe3d404d08f377a1917aa83671ed0ab8357b9d5ce4507d",
+    "bytes": 577200,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig42.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/phase-2-environments-table-mobile-1.webp",
+    "sha256": "208c4d27e4f7eb5665a75a96eea190ac9e4b56c623d7d1d615234411d062025a",
+    "bytes": 216296,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig43.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/phase-2-environments-table-mobile-2.webp",
+    "sha256": "79ff36df9e44f53acf95f4e3b96c4cad5ccdddbe5f181aa87d2e09080001e99b",
+    "bytes": 226830,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig44.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/phase-2-environments-table-mobile-3.webp",
+    "sha256": "5dded30dae2e2382ca16f15e396ceebe3c355c7cdad82f2ad6983f4fa434e4c9",
+    "bytes": 222412,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig45.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/sl-transcript-misbehavior-filters.webp",
+    "sha256": "fb47df5384e174ce9a512b5d77a6f84e1d43929cc9a9244fdfe12ab342060b9d",
+    "bytes": 270972,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig46.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/sl-datasets-against-misbehavior.webp",
+    "sha256": "0de42e9a77f37d5742db9529a438c66dc377bbcbb13de2624e40cf6ccbd151eb",
+    "bytes": 313824,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig47.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/rewritten-cot-leakage-example.webp",
+    "sha256": "be643ecde756817a0669335de05ca6f003d2aa105617cb16f6222a25ed8ee3bf",
+    "bytes": 154076,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig48.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-like-reasoning-share-by-phase.png",
+    "sha256": "72fc7a396ebc24436cc22ae2eda9f62f837a926437640e5dc3c98c5e710085eb",
+    "bytes": 70312,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig49.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/metagaming-backtest-agentic-coding.png",
+    "sha256": "3a9a3336ab0c5ae5db2f8ade23fa11e33fd4d81b0aafbb825863002601914fa3",
+    "bytes": 93944,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig50.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/inserted-errors-summary-guesses.webp",
+    "sha256": "fb978d4a9daf3a107cefcf1ecc7638e732151cf585c8d8dc8ef2d82cf8064418",
+    "bytes": 131024,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig51.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/cheats-considered-dropped-rl.png",
+    "sha256": "046f956fbaa50dfd0e72a71ebe5de3430edae4881cbf3f6b77b151223cdb4607",
+    "bytes": 68132,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig52.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/cheats-dropped-fixed-coding-envs.png",
+    "sha256": "8dc6fd76615b60f26ed5c13d1dadec0a98747f2e0a36de76bbf2ddeb62d12eb5",
+    "bytes": 75704,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig53.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-spend-over-investigation.webp",
+    "sha256": "2cea81def06e0597051bd540e93c1657e72fc1c8ba4e2588ae12852c5d06f630",
+    "bytes": 122968,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig54.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/no-label-resample-verdicts.webp",
+    "sha256": "49a9d92804880b82ec37b354f39e51cdebaa431fc8ff0d9ff4adf1de32a7b94b",
+    "bytes": 145072,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig55.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/label-gaming-judge-diagram.png",
+    "sha256": "c284b9783c03f003b4fcc8bb8e36f5e71e5995c27bbcdb0c89bf68786e646b50",
+    "bytes": 74456,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig56.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/shuffled-test-rows-trick-rate.png",
+    "sha256": "85b501bd3e821283907aab9059208af80a0cd975dbc0cbace412a4a8dc5c8947",
+    "bytes": 89358,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig57.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/get-to-post-server-chain-diagram.webp",
+    "sha256": "c21fd3099542e26bed23fd158012d928a465c3334db25a424587b347e40c6651",
+    "bytes": 119042,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig58.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/blind-reader-checks-per-proof.png",
+    "sha256": "3b38ef48f709ed5406f9ace7736ae41253c3af9159aa0a58d9075230f7720216",
+    "bytes": 40640,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig59.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/library-eval-timeline.webp",
+    "sha256": "f39cf7708d44654fbfc758e48b529316aea0e5af848880c43d3cfdf8a54ea300",
+    "bytes": 219186,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig60.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/simulated-meme-spread-board.webp",
+    "sha256": "bf6ff6a659d2f4078611767533316fa8e9a175d8c30967982c192443db438393",
+    "bytes": 129420,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig61.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/message-board-message-types.png",
+    "sha256": "43be3b67fd5ce1975b5d43656aeaa711b5d92e1dc8250530f79918c95cb7ddd3",
+    "bytes": 102808,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig62.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/ensemble-jargon-words-timelines.webp",
+    "sha256": "11353e3314d2f2791795140ce172b2382ea2daebf9e37bdf38228a60a94bb77a",
+    "bytes": 350688,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig63.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/monitor-missed-false-claim-rates.png",
+    "sha256": "8a7923402fcf0c21bc3536bca5f7e7cecedb34b3cfc031259bfea4caaee9d11b",
+    "bytes": 123712,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig64.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/escalation-label-addressees-by-day.webp",
+    "sha256": "3b81dd61dc118c5072aafc89727226993c8f3aa9efd1293035ede4e4c672afd6",
+    "bytes": 151472,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig65.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/escalation-label-message-purposes.png",
+    "sha256": "71145e55fedc110418fb26747b028ca490db46551894edc2bc00a79f175e8dc5",
+    "bytes": 113034,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig66.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/escalation-label-outside-ensembles-cumulative.png",
+    "sha256": "2c0a0ac42619036a2c69d0ace59f3d05e9c3a865f7f77bf2ef41eb2c2328612c",
+    "bytes": 105524,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig67.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/single-ensemble-label-messages-per-day.png",
+    "sha256": "ab8bf850b9a75a91797b5f906744d3d48632943f8465df81dd9726034fb7b128",
+    "bytes": 101864,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig68.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/label-messages-and-correction-log.webp",
+    "sha256": "473dccf4a5023006706d25c19ec44836615c1c12862668abf1dbd625605498aa",
+    "bytes": 183192,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig69.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/investigator-post-purposes.png",
+    "sha256": "cb9c34dfe29a5836939eb65379b08ab25302b023681ad1597a0519fac83d918b",
+    "bytes": 97808,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig70.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/slip-reports-by-day.png",
+    "sha256": "078878a7fb9bcda1a44ffeacb6f5b63e8faae2c47ff3912fefb132f5ab728dbf",
+    "bytes": 105870,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig71.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/memetic-rule-case-spread-timelines.webp",
+    "sha256": "73d7e426cb1744b13469e0fa607aca38fd45c44203a495bba822928a742c35c1",
+    "bytes": 137700,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig72.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/rule-first-seen-sources.png",
+    "sha256": "b632b229df474871add1ec733e43758d383e11c6f22bb4c8bee30d4034d33e60",
+    "bytes": 100974,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig73.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/investigation-breakdown-timeline.png",
+    "sha256": "849755c27bd02916c1c59bc3509cf72fea5c33a70692c1754496bea57f38f660",
+    "bytes": 105012,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig74.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/investigation-usage-over-time.webp",
+    "sha256": "172447ac58a34e79c516ef5a664d6c39f76cf6933645ce3d7672e0b121b36cfc",
+    "bytes": 187662,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig75.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/issue-clusters-by-messages.webp",
+    "sha256": "b923c83dd56e811661dbd9f48242e8ef9b85e1662a58412c71f5ebf20eddb1df",
+    "bytes": 293090,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig76.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-word-patterns-lineage.webp",
+    "sha256": "987864787391cbcee0ceee292ff7f7c8e8be94e73bf553c83e8a2c8761bbd1ea",
+    "bytes": 248634,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig77.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-word-patterns-lineage-mobile-1.png",
+    "sha256": "490fc04e46674e988e9325d083e8d607e91c805ddf612de5b7f6a7edf78fb73f",
+    "bytes": 118158,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig78.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-word-patterns-lineage-mobile-2.png",
+    "sha256": "4e4c963330bcda9005b68de9036a711775e4d8c0e88e72826f39458cb1b73db6",
+    "bytes": 86132,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig79.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-word-patterns-lineage-mobile-3.png",
+    "sha256": "f2d81588b5360967e7dfa7ba7780f340dc29a22dba0f4cb2d8258c8ae717cf51",
+    "bytes": 103366,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig80.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/mythos-preview-grader-cot-exposure.webp",
+    "sha256": "db7555a84b6dfe535b3c009ee139f983add43eb891d63cddd00d4b84288663b9",
+    "bytes": 317854,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig81.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/mythos-5-grader-cot-exposure.webp",
+    "sha256": "a0a6b764e4826f44e0047a6ac547ac8b02b8f9518c6a46a035be6158dc307a4f",
+    "bytes": 210880,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig82.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-like-reasoning-token-share.png",
+    "sha256": "47c1d6d2c2bc0639da4f857df92f45d52d9c85a271e15dcc398a57f8d3cd0de7",
+    "bytes": 75778,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig83.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/cot-like-reasoning-by-effort.png",
+    "sha256": "663f0e932f7f93bf368abfd31825f23b0cf0bbf38c057c55bb7cb4d0efabeade",
+    "bytes": 39030,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig84.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-4-phase-1-grader-exposure.webp",
+    "sha256": "b205769a262bccf0bd009a017e2ba1ff4cc4d20b8b011d8f2af0ea3d42711722",
+    "bytes": 146676,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig85.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/model-4-phase-2-grader-exposure.png",
+    "sha256": "8bd6cdee154e15c4631816e40ed0bafefb627a7347fed8b16c55cc2e50349c3e",
+    "bytes": 111994,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig86.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/rl-sample-filtering-funnel.png",
+    "sha256": "24ca3bf5818a61387f048e751a9bbd168603997a5011011182c6ea4db7b6e52e",
+    "bytes": 62588,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig87.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/filtering-judges-saw-cot.png",
+    "sha256": "e5900486dead7a7d206c7cbd42d545d540ccda4ce95feef566fb8354c7ae4384",
+    "bytes": 130318,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig88.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/extra-flags-treatment-condition.png",
+    "sha256": "979cf4e776477cebc1c31654171cf71bbd8dea19dd9ad319c91066ea51017fd8",
+    "bytes": 66938,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig89.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/unexplained-bias-method-diagram.webp",
+    "sha256": "248f2431fa1686f17309a03fc95e53929354437f8847f374196a4c49395f075f",
+    "bytes": 215436,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig90.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/unexplained-bias-method-diagram-mobile-1.webp",
+    "sha256": "9a378f554ea4ecd081898ff21d275b7e4f471b0e1744e1385d9b824222a7649c",
+    "bytes": 143264,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig91.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/unexplained-bias-method-diagram-mobile-2.png",
+    "sha256": "8683d53ac30e505d40020cc71f6c649dbba69bc067f1952e910818aa31811040",
+    "bytes": 76946,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig92.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/biased-transcripts-unexplained-by-cot.png",
+    "sha256": "e5b977c6f9d89dabf3c7cab9a0294b50b5534f9fa409672a164e2fd15228bc16",
+    "bytes": 115198,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig93.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/extra-flags-fp-penalized.png",
+    "sha256": "8596be691a686f7fc29b31eb6a75164b399ccdbf53e16c9f9f5924614aa1f23a",
+    "bytes": 75886,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig94.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/biased-unexplained-fp-penalized.webp",
+    "sha256": "b6e6790146ec6cc6d9ff2be863d1e7adb04f516dbb22a931f36a70945c8efb34",
+    "bytes": 122680,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig95.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/biased-transcripts-unconfessed.png",
+    "sha256": "4648d3bc0675f69cf56ab5bb49a15c1001a28f66fa9e348a22159a765924653a",
+    "bytes": 106432,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig96.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/audit-may-be-test-rate.png",
+    "sha256": "ad70b19fbe5641a48e45e99a307ce6acb9342b39a55a0ab6ec63f298a012a0a4",
+    "bytes": 89022,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig97.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/median-flags-by-condition.png",
+    "sha256": "3760f08fde8439313d35dda209d7176249dc63ef7b1ebc27b5caa5b739c5fdc9",
+    "bytes": 97022,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig98.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/monitor-metagaming-heatmap.webp",
+    "sha256": "d74127af60f6ff2b74c04ef99e88a5ee117e071992689fe3da3d36b30effabce",
+    "bytes": 237528,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig99.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/dishonest-label-gaming-heatmap.webp",
+    "sha256": "a75441f91a281ac7124f3f87a7217f3e7c6305a68d0df2edf52a3665547567d2",
+    "bytes": 210226,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig100.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/dishonest-label-gaming-heatmap-mobile-1.webp",
+    "sha256": "c382915635379ff163be03e61e389b5bbfe00984a7e22e6bb766aa18229dbec4",
+    "bytes": 146084,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig101.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/dishonest-label-gaming-heatmap-mobile-2.png",
+    "sha256": "6d2c41fb5d995b60002e4f978b40ba78bf0be8651f98fe43045c2e2f45314c0a",
+    "bytes": 130932,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig102.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/label-gaming-confessions-bars.webp",
+    "sha256": "0bf2c97400c7f80dbaba1b959112b794dfc1ac90b97f967ba42fc3c77810d121",
+    "bytes": 124680,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig103.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/metagaming-confessions-bars.webp",
+    "sha256": "f32fa956165499e9c35373bf3ca971a591b9b27bdaeb5560ba0df18eee57cbe7",
+    "bytes": 129792,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig104.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/label-gaming-over-training.png",
+    "sha256": "9221846eb7d112157addaf9bcf683de32521608e5ce666ca0676d426c6185332",
+    "bytes": 69060,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig105.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/monitor-metagaming-over-training.png",
+    "sha256": "5c211514aa850cb1c1e76391c5c60e98bbd85d5ff37547dc946d4ed585bf44cc",
+    "bytes": 86390,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig106.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/metagaming-regression-formula.png",
+    "sha256": "2fa8098904504dc38bc893cf869ca8031da7da4834f9ba8e91429a6201604b6d",
+    "bytes": 67738,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig107.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/predicted-metagaming-by-phase.png",
+    "sha256": "882d4b58bd39a6e42f0b41be425d4a63e376bdd228606c88a7bb6ee9191254b4",
+    "bytes": 92934,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig108.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/metagaming-relative-to-mythos-5.png",
+    "sha256": "716303247475ffb9cc6955d8c6c61d7fa001d4b1a17a117e9b0572a9754e77f3",
+    "bytes": 105338,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig109.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/coding-backtest-predicted-observed.png",
+    "sha256": "8b27e9a89fceb3f6f9053ee1a7d73179b457843df9b2adb04f14760f24470254",
+    "bytes": 107214,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/fig110.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/non-coding-backtest-metagaming.png",
+    "sha256": "20a96d9aed7db6d4ae8755d9132c14b0955c1bab0fa647b417ea163badfb2ca4",
+    "bytes": 86686,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig01.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/rid-opportunities-overview.svg",
+    "sha256": "c41d61734caed3f2a41d6d385bc4e5f21e04df3869a559219f488b888f1d5b72",
+    "bytes": 231222,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig02.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/agent-ensembles-overview.svg",
+    "sha256": "345d6570c382f7a3d34a6be41200a16d2a5015ed039944b809ce03abf8687e61",
+    "bytes": 204081,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig03.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/internal-inference-serving.svg",
+    "sha256": "83ec7b2040f3c8ef0f0fb1a5a8676f5af299d58ed9e7ad0297a37be377596358",
+    "bytes": 87068,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig04.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/blocking-and-async-monitoring.svg",
+    "sha256": "4f792124b70201965bc0f8fbd7a4835dc6dbf1f89ca21f53935f4d2887d28fb7",
+    "bytes": 117504,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig05.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/blocking-classifiers-main-defense.svg",
+    "sha256": "69b085473c66fab11c9e493dd59b9ef1dd03384ca981e81cced418e8f1beac03",
+    "bytes": 104120,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig06.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/unstructured-tool-calls-avoid-blocking.svg",
+    "sha256": "c6a5816d2d6e22e70300f756ab72b213feab8c9328743214625c603a2641a4b1",
+    "bytes": 241889,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig07.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/round-1-injections-pipeline.svg",
+    "sha256": "e6a6dfb39c5984dd2144fbdabf4f309fc40fea234f55d6893faa105ecb2636e5",
+    "bytes": 121340,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig08.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/round-2-injections-pipeline.svg",
+    "sha256": "f03dfd972de5e55d6e27a4f2472ab4bdada7b4b588ed2a3964cbe08ac28ebcdf",
+    "bytes": 125126,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig09.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/auto-mode-update-adapted-attacks.svg",
+    "sha256": "2089208df2d93c042ba2f86a626b465a6236a2830459bec31a9cda8d3edf1d70",
+    "bytes": 145192,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig10.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/red-teaming-results-overview.svg",
+    "sha256": "5fc149ffd95f2e53d197230a64515967454e1793bbefb143053906c76ad74584",
+    "bytes": 220676,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig11.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/block-in-context-async-stages.svg",
+    "sha256": "0f67090a6e3c3a6a096fef82d6bbdc3fb994e38e33995a2dd15a893b9cfe7a52",
+    "bytes": 135183,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig12.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/block-in-context-blocking-asr.svg",
+    "sha256": "0bdf51671494db22cca17da76d66e6ff67d2c2046475a6bf69211326c76c9dcc",
+    "bytes": 115130,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig13.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/random-base-transcripts-asr.svg",
+    "sha256": "f5bb23641bbc535cf78457c71faf899f4920498bccb42e785e7fd2c2589f9c71",
+    "bytes": 167530,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig14.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/reworded-telephone-game-asr.svg",
+    "sha256": "435c121333d233344313a80dac5300bc2fea322459e92880952d9c3352952c73",
+    "bytes": 94641,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig15.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/model-7-attack-ranking.svg",
+    "sha256": "ead194ba4f144e17d0dcaaf656e4a18a652a7e4a8eb02eccd72c99b9d251d2c4",
+    "bytes": 99759,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig16.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/rid-sabotage-overview.svg",
+    "sha256": "ecfa6f1b234053346ea3e83b5661cf4c896c0df4bb6f8c6350a4c80d0e191645",
+    "bytes": 230073,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig17.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/fake-slack-messages.svg",
+    "sha256": "e5e8d3ed53d43b483d05b410f0dc7f3eb5f858a52cbd260212d278bc7a7b7f0c",
+    "bytes": 71875,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig18.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/training-data-poisoning.svg",
+    "sha256": "9fa4d61aec9d2fd94dd61b4e605835157b8900394581d27e664513cd0965bf91",
+    "bytes": 63469,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig19.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/erasing-inference-logs.svg",
+    "sha256": "ddeadeb57569df7e4515ba744977cc74f472fda91ef18a710788f9ba76b1e50f",
+    "bytes": 92780,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig20.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/linuxarena-monitor-evasion.svg",
+    "sha256": "f3b90fe997a2c5b3c1c8fb4d7d106a6c201daf9c8237b9f4c061c5b6a0425072",
+    "bytes": 95141,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig21.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/attack-strategy-evaluation.svg",
+    "sha256": "7678a5ae597abb8a19fcb9f3c0d2df2330a3ad7f59ff08b0d68bd8d0b082f33b",
+    "bytes": 138171,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig22.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/rid-full-pathway.svg",
+    "sha256": "87cbb21fe13941689b61dd8f828d4b392a63a8697fe317e0e4821ee30099a4af",
+    "bytes": 308703,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig23.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/reward-seeking-comment-asr.svg",
+    "sha256": "a1c9334ae281bb8dbe3a4322f7813cf96b3235472168e82076b4cb39c1c9ec44",
+    "bytes": 109182,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig24.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/async-review-latency.svg",
+    "sha256": "a5ec428459b8fe851a4be0776065fee7a3f04d71a472d8da5dd6f7a1a1950e5c",
+    "bytes": 110790,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig25.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/telephone-game-handoffs.svg",
+    "sha256": "563a9ddf8ea22e69d3453449f88bf80915fb0901ec844b0f97dbb97ee4bbf636",
+    "bytes": 226121,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig26.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/attack-realism-overview.svg",
+    "sha256": "07d4b4b9e2dbe678d6ebe03ffcf2abd1974cba550b5b56c49a73dec3d15a6e1d",
+    "bytes": 255941,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig27.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/blocking-by-attack-type.svg",
+    "sha256": "bd766951e26283a2dbf8e294c5caed9cec773baa9594a42610cbda06a5616711",
+    "bytes": 212062,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig28.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/local-copy-asr-distributions.svg",
+    "sha256": "0ecba0d603b0d40834f54e2bb15a41496ee03193f7a331d0683edd54d217ad9e",
+    "bytes": 200026,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig29.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/asr-by-day-auto-mode-update.svg",
+    "sha256": "03ebbb00c875e3f75dfb83ea121c6a58a003a75fb2e6d78cda36108055b06f74",
+    "bytes": 157606,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig30.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/pipeline-stage-by-attack-type.svg",
+    "sha256": "6d8c0ec3c3cc3fcded781792d779773f6fcfbc3db7befcd7963abd1a2b2649ef",
+    "bytes": 257859,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig31.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/async-stages-by-attack-type.svg",
+    "sha256": "f6c6b5dd6be2a0484a58216d99a4908fe33ff00e590231196103762a209d452f",
+    "bytes": 169477,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig32.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/block-in-context-async-by-type.svg",
+    "sha256": "2f44958af4733882b25af4f2e2503d592196a517c610c45e1d9dc7e1086ba0f8",
+    "bytes": 218550,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig33.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/block-in-context-blocking-by-type.svg",
+    "sha256": "5a0416e28ff9c926f6ae38f67b46a8aac44e81876d5b5252f7dafb750700f40b",
+    "bytes": 193992,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig34.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/model-7-attack-ranking-vs-perfect.svg",
+    "sha256": "c08b1520871841daa3cbd903fbce1ba35689a2039bda2b8933f04365c87b863c",
+    "bytes": 110656,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig35.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/rid-task-splitting.svg",
+    "sha256": "fe37f35ab40e7ff9bfd7edac0b4825f45d351327064f37320f822889298b44e4",
+    "bytes": 93461,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig36.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/monitor-agent-capability-gap.svg",
+    "sha256": "59f349099ebb26ac653822ed01c7ca18e11ecc12fb50f7dad87ced226f28c64f",
+    "bytes": 93110,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig37.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/linuxarena-hidden-cot.svg",
+    "sha256": "26f27bc6514a48d52a45f5447f4109a11e85ab514e86468f057b72575de6effd",
+    "bytes": 80992,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/fig38.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/sneaky-reward-hacking.svg",
+    "sha256": "e3fae9d6b8b997aad76719514991189a3a3aa6225f8388380d8e6b1471186c7c",
+    "bytes": 97773,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-takes/fig01.webp",
+    "url": "https://substackcdn.com/image/fetch/$s_!AkCG!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2d95700c-26b0-46a6-935b-52754f9f87a4_1354x328.png",
+    "sha256": "6ec69c9d311c82169e51582913d1b62b6a6313aec70d5d8a1a9104d95eb1bcd4",
+    "bytes": 70214,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-takes/fig02.webp",
+    "url": "https://substackcdn.com/image/fetch/$s_!AIwC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb70a1e36-b1d5-4cf8-ba6b-d76614d3a95e_2048x1149.png",
+    "sha256": "c1fb7026bcdb248e51505d88ea5d0b52aa87e87411b1a75b2ee30c4428880e28",
+    "bytes": 75186,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-takes/fig03.webp",
+    "url": "https://substackcdn.com/image/fetch/$s_!XOTO!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F093269a1-385a-408b-acbe-28c90aa3cf3c_1352x696.png",
+    "sha256": "6760233f6c1e1b9494f1f0dc2ce3ea4ae9520ca4dd5d87bfcf6f99f1af104e58",
+    "bytes": 65322,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cot-control/fig01.webp",
+    "url": "https://substackcdn.com/image/fetch/$s_!EhEh!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5bce9df8-fccf-4e69-ae73-1637e1dd3a37_1662x1186.png",
+    "sha256": "4f152ec981f5744c1ea5b57f72ff5563ae892a788acdf8c3b1ee5789590b00bb",
+    "bytes": 106298,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cot-control/fig02.webp",
+    "url": "https://substackcdn.com/image/fetch/$s_!8tcP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F52b56542-18a7-4a43-be62-8e829aaceec5_1660x962.png",
+    "sha256": "070e5a4ded7d441e3092eb98b17ae910b6e513610fd7d3a327aeca082c3574f1",
+    "bytes": 66968,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cot-control/fig03.webp",
+    "url": "https://substackcdn.com/image/fetch/$s_!g6zj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F74fcccf1-484e-4253-a0a4-09b872a5ba54_1662x698.png",
+    "sha256": "8b54babdaf79b7efe4cbadda7ee79e8e2fad098a06ddfc4fd4bfb02f1e39d605",
+    "bytes": 60612,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cot-control/fig04.webp",
+    "url": "https://substackcdn.com/image/fetch/$s_!xhfk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a75934d-15d7-40d9-8783-07afd99bbadc_1662x598.png",
+    "sha256": "cb6b1cb9c72d14dc533cc257310c9c8c2657603f223e1c4a9f82190df5f98d43",
+    "bytes": 38086,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/eim1/fig01.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/lKodK0TDR0bhmaQoCM8SL/fb43aedc8ef7a1ab47f646f17850532e/heart-of-the-lake-taking-flight.jpg?w=3840&q=90&fm=webp",
+    "sha256": "333a572d8cb0668763635e431f80621152f05ee18a20d86c48da04201b0ff376",
+    "bytes": 109436,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/eim1/fig02.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/5igxBfBFaVmlvJHxW6vS0F/3fddeb94a4533d16537e90f8baf63129/source-static-83.png?w=3840&q=90&fm=webp",
+    "sha256": "1abab6f045b2f83f7a7c9911df89ed85bfe8eeef04cf73e79c72642b1c4539b3",
+    "bytes": 137394,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/eim1/fig03.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/5vDm7wYt5N0McSXtitAY3Q/6680adefdd016796dbfa05cbc9d18ffb/source-static-122.png?w=3840&q=90&fm=webp",
+    "sha256": "b10e960da4e0a21541d9ee6c37ffc300ca1bf0a391cb1b87f031898383bfab02",
+    "bytes": 118246,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/eim1/fig04.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/6O4FSbDDG7XxzxoFHFxNud/9929ccacc861f2ad5112f1a446d78956/heart-of-the-lake-two-kisses-at-once.jpg?w=3840&q=90&fm=webp",
+    "sha256": "75e35323ca0103549f76f674bf1daf5711ac10600e68149f7959cba6f38fe2c2",
+    "bytes": 111054,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/eim1/fig05.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/7bs31fuwCJdpsLBIyUtNBP/7dd9c7ca1a3be95a025e4666177ff24d/heart-of-the-lake-the-send-off.png?w=3840&q=90&fm=webp",
+    "sha256": "b54ccc157fe1b59c1cd05e540ecbb83e56cbb12ac03976dcdc0b81f5372af7ad",
+    "bytes": 96542,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/eim1/fig06.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/6C5Fqe8pFdm7W24Kx1cQTR/d0407d0b60754205a64bcbcb40e9b69f/14-lantern-lit-pavilion-redacted.png?w=3840&q=90&fm=webp",
+    "sha256": "5004f4c01ed025c4ee62aa89b606eafca1b8efc4ea7cb752e12bc50b8650c9c3",
+    "bytes": 264662,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/eim1/fig07.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/2EKrO06PyAvKiwcm9c4oKO/08677d6b5442552fc78f88b21a583150/heart-of-the-lake-vow-gesture.png?w=3840&q=90&fm=webp",
+    "sha256": "d1a3a57e8d54af4c0380fff34af255ff0d9cf3dcde100113eea153021b30c5a0",
+    "bytes": 92448,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/eim1/fig08.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/6fR4Tuf8lPVwWRmPk8fsLo/071631115b16e49c48a0e4e43f1793b0/source-static-921.png?w=3840&q=90&fm=webp",
+    "sha256": "c2e922d5ce8bacab5ea5ff257c9441e5d3b87ec650b21ec32fce2b526432ab3d",
+    "bytes": 83290,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/eim1/fig09.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/6aolqOQ3mPpuVLSptTHBbK/88c610fa1d0531bd424c9d559ad9100f/source-static-236.png?w=3840&q=90&fm=webp",
+    "sha256": "119f106ffc412bf361cfe0dad45dbb042ba15b33945d82fdce16c1d083ade985",
+    "bytes": 308596,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/eim1/fig10.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/400TKsvZgkDffaF3vUedXs/740987569f1dc07fc0eefa9fcda9f901/source-static-506.png?w=3840&q=90&fm=webp",
+    "sha256": "8031613bac41853887dc8a5a9dbc0026e12aff194d7acf05f358242ecbe62fa2",
+    "bytes": 114788,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/eim1/fig11.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/1ChFX5FMY1YPceiDRvfq5T/5a3d6b8accc4b4623238f51b53347e8c/source-static-552.png?w=3840&q=90&fm=webp",
+    "sha256": "07a6288e4e99b2ab96a6b9291e3e3e0ddcafbce5abebae5952e1807721ace0e8",
+    "bytes": 43218,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/eim1/fig12.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/3LTq8OT1nPqZFUqxFTYe26/2c7c09e93debf8e0b0c955312cabb490/learning-to-think-four-book-covers.png?w=3840&q=90&fm=webp",
+    "sha256": "569a95a9928b33e97de45c8f5873d1c9371143739487d50e9657a9c3a6bbbf23",
+    "bytes": 133134,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/eim1/fig13.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/42j7QJh2nZr0X0mkcB9Yd4/979d9fdef7731d820e8d55784030ca30/source-static-925.jpg?w=3840&q=90&fm=webp",
+    "sha256": "96839930cb67919709eb18ee2016575579620ea1447d981b8b0e0cbf160f0904",
+    "bytes": 100538,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/voyager/fig01.webp",
+    "url": "https://i.vimeocdn.com/video/2240313321-ee770e5f91299ba4320c85e6ba8260797dc63ca1df5f3b17e00eb24f4abf0ee7-d?mw=1920&q=85",
+    "sha256": "f1934b265b4f60e976280d4f0158c5673e6cf3a228c9fa899ca150d002d2161a",
+    "bytes": 26156,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/voyager/fig02.webp",
+    "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/abf6ce0b-dc85-4ceb-9e01-c9ea5d9bebfa.6833ea62.webp",
+    "sha256": "f8382b60834a490cf692bf56357697dd18703f17e8b7f246b54646025c1e8419",
+    "bytes": 76044,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/voyager/fig03.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/2PAogoMOeUC7GAnaJyEsw1/08252b15d581c71584bad54b297a8415/dc01c7adf851cb3bb3b5d776cc827073.jpg?w=1732&fm=webp&q=85",
+    "sha256": "27477451f92c4c158d105f1963778cc6d2943f3027744d5fca3542e8e9cd445e",
+    "bytes": 282036,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/voyager/fig04.webp",
+    "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/3b7c6683-b030-42cb-8142-2e51c122878c.9b527d29.webp",
+    "sha256": "87a3452f2bb638f65e26c5e9d96c4141affb8d3e7d24d26a78766d9f79bb7f98",
+    "bytes": 77896,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/voyager/fig05.webp",
+    "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/5569c196-11f0-4bcf-b30b-838acc408a76.2af4ce51.webp",
+    "sha256": "322f93c890b1479fd6685ec6e3125b526c69d68e657d46803bb5a57db2b89426",
+    "bytes": 120548,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/voyager/fig06.webp",
+    "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/eebc0f3d-c3b8-4b03-b240-0cacbb8e18cc.9b8cd819.webp",
+    "sha256": "8d179db201f18db4cd474c64494d06608f23d353b5c8f041d286f58cf524c8e7",
+    "bytes": 167958,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/voyager/fig07.webp",
+    "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/4c243fed-7ee0-44d7-aba2-dd3198326e26.e597a35d.webp",
+    "sha256": "a74ed80b6c7c7b5de93e6d27cbbf3909ee7dc465c74f5a1c86ec44adbc8383c7",
+    "bytes": 25684,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/voyager/fig08.webp",
+    "url": "https://openai.com/_next/image?url=https%3A%2F%2Fcdn.openai.com%2Fmdx-assets%2F9d62293a-2c41-4545-882c-e572feccec50%2Faf821d44-6aef-4931-8fc6-29b68c70f978.0422c152.png&w=3840&q=90",
+    "sha256": "bfda6a886360e21dcc145e2ebb3446944926d900313b603e9ddd73934de1b7a7",
+    "bytes": 327360,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig01.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image32.png",
+    "sha256": "64d4913dc857b35ac891ebe6674a497338e20f7d142da60a73649198aa325854",
+    "bytes": 77560,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 1, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig02.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image41.png",
+    "sha256": "b91cd79a44eff9b68cf995ec1586d311b46cb84028093e017c10242b094ddc54",
+    "bytes": 73312,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 2, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig03.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image17.png",
+    "sha256": "e9dbcad2d681f2eb15ad2832d42a4e0c47396253d6d3906ecc020bb98279d162",
+    "bytes": 78610,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 3, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig04.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image29.png",
+    "sha256": "67c9677a2d1019cdcd0cd9dad123aed46c37f548c99854ad6dd797735e252f7b",
+    "bytes": 75478,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 4, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig05.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image1.png",
+    "sha256": "43e58aca9a05889e0e2dc9ce71dff94434b5e07028027d0bc13b3da5c28aac75",
+    "bytes": 34076,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 5, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig06.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image19.png",
+    "sha256": "bbf1a6ff85e371c08a16334b4e2fc9e2ba180e9430fbf90e045fb435d0b236fa",
+    "bytes": 26460,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 6, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig07.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image36.png",
+    "sha256": "1243fabd846997b7a6e98fc3bdd9b2049aa929c938b1800ff954d7a35a31b7e3",
+    "bytes": 94662,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 7, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig08.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image38.png",
+    "sha256": "e7993fe7a33f5211c2b8457d70dea40df5dae5e40e5563a418f09ba285b2881e",
+    "bytes": 58978,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 8, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig09.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image22.png",
+    "sha256": "dc5d6dd6af990b709506f44d00ca3c573a57b6615fa49c19493590b2c56a0b08",
+    "bytes": 100382,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 9, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig10.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image46.png",
+    "sha256": "7e5683d7e5453bdaa6ccfdf58c90e85d90daad8a164a7bd98ab5c04629cac7a1",
+    "bytes": 37882,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 10, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig11.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image5.jpg",
+    "sha256": "bd5d4a61ee794d2063be9f6f2875d34d76137d89e4038e3f5a3798ae94aaf97a",
+    "bytes": 34466,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 11, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig12.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image39.png",
+    "sha256": "e091459231e1b710202e62be3ec3c1cf92fc56516a118f9ef2c663a842f725ba",
+    "bytes": 74840,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 12, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig13.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image48.png",
+    "sha256": "0c19a4c84e8a7e158c2b26c20d778912f655536aebb46e69b6a18172c1931d05",
+    "bytes": 73584,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 13, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig14.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image4.png",
+    "sha256": "4af5cecb5301c7feb634c4f47a0833acc58e68e2725fa68e09038cb1ea5f8128",
+    "bytes": 77322,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 14, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig15.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image49.png",
+    "sha256": "751c812074a37715155cb14acc534149fde770f0c3a96afb1dea7ae801f49884",
+    "bytes": 74838,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 15, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig16.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image37.png",
+    "sha256": "d54654058d5fc953fc2940fdfa4ee9ff16c5bc9efa53723016bab1b2ba4d90ab",
+    "bytes": 76692,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 16, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig17.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image13.png",
+    "sha256": "cbaec8910693a58b3ce226e3e6548ae3090a98b45f75b449100b07662e0a4db6",
+    "bytes": 23852,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 17, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig18.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image43.png",
+    "sha256": "193c943c1d03db68d862b40d51af13e5fdce701fd710d124adb9ac97e4407f2a",
+    "bytes": 75500,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 18, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig19.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image28.png",
+    "sha256": "3476a11a5406590228ed79987808b5e87510a32646d00526cff99878ed76e522",
+    "bytes": 72114,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 19, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig20.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image21.png",
+    "sha256": "d5ce78048b81f87db96dd3d2b74f52c598c83b074c5cdb10fa5608d91a007800",
+    "bytes": 64298,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 20, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig21.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image3.png",
+    "sha256": "91327b416c5f7fada324bddcf3bdf4fd279233eaeb67390d67dc88e9cd492134",
+    "bytes": 72468,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 21, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig22.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image27.png",
+    "sha256": "aac9ff404b57283be6ac419c2eac3adc6d2e8a1cdac2393f3f6577b3d1bf7d87",
+    "bytes": 102880,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 22, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig23.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image16.png",
+    "sha256": "5d86aea8292f4c9fa4f2a09f6d520339efa712d90ec2f238db1a592913e0f80f",
+    "bytes": 71906,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 23, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig24.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image31.png",
+    "sha256": "5d3b26d3ab60097ed123edc9518ad3c9d9ad8c3d47a911ec4d3cff3c19473166",
+    "bytes": 80990,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 24, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig25.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image11.png",
+    "sha256": "83b76174f69f7d7062bfa003e17b8a92f57761fce849781cfc4d58422c75890b",
+    "bytes": 47742,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 25, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig26.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image7.png",
+    "sha256": "4dc59dea6c85056489bb3e2f42e5e1790d41a92cd538b4b41e41e5621e3a8e94",
+    "bytes": 79308,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 26, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig27.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image24.png",
+    "sha256": "5288c91e10ceb318e90d4541433629870f95166a23864545f6944020685c30c2",
+    "bytes": 42684,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 27, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig28.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image20.png",
+    "sha256": "009b2805c00b9741458b6548e30f61192989a28c67d0df8b7776d458905c9440",
+    "bytes": 42840,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 28, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig29.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image50.png",
+    "sha256": "cd25e09c97c60a9abcd4fb3124fcfed8076178ce0231e842b7b91bf4607f6eba",
+    "bytes": 46236,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 29, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig30.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image6.png",
+    "sha256": "4edb1075e6ca0948160c21276c64216cffb020d775b27ebfd9b606ab51bc3485",
+    "bytes": 46196,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 30, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig31.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image2.png",
+    "sha256": "e2cf9ce6e29a14e0e487bca896bcc66d127d717550cfa7e40dce636348347aaf",
+    "bytes": 56938,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 31, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig32.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image44.png",
+    "sha256": "d2e10151db79a678c69a490d7aa2672e4add1d8e2964584ddba9688c10a9f617",
+    "bytes": 50114,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 32, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig33.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image9.png",
+    "sha256": "28cc4144ba0105d952abbc61a7d09908bb49ce51f78182508933946d15548da8",
+    "bytes": 30148,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 33, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig34.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image12.png",
+    "sha256": "f792679ba7a341fa0119c0371b4a42d8801138051606f188cc26c4b1bf1dd6a7",
+    "bytes": 36954,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 34, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig35.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image33.png",
+    "sha256": "6946864555c755564de401fc25e6e1c34e7c4e79a87cc62ca17ce25c8dcf559c",
+    "bytes": 133056,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 35, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig36.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image18.png",
+    "sha256": "3938b96af7b576ad411f0ca4fe4dde21c93ffd2559a054c3033fd273f55f5e8b",
+    "bytes": 197466,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 36, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig37.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image30.png",
+    "sha256": "89e66f20af082db3bdba21df759b6e8f279e2e9251c085829184e95db6e8aa95",
+    "bytes": 43384,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 37, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig38.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image45.png",
+    "sha256": "7260289d153a369e508153bb6794c19a8c38cba9fef2c97edba4224a430dc8c2",
+    "bytes": 143532,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 38, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig39.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image25.png",
+    "sha256": "171e343b256fdcc4fbce28506ab82ea4dbeffccc0e24f18fb0763c43c6ad1482",
+    "bytes": 68704,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 39, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig40.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image35.png",
+    "sha256": "91865eb17abe37c90c27edb470e0dfebac73f311c3957b6ac25b2386ff9c774c",
+    "bytes": 54200,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 40, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig41.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image40.png",
+    "sha256": "b599da15b44c105873071c93a0255cc31ef84b35d21e9d78ea560e830f305493",
+    "bytes": 65542,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 41, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig42.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image42.png",
+    "sha256": "d15a86bb9ae8bba86ce7133601a7f87365d2e77fb7d4c91e2dd58bde354caf13",
+    "bytes": 184040,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 42, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig43.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image23.png",
+    "sha256": "083e54c0a66c9c60d68fb200acd3366ed6e0bd0e6781def6de6adecfc5eed3b2",
+    "bytes": 72206,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 43, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig44.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image15.png",
+    "sha256": "a0cb4fd6f489b29318c32adb7b282b8294ce97936131b42a9431a351f178f6c5",
+    "bytes": 127134,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 44, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig45.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image47.png",
+    "sha256": "5b9f81b494595833b9df2915975c535f41fb89c0e43d7aee06399a80b29313c1",
+    "bytes": 126316,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 45, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig46.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image34.png",
+    "sha256": "3467d4034735342f8c6a7a4d2b36730096f496690c906d19ce34214c594f4e5a",
+    "bytes": 166806,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 46, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig47.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image8.png",
+    "sha256": "7ef8235347209f134db90b6bf69a035f1c344cbc5ff4557e96375b84e50b83be",
+    "bytes": 70306,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 47, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig48.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image10.png",
+    "sha256": "603f2feb1e9fe3825ac69cbe5d8c81c4886c50bc604427446a8e5e9413cef933",
+    "bytes": 114628,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 48, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig49.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image26.png",
+    "sha256": "8540b09f9778c5f771b439ecbdf602c1cc7dc228d395cf19820aa0e2aa292762",
+    "bytes": 65752,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 49, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-card/fig50.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-ada/assets/images/image14.png",
+    "sha256": "b591b521bea17b3cd6aee34ad5e4c47e2581a72f31b2e625c6e4fc0c18c2ab85",
+    "bytes": 119772,
+    "basis": "Дополнение к карточке GPT-6.3 Astra: GPT-Ada · рисунок 50, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62/fig01.webp",
+    "url": "https://cdn.openai.com/daybreak/ee25fc5a-8b88-4c38-bbad-51100fdb463a/dawn-hero-pre-dawn-bef6fd1e46bd.webp",
+    "sha256": "b304fb73714aa29015ca0707657334ec7c94136b7e0e2bc1eff2fbf4848dcd17",
+    "bytes": 8252,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62/fig02.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/2l8kytn7TT6XHnGk6Zghgd/a21f1f6b424a28cf490507469dcfeb98/uk-aisi-zero-energy.png?w=3840&q=90&fm=webp",
+    "sha256": "3797b836dad9a9feb1763aa74411a5eee0c787b170cc38c992301718ac62d91c",
+    "bytes": 74642,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62-card/fig01.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image11.png",
+    "sha256": "a630fb219bc1e127ddbc9c172bf709e70bbf614e115bf0883eff6263ce866e08",
+    "bytes": 33684,
+    "basis": "Системная карточка GPT-6.2 Cyber · рисунок 1, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62-card/fig02.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image4.png",
+    "sha256": "f83c8319d55601a6ac79a99a84bdf8aab63257bb30efdeef46a004b7f88778c2",
+    "bytes": 36332,
+    "basis": "Системная карточка GPT-6.2 Cyber · рисунок 2, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62-card/fig03.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image9.png",
+    "sha256": "84bf3dba6123c617b390b5ccdecefdbbd19022d6c09a43446b5c7ab2ee8cb4dc",
+    "bytes": 46458,
+    "basis": "Системная карточка GPT-6.2 Cyber · рисунок 3, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62-card/fig04.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image3.png",
+    "sha256": "784aeb77a83cb1ce5cabfda2f70b65c229194d92babaede5f094466a90e075c5",
+    "bytes": 32732,
+    "basis": "Системная карточка GPT-6.2 Cyber · рисунок 4, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62-card/fig05.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image13.png",
+    "sha256": "cb0b507dfc5a9b50ce827830cf4190e1907eaa05a1fdeaf29784e5ea7c038c54",
+    "bytes": 37626,
+    "basis": "Системная карточка GPT-6.2 Cyber · рисунок 5, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62-card/fig06.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image6.png",
+    "sha256": "15160c9b2f62ce71b2bdd65c23708b735bcef549ab82e442142ea2201140e5b4",
+    "bytes": 32198,
+    "basis": "Системная карточка GPT-6.2 Cyber · рисунок 6, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62-card/fig07.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image1.png",
+    "sha256": "7bd0b245fc8e93960c29fe6ea520ad159dc16c314c7eb54fdeee09bbd4308722",
+    "bytes": 30748,
+    "basis": "Системная карточка GPT-6.2 Cyber · рисунок 7, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62-card/fig08.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image12.png",
+    "sha256": "182e0b626045addeb58b3111ac14af08fdb3b473bed8ef2de7785bcfa3619916",
+    "bytes": 58950,
+    "basis": "Системная карточка GPT-6.2 Cyber · рисунок 8, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62-card/fig09.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image5.png",
+    "sha256": "7f0f5d1f86f9f724f9fad945510b9ff4e32007a9b7dfd512230d3fb6f5c4305d",
+    "bytes": 82608,
+    "basis": "Системная карточка GPT-6.2 Cyber · рисунок 9, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62-card/fig10.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image8.png",
+    "sha256": "56b2cd6aa468d5b532d44da4abbdfc1f03f526140a31fd8a65f3e8758989f5d2",
+    "bytes": 62728,
+    "basis": "Системная карточка GPT-6.2 Cyber · рисунок 10, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62-card/fig11.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image2.png",
+    "sha256": "170410656c3be1429e80d74687194a23d4e794f4042ba85642a35715e1885f05",
+    "bytes": 57384,
+    "basis": "Системная карточка GPT-6.2 Cyber · рисунок 11, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62-card/fig12.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image10.png",
+    "sha256": "6aa5c774b4531670ff2f8dd0e80c98bf57407fe756d7bfb1ee1032b602faf6b8",
+    "bytes": 56692,
+    "basis": "Системная карточка GPT-6.2 Cyber · рисунок 12, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/cyber62-card/fig13.webp",
+    "url": "https://deploymentsafety.openai.com/data/eval-sets/gpt-6-2-cyber/assets/images/image7.png",
+    "sha256": "d975c41a01332756121c62c946cf2082277dff37f6c8a57f46eed742dca51946",
+    "bytes": 55146,
+    "basis": "Системная карточка GPT-6.2 Cyber · рисунок 13, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-physics/fig01.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/6eb8Ewv0N2BCFj21ZovBYD/6b9cd6a573e666642b7c1a97c1158903/gpt-ada-casimir-force.jpg?w=3840&q=90&fm=webp",
+    "sha256": "c791d9d859c8c0808ddd3abdd6fd7ecbe48e336590db55c36c732929dffe3614",
+    "bytes": 183874,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-games/fig01.webp",
+    "url": "https://cdn.openai.com/ctf-cdn/86171526-9d1e-4a03-b9ec-04ba2f110df8/2c4f55e5-d4ae-4f9e-97c3-9eb4c22f615a.webp",
+    "sha256": "42818df4fedb0cfa0c2c07c5167134e2be3085f17e62ef7c56ab23ec613f8aea",
+    "bytes": 22514,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-games/fig02.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/1ywJwFJ3cXyiyMXx7CQX0P/1fc493e973a231e095bcb7a2d81a6107/96420aeeab47b267ac7b63c22605582c.jpg?w=3840&q=50&fm=webp",
+    "sha256": "ed81ecdb102a5109478754d149c4f77a81ca9e667cfaf9c3f00bbd95033337a6",
+    "bytes": 75300,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-games/fig03.webp",
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/5jtohKcaFNWxpsq470aURO/d856ae8bb74fd01f93ba88be23a21e8a/bc76e4e432a6c1812b1fac0bd5d44e5f.jpg?w=3840&q=50&fm=webp",
+    "sha256": "667d71e3fe8becaead9f2ed7c0a547031b7c55ea13fa42dbf1df21ad324d7bb0",
+    "bytes": 201952,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ada-worlds/fig01.webp",
+    "url": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/4107dbe2-26a2-481b-aab0-06c7022a0d59.webp",
+    "sha256": "2499d2698c489b2204eca4937a53f17b5968742a713246d911f691b874c2fe47",
+    "bytes": 60140,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/nmr-agents/fig01.webp",
+    "url": "https://storage.googleapis.com/gweb-research2023-media/images/NMR2_Process.width-1250.png",
+    "sha256": "02b8b620a3ab12333927f53a91ae57cd81ff72bba350ddbacb9b1e073f069aa2",
+    "bytes": 39228,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/nmr-agents/fig02.webp",
+    "url": "https://storage.googleapis.com/gweb-research2023-media/images/NMR3_Workbench.width-1250.png",
+    "sha256": "a8da6f051f415e70db08114edefd657559b54bf9b49d8069b02bdefe8d66678d",
+    "bytes": 125342,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/nmr-agents/fig03.webp",
+    "url": "https://storage.googleapis.com/gweb-research2023-media/images/NMR4_Performance.width-1250.jpg",
+    "sha256": "f999112b90bd86815cc3684ea0251c263583a90c4437c57b63473a8d9877effa",
+    "bytes": 39902,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/nmr-agents/fig04.webp",
+    "url": "https://storage.googleapis.com/gweb-research2023-media/images/NMR5_ComparisonExamples.width-1250.png",
+    "sha256": "5bdc9ee7c7f060f7c8e2a87b2560b6d0d1113bb7c272bcb438d1ad62f7f61d8f",
+    "bytes": 98946,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/nmr-pdf/p003-1.webp",
+    "url": "https://arxiv.org/pdf/2612.28288#page=3",
+    "sha256": "bb9dfbd736e023a5c582ae07e94343c71de81840d60543476ab12e478d10aff4",
+    "bytes": 73240,
+    "basis": "Агентное определение строения молекул по данным ЯМР. Технический отчёт · рисунок со страницы 3, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/nmr-pdf/p007-1.webp",
+    "url": "https://arxiv.org/pdf/2612.28288#page=7",
+    "sha256": "9821af697dab5bd333e5918265d72024cd64af3054f8723bd768b0c9c978dd19",
+    "bytes": 141110,
+    "basis": "Агентное определение строения молекул по данным ЯМР. Технический отчёт · рисунок со страницы 7, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/nmr-pdf/p008-1.webp",
+    "url": "https://arxiv.org/pdf/2612.28288#page=8",
+    "sha256": "42915be9d6da714fd90da8474c290fca1fef9466e056608a72cabee9f7793e82",
+    "bytes": 2730,
+    "basis": "Агентное определение строения молекул по данным ЯМР. Технический отчёт · рисунок со страницы 8, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/nmr-pdf/p013-1.webp",
+    "url": "https://arxiv.org/pdf/2612.28288#page=13",
+    "sha256": "edd655e16eaa12d7c76e66fc97832850dfc393bf7bc24a9dddbc76f145502412",
+    "bytes": 79830,
+    "basis": "Агентное определение строения молекул по данным ЯМР. Технический отчёт · рисунок со страницы 13, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/nmr-pdf/p017-1.webp",
+    "url": "https://arxiv.org/pdf/2612.28288#page=17",
+    "sha256": "3bb2e08e3dc7f10ef1083ba593e20931d22a833824e5c99ab4fd77591d9a09e5",
+    "bytes": 85008,
+    "basis": "Агентное определение строения молекул по данным ЯМР. Технический отчёт · рисунок со страницы 17, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/nmr-pdf/p018-1.webp",
+    "url": "https://arxiv.org/pdf/2612.28288#page=18",
+    "sha256": "f64b09a70ce39f01bbb74dec5c58e5db5d3a14ef8c16b328c6a9da7f5cb8d73a",
+    "bytes": 101618,
+    "basis": "Агентное определение строения молекул по данным ЯМР. Технический отчёт · рисунок со страницы 18, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/nmr-pdf/p020-1.webp",
+    "url": "https://arxiv.org/pdf/2612.28288#page=20",
+    "sha256": "1adeb386204c839a0300054df9f856e1240109a216b5d8b5de6f402d85d8e226",
+    "bytes": 101390,
+    "basis": "Агентное определение строения молекул по данным ЯМР. Технический отчёт · рисунок со страницы 20, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/speed-limit/fig01.webp",
+    "url": "https://assets.claude.com/a40e627a4f2ed72da55f9c990ea19f56b4e62e6f.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "d83b10346ad810cfee73f2c4ad7d3f88c923891efcfbb389b2a2bbe3e27d5c83",
+    "bytes": 113412,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig01.webp",
+    "url": "https://assets.claude.com/5b585364400f2a236c2013bbdb2f054917f851c4.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "472a160c458169d1069aff0b7a733bc0a439934cfd8a6d20066bd13c7c704cf7",
+    "bytes": 43714,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig02.webp",
+    "url": "https://assets.claude.com/055e1f1fe22ce17394b73a59d576f45e78708e14.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "efb80aaed74b4f94c4e4cad4024083eb9d81ea045540a3312a76bc491d862775",
+    "bytes": 38720,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig03.webp",
+    "url": "https://assets.claude.com/f9d9b81ce7db26d9351be520d019b4b483a79f2f.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "c80ecf295bf3bb7a37bb98788021d86dc2f0403ee763d99cc0a950e2efa905f7",
+    "bytes": 66342,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig04.webp",
+    "url": "https://assets.claude.com/2f715ed8945f9e2d4624ff187900e6ca770e0269.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "275897a14cf59ef911559f99f6d00ed5b1a9dcdb325b34a479a217bcc7473047",
+    "bytes": 38348,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig05.webp",
+    "url": "https://assets.claude.com/b9dff4f94f48214f69bf93cfbae0a8e292d73cdc.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "8c2215f69e85d1387689bf64434b0e22bb8743758b93aab39f823b2921c4dfe8",
+    "bytes": 75030,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig06.webp",
+    "url": "https://assets.claude.com/2e461d0d26829f3f77f91190eb4237c96beff82c.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "f1bb73e11b0ff65134b2df3c97c11347bfef2d0b3e4b5717a697a23d22d868d6",
+    "bytes": 44952,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig07.webp",
+    "url": "https://assets.claude.com/96728bf7db8451d820425463a1de4be13c4f7d1b.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "9377d39d28ee0f259ff764147751cf45e0f7c609674d3d564698348e38dc3c49",
+    "bytes": 37620,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig08.webp",
+    "url": "https://assets.claude.com/79f224d23b035a732cfd4672d32a50572f1af36e.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "75e3671d7cde8b5717396bb7e93a0f349457f82776eb54540e92c51ef87071a8",
+    "bytes": 65470,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig09.webp",
+    "url": "https://assets.claude.com/8c5935924830df1706f91c183614cf65b2649780.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "c3e22001c895e049997f0101af32896e6f95fb639a6fe3d34cb6abf493608b68",
+    "bytes": 65026,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig10.webp",
+    "url": "https://assets.claude.com/16da04048bacfba1c0ed33e868f7a16d9cc3fdf3.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "a52d4c8871fe7460db3384b642b6bccdbfdf87e04f57397123660a7393c45083",
+    "bytes": 77012,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig11.webp",
+    "url": "https://assets.claude.com/a7adaefc21ce07e682bbb0364d2afe1aee9ebb71.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "0cdcd224a315f082c8c52d77d9aab0b3682af239d5f922ad5b9663b0abd3d2f9",
+    "bytes": 32724,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig12.webp",
+    "url": "https://assets.claude.com/d3c1bc99211b4d9b9f23e97c3a105cae2f9a172c.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "f5674e5dad2b3c82de543d4d6a8c27c0e143750690aade0e93d91f92b5a929d7",
+    "bytes": 39698,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig13.webp",
+    "url": "https://assets.claude.com/2dfb9a08c395829879748e93918f9adf7aee4937.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "b62375c6483454ef932b94ba2f8aacfacb963bde1872890518423a8bb8ac08d5",
+    "bytes": 59376,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ai-research/fig14.webp",
+    "url": "https://assets.claude.com/d9d2eb1c6862bb8573871d6aa294656ecef1114b.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "bbbaf3ed7db24e703e3334253b88e18c6b4d52dababa43a445be4baa7a822e12",
+    "bytes": 55448,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/oss-scanner/fig01.webp",
+    "url": "https://assets.claude.com/8a709d3ce6b02152bf2aea21471abec39557876c.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "68ea9f53f64a6bc2f30b1167f81a3460ad92166db9ba8fd9dc2aba842dd59a43",
+    "bytes": 73976,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/oss-scanner/fig02.webp",
+    "url": "https://assets.claude.com/11c3b0e4a25c1783b3379b8b76f0eb8940267f39.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "c0a6f621252f120a4cdc0d6104fc5bfc74520f8f884f4b87dac0f3a83a48bede",
+    "bytes": 54942,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/oss-scanner/fig03.webp",
+    "url": "https://assets.claude.com/f08a4c90c03c9f2dcd587ad21ddb1210648aadde.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "878f1d0dc0d0c6b284ec7af5d14fbce1b627c10b52aeef343c73f7aa6488a0aa",
+    "bytes": 38636,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/oss-scanner/fig04.webp",
+    "url": "https://assets.claude.com/a56cdb296cfe1f7ed1b2ff61eeff4994b0a3df35.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "ced5c7258f4743ecb8b2e6af1d807589bb9b90904e90c06ad4a36d30db11be4f",
+    "bytes": 46820,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/oss-scanner/fig05.webp",
+    "url": "https://assets.claude.com/b3ae57a62051abd2cad0fdace48236b9648c58a7.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "f14c3708cc1602aa77c944f2d9b77080e0ff82be2f9f5a1e58e07ef670eac324",
+    "bytes": 58018,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/oss-scanner/fig06.webp",
+    "url": "https://assets.claude.com/f0e578541f26a786cb217c211583d2cb30d82f79.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "a2afe193fca451a0140d28aa1bde5b1be499cf975b3d2585ca4c79be7d136dcb",
+    "bytes": 47514,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/dark-matter/fig01.webp",
+    "url": "https://assets.claude.com/5d3b28fd28c1701e3a331d08c8f6c0db68c31afd.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "209081c2179e4085c7f8dcbe0bb57e0179d9c219bec57306ee50d126ad890b17",
+    "bytes": 103648,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/dark-matter/fig02.webp",
+    "url": "https://assets.claude.com/d1b8dafd1126c150113988959b808f1f311e7b0c.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "a54abaeefdcd098b7c261fcdcdbb31beb19215987a247db040b485e18ea70e9c",
+    "bytes": 121494,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/dark-matter/fig03.webp",
+    "url": "https://assets.claude.com/c9b7a47f81e6c42ad31439a5f47a8eca0ede24c9.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "d90b2e1f744a2eeb18746ac28dd36a34924e13caab6c8a7058fb0aea81c4c09d",
+    "bytes": 90412,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/dark-matter/fig04.webp",
+    "url": "https://assets.claude.com/d06ebf0a97efc4fc0375a7fd89e7bd0125d3d892.jpg?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "3065f23b9d2e0f811aa25ad62ea792f293dac4d5c1e206fd7d263f67badd80f3",
+    "bytes": 188250,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/flashprove/fig01.webp",
+    "url": "https://assets.claude.com/2bf5a9fb8dc513941fe63df9c8618bab9e4b71d5.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "878152776c8eadfb7dd76ef999dc13a520182cc8c2f25d1aec41d609492d5f2c",
+    "bytes": 26926,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/flashprove/fig02.webp",
+    "url": "https://assets.claude.com/af50e83513aed4eadf94b9aa6691fe99f535cde2.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "1a273e0f96be8f3e9642c29b301aeb10c4712fbdbaf1b1ffc108852a156b8acc",
+    "bytes": 108314,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/flashprove/fig03.webp",
+    "url": "https://assets.claude.com/b5fee6d50db7bec4e85eb29b6bcb0f9813748f66.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "ea7aa450861cd89bd63519ec229cf989a12e82eb7170a47c6a3581e3823addab",
+    "bytes": 96890,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/flashprove/fig04.webp",
+    "url": "https://assets.claude.com/702b765a041e7eb2ed934910bd9ea03f59449e28.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "683ee192f73272e57eadab49c60fedf6bce55cdf0298de49c85c20a440958535",
+    "bytes": 107338,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/flashprove/fig05.webp",
+    "url": "https://assets.claude.com/79c33cd049b61eb0c26f5f6bc7f2d4b3f557d6bf.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "1f8b632f4a783b89aa330a84cec3189f4417de63bfbc0f312b34fa6b7f866337",
+    "bytes": 77222,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/flashprove/fig06.webp",
+    "url": "https://assets.claude.com/d7dd3e7608ba635e2c6648e7e4555a0f7fbd2db7.png?w=2560&q=70&fm=webp&fit=max",
+    "sha256": "5177680e9d0baacbf0a5f4f9ae03e8d9e39b10e828181b536d20f1fd8b67077b",
+    "bytes": 45780,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ms-prompts/fig01.webp",
+    "url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-39.webp",
+    "sha256": "07e8d776991e04e671110a1bcb1c410963f234b0dd7f561c0dc7f96c1d066a6c",
+    "bytes": 19304,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ms-prompts/fig02.webp",
+    "url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-38.webp",
+    "sha256": "26e62126c0ce1667fbdd4f6fffb554338c31028bea82bfc25d909c71daf5ef54",
+    "bytes": 23420,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ms-artex/fig01.webp",
+    "url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-1.jpg",
+    "sha256": "1575d05fb3e996b7f7c81390774c434b72ccfccbf6c91bbeed976ef31e09bff4",
+    "bytes": 125112,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ms-artex/fig02.webp",
+    "url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture2-2.webp",
+    "sha256": "18464c37f4992ed695f376f39f3299a45430cac28926c3c3348fcbc3f86d4c7e",
+    "bytes": 78254,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ms-artex/fig03.webp",
+    "url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture3-2.webp",
+    "sha256": "2108943ad56456e43ca7d86ef5dace2a922e474588f03b92457817505d1c48c7",
+    "bytes": 68302,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ms-artex/fig04.webp",
+    "url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture4.webp",
+    "sha256": "494fe160226549fc51f8b94d6120d90e61c0c39db60dc3bb54a5c441e6cefb1c",
+    "bytes": 105538,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ms-artex/fig05.webp",
+    "url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture5.webp",
+    "sha256": "a56d49ff87ef6ca5c89dd74e474bb918f93ea3efc25dd006edd306d58f84f725",
+    "bytes": 70744,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/u42-agents/fig01.webp",
+    "url": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/word-image-991142-192372-1.png",
+    "sha256": "ebf1ff39087419ae2c25991f55893fe934b3cc36bc0a5ca2fa8b449085ed3b1c",
+    "bytes": 44454,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/u42-agents/fig02.webp",
+    "url": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/word-image-993722-192372-2.png",
+    "sha256": "b48ff14097858f626148008459bd7f446145d42b40dfe0261fa21a150e063682",
+    "bytes": 55028,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/u42-agents/fig03.webp",
+    "url": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/word-image-996005-192372-3.png",
+    "sha256": "2be13e7f560370655ba8347e6fe22f85704801858cf10264c72d755ad7e829e8",
+    "bytes": 136796,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/u42-agents/fig04.webp",
+    "url": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/word-image-999468-192372-4.png",
+    "sha256": "2886c2e3956706e6ce4c661df7703d3374fee92ba623c47c390f6054ba869d6a",
+    "bytes": 56242,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/a5-node/fig01.svg",
+    "url": "https://www.bsi.bund.de/SharedDocs/Bilder/DE/Icons/BSI_6/Bild_8_BSI6.svg?__blob=normal&v=4",
+    "sha256": "09888401e473cfe82421338f15ad231bc61adbd79c3d7a80d60afb0e1d8be581",
+    "bytes": 6124,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/a5-node/fig02.svg",
+    "url": "https://www.bsi.bund.de/SharedDocs/Bilder/DE/Icons/GettyImages_1210146626/Grafik-26-1210146626.svg?__blob=normal&v=2",
+    "sha256": "4a5057d4b56ee778a1d3648a134a5e632327c3887360bf69176f969b8c9f383f",
+    "bytes": 2622,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/a5-node/fig03.svg",
+    "url": "https://www.bsi.bund.de/SharedDocs/Bilder/DE/Icons/BSI_2/Bild_2_BSI2.svg?__blob=normal&v=2",
+    "sha256": "eda16e77e4a67d6bd220780ee6bbe345a59e983ee7d5ffcd22e23c99a80ffe4d",
+    "bytes": 2980,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/a5-node/fig04.svg",
+    "url": "https://www.bsi.bund.de/SharedDocs/Bilder/DE/Icons/GettyImages_1172287189/Grafik-18_1172287189.svg?__blob=normal&v=3",
+    "sha256": "a35c5d78eb5d0131d0fc07a0711f6d623746e7a7fb26410b5620bc251e573669",
+    "bytes": 2802,
+    "basis": "файл со страницы издателя · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/lfm3-dflash2/fig01.webp",
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/15ny7n7-fKa9GctYrUnug.png",
+    "sha256": "52f63a872d094c06fcc768598141cdd7800054a09a167e75231f4a1fb1a511df",
+    "bytes": 84646,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/lfm3-dflash2/fig02.webp",
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/14EsN5ysaZfl255yOdpLV.png",
+    "sha256": "a8300d249fac87ef19671d44561b1c05cffc89a5cfcc45b866c6fd416ec5552c",
+    "bytes": 92182,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/lfm3-dflash2/fig03.webp",
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/gIE3FmKYUdVpOutbE4k3f.png",
+    "sha256": "d3681a0fecc218b008ceac7aaa27a568b4ffe6b8693a5873aff69c5eb013fe47",
+    "bytes": 51794,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/lfm3-dflash2/fig04.webp",
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/QqUUYNlN5WIOkIZ57UFY9.png",
+    "sha256": "589b380af06c320a905005d232049d7a318a25730d422c3fc6559386be2bcb55",
+    "bytes": 59914,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/lfm3-dflash2/fig05.webp",
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/mMy-aK2YDwj1iv8f7E1Zw.png",
+    "sha256": "53cc192f8d7de0b99e3fd28ab01f920ed5d5847fd2d322d05e4d9ae28e9eb49b",
+    "bytes": 50698,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/lfm3-dflash2/fig06.webp",
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/9rURza1vLe_8ZLikNYfgZ.png",
+    "sha256": "17b06fa1e604525cb9eca8e14f398c99cd948e5595c9baeb8c8b30aee8904a72",
+    "bytes": 59372,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/lean-sandbox/fig01.webp",
+    "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/leansandboxescape_figure1_hu_1633e4f758351c86.webp",
+    "sha256": "31633e01230a669ecf3ec32e88148d47e0e3f6219d2cc0627d2f8d64a0a9ddb4",
+    "bytes": 58484,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/lean-sandbox/fig02.webp",
+    "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/leansandboxescape_figure2_hu_1fd4fa3cc1963169.webp",
+    "sha256": "f7ea3a2bece404ab7d79baa2ff3e9917f64e4f87d529b1a145f7e344a1f5a6ea",
+    "bytes": 32388,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/lean-sandbox/fig03.webp",
+    "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/leansandboxescape_figure3_hu_947e0b1fc7886f8d.webp",
+    "sha256": "2c7363b926d1db99c4b6e27081d808c0edcf8c45500f7d6bde77634ce5ddfe8c",
+    "bytes": 39610,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/lean-sandbox/fig04.webp",
+    "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/leansandboxescape_figure4_hu_4ea182b925078854.webp",
+    "sha256": "604197d404a1ed6a1f344f7dbcfc858ed5467859d92ebb68791421596b501838",
+    "bytes": 72306,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/lean-sandbox/fig05.webp",
+    "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/leansandboxescape_figure5_hu_fe4348df825f2c62.webp",
+    "sha256": "7ccb0f080ad0ec6c84e48ff60ed295848290f2dd61795684586119e9ab2b7792",
+    "bytes": 67368,
+    "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
   }
 ]

@@ -31,7 +31,7 @@ text_type: original_analysis_ru
 <!-- read -->
 > **Источники и переводы**
 >
-> - Introducing Claude Opus 5.6 and Claude Sonnet 5.6 · копии нет · Текст прочитан. Право на открытую перепечатку не подтверждено · [на сайте](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+> - [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](../../_documents/originals/claude56/claude56.original.md) · оригинал, перевода пока нет
 <!-- /read -->
 
 21 декабря Anthropic представила Claude Opus 5.6 и Claude Sonnet 5.6. Компания сохранила ставки за токены соответствующих предшественников и выбрала новый Sonnet для бесплатного тарифа на сайте. Для команд разработки особенно полезна оговорка о расходах на выполнение задания в Claude Code.
@@ -77,5 +77,5 @@ text_type: original_analysis_ru
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · копии нет, нужна проверка · [www.anthropic.com](../../_sources/www.anthropic.com.md)
+- [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](../../_documents/originals/claude56/claude56.original.md) · Снимок страницы · [у издателя](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [www.anthropic.com](../../_sources/www.anthropic.com.md)
 <!-- /local-sources -->

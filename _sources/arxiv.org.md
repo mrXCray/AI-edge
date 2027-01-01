@@ -194,6 +194,34 @@ generated_by: domains.py
 | [2609.00638](https://arxiv.org/pdf/2609.00638) | [PDF, 17 стр.](../_documents/originals/apple-match/apple-match.original.pdf) · [Markdown](../_documents/originals/apple-match/apple-match.text.md) | Нет |  | [apple-match](apple-match.md) | 2026-12-27 |
 | [2609.00638](https://arxiv.org/abs/2609.00638) | Нет | Неизвестно | Ссылка на ресурс | [apple-match](apple-match.md) | — |
 | [shop · PDF](https://arxiv.org/pdf/2610.28797) | Нет | Нет | PDF прочитан. Издатель не подтвердил право выложить файл в публичном Git. | [gshop](gshop.md) | 2026-12-27 |
+| [Calliope: сводки об использовании ИИ без векторных представлений](https://arxiv.org/abs/2610.28797) · [файл у автора](https://arxiv.org/pdf/2610.28797) | [PDF](../_documents/originals/gshop-pdf/gshop-pdf.original.pdf) · [Markdown](../_documents/originals/gshop-pdf/gshop-pdf.text.md) | Нет |  | [gshop-pdf](gshop-pdf.md) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=15](https://arxiv.org/pdf/2610.28797#page=15) | [p015-1.webp](../_media/gshop-pdf/p015-1.webp) · [копия 2](../_media/gshop-pdf/p015-2.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=16](https://arxiv.org/pdf/2610.28797#page=16) | [p016-1.webp](../_media/gshop-pdf/p016-1.webp) · [копия 2](../_media/gshop-pdf/p016-2.webp) · [копия 3](../_media/gshop-pdf/p016-3.webp) · [копия 4](../_media/gshop-pdf/p016-4.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=17](https://arxiv.org/pdf/2610.28797#page=17) | [p017-1.webp](../_media/gshop-pdf/p017-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=25](https://arxiv.org/pdf/2610.28797#page=25) | [p025-1.webp](../_media/gshop-pdf/p025-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=26](https://arxiv.org/pdf/2610.28797#page=26) | [p026-1.webp](../_media/gshop-pdf/p026-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=27](https://arxiv.org/pdf/2610.28797#page=27) | [p027-1.webp](../_media/gshop-pdf/p027-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=28](https://arxiv.org/pdf/2610.28797#page=28) | [p028-1.webp](../_media/gshop-pdf/p028-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=29](https://arxiv.org/pdf/2610.28797#page=29) | [p029-1.webp](../_media/gshop-pdf/p029-1.webp) · [копия 2](../_media/gshop-pdf/p029-2.webp) · [копия 3](../_media/gshop-pdf/p029-3.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=30](https://arxiv.org/pdf/2610.28797#page=30) | [p030-1.webp](../_media/gshop-pdf/p030-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=31](https://arxiv.org/pdf/2610.28797#page=31) | [p031-1.webp](../_media/gshop-pdf/p031-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=32](https://arxiv.org/pdf/2610.28797#page=32) | [p032-1.webp](../_media/gshop-pdf/p032-1.webp) · [копия 2](../_media/gshop-pdf/p032-2.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=33](https://arxiv.org/pdf/2610.28797#page=33) | [p033-1.webp](../_media/gshop-pdf/p033-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=34](https://arxiv.org/pdf/2610.28797#page=34) | [p034-1.webp](../_media/gshop-pdf/p034-1.webp) · [копия 2](../_media/gshop-pdf/p034-2.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=35](https://arxiv.org/pdf/2610.28797#page=35) | [p035-1.webp](../_media/gshop-pdf/p035-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=36](https://arxiv.org/pdf/2610.28797#page=36) | [p036-1.webp](../_media/gshop-pdf/p036-1.webp) · [копия 2](../_media/gshop-pdf/p036-2.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=37](https://arxiv.org/pdf/2610.28797#page=37) | [p037-1.webp](../_media/gshop-pdf/p037-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=38](https://arxiv.org/pdf/2610.28797#page=38) | [p038-1.webp](../_media/gshop-pdf/p038-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=8](https://arxiv.org/pdf/2610.28797#page=8) | [p008-1.webp](../_media/gshop-pdf/p008-1.webp) · [копия 2](../_media/gshop-pdf/p008-2.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [gshop-pdf / 2610.28797#page=9](https://arxiv.org/pdf/2610.28797#page=9) | [p009-1.webp](../_media/gshop-pdf/p009-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [nmr-pdf / 2612.28288#page=13](https://arxiv.org/pdf/2612.28288#page=13) | [p013-1.webp](../_media/nmr-pdf/p013-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [nmr-pdf / 2612.28288#page=17](https://arxiv.org/pdf/2612.28288#page=17) | [p017-1.webp](../_media/nmr-pdf/p017-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [nmr-pdf / 2612.28288#page=18](https://arxiv.org/pdf/2612.28288#page=18) | [p018-1.webp](../_media/nmr-pdf/p018-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [nmr-pdf / 2612.28288#page=20](https://arxiv.org/pdf/2612.28288#page=20) | [p020-1.webp](../_media/nmr-pdf/p020-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [nmr-pdf / 2612.28288#page=3](https://arxiv.org/pdf/2612.28288#page=3) | [p003-1.webp](../_media/nmr-pdf/p003-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [nmr-pdf / 2612.28288#page=7](https://arxiv.org/pdf/2612.28288#page=7) | [p007-1.webp](../_media/nmr-pdf/p007-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [nmr-pdf / 2612.28288#page=8](https://arxiv.org/pdf/2612.28288#page=8) | [p008-1.webp](../_media/nmr-pdf/p008-1.webp) | Нет |  | [вложения](../_agent/assets.json) | 2027-01-01 |
+| [Агентное определение строения молекул по данным ЯМР. Технический отчёт](https://arxiv.org/abs/2612.28288) · [файл у автора](https://arxiv.org/pdf/2612.28288) | [PDF](../_documents/originals/nmr-pdf/nmr-pdf.original.pdf) · [Markdown](../_documents/originals/nmr-pdf/nmr-pdf.text.md) | Нет |  | [nmr-pdf](nmr-pdf.md) | 2027-01-01 |
 
 ## Записи массового каталога
 
