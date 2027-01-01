@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Разработчики моделей  
 **Страна или язык** · Китай  
-**Сайты** · [www.kimi.com](https://www.kimi.com)
+**Сайты** · [www.kimi.com](../_sources/www.kimi.com.md)
 
 ## Как читать
 
@@ -29,10 +29,11 @@ generated_by: publishers.py
 | --- | --- | --- |
 | [Moonshot AI (Kimi)](https://www.kimi.com/sitemap.xml) | модели | — |
 
-## В книге · 3
+## В книге · 4
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
+| 2026-12-22 | [Kimi K3.2 Flash: первая быстрая модель семейства](../_sources/kimi32.md) | — |
 | 2026-08-06 | [Технический отчёт о предшествующей версии Kimi K3](../_sources/kimipdf.md) | [Kimi K3.1 Pro и стоимость первого токена на длинном контексте](../articles/2026/kimi.md) |
 | — | [Предшествующая архитектура и документация Kimi K3](../_sources/kimirepo.md) | [Kimi K3.1 Pro и стоимость первого токена на длинном контексте](../articles/2026/kimi.md) |
 | — | [Технические характеристики и ограничения K3.1 Pro](../_sources/k31.md) | [Kimi K3.1 Pro и стоимость первого токена на длинном контексте](../articles/2026/kimi.md)<br>[Как Kimi K3.1 Pro дошла до GitHub Copilot](../articles/2026/copilot.md) |

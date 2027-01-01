@@ -29,8 +29,9 @@ generated_by: publishers.py
 | --- | --- | --- |
 | [Apple Machine Learning Research](https://machinelearning.apple.com/rss.xml) | исследования | — |
 
-## В книге · 1
+## В книге · 2
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
 | 2026-12-21 | [Как совместно обучать генеративный поиск и представления документов](../_sources/apple-match.md) | [Apple и Университет Северной Каролины обучили обе стороны поиска выбирать общие ключевые слова](../articles/2026/apple-match.md) |
+| 2026-12 | [Страница Apple о генеративном поиске It Takes Two to Match](../_sources/apple-match-page.md) | [Apple и Университет Северной Каролины обучили обе стороны поиска выбирать общие ключевые слова](../articles/2026/apple-match.md) |

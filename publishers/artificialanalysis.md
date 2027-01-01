@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Независимые оценщики  
 **Страна или язык** · США  
-**Сайты** · [artificialanalysis.ai](https://artificialanalysis.ai)
+**Сайты** · [artificialanalysis.ai](../_sources/artificialanalysis.ai.md)
 
 ## Как читать
 
@@ -29,6 +29,10 @@ generated_by: publishers.py
 | --- | --- | --- |
 | [Artificial Analysis, статьи](https://artificialanalysis.ai/sitemap.xml) | исследования, модели | — |
 
-## В книге · 0
+## В книге · 3
 
-Отдельных карточек пока нет. Издатель подключён к еженедельному поиску.
+| Дата | Источник | Разборы |
+| --- | --- | --- |
+| 2026-12-24 | [DeepRSI v1.1: исследования ML по 48 часов на задачу](../_sources/deeprsi.md) | — |
+| 2026-12-21 | [Независимый замер Kimi K3.2 Flash](../_sources/kimi32-aa.md) | — |
+| 2026-12-21 | [AA-InboxBench: справится ли модель с чужой почтой три раза подряд](../_sources/inboxbench.md) | — |

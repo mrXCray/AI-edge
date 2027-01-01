@@ -478,13 +478,13 @@ Reply with one line only: the item numbers from MOST fuzzy to MOST crisp, separa
 
 ## Footnotes
 
-01We report on several indicators of progress. Some run through late November or early December, and others end in October. Taken together, they present an accurate picture of the current situation, and we note in the text where we think recent changes may not be entirely reflected in the data yet.
+<sup>1</sup> We report on several indicators of progress. Some run through late November or early December, and others end in October. Taken together, they present an accurate picture of the current situation, and we note in the text where we think recent changes may not be entirely reflected in the data yet.
 
-02We have not paused smaller-scale R&D, subfrontier or experimental pretraining runs, or post-training of existing base models.
+<sup>2</sup> We have not paused smaller-scale R&D, subfrontier or experimental pretraining runs, or post-training of existing base models.
 
-03The spaces we miss accounted for at most about 6% of internal agents’ tokens in any month we rate. This check is imperfect, since it leaves out other tools and work done without agents, but it suggests we are not missing large areas of AI R&D.
+<sup>3</sup> The spaces we miss accounted for at most about 6% of internal agents’ tokens in any month we rate. This check is imperfect, since it leaves out other tools and work done without agents, but it suggests we are not missing large areas of AI R&D.
 
-04About three quarters of our identified work matched one of the 62 subcategories in [Epoch’s taxonomy](https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d). The rest, which include work like maintaining engineering platforms, are left out of Figure 5, but including them would not change the overall pattern.
+<sup>4</sup> About three quarters of our identified work matched one of the 62 subcategories in [Epoch’s taxonomy](https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d). The rest, which include work like maintaining engineering platforms, are left out of Figure 5, but including them would not change the overall pattern.
 
 ## Acknowledgments
 

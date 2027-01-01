@@ -36,7 +36,7 @@ generated_by: publishers.py
 | [Google Research](https://research.google/blog/rss/) | исследования | — |
 | [Google, блог разработчиков](https://developers.googleblog.com/feeds/posts/default/) | модели, продукты и ИТ | в ленте нет дат |
 
-## В книге · 39
+## В книге · 40
 
 | Дата | Источник | Разборы |
 | --- | --- | --- |
@@ -77,5 +77,6 @@ generated_by: publishers.py
 | 2026-09-30 | [Google показала Gemini 4 Argon проверенным защитникам](../_sources/argon.md) | [Google открыла Gemini 4 Argon сначала защитникам и только через две недели остальным](../articles/2026/argon.md) |
 | 2026-09-24 | [Google добавила видеоаватар к Gemini 3.8 Live](../_sources/gemini-38-avatar.md) | [Gemini 3.8 получила голоса на заказ и говорящее лицо, а чужой голос копирует только с записанного согласия](../articles/2026/gemini-voice.md) |
 | 2026-09-23 | [Google выпустила Gemini 3.8 Flash TTS и Flash-Lite TTS](../_sources/gemini-38-tts.md) | [Gemini 3.8 получила голоса на заказ и говорящее лицо, а чужой голос копирует только с записанного согласия](../articles/2026/gemini-voice.md) |
+| 2025-06-25 | [Первый анонс AlphaGenome](../_sources/alphagenome-blog.md) | [AlphaGenome 2 показывает, в каких именно клетках опечатка в ДНК ломает работу гена](../articles/2026/alphagenome2.md) |
 | — | [Руководство Google DeepMind по промптам для Genie 4](../_sources/genie-guide.md) | [Как проверить согласованность интерактивной модели мира](../articles/2026/genie.md) |
 | — | [Демонстрации интерактивной модели мира](../_sources/genie.md) | [Как проверить согласованность интерактивной модели мира](../articles/2026/genie.md) |

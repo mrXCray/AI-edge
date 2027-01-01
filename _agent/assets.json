@@ -18723,8 +18723,8 @@
   {
     "path": "_media/opus56-card/p024-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=24",
-    "sha256": "6bd0b5959b835770381ae8e8d16bef6dcb01d0672f3f0d8a2388032e4c9d784b",
-    "bytes": 5776,
+    "sha256": "80d09193ca3da2b73f390a9247014c536957d2177223279378967bf75c5b39a9",
+    "bytes": 103434,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 24, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
@@ -18827,8 +18827,8 @@
   {
     "path": "_media/opus56-card/p067-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=67",
-    "sha256": "9681f9d7b7d32806530fa9691101c008d05896e05a378688cf1f18c4284dec81",
-    "bytes": 5870,
+    "sha256": "55ee1a889f175ec4830cad57dcc88d329e6713ce4190137ce178af952f2df539",
+    "bytes": 214248,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 67, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
@@ -18907,56 +18907,56 @@
   {
     "path": "_media/opus56-card/p113-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=113",
-    "sha256": "16896f0935f71a401af4ae3458fc7d5b5a63dd64d2a26ccde71f486f8464e38e",
-    "bytes": 33754,
+    "sha256": "aa726fcabfab87e655905faa9e4e76dc9b92d9d4eb9f2dfb4c555d2304a56f9c",
+    "bytes": 82304,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 113, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
   {
     "path": "_media/opus56-card/p123-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=123",
-    "sha256": "c61b85b2ea7f7fb940e1d0265522fa08099916a81708a82b809e0de62c726218",
-    "bytes": 7144,
+    "sha256": "6aa78c7560aca294285d540ff1546e898e2d899a4d0986f3a244144575696bfa",
+    "bytes": 126888,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 123, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
   {
     "path": "_media/opus56-card/p125-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=125",
-    "sha256": "3bd353058e482671a73339b171cf3f416b80cf0c0f47f305060b4615a6ca9689",
-    "bytes": 29192,
+    "sha256": "447307c3166add8482c20abe6fb574b1cb90393180e3ffc061bce1064c4c3481",
+    "bytes": 70946,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 125, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
   {
     "path": "_media/opus56-card/p127-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=127",
-    "sha256": "bb6b369bb205228c71f33da24697b71ae91673ad1936890c6f0d7b554bdecac8",
-    "bytes": 32002,
+    "sha256": "c8500a93418578ca056e4ec62e080e106834fdbc61cfc84fb3fcb608727f17d2",
+    "bytes": 87982,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 127, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
   {
     "path": "_media/opus56-card/p129-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=129",
-    "sha256": "f194952bde4ea277ab58fb527533584845d2283e1f727423462281637376950e",
-    "bytes": 15746,
+    "sha256": "56131c865b0ef3fa20de1ec8ed2041547875e49a951065897a5e916bf3c34c36",
+    "bytes": 136956,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 129, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
   {
     "path": "_media/opus56-card/p130-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=130",
-    "sha256": "d3e33b1a160fd155c7a2d413153fa0665975b3930c605961bb6f8922366b227e",
-    "bytes": 25866,
+    "sha256": "3b1dab52739ec7ddf0f450fdb441370a69847f2bd51f566dfd75e98698524760",
+    "bytes": 61900,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 130, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
   {
     "path": "_media/opus56-card/p131-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=131",
-    "sha256": "212c3f5374a391475ee27926abef3b1ea5c080855c448ff178ff3438a942104b",
-    "bytes": 41246,
+    "sha256": "de099eb45693d0ae638fcded6fd4a5f14618d191eab0937f23db53a331b9d573",
+    "bytes": 99454,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 131, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
@@ -18971,8 +18971,8 @@
   {
     "path": "_media/opus56-card/p133-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=133",
-    "sha256": "306b42f933bfa8962652d3e9a93add5ad75d5aa0cbb762fda6f9b48c4f817961",
-    "bytes": 34348,
+    "sha256": "e9e1723a33df3877ebff3318e30fcfc95a75fa78eb5f63590630d03e6734201b",
+    "bytes": 89492,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 133, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
@@ -19067,8 +19067,8 @@
   {
     "path": "_media/opus56-card/p145-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=145",
-    "sha256": "de4438967357d8c8e12a5908a91c309a8484ee93340a8ad458919b3dec64ba61",
-    "bytes": 24032,
+    "sha256": "1416d3707212819f5b4b34a7bd1fc485f693a0f4939266d2b4effea36171b37f",
+    "bytes": 53862,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 145, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
@@ -19115,16 +19115,16 @@
   {
     "path": "_media/opus56-card/p152-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=152",
-    "sha256": "d0c56b633392d2d68b885d298e94001b7b7ab8ce62d5894fa10b3375f2731da5",
-    "bytes": 27952,
+    "sha256": "6e9636692cfe7386fed16731153511880ea81c6390482af746e95613f0abcb92",
+    "bytes": 61950,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 152, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
   {
     "path": "_media/opus56-card/p153-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=153",
-    "sha256": "66723111c8b42c5e1a0a40f14eead807b8ca9a4169bd293f8c267d9269c4ca78",
-    "bytes": 28724,
+    "sha256": "27546569e6135cd56cd1292852799f8e276048f42e546c06663320d9b88aac01",
+    "bytes": 64100,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 153, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
@@ -19171,8 +19171,8 @@
   {
     "path": "_media/opus56-card/p159-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=159",
-    "sha256": "1b1b064b939ffeccd68be85be38544c13ae605efd9bb30b04c07592c1eb41e58",
-    "bytes": 23778,
+    "sha256": "888c2ad23ea855d8bb764ce8352b05829ccb6deb91b6f97fbaa234a662866c70",
+    "bytes": 61118,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 159, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
@@ -19259,8 +19259,8 @@
   {
     "path": "_media/opus56-card/p179-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=179",
-    "sha256": "737cb91cba88b1d508f433655eddeaf89e127c49448ac62538b16cce8c42e8d3",
-    "bytes": 14762,
+    "sha256": "c12d7d826bc0fe0f195d39392cc87b4190348e6a2e002ef51b04728eee895945",
+    "bytes": 109818,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 179, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
@@ -19323,40 +19323,40 @@
   {
     "path": "_media/opus56-card/p201-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=201",
-    "sha256": "d2cf91966bcb51ce82d24edfcd3065b846af2fbcf2586061fab310e4b8c13717",
-    "bytes": 33802,
+    "sha256": "b0417f9228872af8976433ce6fc21e00b21f42314fee3cf7b0feb68df4c86f28",
+    "bytes": 83160,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 201, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
   {
     "path": "_media/opus56-card/p202-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=202",
-    "sha256": "01cd26dc667de9afc2cb987114b48cc6cfec7c48cd09c53ff0b91b6583fa296b",
-    "bytes": 35840,
+    "sha256": "bb05df45bcaf7045a77c5d6aef3536895fc9f033bb8e4417936290552f308a0b",
+    "bytes": 81268,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 202, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
   {
     "path": "_media/opus56-card/p205-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=205",
-    "sha256": "bebf2992a8e22c2628d4bfff4017646246374f834e450203ab5a10510afdf1e1",
-    "bytes": 31870,
+    "sha256": "6d12315b5944e2cacc1a8c87e1fe48effd2a900635592602b3b0f661889dfd70",
+    "bytes": 77954,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 205, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
   {
     "path": "_media/opus56-card/p210-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=210",
-    "sha256": "b010ef8472ddb0ddd21a1cec918b00059e89d481131b197643a84e43eb93aff2",
-    "bytes": 7462,
+    "sha256": "a21ef1e211b2704e13e4a3d9ae5874f7783a3cdc75e94ab37a608c7c014cd6f1",
+    "bytes": 57976,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 210, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
   {
     "path": "_media/opus56-card/p212-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=212",
-    "sha256": "f45a909aabcf675bdfde871d4a6c65b280b16affdf1b6ed94f1f9d115ce3c5ea",
-    "bytes": 43254,
+    "sha256": "5042bbbbe39619b419a5dda493172ba04e3ea104d02853363530d4eb0e01bc2f",
+    "bytes": 104674,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 212, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
@@ -19379,16 +19379,16 @@
   {
     "path": "_media/opus56-card/p216-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=216",
-    "sha256": "ba9a4564ad92c17117ccb348b537777337fd3a5ea2c85e92571df8c5b92b4787",
-    "bytes": 9352,
+    "sha256": "bfa1a8a69f0ace577706ce31439f7beadd555515d62fa44047dbe355867d168e",
+    "bytes": 105828,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 216, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
   {
     "path": "_media/opus56-card/p217-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=217",
-    "sha256": "528415c678bec1544f5f7ff307fe69d292451377e0777728e72945666377b0bb",
-    "bytes": 9232,
+    "sha256": "7857497592cabeb348b89971f4b4a7e444fd60af5df1621b25bb08670b0b0620",
+    "bytes": 95414,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 217, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
@@ -19611,8 +19611,8 @@
   {
     "path": "_media/opus56-card/p264-1.webp",
     "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card#page=264",
-    "sha256": "d346f1214705a40117c24db89ba7b085da753b325ec94392424d4056f362faae",
-    "bytes": 6792,
+    "sha256": "07da57f336a5b92c41d6afc8b1f76faf4d5ac9efd302a6491559ad87a24622ef",
+    "bytes": 113448,
     "basis": "Системная карточка Claude Opus 5.6 и Sonnet 5.6 · рисунок со страницы 264, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   },
@@ -22478,6 +22478,630 @@
     "sha256": "7ccb0f080ad0ec6c84e48ff60ed295848290f2dd61795684586119e9ab2b7792",
     "bytes": 67368,
     "basis": "файл со страницы издателя, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-align/most-severe-behaviors-observed.webp",
+    "url": "https://metr.org/assets/images/anthropic-alignment-assessment/most-severe-behaviors-observed.png",
+    "sha256": "45e2667aa40d179f03d1f508d6a4be35437f155cecc5c7f12e5f274f3c76591b",
+    "bytes": 104466,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/metr-control/rid-adjacent-behavior-example.svg",
+    "url": "https://metr.org/assets/images/anthropic-control-assessment/rid-adjacent-behavior-example.svg",
+    "sha256": "c97a7d8aa4eb84a6c129aba7b7de0cc79384d1dd1c37f8ab10322228c6025ad2",
+    "bytes": 212657,
+    "basis": "рисунок со страницы · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/tm-reward/fig01.webp",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "sha256": "5fb8f3a78e0d0451033086306ab7c40da1ef8e6495165a1f3822af7307cbecb3",
+    "bytes": 75936,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/tm-reward/fig02.webp",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "sha256": "833ebc928336a43d444c3aa49bfdecb0e164eae0bee17a1aeb8d7eb77f42d7d0",
+    "bytes": 121970,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/tm-reward/fig04.webp",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "sha256": "a547c03be1b4a77fa4a6ce123b6a699f57226965d815937dc454b77ebe01e798",
+    "bytes": 88974,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/tm-reward/fig05.webp",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "sha256": "97121470180ebb28825d0c20d3b7d8b2668b3c36f12cf3becbba1dcca3024e4f",
+    "bytes": 110460,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/tm-reward/fig06.webp",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "sha256": "15507c71619e70d5e9cdec37c8196600789a667f53b219660113cd7626ca6d38",
+    "bytes": 154110,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/tm-reward/fig07.webp",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "sha256": "83ca7a30897f86fe2548b8008cb40d5bd411dc0491f39151369eed776cff7c0a",
+    "bytes": 101612,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/tm-reward/fig08.webp",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "sha256": "b96c1ed50164fe13744ce0568cb25d16d9f862f1fc7a7d3bd5396c8fec57d93b",
+    "bytes": 179272,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/tm-reward/fig09.webp",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "sha256": "365c188c754fe7b380defd797917a31bb0d851736b0a979b1aa31d83d00f8019",
+    "bytes": 61840,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int5mini/fig01.webp",
+    "url": "https://www.primeintellect.ai/blog/pretraining-intellect-5-mini",
+    "sha256": "ae9785f740a64acfff529dcaa1a0a7ba559ec62faae2dbd86d47c11aa69339a4",
+    "bytes": 87734,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int5mini/fig02.webp",
+    "url": "https://www.primeintellect.ai/blog/pretraining-intellect-5-mini",
+    "sha256": "cd62b2d3b3c8c4a6a42fa7edfa8d0fa31f9e71701c31ed28bfd591fd50cc819e",
+    "bytes": 245768,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int5mini/fig03.webp",
+    "url": "https://www.primeintellect.ai/blog/pretraining-intellect-5-mini",
+    "sha256": "f48cfcab04d6d0180f086ba68461b1935f2d729bbd3781eff35d9c8b833f9974",
+    "bytes": 142780,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int5mini/fig04.webp",
+    "url": "https://www.primeintellect.ai/blog/pretraining-intellect-5-mini",
+    "sha256": "c08950d5800c919382e2d8389351674ca9bbdc81ad70b2f7801459e4e8d29c85",
+    "bytes": 81258,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int5mini/fig05.webp",
+    "url": "https://www.primeintellect.ai/blog/pretraining-intellect-5-mini",
+    "sha256": "33916af5a937f8f18cad5ed181ad493049eec2f606a99faeebcc7b9befbffb98",
+    "bytes": 165284,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int5mini/fig06.webp",
+    "url": "https://www.primeintellect.ai/blog/pretraining-intellect-5-mini",
+    "sha256": "e17cf4995ac352b6262fddf4e5b5833b707438a247586481b437d81a00db7b05",
+    "bytes": 63036,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int5mini/fig07.webp",
+    "url": "https://www.primeintellect.ai/blog/pretraining-intellect-5-mini",
+    "sha256": "0177bd860c1a6ce7a98c4cd4eb82791e62d8a29c376edb7ea3f39f7bdcd9406b",
+    "bytes": 139960,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int5mini/fig08.webp",
+    "url": "https://www.primeintellect.ai/blog/pretraining-intellect-5-mini",
+    "sha256": "5cb9ed9ae8f680882eb69e00e47490183589365983d39295cf453230bb222236",
+    "bytes": 290302,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4/fig01.webp",
+    "url": "https://www.primeintellect.ai/blog/intellect-4",
+    "sha256": "13e4cd84fa5c7b01ad97ff65f036f2b73bb55036d3a5b2db664d7bb9280f620d",
+    "bytes": 69166,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4/fig02.webp",
+    "url": "https://www.primeintellect.ai/blog/intellect-4",
+    "sha256": "65808b325f9a59d4109bffcb1c46f9f02257b29d7ce1bbad14d028f7db2d8616",
+    "bytes": 43560,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4/fig03.webp",
+    "url": "https://www.primeintellect.ai/blog/intellect-4",
+    "sha256": "3322a0c6e0e0085936d79581ab8a711680c4629635a1089e5a7605c43e252794",
+    "bytes": 74634,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p001-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=1",
+    "sha256": "81529312a6692ff3099c345900e14bd93f3a1107888db1867a5637be549a5e5f",
+    "bytes": 37230,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 1, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p003-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=3",
+    "sha256": "487e443e984044b13569a8f417c3dfeb1c69b92e50ecef3519acbc5d9d073ea9",
+    "bytes": 18190,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 3, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p005-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=5",
+    "sha256": "838bbdd127352954200b61ef8998dad2de047692df1b4ed1f248215a53627e70",
+    "bytes": 19058,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 5, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p005-2.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=5",
+    "sha256": "803eafc819bd3bdc42afe3e0e16dabbc99964cd57e270d88b7f0a5dbac448793",
+    "bytes": 16744,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 5, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p010-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=10",
+    "sha256": "3b72439bc2107681c3ea75d4dd0313cfb99f0b43d634766920208bb79a18f42a",
+    "bytes": 18650,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 10, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p010-2.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=10",
+    "sha256": "5ba0e609e0592cf3daf2637f9dd4a837fa3a4fa65cf7916d4d125271963fd769",
+    "bytes": 16934,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 10, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p012-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=12",
+    "sha256": "a9177315b4b0181e168a62ffee35fc17e8672960d222bad6d12d11dcc65d2cba",
+    "bytes": 17282,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 12, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p014-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=14",
+    "sha256": "e6297a1eb46eb5421153514755fb72cd2e37c98375aea1e24c45c0f1b3cb8bbe",
+    "bytes": 35714,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 14, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p014-2.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=14",
+    "sha256": "a98341d8fd60f83cad49202ec2e9498bc31b98161a4a61ebae49df6f79922bad",
+    "bytes": 41310,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 14, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p016-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=16",
+    "sha256": "954770c74013e18d8b0c0f617be638274ba087208e811a10d7049aec78e9a1c5",
+    "bytes": 64224,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 16, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p022-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=22",
+    "sha256": "cccf0d9dff4965d12d9f13a14a40a9814780ea4523da4fd017439371942240f1",
+    "bytes": 7244,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 22, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p022-2.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=22",
+    "sha256": "320070d31151e1b231e2f5fb75c9cba65eb9eb739ca747c416a123911cb4702e",
+    "bytes": 3300,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 22, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p023-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=23",
+    "sha256": "cd32898cc4d4b60eeb95144098345e340473e3f7fc9251005a261df2458d0120",
+    "bytes": 25798,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 23, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p026-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=26",
+    "sha256": "bc18b6cb576b6e87a0bf59f462bba1638e5c63e1f9d9cea4f53f05f6d76f5f93",
+    "bytes": 10980,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 26, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p038-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=38",
+    "sha256": "c21d2a8ea00fd9ac67931bd2f22faf465ddedd1b8aa3021a680d8f29e99fe1d0",
+    "bytes": 11886,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 38, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p038-2.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=38",
+    "sha256": "620bc3a9f64ddc1a0a4dce90ca83acf280af322715f1fc3b03ba19e4a9e6a6f0",
+    "bytes": 9370,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 38, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p039-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=39",
+    "sha256": "d73e950d44d61c8fb292358121de9250de1694e5d113c59b88217ed174fdbe83",
+    "bytes": 14270,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 39, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p039-2.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=39",
+    "sha256": "647aa574c3afc7e608f98534ed052d13c17640e601b0ad900a63a8cbda8347dc",
+    "bytes": 10904,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 39, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p039-3.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=39",
+    "sha256": "d03ef8f1671fc57c00c70b6cc9a87a1098e20ddf9d934f8b6751b17ca9bb08af",
+    "bytes": 16022,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 39, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p041-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=41",
+    "sha256": "d88e045143681562538626a57914d62a095e38d912b014b5597acc8fbcd81bb2",
+    "bytes": 17584,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 41, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p045-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=45",
+    "sha256": "0ec5f28f242cf3b9368aa9a8aecefb11c106a764bcb551729b010c9cfe5996d2",
+    "bytes": 3446,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 45, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p047-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=47",
+    "sha256": "636a8adf30dfde0b51117f658018bd2337c11472726b35028e3a858f1f7ea29a",
+    "bytes": 27580,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 47, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p048-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=48",
+    "sha256": "cbfead7a510680de8ee022db8f321f8bf4970e80fafd6f2286c43f7a0ad8fcfe",
+    "bytes": 8732,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 48, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p049-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=49",
+    "sha256": "308c73eefc13498c81b14758cd130d75cc0afc580c3b32ecddebf054a84de10f",
+    "bytes": 29590,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 49, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p049-2.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=49",
+    "sha256": "69caa9002d34fb1c6daeded266f15f8f6ba95d6ebad84cae50fc4b56f6b208d1",
+    "bytes": 3526,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 49, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p050-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=50",
+    "sha256": "a6afb586c26cb80611c39304eb648a87bcd48d07ff2b1890f3f5f8b14186329d",
+    "bytes": 45448,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 50, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p051-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=51",
+    "sha256": "ff47165b7c1bb5e541f3e973cac92124f19a6d25bb0e47693735d93c5b3364db",
+    "bytes": 61628,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 51, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p052-1.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=52",
+    "sha256": "fd8af3b9955b23a82b002b6bce27250b5ef100ff02fb361599f5d577f854fe7c",
+    "bytes": 4600,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 52, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/int4-report/p052-2.webp",
+    "url": "https://www.primeintellect.ai/papers/intellect-4.pdf#page=52",
+    "sha256": "1852cbfb147388a90fe717ac4222c6bda692dcdd29543800103700026df717f1",
+    "bytes": 9446,
+    "basis": "INTELLECT-4. Технический отчёт · рисунок со страницы 52, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/kimi32/fig01.webp",
+    "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp",
+    "sha256": "59808fa4dce31d1affb1ba4029961fe3b4bfc163f52d06c70f8abe506c2d26ec",
+    "bytes": 216490,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/kimi32/fig02.webp",
+    "url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/8732454a-2fb2-4495-ad95-64cd40ce03cc.webp",
+    "sha256": "b5dcdcbab1d02cd5b32328806af671bc72cf1c972a2e7c280be355ec4920fadf",
+    "bytes": 15298,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/kimi32-aa/fig01.webp",
+    "url": "https://cdn.sanity.io/images/6vfeftx9/articles/843883dbf2c34e3cec50bb9065814fe0b14356b7-2464x1036.png?w=1200&auto=format",
+    "sha256": "514c269de621d39ab800a96404342abbe1de7c5543c40da171e7ef2cda98cfb2",
+    "bytes": 83406,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/kimi32-aa/fig02.webp",
+    "url": "https://cdn.sanity.io/images/6vfeftx9/articles/f50046405dc767884a9c8c5abfd9fa628f3e09fe-2464x2000.png?w=1200&auto=format",
+    "sha256": "0d6f1c5797552f14938df37914990951fce00ad2427f29acda67b247d1b0385f",
+    "bytes": 159620,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/kimi32-aa/fig03.webp",
+    "url": "https://cdn.sanity.io/images/6vfeftx9/articles/d4b803459e02aaa9fe9539f1e34972243ddef6c9-2464x2048.png?w=1200&auto=format",
+    "sha256": "5c1675603b9d79fe0e3d3dfa19cc455da17f49b8fa3be05a0e556f70f9c162f7",
+    "bytes": 165234,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/kimi32-aa/fig04.webp",
+    "url": "https://cdn.sanity.io/images/6vfeftx9/articles/b4c4e0f75f8c3e42353a18a15adcb320783d90ab-2464x3124.png?w=1200&auto=format",
+    "sha256": "ce46d3b1f283cf4b4601d622cbfed7bbefe064d58a84b4ceb4c5a891d2e93400",
+    "bytes": 256972,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/deeprsi/fig01.webp",
+    "url": "https://cdn.sanity.io/images/6vfeftx9/articles/700aac1991b4c7c06cf29ac74fe64af574c04967-2464x2001.png?w=1200&auto=format",
+    "sha256": "6bdfdbffa88be6b1a54e11a847188fbbbb1d4acf52646fba633731308f604c1c",
+    "bytes": 114634,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/deeprsi/fig02.webp",
+    "url": "https://cdn.sanity.io/images/6vfeftx9/articles/4a35e932479e18f22d086925c2285c13d1db6947-2464x900.png?w=1200&auto=format",
+    "sha256": "6c7b6e181f0becb96f5322d65d3132b3cb8b1d1de6920bd1b57d57acbca05c05",
+    "bytes": 54282,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/deeprsi/fig03.webp",
+    "url": "https://cdn.sanity.io/images/6vfeftx9/articles/e3071f8c06e2739fe93ebf37883b0805ad49f096-2464x1136.png?w=1200&auto=format",
+    "sha256": "8e5191dd40a0c3387878db67bbfc31946a2cf0268820b204810a480086976898",
+    "bytes": 54158,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/deeprsi/fig04.webp",
+    "url": "https://cdn.sanity.io/images/6vfeftx9/articles/54ae5ffd28ed4a00e4d52551f458a56d0950e8eb-2464x1894.png?w=1200&auto=format",
+    "sha256": "0682ba11ec0148d6b7d25da0f9131379bbd21c91940c85dd5d4837fd1879e10e",
+    "bytes": 156978,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/inboxbench/fig01.webp",
+    "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
+    "sha256": "050cd52ffb57d79dd993feae54e3142cb970402f0a68a83b9bb0170c8244fc84",
+    "bytes": 90216,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/inboxbench/fig02.webp",
+    "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
+    "sha256": "b639d2a175baa4185e117d3a0fd614a3fc6b4bc28c2731403a1888ec678a2655",
+    "bytes": 90682,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/inboxbench/fig03.webp",
+    "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
+    "sha256": "68aaaeed356d2a0858f35772910981c959ff09c0f7f1972c48f473052d2a0e79",
+    "bytes": 114126,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/inboxbench/fig04.webp",
+    "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
+    "sha256": "e37469f988974a1bb5f9e2f6624509435febac7ee0e835ad0b5bddab0ce9bbcf",
+    "bytes": 103904,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/inboxbench/fig05.webp",
+    "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
+    "sha256": "e9f41bf347d9606c0cf71cf6c70fc65d3ed3f368d6e8b6670fbc1df0cd3f03e9",
+    "bytes": 121862,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/inboxbench/fig06.webp",
+    "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
+    "sha256": "13752fe66d9086374bb44048065640871cb19b33ac6938366ac7ac128d944a8e",
+    "bytes": 137808,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/inboxbench/fig07.webp",
+    "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
+    "sha256": "ac176c1f78db51f64f748d2d049cd3f6cff4d9ecc526ae26d6ca2a050743ad48",
+    "bytes": 224150,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/inboxbench/fig08.webp",
+    "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
+    "sha256": "b70a4b7b4d679b3a36f595244cc9c27041cccd262a1cfa364d0c11cbb5b0b976",
+    "bytes": 72882,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/inboxbench/fig09.webp",
+    "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
+    "sha256": "3887f7c1f2b9015aee1e6d61accd1781d9ac86988dff7a0dbaab0f0b073eb686",
+    "bytes": 173648,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/inboxbench/fig10.webp",
+    "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
+    "sha256": "45c7717a46ea57d71fb8232525b69ab803c2e811e1bcd18b8c04ff6bd28e5b09",
+    "bytes": 118806,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/inboxbench/fig11.webp",
+    "url": "https://artificialanalysis.ai/articles/aa-inboxbench",
+    "sha256": "21fc8fe8c945f22beb26522e8d2e0692bb502e6ff2c49a45a0b06f6e32091838",
+    "bytes": 105158,
+    "basis": "снимок графика со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ling33/fig01.webp",
+    "url": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*4QxcQrBlTiAAAAAAQXAAAAgAemJ7AQ/original",
+    "sha256": "7a663f51fdda6461721742d85a1eb797f8b0c2e6067622c1a3a6b95d99e9b1aa",
+    "bytes": 19920,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ling33/fig02.webp",
+    "url": "https://intranetproxy.alipay.com/skylark/lark/0/2026/png/308395/1798190782380-c6befff7-c0ee-49b1-bfc3-4b1b821a5cff.png",
+    "sha256": "5149251d8cc706f00726f9766fc36664dbd8ddef9215f3f86f118556f8b9e035",
+    "bytes": 79546,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/ling33/fig03.webp",
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/65d6aba7dee9f442f8ea7ded/N2klVniZjhw4hYyYGe42S.png",
+    "sha256": "e0e2ca51a5a218499664ce188c7a15cf29ec83465e5e4e22897ad97c6c39df3d",
+    "bytes": 174788,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/embgemma2-hf/fig01.webp",
+    "url": "https://ai.google.dev/gemma/images/embeddinggemma2_banner.png",
+    "sha256": "a7956496d5982e89e46071db406de241bbbbea064167ca9a3ea1bf702cdb1525",
+    "bytes": 31326,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/timestral-hf/fig01.webp",
+    "url": "https://huggingface.co/mistralai/Timestral-209M/resolve/main/timestral-hourglass.png",
+    "sha256": "2a98ce4e346b89d6f4a054543ba6300d70de66163bdf60e257a1c28ce840909a",
+    "bytes": 1280,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/timestral-hf/fig02.webp",
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/6a883eae29d17c41f6dbdfd4/FoDdgcwd64Zwg4L29FShg.png",
+    "sha256": "dcd4c528b640cc8f99f6a6ef50c2c00cacd0047ee13c0387925866f0a84e2ba7",
+    "bytes": 176752,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/alphagenome-blog/fig01.webp",
+    "url": "https://lh3.googleusercontent.com/T3o3tze7lwqmp5QwIKSujpZTtKpKEXu_cLD59W2rYHlnIESVvcDAUlaS5LrYkqHciA9RNdPSLafTZ2KPSuUzZ8M_kKOIZSxR38vGbCWWDPML_BgcJ_I=w1440-h810-n-nu",
+    "sha256": "226927dcf9b245fdb5992340d1b4c8f1110992c253906d7b8b976116c5ad72e1",
+    "bytes": 29834,
+    "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
   }
 ]

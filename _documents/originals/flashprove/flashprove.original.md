@@ -1,4 +1,4 @@
-# **Progress on FlashProve:**New features and improved efficiency
+# **Progress on FlashProve:** New features and improved efficiency
 
 Published Dec 17, 2026
 
@@ -76,113 +76,14 @@ We discuss the effect of quantization in [Section 3](https://www.anthropic.com/r
 
 The table below shows the prover's speed (in tokens per second per H100), batch size (how many requests share one proof), how much a client downloads once and per proof, and the verifier's time for Llama 4 Maverick. We use this model for comparison with the previous release of FlashProve; this release supports a broad class of models, as discussed in [Section 4](https://www.anthropic.com/research/progress-on-flashprove#4-architecture-hiding).
 
-**Variant**
-
-**Request length**
-
-**Tok/sec per H100**
-
-**Slower than vLLM prefill**
-
-**Batch size**
-
-**One-time download**
-
-**Proof size**
-
-**Verifier time**
-
-Previous release (4-bit)
-
-1k
-
-110
-
-94–170x
-
-1
-
-6.5 MB
-
-19 MB
-
-21 s
-
-Fast (10-bit)
-
-1k
-
-3,680
-
-3–5x
-
-344
-
-6 MB
-
-23 MB
-
-0.3 s
-
-128k
-
-430
-
-18–24x
-
-1
-
-11 MB
-
-47 MB
-
-0.9 s
-
-Arch. hiding (12-bit)
-
-1k
-
-2,900
-
-4–7x
-
-288
-
-7 MB
-
-24 MB
-
-0.3 s
-
-128k
-
-321
-
-24–33x
-
-1
-
-9 MB
-
-45 MB
-
-0.7 s
-
-bf16
-
-1k
-
-852
-
-12–22x
-
-104
-
-15 MB
-
-24 MB
-
-0.6 s
+| Variant | Request length | Tok/sec per H100 | Slower than vLLM prefill | Batch size | One-time download | Proof size | Verifier time |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Previous release (4-bit) | 1k | 110 | 94–170x | 1 | 6.5 MB | 19 MB | 21 s |
+| Fast (10-bit) | 1k | 3,680 | 3–5x | 344 | 6 MB | 23 MB | 0.3 s |
+| Fast (10-bit) | 128k | 430 | 18–24x | 1 | 11 MB | 47 MB | 0.9 s |
+| Arch. hiding (12-bit) | 1k | 2,900 | 4–7x | 288 | 7 MB | 24 MB | 0.3 s |
+| Arch. hiding (12-bit) | 128k | 321 | 24–33x | 1 | 9 MB | 45 MB | 0.7 s |
+| bf16 | 1k | 852 | 12–22x | 104 | 15 MB | 24 MB | 0.6 s |
 
 Performance benchmarks for each variant on Llama 4 Maverick, compared to the previous release of FlashProve.
 
@@ -215,7 +116,7 @@ We now take whole replies from vLLM, either greedy or sampled from a seed fixed 
 
 Our previous release, like much prior work on zero-knowledge proofs of inference ([zkLLM](https://arxiv.org/abs/2404.16109), [zkGPT](https://home.cse.ust.hk/~kaichen/papers/zkgpt-security25.pdf)), proved only integer-quantized models, whereas models in production typically run in floating point. This difference is part of a broader distinction between **native inference**, the computation performed by the provider's inference engine (e.g., vLLM) when it generates a reply, and **proved inference**, the computation that a proof certifies. Ideally, the two would coincide, but they differ both because of floating-point versus integer representations, and because of subtle nondeterminism in GPU arithmetic.
 
-It is possible to account for this mismatch. For example, [VerInf handles it](https://github.com/JamesPetrie/VerInf/blob/main/paper.pdf\) with an integer proof that bounds how much of a floating-point deployment's output a committed integer model leaves unexplained. This release of FlashProve takes the same approach. Below, we discuss this gap, how it manifests in our proof system variants, and why the resulting guarantees are meaningful.
+It is possible to account for this mismatch. For example, [VerInf handles it](https://github.com/JamesPetrie/VerInf/blob/main/paper.pdf) with an integer proof that bounds how much of a floating-point deployment's output a committed integer model leaves unexplained. This release of FlashProve takes the same approach. Below, we discuss this gap, how it manifests in our proof system variants, and why the resulting guarantees are meaningful.
 
 ### Nondeterminism in inference
 
@@ -411,14 +312,14 @@ More immediately, a valuable direction is building production systems for provab
 
 ## Footnotes
 
-01There are pathological choices of weights that would let any greedily decoded token stream pass. We assume some external check attaches weight commitments to real models to prevent this.
+<sup>1</sup> There are pathological choices of weights that would let any greedily decoded token stream pass. We assume some external check attaches weight commitments to real models to prevent this.
 
-02We note one peculiarity: one curve goes up, as the bf16 variant is faster at 16k than at 8k (534 vs. 374 tokens/sec). This is because it trades exactness for speed in long mode. In short mode, each attention score follows our exact-sum rule ([Section 3](https://www.anthropic.com/research/progress-on-flashprove#3-native-inference-vs-proved-inference)), and the prover commits to every score. In long mode, there are too many scores for that, so we round each product in a score to a fixed precision, which lets us use a cheaper proof that does not commit to any individual score. In a small test, we saw no loss in accuracy, but the two modes compute slightly different functions, and long-mode proofs are larger (about 45 MB instead of 24 MB).
+<sup>2</sup> We note one peculiarity: one curve goes up, as the bf16 variant is faster at 16k than at 8k (534 vs. 374 tokens/sec). This is because it trades exactness for speed in long mode. In short mode, each attention score follows our exact-sum rule ([Section 3](https://www.anthropic.com/research/progress-on-flashprove#3-native-inference-vs-proved-inference)), and the prover commits to every score. In long mode, there are too many scores for that, so we round each product in a score to a fixed precision, which lets us use a cheaper proof that does not commit to any individual score. In a small test, we saw no loss in accuracy, but the two modes compute slightly different functions, and long-mode proofs are larger (about 45 MB instead of 24 MB).
 
-03We discuss two metrics, the L∞ norm and DiFR. We care most about the likelihood of each token, given a fixed sampling seed, under normal types of nondeterminism (the [fixed-seed sampling likelihood](https://arxiv.org/abs/2511.02620)). [DiFR](https://arxiv.org/abs/2511.20621) is a cheap proxy for this that we can prove. But DiFR is zero wherever the two computations pick the same token, which they do at most positions, so it takes many samples to tell variants apart. The L∞ distance uses the whole distribution at every position, so it varies more smoothly and, in our experience, needs fewer samples.
+<sup>3</sup> We discuss two metrics, the L∞ norm and DiFR. We care most about the likelihood of each token, given a fixed sampling seed, under normal types of nondeterminism (the [fixed-seed sampling likelihood](https://arxiv.org/abs/2511.02620)). [DiFR](https://arxiv.org/abs/2511.20621) is a cheap proxy for this that we can prove. But DiFR is zero wherever the two computations pick the same token, which they do at most positions, so it takes many samples to tell variants apart. The L∞ distance uses the whole distribution at every position, so it varies more smoothly and, in our experience, needs fewer samples.
 
-04OpenAI's report on GPT-4, for example, states that it “contains no further details about the architecture (including model size),” citing “the competitive landscape and the safety implications of large-scale models” [ [Ope23]](https://cdn.openai.com/papers/gpt-4.pdf). When researchers recovered the width of gpt-3.5-turbo through its API, the number was withheld at OpenAI's request, and OpenAI and Google changed their APIs to defend against the attack [ [CPD+24]](https://arxiv.org/abs/2403.06634).
+<sup>4</sup> OpenAI's report on GPT-4, for example, states that it “contains no further details about the architecture (including model size),” citing “the competitive landscape and the safety implications of large-scale models” [ [Ope23]](https://cdn.openai.com/papers/gpt-4.pdf). When researchers recovered the width of gpt-3.5-turbo through its API, the number was withheld at OpenAI's request, and OpenAI and Google changed their APIs to defend against the attack [ [CPD+24]](https://arxiv.org/abs/2403.06634).
 
-05Our verifier is a small virtual machine, which lets one program serve all variants without too much code duplication. Each key also includes a generated description of the verifier side of the protocol, which is sent in the clear.
+<sup>5</sup> Our verifier is a small virtual machine, which lets one program serve all variants without too much code duplication. Each key also includes a generated description of the verifier side of the protocol, which is sent in the clear.
 
-06The Fiat–Shamir audit must also cover the Lean definition of the IOPs, their parameters, and the generator that compiles them into verifier programs. So far, AI agents have scanned only parts of these and found no break.
+<sup>6</sup> The Fiat–Shamir audit must also cover the Lean definition of the IOPs, their parameters, and the generator that compiles them into verifier programs. So far, AI agents have scanned only parts of these and found no break.

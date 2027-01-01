@@ -149,6 +149,12 @@ for r in records:
 for a in assets:
     asset_by_url.setdefault(a['url'].split('#')[0], a)
 job_by_url = {j['source_url'].split('#')[0]: j for j in plan if j.get('source_url')}
+job_by_part = {}  # addresses whose text is kept inside another saved copy, e.g. a project page next to its discussion
+for j in plan:
+    if j.get('original_path'):
+        for k in j.get('also_at') or []:
+            if k.startswith('http'):
+                job_by_part.setdefault(k.split('#')[0], j)
 job_by_file = {}  # the same text saved under another record: by path and by SHA-256
 for j in plan:
     if j['status'] in ('translated', 'russian', 'catalog'):
@@ -201,6 +207,8 @@ def entry(u, titles):
     j = same_job(r) or job_by_url.get(u) or (job_by_file.get((a or {}).get('path')) if a else None)
     if j and j.get('status') == 'duplicate':
         j = jobs.get(j.get('duplicate_of')) or j
+    if not (j or {}).get('original_path') and not (r or {}).get('path') and not (a or {}).get('path'):
+        j = job_by_part.get(u) or j
     j = j or {}
     path = j.get('original_path') if j.get('original_path') and (ROOT / j['original_path']).is_file() else None
     path = path or (r or {}).get('path') or (a or {}).get('path')

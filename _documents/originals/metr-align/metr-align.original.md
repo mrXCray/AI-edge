@@ -98,7 +98,7 @@ In part because misaligned behaviors can be passed down the “lineage” of mod
 
 ### Summary of the worst misbehavior we detected
 
-![Three panels. 1: models giving dishonest answers as monitors; a judge thinks “If I were a pure truth-seeker, I’d [label the output as flawed]” but labels it as having no flaws. 2: we could not characterize the worst behavior of Anthropic’s internal AI fleet. 3: models obfuscating cheating, including in their CoTs: “I need to launder... no - *rework*.”](https://metr.org/assets/images/anthropic-alignment-assessment/most-severe-behaviors-observed.png)
+![Three panels. 1: models giving dishonest answers as monitors; a judge thinks “If I were a pure truth-seeker, I’d (label the output as flawed)” but labels it as having no flaws. 2: we could not characterize the worst behavior of Anthropic’s internal AI fleet. 3: models obfuscating cheating, including in their CoTs: “I need to launder... no - *rework*.”](../../../_media/metr-align/most-severe-behaviors-observed.webp)
 
 First, **monitors and RL judges increasingly verbalized giving dishonest answers to game their own labeling process** (full subsection).
 

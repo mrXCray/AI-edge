@@ -18,3 +18,4 @@ generated_by: domains.py
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
 | [CyberScoop: АНБ США торопит с переходом на постквантовое шифрование](https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/) | [Снимок страницы](../_documents/originals/nsa-cyberscoop/nsa-cyberscoop.original.md) · [Перевод](../_documents/originals/nsa-cyberscoop/nsa-cyberscoop.ru.md) | Нет | Полный текст | [nsa-cyberscoop](nsa-cyberscoop.md) | 2026-12-25 |
+| [Ivanti отключила облако ITSM после автоматизированной атаки](https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/) | [Снимок страницы](../_documents/originals/ivanti-news/ivanti-news.original.md) | Нет | Полнота не проверена | [ivanti-news](ivanti-news.md) | 2027-01-01 |

@@ -101,6 +101,7 @@ def known_copies(records, assets, jobs):
     for j in jobs:
         if j.get('original_path') and (ROOT / j['original_path']).is_file():
             have.add(j['source_url'].split('#')[0])
+            have.update(u.split('#')[0] for u in j.get('also_at') or [] if u.startswith('http'))  # kept in the same file
     return set().union(*map(same_work, have)) if have else have
 
 

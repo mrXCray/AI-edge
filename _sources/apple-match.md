@@ -35,5 +35,5 @@ Runpeng Dai, Kaili Huang, Changsung Kang, Ciya Liao · 2026-12-21 · en
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [machinelearning.apple.com](machinelearning.apple.com.md)
+[arxiv.org](arxiv.org.md) · [machinelearning.apple.com](machinelearning.apple.com.md) · [Снимок · Страница Apple о генеративном поиске It Takes Two to Match](../_documents/originals/apple-match-page/apple-match-page.original.md)
 <!-- /source-ledger -->

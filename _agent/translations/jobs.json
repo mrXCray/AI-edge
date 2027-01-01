@@ -11548,53 +11548,51 @@
     },
     {
       "id": "metr-align",
-      "status": "ready",
+      "status": "review",
       "source_card": "_sources/metr-align.md",
       "language": "en",
       "original_title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
       "source_date": "2026-12-22",
       "source_url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
       "original_path": "_documents/originals/metr-align/metr-align.original.md",
-      "sha256": "32840a494c126e9abb1f4566c85d21aa16905c2cef788b4388b94e399ca41555",
+      "sha256": "2f2d3035bdf83825f6568710bdae10f6777a4d4cf30c0f14594077b677160e85",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": "_translations/inbox/metr-align.ru.md",
+      "delivery": null,
       "destination": "_documents/originals/metr-align/metr-align.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
       "original_check": {
-        "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
         "checked": "2027-01-01"
-      },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      }
     },
     {
       "id": "metr-control",
-      "status": "ready",
+      "status": "review",
       "source_card": "_sources/metr-control.md",
       "language": "en",
       "original_title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
       "source_date": "2026-12-22",
       "source_url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "original_path": "_documents/originals/metr-control/metr-control.original.md",
-      "sha256": "2c146642af3e42019c13d6a285a4e576ea6a557ae28b757be172b0dcef5f3d9e",
+      "sha256": "e8440d567c3a9fd465c5ba2d9559a27f02317a772030a4c4ee05bce44074b963",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": "_translations/inbox/metr-control.ru.md",
+      "delivery": null,
       "destination": "_documents/originals/metr-control/metr-control.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "original_check": {
-        "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
         "checked": "2027-01-01"
-      },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      }
     },
     {
       "id": "metr-ergo",
@@ -12112,28 +12110,27 @@
     },
     {
       "id": "speed-limit",
-      "status": "ready",
+      "status": "review",
       "source_card": "_sources/speed-limit.md",
       "language": "en",
       "original_title": "Piloting a speed limit on AI self-improvement",
       "source_date": "2026-12-21",
       "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
       "original_path": "_documents/originals/speed-limit/speed-limit.original.md",
-      "sha256": "a0e01d845e086aeb35b1c15b8292b847d2a8d3843a0b34789a743003ff2806ca",
+      "sha256": "aac428260640514a1bbe94be55fa19016265cc448d370aaefafdac78ef43de24",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": "_translations/inbox/speed-limit.ru.md",
+      "delivery": null,
       "destination": "_documents/originals/speed-limit/speed-limit.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/news/piloting-a-speed-limit",
       "original_check": {
-        "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
         "checked": "2027-01-01"
-      },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      }
     },
     {
       "id": "m8-policy",
@@ -12166,28 +12163,27 @@
     },
     {
       "id": "constitution-post",
-      "status": "ready",
+      "status": "review",
       "source_card": "_sources/constitution-post.md",
       "language": "en",
       "original_title": "Updating Claude’s constitution",
       "source_date": "2026-12-21",
       "source_url": "https://www.anthropic.com/news/updating-claudes-constitution",
       "original_path": "_documents/originals/constitution-post/constitution-post.original.md",
-      "sha256": "805ad8735a77e9f64b8cf44e872259623fb5c9e467e22c7ad16f080a55501d0d",
+      "sha256": "33037d0a65c63886beac6c6af95c41ceb7bf1905d33add421e78e4b29f7f25ec",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": "_translations/inbox/constitution-post.ru.md",
+      "delivery": null,
       "destination": "_documents/originals/constitution-post/constitution-post.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/news/updating-claudes-constitution",
       "original_check": {
-        "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
         "checked": "2027-01-01"
-      },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      }
     },
     {
       "id": "constitution-v2",
@@ -12216,78 +12212,75 @@
     },
     {
       "id": "ai-research",
-      "status": "ready",
+      "status": "review",
       "source_card": "_sources/ai-research.md",
       "language": "en",
       "original_title": "How AI is changing AI research",
       "source_date": "2026-12-21",
       "source_url": "https://www.anthropic.com/research/ai-changing-ai-research",
       "original_path": "_documents/originals/ai-research/ai-research.original.md",
-      "sha256": "2ae7fce85527c249f484423f3e656a7852ffc65082254d89166511eb13882361",
+      "sha256": "94d7acf3128f7465d4a94651efb784b316de55788014557c65ae26018971b905",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": "_translations/inbox/ai-research.ru.md",
+      "delivery": null,
       "destination": "_documents/originals/ai-research/ai-research.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/research/ai-changing-ai-research",
       "original_check": {
-        "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
         "checked": "2027-01-01"
-      },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      }
     },
     {
       "id": "oss-scanner",
-      "status": "ready",
+      "status": "review",
       "source_card": "_sources/oss-scanner.md",
       "language": "en",
       "original_title": "OSS Scanner: Early results and updates",
       "source_date": "2026-12-22",
       "source_url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
       "original_path": "_documents/originals/oss-scanner/oss-scanner.original.md",
-      "sha256": "f54ee709043ca0f80427b42065a5d76358bc81629ef10f61e359ad73b8c7a749",
+      "sha256": "bf54440150045dd8bde9d2d149b7011acc8ea3115b8bc3a1425dbbcebc71597f",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": "_translations/inbox/oss-scanner.ru.md",
+      "delivery": null,
       "destination": "_documents/originals/oss-scanner/oss-scanner.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/research/oss-scanner-dec-2026",
       "original_check": {
-        "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
         "checked": "2027-01-01"
-      },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      }
     },
     {
       "id": "golden-library",
-      "status": "ready",
+      "status": "review",
       "source_card": "_sources/golden-library.md",
       "language": "en",
       "original_title": "Tools for building a golden library for all of mathematics",
       "source_date": "2026-12-23",
       "source_url": "https://www.anthropic.com/research/tools-for-a-golden-library",
       "original_path": "_documents/originals/golden-library/golden-library.original.md",
-      "sha256": "a15d7e720c7809ed1653dceadfb0e4a566ec2950bb599d8972c7b5fca08b7194",
+      "sha256": "d325fc46e2df022dce80903d63d427b39a02efb8613f5cebd92de4e10c5c1eb6",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": "_translations/inbox/golden-library.ru.md",
+      "delivery": null,
       "destination": "_documents/originals/golden-library/golden-library.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/research/tools-for-a-golden-library",
       "original_check": {
-        "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
         "checked": "2027-01-01"
-      },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      }
     },
     {
       "id": "dark-matter",
@@ -12316,28 +12309,27 @@
     },
     {
       "id": "flashprove",
-      "status": "ready",
+      "status": "review",
       "source_card": "_sources/flashprove.md",
       "language": "en",
       "original_title": "Progress on FlashProve: New features and improved efficiency",
       "source_date": "2026-12-17",
       "source_url": "https://www.anthropic.com/research/progress-on-flashprove",
       "original_path": "_documents/originals/flashprove/flashprove.original.md",
-      "sha256": "44cd51fa82cd23d2c1de4ff83582ff1fe625af73b533c6f02b664b981a62f7c3",
+      "sha256": "af09f9bc3fa830012fc89d0db4f13b91e8a14a21f11e9d19191ff0577f61fd18",
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": "_translations/inbox/flashprove.ru.md",
+      "delivery": null,
       "destination": "_documents/originals/flashprove/flashprove.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/research/progress-on-flashprove",
       "original_check": {
-        "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
         "checked": "2027-01-01"
-      },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      }
     },
     {
       "id": "ms-prompts",
@@ -12617,6 +12609,560 @@
         "checked": "2027-01-01"
       },
       "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+    },
+    {
+      "id": "tm-reward",
+      "status": "review",
+      "source_card": "_sources/tm-reward.md",
+      "language": "en",
+      "original_title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "source_date": "2026-12-23",
+      "source_url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "original_path": "_documents/originals/tm-reward/tm-reward.original.md",
+      "sha256": "b312ba49c53187594749d765f7a5c903fa7224d77bdc6e6f79fda43018f6fe37",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/tm-reward/tm-reward.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:34:32+00:00",
+      "retrieved_from": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа графиков перенесены в таблицы.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "int5mini",
+      "status": "review",
+      "source_card": "_sources/int5mini.md",
+      "language": "en",
+      "original_title": "INTELLECT-5-mini: Automating Pretraining Research",
+      "source_date": "2026-12-22",
+      "source_url": "https://www.primeintellect.ai/blog/pretraining-intellect-5-mini",
+      "original_path": "_documents/originals/int5mini/int5mini.original.md",
+      "sha256": "9340b79ebf43e2ec8c77b0decbcd50087a32e9886eade8d897040b7047ba4cc8",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/int5mini/int5mini.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:35:47+00:00",
+      "retrieved_from": "https://www.primeintellect.ai/blog/pretraining-intellect-5-mini",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа графиков перенесены в таблицы.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "int4",
+      "status": "review",
+      "source_card": "_sources/int4.md",
+      "language": "en",
+      "original_title": "INTELLECT-4",
+      "source_date": "2026-12-18",
+      "source_url": "https://www.primeintellect.ai/blog/intellect-4",
+      "original_path": "_documents/originals/int4/int4.original.md",
+      "sha256": "4cf79769064263e10193281431b25b45594627b261cc33ee8067b5330611b07d",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/int4/int4.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:35:46+00:00",
+      "retrieved_from": "https://www.primeintellect.ai/blog/intellect-4",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа графиков перенесены в таблицы.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "int4-report",
+      "status": "review",
+      "source_card": "_sources/int4-report.md",
+      "language": "en",
+      "original_title": "INTELLECT-4 Technical Report",
+      "source_date": "2026-12-18",
+      "source_url": "https://www.primeintellect.ai/papers/intellect-4.pdf",
+      "original_path": "_documents/originals/int4-report/int4-report.original.pdf",
+      "sha256": "8d0f6b8512154cb39aaa07fb07a41a3f7db147be4a896f9143d9a4db88dd9a05",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/int4-report/int4-report.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:43:06+00:00",
+      "retrieved_from": "https://www.primeintellect.ai/papers/intellect-4.pdf",
+      "original_check": {
+        "verdict": "pending",
+        "note": "PDF целиком, 53 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Рисунки сохранены отдельно",
+        "checked": "2027-01-01"
+      },
+      "pages": 53,
+      "text_path": "_documents/originals/int4-report/int4-report.text.md"
+    },
+    {
+      "id": "kimi32",
+      "status": "review",
+      "source_card": "_sources/kimi32.md",
+      "language": "en",
+      "original_title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+      "source_date": "2026-12-22",
+      "source_url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "original_path": "_documents/originals/kimi32/kimi32.original.md",
+      "sha256": "d43082f4a20adaa7a835e55bca5a2f45eb590edb15604508e5dde743b09f8df0",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/kimi32/kimi32.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:35:47+00:00",
+      "retrieved_from": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "kimi32-aa",
+      "status": "review",
+      "source_card": "_sources/kimi32-aa.md",
+      "language": "en",
+      "original_title": "Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge work",
+      "source_date": "2026-12-21",
+      "source_url": "https://artificialanalysis.ai/articles/kimi-k3-2-flash",
+      "original_path": "_documents/originals/kimi32-aa/kimi32-aa.original.md",
+      "sha256": "4e797e22a472f222215e8ce86d61861c83714480be8d01b64c839760b7a40ce0",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/kimi32-aa/kimi32-aa.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:35:13+00:00",
+      "retrieved_from": "https://artificialanalysis.ai/articles/kimi-k3-2-flash",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "deeprsi",
+      "status": "review",
+      "source_card": "_sources/deeprsi.md",
+      "language": "en",
+      "original_title": "DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons",
+      "source_date": "2026-12-24",
+      "source_url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+      "original_path": "_documents/originals/deeprsi/deeprsi.original.md",
+      "sha256": "7b4eff5fde28e230ed7efe154d24e827fc97263a205385911f245eb7561c0357",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/deeprsi/deeprsi.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:34:32+00:00",
+      "retrieved_from": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "inboxbench",
+      "status": "review",
+      "source_card": "_sources/inboxbench.md",
+      "language": "en",
+      "original_title": "AA-InboxBench: can a model handle a busy inbox consistently?",
+      "source_date": "2026-12-21",
+      "source_url": "https://artificialanalysis.ai/articles/aa-inboxbench",
+      "original_path": "_documents/originals/inboxbench/inboxbench.original.md",
+      "sha256": "c477e79f080e547bf8057b7e88b496c9460b723d3832e5930a4566a74f5d55dc",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/inboxbench/inboxbench.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:34:32+00:00",
+      "retrieved_from": "https://artificialanalysis.ai/articles/aa-inboxbench",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа графиков перенесены в таблицы.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "ling33",
+      "status": "review",
+      "source_card": "_sources/ling33.md",
+      "language": "en",
+      "original_title": "Ling-3.3-flash",
+      "source_date": "2026-12-24",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "original_path": "_documents/originals/ling33/ling33.original.md",
+      "sha256": "2def9594a4000a5a37bc7cc71c5050f44cc2f9880ea447ff7e5773dbf66ba52b",
+      "also_at": [
+        "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/ling33/ling33.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:34:47+00:00",
+      "retrieved_from": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Карточка модели целиком, без служебной шапки и значков. Рисунки сохранены отдельно.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "lyra",
+      "status": "review",
+      "source_card": "_sources/lyra.md",
+      "language": "en",
+      "original_title": "Lyra-326M-Instruct",
+      "source_date": "2026-12-02",
+      "source_url": "https://huggingface.co/luka0x12/Lyra-326M-Instruct",
+      "original_path": "_documents/originals/lyra/lyra.original.md",
+      "sha256": "fb5d8311a70a0161e96d224c626b52355eddd15ef75b52185f3d3900a896b92e",
+      "also_at": [
+        "https://huggingface.co/luka0x12/Lyra-326M-Instruct/raw/main/README.md"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/lyra/lyra.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:35:46+00:00",
+      "retrieved_from": "https://huggingface.co/luka0x12/Lyra-326M-Instruct/raw/main/README.md",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Карточка модели целиком, без служебной шапки и значков.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "lyra-rts",
+      "status": "review",
+      "source_card": "_sources/lyra-rts.md",
+      "language": "sr",
+      "original_title": "Млади програмер из Србије развио сопствени језички модел на кућној графичкој картици",
+      "source_date": "2026-12-27",
+      "source_url": "https://www.rts.rs/magazin/tehnologija/6116030/cyber-luka-jezicki-model-kucna-graficka-kartica.html",
+      "original_path": "_documents/originals/lyra-rts/lyra-rts.original.md",
+      "sha256": "9008e302f4a5bb3f5a49ceaae9cffafa61c329410424a0bdf939c1098044a2a7",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/lyra-rts/lyra-rts.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:34:33+00:00",
+      "retrieved_from": "https://www.rts.rs/magazin/tehnologija/6116030/cyber-luka-jezicki-model-kucna-graficka-kartica.html",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "ivanti-expel",
+      "status": "review",
+      "source_card": "_sources/ivanti-expel.md",
+      "language": "en",
+      "original_title": "Ivanti ITSM cloud incident: Entra app access via shared secrets",
+      "source_date": "2026-12-22",
+      "source_url": "https://expel.com/blog/ivanti-itsm-incident-entra-app-access/",
+      "original_path": "_documents/originals/ivanti-expel/ivanti-expel.original.md",
+      "sha256": "97285da24b2d8bd1c51af4e25614246b6b31e6230159e37b19cb229a323ebc5b",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/ivanti-expel/ivanti-expel.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:34:34+00:00",
+      "retrieved_from": "https://expel.com/blog/ivanti-itsm-incident-entra-app-access/",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Списки сетевых адресов и точные запросы нападавших не перенесены.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "ivanti-news",
+      "status": "review",
+      "source_card": "_sources/ivanti-news.md",
+      "language": "en",
+      "original_title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+      "source_date": "2026-12-22",
+      "source_url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+      "original_path": "_documents/originals/ivanti-news/ivanti-news.original.md",
+      "sha256": "0b3d246ac3f88ef8dd4a6ad44bc1a3af485918c206f259ca24f2434407dfffc2",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/ivanti-news/ivanti-news.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:34:32+00:00",
+      "retrieved_from": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "orlando-news",
+      "status": "review",
+      "source_card": "_sources/orlando-news.md",
+      "language": "en",
+      "original_title": "US hospital group Orlando Health believes it has contained an AI attack",
+      "source_date": "2026-12-26",
+      "source_url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+      "original_path": "_documents/originals/orlando-news/orlando-news.original.md",
+      "sha256": "ef8f77835399d22c9c40d15805808171a213d96b1f63bc1b5f5351eaf9d86cc1",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/orlando-news/orlando-news.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:35:14+00:00",
+      "retrieved_from": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "csirt-it",
+      "status": "review",
+      "source_card": "_sources/csirt-it.md",
+      "language": "it",
+      "original_title": "Agenti di IA: potenziali rischi per gli ambienti di sviluppo software e l’integrità del codice sorgente",
+      "source_date": "2026-12-17",
+      "source_url": "https://www.acn.gov.it/portale/w/agenti-di-ia-potenziali-rischi-per-gli-ambienti-di-sviluppo-software-e-l-integrita-del-codice-sorgente",
+      "original_path": "_documents/originals/csirt-it/csirt-it.original.md",
+      "sha256": "c2ea82f40bcff0c4d95af4115e80978a2bdce87b1bde962a3a263b7b14970f25",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/csirt-it/csirt-it.ru.md",
+      "articles": [],
+      "retrieved_at": "2027-01-01T12:37:09+00:00",
+      "retrieved_from": "https://www.acn.gov.it/portale/w/agenti-di-ia-potenziali-rischi-per-gli-ambienti-di-sviluppo-software-e-l-integrita-del-codice-sorgente",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "apple-match-page",
+      "status": "review",
+      "source_card": "_sources/apple-match-page.md",
+      "language": "en",
+      "original_title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+      "source_date": "2026-12",
+      "source_url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "original_path": "_documents/originals/apple-match-page/apple-match-page.original.md",
+      "sha256": "023c7d896d093b370ad257c95fa8f41f73e575092e89bd0109a1593e2e7372a8",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/apple-match-page/apple-match-page.ru.md",
+      "articles": [
+        "articles/2026/apple-match.md"
+      ],
+      "retrieved_at": "2027-01-01T12:33:30+00:00",
+      "retrieved_from": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "deslop-hf",
+      "status": "review",
+      "source_card": "_sources/deslop-hf.md",
+      "language": "en",
+      "original_title": "Qwen3-4B de-slop v4",
+      "source_date": "2026",
+      "source_url": "https://huggingface.co/erikkannike/qwen3-4b-deslop-v4",
+      "original_path": "_documents/originals/deslop-hf/deslop-hf.original.md",
+      "sha256": "eb62ef38d00aa09b0ef093ff5e406b8e3dfc2a255dc1c27bdb1a80d7897da2ac",
+      "also_at": [
+        "https://huggingface.co/erikkannike/qwen3-4b-deslop-v4/raw/main/README.md"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/deslop-hf/deslop-hf.ru.md",
+      "articles": [
+        "articles/2026/deslop.md"
+      ],
+      "retrieved_at": "2027-01-01T12:33:29+00:00",
+      "retrieved_from": "https://huggingface.co/erikkannike/qwen3-4b-deslop-v4/raw/main/README.md",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Карточка модели целиком, без служебной шапки и значков.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "embgemma2-hf",
+      "status": "review",
+      "source_card": "_sources/embgemma2-hf.md",
+      "language": "en",
+      "original_title": "EmbeddingGemma 2 model card",
+      "source_date": "2026",
+      "source_url": "https://huggingface.co/google/embeddinggemma-2",
+      "original_path": "_documents/originals/embgemma2-hf/embgemma2-hf.original.md",
+      "sha256": "da201e4fc17ec556e2a2764cfe791b7b2ccb7d1a1b35f3c0970ad5ab47f90529",
+      "also_at": [
+        "https://huggingface.co/google/embeddinggemma-2/raw/main/README.md"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/embgemma2-hf/embgemma2-hf.ru.md",
+      "articles": [
+        "articles/2026/embeddinggemma2.md"
+      ],
+      "retrieved_at": "2027-01-01T12:33:29+00:00",
+      "retrieved_from": "https://huggingface.co/google/embeddinggemma-2/raw/main/README.md",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Карточка модели целиком, без служебной шапки и значков. Рисунки сохранены отдельно.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "timestral-hf",
+      "status": "review",
+      "source_card": "_sources/timestral-hf.md",
+      "language": "en",
+      "original_title": "Timestral-209M",
+      "source_date": "2026",
+      "source_url": "https://huggingface.co/mistralai/Timestral-209M",
+      "original_path": "_documents/originals/timestral-hf/timestral-hf.original.md",
+      "sha256": "ccc48ddbc821fbd79dc53d86a4f3ef26fd0272786172fcfd3008d792544dec6c",
+      "also_at": [
+        "https://huggingface.co/mistralai/Timestral-209M/raw/main/README.md"
+      ],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/timestral-hf/timestral-hf.ru.md",
+      "articles": [
+        "articles/2026/timestral.md"
+      ],
+      "retrieved_at": "2027-01-01T12:33:29+00:00",
+      "retrieved_from": "https://huggingface.co/mistralai/Timestral-209M/raw/main/README.md",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Карточка модели целиком, без служебной шапки и значков. Рисунки сохранены отдельно.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "alphagenome-blog",
+      "status": "review",
+      "source_card": "_sources/alphagenome-blog.md",
+      "language": "en",
+      "original_title": "AlphaGenome: AI for better understanding the genome",
+      "source_date": "2025-06-25",
+      "source_url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
+      "original_path": "_documents/originals/alphagenome-blog/alphagenome-blog.original.md",
+      "sha256": "4180ff071262440b3d63862e0043724042343bb09a76274fac8818ddd432ca84",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/alphagenome-blog/alphagenome-blog.ru.md",
+      "articles": [
+        "articles/2026/alphagenome2.md"
+      ],
+      "retrieved_at": "2027-01-01T12:33:30+00:00",
+      "retrieved_from": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "stillwet-home",
+      "status": "review",
+      "source_card": "_sources/stillwet-home.md",
+      "language": "en",
+      "original_title": "Still Wet",
+      "source_date": "2027-01-01",
+      "source_url": "https://stillwet.art/",
+      "original_path": "_documents/originals/stillwet-home/stillwet-home.original.md",
+      "sha256": "0afaf991edaa850a6228ec4a920b57f7bab406005bb76228eca958a715977dbb",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/stillwet-home/stillwet-home.ru.md",
+      "articles": [
+        "articles/2026/stillwet.md"
+      ],
+      "retrieved_at": "2027-01-01T12:33:30+00:00",
+      "retrieved_from": "https://stillwet.art/",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "checked": "2027-01-01"
+      }
+    },
+    {
+      "id": "tinybrains-home",
+      "status": "review",
+      "source_card": "_sources/tinybrains-home.md",
+      "language": "en",
+      "original_title": "TinyBrains",
+      "source_date": "2027-01-01",
+      "source_url": "https://tinybrains.dev",
+      "original_path": "_documents/originals/tinybrains-home/tinybrains-home.original.md",
+      "sha256": "d21f85cb2497dccec7008f80f5dd36718ca40061961d8aa58a44c98683513e7e",
+      "also_at": [],
+      "existing_translation": null,
+      "existing_scope": null,
+      "delivery": null,
+      "destination": "_documents/originals/tinybrains-home/tinybrains-home.ru.md",
+      "articles": [
+        "articles/2026/tinybrains.md"
+      ],
+      "retrieved_at": "2027-01-01T12:33:30+00:00",
+      "retrieved_from": "https://tinybrains.dev",
+      "original_check": {
+        "verdict": "pending",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Имена участников не перенесены.",
+        "checked": "2027-01-01"
+      }
     }
   ]
 }

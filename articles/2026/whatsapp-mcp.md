@@ -27,10 +27,9 @@ text_type: original_analysis_ru
 2026-10-18 · проект · [2026-W42](../../weeks/2026-W42.md) · [Проекты сообщества](../../topics/07.md) · [Безопасность и управление рисками](../../topics/05.md)
 
 <!-- read -->
-> **Источники и переводы**
+> **Читать полностью**
 >
 > - [WhatsApp MCP: поиск по своей переписке через ассистента](../../_documents/originals/whatsapp-mcp/whatsapp-mcp.ru.md) · перевод с английского · 9 мин · [оригинал](../../_documents/originals/whatsapp-mcp/whatsapp-mcp.original.md)
-> - item · копии нет · адрес не сохранялся · [на сайте](https://news.ycombinator.com/item?id=50145715)
 <!-- /read -->
 
 18 октября 2026 года разработчик под именем zoozla показал WhatsApp MCP. Он подключает личную переписку к Claude, ChatGPT, Grok или Gemini. Можно спросить, где форма для школьной экскурсии, и получить сообщение из родительского чата.

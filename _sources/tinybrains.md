@@ -35,5 +35,5 @@ codetiger · TinyBrains · en · 2026-09-20
 <!-- source-ledger -->
 ## Копии и доступ
 
-[news.ycombinator.com](news.ycombinator.com.md) · [tinybrains.dev](tinybrains.dev.md) · [Снимок · TinyBrains: соревнование маленьких нейросетей в стратегических играх](../_documents/originals/tinybrains/tinybrains.original.md) · [Перевод](../_documents/originals/tinybrains/tinybrains.ru.md)
+[news.ycombinator.com](news.ycombinator.com.md) · [tinybrains.dev](tinybrains.dev.md) · [Снимок · TinyBrains: соревнование маленьких нейросетей в стратегических играх](../_documents/originals/tinybrains/tinybrains.original.md) · [Перевод](../_documents/originals/tinybrains/tinybrains.ru.md) · [Снимок · TinyBrains: главная страница соревнования](../_documents/originals/tinybrains-home/tinybrains-home.original.md)
 <!-- /source-ledger -->

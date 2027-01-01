@@ -430,13 +430,13 @@ Much of the case for auto-formalization in the age of AI is already being made b
 
 ## Footnotes
 
-01 Lean’s kernel has had soundness bugs; one was fixed four hours after it was discovered. This matters little: Lean now has many independent kernels, one of them formally verified, and a proof can be run through several of them, so an exploit would have to hit undiscovered bugs in all of them at once. See [“…and the proof is checked in Lean”](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/) on the Xena project blog.
+<sup>1</sup> Lean’s kernel has had soundness bugs; one was fixed four hours after it was discovered. This matters little: Lean now has many independent kernels, one of them formally verified, and a proof can be run through several of them, so an exploit would have to hit undiscovered bugs in all of them at once. See [“…and the proof is checked in Lean”](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/) on the Xena project blog.
 
-02 In Lean, a proof which cannot be finished is filled with a placeholder command: “sorry.”
+<sup>2</sup> In Lean, a proof which cannot be finished is filled with a placeholder command: “sorry.”
 
-03 Anthropic funds Tau Ceti through the [AI for Science program](https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions).
+<sup>3</sup> Anthropic funds Tau Ceti through the [AI for Science program](https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions).
 
-04Our audit of our own release has zero confirmed critical or major errors. However, this should be taken with a grain of salt, given that our method iterates until all suspected errors are eliminated.
+<sup>4</sup> Our audit of our own release has zero confirmed critical or major errors. However, this should be taken with a grain of salt, given that our method iterates until all suspected errors are eliminated.
 
 ## Acknowledgments
 

@@ -129,10 +129,10 @@ We built OSS Scanner to support maintainers in keeping open-source software secu
 
 ## Footnotes
 
-01Before April, a small group of Anthropic employees manually sent a handful of vulnerability reports to maintainers as a side project.
+<sup>1</sup> Before April, a small group of Anthropic employees manually sent a handful of vulnerability reports to maintainers as a side project.
 
-02We calculate patch rate by dividing the total number of publicly fixed reports by the total we reported. We identify fixes through report IDs cited in commits or releases, or by matching code changes to our reports.
+<sup>2</sup> We calculate patch rate by dividing the total number of publicly fixed reports by the total we reported. We identify fixes through report IDs cited in commits or releases, or by matching code changes to our reports.
 
-03To meet the bar for our CVD process, an issue must be a real vulnerability with security impact that hasn't already been publicly reported and isn't a duplicate of one we’ve already sent.
+<sup>3</sup> To meet the bar for our CVD process, an issue must be a real vulnerability with security impact that hasn't already been publicly reported and isn't a duplicate of one we’ve already sent.
 
-04This includes the cost for reports still in progress and notifications about risks in dependencies.
+<sup>4</sup> This includes the cost for reports still in progress and notifications about risks in dependencies.

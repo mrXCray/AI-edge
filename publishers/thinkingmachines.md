@@ -15,7 +15,7 @@ generated_by: publishers.py
 
 **Вид** · Разработчики моделей  
 **Страна или язык** · США  
-**Сайты** · [thinkingmachines.ai](https://thinkingmachines.ai)
+**Сайты** · [thinkingmachines.ai](../_sources/thinkingmachines.ai.md)
 
 ## Как читать
 
@@ -29,6 +29,8 @@ generated_by: publishers.py
 | --- | --- | --- |
 | [Thinking Machines Lab](https://thinkingmachines.ai/sitemap.xml) | исследования, модели | — |
 
-## В книге · 0
+## В книге · 1
 
-Отдельных карточек пока нет. Издатель подключён к еженедельному поиску.
+| Дата | Источник | Разборы |
+| --- | --- | --- |
+| 2026-12-23 | [Как Thinking Machines отучала Inkling 2 гнаться за наградой](../_sources/tm-reward.md) | — |
