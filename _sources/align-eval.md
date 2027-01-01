@@ -28,5 +28,5 @@ Anthropic · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[alignment.anthropic.com](alignment.anthropic.com.md) · [Снимок · align-eval](../_documents/originals/align-eval/align-eval.original.md)
+[alignment.anthropic.com](alignment.anthropic.com.md) · [Снимок · align-eval](../_documents/originals/align-eval/align-eval.original.md) · [Перевод](../_documents/originals/align-eval/align-eval.ru.md)
 <!-- /source-ledger -->

@@ -27,5 +27,5 @@ OpenAI · en · 2026-12-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · ada-worlds](../_documents/originals/ada-worlds/ada-worlds.original.md)
+[openai.com](openai.com.md) · [Снимок · ada-worlds](../_documents/originals/ada-worlds/ada-worlds.original.md) · [Перевод](../_documents/originals/ada-worlds/ada-worlds.ru.md)
 <!-- /source-ledger -->

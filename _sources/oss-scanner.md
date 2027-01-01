@@ -28,5 +28,5 @@ Anthropic · en · 2026-12-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [Снимок · oss-scanner](../_documents/originals/oss-scanner/oss-scanner.original.md)
+[www.anthropic.com](www.anthropic.com.md) · [Снимок · oss-scanner](../_documents/originals/oss-scanner/oss-scanner.original.md) · [Перевод](../_documents/originals/oss-scanner/oss-scanner.ru.md)
 <!-- /source-ledger -->

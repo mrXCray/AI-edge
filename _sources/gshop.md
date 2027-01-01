@@ -38,5 +38,5 @@ Google Research, Alexander Knop и соавторы · 2026-12-22 · en
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [research.google](research.google.md) · [Снимок · Как Google Shopping группирует запросы без векторного поиска](../_documents/originals/gshop/gshop.original.md)
+[arxiv.org](arxiv.org.md) · [research.google](research.google.md) · [Снимок · Как Google Shopping группирует запросы без векторного поиска](../_documents/originals/gshop/gshop.original.md) · [Перевод](../_documents/originals/gshop/gshop.ru.md)
 <!-- /source-ledger -->

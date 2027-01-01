@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Обучение на одном-двух токенах из всей цепочки рассуждений](https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training) | [Снимок страницы](../_documents/originals/sparse-opd/sparse-opd.original.md) | Нет | Полнота не проверена | [sparse-opd](sparse-opd.md) | 2027-01-01 |
+| [Обучение на одном-двух токенах из всей цепочки рассуждений](https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training) | [Снимок страницы](../_documents/originals/sparse-opd/sparse-opd.original.md) · [Перевод](../_documents/originals/sparse-opd/sparse-opd.ru.md) | Нет | Полнота не проверена | [sparse-opd](sparse-opd.md) | 2027-01-01 |

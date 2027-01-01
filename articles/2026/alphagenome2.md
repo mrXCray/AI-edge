@@ -29,7 +29,7 @@ text_type: original_analysis_ru
 2026-11-11 · исследование · [2026-W46](../../weeks/2026-W46.md) · [Исследования и оборудование](../../topics/01.md)
 
 <!-- read -->
-> **Источники и переводы**
+> **Читать полностью**
 >
 > - [AlphaGenome 2: предсказания для отдельных типов клеток](../../_documents/originals/alphagenome2/alphagenome2.ru.md) · перевод с английского · 12 мин · [оригинал](../../_documents/originals/alphagenome2/alphagenome2.original.md)
 > - [Первый анонс AlphaGenome](../../_documents/originals/alphagenome-blog/alphagenome-blog.original.md) · оригинал, перевода пока нет

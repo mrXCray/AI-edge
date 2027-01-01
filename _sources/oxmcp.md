@@ -17,7 +17,7 @@ date: '2026-12-27'
 
 anatolykoptev · [OxMCP](https://github.com/anatolykoptev/oxmcp/blob/c279ad0c122f29d7d69d3c6f4855fbf926e00780/README.md) · en · Apache-2.0
 
-[Полный файл](../_documents/originals/oxmcp/oxmcp.original.md) · [LICENSE](../_documents/originals/oxmcp/LICENSE) · [NOTICE](../_documents/originals/oxmcp/NOTICE) · [LICENSE-GPL-3.0.txt](../_documents/originals/oxmcp/LICENSE-GPL-3.0.txt)
+[Полный файл](../_documents/originals/oxmcp/oxmcp.original.md) · [Перевод](../_documents/originals/oxmcp/oxmcp.ru.md) · [LICENSE](../_documents/originals/oxmcp/LICENSE) · [NOTICE](../_documents/originals/oxmcp/NOTICE) · [LICENSE-GPL-3.0.txt](../_documents/originals/oxmcp/LICENSE-GPL-3.0.txt)
 
 Редакция репозитория на 2026-12-27T20:48:14Z. Дата относится к зафиксированному состоянию кода. Дату обсуждения см. в [каталоге сообщества](../catalog/community/README.md). Получено 28 декабря 2026. SHA-256 `3cad8be6c569c592945b310e349013ae612f5134d63c6c8d7f70ead55b26d359`.
 

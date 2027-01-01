@@ -28,5 +28,5 @@ Anthropic · en · 2026-12-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [Снимок · golden-library](../_documents/originals/golden-library/golden-library.original.md)
+[www.anthropic.com](www.anthropic.com.md) · [Снимок · golden-library](../_documents/originals/golden-library/golden-library.original.md) · [Перевод](../_documents/originals/golden-library/golden-library.ru.md)
 <!-- /source-ledger -->

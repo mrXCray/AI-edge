@@ -28,5 +28,5 @@ Anthropic · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [Снимок · constitution-v2](../_documents/originals/constitution-v2/constitution-v2.original.md)
+[www.anthropic.com](www.anthropic.com.md) · [Снимок · constitution-v2](../_documents/originals/constitution-v2/constitution-v2.original.md) · [Перевод](../_documents/originals/constitution-v2/constitution-v2.ru.md)
 <!-- /source-ledger -->

@@ -38,5 +38,5 @@ Pushmeet Kohli, Raluca Ada Popa, Google DeepMind · 2026-12-21 · en
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deepmind.google](deepmind.google.md) · [Снимок · Контроль действий агентов в момент выполнения](../_documents/originals/guard-google/guard-google.original.md) · [PDF · Агент надзора за безопасностью для автономных программистов](../_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf) · [Markdown · Агент надзора за безопасностью для автономных программистов](../_documents/originals/guard-google-pdf/guard-google-pdf.text.md)
+[deepmind.google](deepmind.google.md) · [Снимок · Контроль действий агентов в момент выполнения](../_documents/originals/guard-google/guard-google.original.md) · [Перевод](../_documents/originals/guard-google/guard-google.ru.md) · [PDF · Агент надзора за безопасностью для автономных программистов](../_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf) · [Перевод](../_documents/originals/guard-google-pdf/guard-google-pdf.ru.md) · [Markdown · Агент надзора за безопасностью для автономных программистов](../_documents/originals/guard-google-pdf/guard-google-pdf.text.md)
 <!-- /source-ledger -->

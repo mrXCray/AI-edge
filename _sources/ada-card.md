@@ -29,5 +29,5 @@ OpenAI · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · Дополнение к карточке GPT-6.3 Astra: GPT-Ada](../_documents/originals/ada-card/ada-card.original.pdf) · [Markdown · Дополнение к карточке GPT-6.3 Astra: GPT-Ada](../_documents/originals/ada-card/ada-card.text.md)
+[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · Дополнение к карточке GPT-6.3 Astra: GPT-Ada](../_documents/originals/ada-card/ada-card.original.pdf) · [Перевод](../_documents/originals/ada-card/ada-card.ru.md) · [Markdown · Дополнение к карточке GPT-6.3 Astra: GPT-Ada](../_documents/originals/ada-card/ada-card.text.md)
 <!-- /source-ledger -->

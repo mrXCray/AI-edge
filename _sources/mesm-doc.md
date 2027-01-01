@@ -17,7 +17,7 @@ date: '2026-12-22'
 
 mesmertech · en · Apache-2.0 · 2026-12-27
 
-[mesm-tts: ten tiny English voices, up to 1,300× faster than real time in WebAssembly](https://huggingface.co/mesmertech/mesm-tts) · [Оригинал в книге](../_documents/originals/mesm-doc/mesm-doc.original.md)
+[mesm-tts: ten tiny English voices, up to 1,300× faster than real time in WebAssembly](https://huggingface.co/mesmertech/mesm-tts) · [Оригинал в книге](../_documents/originals/mesm-doc/mesm-doc.original.md) · [Перевод](../_documents/originals/mesm-doc/mesm-doc.ru.md)
 
 Обсуждение проекта 22 декабря. Код и измерения автора взяты из фиксированной редакции. Редакция `40a3b2aa25ac9f1eea64b7ecb1da39891590820e`. SHA-256 `f20a5c977f238ed646b710ed7b506fc80c43b7742e25cf807d8ba5c12197a158`.
 

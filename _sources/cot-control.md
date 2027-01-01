@@ -28,5 +28,5 @@ Redwood Research · en · 2026-12-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.redwoodresearch.org](blog.redwoodresearch.org.md) · [Снимок · cot-control](../_documents/originals/cot-control/cot-control.original.md)
+[blog.redwoodresearch.org](blog.redwoodresearch.org.md) · [Снимок · cot-control](../_documents/originals/cot-control/cot-control.original.md) · [Перевод](../_documents/originals/cot-control/cot-control.ru.md)
 <!-- /source-ledger -->

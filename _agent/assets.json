@@ -23103,5 +23103,45 @@
     "bytes": 29834,
     "basis": "рисунок со страницы, сжат в WebP · права у издателя, копия для личного архива",
     "added": "2027-01-01"
+  },
+  {
+    "path": "_media/apple-match/p002-1.webp",
+    "url": "https://arxiv.org/pdf/2609.00638#page=2",
+    "sha256": "1cf9a6ae20fba3357d677ea518071c40274a72be773cdcc4a76bf8111c04ff9e",
+    "bytes": 42582,
+    "basis": "It Takes Two to Match · рисунок со страницы 2, сжат в WebP · права у авторов, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/apple-match/p004-1.webp",
+    "url": "https://arxiv.org/pdf/2609.00638#page=4",
+    "sha256": "53294e7f7948a7c9930b23ff6cfae369c159281cb37e3104fc6c012ec3d0d90b",
+    "bytes": 93246,
+    "basis": "It Takes Two to Match · рисунок со страницы 4, сжат в WebP · права у авторов, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/apple-match/p008-1.webp",
+    "url": "https://arxiv.org/pdf/2609.00638#page=8",
+    "sha256": "5f6496b929c50f67527ada731f60e6bcdcd539f03cef8fb4e35cd722ff985fce",
+    "bytes": 42986,
+    "basis": "It Takes Two to Match · рисунок со страницы 8, сжат в WebP · права у авторов, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/apple-match/p009-1.webp",
+    "url": "https://arxiv.org/pdf/2609.00638#page=9",
+    "sha256": "08009396259e20dfc29dfea929a7fa47618c5453ca00cf4d56f1b94353fb428a",
+    "bytes": 137322,
+    "basis": "It Takes Two to Match · рисунок со страницы 9, сжат в WebP · права у авторов, копия для личного архива",
+    "added": "2027-01-01"
+  },
+  {
+    "path": "_media/apple-match/p014-1.webp",
+    "url": "https://arxiv.org/pdf/2609.00638#page=14",
+    "sha256": "ffc12fcf44131064435f436e006669f5a32a852dd69b5eca2f4c0f4c226bddee",
+    "bytes": 60370,
+    "basis": "It Takes Two to Match · рисунок со страницы 14, сжат в WebP · права у авторов, копия для личного архива",
+    "added": "2027-01-01"
   }
 ]

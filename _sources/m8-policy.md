@@ -29,5 +29,5 @@ Anthropic · en · 2026-12
 <!-- source-ledger -->
 ## Копии и доступ
 
-[assets.claude.com](assets.claude.com.md) · [www.anthropic.com](www.anthropic.com.md) · [PDF · Правила 14-дневного ожидания для Model 8](../_documents/originals/m8-policy/m8-policy.original.pdf) · [Markdown · Правила 14-дневного ожидания для Model 8](../_documents/originals/m8-policy/m8-policy.text.md)
+[assets.claude.com](assets.claude.com.md) · [www.anthropic.com](www.anthropic.com.md) · [PDF · Правила 14-дневного ожидания для Model 8](../_documents/originals/m8-policy/m8-policy.original.pdf) · [Перевод](../_documents/originals/m8-policy/m8-policy.ru.md) · [Markdown · Правила 14-дневного ожидания для Model 8](../_documents/originals/m8-policy/m8-policy.text.md)
 <!-- /source-ledger -->

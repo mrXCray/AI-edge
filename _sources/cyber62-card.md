@@ -29,5 +29,5 @@ OpenAI · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · Системная карточка GPT-6.2 Cyber](../_documents/originals/cyber62-card/cyber62-card.original.pdf) · [Markdown · Системная карточка GPT-6.2 Cyber](../_documents/originals/cyber62-card/cyber62-card.text.md)
+[deploymentsafety.openai.com](deploymentsafety.openai.com.md) · [PDF · Системная карточка GPT-6.2 Cyber](../_documents/originals/cyber62-card/cyber62-card.original.pdf) · [Перевод](../_documents/originals/cyber62-card/cyber62-card.ru.md) · [Markdown · Системная карточка GPT-6.2 Cyber](../_documents/originals/cyber62-card/cyber62-card.text.md)
 <!-- /source-ledger -->

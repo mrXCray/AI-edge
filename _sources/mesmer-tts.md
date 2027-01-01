@@ -33,5 +33,5 @@ mesmertech · en · 2026-12-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [mesmer.tools](mesmer.tools.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Mesmer: синтез речи в 0,7 МБ прямо в браузере](../_documents/originals/mesmer-tts/mesmer-tts.original.md) · [Перевод](../_documents/originals/mesmer-tts/mesmer-tts.ru.md) · [Markdown · mesm-tts](../_documents/originals/mesm-doc/mesm-doc.original.md) · [Снимок · Mesmer: страница генератора речи с моделью на 578 КБ](../_documents/originals/mesmer-page/mesmer-page.original.md)
+[huggingface.co](huggingface.co.md) · [mesmer.tools](mesmer.tools.md) · [news.ycombinator.com](news.ycombinator.com.md) · [Снимок · Mesmer: синтез речи в 0,7 МБ прямо в браузере](../_documents/originals/mesmer-tts/mesmer-tts.original.md) · [Перевод](../_documents/originals/mesmer-tts/mesmer-tts.ru.md) · [Markdown · mesm-tts](../_documents/originals/mesm-doc/mesm-doc.original.md) · [Перевод](../_documents/originals/mesm-doc/mesm-doc.ru.md) · [Снимок · Mesmer: страница генератора речи с моделью на 578 КБ](../_documents/originals/mesmer-page/mesmer-page.original.md) · [Перевод](../_documents/originals/mesmer-page/mesmer-page.ru.md)
 <!-- /source-ledger -->

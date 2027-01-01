@@ -13,7 +13,7 @@ generated_by: domains.py
 
 [Книга](../README.md) · [Карточки](README.md) · [Передача переводов](../_agent/TRANSLATIONS.md) · [Журнал загрузок](../_agent/translations/capture.json)
 
-На 2027-01-01 в реестре 5197 адресов по 190 доменам. Ссылок с локальным файлом, включая метаданные — 5103. Без файла — 94, из них с ошибкой загрузки — 4. В число адресов входят 2264 исходных CSV из GHLists.
+На 2027-01-01 в реестре 5202 адресов по 190 доменам. Ссылок с локальным файлом, включая метаданные — 5108. Без файла — 94, из них с ошибкой загрузки — 4. В число адресов входят 2264 исходных CSV из GHLists.
 
 Ссылка на домен открывает его таблицу. В ней название ведёт к издателю, а имя файла открывает локальную копию. Два адреса одной работы могут вести к одному PDF. Снимок веб-страницы может быть неполным. У страниц репозиториев и списков файлов сохранены метаданные. Веса моделей не скачивались.
 
@@ -29,7 +29,7 @@ generated_by: domains.py
 | [anthropic.com](anthropic.com.md) | 93 | 93 | 0 | 0 | 0 |
 | [api-docs.deepseek.com](api-docs.deepseek.com.md) | 15 | 15 | 0 | 0 | 0 |
 | [artificialanalysis.ai](artificialanalysis.ai.md) | 3 | 3 | 0 | 0 | 0 |
-| [arxiv.org](arxiv.org.md) | 205 | 203 | 0 | 0 | 1 |
+| [arxiv.org](arxiv.org.md) | 210 | 208 | 0 | 0 | 1 |
 | [assets.claude.com](assets.claude.com.md) | 53 | 52 | 0 | 0 | 1 |
 | [aws.amazon.com](aws.amazon.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [benchmarkheaven.com](benchmarkheaven.com.md) | 1 | 1 | 0 | 0 | 0 |
@@ -211,7 +211,7 @@ generated_by: domains.py
 | [www.yicaiglobal.com](www.yicaiglobal.com.md) | 1 | 1 | 0 | 0 | 0 |
 | [z-ai-bj.oss-cn-beijing.aliyuncs.com](z-ai-bj.oss-cn-beijing.aliyuncs.com.md) | 2 | 2 | 0 | 0 | 0 |
 | [z.ai](z.ai.md) | 1 | 1 | 0 | 0 | 0 |
-| **Всего** | 5197 | 5103 | 4 | 0 | 97 |
+| **Всего** | 5202 | 5108 | 4 | 0 | 97 |
 
 ## Границы учёта
 

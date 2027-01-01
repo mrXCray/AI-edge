@@ -20,7 +20,7 @@ Runpeng Dai, Kaili Huang, Changsung Kang, Ciya Liao · 2026-12-21 · en
 
 [It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning](https://arxiv.org/pdf/2609.00638)
 
-[PDF · 17 страниц](../_documents/originals/apple-match/apple-match.original.pdf) · [Текст извлечён автоматически](../_documents/originals/apple-match/apple-match.text.md) · CC BY 4.0 · <https://creativecommons.org/licenses/by/4.0/>. PDF без правок. Дата относится к появлению в ленте Apple, исходный препринт 2609.00638 вышел раньше.
+[PDF · 17 страниц](../_documents/originals/apple-match/apple-match.original.pdf) · [Перевод](../_documents/originals/apple-match/apple-match.ru.md) · [Текст извлечён автоматически](../_documents/originals/apple-match/apple-match.text.md) · CC BY 4.0 · <https://creativecommons.org/licenses/by/4.0/>. PDF без правок. Дата относится к появлению в ленте Apple, исходный препринт 2609.00638 вышел раньше.
 
 ## Где используется
 

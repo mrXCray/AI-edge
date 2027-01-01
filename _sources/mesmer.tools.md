@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Mesmer: страница генератора речи с моделью на 578 КБ](https://mesmer.tools/free-tools/tts-generator) | [Снимок страницы](../_documents/originals/mesmer-page/mesmer-page.original.md) | Нет | Открыта демонстрация. Код сайта и права на публикацию текста отдельно не проверены. | [mesmer-page](mesmer-page.md) · [mesmer-tts](mesmer-tts.md) | 2026-12-27 |
+| [Mesmer: страница генератора речи с моделью на 578 КБ](https://mesmer.tools/free-tools/tts-generator) | [Снимок страницы](../_documents/originals/mesmer-page/mesmer-page.original.md) · [Перевод](../_documents/originals/mesmer-page/mesmer-page.ru.md) | Нет | Открыта демонстрация. Код сайта и права на публикацию текста отдельно не проверены. | [mesmer-page](mesmer-page.md) · [mesmer-tts](mesmer-tts.md) | 2026-12-27 |

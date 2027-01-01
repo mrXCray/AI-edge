@@ -28,5 +28,5 @@ Anthropic на 14 дней запрещает применять новую мо
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [Снимок · speed-limit](../_documents/originals/speed-limit/speed-limit.original.md)
+[www.anthropic.com](www.anthropic.com.md) · [Снимок · speed-limit](../_documents/originals/speed-limit/speed-limit.original.md) · [Перевод](../_documents/originals/speed-limit/speed-limit.ru.md)
 <!-- /source-ledger -->

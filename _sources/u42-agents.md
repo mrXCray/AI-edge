@@ -28,5 +28,5 @@ Madeline Carpenter · Unit 42 · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[unit42.paloaltonetworks.com](unit42.paloaltonetworks.com.md) · [Снимок · u42-agents](../_documents/originals/u42-agents/u42-agents.original.md)
+[unit42.paloaltonetworks.com](unit42.paloaltonetworks.com.md) · [Снимок · u42-agents](../_documents/originals/u42-agents/u42-agents.original.md) · [Перевод](../_documents/originals/u42-agents/u42-agents.ru.md)
 <!-- /source-ledger -->

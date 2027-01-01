@@ -29,5 +29,5 @@ Hadi Tavassol и соавторы · Google · en · 2026-12
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [PDF · Агентное определение строения молекул по данным ЯМР. Технический отчёт](../_documents/originals/nmr-pdf/nmr-pdf.original.pdf) · [Markdown · Агентное определение строения молекул по данным ЯМР. Технический отчёт](../_documents/originals/nmr-pdf/nmr-pdf.text.md)
+[arxiv.org](arxiv.org.md) · [PDF · Агентное определение строения молекул по данным ЯМР. Технический отчёт](../_documents/originals/nmr-pdf/nmr-pdf.original.pdf) · [Перевод](../_documents/originals/nmr-pdf/nmr-pdf.ru.md) · [Markdown · Агентное определение строения молекул по данным ЯМР. Технический отчёт](../_documents/originals/nmr-pdf/nmr-pdf.text.md)
 <!-- /source-ledger -->

@@ -27,5 +27,5 @@ OpenAI · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · ada-games](../_documents/originals/ada-games/ada-games.original.md)
+[openai.com](openai.com.md) · [Снимок · ada-games](../_documents/originals/ada-games/ada-games.original.md) · [Перевод](../_documents/originals/ada-games/ada-games.ru.md)
 <!-- /source-ledger -->

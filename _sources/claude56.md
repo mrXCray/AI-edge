@@ -35,5 +35,5 @@ Anthropic · 2026-12-21 · en
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [Снимок · claude56](../_documents/originals/claude56/claude56.original.md)
+[www.anthropic.com](www.anthropic.com.md) · [Снимок · claude56](../_documents/originals/claude56/claude56.original.md) · [Перевод](../_documents/originals/claude56/claude56.ru.md)
 <!-- /source-ledger -->

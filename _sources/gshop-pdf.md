@@ -32,5 +32,5 @@ Edith Cohen и соавторы · Google · en · 2026-10
 <!-- source-ledger -->
 ## Копии и доступ
 
-[arxiv.org](arxiv.org.md) · [PDF · Calliope: сводки об использовании ИИ без векторных представлений](../_documents/originals/gshop-pdf/gshop-pdf.original.pdf) · [Markdown · Calliope: сводки об использовании ИИ без векторных представлений](../_documents/originals/gshop-pdf/gshop-pdf.text.md)
+[arxiv.org](arxiv.org.md) · [PDF · Calliope: сводки об использовании ИИ без векторных представлений](../_documents/originals/gshop-pdf/gshop-pdf.original.pdf) · [Перевод](../_documents/originals/gshop-pdf/gshop-pdf.ru.md) · [Markdown · Calliope: сводки об использовании ИИ без векторных представлений](../_documents/originals/gshop-pdf/gshop-pdf.text.md)
 <!-- /source-ledger -->

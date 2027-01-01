@@ -32,5 +32,5 @@ Ruben Brunk и соавторы · Google DeepMind · en · 2026-12-16
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deepmind.google](deepmind.google.md) · [PDF · guard-google-pdf](../_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf) · [Markdown · guard-google-pdf](../_documents/originals/guard-google-pdf/guard-google-pdf.text.md)
+[deepmind.google](deepmind.google.md) · [PDF · guard-google-pdf](../_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf) · [Перевод](../_documents/originals/guard-google-pdf/guard-google-pdf.ru.md) · [Markdown · guard-google-pdf](../_documents/originals/guard-google-pdf/guard-google-pdf.text.md)
 <!-- /source-ledger -->

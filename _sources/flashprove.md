@@ -28,5 +28,5 @@ Anthropic · en · 2026-12-17
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [Снимок · flashprove](../_documents/originals/flashprove/flashprove.original.md)
+[www.anthropic.com](www.anthropic.com.md) · [Снимок · flashprove](../_documents/originals/flashprove/flashprove.original.md) · [Перевод](../_documents/originals/flashprove/flashprove.ru.md)
 <!-- /source-ledger -->

@@ -27,5 +27,5 @@ OpenAI · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · voyager](../_documents/originals/voyager/voyager.original.md)
+[openai.com](openai.com.md) · [Снимок · voyager](../_documents/originals/voyager/voyager.original.md) · [Перевод](../_documents/originals/voyager/voyager.ru.md)
 <!-- /source-ledger -->

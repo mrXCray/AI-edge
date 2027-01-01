@@ -36,10 +36,10 @@ text_type: original_analysis_ru
 <!-- read -->
 > **Читать полностью**
 >
-> - [Модель проверки текста, форматы весов и испытания](../../_documents/originals/argus-hf/argus-hf.original.md) · оригинал, перевода пока нет
-> - [Код и ограничения локальной модели проверки текста](../../_documents/originals/argus-repo/argus-repo.original.md) · оригинал, перевода пока нет
-> - [Проверка фильтров на открытых наборах за декабрь](../../_documents/originals/fast-guard-tests/fast-guard-tests.original.md) · оригинал, перевода пока нет
-> - [Локальная проверка англоязычных запросов в TypeScript](../../_documents/originals/fast-guard/fast-guard.original.md) · оригинал, перевода пока нет
+> - [Модель проверки текста, форматы весов и испытания](../../_documents/originals/argus-hf/argus-hf.ru.md) · перевод с английского · 5 мин · [оригинал](../../_documents/originals/argus-hf/argus-hf.original.md)
+> - [Код и ограничения локальной модели проверки текста](../../_documents/originals/argus-repo/argus-repo.ru.md) · перевод с английского · 5 мин · [оригинал](../../_documents/originals/argus-repo/argus-repo.original.md)
+> - [Проверка фильтров на открытых наборах за декабрь](../../_documents/originals/fast-guard-tests/fast-guard-tests.ru.md) · перевод с английского · 3 мин · [оригинал](../../_documents/originals/fast-guard-tests/fast-guard-tests.original.md)
+> - [Локальная проверка англоязычных запросов в TypeScript](../../_documents/originals/fast-guard/fast-guard.ru.md) · перевод с английского · 2 мин · [оригинал](../../_documents/originals/fast-guard/fast-guard.original.md)
 <!-- /read -->
 
 26 декабря на Hacker News представили ARGUS Guard 4B. Двумя днями раньше там обсуждали fast-prompt-guard. Оба проекта проверяют текст перед передачей агенту. В опубликованных измерениях есть отдельные данные о том, сколько обычных сообщений защита пропускает, блокирует или передаёт на дополнительную проверку.
@@ -54,9 +54,9 @@ text_type: original_analysis_ru
 
 ## Цифры и условия
 
-В [итоговом тесте ARGUS](../../_documents/originals/argus-hf/argus-hf.original.md) было 900 примеров. При пороге 0,5 восьмибитная версия обнаружила 305 из 400 потенциально вредных запросов. Из 500 безопасных она ошибочно заблокировала 58, или 11,6%. Это наблюдение о конкретном наборе разработчика.
+В [итоговом тесте ARGUS](../../_documents/originals/argus-hf/argus-hf.original.md) · [Перевод](../../_documents/originals/argus-hf/argus-hf.ru.md) было 900 примеров. При пороге 0,5 восьмибитная версия обнаружила 305 из 400 потенциально вредных запросов. Из 500 безопасных она ошибочно заблокировала 58, или 11,6%. Это наблюдение о конкретном наборе разработчика.
 
-В [протоколе fast-prompt-guard](../../_documents/originals/fast-guard-tests/fast-guard-tests.original.md) описан другой опыт. Из 339 безопасных сообщений NotInject вариант base пропустил 295, отправил на проверку 42 и заблокировал 2. У tiny соответствующие числа составили 305, 34 и 0. Отсутствие блокировок оставляет ручную работу по разбору спорных решений.
+В [протоколе fast-prompt-guard](../../_documents/originals/fast-guard-tests/fast-guard-tests.original.md) · [Перевод](../../_documents/originals/fast-guard-tests/fast-guard-tests.ru.md) описан другой опыт. Из 339 безопасных сообщений NotInject вариант base пропустил 295, отправил на проверку 42 и заблокировал 2. У tiny соответствующие числа составили 305, 34 и 0. Отсутствие блокировок оставляет ручную работу по разбору спорных решений.
 
 ![Результаты автора fast-prompt-guard](../../_media/fast-guard-tests/benchmark-overview.png)
 
@@ -82,7 +82,7 @@ text_type: original_analysis_ru
 
 Авторское изложение по открытым материалам разработчиков. Русские переводы в очереди.
 
-- Jalendar Reddy · [ARGUS Guard 4B](https://huggingface.co/jalendarreddy/argus-guard-4b/blob/62718cbe8e3a3c9859216477f0184d88ffd62d9b/README.md) · [Модель проверки текста, форматы весов и испытания](../../_sources/argus-hf.md) · [оригинал](../../_documents/originals/argus-hf/argus-hf.original.md)
-- Jalendar Reddy · [ARGUS Guard 4B](https://github.com/Jalendar10/argus-guard/blob/0c6ff1fa7b54be77fa5956eddab2b80957bcb402/README.md) · [Код и ограничения локальной модели проверки текста](../../_sources/argus-repo.md) · [оригинал](../../_documents/originals/argus-repo/argus-repo.original.md)
-- anthod0 · [Public prompt injection benchmarks · December 2026](https://github.com/anthod0/fast-prompt-guard/blob/df75066be4d331b8d432b76ee2189e300d8f0b7f/docs/benchmark-public-2026.md) · [Проверка фильтров на открытых наборах за декабрь](../../_sources/fast-guard-tests.md) · [оригинал](../../_documents/originals/fast-guard-tests/fast-guard-tests.original.md)
-- anthod0 · [fast-prompt-guard](https://github.com/anthod0/fast-prompt-guard/blob/df75066be4d331b8d432b76ee2189e300d8f0b7f/README.md) · [Локальная проверка англоязычных запросов в TypeScript](../../_sources/fast-guard.md) · [оригинал](../../_documents/originals/fast-guard/fast-guard.original.md)
+- Jalendar Reddy · [ARGUS Guard 4B](https://huggingface.co/jalendarreddy/argus-guard-4b/blob/62718cbe8e3a3c9859216477f0184d88ffd62d9b/README.md) · [Модель проверки текста, форматы весов и испытания](../../_sources/argus-hf.md) · [оригинал](../../_documents/originals/argus-hf/argus-hf.original.md) · [Перевод](../../_documents/originals/argus-hf/argus-hf.ru.md)
+- Jalendar Reddy · [ARGUS Guard 4B](https://github.com/Jalendar10/argus-guard/blob/0c6ff1fa7b54be77fa5956eddab2b80957bcb402/README.md) · [Код и ограничения локальной модели проверки текста](../../_sources/argus-repo.md) · [оригинал](../../_documents/originals/argus-repo/argus-repo.original.md) · [Перевод](../../_documents/originals/argus-repo/argus-repo.ru.md)
+- anthod0 · [Public prompt injection benchmarks · December 2026](https://github.com/anthod0/fast-prompt-guard/blob/df75066be4d331b8d432b76ee2189e300d8f0b7f/docs/benchmark-public-2026.md) · [Проверка фильтров на открытых наборах за декабрь](../../_sources/fast-guard-tests.md) · [оригинал](../../_documents/originals/fast-guard-tests/fast-guard-tests.original.md) · [Перевод](../../_documents/originals/fast-guard-tests/fast-guard-tests.ru.md)
+- anthod0 · [fast-prompt-guard](https://github.com/anthod0/fast-prompt-guard/blob/df75066be4d331b8d432b76ee2189e300d8f0b7f/README.md) · [Локальная проверка англоязычных запросов в TypeScript](../../_sources/fast-guard.md) · [оригинал](../../_documents/originals/fast-guard/fast-guard.original.md) · [Перевод](../../_documents/originals/fast-guard/fast-guard.ru.md)

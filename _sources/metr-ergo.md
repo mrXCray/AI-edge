@@ -28,5 +28,5 @@ METR рассказывает, какие материалы Amazon изучил
 <!-- source-ledger -->
 ## Копии и доступ
 
-[metr.org](metr.org.md) · [Снимок · metr-ergo](../_documents/originals/metr-ergo/metr-ergo.original.md)
+[metr.org](metr.org.md) · [Снимок · metr-ergo](../_documents/originals/metr-ergo/metr-ergo.original.md) · [Перевод](../_documents/originals/metr-ergo/metr-ergo.ru.md)
 <!-- /source-ledger -->

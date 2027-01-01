@@ -35,5 +35,5 @@ OpenAI · 2026-12-22 · en
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · fs-update](../_documents/originals/fs-update/fs-update.original.md)
+[openai.com](openai.com.md) · [Снимок · fs-update](../_documents/originals/fs-update/fs-update.original.md) · [Перевод](../_documents/originals/fs-update/fs-update.ru.md)
 <!-- /source-ledger -->

@@ -28,5 +28,5 @@ Anthropic · en · 2026-12-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [Снимок · dark-matter](../_documents/originals/dark-matter/dark-matter.original.md)
+[www.anthropic.com](www.anthropic.com.md) · [Снимок · dark-matter](../_documents/originals/dark-matter/dark-matter.original.md) · [Перевод](../_documents/originals/dark-matter/dark-matter.ru.md)
 <!-- /source-ledger -->

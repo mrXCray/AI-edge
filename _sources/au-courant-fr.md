@@ -17,7 +17,7 @@ date: '2026-12-27'
 
 owulveryck · [au-courant · français](https://github.com/owulveryck/au-courant/blob/a30b233c94fda9f05a1fa392336ed674b9dc094d/README.fr.md) · fr · MIT
 
-[Полный файл](../_documents/originals/au-courant-fr/au-courant-fr.original.md) · [LICENSE](../_documents/originals/au-courant-fr/LICENSE)
+[Полный файл](../_documents/originals/au-courant-fr/au-courant-fr.original.md) · [Перевод](../_documents/originals/au-courant-fr/au-courant-fr.ru.md) · [LICENSE](../_documents/originals/au-courant-fr/LICENSE)
 
 Редакция репозитория на 2026-12-27T21:15:23Z. Дата относится к зафиксированному состоянию кода. Дату обсуждения см. в [каталоге сообщества](../catalog/community/README.md). Получено 28 декабря 2026. SHA-256 `31d4491a0c68adc071fadce3e2e21104e7a1c787cc80e108b4fc598cf08333f5`.
 

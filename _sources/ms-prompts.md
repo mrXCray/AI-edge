@@ -28,5 +28,5 @@ Microsoft Security Research · en · 2026-12-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.microsoft.com](www.microsoft.com.md) · [Снимок · ms-prompts](../_documents/originals/ms-prompts/ms-prompts.original.md)
+[www.microsoft.com](www.microsoft.com.md) · [Снимок · ms-prompts](../_documents/originals/ms-prompts/ms-prompts.original.md) · [Перевод](../_documents/originals/ms-prompts/ms-prompts.ru.md)
 <!-- /source-ledger -->

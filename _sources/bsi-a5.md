@@ -28,5 +28,5 @@ BSI · de · 2026-12-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.bsi.bund.de](www.bsi.bund.de.md) · [Снимок · bsi-a5](../_documents/originals/bsi-a5/bsi-a5.original.md)
+[www.bsi.bund.de](www.bsi.bund.de.md) · [Снимок · bsi-a5](../_documents/originals/bsi-a5/bsi-a5.original.md) · [Перевод](../_documents/originals/bsi-a5/bsi-a5.ru.md)
 <!-- /source-ledger -->

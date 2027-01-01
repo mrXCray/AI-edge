@@ -28,5 +28,5 @@ Google Research · en · 2026-12-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[research.google](research.google.md) · [Снимок · nmr-agents](../_documents/originals/nmr-agents/nmr-agents.original.md)
+[research.google](research.google.md) · [Снимок · nmr-agents](../_documents/originals/nmr-agents/nmr-agents.original.md) · [Перевод](../_documents/originals/nmr-agents/nmr-agents.ru.md)
 <!-- /source-ledger -->

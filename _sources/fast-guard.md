@@ -17,7 +17,7 @@ date: '2026-12-25'
 
 anthod0 · [fast-prompt-guard](https://github.com/anthod0/fast-prompt-guard/blob/df75066be4d331b8d432b76ee2189e300d8f0b7f/README.md) · en · MIT
 
-[Полный файл](../_documents/originals/fast-guard/fast-guard.original.md) · [LICENSE](../_documents/originals/fast-guard/LICENSE) · [График](../_media/fast-guard-tests/benchmark-pareto.png)
+[Полный файл](../_documents/originals/fast-guard/fast-guard.original.md) · [Перевод](../_documents/originals/fast-guard/fast-guard.ru.md) · [LICENSE](../_documents/originals/fast-guard/LICENSE) · [График](../_media/fast-guard-tests/benchmark-pareto.png)
 
 Редакция репозитория на 2026-12-25T06:51:21Z. Дата относится к зафиксированному состоянию кода. Дату обсуждения см. в [каталоге сообщества](../catalog/community/README.md). Получено 28 декабря 2026. SHA-256 `cf6770f055267598eb1b2ace3b45250453243bd53c48cc0e73862cf04f53184a`.
 

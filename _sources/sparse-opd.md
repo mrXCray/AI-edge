@@ -28,5 +28,5 @@ Amazon Science, Zhishuai Liu, Xingzi Xu и соавторы · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.amazon.science](www.amazon.science.md) · [Снимок · sparse-opd](../_documents/originals/sparse-opd/sparse-opd.original.md)
+[www.amazon.science](www.amazon.science.md) · [Снимок · sparse-opd](../_documents/originals/sparse-opd/sparse-opd.original.md) · [Перевод](../_documents/originals/sparse-opd/sparse-opd.ru.md)
 <!-- /source-ledger -->

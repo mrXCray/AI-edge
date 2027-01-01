@@ -28,5 +28,5 @@ Ron Pessner · Microsoft · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.microsoft.com](www.microsoft.com.md) · [Снимок · ms-artex](../_documents/originals/ms-artex/ms-artex.original.md)
+[www.microsoft.com](www.microsoft.com.md) · [Снимок · ms-artex](../_documents/originals/ms-artex/ms-artex.original.md) · [Перевод](../_documents/originals/ms-artex/ms-artex.ru.md)
 <!-- /source-ledger -->

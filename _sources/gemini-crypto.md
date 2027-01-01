@@ -28,5 +28,5 @@ Google объясняет, какие запросы о взломе распр�
 <!-- source-ledger -->
 ## Копии и доступ
 
-[deepmind.google](deepmind.google.md) · [Снимок · gemini-crypto](../_documents/originals/gemini-crypto/gemini-crypto.original.md)
+[deepmind.google](deepmind.google.md) · [Снимок · gemini-crypto](../_documents/originals/gemini-crypto/gemini-crypto.original.md) · [Перевод](../_documents/originals/gemini-crypto/gemini-crypto.ru.md)
 <!-- /source-ledger -->

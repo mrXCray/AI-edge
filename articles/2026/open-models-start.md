@@ -35,7 +35,7 @@ revised: '2026-12-28'
 > **Источники и переводы**
 >
 > - [С чего начать работу с открытыми моделями: автор руководства отвечает на вопросы](../../_documents/originals/open-models-start/open-models-start.ru.md) · перевод части с английского · 18 мин · [фрагмент](../../_documents/originals/open-models-start/open-models-start.original.md) · сохранён фрагмент: Переведены пост и выбранные реплики. Дискуссия сохранена частично
-> - [Qwen3.8 с 27 млрд параметров](../../_documents/originals/qwen38-27/qwen38-27.original.md) · оригинал, перевода пока нет
+> - [Qwen3.8 с 27 млрд параметров](../../_documents/originals/qwen38-27/qwen38-27.ru.md) · перевод с английского · 58 мин · [оригинал](../../_documents/originals/qwen38-27/qwen38-27.original.md)
 > - Руководство по выбору и запуску моделей с открытыми весами · копии нет · Полный текст прочитан. Условия открытой перепечатки не подтверждены · [на сайте](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
 <!-- /read -->
 
@@ -103,4 +103,4 @@ revised: '2026-12-28'
 Авторское изложение по дополнительным материалам.
 
 - abalashov · [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) · [Руководство по выбору и запуску моделей с открытыми весами](../../_sources/open-gist.md). Полная копия этой редакции отсутствует. Право на открытую перепечатку не подтверждено.
-- Qwen · [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) · [Qwen3.8 с 27 млрд параметров](../../_sources/qwen38-27.md). [Оригинал в книге](../../_documents/originals/qwen38-27/qwen38-27.original.md)
+- Qwen · [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) · [Qwen3.8 с 27 млрд параметров](../../_sources/qwen38-27.md). [Оригинал в книге](../../_documents/originals/qwen38-27/qwen38-27.original.md) · [Перевод](../../_documents/originals/qwen38-27/qwen38-27.ru.md)

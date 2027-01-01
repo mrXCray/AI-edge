@@ -10791,7 +10791,7 @@
     },
     {
       "id": "mesm-doc",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/mesm-doc.md",
       "language": "en",
       "original_title": "mesm-tts: ten tiny English voices, up to 1,300× faster than real time in WebAssembly",
@@ -10800,9 +10800,9 @@
       "original_path": "_documents/originals/mesm-doc/mesm-doc.original.md",
       "sha256": "f20a5c977f238ed646b710ed7b506fc80c43b7742e25cf807d8ba5c12197a158",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/mesm-doc.ru.md",
+      "existing_translation": "_documents/originals/mesm-doc/mesm-doc.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/mesm-doc/mesm-doc.ru.md",
       "articles": [
         "articles/2026/mesmer.md"
@@ -10812,13 +10812,14 @@
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-27",
-        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
-      }
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "mesm-tests",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/mesm-tests.md",
       "language": "en",
       "original_title": "Benchmarks: data and methodology",
@@ -10827,9 +10828,9 @@
       "original_path": "_documents/originals/mesm-tests/mesm-tests.original.md",
       "sha256": "fe83e37cd42ad1dcdfab19a997f5b28cb68fcf100a67dcd62bfffa0d64756091",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/mesm-tests.ru.md",
+      "existing_translation": "_documents/originals/mesm-tests/mesm-tests.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/mesm-tests/mesm-tests.ru.md",
       "articles": [
         "articles/2026/mesmer.md"
@@ -10839,13 +10840,14 @@
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-27",
-        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
-      }
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "kokoro82",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/kokoro82.md",
       "language": "en",
       "original_title": "Kokoro-82M",
@@ -10854,9 +10856,9 @@
       "original_path": "_documents/originals/kokoro82/kokoro82.original.md",
       "sha256": "91dcabced89db6f109b8786642f50402d3ee87450e8189589b6f85520e7f4d78",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/kokoro82.ru.md",
+      "existing_translation": "_documents/originals/kokoro82/kokoro82.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/kokoro82/kokoro82.ru.md",
       "articles": [
         "articles/2026/mesmer.md"
@@ -10866,13 +10868,14 @@
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-27",
-        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
-      }
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "phonon31",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/phonon31.md",
       "language": "en",
       "original_title": "Phonon-31M-EN",
@@ -10881,9 +10884,9 @@
       "original_path": "_documents/originals/phonon31/phonon31.original.md",
       "sha256": "41f22ca54ceb6c892588d38ce7c886092f88d20c5bc36545ee12f0f7d9ea7ff9",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/phonon31.ru.md",
+      "existing_translation": "_documents/originals/phonon31/phonon31.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/phonon31/phonon31.ru.md",
       "articles": [
         "articles/2026/mesmer.md"
@@ -10893,13 +10896,14 @@
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-27",
-        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
-      }
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "paradee8",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/paradee8.md",
       "language": "en",
       "original_title": "Paradee-8M-v1.1",
@@ -10908,9 +10912,9 @@
       "original_path": "_documents/originals/paradee8/paradee8.original.md",
       "sha256": "671939848e4f669b7015d67f07c333232f855d1b247fe72d7560379b5363d453",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/paradee8.ru.md",
+      "existing_translation": "_documents/originals/paradee8/paradee8.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/paradee8/paradee8.ru.md",
       "articles": [
         "articles/2026/mesmer.md"
@@ -10920,13 +10924,14 @@
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-27",
-        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
-      }
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "qwen38-27",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/qwen38-27.md",
       "language": "en",
       "original_title": "Qwen3.8-27B",
@@ -10935,9 +10940,9 @@
       "original_path": "_documents/originals/qwen38-27/qwen38-27.original.md",
       "sha256": "7c24f46af1e0024e6ce9b799df6f4865f9200acf3b6f92b6530c37248cc9e821",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/qwen38-27.ru.md",
+      "existing_translation": "_documents/originals/qwen38-27/qwen38-27.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/qwen38-27/qwen38-27.ru.md",
       "articles": [
         "articles/2026/open-models-start.md"
@@ -10947,13 +10952,14 @@
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-27",
-        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
-      }
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "hy41",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/hy41.md",
       "language": "en",
       "original_title": "Hy4.1 flash",
@@ -10962,9 +10968,9 @@
       "original_path": "_documents/originals/hy41/hy41.original.md",
       "sha256": "b6314582e5f827eb751ae73de920afac09510f5ecf58b2bc85b8f7a29a3d69e4",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/hy41.ru.md",
+      "existing_translation": "_documents/originals/hy41/hy41.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/hy41/hy41.ru.md",
       "articles": [
         "articles/2026/hy41.md"
@@ -10974,13 +10980,14 @@
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-27",
-        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
-      }
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "hy41-zh",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/hy41-zh.md",
       "language": "zh",
       "original_title": "Hy4.1 flash · 模型介绍",
@@ -10989,9 +10996,9 @@
       "original_path": "_documents/originals/hy41-zh/hy41-zh.original.md",
       "sha256": "28822d45a51acd88922815ab62b7407e773bb0259dd6a275b564124433900c7f",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/hy41-zh.ru.md",
+      "existing_translation": "_documents/originals/hy41-zh/hy41-zh.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/hy41-zh/hy41-zh.ru.md",
       "articles": [
         "articles/2026/hy41.md"
@@ -11001,13 +11008,14 @@
       "source_commit": "4a55ea84793daade4962ce16bcc894f3413ece25",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-27",
-        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main."
-      }
+        "note": "Файл из репозитория автора в точной ревизии, включая таблицы. SHA-256 сверен с main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "hy41-int4",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/hy41-int4.md",
       "language": "en",
       "original_title": "Hy4.1 flash INT4",
@@ -11016,9 +11024,9 @@
       "original_path": "_documents/originals/hy41-int4/hy41-int4.original.md",
       "sha256": "09b2ffa8b46a79f521c4101452c10c72d9e1e5f3fce69493ed3a8be23a1ad95d",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/hy41-int4.ru.md",
+      "existing_translation": "_documents/originals/hy41-int4/hy41-int4.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/hy41-int4/hy41-int4.ru.md",
       "articles": [
         "articles/2026/hy41.md"
@@ -11028,13 +11036,14 @@
       "source_commit": "f1f6da557d5ccd13662a8fc934858a4e4ff830fa",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-28",
-        "note": "Tencent Hy License 1.0. Английский файл в редакции репозитория INT4. Сверены байты и SHA-256 в main."
-      }
+        "note": "Tencent Hy License 1.0. Английский файл в редакции репозитория INT4. Сверены байты и SHA-256 в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "apple-match",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/apple-match.md",
       "language": "en",
       "original_title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
@@ -11043,9 +11052,9 @@
       "original_path": "_documents/originals/apple-match/apple-match.original.pdf",
       "sha256": "8e428cd2a1ac64ddb00565c7a6ff65fb759c4f5975535105761227c384e22510",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/apple-match.ru.md",
+      "existing_translation": "_documents/originals/apple-match/apple-match.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/apple-match/apple-match.ru.md",
       "articles": [
         "articles/2026/apple-match.md"
@@ -11055,14 +11064,15 @@
       "source_commit": "f1f6da557d5ccd13662a8fc934858a4e4ff830fa",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-28",
-        "note": "CC BY 4.0. 17 страниц, проверены сигнатура PDF, таблица страниц и извлечение текста. Сверены байты и SHA-256 в main."
+        "note": "CC BY 4.0. 17 страниц, проверены сигнатура PDF, таблица страниц и извлечение текста. Сверены байты и SHA-256 в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
       },
-      "text_path": "_documents/originals/apple-match/apple-match.text.md"
+      "text_path": "_documents/originals/apple-match/apple-match.text.md",
+      "translated": "2027-01-01"
     },
     {
       "id": "oxmcp",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/oxmcp.md",
       "language": "en",
       "original_title": "OxMCP",
@@ -11071,9 +11081,9 @@
       "original_path": "_documents/originals/oxmcp/oxmcp.original.md",
       "sha256": "3cad8be6c569c592945b310e349013ae612f5134d63c6c8d7f70ead55b26d359",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/oxmcp.ru.md",
+      "existing_translation": "_documents/originals/oxmcp/oxmcp.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/oxmcp/oxmcp.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-28T07:24:28+00:00",
@@ -11081,13 +11091,14 @@
       "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-28",
-        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
-      }
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "au-courant",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/au-courant.md",
       "language": "en",
       "original_title": "au-courant",
@@ -11096,9 +11107,9 @@
       "original_path": "_documents/originals/au-courant/au-courant.original.md",
       "sha256": "b0f56f37603e7f4fdb3a18b04589f01a4a68ae1716437eb2611690581c7f52dc",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/au-courant.ru.md",
+      "existing_translation": "_documents/originals/au-courant/au-courant.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/au-courant/au-courant.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-28T07:24:26+00:00",
@@ -11106,13 +11117,14 @@
       "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-28",
-        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
-      }
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "au-courant-fr",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/au-courant-fr.md",
       "language": "fr",
       "original_title": "au-courant · français",
@@ -11121,9 +11133,9 @@
       "original_path": "_documents/originals/au-courant-fr/au-courant-fr.original.md",
       "sha256": "31d4491a0c68adc071fadce3e2e21104e7a1c787cc80e108b4fc598cf08333f5",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/au-courant-fr.ru.md",
+      "existing_translation": "_documents/originals/au-courant-fr/au-courant-fr.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/au-courant-fr/au-courant-fr.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-28T07:26:38+00:00",
@@ -11131,13 +11143,14 @@
       "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-28",
-        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
-      }
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "hypertree-search",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/hypertree-search.md",
       "language": "en",
       "original_title": "HyperTreeSearch",
@@ -11146,9 +11159,9 @@
       "original_path": "_documents/originals/hypertree-search/hypertree-search.original.md",
       "sha256": "831e8e943c4e36dcfa0ea35bb0d90536384f7915fda11da891ed24afa9ac7332",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/hypertree-search.ru.md",
+      "existing_translation": "_documents/originals/hypertree-search/hypertree-search.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/hypertree-search/hypertree-search.ru.md",
       "articles": [],
       "retrieved_at": "2026-12-28T07:24:40+00:00",
@@ -11156,13 +11169,14 @@
       "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-28",
-        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
-      }
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "fast-guard",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/fast-guard.md",
       "language": "en",
       "original_title": "fast-prompt-guard",
@@ -11171,9 +11185,9 @@
       "original_path": "_documents/originals/fast-guard/fast-guard.original.md",
       "sha256": "cf6770f055267598eb1b2ace3b45250453243bd53c48cc0e73862cf04f53184a",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/fast-guard.ru.md",
+      "existing_translation": "_documents/originals/fast-guard/fast-guard.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/fast-guard/fast-guard.ru.md",
       "articles": [
         "articles/2026/guard-local.md"
@@ -11183,13 +11197,14 @@
       "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-28",
-        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
-      }
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "fast-guard-tests",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/fast-guard-tests.md",
       "language": "en",
       "original_title": "Public prompt injection benchmarks · December 2026",
@@ -11198,9 +11213,9 @@
       "original_path": "_documents/originals/fast-guard-tests/fast-guard-tests.original.md",
       "sha256": "5098fad7e2d12ff28022859e77425db54a76359e21d0dfc78fda38cc8a4a4565",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/fast-guard-tests.ru.md",
+      "existing_translation": "_documents/originals/fast-guard-tests/fast-guard-tests.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/fast-guard-tests/fast-guard-tests.ru.md",
       "articles": [
         "articles/2026/guard-local.md"
@@ -11210,13 +11225,14 @@
       "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-28",
-        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
-      }
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "argus-repo",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/argus-repo.md",
       "language": "en",
       "original_title": "ARGUS Guard 4B",
@@ -11225,9 +11241,9 @@
       "original_path": "_documents/originals/argus-repo/argus-repo.original.md",
       "sha256": "e2cae0751d5d997a3328fc1a03bdf69ea13d02ed6063b02741cb327e0a63f1ee",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/argus-repo.ru.md",
+      "existing_translation": "_documents/originals/argus-repo/argus-repo.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/argus-repo/argus-repo.ru.md",
       "articles": [
         "articles/2026/guard-local.md"
@@ -11237,13 +11253,14 @@
       "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-28",
-        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
-      }
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "argus-hf",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/argus-hf.md",
       "language": "en",
       "original_title": "ARGUS Guard 4B",
@@ -11252,9 +11269,9 @@
       "original_path": "_documents/originals/argus-hf/argus-hf.original.md",
       "sha256": "c248d5a17ee26bab5f7af45a21892192d67a528855668a06131f8038cb7bdc77",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/argus-hf.ru.md",
+      "existing_translation": "_documents/originals/argus-hf/argus-hf.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/argus-hf/argus-hf.ru.md",
       "articles": [
         "articles/2026/guard-local.md"
@@ -11264,13 +11281,14 @@
       "source_commit": "82fef24021f4d16e94eecaba6eb759bc8e836c62",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-28",
-        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
-      }
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "hy41-int4-zh",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/hy41-int4-zh.md",
       "language": "zh",
       "original_title": "Hy4.1 flash INT4 · 模型介绍",
@@ -11279,9 +11297,9 @@
       "original_path": "_documents/originals/hy41-int4-zh/hy41-int4-zh.original.md",
       "sha256": "2a59fec92f083d690b4f92bd8006a1de824a5d8ecd1489e08dd5449a63c712f7",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/hy41-int4-zh.ru.md",
+      "existing_translation": "_documents/originals/hy41-int4-zh/hy41-int4-zh.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/hy41-int4-zh/hy41-int4-zh.ru.md",
       "articles": [
         "articles/2026/hy41.md"
@@ -11291,13 +11309,14 @@
       "source_commit": "2130d2bc8ec23ff37d2c9e5324e1fa14baff25e6",
       "original_check": {
         "verdict": "complete",
-        "checked": "2026-12-28",
-        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main."
-      }
+        "note": "Проверены исходный Markdown, разделы, лицензия и соответствие байтов и SHA-256 в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
+        "checked": "2027-01-01"
+      },
+      "translated": "2027-01-01"
     },
     {
       "id": "claude56",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/claude56.md",
       "language": "en",
       "original_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -11306,9 +11325,9 @@
       "original_path": "_documents/originals/claude56/claude56.original.md",
       "sha256": "e0f6d8865048e2719bfa65cd7e31760bac741bbf7da2ba707c02d936a17fdf43",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/claude56.ru.md",
+      "existing_translation": "_documents/originals/claude56/claude56.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/claude56/claude56.ru.md",
       "articles": [
         "articles/2026/claude56.md"
@@ -11317,10 +11336,11 @@
       "retrieved_from": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "opus56-card",
@@ -11353,7 +11373,7 @@
     },
     {
       "id": "fs-update",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/fs-update.md",
       "language": "en",
       "original_title": "The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra",
@@ -11362,9 +11382,9 @@
       "original_path": "_documents/originals/fs-update/fs-update.original.md",
       "sha256": "bebc686c15a1db08808504a930d00443f2de42db6678093b541e8f8214a1df44",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/fs-update.ru.md",
+      "existing_translation": "_documents/originals/fs-update/fs-update.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/fs-update/fs-update.ru.md",
       "articles": [
         "articles/2026/fs-update.md"
@@ -11373,14 +11393,15 @@
       "retrieved_from": "https://openai.com/index/chatgpt-financial-services-updates",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа интерактивных графиков перенесены в таблицы. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа интерактивных графиков перенесены в таблицы. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "heb",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/heb.md",
       "language": "en",
       "original_title": "Hebbia gets the right answer in 40% fewer steps with GPT‑6.3",
@@ -11389,9 +11410,9 @@
       "original_path": "_documents/originals/heb/heb.original.md",
       "sha256": "43f3a41721601426a25e377def93b40c6e1796d3032e1f2d8da541371f66c9b0",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/heb.ru.md",
+      "existing_translation": "_documents/originals/heb/heb.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/heb/heb.ru.md",
       "articles": [
         "articles/2026/heb.md"
@@ -11400,14 +11421,15 @@
       "retrieved_from": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "gshop",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/gshop.md",
       "language": "en",
       "original_title": "Embedding-free topic discovery in Google Shopping",
@@ -11416,9 +11438,9 @@
       "original_path": "_documents/originals/gshop/gshop.original.md",
       "sha256": "c2b2867b9d0a55d49ab77037289dc40cf264e475ff02de506facfbbfc45d9023",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/gshop.ru.md",
+      "existing_translation": "_documents/originals/gshop/gshop.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/gshop/gshop.ru.md",
       "articles": [
         "articles/2026/gshop.md"
@@ -11427,14 +11449,15 @@
       "retrieved_from": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "gshop-pdf",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/gshop-pdf.md",
       "language": "en",
       "original_title": "CALLIOPE: PRIVATE INSIGHTS INTO AI USE, WITHOUT EMBEDDINGS",
@@ -11445,9 +11468,9 @@
       "also_at": [
         "https://arxiv.org/pdf/2610.28797"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/gshop-pdf.ru.md",
+      "existing_translation": "_documents/originals/gshop-pdf/gshop-pdf.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/gshop-pdf/gshop-pdf.ru.md",
       "articles": [
         "articles/2026/gshop.md"
@@ -11456,16 +11479,17 @@
       "retrieved_from": "https://arxiv.org/pdf/2610.28797",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 39 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "PDF целиком, 39 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
       "pages": 39,
       "text_path": "_documents/originals/gshop-pdf/gshop-pdf.text.md",
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "guard-google",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/guard-google.md",
       "language": "en",
       "original_title": "Bringing real-time security oversight to AI agents",
@@ -11474,9 +11498,9 @@
       "original_path": "_documents/originals/guard-google/guard-google.original.md",
       "sha256": "179c152e2fefe83e0607467d4421deee08da4f65ad564ebf6585f69ee17ecd6f",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/guard-google.ru.md",
+      "existing_translation": "_documents/originals/guard-google/guard-google.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/guard-google/guard-google.ru.md",
       "articles": [
         "articles/2026/guard-google.md"
@@ -11485,14 +11509,15 @@
       "retrieved_from": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "guard-google-pdf",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/guard-google-pdf.md",
       "language": "en",
       "original_title": "A stateful neuro-symbolic security oversight agent for autonomous coding agents",
@@ -11501,9 +11526,9 @@
       "original_path": "_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf",
       "sha256": "5130b41b1c22b5b4c3eee358cfdca7112238b8612cae6d8a0ccd4d85b37a4b9a",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/guard-google-pdf.ru.md",
+      "existing_translation": "_documents/originals/guard-google-pdf/guard-google-pdf.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/guard-google-pdf/guard-google-pdf.ru.md",
       "articles": [
         "articles/2026/guard-google.md"
@@ -11512,16 +11537,17 @@
       "retrieved_from": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 37 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "PDF целиком, 37 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
       "pages": 37,
       "text_path": "_documents/originals/guard-google-pdf/guard-google-pdf.text.md",
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "mesmer-page",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/mesmer-page.md",
       "language": "en",
       "original_title": "TTS generator with a 578 kB model",
@@ -11530,9 +11556,9 @@
       "original_path": "_documents/originals/mesmer-page/mesmer-page.original.md",
       "sha256": "8efd57f39831099901c88d3d025f745ec0ef1860c1454e627670d821f2e16c0e",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/mesmer-page.ru.md",
+      "existing_translation": "_documents/originals/mesmer-page/mesmer-page.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/mesmer-page/mesmer-page.ru.md",
       "articles": [
         "articles/2026/mesmer.md"
@@ -11541,14 +11567,15 @@
       "retrieved_from": "https://mesmer.tools/free-tools/tts-generator",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "metr-align",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/metr-align.md",
       "language": "en",
       "original_title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
@@ -11559,20 +11586,21 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/metr-align.ru.md",
       "destination": "_documents/originals/metr-align/metr-align.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "metr-control",
-      "status": "review",
+      "status": "translated",
       "source_card": "_sources/metr-control.md",
       "language": "en",
       "original_title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
@@ -11581,22 +11609,24 @@
       "original_path": "_documents/originals/metr-control/metr-control.original.md",
       "sha256": "e8440d567c3a9fd465c5ba2d9559a27f02317a772030a4c4ee05bce44074b963",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
+      "existing_translation": "_documents/originals/metr-control/metr-control.ru.md",
+      "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/metr-control/metr-control.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c",
+      "translated": "2027-01-01"
     },
     {
       "id": "metr-ergo",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/metr-ergo.md",
       "language": "en",
       "original_title": "Summary of METR's review of evidence regarding Amazon Ergo",
@@ -11605,23 +11635,24 @@
       "original_path": "_documents/originals/metr-ergo/metr-ergo.original.md",
       "sha256": "5a3e731b733bb5211a24f8ef5ab149a4595effb4f4195fbf8abf4a18a1171690",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/metr-ergo.ru.md",
+      "existing_translation": "_documents/originals/metr-ergo/metr-ergo.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/metr-ergo/metr-ergo.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://metr.org/blog/2026-12-22-amazon-ergo/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "metr-takes",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/metr-takes.md",
       "language": "en",
       "original_title": "My personal takes on METR’s alignment assessment of Anthropic models",
@@ -11630,23 +11661,24 @@
       "original_path": "_documents/originals/metr-takes/metr-takes.original.md",
       "sha256": "a92978955bdd6d1f5ff6bcc16fe71021bafe237edc8c05107ac7504d97b93876",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/metr-takes.ru.md",
+      "existing_translation": "_documents/originals/metr-takes/metr-takes.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/metr-takes/metr-takes.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "cot-control",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/cot-control.md",
       "language": "en",
       "original_title": "[Paper] Chain-of-Thought Controllability Evaluations are Underelicited",
@@ -11655,23 +11687,24 @@
       "original_path": "_documents/originals/cot-control/cot-control.original.md",
       "sha256": "90328b3b6d5c49873fb7cbe46b551e821b52d62b7d45524b0dba915b81fae6aa",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/cot-control.ru.md",
+      "existing_translation": "_documents/originals/cot-control/cot-control.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/cot-control/cot-control.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://blog.redwoodresearch.org/p/paper-chain-of-thought-controllability",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "align-claude",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/align-claude.md",
       "language": "en",
       "original_title": "Sharing our current approach to aligning Claude",
@@ -11680,23 +11713,24 @@
       "original_path": "_documents/originals/align-claude/align-claude.original.md",
       "sha256": "8f87eceb5b4a0aeed80e4fc539b17dd1e2635ba85cf58bfd7ce03f8c9bbae8e1",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/align-claude.ru.md",
+      "existing_translation": "_documents/originals/align-claude/align-claude.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/align-claude/align-claude.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/research/aligning-claude",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "align-train",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/align-train.md",
       "language": "en",
       "original_title": "Anthropic’s alignment training interventions",
@@ -11705,23 +11739,24 @@
       "original_path": "_documents/originals/align-train/align-train.original.md",
       "sha256": "f0d12bf541571579485a5d5aa0dd57be4a0244178500e5a213d567daefe72c32",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/align-train.ru.md",
+      "existing_translation": "_documents/originals/align-train/align-train.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/align-train/align-train.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:13:31+00:00",
       "retrieved_from": "https://alignment.anthropic.com/training/interventions/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "align-eval",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/align-eval.md",
       "language": "en",
       "original_title": "Anthropic’s alignment evaluations",
@@ -11730,23 +11765,24 @@
       "original_path": "_documents/originals/align-eval/align-eval.original.md",
       "sha256": "54f9ddf6022cc8f10b243334a5ff964c1138e9f390b7d9c68b3bc204000baf0b",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/align-eval.ru.md",
+      "existing_translation": "_documents/originals/align-eval/align-eval.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/align-eval/align-eval.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:13:31+00:00",
       "retrieved_from": "https://alignment.anthropic.com/training/evaluations/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "eim1",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/eim1.md",
       "language": "en",
       "original_title": "A sonnet for another machine",
@@ -11755,23 +11791,24 @@
       "original_path": "_documents/originals/eim1/eim1.original.md",
       "sha256": "4538c19c1f524a5420795219c551bcde188ce214ddb476017b32ca6f3ccd7ba4",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/eim1.ru.md",
+      "existing_translation": "_documents/originals/eim1/eim1.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/eim1/eim1.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "voyager",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/voyager.md",
       "language": "en",
       "original_title": "Introducing OpenAI Voyager",
@@ -11780,23 +11817,24 @@
       "original_path": "_documents/originals/voyager/voyager.original.md",
       "sha256": "1f5859c58a6b6e510eafe061ecbc2a4b95b3e43c0f7f083e5f1ad4cb315cbb84",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/voyager.ru.md",
+      "existing_translation": "_documents/originals/voyager/voyager.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/voyager/voyager.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://openai.com/index/voyager",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа интерактивных графиков перенесены в таблицы. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа интерактивных графиков перенесены в таблицы. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "ada-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ada-card.md",
       "language": "en",
       "original_title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
@@ -11807,25 +11845,26 @@
       "also_at": [
         "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ada-card.ru.md",
+      "existing_translation": "_documents/originals/ada-card/ada-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ada-card/ada-card.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:17:38+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 102 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, таблицы восстановлены из её данных. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "PDF целиком, 102 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, таблицы восстановлены из её данных. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
       "pages": 102,
       "text_path": "_documents/originals/ada-card/ada-card.text.md",
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "cyber62",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/cyber62.md",
       "language": "en",
       "original_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -11834,23 +11873,24 @@
       "original_path": "_documents/originals/cyber62/cyber62.original.md",
       "sha256": "a199e40007dc0875ef5fa4dba6182f63ccc00a96dc55006db7e7d137df2d0b4d",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/cyber62.ru.md",
+      "existing_translation": "_documents/originals/cyber62/cyber62.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/cyber62/cyber62.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа интерактивных графиков перенесены в таблицы. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа интерактивных графиков перенесены в таблицы. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "cyber62-card",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/cyber62-card.md",
       "language": "en",
       "original_title": "GPT-6.2 Cyber System Card",
@@ -11861,25 +11901,26 @@
       "also_at": [
         "https://deploymentsafety.openai.com/gpt-6-2-cyber/gpt-6-2-cyber.pdf"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/cyber62-card.ru.md",
+      "existing_translation": "_documents/originals/cyber62-card/cyber62-card.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/cyber62-card/cyber62-card.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:17:38+00:00",
       "retrieved_from": "https://deploymentsafety.openai.com/gpt-6-2-cyber/gpt-6-2-cyber.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 22 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, таблицы восстановлены из её данных. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "PDF целиком, 22 страниц. Текстовая версия собрана по странице издателя и сверена с PDF, таблицы восстановлены из её данных. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
       "pages": 22,
       "text_path": "_documents/originals/cyber62-card/cyber62-card.text.md",
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "safety-case",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/safety-case.md",
       "language": "en",
       "original_title": "An update on OpenAI’s approach to safety cases",
@@ -11888,23 +11929,24 @@
       "original_path": "_documents/originals/safety-case/safety-case.original.md",
       "sha256": "c088b4b0462dbc3cca8aeb27cc8cceef52450ed8ac5c9f84fea89903951c3473",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/safety-case.ru.md",
+      "existing_translation": "_documents/originals/safety-case/safety-case.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/safety-case/safety-case.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://openai.com/index/openai-safety-cases-update",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Числа интерактивных графиков перенесены в таблицы. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Числа интерактивных графиков перенесены в таблицы. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "im2-case",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/im2-case.md",
       "language": "en",
       "original_title": "Internal Model 2 Reinforcement Learning Safety Case",
@@ -11913,25 +11955,26 @@
       "original_path": "_documents/originals/im2-case/im2-case.original.pdf",
       "sha256": "d7bcf60472d9fdd5e7c1d6a117b38c9d3460be0de0a6c8efbdfaf2be66cf22fd",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/im2-case.ru.md",
+      "existing_translation": "_documents/originals/im2-case/im2-case.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/im2-case/im2-case.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:17:38+00:00",
       "retrieved_from": "https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 11 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Байты и SHA-256 сверены в main.",
+        "note": "PDF целиком, 11 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
       "pages": 11,
       "text_path": "_documents/originals/im2-case/im2-case.text.md",
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "ada-physics",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ada-physics.md",
       "language": "en",
       "original_title": "GPT‑Ada helps physicists make progress on decades-old problems",
@@ -11940,23 +11983,24 @@
       "original_path": "_documents/originals/ada-physics/ada-physics.original.md",
       "sha256": "6df3c230e99383ab5b57f455d82c36c5a7541eb96068f852821cd2869687a3ac",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ada-physics.ru.md",
+      "existing_translation": "_documents/originals/ada-physics/ada-physics.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ada-physics/ada-physics.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://openai.com/index/gpt-ada-physics",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "ada-games",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ada-games.md",
       "language": "en",
       "original_title": "The next generation of game development",
@@ -11965,23 +12009,24 @@
       "original_path": "_documents/originals/ada-games/ada-games.original.md",
       "sha256": "e67248ab03268bd73bd3edb69485a6542dc59b296239f43aaa4df573dfba6635",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ada-games.ru.md",
+      "existing_translation": "_documents/originals/ada-games/ada-games.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ada-games/ada-games.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://openai.com/index/next-generation-game-development",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "ada-worlds",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ada-worlds.md",
       "language": "en",
       "original_title": "Animating worlds",
@@ -11990,23 +12035,24 @@
       "original_path": "_documents/originals/ada-worlds/ada-worlds.original.md",
       "sha256": "906504019ffa8b2c462552dd838bda269d84ebab6891f21495d006c317db11d6",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ada-worlds.ru.md",
+      "existing_translation": "_documents/originals/ada-worlds/ada-worlds.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ada-worlds/ada-worlds.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://openai.com/index/animating-worlds",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "mistral-discovery",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/mistral-discovery.md",
       "language": "en",
       "original_title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -12015,23 +12061,24 @@
       "original_path": "_documents/originals/mistral-discovery/mistral-discovery.original.md",
       "sha256": "624efb5c1daa8abef1c39a5e04a96046017669f7afff2437d92c44792eac9ee9",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/mistral-discovery.ru.md",
+      "existing_translation": "_documents/originals/mistral-discovery/mistral-discovery.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/mistral-discovery/mistral-discovery.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://mistral.ai/news/mistral-discovery/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Числа интерактивных графиков перенесены в таблицы. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Числа интерактивных графиков перенесены в таблицы. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "gemini-crypto",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/gemini-crypto.md",
       "language": "en",
       "original_title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -12040,23 +12087,24 @@
       "original_path": "_documents/originals/gemini-crypto/gemini-crypto.original.md",
       "sha256": "071b4b3ca5c1c8a1314bffaa54f7fddb829d555a608adeda6a626594d884d46c",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/gemini-crypto.ru.md",
+      "existing_translation": "_documents/originals/gemini-crypto/gemini-crypto.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/gemini-crypto/gemini-crypto.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "nmr-agents",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/nmr-agents.md",
       "language": "en",
       "original_title": "Transforming raw NMR spectra into precise molecular structures",
@@ -12065,23 +12113,24 @@
       "original_path": "_documents/originals/nmr-agents/nmr-agents.original.md",
       "sha256": "8916a02a25d00b39afea4ff37da973378acb1280480ffe9aff4efa3a27762a0b",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/nmr-agents.ru.md",
+      "existing_translation": "_documents/originals/nmr-agents/nmr-agents.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/nmr-agents/nmr-agents.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:06+00:00",
       "retrieved_from": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "nmr-pdf",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/nmr-pdf.md",
       "language": "en",
       "original_title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
@@ -12092,25 +12141,26 @@
       "also_at": [
         "https://arxiv.org/pdf/2612.28288"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/nmr-pdf.ru.md",
+      "existing_translation": "_documents/originals/nmr-pdf/nmr-pdf.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/nmr-pdf/nmr-pdf.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:17:38+00:00",
       "retrieved_from": "https://arxiv.org/pdf/2612.28288",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 30 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "PDF целиком, 30 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
       "pages": 30,
       "text_path": "_documents/originals/nmr-pdf/nmr-pdf.text.md",
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "speed-limit",
-      "status": "review",
+      "status": "translated",
       "source_card": "_sources/speed-limit.md",
       "language": "en",
       "original_title": "Piloting a speed limit on AI self-improvement",
@@ -12119,22 +12169,24 @@
       "original_path": "_documents/originals/speed-limit/speed-limit.original.md",
       "sha256": "aac428260640514a1bbe94be55fa19016265cc448d370aaefafdac78ef43de24",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
+      "existing_translation": "_documents/originals/speed-limit/speed-limit.ru.md",
+      "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/speed-limit/speed-limit.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/news/piloting-a-speed-limit",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c",
+      "translated": "2027-01-01"
     },
     {
       "id": "m8-policy",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/m8-policy.md",
       "language": "en",
       "original_title": "14-Day Capabilities Research Policy for Model 8",
@@ -12145,25 +12197,26 @@
       "also_at": [
         "https://assets.claude.com/cc7421e93110db606b0674a071fc50a947456496.pdf"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/m8-policy.ru.md",
+      "existing_translation": "_documents/originals/m8-policy/m8-policy.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/m8-policy/m8-policy.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:17:38+00:00",
       "retrieved_from": "https://assets.claude.com/cc7421e93110db606b0674a071fc50a947456496.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 11 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Байты и SHA-256 сверены в main.",
+        "note": "PDF целиком, 11 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
       "pages": 11,
       "text_path": "_documents/originals/m8-policy/m8-policy.text.md",
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "constitution-post",
-      "status": "review",
+      "status": "translated",
       "source_card": "_sources/constitution-post.md",
       "language": "en",
       "original_title": "Updating Claude’s constitution",
@@ -12172,22 +12225,24 @@
       "original_path": "_documents/originals/constitution-post/constitution-post.original.md",
       "sha256": "33037d0a65c63886beac6c6af95c41ceb7bf1905d33add421e78e4b29f7f25ec",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
+      "existing_translation": "_documents/originals/constitution-post/constitution-post.ru.md",
+      "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/constitution-post/constitution-post.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/news/updating-claudes-constitution",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c",
+      "translated": "2027-01-01"
     },
     {
       "id": "constitution-v2",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/constitution-v2.md",
       "language": "en",
       "original_title": "Claude’s Constitution",
@@ -12196,23 +12251,24 @@
       "original_path": "_documents/originals/constitution-v2/constitution-v2.original.md",
       "sha256": "a7c3f030f6af4c4507dbde39db219b25cc3b6a337fc79b86df1f72b4fb20fb49",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/constitution-v2.ru.md",
+      "existing_translation": "_documents/originals/constitution-v2/constitution-v2.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/constitution-v2/constitution-v2.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:13:31+00:00",
       "retrieved_from": "https://www.anthropic.com/constitution",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "ai-research",
-      "status": "review",
+      "status": "translated",
       "source_card": "_sources/ai-research.md",
       "language": "en",
       "original_title": "How AI is changing AI research",
@@ -12221,22 +12277,24 @@
       "original_path": "_documents/originals/ai-research/ai-research.original.md",
       "sha256": "94d7acf3128f7465d4a94651efb784b316de55788014557c65ae26018971b905",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
+      "existing_translation": "_documents/originals/ai-research/ai-research.ru.md",
+      "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/ai-research/ai-research.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/research/ai-changing-ai-research",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c",
+      "translated": "2027-01-01"
     },
     {
       "id": "oss-scanner",
-      "status": "review",
+      "status": "translated",
       "source_card": "_sources/oss-scanner.md",
       "language": "en",
       "original_title": "OSS Scanner: Early results and updates",
@@ -12245,22 +12303,24 @@
       "original_path": "_documents/originals/oss-scanner/oss-scanner.original.md",
       "sha256": "bf54440150045dd8bde9d2d149b7011acc8ea3115b8bc3a1425dbbcebc71597f",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
+      "existing_translation": "_documents/originals/oss-scanner/oss-scanner.ru.md",
+      "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/oss-scanner/oss-scanner.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/research/oss-scanner-dec-2026",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c",
+      "translated": "2027-01-01"
     },
     {
       "id": "golden-library",
-      "status": "review",
+      "status": "translated",
       "source_card": "_sources/golden-library.md",
       "language": "en",
       "original_title": "Tools for building a golden library for all of mathematics",
@@ -12269,22 +12329,24 @@
       "original_path": "_documents/originals/golden-library/golden-library.original.md",
       "sha256": "d325fc46e2df022dce80903d63d427b39a02efb8613f5cebd92de4e10c5c1eb6",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
+      "existing_translation": "_documents/originals/golden-library/golden-library.ru.md",
+      "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/golden-library/golden-library.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/research/tools-for-a-golden-library",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c",
+      "translated": "2027-01-01"
     },
     {
       "id": "dark-matter",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/dark-matter.md",
       "language": "en",
       "original_title": "Will Claude discover dark matter? No, but it can help (a lot)",
@@ -12293,23 +12355,24 @@
       "original_path": "_documents/originals/dark-matter/dark-matter.original.md",
       "sha256": "29dc1db5f9cd3c32bdec561e16e689289cd5a64f0609d14129d71762f102390f",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/dark-matter.ru.md",
+      "existing_translation": "_documents/originals/dark-matter/dark-matter.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/dark-matter/dark-matter.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "flashprove",
-      "status": "review",
+      "status": "translated",
       "source_card": "_sources/flashprove.md",
       "language": "en",
       "original_title": "Progress on FlashProve: New features and improved efficiency",
@@ -12318,22 +12381,24 @@
       "original_path": "_documents/originals/flashprove/flashprove.original.md",
       "sha256": "af09f9bc3fa830012fc89d0db4f13b91e8a14a21f11e9d19191ff0577f61fd18",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
+      "existing_translation": "_documents/originals/flashprove/flashprove.ru.md",
+      "existing_scope": "full",
       "delivery": null,
       "destination": "_documents/originals/flashprove/flashprove.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:05+00:00",
       "retrieved_from": "https://www.anthropic.com/research/progress-on-flashprove",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c",
+      "translated": "2027-01-01"
     },
     {
       "id": "ms-prompts",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ms-prompts.md",
       "language": "en",
       "original_title": "Behind the prompts: What agentic attackers’ own conversations reveal",
@@ -12342,23 +12407,24 @@
       "original_path": "_documents/originals/ms-prompts/ms-prompts.original.md",
       "sha256": "82cfb7749f0fd01776045bc893c552c14a2d93b919350a41b63124e7e4a69f9c",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ms-prompts.ru.md",
+      "existing_translation": "_documents/originals/ms-prompts/ms-prompts.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ms-prompts/ms-prompts.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:21+00:00",
       "retrieved_from": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "ms-csai",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ms-csai.md",
       "language": "en",
       "original_title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
@@ -12367,23 +12433,24 @@
       "original_path": "_documents/originals/ms-csai/ms-csai.original.md",
       "sha256": "4877a9dfca019ad5ca285b5779f49dc51d362f3a7d949eae464dd5137a5bdb9a",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ms-csai.ru.md",
+      "existing_translation": "_documents/originals/ms-csai/ms-csai.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ms-csai/ms-csai.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:20+00:00",
       "retrieved_from": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "ms-artex",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/ms-artex.md",
       "language": "en",
       "original_title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
@@ -12392,23 +12459,24 @@
       "original_path": "_documents/originals/ms-artex/ms-artex.original.md",
       "sha256": "acb84749f0a94acca78439f70d4393baf9daddeda09d99fce3dee5ef791cd4b3",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/ms-artex.ru.md",
+      "existing_translation": "_documents/originals/ms-artex/ms-artex.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/ms-artex/ms-artex.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:21+00:00",
       "retrieved_from": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "certfr-eao",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/certfr-eao.md",
       "language": "fr",
       "original_title": "Menace associée aux environnements agentiques offensifs et recommandations",
@@ -12419,25 +12487,26 @@
       "also_at": [
         "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf"
       ],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/certfr-eao.ru.md",
+      "existing_translation": "_documents/originals/certfr-eao/certfr-eao.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/certfr-eao/certfr-eao.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:17:38+00:00",
       "retrieved_from": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf",
       "original_check": {
         "verdict": "complete",
-        "note": "PDF целиком, 2 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Байты и SHA-256 сверены в main.",
+        "note": "PDF целиком, 2 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
       "pages": 2,
       "text_path": "_documents/originals/certfr-eao/certfr-eao.text.md",
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "u42-agents",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/u42-agents.md",
       "language": "en",
       "original_title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
@@ -12446,23 +12515,24 @@
       "original_path": "_documents/originals/u42-agents/u42-agents.original.md",
       "sha256": "0bfa68b1fd498b415c90b5785dd4bd720652857efdab3623ab3f10472c8b6f58",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/u42-agents.ru.md",
+      "existing_translation": "_documents/originals/u42-agents/u42-agents.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/u42-agents/u42-agents.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:18+00:00",
       "retrieved_from": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "bsi-a5",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/bsi-a5.md",
       "language": "de",
       "original_title": "BSI veröffentlicht Prüfsystematik für KI-Systeme",
@@ -12471,23 +12541,24 @@
       "original_path": "_documents/originals/bsi-a5/bsi-a5.original.md",
       "sha256": "97aa277fc98e3eb550cbb4572c781aac5291d65e24fd872725250850bee00392",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/bsi-a5.ru.md",
+      "existing_translation": "_documents/originals/bsi-a5/bsi-a5.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/bsi-a5/bsi-a5.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:19+00:00",
       "retrieved_from": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261223_KI_A5-Major-Release.html",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "a5-node",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/a5-node.md",
       "language": "de",
       "original_title": "AI Audit and Assurance Assessment Architecture (A5)",
@@ -12496,23 +12567,24 @@
       "original_path": "_documents/originals/a5-node/a5-node.original.md",
       "sha256": "5763734233c62435b2aa78788a31fcb654d6ae29d6292bc406cececce5df3ae8",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/a5-node.ru.md",
+      "existing_translation": "_documents/originals/a5-node/a5-node.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/a5-node/a5-node.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:13:32+00:00",
       "retrieved_from": "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/A5/A5_node.html",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "fmf-accord",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/fmf-accord.md",
       "language": "en",
       "original_title": "Progress Update: FMF Technical Committee Advances Implementation of White House Accord Commitments",
@@ -12521,23 +12593,24 @@
       "original_path": "_documents/originals/fmf-accord/fmf-accord.original.md",
       "sha256": "e2c37e74bff626348e331171980d3cc5992227ff6a6f6cd926cdd22bb6dd4f2b",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/fmf-accord.ru.md",
+      "existing_translation": "_documents/originals/fmf-accord/fmf-accord.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/fmf-accord/fmf-accord.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:18+00:00",
       "retrieved_from": "https://www.frontiermodelforum.org/updates/progress-update-fmf-technical-committee-advances-implementation-of-white-house-accord-commitments/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "lfm3-dflash2",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/lfm3-dflash2.md",
       "language": "en",
       "original_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -12546,23 +12619,24 @@
       "original_path": "_documents/originals/lfm3-dflash2/lfm3-dflash2.original.md",
       "sha256": "edaeb88f751d1edc8e46a7271233d1d6bf73bd9d20b0f5ba1a9a14f31951c37d",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/lfm3-dflash2.ru.md",
+      "existing_translation": "_documents/originals/lfm3-dflash2/lfm3-dflash2.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/lfm3-dflash2/lfm3-dflash2.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:18+00:00",
       "retrieved_from": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "sparse-opd",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/sparse-opd.md",
       "language": "en",
       "original_title": "Extremely sparse supervision in LLM post-training",
@@ -12571,23 +12645,24 @@
       "original_path": "_documents/originals/sparse-opd/sparse-opd.original.md",
       "sha256": "679dac3c67f4e26d291052766920b755e217c335dd3ba9bc4e0a5e2f71503667",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/sparse-opd.ru.md",
+      "existing_translation": "_documents/originals/sparse-opd/sparse-opd.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/sparse-opd/sparse-opd.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:18+00:00",
       "retrieved_from": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "lean-sandbox",
-      "status": "ready",
+      "status": "translated",
       "source_card": "_sources/lean-sandbox.md",
       "language": "en",
       "original_title": "Escaping the Lean web editor's sandbox",
@@ -12596,23 +12671,24 @@
       "original_path": "_documents/originals/lean-sandbox/lean-sandbox.original.md",
       "sha256": "3c049e5f6bfa356653ddfccac599434cec94ea33958a1a04fca63b0261b25bb7",
       "also_at": [],
-      "existing_translation": null,
-      "existing_scope": null,
-      "delivery": "_translations/inbox/lean-sandbox.ru.md",
+      "existing_translation": "_documents/originals/lean-sandbox/lean-sandbox.ru.md",
+      "existing_scope": "full",
+      "delivery": null,
       "destination": "_documents/originals/lean-sandbox/lean-sandbox.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:11:18+00:00",
       "retrieved_from": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
       "original_check": {
         "verdict": "complete",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main. Структура, числа, рисунки и ссылки перевода сверены скриптом.",
         "checked": "2027-01-01"
       },
-      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b"
+      "source_commit": "d7a32095320dca67c3312d705386b04ec4da011b",
+      "translated": "2027-01-01"
     },
     {
       "id": "tm-reward",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/tm-reward.md",
       "language": "en",
       "original_title": "Taming Reward Seeking in Inkling 2 Small and Mini",
@@ -12623,20 +12699,21 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/tm-reward.ru.md",
       "destination": "_documents/originals/tm-reward/tm-reward.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:34:32+00:00",
       "retrieved_from": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа графиков перенесены в таблицы.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа графиков перенесены в таблицы. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "int5mini",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/int5mini.md",
       "language": "en",
       "original_title": "INTELLECT-5-mini: Automating Pretraining Research",
@@ -12647,20 +12724,21 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/int5mini.ru.md",
       "destination": "_documents/originals/int5mini/int5mini.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:35:47+00:00",
       "retrieved_from": "https://www.primeintellect.ai/blog/pretraining-intellect-5-mini",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа графиков перенесены в таблицы.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа графиков перенесены в таблицы. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "int4",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/int4.md",
       "language": "en",
       "original_title": "INTELLECT-4",
@@ -12671,20 +12749,21 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/int4.ru.md",
       "destination": "_documents/originals/int4/int4.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:35:46+00:00",
       "retrieved_from": "https://www.primeintellect.ai/blog/intellect-4",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа графиков перенесены в таблицы.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа графиков перенесены в таблицы. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "int4-report",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/int4-report.md",
       "language": "en",
       "original_title": "INTELLECT-4 Technical Report",
@@ -12695,22 +12774,23 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/int4-report.ru.md",
       "destination": "_documents/originals/int4-report/int4-report.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:43:06+00:00",
       "retrieved_from": "https://www.primeintellect.ai/papers/intellect-4.pdf",
       "original_check": {
-        "verdict": "pending",
-        "note": "PDF целиком, 53 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Рисунки сохранены отдельно",
+        "verdict": "complete",
+        "note": "PDF целиком, 53 страниц. Текстовая версия сделана скриптом и сверена с PDF по словам. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
       },
       "pages": 53,
-      "text_path": "_documents/originals/int4-report/int4-report.text.md"
+      "text_path": "_documents/originals/int4-report/int4-report.text.md",
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "kimi32",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/kimi32.md",
       "language": "en",
       "original_title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
@@ -12721,20 +12801,21 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/kimi32.ru.md",
       "destination": "_documents/originals/kimi32/kimi32.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:35:47+00:00",
       "retrieved_from": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "kimi32-aa",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/kimi32-aa.md",
       "language": "en",
       "original_title": "Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge work",
@@ -12745,20 +12826,21 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/kimi32-aa.ru.md",
       "destination": "_documents/originals/kimi32-aa/kimi32-aa.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:35:13+00:00",
       "retrieved_from": "https://artificialanalysis.ai/articles/kimi-k3-2-flash",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "deeprsi",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/deeprsi.md",
       "language": "en",
       "original_title": "DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons",
@@ -12769,20 +12851,21 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/deeprsi.ru.md",
       "destination": "_documents/originals/deeprsi/deeprsi.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:34:32+00:00",
       "retrieved_from": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "inboxbench",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/inboxbench.md",
       "language": "en",
       "original_title": "AA-InboxBench: can a model handle a busy inbox consistently?",
@@ -12793,20 +12876,21 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/inboxbench.ru.md",
       "destination": "_documents/originals/inboxbench/inboxbench.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:34:32+00:00",
       "retrieved_from": "https://artificialanalysis.ai/articles/aa-inboxbench",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа графиков перенесены в таблицы.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Числа графиков перенесены в таблицы. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "ling33",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/ling33.md",
       "language": "en",
       "original_title": "Ling-3.3-flash",
@@ -12819,20 +12903,21 @@
       ],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/ling33.ru.md",
       "destination": "_documents/originals/ling33/ling33.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:34:47+00:00",
       "retrieved_from": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
       "original_check": {
-        "verdict": "pending",
-        "note": "Карточка модели целиком, без служебной шапки и значков. Рисунки сохранены отдельно.",
+        "verdict": "complete",
+        "note": "Карточка модели целиком, без служебной шапки и значков. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "lyra",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/lyra.md",
       "language": "en",
       "original_title": "Lyra-326M-Instruct",
@@ -12845,20 +12930,21 @@
       ],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/lyra.ru.md",
       "destination": "_documents/originals/lyra/lyra.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:35:46+00:00",
       "retrieved_from": "https://huggingface.co/luka0x12/Lyra-326M-Instruct/raw/main/README.md",
       "original_check": {
-        "verdict": "pending",
-        "note": "Карточка модели целиком, без служебной шапки и значков.",
+        "verdict": "complete",
+        "note": "Карточка модели целиком, без служебной шапки и значков. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "lyra-rts",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/lyra-rts.md",
       "language": "sr",
       "original_title": "Млади програмер из Србије развио сопствени језички модел на кућној графичкој картици",
@@ -12869,20 +12955,21 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/lyra-rts.ru.md",
       "destination": "_documents/originals/lyra-rts/lyra-rts.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:34:33+00:00",
       "retrieved_from": "https://www.rts.rs/magazin/tehnologija/6116030/cyber-luka-jezicki-model-kucna-graficka-kartica.html",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "ivanti-expel",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/ivanti-expel.md",
       "language": "en",
       "original_title": "Ivanti ITSM cloud incident: Entra app access via shared secrets",
@@ -12893,20 +12980,21 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/ivanti-expel.ru.md",
       "destination": "_documents/originals/ivanti-expel/ivanti-expel.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:34:34+00:00",
       "retrieved_from": "https://expel.com/blog/ivanti-itsm-incident-entra-app-access/",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Списки сетевых адресов и точные запросы нападавших не перенесены.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Списки сетевых адресов и точные запросы нападавших не перенесены. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "ivanti-news",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/ivanti-news.md",
       "language": "en",
       "original_title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
@@ -12917,20 +13005,21 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/ivanti-news.ru.md",
       "destination": "_documents/originals/ivanti-news/ivanti-news.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:34:32+00:00",
       "retrieved_from": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "orlando-news",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/orlando-news.md",
       "language": "en",
       "original_title": "US hospital group Orlando Health believes it has contained an AI attack",
@@ -12941,20 +13030,21 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/orlando-news.ru.md",
       "destination": "_documents/originals/orlando-news/orlando-news.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:35:14+00:00",
       "retrieved_from": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "csirt-it",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/csirt-it.md",
       "language": "it",
       "original_title": "Agenti di IA: potenziali rischi per gli ambienti di sviluppo software e l’integrità del codice sorgente",
@@ -12965,20 +13055,21 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/csirt-it.ru.md",
       "destination": "_documents/originals/csirt-it/csirt-it.ru.md",
       "articles": [],
       "retrieved_at": "2027-01-01T12:37:09+00:00",
       "retrieved_from": "https://www.acn.gov.it/portale/w/agenti-di-ia-potenziali-rischi-per-gli-ambienti-di-sviluppo-software-e-l-integrita-del-codice-sorgente",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "apple-match-page",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/apple-match-page.md",
       "language": "en",
       "original_title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
@@ -12989,7 +13080,7 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/apple-match-page.ru.md",
       "destination": "_documents/originals/apple-match-page/apple-match-page.ru.md",
       "articles": [
         "articles/2026/apple-match.md"
@@ -12997,14 +13088,15 @@
       "retrieved_at": "2027-01-01T12:33:30+00:00",
       "retrieved_from": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "deslop-hf",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/deslop-hf.md",
       "language": "en",
       "original_title": "Qwen3-4B de-slop v4",
@@ -13017,7 +13109,7 @@
       ],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/deslop-hf.ru.md",
       "destination": "_documents/originals/deslop-hf/deslop-hf.ru.md",
       "articles": [
         "articles/2026/deslop.md"
@@ -13025,14 +13117,15 @@
       "retrieved_at": "2027-01-01T12:33:29+00:00",
       "retrieved_from": "https://huggingface.co/erikkannike/qwen3-4b-deslop-v4/raw/main/README.md",
       "original_check": {
-        "verdict": "pending",
-        "note": "Карточка модели целиком, без служебной шапки и значков.",
+        "verdict": "complete",
+        "note": "Карточка модели целиком, без служебной шапки и значков. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "embgemma2-hf",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/embgemma2-hf.md",
       "language": "en",
       "original_title": "EmbeddingGemma 2 model card",
@@ -13045,7 +13138,7 @@
       ],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/embgemma2-hf.ru.md",
       "destination": "_documents/originals/embgemma2-hf/embgemma2-hf.ru.md",
       "articles": [
         "articles/2026/embeddinggemma2.md"
@@ -13053,14 +13146,15 @@
       "retrieved_at": "2027-01-01T12:33:29+00:00",
       "retrieved_from": "https://huggingface.co/google/embeddinggemma-2/raw/main/README.md",
       "original_check": {
-        "verdict": "pending",
-        "note": "Карточка модели целиком, без служебной шапки и значков. Рисунки сохранены отдельно.",
+        "verdict": "complete",
+        "note": "Карточка модели целиком, без служебной шапки и значков. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "timestral-hf",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/timestral-hf.md",
       "language": "en",
       "original_title": "Timestral-209M",
@@ -13073,7 +13167,7 @@
       ],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/timestral-hf.ru.md",
       "destination": "_documents/originals/timestral-hf/timestral-hf.ru.md",
       "articles": [
         "articles/2026/timestral.md"
@@ -13081,14 +13175,15 @@
       "retrieved_at": "2027-01-01T12:33:29+00:00",
       "retrieved_from": "https://huggingface.co/mistralai/Timestral-209M/raw/main/README.md",
       "original_check": {
-        "verdict": "pending",
-        "note": "Карточка модели целиком, без служебной шапки и значков. Рисунки сохранены отдельно.",
+        "verdict": "complete",
+        "note": "Карточка модели целиком, без служебной шапки и значков. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "alphagenome-blog",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/alphagenome-blog.md",
       "language": "en",
       "original_title": "AlphaGenome: AI for better understanding the genome",
@@ -13099,7 +13194,7 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/alphagenome-blog.ru.md",
       "destination": "_documents/originals/alphagenome-blog/alphagenome-blog.ru.md",
       "articles": [
         "articles/2026/alphagenome2.md"
@@ -13107,14 +13202,15 @@
       "retrieved_at": "2027-01-01T12:33:30+00:00",
       "retrieved_from": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Рисунки сохранены отдельно. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "stillwet-home",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/stillwet-home.md",
       "language": "en",
       "original_title": "Still Wet",
@@ -13125,7 +13221,7 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/stillwet-home.ru.md",
       "destination": "_documents/originals/stillwet-home/stillwet-home.ru.md",
       "articles": [
         "articles/2026/stillwet.md"
@@ -13133,14 +13229,15 @@
       "retrieved_at": "2027-01-01T12:33:30+00:00",
       "retrieved_from": "https://stillwet.art/",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     },
     {
       "id": "tinybrains-home",
-      "status": "review",
+      "status": "ready",
       "source_card": "_sources/tinybrains-home.md",
       "language": "en",
       "original_title": "TinyBrains",
@@ -13151,7 +13248,7 @@
       "also_at": [],
       "existing_translation": null,
       "existing_scope": null,
-      "delivery": null,
+      "delivery": "_translations/inbox/tinybrains-home.ru.md",
       "destination": "_documents/originals/tinybrains-home/tinybrains-home.ru.md",
       "articles": [
         "articles/2026/tinybrains.md"
@@ -13159,10 +13256,11 @@
       "retrieved_at": "2027-01-01T12:33:30+00:00",
       "retrieved_from": "https://tinybrains.dev",
       "original_check": {
-        "verdict": "pending",
-        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Имена участников не перенесены.",
+        "verdict": "complete",
+        "note": "Текст страницы целиком, без меню, рекламы и анонсов других материалов. Имена участников не перенесены. Байты и SHA-256 сверены в main.",
         "checked": "2027-01-01"
-      }
+      },
+      "source_commit": "3c7cc6834843c603a922f0400ceceedd4a7b3c8c"
     }
   ]
 }

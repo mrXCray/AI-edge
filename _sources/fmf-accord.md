@@ -28,5 +28,5 @@ Frontier Model Forum · en · 2026-12-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.frontiermodelforum.org](www.frontiermodelforum.org.md) · [Снимок · fmf-accord](../_documents/originals/fmf-accord/fmf-accord.original.md)
+[www.frontiermodelforum.org](www.frontiermodelforum.org.md) · [Снимок · fmf-accord](../_documents/originals/fmf-accord/fmf-accord.original.md) · [Перевод](../_documents/originals/fmf-accord/fmf-accord.ru.md)
 <!-- /source-ledger -->

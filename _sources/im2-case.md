@@ -28,5 +28,5 @@ OpenAI · en · 2026-12-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[cdn.openai.com](cdn.openai.com.md) · [PDF · im2-case](../_documents/originals/im2-case/im2-case.original.pdf) · [Markdown · im2-case](../_documents/originals/im2-case/im2-case.text.md)
+[cdn.openai.com](cdn.openai.com.md) · [PDF · im2-case](../_documents/originals/im2-case/im2-case.original.pdf) · [Перевод](../_documents/originals/im2-case/im2-case.ru.md) · [Markdown · im2-case](../_documents/originals/im2-case/im2-case.text.md)
 <!-- /source-ledger -->

@@ -27,8 +27,8 @@ text_type: original_analysis_ru
 <!-- read -->
 > **Читать полностью**
 >
-> - [Bringing real-time security oversight to AI agents](../../_documents/originals/guard-google/guard-google.original.md) · оригинал, перевода пока нет
-> - [security · PDF](../../_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf) · оригинал, PDF, перевода пока нет · [Markdown](../../_documents/originals/guard-google-pdf/guard-google-pdf.text.md)
+> - [Контроль действий агентов в момент выполнения](../../_documents/originals/guard-google/guard-google.ru.md) · перевод с английского · 6 мин · [оригинал](../../_documents/originals/guard-google/guard-google.original.md)
+> - [Агент надзора за безопасностью для автономных программистов](../../_documents/originals/guard-google-pdf/guard-google-pdf.ru.md) · перевод с английского · 1 ч 53 мин · [оригинал, PDF](../../_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf) · [Markdown](../../_documents/originals/guard-google-pdf/guard-google-pdf.text.md)
 <!-- /read -->
 
 21 декабря Google DeepMind сообщила о постепенном включении контроля действий в автоматическом режиме Antigravity и при исполнении кода в приложении Gemini. В техническом отчёте от 16 декабря есть важный для службы безопасности результат. Половина решений занимает меньше миллисекунды, хотя в среднем проверка длится больше секунды.
@@ -65,17 +65,17 @@ Google называет среди первых внешних сценарие�
 
 ## Источники
 
-Авторское изложение на русском языке. Полный перевод пока отсутствует.
+Это авторское изложение. Полный перевод источника сохранён рядом с разбором.
 
 
-- Pushmeet Kohli, Raluca Ada Popa, Google DeepMind · [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) · [Контроль действий агентов в момент выполнения](../../_sources/guard-google.md). Полная копия этой редакции отсутствует. Право на открытую перепечатку не подтверждено.
+- Pushmeet Kohli, Raluca Ada Popa, Google DeepMind · [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) · [Контроль действий агентов в момент выполнения](../../_sources/guard-google.md). Оригинал и полный перевод сохранены в книге.
   - [Связанный материал](https://deepmind.google/documents/63/SecurityOversightAgent.pdf)
 
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Bringing real-time security oversight to AI agents](../../_documents/originals/guard-google/guard-google.original.md) · Снимок страницы · [у издателя](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) · [deepmind.google](../../_sources/deepmind.google.md)
-- [security · PDF](../../_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf) · PDF · [Markdown](../../_documents/originals/guard-google-pdf/guard-google-pdf.text.md) · [у издателя](https://deepmind.google/documents/63/SecurityOversightAgent.pdf) · [deepmind.google](../../_sources/deepmind.google.md)
+- [Bringing real-time security oversight to AI agents](../../_documents/originals/guard-google/guard-google.original.md) · [Перевод](../../_documents/originals/guard-google/guard-google.ru.md) · Снимок страницы · [у издателя](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) · [deepmind.google](../../_sources/deepmind.google.md)
+- [security · PDF](../../_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf) · [Перевод](../../_documents/originals/guard-google-pdf/guard-google-pdf.ru.md) · PDF · [Markdown](../../_documents/originals/guard-google-pdf/guard-google-pdf.text.md) · [у издателя](https://deepmind.google/documents/63/SecurityOversightAgent.pdf) · [deepmind.google](../../_sources/deepmind.google.md)
 <!-- /local-sources -->
 
 [Ограничения входных фильтров](guard-local.md) · данные о спорных решениях и ложных остановках.

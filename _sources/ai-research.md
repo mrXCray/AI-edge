@@ -28,5 +28,5 @@ Anthropic · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [Снимок · ai-research](../_documents/originals/ai-research/ai-research.original.md)
+[www.anthropic.com](www.anthropic.com.md) · [Снимок · ai-research](../_documents/originals/ai-research/ai-research.original.md) · [Перевод](../_documents/originals/ai-research/ai-research.ru.md)
 <!-- /source-ledger -->

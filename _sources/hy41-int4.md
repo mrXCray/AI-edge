@@ -19,7 +19,7 @@ Tencent Hy Team · 2026-12-24 · en
 
 [Hy4.1 flash INT4](https://huggingface.co/tencent/Hy4.1-flash-INT4)
 
-[Документация](../_documents/originals/hy41-int4/hy41-int4.original.md) · [Условия](../_llms/hf/2026-12-22/4b/tencent--hy4.1-flash-int4/LICENSE). Дата редакции на Hugging Face.
+[Документация](../_documents/originals/hy41-int4/hy41-int4.original.md) · [Перевод](../_documents/originals/hy41-int4/hy41-int4.ru.md) · [Условия](../_llms/hf/2026-12-22/4b/tencent--hy4.1-flash-int4/LICENSE). Дата редакции на Hugging Face.
 
 ## Где используется
 

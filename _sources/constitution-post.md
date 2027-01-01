@@ -28,5 +28,5 @@ Anthropic · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.anthropic.com](www.anthropic.com.md) · [Снимок · constitution-post](../_documents/originals/constitution-post/constitution-post.original.md)
+[www.anthropic.com](www.anthropic.com.md) · [Снимок · constitution-post](../_documents/originals/constitution-post/constitution-post.original.md) · [Перевод](../_documents/originals/constitution-post/constitution-post.ru.md)
 <!-- /source-ledger -->

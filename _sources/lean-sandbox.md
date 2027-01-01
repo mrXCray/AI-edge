@@ -28,5 +28,5 @@ Trail of Bits · en · 2026-12-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.trailofbits.com](blog.trailofbits.com.md) · [Снимок · lean-sandbox](../_documents/originals/lean-sandbox/lean-sandbox.original.md)
+[blog.trailofbits.com](blog.trailofbits.com.md) · [Снимок · lean-sandbox](../_documents/originals/lean-sandbox/lean-sandbox.original.md) · [Перевод](../_documents/originals/lean-sandbox/lean-sandbox.ru.md)
 <!-- /source-ledger -->

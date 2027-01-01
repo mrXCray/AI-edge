@@ -28,5 +28,5 @@ OpenAI · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · cyber62](../_documents/originals/cyber62/cyber62.original.md)
+[openai.com](openai.com.md) · [Снимок · cyber62](../_documents/originals/cyber62/cyber62.original.md) · [Перевод](../_documents/originals/cyber62/cyber62.ru.md)
 <!-- /source-ledger -->

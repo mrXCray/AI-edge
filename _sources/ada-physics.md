@@ -28,5 +28,5 @@ OpenAI · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · ada-physics](../_documents/originals/ada-physics/ada-physics.original.md)
+[openai.com](openai.com.md) · [Снимок · ada-physics](../_documents/originals/ada-physics/ada-physics.original.md) · [Перевод](../_documents/originals/ada-physics/ada-physics.ru.md)
 <!-- /source-ledger -->

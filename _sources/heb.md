@@ -35,5 +35,5 @@ OpenAI и Hebbia · 2026-12-21 · en
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · heb](../_documents/originals/heb/heb.original.md)
+[openai.com](openai.com.md) · [Снимок · heb](../_documents/originals/heb/heb.original.md) · [Перевод](../_documents/originals/heb/heb.ru.md)
 <!-- /source-ledger -->

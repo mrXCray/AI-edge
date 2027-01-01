@@ -31,7 +31,7 @@ text_type: original_analysis_ru
 <!-- read -->
 > **Читать полностью**
 >
-> - [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](../../_documents/originals/claude56/claude56.original.md) · оригинал, перевода пока нет
+> - [Выпуск Claude Opus 5.6 и Sonnet 5.6](../../_documents/originals/claude56/claude56.ru.md) · перевод с английского · 41 мин · [оригинал](../../_documents/originals/claude56/claude56.original.md)
 <!-- /read -->
 
 21 декабря Anthropic представила Claude Opus 5.6 и Claude Sonnet 5.6. Компания сохранила ставки за токены соответствующих предшественников и выбрала новый Sonnet для бесплатного тарифа на сайте. Для команд разработки особенно полезна оговорка о расходах на выполнение задания в Claude Code.
@@ -69,13 +69,13 @@ text_type: original_analysis_ru
 
 ## Источники
 
-Авторское изложение на русском языке. Полный перевод пока отсутствует.
+Это авторское изложение. Полный перевод источника сохранён рядом с разбором.
 
 
-- Anthropic · [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [Выпуск Claude Opus 5.6 и Sonnet 5.6](../../_sources/claude56.md). Полная копия этой редакции отсутствует. Право на открытую перепечатку не подтверждено.
+- Anthropic · [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [Выпуск Claude Opus 5.6 и Sonnet 5.6](../../_sources/claude56.md). Оригинал и полный перевод сохранены в книге.
 
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](../../_documents/originals/claude56/claude56.original.md) · Снимок страницы · [у издателя](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [www.anthropic.com](../../_sources/www.anthropic.com.md)
+- [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](../../_documents/originals/claude56/claude56.original.md) · [Перевод](../../_documents/originals/claude56/claude56.ru.md) · Снимок страницы · [у издателя](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [www.anthropic.com](../../_sources/www.anthropic.com.md)
 <!-- /local-sources -->

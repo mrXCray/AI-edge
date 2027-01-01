@@ -28,5 +28,5 @@ OpenAI · en · 2026-12-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[openai.com](openai.com.md) · [Снимок · eim1](../_documents/originals/eim1/eim1.original.md)
+[openai.com](openai.com.md) · [Снимок · eim1](../_documents/originals/eim1/eim1.original.md) · [Перевод](../_documents/originals/eim1/eim1.ru.md)
 <!-- /source-ledger -->

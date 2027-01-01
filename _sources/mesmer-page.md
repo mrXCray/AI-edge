@@ -32,5 +32,5 @@ mesmertech · en · 2026-12-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[mesmer.tools](mesmer.tools.md) · [Снимок · mesmer-page](../_documents/originals/mesmer-page/mesmer-page.original.md)
+[mesmer.tools](mesmer.tools.md) · [Снимок · mesmer-page](../_documents/originals/mesmer-page/mesmer-page.original.md) · [Перевод](../_documents/originals/mesmer-page/mesmer-page.ru.md)
 <!-- /source-ledger -->

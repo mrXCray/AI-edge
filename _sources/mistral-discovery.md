@@ -28,5 +28,5 @@ Mistral AI · en · 2026-12-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[mistral.ai](mistral.ai.md) · [Снимок · mistral-discovery](../_documents/originals/mistral-discovery/mistral-discovery.original.md)
+[mistral.ai](mistral.ai.md) · [Снимок · mistral-discovery](../_documents/originals/mistral-discovery/mistral-discovery.original.md) · [Перевод](../_documents/originals/mistral-discovery/mistral-discovery.ru.md)
 <!-- /source-ledger -->

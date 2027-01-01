@@ -28,5 +28,5 @@ METR · en · 2026-12-22
 <!-- source-ledger -->
 ## Копии и доступ
 
-[metr.org](metr.org.md) · [Снимок · metr-control](../_documents/originals/metr-control/metr-control.original.md)
+[metr.org](metr.org.md) · [Снимок · metr-control](../_documents/originals/metr-control/metr-control.original.md) · [Перевод](../_documents/originals/metr-control/metr-control.ru.md)
 <!-- /source-ledger -->

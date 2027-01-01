@@ -29,5 +29,5 @@ C4 · ANSSI и CERT-FR · fr · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.cert.cyber.gouv.fr](www.cert.cyber.gouv.fr.md) · [PDF · Угроза наступательных агентных сред и рекомендации](../_documents/originals/certfr-eao/certfr-eao.original.pdf) · [Markdown · Угроза наступательных агентных сред и рекомендации](../_documents/originals/certfr-eao/certfr-eao.text.md)
+[www.cert.cyber.gouv.fr](www.cert.cyber.gouv.fr.md) · [PDF · Угроза наступательных агентных сред и рекомендации](../_documents/originals/certfr-eao/certfr-eao.original.pdf) · [Перевод](../_documents/originals/certfr-eao/certfr-eao.ru.md) · [Markdown · Угроза наступательных агентных сред и рекомендации](../_documents/originals/certfr-eao/certfr-eao.text.md)
 <!-- /source-ledger -->

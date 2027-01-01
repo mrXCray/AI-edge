@@ -27,8 +27,8 @@ text_type: original_analysis_ru
 <!-- read -->
 > **Читать полностью**
 >
-> - [Embedding-free topic discovery in Google Shopping](../../_documents/originals/gshop/gshop.original.md) · оригинал, перевода пока нет
-> - [shop · PDF](../../_documents/originals/gshop-pdf/gshop-pdf.original.pdf) · оригинал, PDF, перевода пока нет · [Markdown](../../_documents/originals/gshop-pdf/gshop-pdf.text.md)
+> - [Как Google Shopping группирует запросы без векторного поиска](../../_documents/originals/gshop/gshop.ru.md) · перевод с английского · 10 мин · [оригинал](../../_documents/originals/gshop/gshop.original.md)
+> - [Calliope: сводки об использовании ИИ без векторных представлений](../../_documents/originals/gshop-pdf/gshop-pdf.ru.md) · перевод с английского · 81 мин · [оригинал, PDF](../../_documents/originals/gshop-pdf/gshop-pdf.original.pdf) · [Markdown](../../_documents/originals/gshop-pdf/gshop-pdf.text.md)
 <!-- /read -->
 
 Покупатель ищет обувь для бега по мокрой тропе и отдельно упоминает поддержку стопы. Магазину полезно видеть спрос на каждое из этих свойств. Отдавать продавцу исходную фразу целиком рискованно. 22 декабря Google Research описала, как превращает такие запросы в статистику намерений в Merchant Center.
@@ -63,15 +63,15 @@ Google сообщает, что функция охватывает сотни �
 
 ## Источники
 
-Авторское изложение на русском языке. Полный перевод пока отсутствует.
+Это авторское изложение. Полный перевод источника сохранён рядом с разбором.
 
 
-- Google Research, Alexander Knop и соавторы · [Embedding-free topic discovery in Google Shopping](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/) · [Как Google Shopping группирует запросы без векторного поиска](../../_sources/gshop.md). Полная копия этой редакции отсутствует. Право на открытую перепечатку не подтверждено.
+- Google Research, Alexander Knop и соавторы · [Embedding-free topic discovery in Google Shopping](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/) · [Как Google Shopping группирует запросы без векторного поиска](../../_sources/gshop.md). Оригинал и полный перевод сохранены в книге.
   - [Связанный материал](https://arxiv.org/pdf/2610.28797)
 
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [Embedding-free topic discovery in Google Shopping](../../_documents/originals/gshop/gshop.original.md) · Снимок страницы · [у издателя](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/) · [research.google](../../_sources/research.google.md)
+- [Embedding-free topic discovery in Google Shopping](../../_documents/originals/gshop/gshop.original.md) · [Перевод](../../_documents/originals/gshop/gshop.ru.md) · Снимок страницы · [у издателя](https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/) · [research.google](../../_sources/research.google.md)
 - [shop · PDF](https://arxiv.org/pdf/2610.28797) · копии нет, нужна проверка · [arxiv.org](../../_sources/arxiv.org.md)
 <!-- /local-sources -->

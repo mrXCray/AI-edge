@@ -17,7 +17,7 @@ date: '2026-12-25'
 
 anthod0 · [Public prompt injection benchmarks · December 2026](https://github.com/anthod0/fast-prompt-guard/blob/df75066be4d331b8d432b76ee2189e300d8f0b7f/docs/benchmark-public-2026.md) · en · MIT
 
-[Полный файл](../_documents/originals/fast-guard-tests/fast-guard-tests.original.md) · [LICENSE](../_documents/originals/fast-guard-tests/LICENSE)
+[Полный файл](../_documents/originals/fast-guard-tests/fast-guard-tests.original.md) · [Перевод](../_documents/originals/fast-guard-tests/fast-guard-tests.ru.md) · [LICENSE](../_documents/originals/fast-guard-tests/LICENSE)
 
 Редакция репозитория на 2026-12-25T06:51:21Z. Дата относится к зафиксированному состоянию кода. Дату обсуждения см. в [каталоге сообщества](../catalog/community/README.md). Получено 28 декабря 2026. SHA-256 `5098fad7e2d12ff28022859e77425db54a76359e21d0dfc78fda38cc8a4a4565`.
 

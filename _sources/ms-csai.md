@@ -28,5 +28,5 @@ Microsoft Security Research, Andres Ramos · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[www.microsoft.com](www.microsoft.com.md) · [Снимок · ms-csai](../_documents/originals/ms-csai/ms-csai.original.md)
+[www.microsoft.com](www.microsoft.com.md) · [Снимок · ms-csai](../_documents/originals/ms-csai/ms-csai.original.md) · [Перевод](../_documents/originals/ms-csai/ms-csai.ru.md)
 <!-- /source-ledger -->

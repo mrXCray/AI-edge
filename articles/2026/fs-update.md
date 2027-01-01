@@ -28,7 +28,7 @@ text_type: original_analysis_ru
 <!-- read -->
 > **Читать полностью**
 >
-> - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](../../_documents/originals/fs-update/fs-update.original.md) · оригинал, перевода пока нет
+> - [Обновление ChatGPT для финансовых организаций](../../_documents/originals/fs-update/fs-update.ru.md) · перевод с английского · 10 мин · [оригинал](../../_documents/originals/fs-update/fs-update.original.md)
 <!-- /read -->
 
 22 декабря OpenAI описала обновление ChatGPT for Financial Services. Команды получили дополнительные способы подобрать компании для сравнения и обращаться к данным о частных фирмах и прогнозам аналитиков. Для владельца внедрения ключевая деталь скрыта в методике испытаний. Там материалы уже лежали перед моделью.
@@ -65,13 +65,13 @@ OpenAI сравнила модели на 56 внутренних задания
 
 ## Источники
 
-Авторское изложение на русском языке. Полный перевод пока отсутствует.
+Это авторское изложение. Полный перевод источника сохранён рядом с разбором.
 
 
-- OpenAI · [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) · [Обновление ChatGPT для финансовых организаций](../../_sources/fs-update.md). Полная копия этой редакции отсутствует. Право на открытую перепечатку не подтверждено.
+- OpenAI · [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) · [Обновление ChatGPT для финансовых организаций](../../_sources/fs-update.md). Оригинал и полный перевод сохранены в книге.
 
 <!-- local-sources -->
 ## Локальные копии источников
 
-- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](../../_documents/originals/fs-update/fs-update.original.md) · Снимок страницы · [у издателя](https://openai.com/index/chatgpt-financial-services-updates) · [openai.com](../../_sources/openai.com.md)
+- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](../../_documents/originals/fs-update/fs-update.original.md) · [Перевод](../../_documents/originals/fs-update/fs-update.ru.md) · Снимок страницы · [у издателя](https://openai.com/index/chatgpt-financial-services-updates) · [openai.com](../../_sources/openai.com.md)
 <!-- /local-sources -->

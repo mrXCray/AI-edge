@@ -27,5 +27,5 @@ Liquid AI · en · 2026-12-21
 <!-- source-ledger -->
 ## Копии и доступ
 
-[huggingface.co](huggingface.co.md) · [Снимок · lfm3-dflash2](../_documents/originals/lfm3-dflash2/lfm3-dflash2.original.md)
+[huggingface.co](huggingface.co.md) · [Снимок · lfm3-dflash2](../_documents/originals/lfm3-dflash2/lfm3-dflash2.original.md) · [Перевод](../_documents/originals/lfm3-dflash2/lfm3-dflash2.ru.md)
 <!-- /source-ledger -->

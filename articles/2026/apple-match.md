@@ -30,7 +30,7 @@ text_type: original_analysis_ru
 <!-- read -->
 > **Источники и переводы**
 >
-> - [Как совместно обучать генеративный поиск и представления документов](../../_documents/originals/apple-match/apple-match.original.pdf) · оригинал, PDF, перевода пока нет · [Markdown](../../_documents/originals/apple-match/apple-match.text.md)
+> - [Как совместно обучать генеративный поиск и представления документов](../../_documents/originals/apple-match/apple-match.ru.md) · перевод с английского · 58 мин · [оригинал, PDF](../../_documents/originals/apple-match/apple-match.original.pdf) · [Markdown](../../_documents/originals/apple-match/apple-match.text.md)
 > - [It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning](../../_documents/originals/apple-match-page/apple-match-page.original.md) · оригинал, перевода пока нет
 > - 2609.00638 · копии нет · адрес не сохранялся · [на сайте](https://arxiv.org/abs/2609.00638)
 <!-- /read -->
@@ -47,7 +47,7 @@ text_type: original_analysis_ru
 
 ## Цифры и условия
 
-В [полном тексте работы](../../_documents/originals/apple-match/apple-match.original.pdf) · [Markdown](../../_documents/originals/apple-match/apple-match.text.md) описаны эксперименты с вариантами CoGR на 4 и 1,7 миллиарда параметров. Для основного сравнения исследователи сообщают об относительном выигрыше по F1 против сильнейшего из сравниваемых методов. На внутренней площадке приложений прибавка составила 10,9%, на публичном наборе WANDS — 36,1%. F1 объединяет полноту и точность. Это относительные изменения метрики, а не разница в процентных пунктах.
+В [полном тексте работы](../../_documents/originals/apple-match/apple-match.original.pdf) · [Перевод](../../_documents/originals/apple-match/apple-match.ru.md) · [Markdown](../../_documents/originals/apple-match/apple-match.text.md) описаны эксперименты с вариантами CoGR на 4 и 1,7 миллиарда параметров. Для основного сравнения исследователи сообщают об относительном выигрыше по F1 против сильнейшего из сравниваемых методов. На внутренней площадке приложений прибавка составила 10,9%, на публичном наборе WANDS — 36,1%. F1 объединяет полноту и точность. Это относительные изменения метрики, а не разница в процентных пунктах.
 
 У схемы есть затраты на подготовку каталога. Если генератор описаний меняется, уже построенный индекс может содержать старые признаки. Для корректного сравнения понадобятся согласованные версии словаря, генераторов и поисковых списков.
 
@@ -71,10 +71,10 @@ text_type: original_analysis_ru
 
 ## Источники
 
-Авторское изложение на русском языке. Полный перевод пока отсутствует.
+Это авторское изложение. Полный перевод источника сохранён рядом с разбором.
 
 
-- Runpeng Dai, Kaili Huang, Changsung Kang, Ciya Liao · [It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning](https://arxiv.org/pdf/2609.00638) · [Как совместно обучать генеративный поиск и представления документов](../../_sources/apple-match.md). [Оригинал в книге](../../_documents/originals/apple-match/apple-match.original.pdf) · [Markdown](../../_documents/originals/apple-match/apple-match.text.md)
+- Runpeng Dai, Kaili Huang, Changsung Kang, Ciya Liao · [It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning](https://arxiv.org/pdf/2609.00638) · [Как совместно обучать генеративный поиск и представления документов](../../_sources/apple-match.md). [Оригинал в книге](../../_documents/originals/apple-match/apple-match.original.pdf) · [Перевод](../../_documents/originals/apple-match/apple-match.ru.md) · [Markdown](../../_documents/originals/apple-match/apple-match.text.md)
   - [Связанный материал](https://machinelearning.apple.com/research/co-evolving-generative-retriever)
   - [Связанный материал](https://arxiv.org/abs/2609.00638)
 

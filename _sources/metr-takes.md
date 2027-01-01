@@ -28,5 +28,5 @@ Redwood Research · en · 2026-12-23
 <!-- source-ledger -->
 ## Копии и доступ
 
-[blog.redwoodresearch.org](blog.redwoodresearch.org.md) · [Снимок · metr-takes](../_documents/originals/metr-takes/metr-takes.original.md)
+[blog.redwoodresearch.org](blog.redwoodresearch.org.md) · [Снимок · metr-takes](../_documents/originals/metr-takes/metr-takes.original.md) · [Перевод](../_documents/originals/metr-takes/metr-takes.ru.md)
 <!-- /source-ledger -->

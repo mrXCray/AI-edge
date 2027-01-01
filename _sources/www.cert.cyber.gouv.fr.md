@@ -17,4 +17,4 @@ generated_by: domains.py
 
 | Материал | В Git | Платный доступ | Примечание | Связь | Дата |
 | --- | --- | --- | --- | --- | --- |
-| [Угроза наступательных агентных сред и рекомендации](https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/) · [файл у автора](https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf) | [PDF](../_documents/originals/certfr-eao/certfr-eao.original.pdf) · [Markdown](../_documents/originals/certfr-eao/certfr-eao.text.md) | Нет |  | [certfr-eao](certfr-eao.md) | 2027-01-01 |
+| [Угроза наступательных агентных сред и рекомендации](https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/) · [файл у автора](https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-011.pdf) | [PDF](../_documents/originals/certfr-eao/certfr-eao.original.pdf) · [Перевод](../_documents/originals/certfr-eao/certfr-eao.ru.md) · [Markdown](../_documents/originals/certfr-eao/certfr-eao.text.md) | Нет |  | [certfr-eao](certfr-eao.md) | 2027-01-01 |
