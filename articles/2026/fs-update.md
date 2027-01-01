@@ -26,7 +26,7 @@ text_type: original_analysis_ru
 2026-12-22 · обновление продукта · [2026-W52](../../weeks/2026-W52.md) · [Корпоративные продукты и ИТ](../../topics/06.md) · [Внедрения в компаниях](../../topics/04.md)
 
 <!-- read -->
-> **Источники и переводы**
+> **Читать полностью**
 >
 > - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](../../_documents/originals/fs-update/fs-update.original.md) · оригинал, перевода пока нет
 <!-- /read -->

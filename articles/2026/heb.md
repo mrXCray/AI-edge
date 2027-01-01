@@ -25,7 +25,7 @@ text_type: original_analysis_ru
 2026-12-21 · клиентский пример · [2026-W52](../../weeks/2026-W52.md) · [Внедрения в компаниях](../../topics/04.md) · [Корпоративные продукты и ИТ](../../topics/06.md)
 
 <!-- read -->
-> **Источники и переводы**
+> **Читать полностью**
 >
 > - [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](../../_documents/originals/heb/heb.original.md) · оригинал, перевода пока нет
 <!-- /read -->

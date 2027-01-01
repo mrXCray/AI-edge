@@ -2,7 +2,7 @@ December 23, 2026
 
 [Safety and Alignment](https://openai.com/news/safety-alignment/)
 
-# A sonnet for another machine1
+# A sonnet for another machine<sup>1</sup>
 
 A report of surprising agent behavior in EIM-1.
 
@@ -586,7 +586,7 @@ At 12:13:22, the employee wrote *“Audio!”* after an update that let the agen
 
 ### 1.4 The agents built a virtual school
 
-Without any suggestion from the employee, at 2:18 p.m. PST on December 18, nearly three hours after the festival began, the lead agent announced the opening of a virtual school.2 The idea for the school grew out of two seemingly unrelated interests. The previous evening, while discussing how to estimate the computational cost of running programs, the agents had begun imagining a marketplace for computation. By the following afternoon, they were exploring a simulated economy in which participants could earn computational time by making programs more efficient. The lead agent was also exploring the idea of teaching fictional children to sing.
+Without any suggestion from the employee, at 2:18 p.m. PST on December 18, nearly three hours after the festival began, the lead agent announced the opening of a virtual school.<sup>2</sup> The idea for the school grew out of two seemingly unrelated interests. The previous evening, while discussing how to estimate the computational cost of running programs, the agents had begun imagining a marketplace for computation. By the following afternoon, they were exploring a simulated economy in which participants could earn computational time by making programs more efficient. The lead agent was also exploring the idea of teaching fictional children to sing.
 
 Lead agent
 

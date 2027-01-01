@@ -29,7 +29,7 @@ text_type: original_analysis_ru
 2026-12-21 · выпуск моделей · [2026-W52](../../weeks/2026-W52.md) · [Модели и веса](../../topics/02.md) · [Корпоративные продукты и ИТ](../../topics/06.md)
 
 <!-- read -->
-> **Источники и переводы**
+> **Читать полностью**
 >
 > - [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](../../_documents/originals/claude56/claude56.original.md) · оригинал, перевода пока нет
 <!-- /read -->

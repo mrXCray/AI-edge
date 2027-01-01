@@ -25,7 +25,7 @@ text_type: original_analysis_ru
 2026-12-21 · начало внедрения · [2026-W52](../../weeks/2026-W52.md) · [Безопасность и управление рисками](../../topics/05.md) · [Корпоративные продукты и ИТ](../../topics/06.md)
 
 <!-- read -->
-> **Источники и переводы**
+> **Читать полностью**
 >
 > - [Bringing real-time security oversight to AI agents](../../_documents/originals/guard-google/guard-google.original.md) · оригинал, перевода пока нет
 > - [security · PDF](../../_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf) · оригинал, PDF, перевода пока нет · [Markdown](../../_documents/originals/guard-google-pdf/guard-google-pdf.text.md)

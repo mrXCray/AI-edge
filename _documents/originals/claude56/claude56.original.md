@@ -30,8 +30,8 @@ The table below shows how Claude Opus 5.6 and Claude Sonnet 5.6 compare with the
 | Business workflows: AutomationBench 1.5 | 63.0% | 50.0% | 45.0% | 71.0% | 52.0% |
 | Healthcare: HealthBench Professional (AA, raw) | 76.7% | 76.1% | 72.0% | 75.1% | – |
 | Visual reasoning: BenchCAD 2.1 (with tools) | 91.4% | 82.0% | – | – | – |
-| Robotics: RoboDojo Sim† | 82.2% | 59.6% | 75.5% | 44.2% | – |
-| Cybersecurity: CVE Rediscovery‡ | 91.2% | 85.6% | – | – | – |
+| Robotics: RoboDojo Sim<sup>†</sup> | 82.2% | 59.6% | 75.5% | 44.2% | – |
+| Cybersecurity: CVE Rediscovery<sup>‡</sup> | 91.2% | 85.6% | – | – | – |
 | Computational materials science: Internal benchmark | 56.6 | 45.5 | – | – | – |
 
 Unless otherwise noted, scores are at each model’s highest effort setting where reported. For more information, see the [system card](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card). † RoboDojo Sim: All scores are from our own runs. See the [system card](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card) for methodology and setup differences. ‡ CVE Rediscovery: An internal evaluation run with cyber and bio safeguards off.
@@ -46,8 +46,8 @@ Unless otherwise noted, scores are at each model’s highest effort setting wher
 | Business workflows: AutomationBench 1.5 | 63.0% | 27.0% | 45.0% | 45.0% | 71.0% |
 | Healthcare: HealthBench Professional (AA, raw) | 76.7% | 71.4% | 71.1% | 72.0% | 75.1% |
 | Visual reasoning: BenchCAD 2.1 (with tools) | 91.4% | 65.3% | 83.5% | – | – |
-| Robotics: RoboDojo Sim† | 82.2% | 39.4% | 64.9% | 75.5% | 44.2% |
-| Cybersecurity: CVE Rediscovery‡ | 91.2% | 81.2% | 91.0% · Claude Mythos 5.2 | – | – |
+| Robotics: RoboDojo Sim<sup>†</sup> | 82.2% | 39.4% | 64.9% | 75.5% | 44.2% |
+| Cybersecurity: CVE Rediscovery<sup>‡</sup> | 91.2% | 81.2% | 91.0% · Claude Mythos 5.2 | – | – |
 | Computational materials science: Internal benchmark | 56.6 | 46.3 | 54.1 | – | – |
 
 Unless otherwise noted, scores are at each model’s highest effort setting where reported. For more information, see the [system card](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card). † RoboDojo Sim: All scores are from our own runs. See the [system card](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card) for methodology and setup differences. ‡ CVE Rediscovery: An internal evaluation run with cyber and bio safeguards off.
@@ -62,8 +62,8 @@ Unless otherwise noted, scores are at each model’s highest effort setting wher
 | Business workflows: AutomationBench 1.5 | 50.0% | 35.0% | 45.0% | – | 71.0% | 52.0% |
 | Healthcare: HealthBench Professional (AA, raw) | 76.1% | 70.8% | 72.0% | 65.3% | 75.1% | – |
 | Visual reasoning: BenchCAD 2.1 (with tools) | 82.0% | 60.9% | – | 73.1% | – | – |
-| Robotics: RoboDojo Sim† | 59.6% | 37.6% | 75.5% | 53.2% | 44.2% | – |
-| Cybersecurity: CVE Rediscovery‡ | 85.6% | 82.5% | – | – | – | – |
+| Robotics: RoboDojo Sim<sup>†</sup> | 59.6% | 37.6% | 75.5% | 53.2% | 44.2% | – |
+| Cybersecurity: CVE Rediscovery<sup>‡</sup> | 85.6% | 82.5% | – | – | – | – |
 | Computational materials science: Internal benchmark | 45.5 | 41.2 | – | – | – | – |
 
 Unless otherwise noted, scores are at each model’s highest effort setting where reported. For more information, see the [system card](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card). † RoboDojo Sim: All scores are from our own runs. See the [system card](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card) for methodology and setup differences. ‡ CVE Rediscovery: An internal evaluation run with cyber and bio safeguards off.
@@ -104,7 +104,7 @@ For customers in our [Cyber Verification Program](https://www.anthropic.com/news
 
 ### Vision and design
 
-Today’s models show particular improvements in vision and spatial awareness. These skills also apply to computer use, where Claude uses a mouse cursor and keyboard similarly to a human user.1 The comparisons below show how the performance of Opus 5.6 compares with that of its predecessor, Opus 5.5, on two tasks where models had to use a computer (as opposed to code) to complete a jigsaw puzzle and to design a 3D animation:
+Today’s models show particular improvements in vision and spatial awareness. These skills also apply to computer use, where Claude uses a mouse cursor and keyboard similarly to a human user.<sup>1</sup> The comparisons below show how the performance of Opus 5.6 compares with that of its predecessor, Opus 5.5, on two tasks where models had to use a computer (as opposed to code) to complete a jigsaw puzzle and to design a 3D animation:
 
 Solving a jigsaw puzzleAnimating a bridge in 3D
 
@@ -362,7 +362,7 @@ Applied AI
 
 Below, we discuss the safeguards we’re launching with Claude Opus 5.6 and Claude Sonnet 5.6, and also what we learned about the models’ behavior in our prerelease safety testing.
 
-Opus 5.6 was also tested by external evaluators, including the UK AI Security Institute, 10a Labs, Frontier Design Group, and METR. Summaries of their findings, along with the full details of our safety testing, are in the [Claude Opus 5.6 and Claude Sonnet 5.6 System Card](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card).2
+Opus 5.6 was also tested by external evaluators, including the UK AI Security Institute, 10a Labs, Frontier Design Group, and METR. Summaries of their findings, along with the full details of our safety testing, are in the [Claude Opus 5.6 and Claude Sonnet 5.6 System Card](https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card).<sup>2</sup>
 
 ### Safeguards
 
@@ -414,7 +414,7 @@ Like previous models, Opus 5.6 and Sonnet 5.6 both show strong cybersecurity cap
 
 As we explain in a new post on our [current approach to how we align Claude](https://www.anthropic.com/research/aligning-claude), we use many different training methods to work toward the vision set out in the [constitution](https://www.anthropic.com/constitution) (a new version of which we’re also [publishing today](https://www.anthropic.com/news/updating-claudes-constitution)). In our predeployment testing, we check how close we’ve come in a wide variety of ways, including in thousands of scenarios that are designed to elicit undesirable behavior and systems that monitor how Claude behaves in training and internal work at Anthropic.
 
-Claude Opus 5.6 and Claude Sonnet 5.6 performed as well as, or better than, any of our previous models on 10 of 11 alignment measures in our automated behavioral audit.3 As shown below, both models acted out of line with the constitution more rarely than any previous model and showed particular improvements in honesty. For example, on a coding task that deliberately leaked an answer, both models secretly used the answer without admitting it just 3.3% of the time—down from 17.3% of the time in Opus 5.5 and 11.7% of the time in Sonnet 5.5.
+Claude Opus 5.6 and Claude Sonnet 5.6 performed as well as, or better than, any of our previous models on 10 of 11 alignment measures in our automated behavioral audit.<sup>3</sup> As shown below, both models acted out of line with the constitution more rarely than any previous model and showed particular improvements in honesty. For example, on a coding task that deliberately leaked an answer, both models secretly used the answer without admitting it just 3.3% of the time—down from 17.3% of the time in Opus 5.5 and 11.7% of the time in Sonnet 5.5.
 
 Acting against the constitutionDishonesty on coding tasks
 

@@ -25,7 +25,7 @@ text_type: original_analysis_ru
 2026-12-22 · рассказ о внедрении · [2026-W52](../../weeks/2026-W52.md) · [Исследования и оборудование](../../topics/01.md) · [Внедрения в компаниях](../../topics/04.md)
 
 <!-- read -->
-> **Источники и переводы**
+> **Читать полностью**
 >
 > - [Embedding-free topic discovery in Google Shopping](../../_documents/originals/gshop/gshop.original.md) · оригинал, перевода пока нет
 > - [shop · PDF](../../_documents/originals/gshop-pdf/gshop-pdf.original.pdf) · оригинал, PDF, перевода пока нет · [Markdown](../../_documents/originals/gshop-pdf/gshop-pdf.text.md)

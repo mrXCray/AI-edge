@@ -10,7 +10,7 @@ generated_by: pages.py
 
 # Статус архива
 
-[Книга](README.md) · [Что нового](updates/2026-12-28.md) · [Дайджест 21–27 декабря 2026](digest/2026-W52.md) · [Переводы](_translations/README.md) · [Копии по доменам](_sources/DOMAINS.md) · [Журнал и очередь](_agent/QUEUE.md)
+[Книга](README.md) · [Что нового](updates/2027-01-01.md) · [Дайджест 21–27 декабря 2026](digest/2026-W52.md) · [Переводы](_translations/README.md) · [Копии по доменам](_sources/DOMAINS.md) · [Журнал и очередь](_agent/QUEUE.md)
 
 На 1 января 2027. Следующее обновление: понедельник, 4 января 2027. Сначала сохраняем доступные оригиналы. Перед переводом проверяем полноту и контрольные суммы в main. Страница собирается скриптом из реестров.
 
@@ -149,10 +149,10 @@ generated_by: pages.py
 | [github.com/simpsoka/zigzag](https://github.com/simpsoka/zigzag) | [ZigZag: своя программа для вышивальной машины вместо подписки](_sources/zigzag.md) | адрес не сохранялся | — |
 | [deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genom](https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/) | [AlphaGenome 2 показывает, в каких именно клетках опечатка в ДНК ломает работу гена](articles/2026/alphagenome2.md) | адрес не сохранялся | — |
 | [news.ycombinator.com/](https://news.ycombinator.com/) | [2026-W52 · Проверка действий агентов, поиск и стоимость работы моделей](weeks/2026-W52.md) | адрес не сохранялся | — |
-| [huggingface.co/google/embeddinggemma-2/tree/main](https://huggingface.co/google/embeddinggemma-2/tree/main) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
 | [huggingface.co/google/embeddinggemma-2](https://huggingface.co/google/embeddinggemma-2) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
-| [huggingface.co/mistralai/Timestral-209M](https://huggingface.co/mistralai/Timestral-209M) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
+| [huggingface.co/google/embeddinggemma-2/tree/main](https://huggingface.co/google/embeddinggemma-2/tree/main) | [EmbeddingGemma 2](_llms/google--embeddinggemma-2/index.md) | адрес не сохранялся | — |
 | [huggingface.co/mistralai/Timestral-209M/tree/main](https://huggingface.co/mistralai/Timestral-209M/tree/main) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
+| [huggingface.co/mistralai/Timestral-209M](https://huggingface.co/mistralai/Timestral-209M) | [Timestral 209M](_llms/mistralai--timestral-209m/index.md) | адрес не сохранялся | — |
 
 ## Неполные копии · 3
 
@@ -171,7 +171,7 @@ generated_by: pages.py
 | [The next generation of game development](_documents/originals/ada-games/ada-games.original.md) | [Новое поколение разработки игр](_sources/ada-games.md) | 2 341 |
 | [GPT‑Ada helps physicists make progress on decades-old problems](_documents/originals/ada-physics/ada-physics.original.md) | [GPT-Ada помогает физикам со старыми задачами](_sources/ada-physics.md) | 1 044 |
 | [Animating worlds](_documents/originals/ada-worlds/ada-worlds.original.md) | [Редактируемая анимация с помощью GPT-Ada](_sources/ada-worlds.md) | 1 953 |
-| [How AI is changing AI research](_documents/originals/ai-research/ai-research.original.md) | [Как ИИ меняет исследования ИИ](_sources/ai-research.md) | 9 355 |
+| [How AI is changing AI research](_documents/originals/ai-research/ai-research.original.md) | [Как ИИ меняет исследования ИИ](_sources/ai-research.md) | 9 364 |
 | [Sharing our current approach to aligning Claude](_documents/originals/align-claude/align-claude.original.md) | [Текущий подход Anthropic к согласованию Claude](_sources/align-claude.md) | 439 |
 | [Anthropic’s alignment evaluations](_documents/originals/align-eval/align-eval.original.md) | [Какими проверками Anthropic измеряет согласованность](_sources/align-eval.md) | 5 093 |
 | [Anthropic’s alignment training interventions](_documents/originals/align-train/align-train.original.md) | [Какие вмешательства Anthropic применяет при обучении согласованности](_sources/align-train.md) | 6 517 |
@@ -182,21 +182,21 @@ generated_by: pages.py
 | [au-courant](_documents/originals/au-courant/au-courant.original.md) | [Как передавать решения между сеансами агентов](_sources/au-courant.md) | 1 924 |
 | [BSI veröffentlicht Prüfsystematik für KI-Systeme](_documents/originals/bsi-a5/bsi-a5.original.md) | [BSI публикует систему проверки ИИ-систем](_sources/bsi-a5.md) | 522 |
 | [Menace associée aux environnements agentiques offensifs et recommandations](_documents/originals/certfr-eao/certfr-eao.original.pdf) | [Угроза наступательных агентных сред и рекомендации](_sources/certfr-eao.md) | 800 |
-| [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](_documents/originals/claude56/claude56.original.md) | [Выпуск Claude Opus 5.6 и Sonnet 5.6](_sources/claude56.md) | 8 024 |
+| [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](_documents/originals/claude56/claude56.original.md) | [Выпуск Claude Opus 5.6 и Sonnet 5.6](_sources/claude56.md) | 8 042 |
 | [Updating Claude’s constitution](_documents/originals/constitution-post/constitution-post.original.md) | [Обновление конституции Claude](_sources/constitution-post.md) | 2 323 |
 | [Claude’s Constitution](_documents/originals/constitution-v2/constitution-v2.original.md) | [Конституция Claude, редакция декабря 2026 года](_sources/constitution-v2.md) | 17 013 |
 | [(Paper) Chain-of-Thought Controllability Evaluations are Underelicited](_documents/originals/cot-control/cot-control.original.md) | [Проверки управляемости рассуждений занижают способности моделей](_sources/cot-control.md) | 2 687 |
 | [GPT-6.2 Cyber System Card](_documents/originals/cyber62-card/cyber62-card.original.pdf) | [Системная карточка GPT-6.2 Cyber](_sources/cyber62-card.md) | 5 238 |
 | [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](_documents/originals/cyber62/cyber62.original.md) | [GPT-6.2 Cyber и модели критического уровня в Daybreak](_sources/cyber62.md) | 4 049 |
 | [Will Claude discover dark matter? No, but it can help (a lot)](_documents/originals/dark-matter/dark-matter.original.md) | [Поможет ли Claude найти тёмную материю](_sources/dark-matter.md) | 5 951 |
-| [A sonnet for another machine](_documents/originals/eim1/eim1.original.md) | [Сонет для другой машины: отчёт о неожиданном поведении агентов EIM-1](_sources/eim1.md) | 30 835 |
+| [A sonnet for another machine](_documents/originals/eim1/eim1.original.md) | [Сонет для другой машины: отчёт о неожиданном поведении агентов EIM-1](_sources/eim1.md) | 30 840 |
 | [Public prompt injection benchmarks · December 2026](_documents/originals/fast-guard-tests/fast-guard-tests.original.md) | [Проверка фильтров на открытых наборах за декабрь](_sources/fast-guard-tests.md) | 530 |
 | [fast-prompt-guard](_documents/originals/fast-guard/fast-guard.original.md) | [Локальная проверка англоязычных запросов в TypeScript](_sources/fast-guard.md) | 341 |
-| [Progress on FlashProve: New features and improved efficiency](_documents/originals/flashprove/flashprove.original.md) | [FlashProve: новые возможности и расход](_sources/flashprove.md) | 9 777 |
+| [Progress on FlashProve: New features and improved efficiency](_documents/originals/flashprove/flashprove.original.md) | [FlashProve: новые возможности и расход](_sources/flashprove.md) | 9 790 |
 | [Progress Update: FMF Technical Committee Advances Implementation of White House Accord Com](_documents/originals/fmf-accord/fmf-accord.original.md) | [Как компании выполняют обязательства White House Accord](_sources/fmf-accord.md) | 972 |
 | [The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra](_documents/originals/fs-update/fs-update.original.md) | [Обновление ChatGPT для финансовых организаций](_sources/fs-update.md) | 1 884 |
 | [Dedicated cryptanalysis safeguards for Gemini](_documents/originals/gemini-crypto/gemini-crypto.original.md) | [Отдельная защита Gemini от криптоанализа](_sources/gemini-crypto.md) | 504 |
-| [Tools for building a golden library for all of mathematics](_documents/originals/golden-library/golden-library.original.md) | [Инструменты для общей библиотеки проверенной математики](_sources/golden-library.md) | 8 227 |
+| [Tools for building a golden library for all of mathematics](_documents/originals/golden-library/golden-library.original.md) | [Инструменты для общей библиотеки проверенной математики](_sources/golden-library.md) | 8 236 |
 | [CALLIOPE: PRIVATE INSIGHTS INTO AI USE, WITHOUT EMBEDDINGS](_documents/originals/gshop-pdf/gshop-pdf.original.pdf) | [Calliope: сводки об использовании ИИ без векторных представлений](_sources/gshop-pdf.md) | 14 796 |
 | [Embedding-free topic discovery in Google Shopping](_documents/originals/gshop/gshop.original.md) | [Как Google Shopping группирует запросы без векторного поиска](_sources/gshop.md) | 1 873 |
 | [A stateful neuro-symbolic security oversight agent for autonomous coding agents](_documents/originals/guard-google-pdf/guard-google-pdf.original.pdf) | [Агент надзора за безопасностью для автономных программистов](_sources/guard-google-pdf.md) | 21 054 |
@@ -215,8 +215,8 @@ generated_by: pages.py
 | [mesm-tts: ten tiny English voices, up to 1,300× faster than real time in WebAssembly](_documents/originals/mesm-doc/mesm-doc.original.md) | [Mesmer. Десять английских голосов и движок для браузера](_sources/mesm-doc.md) | 4 024 |
 | [Benchmarks: data and methodology](_documents/originals/mesm-tests/mesm-tests.original.md) | [Как измеряли размер, задержку и качество Mesmer](_sources/mesm-tests.md) | 2 892 |
 | [TTS generator with a 578 kB model](_documents/originals/mesmer-page/mesmer-page.original.md) | [Mesmer: страница генератора речи с моделью на 578 КБ](_sources/mesmer-page.md) | 2 321 |
-| [Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models](_documents/originals/metr-align/metr-align.original.md) | [Независимая оценка худшего правдоподобного рассогласования моделей Anthropic](_sources/metr-align.md) | 125 003 |
-| [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](_documents/originals/metr-control/metr-control.original.md) | [Независимая оценка систем контроля и мониторинга агентов Anthropic](_sources/metr-control.md) | 46 909 |
+| [Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models](_documents/originals/metr-align/metr-align.original.md) | [Независимая оценка худшего правдоподобного рассогласования моделей Anthropic](_sources/metr-align.md) | 125 807 |
+| [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](_documents/originals/metr-control/metr-control.original.md) | [Независимая оценка систем контроля и мониторинга агентов Anthropic](_sources/metr-control.md) | 47 115 |
 | [Summary of METR's review of evidence regarding Amazon Ergo](_documents/originals/metr-ergo/metr-ergo.original.md) | [Краткий итог проверки данных о модели Amazon Ergo](_sources/metr-ergo.md) | 1 187 |
 | [My personal takes on METR’s alignment assessment of Anthropic models](_documents/originals/metr-takes/metr-takes.original.md) | [Личный взгляд на оценку согласованности моделей Anthropic от METR](_sources/metr-takes.md) | 4 950 |
 | [Mistral Discovery: Frontier AI in the hands of scientists](_documents/originals/mistral-discovery/mistral-discovery.original.md) | [Mistral Discovery: команда для научных исследований](_sources/mistral-discovery.md) | 1 934 |
@@ -226,14 +226,14 @@ generated_by: pages.py
 | [Transforming raw NMR spectra into precise molecular structures](_documents/originals/nmr-agents/nmr-agents.original.md) | [Агенты восстанавливают строение молекул по спектрам ЯМР](_sources/nmr-agents.md) | 1 883 |
 | [Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data](_documents/originals/nmr-pdf/nmr-pdf.original.pdf) | [Агентное определение строения молекул по данным ЯМР. Технический отчёт](_sources/nmr-pdf.md) | 15 005 |
 | [System Card: Claude Opus 5.6 and Sonnet 5.6](_documents/originals/opus56-card/opus56-card.original.pdf) | [Системная карточка Claude Opus 5.6 и Sonnet 5.6](_sources/opus56-card.md) | 85 171 |
-| [OSS Scanner: Early results and updates](_documents/originals/oss-scanner/oss-scanner.original.md) | [OSS Scanner: первые результаты проверки открытых проектов](_sources/oss-scanner.md) | 3 759 |
+| [OSS Scanner: Early results and updates](_documents/originals/oss-scanner/oss-scanner.original.md) | [OSS Scanner: первые результаты проверки открытых проектов](_sources/oss-scanner.md) | 3 767 |
 | [OxMCP](_documents/originals/oxmcp/oxmcp.original.md) | [Как открыть инструменты MCP через файловую систему](_sources/oxmcp.md) | 3 395 |
 | [Paradee-8M-v1.1](_documents/originals/paradee8/paradee8.original.md) | [Архитектура и обучение Paradee](_sources/paradee8.md) | 1 598 |
 | [Phonon-31M-EN](_documents/originals/phonon31/phonon31.original.md) | [Английская речевая модель Phonon](_sources/phonon31.md) | 1 579 |
 | [Qwen3.8-27B](_documents/originals/qwen38-27/qwen38-27.original.md) | [Qwen3.8 с 27 млрд параметров](_sources/qwen38-27.md) | 10 662 |
 | [An update on OpenAI’s approach to safety cases](_documents/originals/safety-case/safety-case.original.md) | [Как OpenAI обосновывает безопасность обучения и запуска моделей](_sources/safety-case.md) | 2 387 |
 | [Extremely sparse supervision in LLM post-training](_documents/originals/sparse-opd/sparse-opd.original.md) | [Обучение на одном-двух токенах из всей цепочки рассуждений](_sources/sparse-opd.md) | 1 994 |
-| [Piloting a speed limit on AI self-improvement](_documents/originals/speed-limit/speed-limit.original.md) | [Пробное ограничение скорости самосовершенствования ИИ](_sources/speed-limit.md) | 2 659 |
+| [Piloting a speed limit on AI self-improvement](_documents/originals/speed-limit/speed-limit.original.md) | [Пробное ограничение скорости самосовершенствования ИИ](_sources/speed-limit.md) | 2 667 |
 | [Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Framewor](_documents/originals/u42-agents/u42-agents.original.md) | [Как прервать атаку, которую ведут агенты](_sources/u42-agents.md) | 3 503 |
 | [Introducing OpenAI Voyager](_documents/originals/voyager/voyager.original.md) | [OpenAI Voyager и модель GPT-Ada](_sources/voyager.md) | 5 672 |
 
